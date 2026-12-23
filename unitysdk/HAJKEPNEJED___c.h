@@ -4,18 +4,18 @@
 class HAJKEPNEJED;
 namespace System { class Object; }
 
-#define HAJKEPNEJED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F81C780)
-#define HAJKEPNEJED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F81C7C0)
-#define HAJKEPNEJED___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F81C7D0)
+#define HAJKEPNEJED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206EDE90)
+#define HAJKEPNEJED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206EDED0)
+#define HAJKEPNEJED___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x206EDEE0)
 
-inline static constexpr unsigned int HAJKEPNEJED___c_TypeDefinitionIndex = 31455;
+inline static constexpr unsigned int HAJKEPNEJED___c_TypeDefinitionIndex = 32213;
 
 	class HAJKEPNEJED___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F2F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB4C0);
 		}
 
 		static ::System::Void _cctor()

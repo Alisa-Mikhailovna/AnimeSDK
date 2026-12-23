@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTraitEquipRelationConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPRELATIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95ACD0)
-#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPRELATIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95ABC0)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPRELATIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F834910)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPRELATIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F834800)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitEquipRelationConfigRow_TypeDefinitionIndex = 13543;
+	inline static constexpr unsigned int GridFightTraitEquipRelationConfigRow_TypeDefinitionIndex = 13909;
 
 	class GridFightTraitEquipRelationConfigRow : public ::System::Object
 	{

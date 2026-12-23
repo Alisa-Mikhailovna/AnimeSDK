@@ -5,22 +5,23 @@ namespace UnityEngine { class Canvas; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS69_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEC6420)
-#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS69_0__CREATEBLOCKER_B__0_OFFSET UNITYSDK_OFFSET(0xEEC68A0)
+#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS69_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF8BA710)
+#define RPG_CLIENT_UIUTILS___C__DISPLAYCLASS69_0__CREATEBLOCKER_B__0_OFFSET UNITYSDK_OFFSET(0xF8BAB90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIUtils___c__DisplayClass69_0_TypeDefinitionIndex = 75305;
+	inline static constexpr unsigned int UIUtils___c__DisplayClass69_0_TypeDefinitionIndex = 76537;
 
 	class UIUtils___c__DisplayClass69_0 : public ::System::Object
 	{
 	public:
 		::UnityEngine::GameObject* blocker; // 0x10
-		::UnityEngine::Events::UnityAction* blockClickCallback; // 0x18
-		::UnityEngine::Canvas* exceptBlockNodeCanvas; // 0x20
-		::System::Int32 sortingLayerID; // 0x28
+		::UnityEngine::Canvas* exceptBlockNodeCanvas; // 0x18
+		::UnityEngine::Events::UnityAction* blockClickCallback; // 0x20
+		::System::Boolean overrideSorting; // 0x28
+		::System::Byte _padding0[0x3];
 		::System::Int32 sortingOrder; // 0x2C
-		::System::Boolean overrideSorting; // 0x30
+		::System::Int32 sortingLayerID; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UIUTILS___C__DISPLAYCLASS69_0_CTOR_OFFSET))(this);

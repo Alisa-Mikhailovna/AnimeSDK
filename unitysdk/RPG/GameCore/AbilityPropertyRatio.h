@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityPropertyRatio_TypeDefinitionIndex = 18371;
+	inline static constexpr unsigned int AbilityPropertyRatio_TypeDefinitionIndex = 18991;
 
 	enum class AbilityPropertyRatio : ::System::Int32
 	{

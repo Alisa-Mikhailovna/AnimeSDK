@@ -2,20 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DKPNNFMBDEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF22C0)
-#define DKPNNFMBDEB_LADNBLPENHJ_OFFSET UNITYSDK_OFFSET(0x1DBF2270)
+#define DKPNNFMBDEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA62140)
+#define DKPNNFMBDEB_LADNBLPENHJ_OFFSET UNITYSDK_OFFSET(0x1EA620F0)
 
-inline static constexpr unsigned int DKPNNFMBDEB_TypeDefinitionIndex = 43072;
+inline static constexpr unsigned int DKPNNFMBDEB_TypeDefinitionIndex = 43720;
 
 	class DKPNNFMBDEB : public ::System::Object
 	{
 	public:
-		::System::Boolean LLOIGOPMMHI; // 0x10
-		::System::Boolean GCIIENDDJLA; // 0x11
-		::System::Byte _padding0[0x2];
+		::System::Single CNJCEMNOIEB; // 0x10
 		::System::Int32 MEPFOEEGBEA; // 0x14
-		::System::Single CNJCEMNOIEB; // 0x18
-		::System::Single CENECBNFGLD; // 0x1C
+		::System::Single CENECBNFGLD; // 0x18
+		::System::Boolean GCIIENDDJLA; // 0x1C
+		::System::Boolean LLOIGOPMMHI; // 0x1D
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DKPNNFMBDEB_CTOR_OFFSET))(this);

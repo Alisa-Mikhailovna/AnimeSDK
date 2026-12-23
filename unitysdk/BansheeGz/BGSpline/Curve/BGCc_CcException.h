@@ -3,11 +3,11 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define BANSHEEGZ_BGSPLINE_CURVE_BGCC_CCEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6814F0)
+#define BANSHEEGZ_BGSPLINE_CURVE_BGCC_CCEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4C4A10)
 
 namespace BansheeGz::BGSpline::Curve
 {
-	inline static constexpr unsigned int BGCc_CcException_TypeDefinitionIndex = 36913;
+	inline static constexpr unsigned int BGCc_CcException_TypeDefinitionIndex = 37573;
 
 	class BGCc_CcException : public ::System::Exception
 	{

@@ -5,19 +5,19 @@
 namespace RPG::Client { class ItemData; }
 namespace RPG::GameCore { class ItemDisplaySortNewRow; }
 
-#define JFMOKAKOEEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB9A0B80)
-#define JFMOKAKOEEJ_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xB9A0BB0)
-#define JFMOKAKOEEJ_NPFMJLCMIBE_OFFSET UNITYSDK_OFFSET(0xB9A0C00)
+#define JFMOKAKOEEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC0849E0)
+#define JFMOKAKOEEJ_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xC084A10)
+#define JFMOKAKOEEJ_NPFMJLCMIBE_OFFSET UNITYSDK_OFFSET(0xC084A60)
 
-inline static constexpr unsigned int JFMOKAKOEEJ_TypeDefinitionIndex = 67660;
+inline static constexpr unsigned int JFMOKAKOEEJ_TypeDefinitionIndex = 68852;
 
 	class JFMOKAKOEEJ : public ::System::Object
 	{
 	public:
 		::System::UInt32 NNACKOBKFGE; // 0x10
 		::System::UInt32 AJCPOOCBNNH; // 0x14
-		::System::Int32 OJJHJJPDPAJ; // 0x18
-		::RPG::GameCore::ItemDisplaySortType GMPGDEINODK; // 0x1C
+		::RPG::GameCore::ItemDisplaySortType GMPGDEINODK; // 0x18
+		::System::Int32 OJJHJJPDPAJ; // 0x1C
 		::System::Void _ctor(::RPG::GameCore::ItemDisplaySortNewRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ItemDisplaySortNewRow*))((::PBYTE)hIl2Cpp + JFMOKAKOEEJ_CTOR_OFFSET))(this, a1);

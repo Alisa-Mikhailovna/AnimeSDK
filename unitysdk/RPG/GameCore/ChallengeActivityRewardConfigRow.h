@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChallengeActivityRewardConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHALLENGEACTIVITYREWARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E76CEF0)
-#define RPG_GAMECORE_CHALLENGEACTIVITYREWARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E76C880)
+#define RPG_GAMECORE_CHALLENGEACTIVITYREWARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F61BB50)
+#define RPG_GAMECORE_CHALLENGEACTIVITYREWARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F61B4E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeActivityRewardConfigRow_TypeDefinitionIndex = 13022;
+	inline static constexpr unsigned int ChallengeActivityRewardConfigRow_TypeDefinitionIndex = 13388;
 
 	class ChallengeActivityRewardConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* RewardIconPath; // 0x10
-		::System::UInt32 Count; // 0x18
-		::System::UInt32 ActivityRewardID; // 0x1C
+		::System::UInt32 ActivityRewardID; // 0x18
+		::System::UInt32 Count; // 0x1C
 		::System::UInt32 Reward; // 0x20
 		::System::Void _ctor()
 		{

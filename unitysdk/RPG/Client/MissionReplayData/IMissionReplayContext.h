@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MissionReplayData
 {
-	inline static constexpr unsigned int IMissionReplayContext_TypeDefinitionIndex = 76833;
+	inline static constexpr unsigned int IMissionReplayContext_TypeDefinitionIndex = 78077;
 
 	class IMissionReplayContext
 	{

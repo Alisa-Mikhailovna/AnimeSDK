@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_SCRIPTING_PRESERVEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x206DB1F0)
+#define UNITYENGINE_SCRIPTING_PRESERVEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x215D1260)
 
 namespace UnityEngine::Scripting
 {

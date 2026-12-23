@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define MNLPPOJKDPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEF250)
+#define MNLPPOJKDPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93FEE0)
 
-inline static constexpr unsigned int MNLPPOJKDPP_TypeDefinitionIndex = 43790;
+inline static constexpr unsigned int MNLPPOJKDPP_TypeDefinitionIndex = 44446;
 
 	class MNLPPOJKDPP : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

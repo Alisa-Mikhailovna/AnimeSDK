@@ -4,7 +4,7 @@
 #include "unitysdk/RPG/Client/FiveDimScreenTransferType.h"
 namespace System { class Action; }
 
-inline static constexpr unsigned int PALBAPMODCK_TypeDefinitionIndex = 61821;
+inline static constexpr unsigned int PALBAPMODCK_TypeDefinitionIndex = 62975;
 
 	struct alignas(8) PALBAPMODCK
 	{

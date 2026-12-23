@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TriggerEnergyBarEffect; }
 
-#define RPG_GAMECORE_TRIGGERENERGYBAREFFECTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF2B83B0)
+#define RPG_GAMECORE_TRIGGERENERGYBAREFFECTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFC80420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerEnergyBarEffectParam_TypeDefinitionIndex = 56937;
+	inline static constexpr unsigned int TriggerEnergyBarEffectParam_TypeDefinitionIndex = 58066;
 
 	class TriggerEnergyBarEffectParam : public ::System::Object
 	{

@@ -4,14 +4,14 @@
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define HDG_RDTDISPATCHER_CLEAR_OFFSET UNITYSDK_OFFSET(0xB58FA80)
-#define HDG_RDTDISPATCHER_CTOR_OFFSET UNITYSDK_OFFSET(0xB590F80)
-#define HDG_RDTDISPATCHER_ENQUEUE_OFFSET UNITYSDK_OFFSET(0xB58B6E0)
-#define HDG_RDTDISPATCHER_UPDATE_OFFSET UNITYSDK_OFFSET(0xB5909E0)
+#define HDG_RDTDISPATCHER_CLEAR_OFFSET UNITYSDK_OFFSET(0xB8C6AE0)
+#define HDG_RDTDISPATCHER_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C7FB0)
+#define HDG_RDTDISPATCHER_ENQUEUE_OFFSET UNITYSDK_OFFSET(0xB8C2760)
+#define HDG_RDTDISPATCHER_UPDATE_OFFSET UNITYSDK_OFFSET(0xB8C7A10)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int rdtDispatcher_TypeDefinitionIndex = 47979;
+	inline static constexpr unsigned int rdtDispatcher_TypeDefinitionIndex = 48825;
 
 	class rdtDispatcher : public ::System::Object
 	{

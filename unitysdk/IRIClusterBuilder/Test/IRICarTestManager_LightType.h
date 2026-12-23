@@ -3,7 +3,7 @@
 
 namespace IRIClusterBuilder::Test
 {
-	inline static constexpr unsigned int IRICarTestManager_LightType_TypeDefinitionIndex = 48793;
+	inline static constexpr unsigned int IRICarTestManager_LightType_TypeDefinitionIndex = 49642;
 
 	enum class IRICarTestManager_LightType : ::System::Int32
 	{

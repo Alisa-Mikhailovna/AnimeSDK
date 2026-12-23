@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvLogisticsRobotDoorOpen; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PMELFOIKGII_CTOR_OFFSET UNITYSDK_OFFSET(0xCC48280)
-#define PMELFOIKGII_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC482B0)
+#define PMELFOIKGII_CTOR_OFFSET UNITYSDK_OFFSET(0xD473100)
+#define PMELFOIKGII_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD473130)
 
-inline static constexpr unsigned int PMELFOIKGII_TypeDefinitionIndex = 53499;
+inline static constexpr unsigned int PMELFOIKGII_TypeDefinitionIndex = 54612;
 
 	class PMELFOIKGII
 	{

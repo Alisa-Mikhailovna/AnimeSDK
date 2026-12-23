@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class NGFHCJIAOLH;
 
-#define MPFALBAEABJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FBE70)
+#define MPFALBAEABJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9A390)
 
-inline static constexpr unsigned int MPFALBAEABJ_TypeDefinitionIndex = 84044;
+inline static constexpr unsigned int MPFALBAEABJ_TypeDefinitionIndex = 86704;
 
 	class MPFALBAEABJ : public ::System::Object
 	{

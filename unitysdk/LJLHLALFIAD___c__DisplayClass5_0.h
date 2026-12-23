@@ -5,17 +5,17 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client::FateRin::View::Card { class FateRinCardPosControlView; }
 
-#define LJLHLALFIAD___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBFBC330)
-#define LJLHLALFIAD___C__DISPLAYCLASS5_0__CREATESETOFFSETNODEWORLDPOSECOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xBFBD8A0)
+#define LJLHLALFIAD___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC71F1C0)
+#define LJLHLALFIAD___C__DISPLAYCLASS5_0__CREATESETOFFSETNODEWORLDPOSECOMMAND_B__0_OFFSET UNITYSDK_OFFSET(0xC720730)
 
-inline static constexpr unsigned int LJLHLALFIAD___c__DisplayClass5_0_TypeDefinitionIndex = 83625;
+inline static constexpr unsigned int LJLHLALFIAD___c__DisplayClass5_0_TypeDefinitionIndex = 85552;
 
 	class LJLHLALFIAD___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
 		::RPG::Client::FateRin::View::Card::FateRinCardPosControlView* posCtrl; // 0x10
-		::UnityEngine::Vector3 worldPos; // 0x18
-		::UnityEngine::Quaternion worldRot; // 0x24
+		::UnityEngine::Quaternion worldRot; // 0x18
+		::UnityEngine::Vector3 worldPos; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LJLHLALFIAD___C__DISPLAYCLASS5_0_CTOR_OFFSET))(this);

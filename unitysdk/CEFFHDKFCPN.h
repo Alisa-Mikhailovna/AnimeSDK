@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define CEFFHDKFCPN_CTOR_OFFSET UNITYSDK_OFFSET(0xD0EE880)
-#define CEFFHDKFCPN_HHPLMJPLDHE_OFFSET UNITYSDK_OFFSET(0xD0EE720)
-#define CEFFHDKFCPN_MFDKJKMBHPD_OFFSET UNITYSDK_OFFSET(0xD0EE7D0)
+#define CEFFHDKFCPN_CTOR_OFFSET UNITYSDK_OFFSET(0xDB0E440)
+#define CEFFHDKFCPN_HHPLMJPLDHE_OFFSET UNITYSDK_OFFSET(0xDB0E2E0)
+#define CEFFHDKFCPN_MFDKJKMBHPD_OFFSET UNITYSDK_OFFSET(0xDB0E390)
 
-inline static constexpr unsigned int CEFFHDKFCPN_TypeDefinitionIndex = 67771;
+inline static constexpr unsigned int CEFFHDKFCPN_TypeDefinitionIndex = 68963;
 
 	class CEFFHDKFCPN : public ::System::Object
 	{

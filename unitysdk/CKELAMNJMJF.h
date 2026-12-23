@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetGraphDynamicFloat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKELAMNJMJF_CTOR_OFFSET UNITYSDK_OFFSET(0xE092620)
-#define CKELAMNJMJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE092650)
+#define CKELAMNJMJF_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA0FB0)
+#define CKELAMNJMJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEAA0FE0)
 
-inline static constexpr unsigned int CKELAMNJMJF_TypeDefinitionIndex = 54400;
+inline static constexpr unsigned int CKELAMNJMJF_TypeDefinitionIndex = 55529;
 
 	class CKELAMNJMJF
 	{

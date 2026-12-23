@@ -4,21 +4,21 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::EventSystems { class BaseRaycaster; }
 
-#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_ADDRAYCASTER_OFFSET UNITYSDK_OFFSET(0x2077FF20)
-#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20788C90)
-#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_GETRAYCASTERS_OFFSET UNITYSDK_OFFSET(0x20788C60)
-#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_REMOVERAYCASTERS_OFFSET UNITYSDK_OFFSET(0x20780070)
+#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_ADDRAYCASTER_OFFSET UNITYSDK_OFFSET(0x21676D90)
+#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2167FB10)
+#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_GETRAYCASTERS_OFFSET UNITYSDK_OFFSET(0x2167FAE0)
+#define UNITYENGINE_EVENTSYSTEMS_RAYCASTERMANAGER_REMOVERAYCASTERS_OFFSET UNITYSDK_OFFSET(0x21676EE0)
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int RaycasterManager_TypeDefinitionIndex = 6960;
+	inline static constexpr unsigned int RaycasterManager_TypeDefinitionIndex = 6973;
 
 	class RaycasterManager : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::EventSystems::BaseRaycaster*>** StaticGet_s_Raycasters()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::EventSystems::BaseRaycaster*>**)UnitySDK::FromName("UnityEngine.EventSystems", "RaycasterManager")->GetStaticField(0x382D0);
+			return (::System::Collections::Generic::List_1<::UnityEngine::EventSystems::BaseRaycaster*>**)UnitySDK::FromName("UnityEngine.EventSystems", "RaycasterManager")->GetStaticField(0x29AE0);
 		}
 
 		static ::System::Void _cctor()

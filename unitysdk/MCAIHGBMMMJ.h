@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class CHAFEOFKPOJ;
 
-#define MCAIHGBMMMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE6110)
+#define MCAIHGBMMMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936C70)
 
-inline static constexpr unsigned int MCAIHGBMMMJ_TypeDefinitionIndex = 44214;
+inline static constexpr unsigned int MCAIHGBMMMJ_TypeDefinitionIndex = 44872;
 
 	class MCAIHGBMMMJ : public ::System::Object
 	{

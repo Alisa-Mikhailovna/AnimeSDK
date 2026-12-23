@@ -6,16 +6,16 @@ class HILBLEPGKKJ;
 namespace RPG::GameCore { class MarbleTaskConfig; }
 namespace System { class String; }
 
-#define HILBLEPGKKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E08E740)
-#define HILBLEPGKKJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E08E590)
+#define HILBLEPGKKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF12680)
+#define HILBLEPGKKJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF124D0)
 
-inline static constexpr unsigned int HILBLEPGKKJ_TypeDefinitionIndex = 17037;
+inline static constexpr unsigned int HILBLEPGKKJ_TypeDefinitionIndex = 17652;
 
 	class HILBLEPGKKJ : public ::RPG::GameCore::JsonConfig
 	{
 	public:
-		::System::String* LIHGDFGCPIC; // 0x10
-		::Il2CppArray<::RPG::GameCore::MarbleTaskConfig*>* NEGLMLIAPBI; // 0x18
+		::Il2CppArray<::RPG::GameCore::MarbleTaskConfig*>* NEGLMLIAPBI; // 0x10
+		::System::String* LIHGDFGCPIC; // 0x18
 		::System::Int32 APAKCBFMCAB; // 0x20
 		::System::Void _ctor()
 		{

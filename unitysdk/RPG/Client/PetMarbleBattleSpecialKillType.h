@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PetMarbleBattleSpecialKillType_TypeDefinitionIndex = 67758;
+	inline static constexpr unsigned int PetMarbleBattleSpecialKillType_TypeDefinitionIndex = 68950;
 
 	enum class PetMarbleBattleSpecialKillType : ::System::Int32
 	{

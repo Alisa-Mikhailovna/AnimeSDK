@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DLKBCENGNCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF2300)
+#define DLKBCENGNCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA62180)
 
-inline static constexpr unsigned int DLKBCENGNCN_TypeDefinitionIndex = 43127;
+inline static constexpr unsigned int DLKBCENGNCN_TypeDefinitionIndex = 43775;
 
 	class DLKBCENGNCN : public ::System::Object
 	{

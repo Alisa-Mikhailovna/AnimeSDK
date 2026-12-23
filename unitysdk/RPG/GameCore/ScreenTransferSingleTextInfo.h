@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ScreenTransferSingleTextInfo; }
 
-#define RPG_GAMECORE_SCREENTRANSFERSINGLETEXTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9DA60)
-#define RPG_GAMECORE_SCREENTRANSFERSINGLETEXTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9D9C0)
+#define RPG_GAMECORE_SCREENTRANSFERSINGLETEXTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB44DB0)
+#define RPG_GAMECORE_SCREENTRANSFERSINGLETEXTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB44D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ScreenTransferSingleTextInfo_TypeDefinitionIndex = 21194;
+	inline static constexpr unsigned int ScreenTransferSingleTextInfo_TypeDefinitionIndex = 21841;
 
 	class ScreenTransferSingleTextInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,18 +4,18 @@
 class GIKKAAEPGHA;
 namespace System { class Object; }
 
-#define GIKKAAEPGHA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F790710)
-#define GIKKAAEPGHA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F790740)
-#define GIKKAAEPGHA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F790750)
+#define GIKKAAEPGHA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20661340)
+#define GIKKAAEPGHA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20661370)
+#define GIKKAAEPGHA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20661380)
 
-inline static constexpr unsigned int GIKKAAEPGHA___c_TypeDefinitionIndex = 27406;
+inline static constexpr unsigned int GIKKAAEPGHA___c_TypeDefinitionIndex = 28124;
 
 	class GIKKAAEPGHA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11F50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C4B0);
 		}
 
 		static ::System::Void _cctor()

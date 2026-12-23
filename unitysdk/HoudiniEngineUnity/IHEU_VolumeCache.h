@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int IHEU_VolumeCache_TypeDefinitionIndex = 41552;
+	inline static constexpr unsigned int IHEU_VolumeCache_TypeDefinitionIndex = 42210;
 
 	class IHEU_VolumeCache
 	{

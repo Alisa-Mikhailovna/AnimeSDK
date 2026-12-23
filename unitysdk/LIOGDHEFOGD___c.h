@@ -4,18 +4,18 @@
 class LIOGDHEFOGD;
 namespace System { class Object; }
 
-#define LIOGDHEFOGD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC93D00)
-#define LIOGDHEFOGD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC93D40)
-#define LIOGDHEFOGD___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FC93D50)
+#define LIOGDHEFOGD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B73850)
+#define LIOGDHEFOGD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B73890)
+#define LIOGDHEFOGD___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20B738A0)
 
-inline static constexpr unsigned int LIOGDHEFOGD___c_TypeDefinitionIndex = 31723;
+inline static constexpr unsigned int LIOGDHEFOGD___c_TypeDefinitionIndex = 32481;
 
 	class LIOGDHEFOGD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37340);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1FAD0);
 		}
 
 		static ::System::Void _cctor()

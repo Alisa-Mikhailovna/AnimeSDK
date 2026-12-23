@@ -7,25 +7,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightPetPalEffRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTPETPALEFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9495D0)
-#define RPG_GAMECORE_GRIDFIGHTPETPALEFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9491A0)
+#define RPG_GAMECORE_GRIDFIGHTPETPALEFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D9840)
+#define RPG_GAMECORE_GRIDFIGHTPETPALEFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7D9410)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPetPalEffRow_TypeDefinitionIndex = 13567;
+	inline static constexpr unsigned int GridFightPetPalEffRow_TypeDefinitionIndex = 13933;
 
 	class GridFightPetPalEffRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x10
-		::System::String* JsonPath; // 0x18
-		::RPG::Client::TextID Desc; // 0x20
-		::RPG::Client::TextID SimpleDesc; // 0x30
-		::System::Boolean IsOCEffective; // 0x40
+		::System::String* JsonPath; // 0x10
+		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x18
+		::RPG::Client::TextID SwitchDesc; // 0x20
+		::System::UInt32 ID; // 0x30
+		::System::Boolean IsOCEffective; // 0x34
 		::System::Byte _padding0[0x3];
-		::System::UInt32 ID; // 0x44
-		::RPG::Client::TextID SwitchDesc; // 0x48
-		::RPG::Client::TextID AddDesc; // 0x58
+		::RPG::Client::TextID SimpleDesc; // 0x38
+		::RPG::Client::TextID AddDesc; // 0x48
+		::RPG::Client::TextID Desc; // 0x58
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTPETPALEFFROW_CTOR_OFFSET))(this);

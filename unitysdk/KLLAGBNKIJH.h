@@ -6,11 +6,11 @@ class IMCNFFHOKLK;
 namespace RPG::Client { class AnniversaryCollectionPanelData; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KLLAGBNKIJH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBD78EA0)
-#define KLLAGBNKIJH_CTOR_OFFSET UNITYSDK_OFFSET(0xBD790F0)
-#define KLLAGBNKIJH_JAEDGDEMCFM_OFFSET UNITYSDK_OFFSET(0xBD78EF0)
+#define KLLAGBNKIJH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC47C380)
+#define KLLAGBNKIJH_CTOR_OFFSET UNITYSDK_OFFSET(0xC47C5D0)
+#define KLLAGBNKIJH_JAEDGDEMCFM_OFFSET UNITYSDK_OFFSET(0xC47C3D0)
 
-inline static constexpr unsigned int KLLAGBNKIJH_TypeDefinitionIndex = 63807;
+inline static constexpr unsigned int KLLAGBNKIJH_TypeDefinitionIndex = 64984;
 
 	class KLLAGBNKIJH : public ::System::Object
 	{

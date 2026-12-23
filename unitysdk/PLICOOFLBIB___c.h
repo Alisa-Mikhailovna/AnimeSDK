@@ -4,18 +4,18 @@
 class PLICOOFLBIB;
 namespace System { class Object; }
 
-#define PLICOOFLBIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F253900)
-#define PLICOOFLBIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F253940)
-#define PLICOOFLBIB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F253950)
+#define PLICOOFLBIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2011C6A0)
+#define PLICOOFLBIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2011C6E0)
+#define PLICOOFLBIB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2011C6F0)
 
-inline static constexpr unsigned int PLICOOFLBIB___c_TypeDefinitionIndex = 32194;
+inline static constexpr unsigned int PLICOOFLBIB___c_TypeDefinitionIndex = 32952;
 
 	class PLICOOFLBIB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D210);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x246E0);
 		}
 
 		static ::System::Void _cctor()

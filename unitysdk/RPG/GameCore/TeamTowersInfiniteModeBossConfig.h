@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TeamTowersBossConfig; }
 namespace RPG::GameCore { class TeamTowersInfiniteModeBossConfig; }
 
-#define RPG_GAMECORE_TEAMTOWERSINFINITEMODEBOSSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2CA50)
-#define RPG_GAMECORE_TEAMTOWERSINFINITEMODEBOSSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2C8A0)
+#define RPG_GAMECORE_TEAMTOWERSINFINITEMODEBOSSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD6740)
+#define RPG_GAMECORE_TEAMTOWERSINFINITEMODEBOSSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD6590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersInfiniteModeBossConfig_TypeDefinitionIndex = 19138;
+	inline static constexpr unsigned int TeamTowersInfiniteModeBossConfig_TypeDefinitionIndex = 19759;
 
 	class TeamTowersInfiniteModeBossConfig : public ::RPG::GameCore::JsonConfig
 	{

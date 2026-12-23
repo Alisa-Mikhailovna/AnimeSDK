@@ -4,16 +4,16 @@
 class EPLMOIMGMIH;
 namespace RPG::Client { class PlayGoManager; }
 
-#define EPLMOIMGMIH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x164EB610)
-#define EPLMOIMGMIH___C__DISPLAYCLASS4_0__ONPLAYGOFINISH_B__0_OFFSET UNITYSDK_OFFSET(0x164EB760)
+#define EPLMOIMGMIH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC54C0)
+#define EPLMOIMGMIH___C__DISPLAYCLASS4_0__ONPLAYGOFINISH_B__0_OFFSET UNITYSDK_OFFSET(0x16FC5610)
 
-inline static constexpr unsigned int EPLMOIMGMIH___c__DisplayClass4_0_TypeDefinitionIndex = 59945;
+inline static constexpr unsigned int EPLMOIMGMIH___c__DisplayClass4_0_TypeDefinitionIndex = 61081;
 
 	class EPLMOIMGMIH___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::EPLMOIMGMIH* __4__this; // 0x10
-		::RPG::Client::PlayGoManager* manager; // 0x18
+		::RPG::Client::PlayGoManager* manager; // 0x10
+		::EPLMOIMGMIH* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPLMOIMGMIH___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

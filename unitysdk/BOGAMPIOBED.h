@@ -3,9 +3,9 @@
 #include "unitysdk/HMDKMIJLJFH.h"
 class FDGPOGKILAJ;
 
-#define BOGAMPIOBED_CTOR_OFFSET UNITYSDK_OFFSET(0xC76FA80)
+#define BOGAMPIOBED_CTOR_OFFSET UNITYSDK_OFFSET(0xD1405E0)
 
-inline static constexpr unsigned int BOGAMPIOBED_TypeDefinitionIndex = 80364;
+inline static constexpr unsigned int BOGAMPIOBED_TypeDefinitionIndex = 81945;
 
 	class BOGAMPIOBED : public ::HMDKMIJLJFH
 	{

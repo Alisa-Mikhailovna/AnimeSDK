@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class SetAttachmentScaleForUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GBMEOKDMCAN_CTOR_OFFSET UNITYSDK_OFFSET(0x16887F70)
+#define GBMEOKDMCAN_CTOR_OFFSET UNITYSDK_OFFSET(0x173CC9E0)
 
-inline static constexpr unsigned int GBMEOKDMCAN_TypeDefinitionIndex = 57088;
+inline static constexpr unsigned int GBMEOKDMCAN_TypeDefinitionIndex = 58218;
 
 	class GBMEOKDMCAN : public ::JHJHLNDJKNM
 	{

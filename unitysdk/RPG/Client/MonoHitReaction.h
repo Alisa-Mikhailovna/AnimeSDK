@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::Client { class IKHitReaction; }
 
-#define RPG_CLIENT_MONOHITREACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE287C60)
-#define RPG_CLIENT_MONOHITREACTION_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0xE287C10)
-#define RPG_CLIENT_MONOHITREACTION_START_OFFSET UNITYSDK_OFFSET(0xE287BB0)
+#define RPG_CLIENT_MONOHITREACTION_CTOR_OFFSET UNITYSDK_OFFSET(0xEC3C730)
+#define RPG_CLIENT_MONOHITREACTION_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0xEC3C6E0)
+#define RPG_CLIENT_MONOHITREACTION_START_OFFSET UNITYSDK_OFFSET(0xEC3C680)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoHitReaction_TypeDefinitionIndex = 70554;
+	inline static constexpr unsigned int MonoHitReaction_TypeDefinitionIndex = 71756;
 
 	class MonoHitReaction : public ::UnityEngine::MonoBehaviour
 	{

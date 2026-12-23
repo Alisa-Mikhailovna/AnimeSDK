@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FiveDimScreenTransferType_TypeDefinitionIndex = 61833;
+	inline static constexpr unsigned int FiveDimScreenTransferType_TypeDefinitionIndex = 62987;
 
 	enum class FiveDimScreenTransferType : ::System::Int32
 	{

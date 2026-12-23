@@ -5,10 +5,10 @@ namespace System { class Exception; }
 namespace System { class String; }
 namespace System::Reflection { class MemberInfo; }
 
-#define AHLEHGIMEHE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF12F20)
-#define AHLEHGIMEHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF12EF0)
+#define AHLEHGIMEHE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20DE70C0)
+#define AHLEHGIMEHE_CTOR_OFFSET UNITYSDK_OFFSET(0x20DE7090)
 
-inline static constexpr unsigned int AHLEHGIMEHE_TypeDefinitionIndex = 45377;
+inline static constexpr unsigned int AHLEHGIMEHE_TypeDefinitionIndex = 46201;
 
 	class AHLEHGIMEHE : public ::System::Exception
 	{

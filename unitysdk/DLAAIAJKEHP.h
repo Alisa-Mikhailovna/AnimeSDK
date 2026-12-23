@@ -12,47 +12,47 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define DLAAIAJKEHP_CCTOR_OFFSET UNITYSDK_OFFSET(0xFFF5EB0)
-#define DLAAIAJKEHP_CTOR_OFFSET UNITYSDK_OFFSET(0xFFF4C40)
-#define DLAAIAJKEHP_GET_ENTITY_OFFSET UNITYSDK_OFFSET(0xFFF5E90)
-#define DLAAIAJKEHP_HAIHHFOPBLN_1_OFFSET UNITYSDK_OFFSET(0xFFF5D90)
-#define DLAAIAJKEHP_HAIHHFOPBLN_2_OFFSET UNITYSDK_OFFSET(0xFFF5CC0)
-#define DLAAIAJKEHP_HAIHHFOPBLN_OFFSET UNITYSDK_OFFSET(0xFFF5C20)
-#define DLAAIAJKEHP_HMOOMCLKOJA_OFFSET UNITYSDK_OFFSET(0xFFF5A00)
-#define DLAAIAJKEHP_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xFFF5590)
-#define DLAAIAJKEHP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xFFF4D50)
-#define DLAAIAJKEHP_NFECGOAMEIF_OFFSET UNITYSDK_OFFSET(0xFFF5850)
-#define DLAAIAJKEHP_SET_ENTITY_OFFSET UNITYSDK_OFFSET(0xFFF5EA0)
+#define DLAAIAJKEHP_CCTOR_OFFSET UNITYSDK_OFFSET(0x11662EB0)
+#define DLAAIAJKEHP_CTOR_OFFSET UNITYSDK_OFFSET(0x11661C40)
+#define DLAAIAJKEHP_GET_ENTITY_OFFSET UNITYSDK_OFFSET(0x11662E90)
+#define DLAAIAJKEHP_HAIHHFOPBLN_1_OFFSET UNITYSDK_OFFSET(0x11662D90)
+#define DLAAIAJKEHP_HAIHHFOPBLN_2_OFFSET UNITYSDK_OFFSET(0x11662CC0)
+#define DLAAIAJKEHP_HAIHHFOPBLN_OFFSET UNITYSDK_OFFSET(0x11662C20)
+#define DLAAIAJKEHP_HMOOMCLKOJA_OFFSET UNITYSDK_OFFSET(0x11662A00)
+#define DLAAIAJKEHP_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x11662590)
+#define DLAAIAJKEHP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x11661D50)
+#define DLAAIAJKEHP_NFECGOAMEIF_OFFSET UNITYSDK_OFFSET(0x11662850)
+#define DLAAIAJKEHP_SET_ENTITY_OFFSET UNITYSDK_OFFSET(0x11662EA0)
 
-inline static constexpr unsigned int DLAAIAJKEHP_TypeDefinitionIndex = 56364;
+inline static constexpr unsigned int DLAAIAJKEHP_TypeDefinitionIndex = 57493;
 
 	class DLAAIAJKEHP : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::Il2CppArray<::UnityEngine::Material*>*>* KFOBOAGEAML; // 0x10
-		::RPG::GameCore::GameEntity* _Entity_k__BackingField; // 0x18
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::Il2CppArray<::UnityEngine::Material*>*>* GDJKHEEEPJM; // 0x20
-		::RPG::GameCore::ModifierPlayerChangeEffect* DOCBCODGIEH; // 0x28
-		::Il2CppArray<::UnityEngine::Renderer*>* JEKLDIIKPLI; // 0x30
+		::RPG::GameCore::ModifierPlayerChangeEffect* DOCBCODGIEH; // 0x10
+		::Il2CppArray<::UnityEngine::Renderer*>* JEKLDIIKPLI; // 0x18
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::Il2CppArray<::UnityEngine::Material*>*>* KFOBOAGEAML; // 0x20
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::Renderer*, ::Il2CppArray<::UnityEngine::Material*>*>* GDJKHEEEPJM; // 0x28
+		::RPG::GameCore::GameEntity* _Entity_k__BackingField; // 0x30
 		::System::Collections::Generic::List_1<::UnityEngine::Material*>* OIPDNIJEMAF; // 0x38
-		::System::Int32 GMDBHJKEAEI; // 0x40
-		::UnityEngine::Vector4 BKOECPKLOGD; // 0x44
-		::System::Single KHCBCLOMOHE; // 0x54
+		::UnityEngine::Vector4 BKOECPKLOGD; // 0x40
+		::System::Int32 GMDBHJKEAEI; // 0x50
+		::System::Single AHNCHIOFGLB; // 0x54
 		::UnityEngine::Color KAPOKDONACI; // 0x58
-		::System::Single AHNCHIOFGLB; // 0x68
-		static ::System::Int32* StaticGet_LMEDHJLHMFM()
+		::System::Single KHCBCLOMOHE; // 0x68
+		static ::System::Int32* StaticGet_JEJLEFAMBAK()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "DLAAIAJKEHP")->GetStaticField(0x14F40);
+			return (::System::Int32*)UnitySDK::FromName("", "DLAAIAJKEHP")->GetStaticField(0xF120);
 		}
 
 		static ::System::Int32* StaticGet_KJLLAFEBBMG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "DLAAIAJKEHP")->GetStaticField(0x14F44);
+			return (::System::Int32*)UnitySDK::FromName("", "DLAAIAJKEHP")->GetStaticField(0xF124);
 		}
 
-		static ::System::Int32* StaticGet_JEJLEFAMBAK()
+		static ::System::Int32* StaticGet_LMEDHJLHMFM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "DLAAIAJKEHP")->GetStaticField(0x14F48);
+			return (::System::Int32*)UnitySDK::FromName("", "DLAAIAJKEHP")->GetStaticField(0xF128);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::ModifierPlayerChangeEffect* a1)

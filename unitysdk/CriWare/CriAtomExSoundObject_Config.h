@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExSoundObject_Config_TypeDefinitionIndex = 41040;
+	inline static constexpr unsigned int CriAtomExSoundObject_Config_TypeDefinitionIndex = 41698;
 
 	struct alignas(4) CriAtomExSoundObject_Config
 	{

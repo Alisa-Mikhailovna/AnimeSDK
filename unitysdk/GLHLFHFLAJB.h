@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define GLHLFHFLAJB_CTOR_OFFSET UNITYSDK_OFFSET(0x16A39150)
+#define GLHLFHFLAJB_CTOR_OFFSET UNITYSDK_OFFSET(0x17555CE0)
 
-inline static constexpr unsigned int GLHLFHFLAJB_TypeDefinitionIndex = 78154;
+inline static constexpr unsigned int GLHLFHFLAJB_TypeDefinitionIndex = 79399;
 
 	class GLHLFHFLAJB
 	{

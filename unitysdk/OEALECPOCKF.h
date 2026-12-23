@@ -8,12 +8,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OEALECPOCKF_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B4E20)
-#define OEALECPOCKF_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC6B50B0)
-#define OEALECPOCKF_FILTER_OFFSET UNITYSDK_OFFSET(0xC6B4FB0)
-#define OEALECPOCKF_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC6B4E90)
+#define OEALECPOCKF_CTOR_OFFSET UNITYSDK_OFFSET(0xCED2A70)
+#define OEALECPOCKF_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCED2D10)
+#define OEALECPOCKF_FILTER_OFFSET UNITYSDK_OFFSET(0xCED2C00)
+#define OEALECPOCKF_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xCED2AE0)
 
-inline static constexpr unsigned int OEALECPOCKF_TypeDefinitionIndex = 80005;
+inline static constexpr unsigned int OEALECPOCKF_TypeDefinitionIndex = 81586;
 
 	class OEALECPOCKF
 	{

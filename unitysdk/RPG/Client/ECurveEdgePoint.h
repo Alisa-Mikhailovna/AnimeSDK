@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ECurveEdgePoint_TypeDefinitionIndex = 70511;
+	inline static constexpr unsigned int ECurveEdgePoint_TypeDefinitionIndex = 71713;
 
 	enum class ECurveEdgePoint : ::System::Int32
 	{

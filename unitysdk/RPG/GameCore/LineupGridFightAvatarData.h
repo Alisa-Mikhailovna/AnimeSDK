@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LineupGridFightAvatarData; }
 
-#define RPG_GAMECORE_LINEUPGRIDFIGHTAVATARDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16A70)
-#define RPG_GAMECORE_LINEUPGRIDFIGHTAVATARDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA168B0)
+#define RPG_GAMECORE_LINEUPGRIDFIGHTAVATARDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8C0EC0)
+#define RPG_GAMECORE_LINEUPGRIDFIGHTAVATARDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8C0D00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LineupGridFightAvatarData_TypeDefinitionIndex = 18289;
+	inline static constexpr unsigned int LineupGridFightAvatarData_TypeDefinitionIndex = 18909;
 
 	class LineupGridFightAvatarData : public ::RPG::GameCore::JsonConfig
 	{

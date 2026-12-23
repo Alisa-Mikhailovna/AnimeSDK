@@ -5,18 +5,18 @@ namespace RPG::GameCore { class SetDynamicMaterialLoadState; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IFPLOLBLOID_CTOR_OFFSET UNITYSDK_OFFSET(0x16EA2130)
-#define IFPLOLBLOID_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16EA2160)
-#define IFPLOLBLOID_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16EA21A0)
+#define IFPLOLBLOID_CTOR_OFFSET UNITYSDK_OFFSET(0x17A32970)
+#define IFPLOLBLOID_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17A329A0)
+#define IFPLOLBLOID_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A329E0)
 
-inline static constexpr unsigned int IFPLOLBLOID_TypeDefinitionIndex = 56586;
+inline static constexpr unsigned int IFPLOLBLOID_TypeDefinitionIndex = 57715;
 
 	class IFPLOLBLOID
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::RPG::Client::DynamicMaterialLoader*>** StaticGet_KPGKNONGLCM()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::Client::DynamicMaterialLoader*>**)UnitySDK::FromName("", "IFPLOLBLOID")->GetStaticField(0x468E0);
+			return (::System::Collections::Generic::List_1<::RPG::Client::DynamicMaterialLoader*>**)UnitySDK::FromName("", "IFPLOLBLOID")->GetStaticField(0x28AB0);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetDynamicMaterialLoadState* a2)

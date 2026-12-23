@@ -9,12 +9,12 @@ namespace RPG::GameCore { class ChenLingBattleBulletConfig; }
 namespace RPG::GameCore { class ChenLingBattleBulletTypeConfig; }
 namespace RPG::GameCore { class ChenLingBattleBulletView; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEBULLETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7938C0)
-#define RPG_GAMECORE_CHENLINGBATTLEBULLETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E791360)
+#define RPG_GAMECORE_CHENLINGBATTLEBULLETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F642510)
+#define RPG_GAMECORE_CHENLINGBATTLEBULLETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63FFB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleBulletConfig_TypeDefinitionIndex = 15868;
+	inline static constexpr unsigned int ChenLingBattleBulletConfig_TypeDefinitionIndex = 16238;
 
 	class ChenLingBattleBulletConfig : public ::RPG::GameCore::JsonConfig
 	{

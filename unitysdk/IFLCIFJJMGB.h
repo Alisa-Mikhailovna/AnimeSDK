@@ -5,20 +5,20 @@ namespace RPG::GameCore { class StopSummonUnitGameplay; }
 namespace RPG::GameCore { class SummonUnitGameplayConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFLCIFJJMGB_CTOR_OFFSET UNITYSDK_OFFSET(0x16E8E9C0)
-#define IFLCIFJJMGB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16E8EAB0)
-#define IFLCIFJJMGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E8EBE0)
-#define IFLCIFJJMGB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16E8EB30)
-#define IFLCIFJJMGB_TICK_OFFSET UNITYSDK_OFFSET(0x16E8EB80)
+#define IFLCIFJJMGB_CTOR_OFFSET UNITYSDK_OFFSET(0x17A1D8C0)
+#define IFLCIFJJMGB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17A1D9B0)
+#define IFLCIFJJMGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A1DAE0)
+#define IFLCIFJJMGB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17A1DA30)
+#define IFLCIFJJMGB_TICK_OFFSET UNITYSDK_OFFSET(0x17A1DA80)
 
-inline static constexpr unsigned int IFLCIFJJMGB_TypeDefinitionIndex = 60005;
+inline static constexpr unsigned int IFLCIFJJMGB_TypeDefinitionIndex = 61141;
 
 	class IFLCIFJJMGB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::StopSummonUnitGameplay* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::SummonUnitGameplayConfig* IOFNMCBADNM; // 0x18
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::RPG::GameCore::SummonUnitGameplayConfig* IOFNMCBADNM; // 0x28
+		::RPG::GameCore::StopSummonUnitGameplay* OFKGLJOAMLD; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::StopSummonUnitGameplay* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::StopSummonUnitGameplay*))((::PBYTE)hIl2Cpp + IFLCIFJJMGB_CTOR_OFFSET))(this, a1, a2);

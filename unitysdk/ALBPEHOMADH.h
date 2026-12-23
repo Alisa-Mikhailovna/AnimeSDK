@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ALBPEHOMADH_CTOR_OFFSET UNITYSDK_OFFSET(0x163CE080)
+#define ALBPEHOMADH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D43E30)
 
-inline static constexpr unsigned int ALBPEHOMADH_TypeDefinitionIndex = 74477;
+inline static constexpr unsigned int ALBPEHOMADH_TypeDefinitionIndex = 75688;
 
 	class ALBPEHOMADH : public ::System::Object
 	{

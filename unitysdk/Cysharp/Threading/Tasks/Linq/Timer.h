@@ -8,12 +8,12 @@
 #include "unitysdk/System/Threading/CancellationToken.h"
 namespace Cysharp::Threading::Tasks { template <typename T> class IUniTaskAsyncEnumerator_1; }
 
-#define CYSHARP_THREADING_TASKS_LINQ_TIMER_CTOR_OFFSET UNITYSDK_OFFSET(0x203C0A40)
-#define CYSHARP_THREADING_TASKS_LINQ_TIMER_GETASYNCENUMERATOR_OFFSET UNITYSDK_OFFSET(0x203C0A70)
+#define CYSHARP_THREADING_TASKS_LINQ_TIMER_CTOR_OFFSET UNITYSDK_OFFSET(0x212BA550)
+#define CYSHARP_THREADING_TASKS_LINQ_TIMER_GETASYNCENUMERATOR_OFFSET UNITYSDK_OFFSET(0x212BA580)
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Timer_TypeDefinitionIndex = 46750;
+	inline static constexpr unsigned int Timer_TypeDefinitionIndex = 47578;
 
 	class Timer : public ::System::Object
 	{

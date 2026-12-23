@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchContextDialogueTalkTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HMJAJLLNBJG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D20EE0)
-#define HMJAJLLNBJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D20F50)
+#define HMJAJLLNBJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1785EB90)
+#define HMJAJLLNBJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1785EC00)
 
-inline static constexpr unsigned int HMJAJLLNBJG_TypeDefinitionIndex = 60374;
+inline static constexpr unsigned int HMJAJLLNBJG_TypeDefinitionIndex = 61510;
 
 	class HMJAJLLNBJG
 	{

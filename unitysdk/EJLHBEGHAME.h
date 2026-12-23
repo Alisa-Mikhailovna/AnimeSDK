@@ -6,17 +6,17 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HitBoxConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define EJLHBEGHAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF63CF0)
-#define EJLHBEGHAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF63D00)
-#define EJLHBEGHAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF63CC0)
+#define EJLHBEGHAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDDED30)
+#define EJLHBEGHAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDDED40)
+#define EJLHBEGHAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDDED00)
 
-inline static constexpr unsigned int EJLHBEGHAME_TypeDefinitionIndex = 23279;
+inline static constexpr unsigned int EJLHBEGHAME_TypeDefinitionIndex = 23927;
 
 	class EJLHBEGHAME : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::HitBoxConfig* JHAPBIPNMOA; // 0x18
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
+		::RPG::GameCore::HitBoxConfig* JHAPBIPNMOA; // 0x20
 		::System::Boolean NMMJBGFDNAI; // 0x28
 		::System::Void _ctor()
 		{

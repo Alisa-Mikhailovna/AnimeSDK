@@ -6,17 +6,17 @@ class CIEEHMBGEIF;
 class OFAKEFLLHNP;
 namespace RPG::Client { class GridFightTraitElationEffect; }
 
-#define GPDIEJBJLFK_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC7A00)
-#define GPDIEJBJLFK_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0x16AC7AE0)
-#define GPDIEJBJLFK_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0x16AC8100)
+#define GPDIEJBJLFK_CTOR_OFFSET UNITYSDK_OFFSET(0x175EFB70)
+#define GPDIEJBJLFK_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0x175EFC50)
+#define GPDIEJBJLFK_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0x175F0270)
 
-inline static constexpr unsigned int GPDIEJBJLFK_TypeDefinitionIndex = 67172;
+inline static constexpr unsigned int GPDIEJBJLFK_TypeDefinitionIndex = 68364;
 
 	class GPDIEJBJLFK : public ::System::Object
 	{
 	public:
-		::RPG::Client::GridFightTraitElationEffect* INKLGHHCKIK; // 0x10
-		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x18
+		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x10
+		::RPG::Client::GridFightTraitElationEffect* INKLGHHCKIK; // 0x18
 		::System::Void _ctor(::RPG::Client::GridFightTraitElationEffect* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::GridFightTraitElationEffect*))((::PBYTE)hIl2Cpp + GPDIEJBJLFK_CTOR_OFFSET))(this, a1);

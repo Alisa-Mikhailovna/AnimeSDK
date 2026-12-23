@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowChallegeStoryWavePanel; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ICPEOLNAIDB_CTOR_OFFSET UNITYSDK_OFFSET(0x16E10570)
-#define ICPEOLNAIDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E105A0)
+#define ICPEOLNAIDB_CTOR_OFFSET UNITYSDK_OFFSET(0x179977C0)
+#define ICPEOLNAIDB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x179977F0)
 
-inline static constexpr unsigned int ICPEOLNAIDB_TypeDefinitionIndex = 59889;
+inline static constexpr unsigned int ICPEOLNAIDB_TypeDefinitionIndex = 61025;
 
 	class ICPEOLNAIDB
 	{

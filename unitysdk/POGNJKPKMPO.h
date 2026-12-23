@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByLocalWin; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define POGNJKPKMPO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC93920)
-#define POGNJKPKMPO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC93950)
+#define POGNJKPKMPO_CTOR_OFFSET UNITYSDK_OFFSET(0xD4BFF70)
+#define POGNJKPKMPO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD4BFFA0)
 
-inline static constexpr unsigned int POGNJKPKMPO_TypeDefinitionIndex = 55866;
+inline static constexpr unsigned int POGNJKPKMPO_TypeDefinitionIndex = 56995;
 
 	class POGNJKPKMPO
 	{

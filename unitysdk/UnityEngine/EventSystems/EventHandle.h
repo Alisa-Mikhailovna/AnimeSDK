@@ -3,7 +3,7 @@
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int EventHandle_TypeDefinitionIndex = 6920;
+	inline static constexpr unsigned int EventHandle_TypeDefinitionIndex = 6933;
 
 	enum class EventHandle : ::System::Int32
 	{

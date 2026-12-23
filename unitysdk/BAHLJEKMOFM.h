@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialClearAllHideNodes; }
 
-#define BAHLJEKMOFM_CTOR_OFFSET UNITYSDK_OFFSET(0x16CEEB70)
-#define BAHLJEKMOFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CEEBA0)
+#define BAHLJEKMOFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1794C260)
+#define BAHLJEKMOFM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1794C290)
 
-inline static constexpr unsigned int BAHLJEKMOFM_TypeDefinitionIndex = 60087;
+inline static constexpr unsigned int BAHLJEKMOFM_TypeDefinitionIndex = 61223;
 
 	class BAHLJEKMOFM
 	{

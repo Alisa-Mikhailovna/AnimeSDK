@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define JCDJJEDDIMP_GAMEMANUALQUITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xB8BED50)
+#define JCDJJEDDIMP_GAMEMANUALQUITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xBF9BB50)
 
-inline static constexpr unsigned int JCDJJEDDIMP_GameManualQuitEvent_TypeDefinitionIndex = 66117;
+inline static constexpr unsigned int JCDJJEDDIMP_GameManualQuitEvent_TypeDefinitionIndex = 67305;
 
 	class JCDJJEDDIMP_GameManualQuitEvent
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_TAMONOPLUGINMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC38610)
+#define RPG_CLIENT_TAMONOPLUGINMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xF6302B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TAMonoPluginManager_TypeDefinitionIndex = 72755;
+	inline static constexpr unsigned int TAMonoPluginManager_TypeDefinitionIndex = 73970;
 
 	class TAMonoPluginManager : public ::UnityEngine::MonoBehaviour
 	{

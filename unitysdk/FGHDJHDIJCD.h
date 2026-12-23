@@ -5,11 +5,11 @@
 namespace RPG::Client { class RogueTournPersonaRoomAttributeData; }
 namespace System { class Object; }
 
-#define FGHDJHDIJCD_CTOR_OFFSET UNITYSDK_OFFSET(0x16682CD0)
-#define FGHDJHDIJCD_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0x16682CE0)
-#define FGHDJHDIJCD_JKDLNCIIMMF_OFFSET UNITYSDK_OFFSET(0x16682D70)
+#define FGHDJHDIJCD_CTOR_OFFSET UNITYSDK_OFFSET(0x171AEA70)
+#define FGHDJHDIJCD_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0x171AEA80)
+#define FGHDJHDIJCD_JKDLNCIIMMF_OFFSET UNITYSDK_OFFSET(0x171AEB10)
 
-inline static constexpr unsigned int FGHDJHDIJCD_TypeDefinitionIndex = 69200;
+inline static constexpr unsigned int FGHDJHDIJCD_TypeDefinitionIndex = 70401;
 
 	class FGHDJHDIJCD : public ::System::Object
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GJMFDCDGFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x169AC8E0)
-#define GJMFDCDGFAB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x169AC850)
+#define GJMFDCDGFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x175065B0)
+#define GJMFDCDGFAB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x17506520)
 
-inline static constexpr unsigned int GJMFDCDGFAB_TypeDefinitionIndex = 72470;
+inline static constexpr unsigned int GJMFDCDGFAB_TypeDefinitionIndex = 73685;
 
 	class GJMFDCDGFAB : public ::System::Object
 	{

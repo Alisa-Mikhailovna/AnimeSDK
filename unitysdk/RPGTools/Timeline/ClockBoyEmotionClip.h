@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SetClockBoyEmotion; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_CLOCKBOYEMOTIONCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3ACEF0)
-#define RPGTOOLS_TIMELINE_CLOCKBOYEMOTIONCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3AD080)
-#define RPGTOOLS_TIMELINE_CLOCKBOYEMOTIONCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3ACEE0)
+#define RPGTOOLS_TIMELINE_CLOCKBOYEMOTIONCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD82EA0)
+#define RPGTOOLS_TIMELINE_CLOCKBOYEMOTIONCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD83000)
+#define RPGTOOLS_TIMELINE_CLOCKBOYEMOTIONCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD82E90)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ClockBoyEmotionClip_TypeDefinitionIndex = 49062;
+	inline static constexpr unsigned int ClockBoyEmotionClip_TypeDefinitionIndex = 49915;
 
 	class ClockBoyEmotionClip : public ::UnityEngine::Playables::PlayableAsset
 	{

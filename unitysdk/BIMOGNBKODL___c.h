@@ -4,18 +4,18 @@
 class BIMOGNBKODL;
 namespace System { class Object; }
 
-#define BIMOGNBKODL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F162EC0)
-#define BIMOGNBKODL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F162F00)
-#define BIMOGNBKODL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F162F10)
+#define BIMOGNBKODL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20009ED0)
+#define BIMOGNBKODL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20009F10)
+#define BIMOGNBKODL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20009F20)
 
-inline static constexpr unsigned int BIMOGNBKODL___c_TypeDefinitionIndex = 33226;
+inline static constexpr unsigned int BIMOGNBKODL___c_TypeDefinitionIndex = 33984;
 
 	class BIMOGNBKODL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4AB70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42880);
 		}
 
 		static ::System::Void _cctor()

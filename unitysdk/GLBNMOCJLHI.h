@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddIsometricConnector; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLBNMOCJLHI_CTOR_OFFSET UNITYSDK_OFFSET(0x16A2CE60)
-#define GLBNMOCJLHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A2CE90)
+#define GLBNMOCJLHI_CTOR_OFFSET UNITYSDK_OFFSET(0x17548D20)
+#define GLBNMOCJLHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17548D50)
 
-inline static constexpr unsigned int GLBNMOCJLHI_TypeDefinitionIndex = 53430;
+inline static constexpr unsigned int GLBNMOCJLHI_TypeDefinitionIndex = 54543;
 
 	class GLBNMOCJLHI
 	{

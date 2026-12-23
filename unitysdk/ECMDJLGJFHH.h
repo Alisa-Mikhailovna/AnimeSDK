@@ -5,10 +5,10 @@
 namespace RPG::Client { class EmotionData; }
 namespace System { class String; }
 
-#define ECMDJLGJFHH_ACFJNEJBANA_OFFSET UNITYSDK_OFFSET(0x13AC63B0)
-#define ECMDJLGJFHH_CTOR_OFFSET UNITYSDK_OFFSET(0x13AC6500)
+#define ECMDJLGJFHH_ACFJNEJBANA_OFFSET UNITYSDK_OFFSET(0x15232150)
+#define ECMDJLGJFHH_CTOR_OFFSET UNITYSDK_OFFSET(0x152322A0)
 
-inline static constexpr unsigned int ECMDJLGJFHH_TypeDefinitionIndex = 71374;
+inline static constexpr unsigned int ECMDJLGJFHH_TypeDefinitionIndex = 72580;
 
 	class ECMDJLGJFHH : public ::System::Object
 	{

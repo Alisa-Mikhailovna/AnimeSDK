@@ -3,17 +3,17 @@
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/FiveDimView.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMJUMPENERGYVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDEB35E0)
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMJUMPENERGYVIEW_SETENERGY_OFFSET UNITYSDK_OFFSET(0xDEB3540)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMJUMPENERGYVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE871D40)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMJUMPENERGYVIEW_SETENERGY_OFFSET UNITYSDK_OFFSET(0xE871CA0)
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimJumpEnergyView_TypeDefinitionIndex = 79519;
+	inline static constexpr unsigned int FiveDimJumpEnergyView_TypeDefinitionIndex = 80764;
 
 	class FiveDimJumpEnergyView : public ::RPG::Client::LittleGame::FiveDim::FiveDimView
 	{
 	public:
-		::Il2CppArray<::UnityEngine::Transform*>* EnergyNodes; // 0x208
+		::Il2CppArray<::UnityEngine::Transform*>* EnergyNodes; // 0x230
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMJUMPENERGYVIEW_CTOR_OFFSET))(this);

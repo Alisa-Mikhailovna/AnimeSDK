@@ -4,18 +4,18 @@
 class ADODOFNNPEO;
 namespace System { class Object; }
 
-#define ADODOFNNPEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFE9AE0)
-#define ADODOFNNPEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFE9B10)
-#define ADODOFNNPEO___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x1EFE9B20)
+#define ADODOFNNPEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE920F0)
+#define ADODOFNNPEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE92120)
+#define ADODOFNNPEO___C___CCTOR_B__68_0_OFFSET UNITYSDK_OFFSET(0x1FE92130)
 
-inline static constexpr unsigned int ADODOFNNPEO___c_TypeDefinitionIndex = 32926;
+inline static constexpr unsigned int ADODOFNNPEO___c_TypeDefinitionIndex = 33684;
 
 	class ADODOFNNPEO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37F20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24D50);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ABLCCPHIOMI_TypeDefinitionIndex = 29317;
+inline static constexpr unsigned int ABLCCPHIOMI_TypeDefinitionIndex = 30077;
 
 	enum class ABLCCPHIOMI : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightRole; }
 
-#define NACNFDPHAAG___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC318CC0)
-#define NACNFDPHAAG___C__DISPLAYCLASS3_0__GETCURSWITCHNAME_B__0_OFFSET UNITYSDK_OFFSET(0xC318EC0)
+#define NACNFDPHAAG___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCAB79C0)
+#define NACNFDPHAAG___C__DISPLAYCLASS3_0__GETCURSWITCHNAME_B__0_OFFSET UNITYSDK_OFFSET(0xCAB7BC0)
 
-inline static constexpr unsigned int NACNFDPHAAG___c__DisplayClass3_0_TypeDefinitionIndex = 66955;
+inline static constexpr unsigned int NACNFDPHAAG___c__DisplayClass3_0_TypeDefinitionIndex = 68148;
 
 	class NACNFDPHAAG___c__DisplayClass3_0 : public ::System::Object
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SetComponentAssetAnimParameterConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETCOMPONENTASSETANIMPARAMETERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAF2D0)
-#define RPG_GAMECORE_SETCOMPONENTASSETANIMPARAMETERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAF170)
+#define RPG_GAMECORE_SETCOMPONENTASSETANIMPARAMETERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB56950)
+#define RPG_GAMECORE_SETCOMPONENTASSETANIMPARAMETERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB567F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetComponentAssetAnimParameterConfig_TypeDefinitionIndex = 23234;
+	inline static constexpr unsigned int SetComponentAssetAnimParameterConfig_TypeDefinitionIndex = 23882;
 
 	class SetComponentAssetAnimParameterConfig : public ::RPG::GameCore::JsonConfig
 	{

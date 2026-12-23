@@ -9,12 +9,12 @@ namespace System::IO { class Stream; }
 namespace System::Net { class HttpWebRequest; }
 namespace System::Net::Sockets { class NetworkStream; }
 
-#define MONO_NET_SECURITY_MONOTLSSTREAM_CREATESTREAM_OFFSET UNITYSDK_OFFSET(0x2027C560)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_CTOR_OFFSET UNITYSDK_OFFSET(0x2027C4A0)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x2027C480)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_EXCEPTIONSTATUS_OFFSET UNITYSDK_OFFSET(0x2027C470)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_REQUEST_OFFSET UNITYSDK_OFFSET(0x2027C460)
-#define MONO_NET_SECURITY_MONOTLSSTREAM_SET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x2027C490)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_CREATESTREAM_OFFSET UNITYSDK_OFFSET(0x211778C0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_CTOR_OFFSET UNITYSDK_OFFSET(0x21177800)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x211777E0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_EXCEPTIONSTATUS_OFFSET UNITYSDK_OFFSET(0x211777D0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_GET_REQUEST_OFFSET UNITYSDK_OFFSET(0x211777C0)
+#define MONO_NET_SECURITY_MONOTLSSTREAM_SET_CERTIFICATEVALIDATIONFAILED_OFFSET UNITYSDK_OFFSET(0x211777F0)
 
 namespace Mono::Net::Security
 {
@@ -23,11 +23,11 @@ namespace Mono::Net::Security
 	class MonoTlsStream : public ::System::Object
 	{
 	public:
-		::Mono::Security::Interface::MonoTlsSettings* settings; // 0x10
-		::System::Net::Sockets::NetworkStream* networkStream; // 0x18
-		::Mono::Security::Interface::MonoTlsProvider* provider; // 0x20
-		::System::Net::HttpWebRequest* request; // 0x28
-		::Mono::Security::Interface::IMonoSslStream* sslStream; // 0x30
+		::System::Net::HttpWebRequest* request; // 0x10
+		::Mono::Security::Interface::MonoTlsSettings* settings; // 0x18
+		::Mono::Security::Interface::IMonoSslStream* sslStream; // 0x20
+		::Mono::Security::Interface::MonoTlsProvider* provider; // 0x28
+		::System::Net::Sockets::NetworkStream* networkStream; // 0x30
 		::System::Boolean _CertificateValidationFailed_k__BackingField; // 0x38
 		::System::Byte _padding0[0x3];
 		::System::Net::WebExceptionStatus status; // 0x3C

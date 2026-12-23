@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByBaseTypeCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JGLDMLIHGMH_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B8A40)
-#define JGLDMLIHGMH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9B8B20)
+#define JGLDMLIHGMH_CTOR_OFFSET UNITYSDK_OFFSET(0xC09DF40)
+#define JGLDMLIHGMH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC09E020)
 
-inline static constexpr unsigned int JGLDMLIHGMH_TypeDefinitionIndex = 56593;
+inline static constexpr unsigned int JGLDMLIHGMH_TypeDefinitionIndex = 57722;
 
 	class JGLDMLIHGMH
 	{

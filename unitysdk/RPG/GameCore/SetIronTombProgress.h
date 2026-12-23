@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class IronTombNormalModeThresholdConfig; }
 namespace RPG::GameCore { class SetIronTombProgress; }
 
-#define RPG_GAMECORE_SETIRONTOMBPROGRESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC9220)
-#define RPG_GAMECORE_SETIRONTOMBPROGRESS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC9230)
-#define RPG_GAMECORE_SETIRONTOMBPROGRESS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC91E0)
+#define RPG_GAMECORE_SETIRONTOMBPROGRESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB70870)
+#define RPG_GAMECORE_SETIRONTOMBPROGRESS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB70880)
+#define RPG_GAMECORE_SETIRONTOMBPROGRESS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB70830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetIronTombProgress_TypeDefinitionIndex = 23224;
+	inline static constexpr unsigned int SetIronTombProgress_TypeDefinitionIndex = 23872;
 
 	class SetIronTombProgress : public ::RPG::GameCore::TaskConfig
 	{

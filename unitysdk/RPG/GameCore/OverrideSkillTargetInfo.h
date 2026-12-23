@@ -7,13 +7,13 @@ namespace RPG::GameCore { class SkillTargetConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_OVERRIDESKILLTARGETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB02180)
-#define RPG_GAMECORE_OVERRIDESKILLTARGETINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB021C0)
-#define RPG_GAMECORE_OVERRIDESKILLTARGETINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB02120)
+#define RPG_GAMECORE_OVERRIDESKILLTARGETINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AC750)
+#define RPG_GAMECORE_OVERRIDESKILLTARGETINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9AC790)
+#define RPG_GAMECORE_OVERRIDESKILLTARGETINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9AC6F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OverrideSkillTargetInfo_TypeDefinitionIndex = 23137;
+	inline static constexpr unsigned int OverrideSkillTargetInfo_TypeDefinitionIndex = 23785;
 
 	class OverrideSkillTargetInfo : public ::RPG::GameCore::TaskConfig
 	{

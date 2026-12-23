@@ -4,18 +4,18 @@
 class LOJIKMHLCBL;
 namespace System { class Object; }
 
-#define LOJIKMHLCBL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCE7A30)
-#define LOJIKMHLCBL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE7A70)
-#define LOJIKMHLCBL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FCE7A80)
+#define LOJIKMHLCBL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BC7540)
+#define LOJIKMHLCBL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BC7580)
+#define LOJIKMHLCBL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20BC7590)
 
-inline static constexpr unsigned int LOJIKMHLCBL___c_TypeDefinitionIndex = 25658;
+inline static constexpr unsigned int LOJIKMHLCBL___c_TypeDefinitionIndex = 26316;
 
 	class LOJIKMHLCBL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46290);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x282E0);
 		}
 
 		static ::System::Void _cctor()

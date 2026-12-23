@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/AGKEILLNKIC.h"
 
-#define BCKALGIJEKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5BC340)
+#define BCKALGIJEKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3FF3E0)
 
-inline static constexpr unsigned int BCKALGIJEKG_TypeDefinitionIndex = 42410;
+inline static constexpr unsigned int BCKALGIJEKG_TypeDefinitionIndex = 43055;
 
 	class BCKALGIJEKG : public ::AGKEILLNKIC
 	{

@@ -4,9 +4,9 @@
 class JOLBKPNAIFC;
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
-#define EHMIDEMOFCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC140F0)
+#define EHMIDEMOFCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA84980)
 
-inline static constexpr unsigned int EHMIDEMOFCD_TypeDefinitionIndex = 42910;
+inline static constexpr unsigned int EHMIDEMOFCD_TypeDefinitionIndex = 43556;
 
 	class EHMIDEMOFCD : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int FormatFlags_TypeDefinitionIndex = 5045;
+	inline static constexpr unsigned int FormatFlags_TypeDefinitionIndex = 5057;
 
 	enum class FormatFlags : ::System::Int32
 	{

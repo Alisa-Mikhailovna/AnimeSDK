@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AAIMPFOCKJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F8D00)
+#define AAIMPFOCKJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83CC60)
 
-inline static constexpr unsigned int AAIMPFOCKJC_TypeDefinitionIndex = 43311;
+inline static constexpr unsigned int AAIMPFOCKJC_TypeDefinitionIndex = 43959;
 
 	class AAIMPFOCKJC : public ::System::Object
 	{

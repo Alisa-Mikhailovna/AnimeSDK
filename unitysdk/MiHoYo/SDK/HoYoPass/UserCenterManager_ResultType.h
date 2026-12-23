@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_HOYOPASS_USERCENTERMANAGER_RESULTTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0043D0)
+#define MIHOYO_SDK_HOYOPASS_USERCENTERMANAGER_RESULTTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE3CC30)
 
 namespace MiHoYo::SDK::HoYoPass
 {
-	inline static constexpr unsigned int UserCenterManager_ResultType_TypeDefinitionIndex = 8284;
+	inline static constexpr unsigned int UserCenterManager_ResultType_TypeDefinitionIndex = 8333;
 
 	class UserCenterManager_ResultType : public ::System::Object
 	{

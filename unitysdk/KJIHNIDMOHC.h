@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetFloorCustomStringV2; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KJIHNIDMOHC_CTOR_OFFSET UNITYSDK_OFFSET(0xBCEFAE0)
-#define KJIHNIDMOHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCEFB10)
+#define KJIHNIDMOHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E9FE0)
+#define KJIHNIDMOHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3EA010)
 
-inline static constexpr unsigned int KJIHNIDMOHC_TypeDefinitionIndex = 54397;
+inline static constexpr unsigned int KJIHNIDMOHC_TypeDefinitionIndex = 55526;
 
 	class KJIHNIDMOHC
 	{

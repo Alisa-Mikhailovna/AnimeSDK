@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ServerSetDynamicValueType_TypeDefinitionIndex = 25052;
+	inline static constexpr unsigned int ServerSetDynamicValueType_TypeDefinitionIndex = 25707;
 
 	enum class ServerSetDynamicValueType : ::System::Int32
 	{

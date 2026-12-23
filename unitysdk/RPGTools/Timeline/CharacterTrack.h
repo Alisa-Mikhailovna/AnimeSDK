@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPGTools/Timeline/CustomUniqueNameTrack.h"
 
-#define RPGTOOLS_TIMELINE_CHARACTERTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3AAF00)
+#define RPGTOOLS_TIMELINE_CHARACTERTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD73010)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterTrack_TypeDefinitionIndex = 48900;
+	inline static constexpr unsigned int CharacterTrack_TypeDefinitionIndex = 49749;
 
 	class CharacterTrack : public ::RPGTools::Timeline::CustomUniqueNameTrack
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuzzleFunc_TypeDefinitionIndex = 10584;
+	inline static constexpr unsigned int PuzzleFunc_TypeDefinitionIndex = 10875;
 
 	enum class PuzzleFunc : ::System::Int32
 	{

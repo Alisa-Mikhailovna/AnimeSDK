@@ -4,18 +4,18 @@
 class AKINJCDPGIF;
 namespace System { class Object; }
 
-#define AKINJCDPGIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F68AD20)
-#define AKINJCDPGIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F68AD60)
-#define AKINJCDPGIF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F68AD70)
+#define AKINJCDPGIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20555650)
+#define AKINJCDPGIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20555690)
+#define AKINJCDPGIF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x205556A0)
 
-inline static constexpr unsigned int AKINJCDPGIF___c_TypeDefinitionIndex = 34378;
+inline static constexpr unsigned int AKINJCDPGIF___c_TypeDefinitionIndex = 35136;
 
 	class AKINJCDPGIF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DC30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2CEF0);
 		}
 
 		static ::System::Void _cctor()

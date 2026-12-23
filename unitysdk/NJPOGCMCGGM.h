@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DeployPuzzleChangeLineEmission; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NJPOGCMCGGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC50F780)
-#define NJPOGCMCGGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC50F7B0)
+#define NJPOGCMCGGM_CTOR_OFFSET UNITYSDK_OFFSET(0xCCBD7C0)
+#define NJPOGCMCGGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCBD7F0)
 
-inline static constexpr unsigned int NJPOGCMCGGM_TypeDefinitionIndex = 59308;
+inline static constexpr unsigned int NJPOGCMCGGM_TypeDefinitionIndex = 60440;
 
 	class NJPOGCMCGGM
 	{

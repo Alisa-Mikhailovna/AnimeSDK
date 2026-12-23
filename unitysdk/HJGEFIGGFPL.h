@@ -5,9 +5,9 @@
 class GLAKFODMCPH;
 namespace System { class String; }
 
-#define HJGEFIGGFPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB13F0)
+#define HJGEFIGGFPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB236A0)
 
-inline static constexpr unsigned int HJGEFIGGFPL_TypeDefinitionIndex = 44262;
+inline static constexpr unsigned int HJGEFIGGFPL_TypeDefinitionIndex = 44920;
 
 	class HJGEFIGGFPL : public ::System::Object
 	{

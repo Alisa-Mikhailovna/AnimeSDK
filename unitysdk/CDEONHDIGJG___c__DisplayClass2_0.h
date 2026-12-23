@@ -6,16 +6,16 @@ class CDEONHDIGJG;
 namespace RPG::Client { class MonoEffect; }
 namespace RPG::GameCore { class BaseModifierInstance_ModifierEffectData; }
 
-#define CDEONHDIGJG___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0CD3A0)
-#define CDEONHDIGJG___C__DISPLAYCLASS2_0__ATTACHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xD0CF330)
+#define CDEONHDIGJG___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAE8070)
+#define CDEONHDIGJG___C__DISPLAYCLASS2_0__ATTACHEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAEA000)
 
-inline static constexpr unsigned int CDEONHDIGJG___c__DisplayClass2_0_TypeDefinitionIndex = 54908;
+inline static constexpr unsigned int CDEONHDIGJG___c__DisplayClass2_0_TypeDefinitionIndex = 56037;
 
 	class CDEONHDIGJG___c__DisplayClass2_0 : public ::System::Object
 	{
 	public:
-		::CDEONHDIGJG* __4__this; // 0x10
-		::RPG::GameCore::BaseModifierInstance_ModifierEffectData* effectData; // 0x18
+		::RPG::GameCore::BaseModifierInstance_ModifierEffectData* effectData; // 0x10
+		::CDEONHDIGJG* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CDEONHDIGJG___C__DISPLAYCLASS2_0_CTOR_OFFSET))(this);

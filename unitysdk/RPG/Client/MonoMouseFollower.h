@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_MONOMOUSEFOLLOWER_CTOR_OFFSET UNITYSDK_OFFSET(0xE29FFD0)
-#define RPG_CLIENT_MONOMOUSEFOLLOWER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xE29FDC0)
+#define RPG_CLIENT_MONOMOUSEFOLLOWER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC54E70)
+#define RPG_CLIENT_MONOMOUSEFOLLOWER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xEC54C60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoMouseFollower_TypeDefinitionIndex = 74902;
+	inline static constexpr unsigned int MonoMouseFollower_TypeDefinitionIndex = 76128;
 
 	class MonoMouseFollower : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,33 +4,33 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define JEKHNAAKLPB_CCTOR_OFFSET UNITYSDK_OFFSET(0xB986930)
-#define JEKHNAAKLPB_DDAILAIHLHL_OFFSET UNITYSDK_OFFSET(0xB986600)
-#define JEKHNAAKLPB_EDCGGICEKPN_OFFSET UNITYSDK_OFFSET(0xB986810)
-#define JEKHNAAKLPB_EHLBFHGDKHO_OFFSET UNITYSDK_OFFSET(0xB986720)
-#define JEKHNAAKLPB_IFAEFDEIABL_OFFSET UNITYSDK_OFFSET(0xB986650)
-#define JEKHNAAKLPB_LGKPIEPOPNN_OFFSET UNITYSDK_OFFSET(0xB9867C0)
-#define JEKHNAAKLPB_PJPFIHFAHGO_1_OFFSET UNITYSDK_OFFSET(0xB9866E0)
-#define JEKHNAAKLPB_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xB9866A0)
+#define JEKHNAAKLPB_CCTOR_OFFSET UNITYSDK_OFFSET(0xC06AA00)
+#define JEKHNAAKLPB_DDAILAIHLHL_OFFSET UNITYSDK_OFFSET(0xC06A6D0)
+#define JEKHNAAKLPB_EDCGGICEKPN_OFFSET UNITYSDK_OFFSET(0xC06A8E0)
+#define JEKHNAAKLPB_EHLBFHGDKHO_OFFSET UNITYSDK_OFFSET(0xC06A7F0)
+#define JEKHNAAKLPB_IFAEFDEIABL_OFFSET UNITYSDK_OFFSET(0xC06A720)
+#define JEKHNAAKLPB_LGKPIEPOPNN_OFFSET UNITYSDK_OFFSET(0xC06A890)
+#define JEKHNAAKLPB_PJPFIHFAHGO_1_OFFSET UNITYSDK_OFFSET(0xC06A7B0)
+#define JEKHNAAKLPB_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC06A770)
 
-inline static constexpr unsigned int JEKHNAAKLPB_TypeDefinitionIndex = 50244;
+inline static constexpr unsigned int JEKHNAAKLPB_TypeDefinitionIndex = 51101;
 
 	class JEKHNAAKLPB : public ::System::Object
 	{
 	public:
 		static ::System::Double* StaticGet_HKHFAFCBHEL()
 		{
-			return (::System::Double*)UnitySDK::FromName("", "JEKHNAAKLPB")->GetStaticField(0x11190);
+			return (::System::Double*)UnitySDK::FromName("", "JEKHNAAKLPB")->GetStaticField(0x9F20);
 		}
 
 		static ::System::Double* StaticGet_EIPDJGHCKMB()
 		{
-			return (::System::Double*)UnitySDK::FromName("", "JEKHNAAKLPB")->GetStaticField(0x11198);
+			return (::System::Double*)UnitySDK::FromName("", "JEKHNAAKLPB")->GetStaticField(0x9F28);
 		}
 
 		static ::System::Int32* StaticGet_DOEBHLLAPIA()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JEKHNAAKLPB")->GetStaticField(0x111A0);
+			return (::System::Int32*)UnitySDK::FromName("", "JEKHNAAKLPB")->GetStaticField(0x9F30);
 		}
 
 		static ::System::Void _cctor()

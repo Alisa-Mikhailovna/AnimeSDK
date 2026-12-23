@@ -13,37 +13,36 @@ namespace Cysharp::Threading::Tasks { class UniTask_DelayPromise; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_CCTOR_OFFSET UNITYSDK_OFFSET(0x203F8EA0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_CREATE_OFFSET UNITYSDK_OFFSET(0x203F2CD0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_CTOR_OFFSET UNITYSDK_OFFSET(0x203F8FA0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x203F8FB0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x203F91A0)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_GET_NEXTNODE_OFFSET UNITYSDK_OFFSET(0x203F8E90)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x203F9380)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x203F9320)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_TRYRETURN_OFFSET UNITYSDK_OFFSET(0x203F9100)
-#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x203F92A0)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_CCTOR_OFFSET UNITYSDK_OFFSET(0x212F1890)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_CREATE_OFFSET UNITYSDK_OFFSET(0x212EBD80)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_CTOR_OFFSET UNITYSDK_OFFSET(0x212F1990)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_GETRESULT_OFFSET UNITYSDK_OFFSET(0x212F19A0)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_GETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F1B90)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_GET_NEXTNODE_OFFSET UNITYSDK_OFFSET(0x212F1880)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x212F1C90)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_ONCOMPLETED_OFFSET UNITYSDK_OFFSET(0x212F1C70)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_TRYRETURN_OFFSET UNITYSDK_OFFSET(0x212F1AE0)
+#define CYSHARP_THREADING_TASKS_UNITASK_DELAYPROMISE_UNSAFEGETSTATUS_OFFSET UNITYSDK_OFFSET(0x212F1C20)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_DelayPromise_TypeDefinitionIndex = 39165;
+	inline static constexpr unsigned int UniTask_DelayPromise_TypeDefinitionIndex = 39824;
 
 	class UniTask_DelayPromise : public ::System::Object
 	{
 	public:
 		::Cysharp::Threading::Tasks::UniTask_DelayPromise* nextNode; // 0x10
-		::System::Threading::CancellationTokenRegistration cancellationTokenRegistration; // 0x18
-		::System::Threading::CancellationToken cancellationToken; // 0x30
+		::System::Threading::CancellationToken cancellationToken; // 0x18
+		::System::Threading::CancellationTokenRegistration cancellationTokenRegistration; // 0x20
 		::Cysharp::Threading::Tasks::UniTaskCompletionSourceCore_1<::System::Object*> core; // 0x38
 		::System::Byte _padding0[0x20];
-		::System::Single delayTimeSpan; // 0x60
-		::System::Boolean cancelImmediately; // 0x64
-		::System::Byte _padding1[0x3];
-		::System::Single elapsed; // 0x68
-		::System::Int32 initialFrame; // 0x6C
+		::System::Single elapsed; // 0x60
+		::System::Int32 initialFrame; // 0x64
+		::System::Single delayTimeSpan; // 0x68
+		::System::Boolean cancelImmediately; // 0x6C
 		static ::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>* StaticGet_pool()
 		{
-			return (::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>*)UnitySDK::FromName("Cysharp.Threading.Tasks", "DelayPromise")->GetStaticField(0x3A0F0);
+			return (::Cysharp::Threading::Tasks::TaskPool_1<::System::Object*>*)UnitySDK::FromName("Cysharp.Threading.Tasks", "DelayPromise")->GetStaticField(0xEF40);
 		}
 
 		static ::System::Void _cctor()

@@ -5,23 +5,23 @@ class BJHMBGLPOLB;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define OOCCBMLAELL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC86E6B0)
-#define OOCCBMLAELL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC86E6F0)
-#define OOCCBMLAELL___C___ONFIRSTTIMESETUPDRAWPILE_B__96_0_OFFSET UNITYSDK_OFFSET(0xC86E700)
+#define OOCCBMLAELL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD072370)
+#define OOCCBMLAELL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD0723B0)
+#define OOCCBMLAELL___C___ONFIRSTTIMESETUPDRAWPILE_B__96_0_OFFSET UNITYSDK_OFFSET(0xD0723C0)
 
-inline static constexpr unsigned int OOCCBMLAELL___c_TypeDefinitionIndex = 57196;
+inline static constexpr unsigned int OOCCBMLAELL___c_TypeDefinitionIndex = 58327;
 
 	class OOCCBMLAELL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58FC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E8B0);
 		}
 
 		static ::System::Comparison_1<::BJHMBGLPOLB*>** StaticGet___9__96_0()
 		{
-			return (::System::Comparison_1<::BJHMBGLPOLB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58FC8);
+			return (::System::Comparison_1<::BJHMBGLPOLB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E8B8);
 		}
 
 		static ::System::Void _cctor()

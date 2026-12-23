@@ -4,24 +4,24 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define EPBHHKLMKNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC25720)
-#define EPBHHKLMKNK_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0x1DC254F0)
-#define EPBHHKLMKNK_GKMDJFIGIID_OFFSET UNITYSDK_OFFSET(0x1DC256A0)
+#define EPBHHKLMKNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA960D0)
+#define EPBHHKLMKNK_DMKJAJLNEBK_OFFSET UNITYSDK_OFFSET(0x1EA95EC0)
+#define EPBHHKLMKNK_GKMDJFIGIID_OFFSET UNITYSDK_OFFSET(0x1EA96050)
 
-inline static constexpr unsigned int EPBHHKLMKNK_TypeDefinitionIndex = 44791;
+inline static constexpr unsigned int EPBHHKLMKNK_TypeDefinitionIndex = 45488;
 
 	class EPBHHKLMKNK : public ::System::Object
 	{
 	public:
 		::System::String* NMMKDFFHOLL; // 0x10
-		::System::String* KBEPAIAFLHL; // 0x18
-		::System::String* OLOIFNNLKJP; // 0x20
-		::System::Boolean HCBMABMLFPG; // 0x28
-		::System::Boolean IEHMINGBCOH; // 0x29
+		::System::String* OLOIFNNLKJP; // 0x18
+		::System::String* KBEPAIAFLHL; // 0x20
+		::System::Single KIPAGNCANAJ; // 0x28
+		::RPG::GameCore::ChenLingFesToastStyleType KICGKFDELJP; // 0x2C
+		::System::Boolean HCBMABMLFPG; // 0x30
+		::System::Boolean IEHMINGBCOH; // 0x31
 		::System::Byte _padding0[0x2];
-		::System::Single KIPAGNCANAJ; // 0x2C
-		::System::Single MJLPOEMDNHD; // 0x30
-		::RPG::GameCore::ChenLingFesToastStyleType KICGKFDELJP; // 0x34
+		::System::Single MJLPOEMDNHD; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EPBHHKLMKNK_CTOR_OFFSET))(this);

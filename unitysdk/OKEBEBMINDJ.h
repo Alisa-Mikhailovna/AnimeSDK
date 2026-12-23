@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { class IPromise; }
 
-#define OKEBEBMINDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC7CEA80)
+#define OKEBEBMINDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCFC53A0)
 
-inline static constexpr unsigned int OKEBEBMINDJ_TypeDefinitionIndex = 62454;
+inline static constexpr unsigned int OKEBEBMINDJ_TypeDefinitionIndex = 63615;
 
 	class OKEBEBMINDJ : public ::System::Object
 	{

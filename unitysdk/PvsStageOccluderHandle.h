@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PVSSTAGEOCCLUDERHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD2810)
+#define PVSSTAGEOCCLUDERHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0xD501150)
 
-inline static constexpr unsigned int PvsStageOccluderHandle_TypeDefinitionIndex = 48431;
+inline static constexpr unsigned int PvsStageOccluderHandle_TypeDefinitionIndex = 49277;
 
 	class PvsStageOccluderHandle : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,10 +4,10 @@
 class AOBICCEGAMM;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DPHKGPCGIDB_CTOR_OFFSET UNITYSDK_OFFSET(0x12E03660)
-#define DPHKGPCGIDB_KMHHKMENOEH_OFFSET UNITYSDK_OFFSET(0x12E03530)
+#define DPHKGPCGIDB_CTOR_OFFSET UNITYSDK_OFFSET(0x144CB9D0)
+#define DPHKGPCGIDB_KMHHKMENOEH_OFFSET UNITYSDK_OFFSET(0x144CB8A0)
 
-inline static constexpr unsigned int DPHKGPCGIDB_TypeDefinitionIndex = 69094;
+inline static constexpr unsigned int DPHKGPCGIDB_TypeDefinitionIndex = 70295;
 
 	class DPHKGPCGIDB : public ::System::Object
 	{

@@ -5,16 +5,16 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Net::Http { class HttpMethod; }
 
-#define SYSTEM_NET_HTTP_HTTPMETHOD_CCTOR_OFFSET UNITYSDK_OFFSET(0x20113E40)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_CTOR_OFFSET UNITYSDK_OFFSET(0x20113B90)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20113D20)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_EQUALS_OFFSET UNITYSDK_OFFSET(0x20113CF0)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20113DA0)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_GET_GET_OFFSET UNITYSDK_OFFSET(0x20113BF0)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_GET_METHOD_OFFSET UNITYSDK_OFFSET(0x20113C50)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_GET_POST_OFFSET UNITYSDK_OFFSET(0x20113C60)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x20113CC0)
-#define SYSTEM_NET_HTTP_HTTPMETHOD_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20113E30)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_CCTOR_OFFSET UNITYSDK_OFFSET(0x2100F360)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_CTOR_OFFSET UNITYSDK_OFFSET(0x2100F0B0)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x2100F240)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_EQUALS_OFFSET UNITYSDK_OFFSET(0x2100F210)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x2100F2C0)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_GET_GET_OFFSET UNITYSDK_OFFSET(0x2100F110)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_GET_METHOD_OFFSET UNITYSDK_OFFSET(0x2100F170)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_GET_POST_OFFSET UNITYSDK_OFFSET(0x2100F180)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x2100F1E0)
+#define SYSTEM_NET_HTTP_HTTPMETHOD_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2100F350)
 
 namespace System::Net::Http
 {
@@ -24,39 +24,39 @@ namespace System::Net::Http
 	{
 	public:
 		::System::String* method; // 0x10
-		static ::System::Net::Http::HttpMethod** StaticGet_trace_method()
-		{
-			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0xE430);
-		}
-
-		static ::System::Net::Http::HttpMethod** StaticGet_put_method()
-		{
-			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0xE438);
-		}
-
-		static ::System::Net::Http::HttpMethod** StaticGet_head_method()
-		{
-			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0xE440);
-		}
-
-		static ::System::Net::Http::HttpMethod** StaticGet_delete_method()
-		{
-			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0xE448);
-		}
-
 		static ::System::Net::Http::HttpMethod** StaticGet_get_method()
 		{
-			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0xE450);
+			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0x59D30);
 		}
 
-		static ::System::Net::Http::HttpMethod** StaticGet_options_method()
+		static ::System::Net::Http::HttpMethod** StaticGet_trace_method()
 		{
-			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0xE458);
+			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0x59D38);
 		}
 
 		static ::System::Net::Http::HttpMethod** StaticGet_post_method()
 		{
-			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0xE460);
+			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0x59D40);
+		}
+
+		static ::System::Net::Http::HttpMethod** StaticGet_options_method()
+		{
+			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0x59D48);
+		}
+
+		static ::System::Net::Http::HttpMethod** StaticGet_delete_method()
+		{
+			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0x59D50);
+		}
+
+		static ::System::Net::Http::HttpMethod** StaticGet_put_method()
+		{
+			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0x59D58);
+		}
+
+		static ::System::Net::Http::HttpMethod** StaticGet_head_method()
+		{
+			return (::System::Net::Http::HttpMethod**)UnitySDK::FromName("System.Net.Http", "HttpMethod")->GetStaticField(0x59D60);
 		}
 
 		::System::Void _ctor(::System::String* a1)

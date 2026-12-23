@@ -7,31 +7,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_TEAMBUILDCALCULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEC774A0)
-#define RPG_CLIENT_TEAMBUILDCALCULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEC774E0)
-#define RPG_CLIENT_TEAMBUILDCALCULATOR___C__GETTEAMBUILDSYNOPSIS_B__25_1_OFFSET UNITYSDK_OFFSET(0xEC77510)
-#define RPG_CLIENT_TEAMBUILDCALCULATOR___C___FILLWITHMAINAVATARS_B__20_0_OFFSET UNITYSDK_OFFSET(0xEC774F0)
+#define RPG_CLIENT_TEAMBUILDCALCULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF66F160)
+#define RPG_CLIENT_TEAMBUILDCALCULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF66F1A0)
+#define RPG_CLIENT_TEAMBUILDCALCULATOR___C__GETTEAMBUILDSYNOPSIS_B__25_1_OFFSET UNITYSDK_OFFSET(0xF66F1D0)
+#define RPG_CLIENT_TEAMBUILDCALCULATOR___C___FILLWITHMAINAVATARS_B__20_0_OFFSET UNITYSDK_OFFSET(0xF66F1B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TeamBuildCalculator___c_TypeDefinitionIndex = 70034;
+	inline static constexpr unsigned int TeamBuildCalculator___c_TypeDefinitionIndex = 71236;
 
 	class TeamBuildCalculator___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::MDNBBCOBGPH*>** StaticGet___9__20_0()
-		{
-			return (::System::Action_1<::MDNBBCOBGPH*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BE80);
-		}
-
 		static ::System::Func_2<::LLCICCEMLIO*, ::System::Boolean>** StaticGet___9__25_1()
 		{
-			return (::System::Func_2<::LLCICCEMLIO*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BE88);
+			return (::System::Func_2<::LLCICCEMLIO*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x22CB0);
+		}
+
+		static ::System::Action_1<::MDNBBCOBGPH*>** StaticGet___9__20_0()
+		{
+			return (::System::Action_1<::MDNBBCOBGPH*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x22CB8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1BE90);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x22CC0);
 		}
 
 		static ::System::Void _cctor()

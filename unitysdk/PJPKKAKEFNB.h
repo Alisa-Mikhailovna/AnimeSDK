@@ -13,48 +13,48 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PJPKKAKEFNB_BLHGBHCEFLN_OFFSET UNITYSDK_OFFSET(0x1F235570)
-#define PJPKKAKEFNB_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F235A80)
-#define PJPKKAKEFNB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F235EC0)
-#define PJPKKAKEFNB_CLONE_OFFSET UNITYSDK_OFFSET(0x1F235530)
-#define PJPKKAKEFNB_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F235470)
-#define PJPKKAKEFNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1F235420)
-#define PJPKKAKEFNB_EPIENJKDHCK_OFFSET UNITYSDK_OFFSET(0x1F235580)
-#define PJPKKAKEFNB_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F235710)
-#define PJPKKAKEFNB_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F2355B0)
-#define PJPKKAKEFNB_FFPAHEBJIKK_OFFSET UNITYSDK_OFFSET(0x1F235590)
-#define PJPKKAKEFNB_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F235840)
-#define PJPKKAKEFNB_GHCGEKBALOO_OFFSET UNITYSDK_OFFSET(0x1F235560)
-#define PJPKKAKEFNB_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1F2353E0)
-#define PJPKKAKEFNB_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F235CD0)
-#define PJPKKAKEFNB_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F235C20)
-#define PJPKKAKEFNB_OHEBFCPLMGF_OFFSET UNITYSDK_OFFSET(0x1F2355A0)
-#define PJPKKAKEFNB_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F235410)
-#define PJPKKAKEFNB_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F2358B0)
-#define PJPKKAKEFNB_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F235910)
+#define PJPKKAKEFNB_BLHGBHCEFLN_OFFSET UNITYSDK_OFFSET(0x200FE520)
+#define PJPKKAKEFNB_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x200FEA20)
+#define PJPKKAKEFNB_CCTOR_OFFSET UNITYSDK_OFFSET(0x200FEE40)
+#define PJPKKAKEFNB_CLONE_OFFSET UNITYSDK_OFFSET(0x200FE4D0)
+#define PJPKKAKEFNB_CTOR_1_OFFSET UNITYSDK_OFFSET(0x200FE410)
+#define PJPKKAKEFNB_CTOR_OFFSET UNITYSDK_OFFSET(0x200FE3C0)
+#define PJPKKAKEFNB_EPIENJKDHCK_OFFSET UNITYSDK_OFFSET(0x200FE530)
+#define PJPKKAKEFNB_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x200FE6B0)
+#define PJPKKAKEFNB_EQUALS_OFFSET UNITYSDK_OFFSET(0x200FE550)
+#define PJPKKAKEFNB_FFPAHEBJIKK_OFFSET UNITYSDK_OFFSET(0x200FE500)
+#define PJPKKAKEFNB_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x200FE7E0)
+#define PJPKKAKEFNB_GHCGEKBALOO_OFFSET UNITYSDK_OFFSET(0x200FE540)
+#define PJPKKAKEFNB_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x200FE380)
+#define PJPKKAKEFNB_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x200FEC50)
+#define PJPKKAKEFNB_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x200FEBA0)
+#define PJPKKAKEFNB_OHEBFCPLMGF_OFFSET UNITYSDK_OFFSET(0x200FE510)
+#define PJPKKAKEFNB_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x200FE3B0)
+#define PJPKKAKEFNB_TOSTRING_OFFSET UNITYSDK_OFFSET(0x200FE850)
+#define PJPKKAKEFNB_WRITETO_OFFSET UNITYSDK_OFFSET(0x200FE8B0)
 
-inline static constexpr unsigned int PJPKKAKEFNB_TypeDefinitionIndex = 29413;
+inline static constexpr unsigned int PJPKKAKEFNB_TypeDefinitionIndex = 30173;
 
 	class PJPKKAKEFNB : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Collections::RepeatedField_1<::KPNHGDGLICN*>* PEABHFALEPB; // 0x10
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
+		::Google::Protobuf::Collections::RepeatedField_1<::KPNHGDGLICN*>* PEABHFALEPB; // 0x18
 		::System::UInt32 CIPIJNMEMIL; // 0x20
 		::System::UInt32 OPPNMFMNMGC; // 0x24
-		static ::Google::Protobuf::FieldCodec_1<::KPNHGDGLICN*>** StaticGet_HAOLOFKJJGD()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::KPNHGDGLICN*>**)UnitySDK::FromName("", "PJPKKAKEFNB")->GetStaticField(0x3BA50);
-		}
-
 		static ::Google::Protobuf::MessageParser_1<::PJPKKAKEFNB*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::PJPKKAKEFNB*>**)UnitySDK::FromName("", "PJPKKAKEFNB")->GetStaticField(0x3BA58);
+			return (::Google::Protobuf::MessageParser_1<::PJPKKAKEFNB*>**)UnitySDK::FromName("", "PJPKKAKEFNB")->GetStaticField(0x20940);
 		}
 
-		// static const ::System::Object JEHOHPBICNN; // 0x0
-		// static const ::System::Object PAAEMNPPDGG; // 0x0
+		static ::Google::Protobuf::FieldCodec_1<::KPNHGDGLICN*>** StaticGet_HAOLOFKJJGD()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::KPNHGDGLICN*>**)UnitySDK::FromName("", "PJPKKAKEFNB")->GetStaticField(0x20948);
+		}
+
 		// static const ::System::Object BOIGPPCIPFF; // 0x0
+		// static const ::System::Object PAAEMNPPDGG; // 0x0
+		// static const ::System::Object JEHOHPBICNN; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_CTOR_OFFSET))(this);
@@ -85,9 +85,14 @@ inline static constexpr unsigned int PJPKKAKEFNB_TypeDefinitionIndex = 29413;
 			return ((::PJPKKAKEFNB*(*)(::PVOID))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_CLONE_OFFSET))(this);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::KPNHGDGLICN*>* GHCGEKBALOO()
+		::System::UInt32 FFPAHEBJIKK()
 		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::KPNHGDGLICN*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_GHCGEKBALOO_OFFSET))(this);
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_FFPAHEBJIKK_OFFSET))(this);
+		}
+
+		::System::Void OHEBFCPLMGF(::System::UInt32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_OHEBFCPLMGF_OFFSET))(this, a1);
 		}
 
 		::System::UInt32 BLHGBHCEFLN()
@@ -100,14 +105,9 @@ inline static constexpr unsigned int PJPKKAKEFNB_TypeDefinitionIndex = 29413;
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_EPIENJKDHCK_OFFSET))(this, a1);
 		}
 
-		::System::UInt32 FFPAHEBJIKK()
+		::Google::Protobuf::Collections::RepeatedField_1<::KPNHGDGLICN*>* GHCGEKBALOO()
 		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_FFPAHEBJIKK_OFFSET))(this);
-		}
-
-		::System::Void OHEBFCPLMGF(::System::UInt32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_OHEBFCPLMGF_OFFSET))(this, a1);
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::KPNHGDGLICN*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + PJPKKAKEFNB_GHCGEKBALOO_OFFSET))(this);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FloatAxis_TypeDefinitionIndex = 72541;
+	inline static constexpr unsigned int FloatAxis_TypeDefinitionIndex = 73756;
 
 	enum class FloatAxis : ::System::Int32
 	{

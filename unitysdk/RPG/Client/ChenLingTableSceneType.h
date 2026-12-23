@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingTableSceneType_TypeDefinitionIndex = 74551;
+	inline static constexpr unsigned int ChenLingTableSceneType_TypeDefinitionIndex = 75762;
 
 	enum class ChenLingTableSceneType : ::System::Int32
 	{

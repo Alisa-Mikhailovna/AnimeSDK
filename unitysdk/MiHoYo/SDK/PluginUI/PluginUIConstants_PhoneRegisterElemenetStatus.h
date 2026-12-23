@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_PhoneRegisterElemenetStatus_TypeDefinitionIndex = 9213;
+	inline static constexpr unsigned int PluginUIConstants_PhoneRegisterElemenetStatus_TypeDefinitionIndex = 9332;
 
 	class PluginUIConstants_PhoneRegisterElemenetStatus : public ::System::Object
 	{

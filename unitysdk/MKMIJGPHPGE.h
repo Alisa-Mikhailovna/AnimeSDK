@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByRelationGroupType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MKMIJGPHPGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC258690)
-#define MKMIJGPHPGE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2586C0)
+#define MKMIJGPHPGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC9E9AC0)
+#define MKMIJGPHPGE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC9E9AF0)
 
-inline static constexpr unsigned int MKMIJGPHPGE_TypeDefinitionIndex = 56198;
+inline static constexpr unsigned int MKMIJGPHPGE_TypeDefinitionIndex = 57327;
 
 	class MKMIJGPHPGE
 	{

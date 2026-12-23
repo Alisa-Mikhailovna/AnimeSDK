@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchOwnerEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NKFJCCOALIN_CTOR_OFFSET UNITYSDK_OFFSET(0xC517300)
-#define NKFJCCOALIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC517350)
+#define NKFJCCOALIN_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC5760)
+#define NKFJCCOALIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCCC57B0)
 
-inline static constexpr unsigned int NKFJCCOALIN_TypeDefinitionIndex = 60514;
+inline static constexpr unsigned int NKFJCCOALIN_TypeDefinitionIndex = 61650;
 
 	class NKFJCCOALIN
 	{

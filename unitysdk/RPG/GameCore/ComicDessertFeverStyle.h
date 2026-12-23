@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertFeverStyle_TypeDefinitionIndex = 25034;
+	inline static constexpr unsigned int ComicDessertFeverStyle_TypeDefinitionIndex = 25689;
 
 	enum class ComicDessertFeverStyle : ::System::Int32
 	{

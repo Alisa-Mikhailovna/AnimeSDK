@@ -6,12 +6,12 @@
 #include "unitysdk/System/Threading/CancellationToken.h"
 namespace Cysharp::Threading::Tasks { template <typename T> class IUniTaskAsyncEnumerator_1; }
 
-#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE_CTOR_OFFSET UNITYSDK_OFFSET(0x203AEE70)
-#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE_GETASYNCENUMERATOR_OFFSET UNITYSDK_OFFSET(0x203AEE80)
+#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE_CTOR_OFFSET UNITYSDK_OFFSET(0x212A89F0)
+#define CYSHARP_THREADING_TASKS_LINQ_EVERYUPDATE_GETASYNCENUMERATOR_OFFSET UNITYSDK_OFFSET(0x212A8A00)
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int EveryUpdate_TypeDefinitionIndex = 46741;
+	inline static constexpr unsigned int EveryUpdate_TypeDefinitionIndex = 47569;
 
 	class EveryUpdate : public ::System::Object
 	{

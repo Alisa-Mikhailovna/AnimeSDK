@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HKHKECCLBPF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB1590)
+#define HKHKECCLBPF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23840)
 
-inline static constexpr unsigned int HKHKECCLBPF_TypeDefinitionIndex = 44870;
+inline static constexpr unsigned int HKHKECCLBPF_TypeDefinitionIndex = 45567;
 
 	class HKHKECCLBPF : public ::System::Object
 	{

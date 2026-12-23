@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/AbstractEntityIndexAttribute.h"
 
-#define ENTITAS_CODEGENERATION_ATTRIBUTES_PRIMARYENTITYINDEXATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C8D0)
+#define ENTITAS_CODEGENERATION_ATTRIBUTES_PRIMARYENTITYINDEXATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96370)
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int PrimaryEntityIndexAttribute_TypeDefinitionIndex = 10089;
+	inline static constexpr unsigned int PrimaryEntityIndexAttribute_TypeDefinitionIndex = 10218;
 
 	class PrimaryEntityIndexAttribute : public ::Entitas::CodeGeneration::Attributes::AbstractEntityIndexAttribute
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PARKOURGAME_PARKOURSKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D2380)
+#define RPG_CLIENT_PARKOURGAME_PARKOURSKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEE89140)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int ParkourSkillConfig_TypeDefinitionIndex = 76272;
+	inline static constexpr unsigned int ParkourSkillConfig_TypeDefinitionIndex = 77516;
 
 	class ParkourSkillConfig : public ::System::Object
 	{

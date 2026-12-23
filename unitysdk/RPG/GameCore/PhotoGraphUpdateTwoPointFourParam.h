@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PhotoGraphUpdateTwoPointFourParam; }
 
-#define RPG_GAMECORE_PHOTOGRAPHUPDATETWOPOINTFOURPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2D440)
-#define RPG_GAMECORE_PHOTOGRAPHUPDATETWOPOINTFOURPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2D1B0)
+#define RPG_GAMECORE_PHOTOGRAPHUPDATETWOPOINTFOURPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D7A20)
+#define RPG_GAMECORE_PHOTOGRAPHUPDATETWOPOINTFOURPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D7790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphUpdateTwoPointFourParam_TypeDefinitionIndex = 22043;
+	inline static constexpr unsigned int PhotoGraphUpdateTwoPointFourParam_TypeDefinitionIndex = 22690;
 
 	class PhotoGraphUpdateTwoPointFourParam : public ::RPG::GameCore::JsonConfig
 	{

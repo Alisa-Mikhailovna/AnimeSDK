@@ -3,7 +3,7 @@
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int IAssetLoaderService_TypeDefinitionIndex = 38978;
+	inline static constexpr unsigned int IAssetLoaderService_TypeDefinitionIndex = 39637;
 
 	class IAssetLoaderService
 	{

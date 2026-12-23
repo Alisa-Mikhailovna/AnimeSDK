@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class MonopolyMapCell; }
 
-#define LKKOKFPLGAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABC320)
+#define LKKOKFPLGAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90C550)
 
-inline static constexpr unsigned int LKKOKFPLGAF_TypeDefinitionIndex = 43528;
+inline static constexpr unsigned int LKKOKFPLGAF_TypeDefinitionIndex = 44176;
 
 	class LKKOKFPLGAF : public ::System::Object
 	{

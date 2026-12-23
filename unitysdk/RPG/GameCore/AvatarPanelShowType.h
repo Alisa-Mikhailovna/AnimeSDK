@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarPanelShowType_TypeDefinitionIndex = 25134;
+	inline static constexpr unsigned int AvatarPanelShowType_TypeDefinitionIndex = 25791;
 
 	enum class AvatarPanelShowType : ::System::Int32
 	{

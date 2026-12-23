@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterVisibleInViewMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HCOEOFKCACG_CTOR_OFFSET UNITYSDK_OFFSET(0x16B6E090)
-#define HCOEOFKCACG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B6E0C0)
+#define HCOEOFKCACG_CTOR_OFFSET UNITYSDK_OFFSET(0x176D9460)
+#define HCOEOFKCACG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176D9490)
 
-inline static constexpr unsigned int HCOEOFKCACG_TypeDefinitionIndex = 59798;
+inline static constexpr unsigned int HCOEOFKCACG_TypeDefinitionIndex = 60932;
 
 	class HCOEOFKCACG
 	{

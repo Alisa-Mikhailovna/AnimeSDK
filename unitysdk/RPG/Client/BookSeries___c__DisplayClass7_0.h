@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class Book; }
 
-#define RPG_CLIENT_BOOKSERIES___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD2149D0)
-#define RPG_CLIENT_BOOKSERIES___C__DISPLAYCLASS7_0__GETBOOKBYINDEX_B__0_OFFSET UNITYSDK_OFFSET(0xD215250)
+#define RPG_CLIENT_BOOKSERIES___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB4AB70)
+#define RPG_CLIENT_BOOKSERIES___C__DISPLAYCLASS7_0__GETBOOKBYINDEX_B__0_OFFSET UNITYSDK_OFFSET(0xDB4AB80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BookSeries___c__DisplayClass7_0_TypeDefinitionIndex = 68316;
+	inline static constexpr unsigned int BookSeries___c__DisplayClass7_0_TypeDefinitionIndex = 69508;
 
 	class BookSeries___c__DisplayClass7_0 : public ::System::Object
 	{

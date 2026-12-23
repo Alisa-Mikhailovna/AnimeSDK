@@ -4,20 +4,20 @@
 namespace MiHoYo::SDK { class MiHoYoSDKPluginUIWrapper; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MIHOYOSDKPLUGINUIWRAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0xB6347A0)
-#define MIHOYO_SDK_MIHOYOSDKPLUGINUIWRAPPER_GETINSTANCE_OFFSET UNITYSDK_OFFSET(0xB6347B0)
-#define MIHOYO_SDK_MIHOYOSDKPLUGINUIWRAPPER_UPDATEPLUGINUIELEMENT_OFFSET UNITYSDK_OFFSET(0xB634820)
+#define MIHOYO_SDK_MIHOYOSDKPLUGINUIWRAPPER_CTOR_OFFSET UNITYSDK_OFFSET(0xB9704F0)
+#define MIHOYO_SDK_MIHOYOSDKPLUGINUIWRAPPER_GETINSTANCE_OFFSET UNITYSDK_OFFSET(0xB970500)
+#define MIHOYO_SDK_MIHOYOSDKPLUGINUIWRAPPER_UPDATEPLUGINUIELEMENT_OFFSET UNITYSDK_OFFSET(0xB970570)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKPluginUIWrapper_TypeDefinitionIndex = 47488;
+	inline static constexpr unsigned int MiHoYoSDKPluginUIWrapper_TypeDefinitionIndex = 48320;
 
 	class MiHoYoSDKPluginUIWrapper : public ::System::Object
 	{
 	public:
 		static ::MiHoYo::SDK::MiHoYoSDKPluginUIWrapper** StaticGet_sm_instance()
 		{
-			return (::MiHoYo::SDK::MiHoYoSDKPluginUIWrapper**)UnitySDK::FromName("MiHoYo.SDK", "MiHoYoSDKPluginUIWrapper")->GetStaticField(0x248A0);
+			return (::MiHoYo::SDK::MiHoYoSDKPluginUIWrapper**)UnitySDK::FromName("MiHoYo.SDK", "MiHoYoSDKPluginUIWrapper")->GetStaticField(0x6BA00);
 		}
 
 		::System::Void _ctor()

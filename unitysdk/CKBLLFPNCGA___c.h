@@ -4,18 +4,18 @@
 class CKBLLFPNCGA;
 namespace System { class Object; }
 
-#define CKBLLFPNCGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3BA740)
-#define CKBLLFPNCGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3BA780)
-#define CKBLLFPNCGA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F3BA790)
+#define CKBLLFPNCGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20287EA0)
+#define CKBLLFPNCGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20287EE0)
+#define CKBLLFPNCGA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20287EF0)
 
-inline static constexpr unsigned int CKBLLFPNCGA___c_TypeDefinitionIndex = 31141;
+inline static constexpr unsigned int CKBLLFPNCGA___c_TypeDefinitionIndex = 31899;
 
 	class CKBLLFPNCGA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13E10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x612E0);
 		}
 
 		static ::System::Void _cctor()

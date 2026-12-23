@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EMovementComputePenetrationResultType_TypeDefinitionIndex = 58327;
+	inline static constexpr unsigned int EMovementComputePenetrationResultType_TypeDefinitionIndex = 59459;
 
 	enum class EMovementComputePenetrationResultType : ::System::Int32
 	{

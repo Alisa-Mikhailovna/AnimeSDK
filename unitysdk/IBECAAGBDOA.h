@@ -5,10 +5,10 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 
-#define IBECAAGBDOA_CTOR_OFFSET UNITYSDK_OFFSET(0x16DD5FC0)
-#define IBECAAGBDOA_ELINOHABNCJ_OFFSET UNITYSDK_OFFSET(0x16DD5FD0)
+#define IBECAAGBDOA_CTOR_OFFSET UNITYSDK_OFFSET(0x17919B60)
+#define IBECAAGBDOA_ELINOHABNCJ_OFFSET UNITYSDK_OFFSET(0x17919B70)
 
-inline static constexpr unsigned int IBECAAGBDOA_TypeDefinitionIndex = 70954;
+inline static constexpr unsigned int IBECAAGBDOA_TypeDefinitionIndex = 72158;
 
 	class IBECAAGBDOA : public ::AAHOFEAIMFO
 	{

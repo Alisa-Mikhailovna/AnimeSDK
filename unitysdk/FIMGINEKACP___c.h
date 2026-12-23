@@ -4,18 +4,18 @@
 class FIMGINEKACP;
 namespace System { class Object; }
 
-#define FIMGINEKACP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6A1AF0)
-#define FIMGINEKACP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A1B30)
-#define FIMGINEKACP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F6A1B40)
+#define FIMGINEKACP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20572E50)
+#define FIMGINEKACP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20572E90)
+#define FIMGINEKACP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20572EA0)
 
-inline static constexpr unsigned int FIMGINEKACP___c_TypeDefinitionIndex = 34481;
+inline static constexpr unsigned int FIMGINEKACP___c_TypeDefinitionIndex = 35239;
 
 	class FIMGINEKACP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x458C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51CD0);
 		}
 
 		static ::System::Void _cctor()

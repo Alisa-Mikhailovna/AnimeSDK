@@ -6,13 +6,13 @@ namespace RPG::Client::Prop { class WormCompassPuzzleItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PROP_WORMCOMPASSFINISHROUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xE846D00)
-#define RPG_CLIENT_PROP_WORMCOMPASSFINISHROUTE_DGCGLNOLDIB_1_OFFSET UNITYSDK_OFFSET(0xE846A70)
-#define RPG_CLIENT_PROP_WORMCOMPASSFINISHROUTE_DGCGLNOLDIB_OFFSET UNITYSDK_OFFSET(0xE846960)
+#define RPG_CLIENT_PROP_WORMCOMPASSFINISHROUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xF1FC830)
+#define RPG_CLIENT_PROP_WORMCOMPASSFINISHROUTE_DGCGLNOLDIB_1_OFFSET UNITYSDK_OFFSET(0xF1FC5A0)
+#define RPG_CLIENT_PROP_WORMCOMPASSFINISHROUTE_DGCGLNOLDIB_OFFSET UNITYSDK_OFFSET(0xF1FC490)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int WormCompassFinishRoute_TypeDefinitionIndex = 81701;
+	inline static constexpr unsigned int WormCompassFinishRoute_TypeDefinitionIndex = 83606;
 
 	class WormCompassFinishRoute : public ::System::Object
 	{

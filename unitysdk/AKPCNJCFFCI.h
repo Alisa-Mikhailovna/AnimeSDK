@@ -4,10 +4,10 @@
 class JEDNHJILJKL;
 namespace RPG::Client { class ActivityRewardCountCollection; }
 
-#define AKPCNJCFFCI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x163C5F60)
-#define AKPCNJCFFCI_CTOR_OFFSET UNITYSDK_OFFSET(0x163C5F10)
+#define AKPCNJCFFCI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16D3BD30)
+#define AKPCNJCFFCI_CTOR_OFFSET UNITYSDK_OFFSET(0x16D3BCE0)
 
-inline static constexpr unsigned int AKPCNJCFFCI_TypeDefinitionIndex = 63195;
+inline static constexpr unsigned int AKPCNJCFFCI_TypeDefinitionIndex = 64373;
 
 	class AKPCNJCFFCI : public ::System::Object
 	{

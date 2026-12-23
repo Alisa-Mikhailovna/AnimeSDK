@@ -5,11 +5,11 @@ class BoxMaterial;
 class IndexCargoList;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RANDOMCARGO_AWAKE_OFFSET UNITYSDK_OFFSET(0xF47B580)
-#define RANDOMCARGO_CTOR_OFFSET UNITYSDK_OFFSET(0xF47B960)
-#define RANDOMCARGO_RANDOMCARGOWITHINDEX_OFFSET UNITYSDK_OFFSET(0xF47B5D0)
+#define RANDOMCARGO_AWAKE_OFFSET UNITYSDK_OFFSET(0xFE4FD10)
+#define RANDOMCARGO_CTOR_OFFSET UNITYSDK_OFFSET(0xFE50120)
+#define RANDOMCARGO_RANDOMCARGOWITHINDEX_OFFSET UNITYSDK_OFFSET(0xFE4FD60)
 
-inline static constexpr unsigned int RandomCargo_TypeDefinitionIndex = 48118;
+inline static constexpr unsigned int RandomCargo_TypeDefinitionIndex = 48964;
 
 	class RandomCargo : public ::UnityEngine::MonoBehaviour
 	{

@@ -10,12 +10,12 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JMAAPINLPDI_AOFLGJGKMAK_OFFSET UNITYSDK_OFFSET(0xBA82CD0)
-#define JMAAPINLPDI_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xBA82C00)
-#define JMAAPINLPDI_CTOR_OFFSET UNITYSDK_OFFSET(0xBA832F0)
-#define JMAAPINLPDI_OAGDIHGBBOI_OFFSET UNITYSDK_OFFSET(0xBA82BA0)
+#define JMAAPINLPDI_AOFLGJGKMAK_OFFSET UNITYSDK_OFFSET(0xC172DB0)
+#define JMAAPINLPDI_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xC172CE0)
+#define JMAAPINLPDI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1733D0)
+#define JMAAPINLPDI_OAGDIHGBBOI_OFFSET UNITYSDK_OFFSET(0xC172C80)
 
-inline static constexpr unsigned int JMAAPINLPDI_TypeDefinitionIndex = 80281;
+inline static constexpr unsigned int JMAAPINLPDI_TypeDefinitionIndex = 81862;
 
 	class JMAAPINLPDI : public ::System::Object
 	{

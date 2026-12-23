@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/RPG/GameCore/StringHash.h"
 
-inline static constexpr unsigned int CFJJFFMMEAF_TypeDefinitionIndex = 55598;
+inline static constexpr unsigned int CFJJFFMMEAF_TypeDefinitionIndex = 56727;
 
 	struct alignas(4) CFJJFFMMEAF
 	{

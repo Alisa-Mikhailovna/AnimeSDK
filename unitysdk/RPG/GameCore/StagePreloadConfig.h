@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StagePreloadConfig; }
 
-#define RPG_GAMECORE_STAGEPRELOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED25370)
-#define RPG_GAMECORE_STAGEPRELOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED25280)
+#define RPG_GAMECORE_STAGEPRELOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6D160)
+#define RPG_GAMECORE_STAGEPRELOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6D070)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StagePreloadConfig_TypeDefinitionIndex = 16521;
+	inline static constexpr unsigned int StagePreloadConfig_TypeDefinitionIndex = 16952;
 
 	class StagePreloadConfig : public ::RPG::GameCore::JsonConfig
 	{

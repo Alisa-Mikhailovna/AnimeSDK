@@ -4,7 +4,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int WolfBroPuzzleBoard_JDEBBIGIJHO_TypeDefinitionIndex = 81427;
+	inline static constexpr unsigned int WolfBroPuzzleBoard_JDEBBIGIJHO_TypeDefinitionIndex = 83332;
 
 	struct alignas(8) WolfBroPuzzleBoard_JDEBBIGIJHO
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DrinkMakerUnlockType_TypeDefinitionIndex = 13230;
+	inline static constexpr unsigned int DrinkMakerUnlockType_TypeDefinitionIndex = 13596;
 
 	enum class DrinkMakerUnlockType : ::System::Int32
 	{

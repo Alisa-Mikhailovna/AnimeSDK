@@ -3,9 +3,9 @@
 namespace RPG::GameCore { class AdventureTriggerMoveApplyRunSpeed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNIFJMMMEHD_CTOR_OFFSET UNITYSDK_OFFSET(0xC2CA240)
+#define MNIFJMMMEHD_CTOR_OFFSET UNITYSDK_OFFSET(0xCA61BE0)
 
-inline static constexpr unsigned int MNIFJMMMEHD_TypeDefinitionIndex = 59163;
+inline static constexpr unsigned int MNIFJMMMEHD_TypeDefinitionIndex = 60295;
 
 	class MNIFJMMMEHD
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int FadingLowRejectedReason_TypeDefinitionIndex = 76090;
+	inline static constexpr unsigned int FadingLowRejectedReason_TypeDefinitionIndex = 77322;
 
 	enum class FadingLowRejectedReason : ::System::Int32
 	{

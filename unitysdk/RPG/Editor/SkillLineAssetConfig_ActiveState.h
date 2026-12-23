@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_EDITOR_SKILLLINEASSETCONFIG_ACTIVESTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6CD10)
+#define RPG_EDITOR_SKILLLINEASSETCONFIG_ACTIVESTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xF964190)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillLineAssetConfig_ActiveState_TypeDefinitionIndex = 53144;
+	inline static constexpr unsigned int SkillLineAssetConfig_ActiveState_TypeDefinitionIndex = 54256;
 
 	class SkillLineAssetConfig_ActiveState : public ::System::Object
 	{

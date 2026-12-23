@@ -8,39 +8,39 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StrongChallengeStageRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STRONGCHALLENGESTAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDDD9B0)
-#define RPG_GAMECORE_STRONGCHALLENGESTAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDDCDE0)
+#define RPG_GAMECORE_STRONGCHALLENGESTAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC87980)
+#define RPG_GAMECORE_STRONGCHALLENGESTAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC86DB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StrongChallengeStageRow_TypeDefinitionIndex = 12464;
+	inline static constexpr unsigned int StrongChallengeStageRow_TypeDefinitionIndex = 12829;
 
 	class StrongChallengeStageRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* BossDetailList; // 0x10
-		::Il2CppArray<::System::UInt32>* QuestList; // 0x18
-		::System::String* MonsterGrayFigurePath; // 0x20
-		::Il2CppArray<::System::UInt32>* RecommendAvatar; // 0x28
-		::Il2CppArray<::System::UInt32>* AvailableBuffList; // 0x30
-		::Il2CppArray<::RPG::GameCore::AttackDamageType>* RecommendNature; // 0x38
-		::System::String* MonsterFigurePath; // 0x40
-		::System::String* MonsterBgFigurePath; // 0x48
-		::Il2CppArray<::System::UInt32>* ScoreInterval; // 0x50
-		::Il2CppArray<::System::UInt32>* SpecialAvatarIDList; // 0x58
-		::System::UInt32 PlaneID; // 0x60
-		::System::UInt32 ClearScoreLine; // 0x64
-		::System::UInt32 CostLimit; // 0x68
-		::System::UInt32 ActivityModuleID; // 0x6C
-		::System::UInt32 FloorID; // 0x70
-		::System::UInt32 BattleAreaGroupID; // 0x74
-		::RPG::Client::TextID Name; // 0x78
-		::System::UInt32 EventID; // 0x88
+		::Il2CppArray<::RPG::GameCore::AttackDamageType>* RecommendNature; // 0x10
+		::System::String* MonsterFigurePath; // 0x18
+		::Il2CppArray<::System::UInt32>* AvailableBuffList; // 0x20
+		::Il2CppArray<::System::UInt32>* ScoreInterval; // 0x28
+		::Il2CppArray<::System::UInt32>* BossDetailList; // 0x30
+		::Il2CppArray<::System::UInt32>* RecommendAvatar; // 0x38
+		::System::String* MonsterBgFigurePath; // 0x40
+		::Il2CppArray<::System::UInt32>* QuestList; // 0x48
+		::Il2CppArray<::System::UInt32>* SpecialAvatarIDList; // 0x50
+		::System::String* MonsterGrayFigurePath; // 0x58
+		::RPG::Client::TextID Name; // 0x60
+		::System::UInt32 PreStageID; // 0x70
+		::System::UInt32 QuestGroupID; // 0x74
+		::System::UInt32 BattleAreaID; // 0x78
+		::System::UInt32 FloorID; // 0x7C
+		::System::UInt32 CostLimit; // 0x80
+		::System::UInt32 StrongChallengeStageID; // 0x84
+		::System::UInt32 ClearScoreLine; // 0x88
 		::RPG::GameCore::StrongChallengeBattleType BattleType; // 0x8C
-		::System::UInt32 QuestGroupID; // 0x90
-		::System::UInt32 BattleAreaID; // 0x94
-		::System::UInt32 StrongChallengeStageID; // 0x98
-		::System::UInt32 PreStageID; // 0x9C
+		::System::UInt32 ActivityModuleID; // 0x90
+		::System::UInt32 PlaneID; // 0x94
+		::System::UInt32 BattleAreaGroupID; // 0x98
+		::System::UInt32 EventID; // 0x9C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_STRONGCHALLENGESTAGEROW_CTOR_OFFSET))(this);

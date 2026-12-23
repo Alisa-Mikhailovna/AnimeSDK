@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LBAHPOFBBAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE7C640)
+#define LBAHPOFBBAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC5B4CD0)
 
-inline static constexpr unsigned int LBAHPOFBBAJ_TypeDefinitionIndex = 74476;
+inline static constexpr unsigned int LBAHPOFBBAJ_TypeDefinitionIndex = 75687;
 
 	class LBAHPOFBBAJ : public ::System::Object
 	{

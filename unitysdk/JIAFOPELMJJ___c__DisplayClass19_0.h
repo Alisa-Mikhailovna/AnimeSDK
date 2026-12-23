@@ -9,17 +9,17 @@ class KGPCBBIOGLB;
 class PNFLEMCDMJD;
 namespace System { class Object; }
 
-#define JIAFOPELMJJ___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9F4960)
-#define JIAFOPELMJJ___C__DISPLAYCLASS19_0___MAKEPREDOWNLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xBA08A20)
+#define JIAFOPELMJJ___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC0DB850)
+#define JIAFOPELMJJ___C__DISPLAYCLASS19_0___MAKEPREDOWNLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xC0EFA00)
 
-inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass19_0_TypeDefinitionIndex = 60786;
+inline static constexpr unsigned int JIAFOPELMJJ___c__DisplayClass19_0_TypeDefinitionIndex = 61923;
 
 	class JIAFOPELMJJ___c__DisplayClass19_0 : public ::System::Object
 	{
 	public:
 		::JIAFOPELMJJ* __4__this; // 0x10
-		::PNFLEMCDMJD* blockHPatch; // 0x18
-		::CEOABLKMPKE* audioHPatch; // 0x20
+		::CEOABLKMPKE* audioHPatch; // 0x18
+		::PNFLEMCDMJD* blockHPatch; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JIAFOPELMJJ___C__DISPLAYCLASS19_0_CTOR_OFFSET))(this);

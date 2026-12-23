@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimCameraObserveConfig; }
 
-#define RPG_GAMECORE_FIVEDIMCAMERAOBSERVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C0DA0)
-#define RPG_GAMECORE_FIVEDIMCAMERAOBSERVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8BF770)
+#define RPG_GAMECORE_FIVEDIMCAMERAOBSERVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F754450)
+#define RPG_GAMECORE_FIVEDIMCAMERAOBSERVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F754270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimCameraObserveConfig_TypeDefinitionIndex = 18782;
+	inline static constexpr unsigned int FiveDimCameraObserveConfig_TypeDefinitionIndex = 19402;
 
 	class FiveDimCameraObserveConfig : public ::RPG::GameCore::JsonConfig
 	{

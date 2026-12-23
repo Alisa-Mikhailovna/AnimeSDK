@@ -6,41 +6,41 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LIKAMNCAMKM_BBJDHOGCFIJ_OFFSET UNITYSDK_OFFSET(0xBF6FCD0)
-#define LIKAMNCAMKM_BLDIPHDAKOK_OFFSET UNITYSDK_OFFSET(0xBF6FBA0)
-#define LIKAMNCAMKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF6FE10)
-#define LIKAMNCAMKM_CKDLKPBGKEK_OFFSET UNITYSDK_OFFSET(0xBF6F020)
-#define LIKAMNCAMKM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF6FE00)
-#define LIKAMNCAMKM_FEMDLBIPMBD_OFFSET UNITYSDK_OFFSET(0xBF6FB10)
-#define LIKAMNCAMKM_GCNOFBPLEKG_OFFSET UNITYSDK_OFFSET(0xBF6F140)
-#define LIKAMNCAMKM_JGEBKNPNHKN_OFFSET UNITYSDK_OFFSET(0xBF6F080)
-#define LIKAMNCAMKM_JHNKOKGGNFA_OFFSET UNITYSDK_OFFSET(0xBF6E770)
-#define LIKAMNCAMKM_NGGCPEFIKPH_OFFSET UNITYSDK_OFFSET(0xBF6EFC0)
-#define LIKAMNCAMKM_PGJFEMNEIBM_OFFSET UNITYSDK_OFFSET(0xBF6F0E0)
+#define LIKAMNCAMKM_BBJDHOGCFIJ_OFFSET UNITYSDK_OFFSET(0xC6CF200)
+#define LIKAMNCAMKM_BLDIPHDAKOK_OFFSET UNITYSDK_OFFSET(0xC6CF0D0)
+#define LIKAMNCAMKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xC6CF340)
+#define LIKAMNCAMKM_CKDLKPBGKEK_OFFSET UNITYSDK_OFFSET(0xC6CE550)
+#define LIKAMNCAMKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6CF330)
+#define LIKAMNCAMKM_FEMDLBIPMBD_OFFSET UNITYSDK_OFFSET(0xC6CF040)
+#define LIKAMNCAMKM_GCNOFBPLEKG_OFFSET UNITYSDK_OFFSET(0xC6CE670)
+#define LIKAMNCAMKM_JGEBKNPNHKN_OFFSET UNITYSDK_OFFSET(0xC6CE5B0)
+#define LIKAMNCAMKM_JHNKOKGGNFA_OFFSET UNITYSDK_OFFSET(0xC6CDCA0)
+#define LIKAMNCAMKM_NGGCPEFIKPH_OFFSET UNITYSDK_OFFSET(0xC6CE4F0)
+#define LIKAMNCAMKM_PGJFEMNEIBM_OFFSET UNITYSDK_OFFSET(0xC6CE610)
 
-inline static constexpr unsigned int LIKAMNCAMKM_TypeDefinitionIndex = 50128;
+inline static constexpr unsigned int LIKAMNCAMKM_TypeDefinitionIndex = 50985;
 
 	class LIKAMNCAMKM : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::ScenenLightManager::LightTypeID, ::System::Type*>** StaticGet_DMEEELDIAII()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::ScenenLightManager::LightTypeID, ::System::Type*>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x51990);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::ScenenLightManager::LightTypeID>** StaticGet_EHHBIPNDLKB()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::ScenenLightManager::LightTypeID>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x51998);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::ScenenLightManager::LightTypeID>** StaticGet_PMLCKHAHHNL()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::ScenenLightManager::LightTypeID>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x519A0);
+			return (::System::Collections::Generic::Dictionary_2<::ScenenLightManager::LightTypeID, ::System::Type*>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x3EB20);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::ScenenLightManager::LightTypeID, ::System::String*>** StaticGet_DKKNECNFHBP()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::ScenenLightManager::LightTypeID, ::System::String*>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x519A8);
+			return (::System::Collections::Generic::Dictionary_2<::ScenenLightManager::LightTypeID, ::System::String*>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x3EB28);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::ScenenLightManager::LightTypeID>** StaticGet_EHHBIPNDLKB()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::ScenenLightManager::LightTypeID>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x3EB30);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::ScenenLightManager::LightTypeID>** StaticGet_PMLCKHAHHNL()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::ScenenLightManager::LightTypeID>**)UnitySDK::FromName("", "LIKAMNCAMKM")->GetStaticField(0x3EB38);
 		}
 
 		::System::Void _ctor()

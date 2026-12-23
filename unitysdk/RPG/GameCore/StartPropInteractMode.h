@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PropInteractOverrideData01; }
 namespace RPG::GameCore { class StartPropInteractMode; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_STARTPROPINTERACTMODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2F720)
-#define RPG_GAMECORE_STARTPROPINTERACTMODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED2F750)
-#define RPG_GAMECORE_STARTPROPINTERACTMODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED2F6D0)
+#define RPG_GAMECORE_STARTPROPINTERACTMODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC780E0)
+#define RPG_GAMECORE_STARTPROPINTERACTMODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC78110)
+#define RPG_GAMECORE_STARTPROPINTERACTMODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC78090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StartPropInteractMode_TypeDefinitionIndex = 20722;
+	inline static constexpr unsigned int StartPropInteractMode_TypeDefinitionIndex = 21369;
 
 	class StartPropInteractMode : public ::RPG::GameCore::TaskConfig
 	{

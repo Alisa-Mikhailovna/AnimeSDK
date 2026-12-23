@@ -3,9 +3,9 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define ELMCGEDKMDL_CTOR_OFFSET UNITYSDK_OFFSET(0x164720D0)
+#define ELMCGEDKMDL_CTOR_OFFSET UNITYSDK_OFFSET(0x16F35B20)
 
-inline static constexpr unsigned int ELMCGEDKMDL_TypeDefinitionIndex = 65108;
+inline static constexpr unsigned int ELMCGEDKMDL_TypeDefinitionIndex = 66292;
 
 	class ELMCGEDKMDL : public ::System::Exception
 	{

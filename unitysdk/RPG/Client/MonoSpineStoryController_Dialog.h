@@ -6,7 +6,7 @@ namespace UnityEngine { class GameObject; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoSpineStoryController_Dialog_TypeDefinitionIndex = 61575;
+	inline static constexpr unsigned int MonoSpineStoryController_Dialog_TypeDefinitionIndex = 62729;
 
 	struct alignas(8) MonoSpineStoryController_Dialog
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/JFFOAJNHNIP.h"
 
-inline static constexpr unsigned int GDJPCNLFDLN_TypeDefinitionIndex = 44408;
+inline static constexpr unsigned int GDJPCNLFDLN_TypeDefinitionIndex = 45066;
 
 	struct alignas(4) GDJPCNLFDLN
 	{

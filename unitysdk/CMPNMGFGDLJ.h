@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CMPNMGFGDLJ_TypeDefinitionIndex = 32920;
+inline static constexpr unsigned int CMPNMGFGDLJ_TypeDefinitionIndex = 33678;
 
 	enum class CMPNMGFGDLJ : ::System::Int32
 	{

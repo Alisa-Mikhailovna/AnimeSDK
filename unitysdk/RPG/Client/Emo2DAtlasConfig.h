@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Emo2DAtlasConfig_TypeDefinitionIndex = 73117;
+	inline static constexpr unsigned int Emo2DAtlasConfig_TypeDefinitionIndex = 74328;
 
 	struct alignas(4) Emo2DAtlasConfig
 	{

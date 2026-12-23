@@ -4,18 +4,18 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define MGIKEJFECDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D4450)
-#define MGIKEJFECDM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1D43B0)
-#define MGIKEJFECDM_EPJNHIIKAEJ_OFFSET UNITYSDK_OFFSET(0xC1D43F0)
-#define MGIKEJFECDM_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xC1D4440)
+#define MGIKEJFECDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC95AD80)
+#define MGIKEJFECDM_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC95ACE0)
+#define MGIKEJFECDM_EPJNHIIKAEJ_OFFSET UNITYSDK_OFFSET(0xC95AD20)
+#define MGIKEJFECDM_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xC95AD70)
 
-inline static constexpr unsigned int MGIKEJFECDM_TypeDefinitionIndex = 54794;
+inline static constexpr unsigned int MGIKEJFECDM_TypeDefinitionIndex = 55923;
 
 	class MGIKEJFECDM : public ::System::Object
 	{
 	public:
-		::System::String* GIDAEFPOGHI; // 0x10
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x10
+		::System::String* GIDAEFPOGHI; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MGIKEJFECDM_CTOR_OFFSET))(this);

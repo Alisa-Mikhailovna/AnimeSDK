@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StoryLineFloorDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STORYLINEFLOORDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED39540)
-#define RPG_GAMECORE_STORYLINEFLOORDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED393C0)
+#define RPG_GAMECORE_STORYLINEFLOORDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC82070)
+#define RPG_GAMECORE_STORYLINEFLOORDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC81EF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryLineFloorDataRow_TypeDefinitionIndex = 15357;
+	inline static constexpr unsigned int StoryLineFloorDataRow_TypeDefinitionIndex = 15727;
 
 	class StoryLineFloorDataRow : public ::System::Object
 	{

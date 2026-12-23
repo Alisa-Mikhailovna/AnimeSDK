@@ -4,18 +4,18 @@
 class PKIAEJLCPHL;
 namespace System { class Object; }
 
-#define PKIAEJLCPHL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F245210)
-#define PKIAEJLCPHL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F245250)
-#define PKIAEJLCPHL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F245260)
+#define PKIAEJLCPHL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2010DFE0)
+#define PKIAEJLCPHL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2010E020)
+#define PKIAEJLCPHL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2010E030)
 
-inline static constexpr unsigned int PKIAEJLCPHL___c_TypeDefinitionIndex = 31043;
+inline static constexpr unsigned int PKIAEJLCPHL___c_TypeDefinitionIndex = 31801;
 
 	class PKIAEJLCPHL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CCC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x226A0);
 		}
 
 		static ::System::Void _cctor()

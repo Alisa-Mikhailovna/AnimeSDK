@@ -8,25 +8,25 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace XLua { class LuaTable; }
 
-#define RPG_CLIENT_POPUPMENUPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A1FC0)
-#define RPG_CLIENT_POPUPMENUPROXY_HIDE_OFFSET UNITYSDK_OFFSET(0xE6A2110)
-#define RPG_CLIENT_POPUPMENUPROXY_INITDELEGATE_OFFSET UNITYSDK_OFFSET(0xE6A2170)
-#define RPG_CLIENT_POPUPMENUPROXY_SETOPTIONS_OFFSET UNITYSDK_OFFSET(0xE6A1FD0)
-#define RPG_CLIENT_POPUPMENUPROXY_SETPOSITION_OFFSET UNITYSDK_OFFSET(0xE6A2040)
-#define RPG_CLIENT_POPUPMENUPROXY_SHOW_OFFSET UNITYSDK_OFFSET(0xE6A20B0)
+#define RPG_CLIENT_POPUPMENUPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xF058270)
+#define RPG_CLIENT_POPUPMENUPROXY_HIDE_OFFSET UNITYSDK_OFFSET(0xF0583C0)
+#define RPG_CLIENT_POPUPMENUPROXY_INITDELEGATE_OFFSET UNITYSDK_OFFSET(0xF058420)
+#define RPG_CLIENT_POPUPMENUPROXY_SETOPTIONS_OFFSET UNITYSDK_OFFSET(0xF058280)
+#define RPG_CLIENT_POPUPMENUPROXY_SETPOSITION_OFFSET UNITYSDK_OFFSET(0xF0582F0)
+#define RPG_CLIENT_POPUPMENUPROXY_SHOW_OFFSET UNITYSDK_OFFSET(0xF058360)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PopupMenuProxy_TypeDefinitionIndex = 74566;
+	inline static constexpr unsigned int PopupMenuProxy_TypeDefinitionIndex = 75777;
 
 	class PopupMenuProxy : public ::System::Object
 	{
 	public:
-		::System::Action_2<::XLua::LuaTable*, ::UnityEngine::Vector2>* _SetPositionDelegate; // 0x10
-		::System::Action_1<::XLua::LuaTable*>* _ShowDelegate; // 0x18
-		::System::Action_1<::XLua::LuaTable*>* _HideDelegate; // 0x20
-		::System::Action_2<::XLua::LuaTable*, ::System::Collections::Generic::List_1<::System::Object*>*>* _SetOptionsDelegate; // 0x28
-		::XLua::LuaTable* _LuaPopupMenuPanel; // 0x30
+		::System::Action_1<::XLua::LuaTable*>* _HideDelegate; // 0x10
+		::XLua::LuaTable* _LuaPopupMenuPanel; // 0x18
+		::System::Action_2<::XLua::LuaTable*, ::System::Collections::Generic::List_1<::System::Object*>*>* _SetOptionsDelegate; // 0x20
+		::System::Action_2<::XLua::LuaTable*, ::UnityEngine::Vector2>* _SetPositionDelegate; // 0x28
+		::System::Action_1<::XLua::LuaTable*>* _ShowDelegate; // 0x30
 		::System::Void _ctor(::XLua::LuaTable* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::XLua::LuaTable*))((::PBYTE)hIl2Cpp + RPG_CLIENT_POPUPMENUPROXY_CTOR_OFFSET))(this, a1);

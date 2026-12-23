@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KCMILMCIDIO;
 
-#define MKACPGGHPDO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAEDDF0)
-#define MKACPGGHPDO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEDE50)
+#define MKACPGGHPDO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E93EA50)
+#define MKACPGGHPDO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93EAD0)
 
-inline static constexpr unsigned int MKACPGGHPDO_TypeDefinitionIndex = 44251;
+inline static constexpr unsigned int MKACPGGHPDO_TypeDefinitionIndex = 44909;
 
 	class MKACPGGHPDO : public ::System::Object
 	{

@@ -5,12 +5,12 @@ namespace RPG::Client { class ActivityData; }
 namespace RPG::Client { class FateSupportToastPart; }
 namespace RPG::Client { class ScheduleData; }
 
-#define RPG_CLIENT_FATESUPPORTTOASTPART___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD95E7B0)
-#define RPG_CLIENT_FATESUPPORTTOASTPART___C__DISPLAYCLASS41_0___DETECTACTIVITYTIMELIMITSCHEDULE_B__0_OFFSET UNITYSDK_OFFSET(0xD95EED0)
+#define RPG_CLIENT_FATESUPPORTTOASTPART___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE2E8E40)
+#define RPG_CLIENT_FATESUPPORTTOASTPART___C__DISPLAYCLASS41_0___DETECTACTIVITYTIMELIMITSCHEDULE_B__0_OFFSET UNITYSDK_OFFSET(0xE2E9560)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateSupportToastPart___c__DisplayClass41_0_TypeDefinitionIndex = 65610;
+	inline static constexpr unsigned int FateSupportToastPart___c__DisplayClass41_0_TypeDefinitionIndex = 66798;
 
 	class FateSupportToastPart___c__DisplayClass41_0 : public ::System::Object
 	{

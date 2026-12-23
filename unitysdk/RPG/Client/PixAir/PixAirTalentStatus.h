@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirTalentStatus_TypeDefinitionIndex = 82155;
+	inline static constexpr unsigned int PixAirTalentStatus_TypeDefinitionIndex = 84066;
 
 	enum class PixAirTalentStatus : ::System::Int32
 	{

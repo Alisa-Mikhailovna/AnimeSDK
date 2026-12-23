@@ -4,18 +4,18 @@
 class EGMPACONNFP;
 namespace System { class Object; }
 
-#define EGMPACONNFP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F57CA50)
-#define EGMPACONNFP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F57CA80)
-#define EGMPACONNFP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F57CA90)
+#define EGMPACONNFP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2044CA40)
+#define EGMPACONNFP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2044CA70)
+#define EGMPACONNFP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2044CA80)
 
-inline static constexpr unsigned int EGMPACONNFP___c_TypeDefinitionIndex = 34052;
+inline static constexpr unsigned int EGMPACONNFP___c_TypeDefinitionIndex = 34810;
 
 	class EGMPACONNFP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40650);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33730);
 		}
 
 		static ::System::Void _cctor()

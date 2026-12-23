@@ -6,20 +6,20 @@ namespace RPG::Client { class QteCatchGhostRewindInstance; }
 namespace RPG::GameCore { class QteCatchGhostRewind; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BIGFGNELGEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBE3A830)
-#define BIGFGNELGEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE3A8A0)
-#define BIGFGNELGEL_MNBCEAPBHCE_OFFSET UNITYSDK_OFFSET(0xBE3AE20)
-#define BIGFGNELGEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE3A9B0)
-#define BIGFGNELGEL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE3AFC0)
-#define BIGFGNELGEL_TICK_OFFSET UNITYSDK_OFFSET(0xBE3B010)
+#define BIGFGNELGEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC5518D0)
+#define BIGFGNELGEL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC551940)
+#define BIGFGNELGEL_MNBCEAPBHCE_OFFSET UNITYSDK_OFFSET(0xC551EC0)
+#define BIGFGNELGEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC551A50)
+#define BIGFGNELGEL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC552060)
+#define BIGFGNELGEL_TICK_OFFSET UNITYSDK_OFFSET(0xC5520B0)
 
-inline static constexpr unsigned int BIGFGNELGEL_TypeDefinitionIndex = 54352;
+inline static constexpr unsigned int BIGFGNELGEL_TypeDefinitionIndex = 55481;
 
 	class BIGFGNELGEL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::QteCatchGhostRewind* OFKGLJOAMLD; // 0x18
-		::RPG::Client::QteCatchGhostRewindInstance* FLMODBLFAGD; // 0x20
+		::RPG::Client::QteCatchGhostRewindInstance* FLMODBLFAGD; // 0x18
+		::RPG::GameCore::QteCatchGhostRewind* OFKGLJOAMLD; // 0x20
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::QteCatchGhostRewind* a2)
 		{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DitherSourcePriority_TypeDefinitionIndex = 70805;
+	inline static constexpr unsigned int DitherSourcePriority_TypeDefinitionIndex = 72008;
 
 	enum class DitherSourcePriority : ::System::Int32
 	{

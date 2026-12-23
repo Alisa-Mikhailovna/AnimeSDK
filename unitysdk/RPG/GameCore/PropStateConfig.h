@@ -8,12 +8,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB712E0)
-#define RPG_GAMECORE_PROPSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB70EC0)
+#define RPG_GAMECORE_PROPSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA49070)
+#define RPG_GAMECORE_PROPSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA48C50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropStateConfig_TypeDefinitionIndex = 17724;
+	inline static constexpr unsigned int PropStateConfig_TypeDefinitionIndex = 18344;
 
 	class PropStateConfig : public ::RPG::GameCore::JsonConfig
 	{

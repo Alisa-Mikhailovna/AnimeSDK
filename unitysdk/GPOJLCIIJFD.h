@@ -4,10 +4,10 @@
 class OCALBBHOKCK;
 namespace RPG::GameCore { class SpecialAvatarRow; }
 
-#define GPOJLCIIJFD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16AEB780)
-#define GPOJLCIIJFD_CTOR_OFFSET UNITYSDK_OFFSET(0x16AEB820)
+#define GPOJLCIIJFD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17614840)
+#define GPOJLCIIJFD_CTOR_OFFSET UNITYSDK_OFFSET(0x176148F0)
 
-inline static constexpr unsigned int GPOJLCIIJFD_TypeDefinitionIndex = 64257;
+inline static constexpr unsigned int GPOJLCIIJFD_TypeDefinitionIndex = 65435;
 
 	class GPOJLCIIJFD : public ::System::Object
 	{

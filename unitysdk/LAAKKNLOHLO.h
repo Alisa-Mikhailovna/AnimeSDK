@@ -6,10 +6,10 @@ class LAAKKNLOHLO;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceBuffConfig; }
 
-#define LAAKKNLOHLO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D89F330)
-#define LAAKKNLOHLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D89F3D0)
+#define LAAKKNLOHLO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E6E2AD0)
+#define LAAKKNLOHLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E2B70)
 
-inline static constexpr unsigned int LAAKKNLOHLO_TypeDefinitionIndex = 38332;
+inline static constexpr unsigned int LAAKKNLOHLO_TypeDefinitionIndex = 38992;
 
 	class LAAKKNLOHLO : public ::ENDEAPMHAOI
 	{

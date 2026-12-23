@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EndAdvSkillCombo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDGCJKNEKCB_CTOR_OFFSET UNITYSDK_OFFSET(0x140D0BA0)
-#define EDGCJKNEKCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140D0BD0)
+#define EDGCJKNEKCB_CTOR_OFFSET UNITYSDK_OFFSET(0x15CFC410)
+#define EDGCJKNEKCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15CFC440)
 
-inline static constexpr unsigned int EDGCJKNEKCB_TypeDefinitionIndex = 59352;
+inline static constexpr unsigned int EDGCJKNEKCB_TypeDefinitionIndex = 60486;
 
 	class EDGCJKNEKCB
 	{

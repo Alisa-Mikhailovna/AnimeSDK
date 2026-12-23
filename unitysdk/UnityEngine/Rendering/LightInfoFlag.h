@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int LightInfoFlag_TypeDefinitionIndex = 38441;
+	inline static constexpr unsigned int LightInfoFlag_TypeDefinitionIndex = 39101;
 
 	enum class LightInfoFlag : ::System::Int32
 	{

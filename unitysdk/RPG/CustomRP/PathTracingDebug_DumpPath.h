@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class Object; }
 
-#define RPG_CUSTOMRP_PATHTRACINGDEBUG_DUMPPATH_CTOR_OFFSET UNITYSDK_OFFSET(0xEF52B00)
+#define RPG_CUSTOMRP_PATHTRACINGDEBUG_DUMPPATH_CTOR_OFFSET UNITYSDK_OFFSET(0xF949FA0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PathTracingDebug_DumpPath_TypeDefinitionIndex = 52929;
+	inline static constexpr unsigned int PathTracingDebug_DumpPath_TypeDefinitionIndex = 54041;
 
 	class PathTracingDebug_DumpPath : public ::System::Object
 	{

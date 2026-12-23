@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ROGUEHANDBOOKBUFFTYPEREWARDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE9C1200)
-#define RPG_CLIENT_ROGUEHANDBOOKBUFFTYPEREWARDDATA_HASREWARDCANTAKE_OFFSET UNITYSDK_OFFSET(0xE9C1210)
+#define RPG_CLIENT_ROGUEHANDBOOKBUFFTYPEREWARDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF37E5B0)
+#define RPG_CLIENT_ROGUEHANDBOOKBUFFTYPEREWARDDATA_HASREWARDCANTAKE_OFFSET UNITYSDK_OFFSET(0xF37E5C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueHandbookBuffTypeRewardData_TypeDefinitionIndex = 69315;
+	inline static constexpr unsigned int RogueHandbookBuffTypeRewardData_TypeDefinitionIndex = 70516;
 
 	class RogueHandbookBuffTypeRewardData : public ::System::Object
 	{

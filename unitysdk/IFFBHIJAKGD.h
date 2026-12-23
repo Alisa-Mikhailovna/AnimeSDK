@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RA_ByAIStatus; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFFBHIJAKGD_CTOR_OFFSET UNITYSDK_OFFSET(0x16E80230)
-#define IFFBHIJAKGD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16E80260)
+#define IFFBHIJAKGD_CTOR_OFFSET UNITYSDK_OFFSET(0x17A0D290)
+#define IFFBHIJAKGD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17A0D2C0)
 
-inline static constexpr unsigned int IFFBHIJAKGD_TypeDefinitionIndex = 53196;
+inline static constexpr unsigned int IFFBHIJAKGD_TypeDefinitionIndex = 54309;
 
 	class IFFBHIJAKGD
 	{

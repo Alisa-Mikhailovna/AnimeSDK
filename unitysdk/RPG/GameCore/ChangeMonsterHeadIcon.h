@@ -6,13 +6,13 @@ namespace RPG::GameCore { class ChangeMonsterHeadIcon; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHANGEMONSTERHEADICON_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7788F0)
-#define RPG_GAMECORE_CHANGEMONSTERHEADICON_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E778900)
-#define RPG_GAMECORE_CHANGEMONSTERHEADICON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7788C0)
+#define RPG_GAMECORE_CHANGEMONSTERHEADICON_CTOR_OFFSET UNITYSDK_OFFSET(0x1F627A30)
+#define RPG_GAMECORE_CHANGEMONSTERHEADICON_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F627A40)
+#define RPG_GAMECORE_CHANGEMONSTERHEADICON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F627A00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChangeMonsterHeadIcon_TypeDefinitionIndex = 24126;
+	inline static constexpr unsigned int ChangeMonsterHeadIcon_TypeDefinitionIndex = 24776;
 
 	class ChangeMonsterHeadIcon : public ::RPG::GameCore::TaskConfig
 	{

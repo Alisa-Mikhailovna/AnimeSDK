@@ -4,18 +4,18 @@
 class BJELONPOIAG;
 namespace System { class Object; }
 
-#define BJELONPOIAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1661F0)
-#define BJELONPOIAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F166230)
-#define BJELONPOIAG___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F166240)
+#define BJELONPOIAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2000D200)
+#define BJELONPOIAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2000D240)
+#define BJELONPOIAG___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2000D250)
 
-inline static constexpr unsigned int BJELONPOIAG___c_TypeDefinitionIndex = 28764;
+inline static constexpr unsigned int BJELONPOIAG___c_TypeDefinitionIndex = 29524;
 
 	class BJELONPOIAG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4B350);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42EB0);
 		}
 
 		static ::System::Void _cctor()

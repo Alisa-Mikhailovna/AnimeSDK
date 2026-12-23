@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FadeOutLerpType_TypeDefinitionIndex = 72022;
+	inline static constexpr unsigned int FadeOutLerpType_TypeDefinitionIndex = 73235;
 
 	enum class FadeOutLerpType : ::System::Int32
 	{

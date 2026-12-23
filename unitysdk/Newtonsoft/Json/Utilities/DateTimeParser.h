@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Newtonsoft/Json/Utilities/ParserTimeZone.h"
 
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D591340)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSE2DIGIT_OFFSET UNITYSDK_OFFSET(0x3E751F0)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSE4DIGIT_OFFSET UNITYSDK_OFFSET(0x3E751E0)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSECHAR_OFFSET UNITYSDK_OFFSET(0x3E75280)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSEDATE_OFFSET UNITYSDK_OFFSET(0x3E75170)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSETIMEANDZONEANDWHITESPACE_OFFSET UNITYSDK_OFFSET(0x3E75180)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSETIME_OFFSET UNITYSDK_OFFSET(0x3E751C0)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSEZONE_OFFSET UNITYSDK_OFFSET(0x3E751D0)
-#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSE_OFFSET UNITYSDK_OFFSET(0x3E75160)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3D0640)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSE2DIGIT_OFFSET UNITYSDK_OFFSET(0x3EC2F40)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSE4DIGIT_OFFSET UNITYSDK_OFFSET(0x3EC2F30)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSECHAR_OFFSET UNITYSDK_OFFSET(0x3EC2FD0)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSEDATE_OFFSET UNITYSDK_OFFSET(0x3EC2EC0)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSETIMEANDZONEANDWHITESPACE_OFFSET UNITYSDK_OFFSET(0x3EC2ED0)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSETIME_OFFSET UNITYSDK_OFFSET(0x3EC2F10)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSEZONE_OFFSET UNITYSDK_OFFSET(0x3EC2F20)
+#define NEWTONSOFT_JSON_UTILITIES_DATETIMEPARSER_PARSE_OFFSET UNITYSDK_OFFSET(0x3EC2EB0)
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int DateTimeParser_TypeDefinitionIndex = 9638;
+	inline static constexpr unsigned int DateTimeParser_TypeDefinitionIndex = 9767;
 
 	struct alignas(8) DateTimeParser
 	{
@@ -32,72 +32,72 @@ namespace Newtonsoft::Json::Utilities
 		::System::Int32 _end; // 0x40
 		static ::Il2CppArray<::System::Int32>** StaticGet_Power10()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x30210);
-		}
-
-		static ::System::Int32* StaticGet_LzHH_()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA240);
-		}
-
-		static ::System::Int32* StaticGet_Lz_zz()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA244);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x2FE30);
 		}
 
 		static ::System::Int32* StaticGet_Lz_()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA248);
-		}
-
-		static ::System::Int32* StaticGet_LzHH_mm_()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA24C);
-		}
-
-		static ::System::Int32* StaticGet_LzHH_mm_ss()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA250);
-		}
-
-		static ::System::Int32* StaticGet_LzHH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA254);
-		}
-
-		static ::System::Int32* StaticGet_Lzyyyy_MM_()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA258);
-		}
-
-		static ::System::Int32* StaticGet_Lzyyyy_MM_dd()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA25C);
-		}
-
-		static ::System::Int32* StaticGet_Lzyyyy_()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA260);
-		}
-
-		static ::System::Int32* StaticGet_Lzyyyy_MM_ddT()
-		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA264);
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96E0);
 		}
 
 		static ::System::Int32* StaticGet_Lzyyyy()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA268);
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96E4);
+		}
+
+		static ::System::Int32* StaticGet_Lzyyyy_MM_dd()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96E8);
+		}
+
+		static ::System::Int32* StaticGet_LzHH_()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96EC);
+		}
+
+		static ::System::Int32* StaticGet_LzHH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96F0);
+		}
+
+		static ::System::Int32* StaticGet_LzHH_mm_ss()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96F4);
+		}
+
+		static ::System::Int32* StaticGet_Lzyyyy_MM_ddT()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96F8);
+		}
+
+		static ::System::Int32* StaticGet_Lzyyyy_MM_()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x96FC);
+		}
+
+		static ::System::Int32* StaticGet_Lzyyyy_()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x9700);
+		}
+
+		static ::System::Int32* StaticGet_LzHH_mm_()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x9704);
+		}
+
+		static ::System::Int32* StaticGet_Lz_zz()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x9708);
 		}
 
 		static ::System::Int32* StaticGet_LzHH_mm()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA26C);
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x970C);
 		}
 
 		static ::System::Int32* StaticGet_Lzyyyy_MM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0xA270);
+			return (::System::Int32*)UnitySDK::FromName("Newtonsoft.Json.Utilities", "DateTimeParser")->GetStaticField(0x9710);
 		}
 
 		static ::System::Void _cctor()

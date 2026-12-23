@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define NMGFDDJBCHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E43C510)
+#define NMGFDDJBCHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2D2F80)
 
-inline static constexpr unsigned int NMGFDDJBCHP_TypeDefinitionIndex = 25510;
+inline static constexpr unsigned int NMGFDDJBCHP_TypeDefinitionIndex = 26168;
 
 	class NMGFDDJBCHP : public ::System::Attribute
 	{

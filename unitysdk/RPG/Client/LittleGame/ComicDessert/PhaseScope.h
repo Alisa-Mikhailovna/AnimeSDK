@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int PhaseScope_TypeDefinitionIndex = 79814;
+	inline static constexpr unsigned int PhaseScope_TypeDefinitionIndex = 81395;
 
 	enum class PhaseScope : ::System::UInt32
 	{

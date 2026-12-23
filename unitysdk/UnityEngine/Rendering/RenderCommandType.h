@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int RenderCommandType_TypeDefinitionIndex = 36486;
+	inline static constexpr unsigned int RenderCommandType_TypeDefinitionIndex = 37244;
 
 	enum class RenderCommandType : ::System::Int32
 	{

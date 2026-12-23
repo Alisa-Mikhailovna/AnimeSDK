@@ -4,11 +4,11 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define NFKDMCDDEKI_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC472CC0)
-#define NFKDMCDDEKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC472BE0)
-#define NFKDMCDDEKI_GET_CMDID_OFFSET UNITYSDK_OFFSET(0xC472BD0)
+#define NFKDMCDDEKI_CTOR_1_OFFSET UNITYSDK_OFFSET(0xCC195C0)
+#define NFKDMCDDEKI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC194E0)
+#define NFKDMCDDEKI_GET_CMDID_OFFSET UNITYSDK_OFFSET(0xCC194D0)
 
-inline static constexpr unsigned int NFKDMCDDEKI_TypeDefinitionIndex = 71357;
+inline static constexpr unsigned int NFKDMCDDEKI_TypeDefinitionIndex = 72563;
 
 	class NFKDMCDDEKI : public ::System::Exception
 	{

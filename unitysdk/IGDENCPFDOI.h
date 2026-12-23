@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IGDENCPFDOI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3BB70)
+#define IGDENCPFDOI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB1470)
 
-inline static constexpr unsigned int IGDENCPFDOI_TypeDefinitionIndex = 43426;
+inline static constexpr unsigned int IGDENCPFDOI_TypeDefinitionIndex = 44074;
 
 	class IGDENCPFDOI : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_EFFECT_BGMBEATTRIGGER_BEATTRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD6E0C40)
+#define RPG_CLIENT_EFFECT_BGMBEATTRIGGER_BEATTRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE076D20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_BgmBeatTrigger_BeatTriggerConfig_TypeDefinitionIndex = 72403;
+	inline static constexpr unsigned int Effect_BgmBeatTrigger_BeatTriggerConfig_TypeDefinitionIndex = 73618;
 
 	class Effect_BgmBeatTrigger_BeatTriggerConfig : public ::System::Object
 	{

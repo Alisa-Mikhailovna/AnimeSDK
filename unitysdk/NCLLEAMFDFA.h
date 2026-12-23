@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetSpecialVisionOn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCLLEAMFDFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC39E370)
-#define NCLLEAMFDFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC39E3A0)
+#define NCLLEAMFDFA_CTOR_OFFSET UNITYSDK_OFFSET(0xCB886A0)
+#define NCLLEAMFDFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB886D0)
 
-inline static constexpr unsigned int NCLLEAMFDFA_TypeDefinitionIndex = 59842;
+inline static constexpr unsigned int NCLLEAMFDFA_TypeDefinitionIndex = 60976;
 
 	class NCLLEAMFDFA
 	{

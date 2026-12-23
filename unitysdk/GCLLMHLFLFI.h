@@ -9,17 +9,17 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define GCLLMHLFLFI_CTOR_OFFSET UNITYSDK_OFFSET(0x168BA060)
-#define GCLLMHLFLFI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x168B9E30)
-#define GCLLMHLFLFI_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x168B9D60)
+#define GCLLMHLFLFI_CTOR_OFFSET UNITYSDK_OFFSET(0x17401B20)
+#define GCLLMHLFLFI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x174018F0)
+#define GCLLMHLFLFI_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x17401880)
 
-inline static constexpr unsigned int GCLLMHLFLFI_TypeDefinitionIndex = 77865;
+inline static constexpr unsigned int GCLLMHLFLFI_TypeDefinitionIndex = 79109;
 
 	class GCLLMHLFLFI : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* ANIONDFOGOG; // 0x10
-		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x18
+		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x10
+		::UnityEngine::Transform* ANIONDFOGOG; // 0x18
 		::System::Nullable_1<::UnityEngine::Vector3> LKBCLLCFEAL; // 0x20
 		::System::Byte _padding0[0x8];
 		::RPG::MVector3 JFAGECNFHJL; // 0x30

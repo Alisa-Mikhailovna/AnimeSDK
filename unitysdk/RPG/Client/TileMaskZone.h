@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_TILEMASKZONE_CTOR_OFFSET UNITYSDK_OFFSET(0xECD3E70)
-#define RPG_CLIENT_TILEMASKZONE_EALJIEBLCHO_OFFSET UNITYSDK_OFFSET(0xECD3D70)
+#define RPG_CLIENT_TILEMASKZONE_CTOR_OFFSET UNITYSDK_OFFSET(0xF6CC2D0)
+#define RPG_CLIENT_TILEMASKZONE_EALJIEBLCHO_OFFSET UNITYSDK_OFFSET(0xF6CC1D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TileMaskZone_TypeDefinitionIndex = 72906;
+	inline static constexpr unsigned int TileMaskZone_TypeDefinitionIndex = 74121;
 
 	class TileMaskZone : public ::System::Object
 	{

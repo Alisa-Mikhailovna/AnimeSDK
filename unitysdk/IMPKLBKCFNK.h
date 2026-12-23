@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int IMPKLBKCFNK_TypeDefinitionIndex = 51023;
+inline static constexpr unsigned int IMPKLBKCFNK_TypeDefinitionIndex = 52095;
 
 	class IMPKLBKCFNK : public ::System::Object
 	{

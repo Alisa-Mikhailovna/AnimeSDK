@@ -5,23 +5,23 @@ class EPFHDFJPECH;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define AJOECLJGDKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x12DA76B0)
-#define AJOECLJGDKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA76F0)
-#define AJOECLJGDKO___C___CTOR_B__13_0_OFFSET UNITYSDK_OFFSET(0x12DA7700)
+#define AJOECLJGDKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D14DB0)
+#define AJOECLJGDKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16D14DF0)
+#define AJOECLJGDKO___C___CTOR_B__13_0_OFFSET UNITYSDK_OFFSET(0x16D14E00)
 
-inline static constexpr unsigned int AJOECLJGDKO___c_TypeDefinitionIndex = 82176;
+inline static constexpr unsigned int AJOECLJGDKO___c_TypeDefinitionIndex = 84087;
 
 	class AJOECLJGDKO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AAF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x317E0);
 		}
 
 		static ::System::Func_2<::EPFHDFJPECH*, ::System::Int32>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::EPFHDFJPECH*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AAF8);
+			return (::System::Func_2<::EPFHDFJPECH*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x317E8);
 		}
 
 		static ::System::Void _cctor()

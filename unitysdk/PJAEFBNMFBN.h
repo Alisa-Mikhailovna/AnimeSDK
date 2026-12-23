@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PJAEFBNMFBN_CTOR_OFFSET UNITYSDK_OFFSET(0xCBA00E0)
-#define PJAEFBNMFBN_NGCMBKFFGJK_1_OFFSET UNITYSDK_OFFSET(0xCB9FD00)
-#define PJAEFBNMFBN_NGCMBKFFGJK_OFFSET UNITYSDK_OFFSET(0xCB9F990)
+#define PJAEFBNMFBN_CTOR_OFFSET UNITYSDK_OFFSET(0xD3BD490)
+#define PJAEFBNMFBN_NGCMBKFFGJK_1_OFFSET UNITYSDK_OFFSET(0xD3BD0B0)
+#define PJAEFBNMFBN_NGCMBKFFGJK_OFFSET UNITYSDK_OFFSET(0xD3BCD40)
 
-inline static constexpr unsigned int PJAEFBNMFBN_TypeDefinitionIndex = 62467;
+inline static constexpr unsigned int PJAEFBNMFBN_TypeDefinitionIndex = 63628;
 
 	class PJAEFBNMFBN : public ::System::Object
 	{

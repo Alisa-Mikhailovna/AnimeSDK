@@ -3,23 +3,23 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define AKPOSITIONARRAY_ADD_OFFSET UNITYSDK_OFFSET(0x20861600)
-#define AKPOSITIONARRAY_CTOR_OFFSET UNITYSDK_OFFSET(0x20861440)
-#define AKPOSITIONARRAY_DISPOSE_OFFSET UNITYSDK_OFFSET(0x208614A0)
-#define AKPOSITIONARRAY_FINALIZE_OFFSET UNITYSDK_OFFSET(0x20861500)
-#define AKPOSITIONARRAY_GET_COUNT_OFFSET UNITYSDK_OFFSET(0x20861480)
-#define AKPOSITIONARRAY_RESET_OFFSET UNITYSDK_OFFSET(0x208615B0)
-#define AKPOSITIONARRAY_SET_COUNT_OFFSET UNITYSDK_OFFSET(0x20861490)
+#define AKPOSITIONARRAY_ADD_OFFSET UNITYSDK_OFFSET(0x21758270)
+#define AKPOSITIONARRAY_CTOR_OFFSET UNITYSDK_OFFSET(0x217580B0)
+#define AKPOSITIONARRAY_DISPOSE_OFFSET UNITYSDK_OFFSET(0x21758110)
+#define AKPOSITIONARRAY_FINALIZE_OFFSET UNITYSDK_OFFSET(0x21758170)
+#define AKPOSITIONARRAY_GET_COUNT_OFFSET UNITYSDK_OFFSET(0x217580F0)
+#define AKPOSITIONARRAY_RESET_OFFSET UNITYSDK_OFFSET(0x21758220)
+#define AKPOSITIONARRAY_SET_COUNT_OFFSET UNITYSDK_OFFSET(0x21758100)
 
-inline static constexpr unsigned int AkPositionArray_TypeDefinitionIndex = 45945;
+inline static constexpr unsigned int AkPositionArray_TypeDefinitionIndex = 46773;
 
 	class AkPositionArray : public ::System::Object
 	{
 	public:
-		::System::IntPtr m_Buffer; // 0x10
-		::System::UInt32 m_MaxCount; // 0x18
-		::System::UInt32 _Count_k__BackingField; // 0x1C
-		::System::IntPtr m_Current; // 0x20
+		::System::UInt32 m_MaxCount; // 0x10
+		::System::UInt32 _Count_k__BackingField; // 0x14
+		::System::IntPtr m_Current; // 0x18
+		::System::IntPtr m_Buffer; // 0x20
 		::System::Void _ctor(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + AKPOSITIONARRAY_CTOR_OFFSET))(this, a1);

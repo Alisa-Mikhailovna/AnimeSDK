@@ -2,7 +2,6 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MiHoYo/SDK/UIElement.h"
 namespace MiHoYo::SDK::UI { class AccountBinding; }
-namespace MiHoYo::SDK::Win { class BubbleTooltipHost; }
 namespace MiHoYo::SDK::Win { class QRCode; }
 namespace System { class Action; }
 namespace System { class String; }
@@ -14,36 +13,36 @@ namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class InputField; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D16D250)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_BACK_OFFSET UNITYSDK_OFFSET(0x1D170BD0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_BINDACCOUNT_OFFSET UNITYSDK_OFFSET(0x1D171350)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_CAPTCHARESENDCOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1D16CC00)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_CLEARCAPTCHACODE_OFFSET UNITYSDK_OFFSET(0x1D16CFC0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_CLEARINPUTACCOUNT_OFFSET UNITYSDK_OFFSET(0x1D16CE30)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_CLOSE_OFFSET UNITYSDK_OFFSET(0x1D170BF0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1715A0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_HIDE_OFFSET UNITYSDK_OFFSET(0x1D16D1E0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_INVALIDATEQRCODE_OFFSET UNITYSDK_OFFSET(0x1D16C620)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_LOADINGQRCODE_OFFSET UNITYSDK_OFFSET(0x1D16C830)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONAGREEMENTCHECKBOXTOGGLECLICKED_OFFSET UNITYSDK_OFFSET(0x1D1711F0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONCAPTCHACODEINPUTFIELDVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1D170FF0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONCAPTCHACOUNTDOWNENDS_OFFSET UNITYSDK_OFFSET(0x1D170EB0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONMAILINPUTFIELDVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1D170F20)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_REFRESHQRIMAGE_OFFSET UNITYSDK_OFFSET(0x1D171540)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_REQUESTCAPTCHACODE_OFFSET UNITYSDK_OFFSET(0x1D170C10)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_SETINPUTACCOUNT_OFFSET UNITYSDK_OFFSET(0x1D16CDE0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_SETQRIMAGE_OFFSET UNITYSDK_OFFSET(0x1D16C530)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_SETSENDCAPTCHABUTTONSTATUS_OFFSET UNITYSDK_OFFSET(0x1D16CB00)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_SHOWPRIVACYPROTOCOL_OFFSET UNITYSDK_OFFSET(0x1D171460)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_SHOWUSERAGREEMENT_OFFSET UNITYSDK_OFFSET(0x1D1713B0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_SHOW_OFFSET UNITYSDK_OFFSET(0x1D16D0D0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_STARTCAPTCHACOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1D16C8B0)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_STOPCAPTCHACOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1D16CC50)
-#define MIHOYO_SDK_UI_ACCOUNTBINDING_UPDATECAPTCHARESENDCOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1D170DE0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DFB95E0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_BACK_OFFSET UNITYSDK_OFFSET(0x1DFBCD90)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_BINDACCOUNT_OFFSET UNITYSDK_OFFSET(0x1DFBD3E0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_CAPTCHARESENDCOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1DFB8A70)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_CLEARCAPTCHACODE_OFFSET UNITYSDK_OFFSET(0x1DFB8E60)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_CLEARINPUTACCOUNT_OFFSET UNITYSDK_OFFSET(0x1DFB8CD0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_CLOSE_OFFSET UNITYSDK_OFFSET(0x1DFBCDB0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFBD630)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_HIDE_OFFSET UNITYSDK_OFFSET(0x1DFB91B0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_INVALIDATEQRCODE_OFFSET UNITYSDK_OFFSET(0x1DFB8460)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_LOADINGQRCODE_OFFSET UNITYSDK_OFFSET(0x1DFB8670)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONAGREEMENTCHECKBOXTOGGLECLICKED_OFFSET UNITYSDK_OFFSET(0x1DFBD330)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONCAPTCHACODEINPUTFIELDVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1DFBD1B0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONCAPTCHACOUNTDOWNENDS_OFFSET UNITYSDK_OFFSET(0x1DFBD070)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_ONMAILINPUTFIELDVALUECHANGED_OFFSET UNITYSDK_OFFSET(0x1DFBD0E0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_REFRESHQRIMAGE_OFFSET UNITYSDK_OFFSET(0x1DFBD5D0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_REQUESTCAPTCHACODE_OFFSET UNITYSDK_OFFSET(0x1DFBCDD0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_SETINPUTACCOUNT_OFFSET UNITYSDK_OFFSET(0x1DFB8C80)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_SETQRIMAGE_OFFSET UNITYSDK_OFFSET(0x1DFB8370)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_SETSENDCAPTCHABUTTONSTATUS_OFFSET UNITYSDK_OFFSET(0x1DFB8970)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_SHOWPRIVACYPROTOCOL_OFFSET UNITYSDK_OFFSET(0x1DFBD4F0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_SHOWUSERAGREEMENT_OFFSET UNITYSDK_OFFSET(0x1DFBD440)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_SHOW_OFFSET UNITYSDK_OFFSET(0x1DFB8F70)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_STARTCAPTCHACOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1DFB86F0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_STOPCAPTCHACOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1DFB8AC0)
+#define MIHOYO_SDK_UI_ACCOUNTBINDING_UPDATECAPTCHARESENDCOUNTDOWN_OFFSET UNITYSDK_OFFSET(0x1DFBCFA0)
 
 namespace MiHoYo::SDK::UI
 {
-	inline static constexpr unsigned int AccountBinding_TypeDefinitionIndex = 8382;
+	inline static constexpr unsigned int AccountBinding_TypeDefinitionIndex = 8441;
 
 	class AccountBinding : public ::MiHoYo::SDK::UIElement
 	{
@@ -67,34 +66,32 @@ namespace MiHoYo::SDK::UI
 		::UnityEngine::UI::Button* sendCaptchaBtn; // 0xD8
 		::UnityEngine::UI::Button* bindBtn; // 0xE0
 		::UnityEngine::UI::Button* qrRefreshBtn; // 0xE8
-		::MiHoYo::SDK::Win::BubbleTooltipHost* bubbleTooltipHost; // 0xF0
-		::UnityEngine::GameObject* bindBtnTipsObj; // 0xF8
-		::UnityEngine::GameObject* agreementCheckboxObj; // 0x100
-		::UnityEngine::GameObject* showUserAgreementObj; // 0x108
-		::UnityEngine::GameObject* showPrivacyProtocolObj; // 0x110
-		::UnityEngine::UI::InputField* mailInput; // 0x118
-		::UnityEngine::UI::InputField* captchaInput; // 0x120
-		::UnityEngine::GameObject* qrImageObj; // 0x128
-		::MiHoYo::SDK::Win::QRCode* qrCodeComponent; // 0x130
-		::UnityEngine::GameObject* qrLoadingPanelObj; // 0x138
-		::UnityEngine::GameObject* qrExpiredPanelObj; // 0x140
-		::UnityEngine::GameObject* qrStatusTipsTextObj; // 0x148
-		::System::Single resendCaptchaCountdownSeconds; // 0x150
+		::UnityEngine::GameObject* agreementCheckboxObj; // 0xF0
+		::UnityEngine::GameObject* showUserAgreementObj; // 0xF8
+		::UnityEngine::GameObject* showPrivacyProtocolObj; // 0x100
+		::UnityEngine::UI::InputField* mailInput; // 0x108
+		::UnityEngine::UI::InputField* captchaInput; // 0x110
+		::UnityEngine::GameObject* qrImageObj; // 0x118
+		::MiHoYo::SDK::Win::QRCode* qrCodeComponent; // 0x120
+		::UnityEngine::GameObject* qrLoadingPanelObj; // 0x128
+		::UnityEngine::GameObject* qrExpiredPanelObj; // 0x130
+		::UnityEngine::GameObject* qrStatusTipsTextObj; // 0x138
+		::System::Single resendCaptchaCountdownSeconds; // 0x140
 		::System::Byte _padding0[0x4];
-		::UnityEngine::Coroutine* CaptchaCountdownCoroutine; // 0x158
-		::System::String* gamertag; // 0x160
-		::System::Boolean showAgreement; // 0x168
+		::UnityEngine::Coroutine* CaptchaCountdownCoroutine; // 0x148
+		::System::String* gamertag; // 0x150
+		::System::Boolean showAgreement; // 0x158
 		::System::Byte _padding1[0x7];
-		::System::Action* OnBackBtnClicked; // 0x170
-		::System::Action* OnCloseBtnClicked; // 0x178
-		::System::Action_1<::System::String*>* OnGetCaptchaBtnClicked; // 0x180
-		::System::Action* OnShowUserAgreementClicked; // 0x188
-		::System::Action* OnShowPrivacyProtocolClicked; // 0x190
-		::System::Action_1<::System::String*>* OnBindBtnClicked; // 0x198
-		::System::Action* OnQRRefreshBtnClicked; // 0x1A0
+		::System::Action* OnBackBtnClicked; // 0x160
+		::System::Action* OnCloseBtnClicked; // 0x168
+		::System::Action_1<::System::String*>* OnGetCaptchaBtnClicked; // 0x170
+		::System::Action* OnShowUserAgreementClicked; // 0x178
+		::System::Action* OnShowPrivacyProtocolClicked; // 0x180
+		::System::Action_1<::System::String*>* OnBindBtnClicked; // 0x188
+		::System::Action* OnQRRefreshBtnClicked; // 0x190
 		static ::MiHoYo::SDK::UI::AccountBinding** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::UI::AccountBinding**)UnitySDK::FromName("MiHoYo.SDK.UI", "AccountBinding")->GetStaticField(0x1EFD0);
+			return (::MiHoYo::SDK::UI::AccountBinding**)UnitySDK::FromName("MiHoYo.SDK.UI", "AccountBinding")->GetStaticField(0x12440);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0
@@ -118,7 +115,6 @@ namespace MiHoYo::SDK::UI
 		// static const ::System::String* viewPrivacyProtocolBtnPath; // 0x0
 		// static const ::System::String* agreementCheckboxPath; // 0x0
 		// static const ::System::String* agreementCheckboxTextPath; // 0x0
-		// static const ::System::String* bindBtnTipsPath; // 0x0
 		// static const ::System::String* bindBtnPath; // 0x0
 		// static const ::System::String* bindBtnTextPath; // 0x0
 		// static const ::System::String* qrBindTitleTextPath; // 0x0

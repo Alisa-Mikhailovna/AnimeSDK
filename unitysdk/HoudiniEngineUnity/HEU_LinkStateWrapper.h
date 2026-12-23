@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_LinkStateWrapper_TypeDefinitionIndex = 41543;
+	inline static constexpr unsigned int HEU_LinkStateWrapper_TypeDefinitionIndex = 42201;
 
 	enum class HEU_LinkStateWrapper : ::System::Int32
 	{

@@ -4,20 +4,20 @@
 namespace Proto { class FloorCustomValueSnapshot; }
 namespace System { class Object; }
 
-#define PROTO_FLOORCUSTOMVALUESNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2A57C0)
-#define PROTO_FLOORCUSTOMVALUESNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2A5800)
-#define PROTO_FLOORCUSTOMVALUESNAPSHOT___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F2A5810)
+#define PROTO_FLOORCUSTOMVALUESNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2018C8D0)
+#define PROTO_FLOORCUSTOMVALUESNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2018C910)
+#define PROTO_FLOORCUSTOMVALUESNAPSHOT___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x2018C920)
 
 namespace Proto
 {
-	inline static constexpr unsigned int FloorCustomValueSnapshot___c_TypeDefinitionIndex = 26315;
+	inline static constexpr unsigned int FloorCustomValueSnapshot___c_TypeDefinitionIndex = 26973;
 
 	class FloorCustomValueSnapshot___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4D300);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2C500);
 		}
 
 		static ::System::Void _cctor()

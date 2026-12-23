@@ -3,9 +3,9 @@
 #include "unitysdk/ICBHGLKDANP.h"
 #include "unitysdk/System/Object.h"
 
-#define GLMDFAPBLJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC75620)
+#define GLMDFAPBLJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE65D0)
 
-inline static constexpr unsigned int GLMDFAPBLJL_TypeDefinitionIndex = 43244;
+inline static constexpr unsigned int GLMDFAPBLJL_TypeDefinitionIndex = 43892;
 
 	class GLMDFAPBLJL : public ::System::Object
 	{

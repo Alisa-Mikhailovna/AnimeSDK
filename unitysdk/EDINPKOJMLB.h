@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/OpenWorld/StreamingLightEnum.h"
 
-#define EDINPKOJMLB_CTOR_OFFSET UNITYSDK_OFFSET(0x140DE100)
+#define EDINPKOJMLB_CTOR_OFFSET UNITYSDK_OFFSET(0x15D09A50)
 
-inline static constexpr unsigned int EDINPKOJMLB_TypeDefinitionIndex = 76168;
+inline static constexpr unsigned int EDINPKOJMLB_TypeDefinitionIndex = 77400;
 
 	class EDINPKOJMLB
 	{

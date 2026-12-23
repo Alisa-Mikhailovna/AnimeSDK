@@ -4,10 +4,10 @@
 namespace System { class Object; }
 namespace System { class Type; }
 
-#define AHCHAMJFLEF_CTOR_OFFSET UNITYSDK_OFFSET(0xF139950)
-#define AHCHAMJFLEF_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xF1398D0)
+#define AHCHAMJFLEF_CTOR_OFFSET UNITYSDK_OFFSET(0xF580E90)
+#define AHCHAMJFLEF_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xF580E10)
 
-inline static constexpr unsigned int AHCHAMJFLEF_TypeDefinitionIndex = 75515;
+inline static constexpr unsigned int AHCHAMJFLEF_TypeDefinitionIndex = 76749;
 
 	class AHCHAMJFLEF : public ::System::Object
 	{

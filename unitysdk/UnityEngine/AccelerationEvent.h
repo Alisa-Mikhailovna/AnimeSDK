@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AccelerationEvent_TypeDefinitionIndex = 5789;
+	inline static constexpr unsigned int AccelerationEvent_TypeDefinitionIndex = 5802;
 
 	struct alignas(4) AccelerationEvent
 	{

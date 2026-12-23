@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_TOGGLEBUTTONGROUP_TOGGLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xED1E450)
+#define RPG_CLIENT_TOGGLEBUTTONGROUP_TOGGLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xF716DA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ToggleButtonGroup_ToggleEvent_TypeDefinitionIndex = 74771;
+	inline static constexpr unsigned int ToggleButtonGroup_ToggleEvent_TypeDefinitionIndex = 75991;
 
 	class ToggleButtonGroup_ToggleEvent
 	{

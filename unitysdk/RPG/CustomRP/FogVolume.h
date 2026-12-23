@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define RPG_CUSTOMRP_FOGVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDD7340)
-#define RPG_CUSTOMRP_FOGVOLUME_START_OFFSET UNITYSDK_OFFSET(0x1DDD7300)
-#define RPG_CUSTOMRP_FOGVOLUME_UPDATEPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1DDD7050)
+#define RPG_CUSTOMRP_FOGVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3F050)
+#define RPG_CUSTOMRP_FOGVOLUME_START_OFFSET UNITYSDK_OFFSET(0x1EC3F010)
+#define RPG_CUSTOMRP_FOGVOLUME_UPDATEPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1EC3ED60)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int FogVolume_TypeDefinitionIndex = 38661;
+	inline static constexpr unsigned int FogVolume_TypeDefinitionIndex = 39321;
 
 	class FogVolume : public ::UnityEngine::MonoBehaviour
 	{

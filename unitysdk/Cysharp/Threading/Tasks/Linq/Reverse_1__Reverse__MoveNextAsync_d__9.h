@@ -5,9 +5,9 @@ namespace System { class Object; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Reverse_1__Reverse__MoveNextAsync_d__9_TypeDefinitionIndex = 46579;
+	inline static constexpr unsigned int Reverse_1__Reverse__MoveNextAsync_d__9_TypeDefinitionIndex = 47407;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9>
+	template <typename T>
 	struct alignas(8) Reverse_1__Reverse__MoveNextAsync_d__9
 	{
 		::System::Int32 __1__state; // 0x0

@@ -5,20 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightFrontSpecialSPConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTFRONTSPECIALSPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93D250)
-#define RPG_GAMECORE_GRIDFIGHTFRONTSPECIALSPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93D060)
+#define RPG_GAMECORE_GRIDFIGHTFRONTSPECIALSPCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CD460)
+#define RPG_GAMECORE_GRIDFIGHTFRONTSPECIALSPCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CD270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightFrontSpecialSPConfigRow_TypeDefinitionIndex = 13642;
+	inline static constexpr unsigned int GridFightFrontSpecialSPConfigRow_TypeDefinitionIndex = 14008;
 
 	class GridFightFrontSpecialSPConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Star; // 0x10
-		::RPG::GameCore::GridFightFrontSpecialSPDisplayType SpecialSPType; // 0x14
-		::System::UInt32 InitialSpecialSP; // 0x18
-		::System::UInt32 MaxSpecialSP; // 0x1C
+		::System::UInt32 InitialSpecialSP; // 0x10
+		::System::UInt32 Star; // 0x14
+		::System::UInt32 MaxSpecialSP; // 0x18
+		::RPG::GameCore::GridFightFrontSpecialSPDisplayType SpecialSPType; // 0x1C
 		::System::UInt32 RoleID; // 0x20
 		::System::Void _ctor()
 		{

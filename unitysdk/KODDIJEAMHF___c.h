@@ -4,18 +4,18 @@
 class KODDIJEAMHF;
 namespace System { class Object; }
 
-#define KODDIJEAMHF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBEB900)
-#define KODDIJEAMHF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBEB940)
-#define KODDIJEAMHF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FBEB950)
+#define KODDIJEAMHF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AC78A0)
+#define KODDIJEAMHF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AC78E0)
+#define KODDIJEAMHF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20AC78F0)
 
-inline static constexpr unsigned int KODDIJEAMHF___c_TypeDefinitionIndex = 35619;
+inline static constexpr unsigned int KODDIJEAMHF___c_TypeDefinitionIndex = 36377;
 
 	class KODDIJEAMHF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1EBC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6990);
 		}
 
 		static ::System::Void _cctor()

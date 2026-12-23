@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NJEHIGMDALL_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E42B480)
-#define NJEHIGMDALL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E42BA00)
-#define NJEHIGMDALL_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E42B5F0)
-#define NJEHIGMDALL_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E42AF70)
-#define NJEHIGMDALL_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E42B200)
-#define NJEHIGMDALL_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E42B690)
-#define NJEHIGMDALL_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E42B6E0)
-#define NJEHIGMDALL_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E42B4C0)
-#define NJEHIGMDALL_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E42B1A0)
-#define NJEHIGMDALL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E42B330)
-#define NJEHIGMDALL_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E42B550)
-#define NJEHIGMDALL_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E42AEF0)
+#define NJEHIGMDALL_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F2C15D0)
+#define NJEHIGMDALL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2C1B50)
+#define NJEHIGMDALL_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F2C1740)
+#define NJEHIGMDALL_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F2C10C0)
+#define NJEHIGMDALL_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F2C1350)
+#define NJEHIGMDALL_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F2C17E0)
+#define NJEHIGMDALL_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F2C1830)
+#define NJEHIGMDALL_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F2C1610)
+#define NJEHIGMDALL_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F2C12F0)
+#define NJEHIGMDALL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F2C1480)
+#define NJEHIGMDALL_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F2C16A0)
+#define NJEHIGMDALL_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F2C1040)
 
-inline static constexpr unsigned int NJEHIGMDALL_TypeDefinitionIndex = 13550;
+inline static constexpr unsigned int NJEHIGMDALL_TypeDefinitionIndex = 13916;
 
 	class NJEHIGMDALL : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightLevelConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightLevelConfigRow*>**)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x4A650);
-		}
-
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x4A658);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x4A970);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x4A660);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x4A978);
 		}
 
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightLevelConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0xF2E0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightLevelConfigRow*>**)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x4A980);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0xF2E1);
+			return (::System::Boolean*)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x110C0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "NJEHIGMDALL")->GetStaticField(0x110C1);
 		}
 
 		static ::System::Void _cctor()

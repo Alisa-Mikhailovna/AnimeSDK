@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_MIRRORMENTVALLEYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE156460)
+#define RPG_CLIENT_MIRRORMENTVALLEYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEB08F50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MirrormentValleyConfig_TypeDefinitionIndex = 61328;
+	inline static constexpr unsigned int MirrormentValleyConfig_TypeDefinitionIndex = 62465;
 
 	class MirrormentValleyConfig : public ::UnityEngine::ScriptableObject
 	{

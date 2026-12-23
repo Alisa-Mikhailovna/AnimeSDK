@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_EDITORIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xD6D04D0)
+#define RPG_CLIENT_EDITORIMAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xE065890)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EditorImage_TypeDefinitionIndex = 74607;
+	inline static constexpr unsigned int EditorImage_TypeDefinitionIndex = 75819;
 
 	class EditorImage : public ::UnityEngine::MonoBehaviour
 	{

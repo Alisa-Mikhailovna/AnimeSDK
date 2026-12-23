@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class RogueBuffData; }
 
-#define NLNFLEDEKGM___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC55EDE0)
-#define NLNFLEDEKGM___C__DISPLAYCLASS11_0__GET_B__0_OFFSET UNITYSDK_OFFSET(0xC55EE60)
+#define NLNFLEDEKGM___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCD130C0)
+#define NLNFLEDEKGM___C__DISPLAYCLASS11_0__GET_B__0_OFFSET UNITYSDK_OFFSET(0xCD13140)
 
-inline static constexpr unsigned int NLNFLEDEKGM___c__DisplayClass11_0_TypeDefinitionIndex = 69135;
+inline static constexpr unsigned int NLNFLEDEKGM___c__DisplayClass11_0_TypeDefinitionIndex = 70336;
 
 	class NLNFLEDEKGM___c__DisplayClass11_0 : public ::System::Object
 	{

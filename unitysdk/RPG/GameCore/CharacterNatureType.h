@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterNatureType_TypeDefinitionIndex = 10418;
+	inline static constexpr unsigned int CharacterNatureType_TypeDefinitionIndex = 10709;
 
 	enum class CharacterNatureType : ::System::Int32
 	{

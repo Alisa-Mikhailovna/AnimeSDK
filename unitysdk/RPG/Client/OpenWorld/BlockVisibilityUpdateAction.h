@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int BlockVisibilityUpdateAction_TypeDefinitionIndex = 76051;
+	inline static constexpr unsigned int BlockVisibilityUpdateAction_TypeDefinitionIndex = 77283;
 
 	enum class BlockVisibilityUpdateAction : ::System::Int32
 	{

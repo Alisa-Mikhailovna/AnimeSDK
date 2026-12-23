@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LHGBOLGBFCF_TypeDefinitionIndex = 38164;
+inline static constexpr unsigned int LHGBOLGBFCF_TypeDefinitionIndex = 38824;
 
 	class LHGBOLGBFCF
 	{

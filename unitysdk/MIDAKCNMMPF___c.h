@@ -6,29 +6,29 @@ class IHPIHJDMOPL;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define MIDAKCNMMPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DAECFB0)
-#define MIDAKCNMMPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAECFE0)
-#define MIDAKCNMMPF___C___SORT_B__15_0_OFFSET UNITYSDK_OFFSET(0x1DAECFF0)
-#define MIDAKCNMMPF___C___SORT_B__15_1_OFFSET UNITYSDK_OFFSET(0x1DAED070)
+#define MIDAKCNMMPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E93DC10)
+#define MIDAKCNMMPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93DC50)
+#define MIDAKCNMMPF___C___SORT_B__15_0_OFFSET UNITYSDK_OFFSET(0x1E93DC60)
+#define MIDAKCNMMPF___C___SORT_B__15_1_OFFSET UNITYSDK_OFFSET(0x1E93DCE0)
 
-inline static constexpr unsigned int MIDAKCNMMPF___c_TypeDefinitionIndex = 44623;
+inline static constexpr unsigned int MIDAKCNMMPF___c_TypeDefinitionIndex = 45281;
 
 	class MIDAKCNMMPF___c : public ::System::Object
 	{
 	public:
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28E40);
+		}
+
 		static ::System::Comparison_1<::GFIMNLJALNN*>** StaticGet___9__15_1()
 		{
-			return (::System::Comparison_1<::GFIMNLJALNN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x508C0);
+			return (::System::Comparison_1<::GFIMNLJALNN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28E48);
 		}
 
 		static ::System::Comparison_1<::IHPIHJDMOPL*>** StaticGet___9__15_0()
 		{
-			return (::System::Comparison_1<::IHPIHJDMOPL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x508C8);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x508D0);
+			return (::System::Comparison_1<::IHPIHJDMOPL*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28E50);
 		}
 
 		static ::System::Void _cctor()

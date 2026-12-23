@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SDFTextType_TypeDefinitionIndex = 72688;
+	inline static constexpr unsigned int SDFTextType_TypeDefinitionIndex = 73903;
 
 	enum class SDFTextType : ::System::Int32
 	{

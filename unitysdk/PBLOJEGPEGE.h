@@ -3,11 +3,11 @@
 namespace RPG::GameCore { class LockCurrentSceneTransferAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBLOJEGPEGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F9250)
-#define PBLOJEGPEGE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC8F9350)
-#define PBLOJEGPEGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8F9280)
+#define PBLOJEGPEGE_CTOR_OFFSET UNITYSDK_OFFSET(0xD1085E0)
+#define PBLOJEGPEGE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD1086E0)
+#define PBLOJEGPEGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD108610)
 
-inline static constexpr unsigned int PBLOJEGPEGE_TypeDefinitionIndex = 54143;
+inline static constexpr unsigned int PBLOJEGPEGE_TypeDefinitionIndex = 55272;
 
 	class PBLOJEGPEGE
 	{

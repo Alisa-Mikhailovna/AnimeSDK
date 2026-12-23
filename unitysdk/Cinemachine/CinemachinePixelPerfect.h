@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define CINEMACHINE_CINEMACHINEPIXELPERFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x174E0920)
+#define CINEMACHINE_CINEMACHINEPIXELPERFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x17DDAA00)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachinePixelPerfect_TypeDefinitionIndex = 40676;
+	inline static constexpr unsigned int CinemachinePixelPerfect_TypeDefinitionIndex = 41335;
 
 	class CinemachinePixelPerfect : public ::UnityEngine::MonoBehaviour
 	{

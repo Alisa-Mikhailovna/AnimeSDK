@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByIsInPosition; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EEPNFKKGIAP_CTOR_OFFSET UNITYSDK_OFFSET(0x14802E40)
-#define EEPNFKKGIAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14802E70)
+#define EEPNFKKGIAP_CTOR_OFFSET UNITYSDK_OFFSET(0x162DB4B0)
+#define EEPNFKKGIAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162DB4E0)
 
-inline static constexpr unsigned int EEPNFKKGIAP_TypeDefinitionIndex = 55629;
+inline static constexpr unsigned int EEPNFKKGIAP_TypeDefinitionIndex = 56758;
 
 	class EEPNFKKGIAP
 	{

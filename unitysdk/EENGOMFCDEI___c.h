@@ -5,41 +5,41 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define EENGOMFCDEI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D77D790)
-#define EENGOMFCDEI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D77D7D0)
-#define EENGOMFCDEI___C__CONVERTANDSETCATS_B__29_0_OFFSET UNITYSDK_OFFSET(0x1D77D820)
-#define EENGOMFCDEI___C__CONVERTANDSETEFFECTS_B__30_0_OFFSET UNITYSDK_OFFSET(0x1D77D860)
-#define EENGOMFCDEI___C__CONVERTANDSETSECTIONREGIONS_B__28_0_OFFSET UNITYSDK_OFFSET(0x1D77D7E0)
-#define EENGOMFCDEI___C__CONVERTANDSETSPARKLE_B__31_0_OFFSET UNITYSDK_OFFSET(0x1D77D8A0)
+#define EENGOMFCDEI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5C0810)
+#define EENGOMFCDEI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C0850)
+#define EENGOMFCDEI___C__CONVERTANDSETCATS_B__29_0_OFFSET UNITYSDK_OFFSET(0x1E5C08A0)
+#define EENGOMFCDEI___C__CONVERTANDSETEFFECTS_B__30_0_OFFSET UNITYSDK_OFFSET(0x1E5C08E0)
+#define EENGOMFCDEI___C__CONVERTANDSETSECTIONREGIONS_B__28_0_OFFSET UNITYSDK_OFFSET(0x1E5C0860)
+#define EENGOMFCDEI___C__CONVERTANDSETSPARKLE_B__31_0_OFFSET UNITYSDK_OFFSET(0x1E5C0920)
 
-inline static constexpr unsigned int EENGOMFCDEI___c_TypeDefinitionIndex = 38379;
+inline static constexpr unsigned int EENGOMFCDEI___c_TypeDefinitionIndex = 39039;
 
 	class EENGOMFCDEI___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::String*, ::System::UInt32>** StaticGet___9__31_0()
-		{
-			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x695C0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x695C8);
-		}
-
-		static ::System::Func_2<::System::String*, ::System::UInt32>** StaticGet___9__28_0()
-		{
-			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x695D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D640);
 		}
 
 		static ::System::Func_2<::System::String*, ::System::UInt32>** StaticGet___9__30_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x695D8);
+			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D648);
 		}
 
 		static ::System::Func_2<::System::String*, ::System::UInt32>** StaticGet___9__29_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x695E0);
+			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D650);
+		}
+
+		static ::System::Func_2<::System::String*, ::System::UInt32>** StaticGet___9__28_0()
+		{
+			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D658);
+		}
+
+		static ::System::Func_2<::System::String*, ::System::UInt32>** StaticGet___9__31_0()
+		{
+			return (::System::Func_2<::System::String*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D660);
 		}
 
 		static ::System::Void _cctor()

@@ -4,16 +4,16 @@
 class LEGNLMENMJK;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define AMMDFFDGLMM_CTOR_OFFSET UNITYSDK_OFFSET(0x163F45B0)
-#define AMMDFFDGLMM_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x163F4540)
+#define AMMDFFDGLMM_CTOR_OFFSET UNITYSDK_OFFSET(0x170A0370)
+#define AMMDFFDGLMM_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x170A0300)
 
-inline static constexpr unsigned int AMMDFFDGLMM_TypeDefinitionIndex = 78580;
+inline static constexpr unsigned int AMMDFFDGLMM_TypeDefinitionIndex = 79825;
 
 	class AMMDFFDGLMM : public ::MLKDDLHNNHH
 	{
 	public:
-		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x20
-		::LEGNLMENMJK* OHONDHAAHEE; // 0x28
+		::LEGNLMENMJK* OHONDHAAHEE; // 0x20
+		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x28
 		::System::Void _ctor(::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* a1, ::LEGNLMENMJK* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ChenLingBattle::ChenLingBattleGameContext*, ::LEGNLMENMJK*))((::PBYTE)hIl2Cpp + AMMDFFDGLMM_CTOR_OFFSET))(this, a1, a2);

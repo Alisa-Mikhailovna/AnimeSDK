@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class WaitAnimState; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA5F20)
-#define RPG_GAMECORE_WAITANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEA5F80)
-#define RPG_GAMECORE_WAITANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA5EA0)
+#define RPG_GAMECORE_WAITANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4FEF0)
+#define RPG_GAMECORE_WAITANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD4FF50)
+#define RPG_GAMECORE_WAITANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD4FE70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitAnimState_TypeDefinitionIndex = 23301;
+	inline static constexpr unsigned int WaitAnimState_TypeDefinitionIndex = 23949;
 
 	class WaitAnimState : public ::RPG::GameCore::TaskConfig
 	{

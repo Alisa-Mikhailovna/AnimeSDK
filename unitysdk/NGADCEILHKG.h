@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UseSkillOneMore; }
 
-#define NGADCEILHKG_CTOR_OFFSET UNITYSDK_OFFSET(0xC476F90)
-#define NGADCEILHKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC476FC0)
+#define NGADCEILHKG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1D8B0)
+#define NGADCEILHKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC1D8E0)
 
-inline static constexpr unsigned int NGADCEILHKG_TypeDefinitionIndex = 56998;
+inline static constexpr unsigned int NGADCEILHKG_TypeDefinitionIndex = 58127;
 
 	class NGADCEILHKG
 	{

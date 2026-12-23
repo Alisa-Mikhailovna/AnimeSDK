@@ -4,9 +4,9 @@
 class KBLELMJDBEA;
 class MFKLCJHKNBK;
 
-#define OOEKGCFMFBP_CTOR_OFFSET UNITYSDK_OFFSET(0xC879000)
+#define OOEKGCFMFBP_CTOR_OFFSET UNITYSDK_OFFSET(0xD07CCD0)
 
-inline static constexpr unsigned int OOEKGCFMFBP_TypeDefinitionIndex = 78079;
+inline static constexpr unsigned int OOEKGCFMFBP_TypeDefinitionIndex = 79324;
 
 	class OOEKGCFMFBP : public ::DJJKNHPLHDI
 	{

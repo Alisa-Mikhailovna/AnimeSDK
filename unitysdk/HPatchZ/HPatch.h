@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HPATCHZ_HPATCH_CTOR_OFFSET UNITYSDK_OFFSET(0xB58A730)
-#define HPATCHZ_HPATCH_HPATCHZ_OFFSET UNITYSDK_OFFSET(0xB58A630)
-#define HPATCHZ_HPATCH_PATCH_OFFSET UNITYSDK_OFFSET(0xB58A720)
+#define HPATCHZ_HPATCH_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C1790)
+#define HPATCHZ_HPATCH_HPATCHZ_OFFSET UNITYSDK_OFFSET(0xB8C1690)
+#define HPATCHZ_HPATCH_PATCH_OFFSET UNITYSDK_OFFSET(0xB8C1780)
 
 namespace HPatchZ
 {
-	inline static constexpr unsigned int HPatch_TypeDefinitionIndex = 48021;
+	inline static constexpr unsigned int HPatch_TypeDefinitionIndex = 48867;
 
 	class HPatch : public ::System::Object
 	{

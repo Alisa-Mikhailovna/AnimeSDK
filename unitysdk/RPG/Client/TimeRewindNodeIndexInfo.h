@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_TIMEREWINDNODEINDEXINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xECEE190)
+#define RPG_CLIENT_TIMEREWINDNODEINDEXINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF6E6870)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindNodeIndexInfo_TypeDefinitionIndex = 65209;
+	inline static constexpr unsigned int TimeRewindNodeIndexInfo_TypeDefinitionIndex = 66393;
 
 	class TimeRewindNodeIndexInfo : public ::System::Object
 	{

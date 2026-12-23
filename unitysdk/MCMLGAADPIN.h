@@ -8,13 +8,13 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MCMLGAADPIN_CMDKBLLNMIB_OFFSET UNITYSDK_OFFSET(0xC135AD0)
-#define MCMLGAADPIN_CTOR_OFFSET UNITYSDK_OFFSET(0xC135B70)
-#define MCMLGAADPIN_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xC135460)
-#define MCMLGAADPIN_HHNFFFMBIKD_OFFSET UNITYSDK_OFFSET(0xC135570)
-#define MCMLGAADPIN_IKAOEJBFJJB_OFFSET UNITYSDK_OFFSET(0xC135A80)
+#define MCMLGAADPIN_CMDKBLLNMIB_OFFSET UNITYSDK_OFFSET(0xC8B6530)
+#define MCMLGAADPIN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B65D0)
+#define MCMLGAADPIN_FLFLCMEJEPM_OFFSET UNITYSDK_OFFSET(0xC8B5EC0)
+#define MCMLGAADPIN_HHNFFFMBIKD_OFFSET UNITYSDK_OFFSET(0xC8B5FD0)
+#define MCMLGAADPIN_IKAOEJBFJJB_OFFSET UNITYSDK_OFFSET(0xC8B64E0)
 
-inline static constexpr unsigned int MCMLGAADPIN_TypeDefinitionIndex = 77158;
+inline static constexpr unsigned int MCMLGAADPIN_TypeDefinitionIndex = 78402;
 
 	class MCMLGAADPIN : public ::System::Object
 	{

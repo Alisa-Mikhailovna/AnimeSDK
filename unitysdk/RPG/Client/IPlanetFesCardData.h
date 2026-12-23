@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IPlanetFesCardData_TypeDefinitionIndex = 68501;
+	inline static constexpr unsigned int IPlanetFesCardData_TypeDefinitionIndex = 69693;
 
 	class IPlanetFesCardData
 	{

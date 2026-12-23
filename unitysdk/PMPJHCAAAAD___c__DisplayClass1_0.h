@@ -3,10 +3,10 @@
 #include "unitysdk/BAMIOFOKCEB.h"
 #include "unitysdk/System/Object.h"
 
-#define PMPJHCAAAAD___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC5A340)
-#define PMPJHCAAAAD___C__DISPLAYCLASS1_0__PLAYPENDING_B__0_OFFSET UNITYSDK_OFFSET(0xCC5A3D0)
+#define PMPJHCAAAAD___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD484E00)
+#define PMPJHCAAAAD___C__DISPLAYCLASS1_0__PLAYPENDING_B__0_OFFSET UNITYSDK_OFFSET(0xD484E90)
 
-inline static constexpr unsigned int PMPJHCAAAAD___c__DisplayClass1_0_TypeDefinitionIndex = 77125;
+inline static constexpr unsigned int PMPJHCAAAAD___c__DisplayClass1_0_TypeDefinitionIndex = 78369;
 
 	class PMPJHCAAAAD___c__DisplayClass1_0 : public ::System::Object
 	{

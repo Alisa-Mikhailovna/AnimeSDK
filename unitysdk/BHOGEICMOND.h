@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HIECHPAKPFL;
 
-#define BHOGEICMOND_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BB10)
+#define BHOGEICMOND_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889AA0)
 
-inline static constexpr unsigned int BHOGEICMOND_TypeDefinitionIndex = 44205;
+inline static constexpr unsigned int BHOGEICMOND_TypeDefinitionIndex = 44863;
 
 	class BHOGEICMOND : public ::System::Object
 	{

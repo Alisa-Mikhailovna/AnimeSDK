@@ -4,7 +4,7 @@ class LELCKJPOPAO;
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigDataPoolDictionaryKeysPoolMember_2_TypeDefinitionIndex = 10792;
+	inline static constexpr unsigned int ConfigDataPoolDictionaryKeysPoolMember_2_TypeDefinitionIndex = 11083;
 
 	template <typename T1, typename T2>
 	struct alignas(8) ConfigDataPoolDictionaryKeysPoolMember_2

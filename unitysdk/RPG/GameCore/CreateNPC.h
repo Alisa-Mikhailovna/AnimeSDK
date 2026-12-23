@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class NpcEntityInfo; }
 
-#define RPG_GAMECORE_CREATENPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F6040)
-#define RPG_GAMECORE_CREATENPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F6050)
-#define RPG_GAMECORE_CREATENPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F6010)
+#define RPG_GAMECORE_CREATENPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B5CA0)
+#define RPG_GAMECORE_CREATENPC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B5CB0)
+#define RPG_GAMECORE_CREATENPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B5C70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateNPC_TypeDefinitionIndex = 22335;
+	inline static constexpr unsigned int CreateNPC_TypeDefinitionIndex = 22982;
 
 	class CreateNPC : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class DamageStance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PMPLHCFJCMB_CTOR_OFFSET UNITYSDK_OFFSET(0xCC5A560)
-#define PMPLHCFJCMB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC5A570)
-#define PMPLHCFJCMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC5A5B0)
-#define PMPLHCFJCMB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC5AFB0)
-#define PMPLHCFJCMB_TICK_OFFSET UNITYSDK_OFFSET(0xCC5B000)
+#define PMPLHCFJCMB_CTOR_OFFSET UNITYSDK_OFFSET(0xD485020)
+#define PMPLHCFJCMB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD485030)
+#define PMPLHCFJCMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD485070)
+#define PMPLHCFJCMB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD485A70)
+#define PMPLHCFJCMB_TICK_OFFSET UNITYSDK_OFFSET(0xD485AC0)
 
-inline static constexpr unsigned int PMPLHCFJCMB_TypeDefinitionIndex = 56163;
+inline static constexpr unsigned int PMPLHCFJCMB_TypeDefinitionIndex = 57292;
 
 	class PMPLHCFJCMB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::DamageStance* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::DamageStance* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DamageStance* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::DamageStance*))((::PBYTE)hIl2Cpp + PMPLHCFJCMB_CTOR_OFFSET))(this, a1, a2);

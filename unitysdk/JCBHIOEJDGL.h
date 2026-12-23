@@ -3,10 +3,10 @@
 #include "unitysdk/GEJKIKIKHFK.h"
 namespace RPG::GameCore { class ChimeraEvaluationCondition; }
 
-#define JCBHIOEJDGL_AMPLNFFNNJI_OFFSET UNITYSDK_OFFSET(0xB8B2D10)
-#define JCBHIOEJDGL_CTOR_OFFSET UNITYSDK_OFFSET(0xB8B2D00)
+#define JCBHIOEJDGL_AMPLNFFNNJI_OFFSET UNITYSDK_OFFSET(0xBF8F3F0)
+#define JCBHIOEJDGL_CTOR_OFFSET UNITYSDK_OFFSET(0xBF8F3E0)
 
-inline static constexpr unsigned int JCBHIOEJDGL_TypeDefinitionIndex = 64916;
+inline static constexpr unsigned int JCBHIOEJDGL_TypeDefinitionIndex = 66100;
 
 	class JCBHIOEJDGL : public ::GEJKIKIKHFK
 	{

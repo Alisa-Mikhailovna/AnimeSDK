@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AnimParamRangeEntry; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ANIMPARAMRANGEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E612DC0)
-#define RPG_GAMECORE_ANIMPARAMRANGEENTRY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E612C70)
+#define RPG_GAMECORE_ANIMPARAMRANGEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AD7F0)
+#define RPG_GAMECORE_ANIMPARAMRANGEENTRY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4AD6A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimParamRangeEntry_TypeDefinitionIndex = 16452;
+	inline static constexpr unsigned int AnimParamRangeEntry_TypeDefinitionIndex = 16883;
 
 	class AnimParamRangeEntry : public ::RPG::GameCore::JsonConfig
 	{

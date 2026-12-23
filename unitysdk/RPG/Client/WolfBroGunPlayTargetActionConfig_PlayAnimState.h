@@ -4,12 +4,12 @@
 class JNKPPLPLFOM;
 namespace System { class String; }
 
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_PLAYANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xEF34D20)
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_PLAYANIMSTATE_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xEF34CA0)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_PLAYANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xF92B690)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_PLAYANIMSTATE_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xF92B610)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_PlayAnimState_TypeDefinitionIndex = 70668;
+	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_PlayAnimState_TypeDefinitionIndex = 71870;
 
 	class WolfBroGunPlayTargetActionConfig_PlayAnimState : public ::RPG::Client::WolfBroGunPlayTargetActionConfig
 	{

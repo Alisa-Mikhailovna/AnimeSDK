@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyMtCategoryScoreRow; }
 
-#define RPG_GAMECORE_TRAINPARTYMTCATEGORYSCOREROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE462A0)
-#define RPG_GAMECORE_TRAINPARTYMTCATEGORYSCOREROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE46130)
+#define RPG_GAMECORE_TRAINPARTYMTCATEGORYSCOREROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF00F0)
+#define RPG_GAMECORE_TRAINPARTYMTCATEGORYSCOREROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCEFF80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyMtCategoryScoreRow_TypeDefinitionIndex = 15488;
+	inline static constexpr unsigned int TrainPartyMtCategoryScoreRow_TypeDefinitionIndex = 15858;
 
 	class TrainPartyMtCategoryScoreRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Level; // 0x10
+		::System::UInt32 CategoryID; // 0x10
 		::System::UInt32 Ratio; // 0x14
-		::System::UInt32 CategoryID; // 0x18
+		::System::UInt32 Level; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TRAINPARTYMTCATEGORYSCOREROW_CTOR_OFFSET))(this);

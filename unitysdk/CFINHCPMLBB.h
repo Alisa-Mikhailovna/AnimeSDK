@@ -2,15 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CFINHCPMLBB_CTOR_OFFSET UNITYSDK_OFFSET(0xD5FC8C0)
+#define CFINHCPMLBB_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE9750)
 
-inline static constexpr unsigned int CFINHCPMLBB_TypeDefinitionIndex = 71634;
+inline static constexpr unsigned int CFINHCPMLBB_TypeDefinitionIndex = 72845;
 
 	class CFINHCPMLBB : public ::System::Object
 	{
 	public:
-		::System::Single NJMDINEDIJC; // 0x10
-		::System::Boolean KIIGHBPPBHP; // 0x14
+		::System::Boolean KIIGHBPPBHP; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Single NJMDINEDIJC; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CFINHCPMLBB_CTOR_OFFSET))(this);

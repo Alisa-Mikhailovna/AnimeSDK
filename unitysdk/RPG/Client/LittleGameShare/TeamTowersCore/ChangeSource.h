@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::TeamTowersCore
 {
-	inline static constexpr unsigned int ChangeSource_TypeDefinitionIndex = 38019;
+	inline static constexpr unsigned int ChangeSource_TypeDefinitionIndex = 38679;
 
 	enum class ChangeSource : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PenaconyEndmostChronicleOpenType_TypeDefinitionIndex = 68031;
+	inline static constexpr unsigned int PenaconyEndmostChronicleOpenType_TypeDefinitionIndex = 69223;
 
 	enum class PenaconyEndmostChronicleOpenType : ::System::Int32
 	{

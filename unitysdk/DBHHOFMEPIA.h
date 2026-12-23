@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetTargetAlertValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBHHOFMEPIA_CTOR_OFFSET UNITYSDK_OFFSET(0xEB83FD0)
-#define DBHHOFMEPIA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEB84000)
+#define DBHHOFMEPIA_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D5050)
+#define DBHHOFMEPIA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5D5080)
 
-inline static constexpr unsigned int DBHHOFMEPIA_TypeDefinitionIndex = 53608;
+inline static constexpr unsigned int DBHHOFMEPIA_TypeDefinitionIndex = 54721;
 
 	class DBHHOFMEPIA
 	{

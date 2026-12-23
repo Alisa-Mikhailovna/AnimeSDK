@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingEffectType_TypeDefinitionIndex = 11050;
+	inline static constexpr unsigned int ChenLingEffectType_TypeDefinitionIndex = 11382;
 
 	enum class ChenLingEffectType : ::System::Int32
 	{

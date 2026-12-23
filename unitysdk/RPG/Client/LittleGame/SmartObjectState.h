@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int SmartObjectState_TypeDefinitionIndex = 42980;
+	inline static constexpr unsigned int SmartObjectState_TypeDefinitionIndex = 43626;
 
 	enum class SmartObjectState : ::System::Int32
 	{

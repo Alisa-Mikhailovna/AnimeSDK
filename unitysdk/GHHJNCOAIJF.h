@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class GHHJNCOAIJF;
-class GHHJNCOAIJF_KKHGKLOBDFN;
+class GHHJNCOAIJF_BEEPCBDDKNG;
 class IHGIENOHBMJ;
 namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 namespace System { class Exception; }
@@ -13,49 +13,49 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Net::Http { class HttpMethod; }
 
-#define GHHJNCOAIJF_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x169594A0)
-#define GHHJNCOAIJF_AFFMBPJJMGP_OFFSET UNITYSDK_OFFSET(0x1695AD60)
-#define GHHJNCOAIJF_AFPJKIGBFCD_OFFSET UNITYSDK_OFFSET(0x1695AFA0)
-#define GHHJNCOAIJF_AMFEFIDDMDA_OFFSET UNITYSDK_OFFSET(0x16959E10)
-#define GHHJNCOAIJF_BHEGPAJAJPB_OFFSET UNITYSDK_OFFSET(0x16959F50)
-#define GHHJNCOAIJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1695B050)
-#define GHHJNCOAIJF_CLMNLLDMMCA_OFFSET UNITYSDK_OFFSET(0x1695A880)
-#define GHHJNCOAIJF_CTOR_OFFSET UNITYSDK_OFFSET(0x169595C0)
-#define GHHJNCOAIJF_DHPNOPLKIMD_OFFSET UNITYSDK_OFFSET(0x1695A980)
-#define GHHJNCOAIJF_DIOBAIFJLCK_OFFSET UNITYSDK_OFFSET(0x1695A0A0)
-#define GHHJNCOAIJF_EAGMMONDLPP_OFFSET UNITYSDK_OFFSET(0x1695AD10)
-#define GHHJNCOAIJF_GET_BASEURL_OFFSET UNITYSDK_OFFSET(0x1695AF40)
-#define GHHJNCOAIJF_GET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x1695AF80)
-#define GHHJNCOAIJF_GET_METHOD_OFFSET UNITYSDK_OFFSET(0x1695AF50)
-#define GHHJNCOAIJF_GET_RAWBODY_OFFSET UNITYSDK_OFFSET(0x1695AF60)
-#define GHHJNCOAIJF_IDOCGNIBDFE_OFFSET UNITYSDK_OFFSET(0x1695A260)
-#define GHHJNCOAIJF_ILCNHCNOHMM_OFFSET UNITYSDK_OFFSET(0x1695A930)
-#define GHHJNCOAIJF_JHMOBDBNAEO_OFFSET UNITYSDK_OFFSET(0x1695A640)
-#define GHHJNCOAIJF_NFPOGGJPJCJ_OFFSET UNITYSDK_OFFSET(0x1695A140)
-#define GHHJNCOAIJF_OGFJPEGHALI_OFFSET UNITYSDK_OFFSET(0x1695AED0)
-#define GHHJNCOAIJF_SET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x1695AF90)
-#define GHHJNCOAIJF_SET_RAWBODY_OFFSET UNITYSDK_OFFSET(0x1695AF70)
+#define GHHJNCOAIJF_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x174ADB00)
+#define GHHJNCOAIJF_AFFMBPJJMGP_OFFSET UNITYSDK_OFFSET(0x174AF390)
+#define GHHJNCOAIJF_AFPJKIGBFCD_OFFSET UNITYSDK_OFFSET(0x174AF5D0)
+#define GHHJNCOAIJF_AMFEFIDDMDA_OFFSET UNITYSDK_OFFSET(0x174AE470)
+#define GHHJNCOAIJF_BHEGPAJAJPB_OFFSET UNITYSDK_OFFSET(0x174AE5B0)
+#define GHHJNCOAIJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x174AF680)
+#define GHHJNCOAIJF_CLMNLLDMMCA_OFFSET UNITYSDK_OFFSET(0x174AEEE0)
+#define GHHJNCOAIJF_CTOR_OFFSET UNITYSDK_OFFSET(0x174ADC20)
+#define GHHJNCOAIJF_DHPNOPLKIMD_OFFSET UNITYSDK_OFFSET(0x174AEFE0)
+#define GHHJNCOAIJF_DIOBAIFJLCK_OFFSET UNITYSDK_OFFSET(0x174AE700)
+#define GHHJNCOAIJF_EAGMMONDLPP_OFFSET UNITYSDK_OFFSET(0x174AF340)
+#define GHHJNCOAIJF_GET_BASEURL_OFFSET UNITYSDK_OFFSET(0x174AF570)
+#define GHHJNCOAIJF_GET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x174AF5B0)
+#define GHHJNCOAIJF_GET_METHOD_OFFSET UNITYSDK_OFFSET(0x174AF580)
+#define GHHJNCOAIJF_GET_RAWBODY_OFFSET UNITYSDK_OFFSET(0x174AF590)
+#define GHHJNCOAIJF_IDOCGNIBDFE_OFFSET UNITYSDK_OFFSET(0x174AE8C0)
+#define GHHJNCOAIJF_ILCNHCNOHMM_OFFSET UNITYSDK_OFFSET(0x174AEF90)
+#define GHHJNCOAIJF_JHMOBDBNAEO_OFFSET UNITYSDK_OFFSET(0x174AECA0)
+#define GHHJNCOAIJF_NFPOGGJPJCJ_OFFSET UNITYSDK_OFFSET(0x174AE7A0)
+#define GHHJNCOAIJF_OGFJPEGHALI_OFFSET UNITYSDK_OFFSET(0x174AF500)
+#define GHHJNCOAIJF_SET_CONTENTTYPE_OFFSET UNITYSDK_OFFSET(0x174AF5C0)
+#define GHHJNCOAIJF_SET_RAWBODY_OFFSET UNITYSDK_OFFSET(0x174AF5A0)
 
-inline static constexpr unsigned int GHHJNCOAIJF_TypeDefinitionIndex = 71303;
+inline static constexpr unsigned int GHHJNCOAIJF_TypeDefinitionIndex = 72509;
 
 	class GHHJNCOAIJF : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* LADKLBIOMNC; // 0x10
 		::System::Collections::Generic::HashSet_1<::System::String*>* LHPFMJGEFKH; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* NIGJPLGBKAM; // 0x20
-		::System::String* _ContentType_k__BackingField; // 0x28
-		::System::Net::Http::HttpMethod* _Method_k__BackingField; // 0x30
-		::Il2CppArray<::System::Byte>* _RawBody_k__BackingField; // 0x38
-		::System::String* _BaseUrl_k__BackingField; // 0x40
+		::System::String* _ContentType_k__BackingField; // 0x20
+		::System::String* _BaseUrl_k__BackingField; // 0x28
+		::Il2CppArray<::System::Byte>* _RawBody_k__BackingField; // 0x30
+		::System::Net::Http::HttpMethod* _Method_k__BackingField; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>* NIGJPLGBKAM; // 0x40
 		static ::System::String** StaticGet_JCOPHLOOHFO()
 		{
-			return (::System::String**)UnitySDK::FromName("", "GHHJNCOAIJF")->GetStaticField(0x68800);
+			return (::System::String**)UnitySDK::FromName("", "GHHJNCOAIJF")->GetStaticField(0x614B0);
 		}
 
 		static ::System::Collections::Generic::HashSet_1<::System::String*>** StaticGet_KNFOMCANJNH()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "GHHJNCOAIJF")->GetStaticField(0x68808);
+			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "GHHJNCOAIJF")->GetStaticField(0x614B8);
 		}
 
 		::System::Void _ctor(::System::String* a1, ::System::Net::Http::HttpMethod* a2)
@@ -88,14 +88,14 @@ inline static constexpr unsigned int GHHJNCOAIJF_TypeDefinitionIndex = 71303;
 			return ((::System::Void(*)(::PVOID, ::System::Exception*))((::PBYTE)hIl2Cpp + GHHJNCOAIJF_NFPOGGJPJCJ_OFFSET))(this, a1);
 		}
 
-		::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>* IDOCGNIBDFE(::GHHJNCOAIJF_KKHGKLOBDFN* a1)
+		::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>* IDOCGNIBDFE(::GHHJNCOAIJF_BEEPCBDDKNG* a1)
 		{
-			return ((::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>*(*)(::PVOID, ::GHHJNCOAIJF_KKHGKLOBDFN*))((::PBYTE)hIl2Cpp + GHHJNCOAIJF_IDOCGNIBDFE_OFFSET))(this, a1);
+			return ((::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>*(*)(::PVOID, ::GHHJNCOAIJF_BEEPCBDDKNG*))((::PBYTE)hIl2Cpp + GHHJNCOAIJF_IDOCGNIBDFE_OFFSET))(this, a1);
 		}
 
-		::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>* JHMOBDBNAEO(::System::UInt32 a1, ::GHHJNCOAIJF_KKHGKLOBDFN* a2)
+		::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>* JHMOBDBNAEO(::System::UInt32 a1, ::GHHJNCOAIJF_BEEPCBDDKNG* a2)
 		{
-			return ((::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>*(*)(::PVOID, ::System::UInt32, ::GHHJNCOAIJF_KKHGKLOBDFN*))((::PBYTE)hIl2Cpp + GHHJNCOAIJF_JHMOBDBNAEO_OFFSET))(this, a1, a2);
+			return ((::RPG::Client::Promises::IPromise_1<::IHGIENOHBMJ*>*(*)(::PVOID, ::System::UInt32, ::GHHJNCOAIJF_BEEPCBDDKNG*))((::PBYTE)hIl2Cpp + GHHJNCOAIJF_JHMOBDBNAEO_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void BHEGPAJAJPB(::System::Object* a1)

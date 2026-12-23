@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_DOFTIMELINEEFFECTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xF3FE920)
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_DOFTIMELINEEFFECTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3FEA90)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_DOFTIMELINEEFFECTTRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xFDD4580)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_DOFTIMELINEEFFECTTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDD46F0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int DOFTimelineEffectTrack_TypeDefinitionIndex = 49610;
+	inline static constexpr unsigned int DOFTimelineEffectTrack_TypeDefinitionIndex = 50472;
 
 	class DOFTimelineEffectTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

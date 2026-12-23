@@ -10,11 +10,11 @@ namespace RPG::Client::LittleGame::FourRotateVoxel { template <typename T> class
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DFJHNEJLDPG_APLLCIPBJFH_OFFSET UNITYSDK_OFFSET(0x1DBEBD20)
-#define DFJHNEJLDPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEBD80)
-#define DFJHNEJLDPG_EJGKNIJIMLH_OFFSET UNITYSDK_OFFSET(0x1DBEBCD0)
+#define DFJHNEJLDPG_APLLCIPBJFH_OFFSET UNITYSDK_OFFSET(0x1EA5BAB0)
+#define DFJHNEJLDPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5BB10)
+#define DFJHNEJLDPG_EJGKNIJIMLH_OFFSET UNITYSDK_OFFSET(0x1EA5BA60)
 
-inline static constexpr unsigned int DFJHNEJLDPG_TypeDefinitionIndex = 44158;
+inline static constexpr unsigned int DFJHNEJLDPG_TypeDefinitionIndex = 44816;
 
 	class DFJHNEJLDPG : public ::System::Object
 	{
@@ -22,15 +22,15 @@ inline static constexpr unsigned int DFJHNEJLDPG_TypeDefinitionIndex = 44158;
 		::INMMPMDELKE* OFHDAHHPNPJ; // 0x10
 		::System::Collections::Generic::HashSet_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord>* JAGJDMEHJDM; // 0x18
 		::System::Collections::Generic::List_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelLayerBase_1<::DNFFEFPKDPC*>*>* DKMKPJDKHPP; // 0x20
-		::System::Int32 MOGHLGBCKFA; // 0x28
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewDirection LJDHGFECMHJ; // 0x2C
-		::System::Boolean PGMNHIPKCMD; // 0x30
-		::System::Boolean AOCKKNBBKPB; // 0x31
-		::System::Boolean HNFLBHAALCG; // 0x32
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewDirection LJDHGFECMHJ; // 0x28
+		::System::Boolean HNFLBHAALCG; // 0x2C
+		::System::Boolean PGMNHIPKCMD; // 0x2D
+		::System::Boolean AOCKKNBBKPB; // 0x2E
 		::System::Byte _padding0[0x1];
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord FOCNBOANONM; // 0x34
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameSceneItemType LINLNNHIBAK; // 0x4C
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord GCGIFJAEHLP; // 0x50
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord FOCNBOANONM; // 0x30
+		::System::Int32 MOGHLGBCKFA; // 0x48
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord GCGIFJAEHLP; // 0x4C
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameSceneItemType LINLNNHIBAK; // 0x64
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DFJHNEJLDPG_CTOR_OFFSET))(this);

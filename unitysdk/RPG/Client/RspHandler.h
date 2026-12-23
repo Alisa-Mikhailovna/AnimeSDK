@@ -5,14 +5,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_RSPHANDLER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xEAD8CA0)
-#define RPG_CLIENT_RSPHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xEAD8C20)
-#define RPG_CLIENT_RSPHANDLER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xEAD8D10)
-#define RPG_CLIENT_RSPHANDLER_INVOKE_OFFSET UNITYSDK_OFFSET(0xEAD8C90)
+#define RPG_CLIENT_RSPHANDLER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xF495B70)
+#define RPG_CLIENT_RSPHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xF495AF0)
+#define RPG_CLIENT_RSPHANDLER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xF495BE0)
+#define RPG_CLIENT_RSPHANDLER_INVOKE_OFFSET UNITYSDK_OFFSET(0xF495B60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RspHandler_TypeDefinitionIndex = 60562;
+	inline static constexpr unsigned int RspHandler_TypeDefinitionIndex = 61698;
 
 	class RspHandler : public ::System::MulticastDelegate
 	{

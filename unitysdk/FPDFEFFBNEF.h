@@ -6,17 +6,17 @@ class FPDFEFFBNEF;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class LittleGameFireEffectParams; }
 
-#define FPDFEFFBNEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFF45E0)
-#define FPDFEFFBNEF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DFF45F0)
-#define FPDFEFFBNEF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFF45B0)
+#define FPDFEFFBNEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE73EF0)
+#define FPDFEFFBNEF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE73F00)
+#define FPDFEFFBNEF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE73EC0)
 
-inline static constexpr unsigned int FPDFEFFBNEF_TypeDefinitionIndex = 21785;
+inline static constexpr unsigned int FPDFEFFBNEF_TypeDefinitionIndex = 22432;
 
 	class FPDFEFFBNEF : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::LittleGameFireEffectParams* EKKGNJDOANO; // 0x18
-		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x20
+		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x18
+		::RPG::GameCore::LittleGameFireEffectParams* EKKGNJDOANO; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FPDFEFFBNEF_CTOR_OFFSET))(this);

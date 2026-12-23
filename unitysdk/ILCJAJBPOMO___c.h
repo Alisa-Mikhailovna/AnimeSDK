@@ -5,20 +5,20 @@
 class ILCJAJBPOMO;
 namespace System { class Object; }
 
-#define ILCJAJBPOMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9B07B0)
-#define ILCJAJBPOMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B07F0)
-#define ILCJAJBPOMO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F9B0800)
-#define ILCJAJBPOMO___C___CCTOR_B__33_1_OFFSET UNITYSDK_OFFSET(0x1F9B0830)
-#define ILCJAJBPOMO___C___CCTOR_B__33_2_OFFSET UNITYSDK_OFFSET(0x1F9B0840)
+#define ILCJAJBPOMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208880A0)
+#define ILCJAJBPOMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208880E0)
+#define ILCJAJBPOMO___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x208880F0)
+#define ILCJAJBPOMO___C___CCTOR_B__33_1_OFFSET UNITYSDK_OFFSET(0x20888120)
+#define ILCJAJBPOMO___C___CCTOR_B__33_2_OFFSET UNITYSDK_OFFSET(0x20888130)
 
-inline static constexpr unsigned int ILCJAJBPOMO___c_TypeDefinitionIndex = 34294;
+inline static constexpr unsigned int ILCJAJBPOMO___c_TypeDefinitionIndex = 35052;
 
 	class ILCJAJBPOMO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53330);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3A210);
 		}
 
 		static ::System::Void _cctor()

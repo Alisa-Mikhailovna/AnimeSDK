@@ -3,10 +3,10 @@
 class IEOBOMONJKG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EPMBODCCJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x164EB790)
-#define EPMBODCCJEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164EB7C0)
+#define EPMBODCCJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC5640)
+#define EPMBODCCJEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FC5670)
 
-inline static constexpr unsigned int EPMBODCCJEB_TypeDefinitionIndex = 53991;
+inline static constexpr unsigned int EPMBODCCJEB_TypeDefinitionIndex = 55120;
 
 	class EPMBODCCJEB
 	{

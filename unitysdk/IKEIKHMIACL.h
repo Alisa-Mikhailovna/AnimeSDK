@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define IKEIKHMIACL_CTOR_OFFSET UNITYSDK_OFFSET(0x17459B80)
+#define IKEIKHMIACL_CTOR_OFFSET UNITYSDK_OFFSET(0xBE2B9C0)
 
-inline static constexpr unsigned int IKEIKHMIACL_TypeDefinitionIndex = 80459;
+inline static constexpr unsigned int IKEIKHMIACL_TypeDefinitionIndex = 82040;
 
 	class IKEIKHMIACL : public ::System::Exception
 	{

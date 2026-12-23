@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SetFloorCustomString; }
 namespace RPG::GameCore { class SetFloorCustomValueExtraInfo; }
 
-#define RPG_GAMECORE_SETFLOORCUSTOMSTRING_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC61B0)
-#define RPG_GAMECORE_SETFLOORCUSTOMSTRING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC61C0)
-#define RPG_GAMECORE_SETFLOORCUSTOMSTRING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC6180)
+#define RPG_GAMECORE_SETFLOORCUSTOMSTRING_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB6D800)
+#define RPG_GAMECORE_SETFLOORCUSTOMSTRING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB6D810)
+#define RPG_GAMECORE_SETFLOORCUSTOMSTRING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB6D7D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetFloorCustomString_TypeDefinitionIndex = 21029;
+	inline static constexpr unsigned int SetFloorCustomString_TypeDefinitionIndex = 21676;
 
 	class SetFloorCustomString : public ::RPG::GameCore::TaskConfig
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_HIDEININSPECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x206A3AE0)
+#define UNITYENGINE_HIDEININSPECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x2159BED0)
 
 namespace UnityEngine
 {

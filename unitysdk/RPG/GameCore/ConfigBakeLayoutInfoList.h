@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConfigBakeLayoutInfo; }
 namespace RPG::GameCore { class ConfigBakeLayoutInfoList; }
 
-#define RPG_GAMECORE_CONFIGBAKELAYOUTINFOLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E6EF0)
-#define RPG_GAMECORE_CONFIGBAKELAYOUTINFOLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7E6E30)
+#define RPG_GAMECORE_CONFIGBAKELAYOUTINFOLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A6AC0)
+#define RPG_GAMECORE_CONFIGBAKELAYOUTINFOLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6A6A00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigBakeLayoutInfoList_TypeDefinitionIndex = 16612;
+	inline static constexpr unsigned int ConfigBakeLayoutInfoList_TypeDefinitionIndex = 17047;
 
 	class ConfigBakeLayoutInfoList : public ::RPG::GameCore::JsonConfig
 	{

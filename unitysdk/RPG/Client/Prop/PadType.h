@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PadType_TypeDefinitionIndex = 81488;
+	inline static constexpr unsigned int PadType_TypeDefinitionIndex = 83393;
 
 	enum class PadType : ::System::Int32
 	{

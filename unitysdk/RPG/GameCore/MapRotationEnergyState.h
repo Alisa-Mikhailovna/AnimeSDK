@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationEnergyState_TypeDefinitionIndex = 25006;
+	inline static constexpr unsigned int MapRotationEnergyState_TypeDefinitionIndex = 25661;
 
 	enum class MapRotationEnergyState : ::System::Int32
 	{

@@ -5,10 +5,10 @@
 class LDKMOFFMGEL;
 namespace System { template <typename T> class Predicate_1; }
 
-#define IBMKMANFGNO___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16DED410)
-#define IBMKMANFGNO___C__DISPLAYCLASS5_0___SYNCMAGICUNITS_B__0_OFFSET UNITYSDK_OFFSET(0x16DED6F0)
+#define IBMKMANFGNO___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17931650)
+#define IBMKMANFGNO___C__DISPLAYCLASS5_0___SYNCMAGICUNITS_B__0_OFFSET UNITYSDK_OFFSET(0x17931930)
 
-inline static constexpr unsigned int IBMKMANFGNO___c__DisplayClass5_0_TypeDefinitionIndex = 69364;
+inline static constexpr unsigned int IBMKMANFGNO___c__DisplayClass5_0_TypeDefinitionIndex = 70565;
 
 	class IBMKMANFGNO___c__DisplayClass5_0 : public ::System::Object
 	{

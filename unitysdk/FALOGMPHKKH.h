@@ -7,19 +7,19 @@ namespace RPG::Client { class GridFightShopBuyEvent; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FALOGMPHKKH_CTOR_OFFSET UNITYSDK_OFFSET(0x165983C0)
-#define FALOGMPHKKH_JMIPJKBDGMJ_OFFSET UNITYSDK_OFFSET(0x16597FF0)
-#define FALOGMPHKKH_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x16597600)
-#define FALOGMPHKKH_OCHBNMKOEMI_OFFSET UNITYSDK_OFFSET(0x16597980)
-#define FALOGMPHKKH_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x16597F20)
+#define FALOGMPHKKH_CTOR_OFFSET UNITYSDK_OFFSET(0x17072E40)
+#define FALOGMPHKKH_JMIPJKBDGMJ_OFFSET UNITYSDK_OFFSET(0x17072A70)
+#define FALOGMPHKKH_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x17072080)
+#define FALOGMPHKKH_OCHBNMKOEMI_OFFSET UNITYSDK_OFFSET(0x17072400)
+#define FALOGMPHKKH_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x170729A0)
 
-inline static constexpr unsigned int FALOGMPHKKH_TypeDefinitionIndex = 66874;
+inline static constexpr unsigned int FALOGMPHKKH_TypeDefinitionIndex = 68067;
 
 	class FALOGMPHKKH : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::GridFightProjection*>* NJDOCHMAFIB; // 0x10
-		::System::Collections::Generic::IList_1<::System::UInt32>* PGFDBFCHODC; // 0x18
+		::System::Collections::Generic::IList_1<::System::UInt32>* PGFDBFCHODC; // 0x10
+		::System::Collections::Generic::List_1<::RPG::Client::GridFightProjection*>* NJDOCHMAFIB; // 0x18
 		::System::Collections::Generic::List_1<::RPG::Client::GridFightRole*>* GOCMAHJOLLG; // 0x20
 		::System::Boolean DGHDBGKGJFE; // 0x28
 		::System::Void _ctor()

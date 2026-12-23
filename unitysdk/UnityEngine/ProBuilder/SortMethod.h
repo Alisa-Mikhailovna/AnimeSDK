@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int SortMethod_TypeDefinitionIndex = 45471;
+	inline static constexpr unsigned int SortMethod_TypeDefinitionIndex = 46299;
 
 	enum class SortMethod : ::System::Int32
 	{

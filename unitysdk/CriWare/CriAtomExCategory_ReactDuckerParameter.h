@@ -7,7 +7,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExCategory_ReactDuckerParameter_TypeDefinitionIndex = 40963;
+	inline static constexpr unsigned int CriAtomExCategory_ReactDuckerParameter_TypeDefinitionIndex = 41621;
 
 	struct alignas(4) CriAtomExCategory_ReactDuckerParameter
 	{

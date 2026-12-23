@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EAirshipMoorState_TypeDefinitionIndex = 61063;
+	inline static constexpr unsigned int EAirshipMoorState_TypeDefinitionIndex = 62200;
 
 	enum class EAirshipMoorState : ::System::Int32
 	{

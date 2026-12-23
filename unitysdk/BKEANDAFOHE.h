@@ -4,19 +4,19 @@
 namespace RPG::Client::NavMap::FiveDim { class CartographyFiveDim; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BKEANDAFOHE_CPLDCCJBDOH_OFFSET UNITYSDK_OFFSET(0xC105350)
-#define BKEANDAFOHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC104BF0)
-#define BKEANDAFOHE_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xC1053A0)
-#define BKEANDAFOHE_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC1051B0)
-#define BKEANDAFOHE_SET_CURRENT_OFFSET UNITYSDK_OFFSET(0xC1053B0)
+#define BKEANDAFOHE_CPLDCCJBDOH_OFFSET UNITYSDK_OFFSET(0xC816650)
+#define BKEANDAFOHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC815EE0)
+#define BKEANDAFOHE_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xC8166A0)
+#define BKEANDAFOHE_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC8164B0)
+#define BKEANDAFOHE_SET_CURRENT_OFFSET UNITYSDK_OFFSET(0xC8166B0)
 
-inline static constexpr unsigned int BKEANDAFOHE_TypeDefinitionIndex = 76806;
+inline static constexpr unsigned int BKEANDAFOHE_TypeDefinitionIndex = 78050;
 
 	class BKEANDAFOHE : public ::System::Object
 	{
 	public:
-		::RPG::Client::NavMap::FiveDim::CartographyFiveDim* NJEIIMCMDFN; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* CJFMILLAOBL; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* CJFMILLAOBL; // 0x10
+		::RPG::Client::NavMap::FiveDim::CartographyFiveDim* NJEIIMCMDFN; // 0x18
 		::System::Int32 _Current_k__BackingField; // 0x20
 		::System::Void _ctor(::RPG::Client::NavMap::FiveDim::CartographyFiveDim* a1)
 		{

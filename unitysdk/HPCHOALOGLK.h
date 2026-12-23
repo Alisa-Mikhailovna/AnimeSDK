@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckElfTodayManaged; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPCHOALOGLK_CTOR_OFFSET UNITYSDK_OFFSET(0x16D65AC0)
-#define HPCHOALOGLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D65AF0)
+#define HPCHOALOGLK_CTOR_OFFSET UNITYSDK_OFFSET(0x178A8E20)
+#define HPCHOALOGLK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x178A8E50)
 
-inline static constexpr unsigned int HPCHOALOGLK_TypeDefinitionIndex = 59207;
+inline static constexpr unsigned int HPCHOALOGLK_TypeDefinitionIndex = 60339;
 
 	class HPCHOALOGLK
 	{

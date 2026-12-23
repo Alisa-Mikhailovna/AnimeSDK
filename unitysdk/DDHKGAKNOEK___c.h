@@ -4,18 +4,18 @@
 class DDHKGAKNOEK;
 namespace System { class Object; }
 
-#define DDHKGAKNOEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F459220)
-#define DDHKGAKNOEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F459250)
-#define DDHKGAKNOEK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F459260)
+#define DDHKGAKNOEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20326D40)
+#define DDHKGAKNOEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20326D70)
+#define DDHKGAKNOEK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20326D80)
 
-inline static constexpr unsigned int DDHKGAKNOEK___c_TypeDefinitionIndex = 29446;
+inline static constexpr unsigned int DDHKGAKNOEK___c_TypeDefinitionIndex = 30206;
 
 	class DDHKGAKNOEK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27970);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12660);
 		}
 
 		static ::System::Void _cctor()

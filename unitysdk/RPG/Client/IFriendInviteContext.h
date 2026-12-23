@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IFriendInviteContext_TypeDefinitionIndex = 65706;
+	inline static constexpr unsigned int IFriendInviteContext_TypeDefinitionIndex = 66894;
 
 	class IFriendInviteContext
 	{

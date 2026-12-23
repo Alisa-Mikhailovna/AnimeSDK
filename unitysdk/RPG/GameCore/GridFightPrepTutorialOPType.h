@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPrepTutorialOPType_TypeDefinitionIndex = 24916;
+	inline static constexpr unsigned int GridFightPrepTutorialOPType_TypeDefinitionIndex = 25570;
 
 	enum class GridFightPrepTutorialOPType : ::System::Int32
 	{

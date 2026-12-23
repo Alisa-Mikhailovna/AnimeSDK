@@ -5,12 +5,12 @@ namespace RPG::Client::Promises { class IPromise; }
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS66_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD89A50)
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS66_0__THENRACE_B__0_OFFSET UNITYSDK_OFFSET(0x1DD8B140)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS66_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBEF880)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS66_0__THENRACE_B__0_OFFSET UNITYSDK_OFFSET(0x1EBF0FA0)
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int Promise___c__DisplayClass66_0_TypeDefinitionIndex = 9934;
+	inline static constexpr unsigned int Promise___c__DisplayClass66_0_TypeDefinitionIndex = 10063;
 
 	class Promise___c__DisplayClass66_0 : public ::System::Object
 	{

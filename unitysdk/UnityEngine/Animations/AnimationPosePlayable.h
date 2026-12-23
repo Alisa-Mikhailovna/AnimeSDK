@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableHandle.h"
 
-#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x206697A0)
-#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x3EB8EB0)
-#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x3EB8FC0)
-#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_GETHANDLE_OFFSET UNITYSDK_OFFSET(0xEABF0)
+#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x215610B0)
+#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x3F07B20)
+#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_EQUALS_OFFSET UNITYSDK_OFFSET(0x3F07C30)
+#define UNITYENGINE_ANIMATIONS_ANIMATIONPOSEPLAYABLE_GETHANDLE_OFFSET UNITYSDK_OFFSET(0xEF1E0)
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int AnimationPosePlayable_TypeDefinitionIndex = 5762;
+	inline static constexpr unsigned int AnimationPosePlayable_TypeDefinitionIndex = 5775;
 
 	struct alignas(4) AnimationPosePlayable
 	{
 		::UnityEngine::Playables::PlayableHandle m_Handle; // 0x10
 		static ::UnityEngine::Animations::AnimationPosePlayable* StaticGet_m_NullPlayable()
 		{
-			return (::UnityEngine::Animations::AnimationPosePlayable*)UnitySDK::FromName("UnityEngine.Animations", "AnimationPosePlayable")->GetStaticField(0x7AD0);
+			return (::UnityEngine::Animations::AnimationPosePlayable*)UnitySDK::FromName("UnityEngine.Animations", "AnimationPosePlayable")->GetStaticField(0x75C0);
 		}
 
 		::System::Void _ctor(::UnityEngine::Playables::PlayableHandle a1)

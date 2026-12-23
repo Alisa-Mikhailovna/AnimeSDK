@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionWaitSleep; }
 
-#define MNPGHBHIFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8D1910)
-#define MNPGHBHIFGL_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D8D1920)
+#define MNPGHBHIFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7152F0)
+#define MNPGHBHIFGL_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E715300)
 
-inline static constexpr unsigned int MNPGHBHIFGL_TypeDefinitionIndex = 38328;
+inline static constexpr unsigned int MNPGHBHIFGL_TypeDefinitionIndex = 38988;
 
 	class MNPGHBHIFGL : public ::GPLOFONGBGI
 	{

@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class DateTimeArrayFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF9800)
-#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF9550)
-#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9610)
-#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF9560)
+#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB15340)
+#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB15090)
+#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB15150)
+#define MESSAGEPACK_FORMATTERS_DATETIMEARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB150A0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int DateTimeArrayFormatter_TypeDefinitionIndex = 7492;
+	inline static constexpr unsigned int DateTimeArrayFormatter_TypeDefinitionIndex = 7505;
 
 	class DateTimeArrayFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::DateTimeArrayFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::DateTimeArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DateTimeArrayFormatter")->GetStaticField(0x46B10);
+			return (::MessagePack::Formatters::DateTimeArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DateTimeArrayFormatter")->GetStaticField(0x341E0);
 		}
 
 		::System::Void _ctor()

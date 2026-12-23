@@ -4,18 +4,18 @@
 class BEOGFNDKCIL;
 namespace System { class Object; }
 
-#define BEOGFNDKCIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD26790)
-#define BEOGFNDKCIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD267D0)
-#define BEOGFNDKCIL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD267E0)
+#define BEOGFNDKCIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BF2700)
+#define BEOGFNDKCIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BF2740)
+#define BEOGFNDKCIL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20BF2750)
 
-inline static constexpr unsigned int BEOGFNDKCIL___c_TypeDefinitionIndex = 29351;
+inline static constexpr unsigned int BEOGFNDKCIL___c_TypeDefinitionIndex = 30111;
 
 	class BEOGFNDKCIL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40FD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DB20);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionBattleTeamType_TypeDefinitionIndex = 65295;
+	inline static constexpr unsigned int ExpeditionBattleTeamType_TypeDefinitionIndex = 66479;
 
 	enum class ExpeditionBattleTeamType : ::System::Int32
 	{

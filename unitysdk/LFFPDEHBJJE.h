@@ -6,12 +6,12 @@ namespace RPG::GameCore { class TargetSortByGridFightPower; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LFFPDEHBJJE_COMPARE_OFFSET UNITYSDK_OFFSET(0xBEFF0A0)
-#define LFFPDEHBJJE_CTOR_OFFSET UNITYSDK_OFFSET(0xBEFECF0)
-#define LFFPDEHBJJE_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xBEFED10)
-#define LFFPDEHBJJE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xBEFEDE0)
+#define LFFPDEHBJJE_COMPARE_OFFSET UNITYSDK_OFFSET(0xC64EF30)
+#define LFFPDEHBJJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC64EB80)
+#define LFFPDEHBJJE_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xC64EBA0)
+#define LFFPDEHBJJE_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC64EC70)
 
-inline static constexpr unsigned int LFFPDEHBJJE_TypeDefinitionIndex = 60455;
+inline static constexpr unsigned int LFFPDEHBJJE_TypeDefinitionIndex = 61591;
 
 	class LFFPDEHBJJE
 	{

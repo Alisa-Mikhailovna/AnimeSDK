@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueAeonEffectType_TypeDefinitionIndex = 14877;
+	inline static constexpr unsigned int RogueAeonEffectType_TypeDefinitionIndex = 15245;
 
 	enum class RogueAeonEffectType : ::System::Int32
 	{

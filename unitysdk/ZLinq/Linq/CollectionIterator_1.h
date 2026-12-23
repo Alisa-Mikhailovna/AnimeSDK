@@ -4,7 +4,7 @@
 
 namespace ZLinq::Linq
 {
-	inline static constexpr unsigned int CollectionIterator_1_TypeDefinitionIndex = 6106;
+	inline static constexpr unsigned int CollectionIterator_1_TypeDefinitionIndex = 6119;
 
 	template <typename T>
 	class CollectionIterator_1 : public ::System::Object

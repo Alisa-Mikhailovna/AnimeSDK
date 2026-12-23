@@ -5,18 +5,18 @@ namespace RPG::Client::Promises { class Promise; }
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraBattleShowNPCDither; }
 
-#define LGEGDKDALFH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF26D50)
-#define LGEGDKDALFH_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xBF27030)
-#define LGEGDKDALFH_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xBF26D90)
+#define LGEGDKDALFH_CTOR_OFFSET UNITYSDK_OFFSET(0xC6843E0)
+#define LGEGDKDALFH_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xC684640)
+#define LGEGDKDALFH_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC684420)
 
-inline static constexpr unsigned int LGEGDKDALFH_TypeDefinitionIndex = 81142;
+inline static constexpr unsigned int LGEGDKDALFH_TypeDefinitionIndex = 83047;
 
 	class LGEGDKDALFH : public ::System::Object
 	{
 	public:
 		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x10
-		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x18
-		::RPG::GameCore::ChimeraBattleShowNPCDither* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::ChimeraBattleShowNPCDither* IGHAHBNLIJA; // 0x18
+		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x20
 		::System::Void _ctor(::RPG::GameCore::ChimeraBattleShowNPCDither* a1, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ChimeraBattleShowNPCDither*, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard*))((::PBYTE)hIl2Cpp + LGEGDKDALFH_CTOR_OFFSET))(this, a1, a2);

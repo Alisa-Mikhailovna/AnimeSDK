@@ -12,19 +12,19 @@ namespace Entitas { class IExecuteSystem; }
 namespace Entitas { class ISystem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AFLJOAMPADJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD5C63A0)
-#define AFLJOAMPADJ_DBCJCOGGODF_OFFSET UNITYSDK_OFFSET(0xD5C7410)
-#define AFLJOAMPADJ_EGCCPPPNMLM_OFFSET UNITYSDK_OFFSET(0xD5C75C0)
-#define AFLJOAMPADJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD5C76D0)
+#define AFLJOAMPADJ_CTOR_OFFSET UNITYSDK_OFFSET(0xDAAF920)
+#define AFLJOAMPADJ_DBCJCOGGODF_OFFSET UNITYSDK_OFFSET(0xDAB0990)
+#define AFLJOAMPADJ_EGCCPPPNMLM_OFFSET UNITYSDK_OFFSET(0xDAB0B40)
+#define AFLJOAMPADJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0xDAB0C50)
 
-inline static constexpr unsigned int AFLJOAMPADJ_TypeDefinitionIndex = 79992;
+inline static constexpr unsigned int AFLJOAMPADJ_TypeDefinitionIndex = 81573;
 
 	class AFLJOAMPADJ : public ::DJJKNHPLHDI
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Boolean>* EAJHANHPIMJ; // 0x30
+		::System::Collections::Generic::List_1<::System::ValueTuple_3<::Entitas::IExecuteSystem*, ::RPG::Client::LittleGame::ComicDessert::PhaseScope, ::System::Boolean>>* ECIKLDGMMNJ; // 0x30
 		::HLJNBBHKKMI* PDENFEFCAGN; // 0x38
-		::System::Collections::Generic::List_1<::System::ValueTuple_3<::Entitas::IExecuteSystem*, ::RPG::Client::LittleGame::ComicDessert::PhaseScope, ::System::Boolean>>* ECIKLDGMMNJ; // 0x40
+		::System::Collections::Generic::List_1<::System::Boolean>* EAJHANHPIMJ; // 0x40
 		::System::Void _ctor(::MJAOHLLPLGK* a1, ::HLJNBBHKKMI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::MJAOHLLPLGK*, ::HLJNBBHKKMI*))((::PBYTE)hIl2Cpp + AFLJOAMPADJ_CTOR_OFFSET))(this, a1, a2);

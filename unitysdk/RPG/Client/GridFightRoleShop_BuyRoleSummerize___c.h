@@ -5,61 +5,61 @@ namespace RPG::Client { class GridFightRole; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC5D6F0)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC5D730)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDAHATARGETROLE_B__4_0_OFFSET UNITYSDK_OFFSET(0xDC5D900)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDAHATARGETROLE_B__4_1_OFFSET UNITYSDK_OFFSET(0xDC5D9A0)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDAHATARGETROLE_B__4_2_OFFSET UNITYSDK_OFFSET(0xDC5DA00)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_0_OFFSET UNITYSDK_OFFSET(0xDC5D740)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_1_OFFSET UNITYSDK_OFFSET(0xDC5D7E0)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_2_OFFSET UNITYSDK_OFFSET(0xDC5D840)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_3_OFFSET UNITYSDK_OFFSET(0xDC5D8A0)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5FEE70)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5FEEB0)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDAHATARGETROLE_B__4_0_OFFSET UNITYSDK_OFFSET(0xE5FF080)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDAHATARGETROLE_B__4_1_OFFSET UNITYSDK_OFFSET(0xE5FF120)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDAHATARGETROLE_B__4_2_OFFSET UNITYSDK_OFFSET(0xE5FF180)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_0_OFFSET UNITYSDK_OFFSET(0xE5FEEC0)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_1_OFFSET UNITYSDK_OFFSET(0xE5FEF60)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_2_OFFSET UNITYSDK_OFFSET(0xE5FEFC0)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP_BUYROLESUMMERIZE___C___FINDBONUSSOURCEROLE_B__3_3_OFFSET UNITYSDK_OFFSET(0xE5FF020)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRoleShop_BuyRoleSummerize___c_TypeDefinitionIndex = 66930;
+	inline static constexpr unsigned int GridFightRoleShop_BuyRoleSummerize___c_TypeDefinitionIndex = 68123;
 
 	class GridFightRoleShop_BuyRoleSummerize___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__3_2()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4B0);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__4_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4B8);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__4_2()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4C0);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__3_3()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4C8);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4D0);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B510);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__4_1()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4D8);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B518);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4E0);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B520);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__3_3()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B528);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__3_1()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xB4E8);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B530);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__4_2()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B538);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B540);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__4_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1B548);
 		}
 
 		static ::System::Void _cctor()

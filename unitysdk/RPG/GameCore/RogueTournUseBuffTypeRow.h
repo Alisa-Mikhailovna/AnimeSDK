@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournUseBuffTypeRow; }
 
-#define RPG_GAMECORE_ROGUETOURNUSEBUFFTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC55290)
-#define RPG_GAMECORE_ROGUETOURNUSEBUFFTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC55170)
+#define RPG_GAMECORE_ROGUETOURNUSEBUFFTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFC3F0)
+#define RPG_GAMECORE_ROGUETOURNUSEBUFFTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAFC2D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournUseBuffTypeRow_TypeDefinitionIndex = 15175;
+	inline static constexpr unsigned int RogueTournUseBuffTypeRow_TypeDefinitionIndex = 15543;
 
 	class RogueTournUseBuffTypeRow : public ::System::Object
 	{

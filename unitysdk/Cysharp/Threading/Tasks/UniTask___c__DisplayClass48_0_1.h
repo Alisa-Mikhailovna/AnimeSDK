@@ -6,7 +6,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask___c__DisplayClass48_0_1_TypeDefinitionIndex = 39268;
+	inline static constexpr unsigned int UniTask___c__DisplayClass48_0_1_TypeDefinitionIndex = 39927;
 
 	template <typename T>
 	class UniTask___c__DisplayClass48_0_1 : public ::System::Object

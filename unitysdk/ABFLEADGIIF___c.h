@@ -4,18 +4,18 @@
 class ABFLEADGIIF;
 namespace System { class Object; }
 
-#define ABFLEADGIIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFCCAE0)
-#define ABFLEADGIIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFCCB10)
-#define ABFLEADGIIF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1EFCCB20)
+#define ABFLEADGIIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE75150)
+#define ABFLEADGIIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE75180)
+#define ABFLEADGIIF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FE75190)
 
-inline static constexpr unsigned int ABFLEADGIIF___c_TypeDefinitionIndex = 31894;
+inline static constexpr unsigned int ABFLEADGIIF___c_TypeDefinitionIndex = 32652;
 
 	class ABFLEADGIIF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34090);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20BC0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define GNLKKMMEANC_CHGAODBJPBE_OFFSET UNITYSDK_OFFSET(0x16A9BAF0)
+#define GNLKKMMEANC_CHGAODBJPBE_OFFSET UNITYSDK_OFFSET(0x175BB630)
 
-inline static constexpr unsigned int GNLKKMMEANC_TypeDefinitionIndex = 64906;
+inline static constexpr unsigned int GNLKKMMEANC_TypeDefinitionIndex = 66090;
 
 	class GNLKKMMEANC : public ::System::Object
 	{

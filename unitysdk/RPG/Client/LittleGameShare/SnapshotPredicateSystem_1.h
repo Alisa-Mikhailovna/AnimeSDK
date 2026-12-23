@@ -10,7 +10,7 @@ namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int SnapshotPredicateSystem_1_TypeDefinitionIndex = 37850;
+	inline static constexpr unsigned int SnapshotPredicateSystem_1_TypeDefinitionIndex = 38510;
 
 	template <typename T>
 	class SnapshotPredicateSystem_1 : public ::System::Object

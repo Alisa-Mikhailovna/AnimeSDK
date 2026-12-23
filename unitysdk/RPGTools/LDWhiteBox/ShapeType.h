@@ -3,7 +3,7 @@
 
 namespace RPGTools::LDWhiteBox
 {
-	inline static constexpr unsigned int ShapeType_TypeDefinitionIndex = 49980;
+	inline static constexpr unsigned int ShapeType_TypeDefinitionIndex = 50842;
 
 	enum class ShapeType : ::System::Int32
 	{

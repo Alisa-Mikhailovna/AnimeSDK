@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IEntityConfigIDContext_1_TypeDefinitionIndex = 43717;
+	inline static constexpr unsigned int IEntityConfigIDContext_1_TypeDefinitionIndex = 44371;
 
 	template <typename T>
 	class IEntityConfigIDContext_1

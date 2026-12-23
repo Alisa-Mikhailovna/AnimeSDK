@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableDynamicSkillButtonInput; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OBGNPMHPGFP_CTOR_OFFSET UNITYSDK_OFFSET(0xC644940)
-#define OBGNPMHPGFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC644970)
+#define OBGNPMHPGFP_CTOR_OFFSET UNITYSDK_OFFSET(0xCE5C1E0)
+#define OBGNPMHPGFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE5C210)
 
-inline static constexpr unsigned int OBGNPMHPGFP_TypeDefinitionIndex = 56186;
+inline static constexpr unsigned int OBGNPMHPGFP_TypeDefinitionIndex = 57315;
 
 	class OBGNPMHPGFP
 	{

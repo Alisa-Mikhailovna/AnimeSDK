@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int GarbageBinState_TypeDefinitionIndex = 44478;
+	inline static constexpr unsigned int GarbageBinState_TypeDefinitionIndex = 45136;
 
 	enum class GarbageBinState : ::System::Int32
 	{

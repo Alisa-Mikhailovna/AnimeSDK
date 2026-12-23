@@ -3,10 +3,10 @@
 class MBIADGFPAGK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DGPMOACDAHD_CTOR_OFFSET UNITYSDK_OFFSET(0xF42F2D0)
-#define DGPMOACDAHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF42F300)
+#define DGPMOACDAHD_CTOR_OFFSET UNITYSDK_OFFSET(0x10377F40)
+#define DGPMOACDAHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10377F70)
 
-inline static constexpr unsigned int DGPMOACDAHD_TypeDefinitionIndex = 57610;
+inline static constexpr unsigned int DGPMOACDAHD_TypeDefinitionIndex = 58741;
 
 	class DGPMOACDAHD
 	{

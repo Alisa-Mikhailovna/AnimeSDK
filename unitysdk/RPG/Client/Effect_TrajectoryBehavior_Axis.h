@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_TrajectoryBehavior_Axis_TypeDefinitionIndex = 72538;
+	inline static constexpr unsigned int Effect_TrajectoryBehavior_Axis_TypeDefinitionIndex = 73753;
 
 	enum class Effect_TrajectoryBehavior_Axis : ::System::Int32
 	{

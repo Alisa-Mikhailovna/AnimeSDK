@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PREFABREPLACINGTOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD2120)
+#define PREFABREPLACINGTOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xD500A60)
 
-inline static constexpr unsigned int PrefabReplacingTool_TypeDefinitionIndex = 48588;
+inline static constexpr unsigned int PrefabReplacingTool_TypeDefinitionIndex = 49434;
 
 	class PrefabReplacingTool : public ::UnityEngine::MonoBehaviour
 	{

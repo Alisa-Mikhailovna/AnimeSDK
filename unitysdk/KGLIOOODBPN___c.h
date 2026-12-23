@@ -4,18 +4,18 @@
 class KGLIOOODBPN;
 namespace System { class Object; }
 
-#define KGLIOOODBPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB537C0)
-#define KGLIOOODBPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB53800)
-#define KGLIOOODBPN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FB53810)
+#define KGLIOOODBPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A2E430)
+#define KGLIOOODBPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A2E470)
+#define KGLIOOODBPN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20A2E480)
 
-inline static constexpr unsigned int KGLIOOODBPN___c_TypeDefinitionIndex = 34080;
+inline static constexpr unsigned int KGLIOOODBPN___c_TypeDefinitionIndex = 34838;
 
 	class KGLIOOODBPN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF7A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63E40);
 		}
 
 		static ::System::Void _cctor()

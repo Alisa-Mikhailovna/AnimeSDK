@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ModifyActionDelay; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_MODIFYACTIONDELAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA9FA0)
-#define RPG_GAMECORE_MODIFYACTIONDELAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAA9FB0)
-#define RPG_GAMECORE_MODIFYACTIONDELAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA9F70)
+#define RPG_GAMECORE_MODIFYACTIONDELAY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F954550)
+#define RPG_GAMECORE_MODIFYACTIONDELAY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F954560)
+#define RPG_GAMECORE_MODIFYACTIONDELAY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F954520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyActionDelay_TypeDefinitionIndex = 23123;
+	inline static constexpr unsigned int ModifyActionDelay_TypeDefinitionIndex = 23771;
 
 	class ModifyActionDelay : public ::RPG::GameCore::TaskConfig
 	{

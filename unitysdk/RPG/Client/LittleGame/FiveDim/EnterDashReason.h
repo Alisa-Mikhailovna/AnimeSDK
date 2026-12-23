@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int EnterDashReason_TypeDefinitionIndex = 44421;
+	inline static constexpr unsigned int EnterDashReason_TypeDefinitionIndex = 45079;
 
 	enum class EnterDashReason : ::System::Int32
 	{

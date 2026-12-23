@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SwordTrainingSetDynamicValueByAllyRank; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NACFOJKANEB_CTOR_OFFSET UNITYSDK_OFFSET(0xC318750)
-#define NACFOJKANEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC318830)
+#define NACFOJKANEB_CTOR_OFFSET UNITYSDK_OFFSET(0xCAB7450)
+#define NACFOJKANEB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAB7530)
 
-inline static constexpr unsigned int NACFOJKANEB_TypeDefinitionIndex = 56901;
+inline static constexpr unsigned int NACFOJKANEB_TypeDefinitionIndex = 58030;
 
 	class NACFOJKANEB
 	{

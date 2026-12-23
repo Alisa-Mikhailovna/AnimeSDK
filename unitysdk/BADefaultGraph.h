@@ -7,25 +7,25 @@ namespace UnityEngine::Rendering { class BAGraphAsset; }
 namespace UnityEngine::Rendering { class BatchAnimation; }
 namespace UnityEngine::Rendering { class BatchAnimationInstance; }
 
-#define BADEFAULTGRAPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD8BF30)
-#define BADEFAULTGRAPH_GETGRAPH_OFFSET UNITYSDK_OFFSET(0x1DD8C160)
-#define BADEFAULTGRAPH_GET_OFFSET UNITYSDK_OFFSET(0x1DD8C050)
-#define BADEFAULTGRAPH_INIT_OFFSET UNITYSDK_OFFSET(0x1DD8BFC0)
-#define BADEFAULTGRAPH_PLAYCLIPS_OFFSET UNITYSDK_OFFSET(0x1DD8C060)
-#define BADEFAULTGRAPH_PLAYCLIP_OFFSET UNITYSDK_OFFSET(0x1DD8C0B0)
+#define BADEFAULTGRAPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF1D90)
+#define BADEFAULTGRAPH_GETGRAPH_OFFSET UNITYSDK_OFFSET(0x1EBF2000)
+#define BADEFAULTGRAPH_GET_OFFSET UNITYSDK_OFFSET(0x1EBF1EF0)
+#define BADEFAULTGRAPH_INIT_OFFSET UNITYSDK_OFFSET(0x1EBF1E40)
+#define BADEFAULTGRAPH_PLAYCLIPS_OFFSET UNITYSDK_OFFSET(0x1EBF1F00)
+#define BADEFAULTGRAPH_PLAYCLIP_OFFSET UNITYSDK_OFFSET(0x1EBF1F50)
 
-inline static constexpr unsigned int BADefaultGraph_TypeDefinitionIndex = 38393;
+inline static constexpr unsigned int BADefaultGraph_TypeDefinitionIndex = 39053;
 
 	class BADefaultGraph : public ::System::Object
 	{
 	public:
-		::UnityEngine::Rendering::BANodeHash clipNode0; // 0x10
-		::UnityEngine::Rendering::BANodeHash blendNode; // 0x18
-		::UnityEngine::Rendering::BANodeHash clipNode1; // 0x20
-		::UnityEngine::Rendering::BANodeHash outputNode; // 0x28
+		::UnityEngine::Rendering::BANodeHash blendNode; // 0x10
+		::UnityEngine::Rendering::BANodeHash clipNode1; // 0x18
+		::UnityEngine::Rendering::BANodeHash outputNode; // 0x20
+		::UnityEngine::Rendering::BANodeHash clipNode0; // 0x28
 		static ::BADefaultGraph** StaticGet__Graph()
 		{
-			return (::BADefaultGraph**)UnitySDK::FromName("", "BADefaultGraph")->GetStaticField(0x24BB0);
+			return (::BADefaultGraph**)UnitySDK::FromName("", "BADefaultGraph")->GetStaticField(0x6D6B0);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int RotateMode_TypeDefinitionIndex = 40613;
+	inline static constexpr unsigned int RotateMode_TypeDefinitionIndex = 41272;
 
 	enum class RotateMode : ::System::Int32
 	{

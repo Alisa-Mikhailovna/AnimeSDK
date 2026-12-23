@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FeixiaoSPPointState_TypeDefinitionIndex = 73946;
+	inline static constexpr unsigned int FeixiaoSPPointState_TypeDefinitionIndex = 75157;
 
 	enum class FeixiaoSPPointState : ::System::Int32
 	{

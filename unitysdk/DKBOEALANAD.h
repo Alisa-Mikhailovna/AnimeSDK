@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class FiveDimGarbageBinBakedMoveConfig; }
 namespace UnityEngine { class BoxCollider; }
 
-#define DKBOEALANAD_OLCEGJIKDAL_OFFSET UNITYSDK_OFFSET(0xFFD8410)
+#define DKBOEALANAD_OLCEGJIKDAL_OFFSET UNITYSDK_OFFSET(0x11046D20)
 
-inline static constexpr unsigned int DKBOEALANAD_TypeDefinitionIndex = 79512;
+inline static constexpr unsigned int DKBOEALANAD_TypeDefinitionIndex = 80757;
 
 	class DKBOEALANAD : public ::System::Object
 	{

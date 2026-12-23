@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define OKPOHKDLINB_GCDNEDMPHJG_OFFSET UNITYSDK_OFFSET(0xC7F7E40)
+#define OKPOHKDLINB_GCDNEDMPHJG_OFFSET UNITYSDK_OFFSET(0xCFF1CE0)
 
-inline static constexpr unsigned int OKPOHKDLINB_TypeDefinitionIndex = 79839;
+inline static constexpr unsigned int OKPOHKDLINB_TypeDefinitionIndex = 81420;
 
 	class OKPOHKDLINB : public ::System::Object
 	{

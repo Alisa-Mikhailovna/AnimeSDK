@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowSwipeGuide; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KBEHMGFGMGK_CTOR_OFFSET UNITYSDK_OFFSET(0xBB7F7C0)
-#define KBEHMGFGMGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBB7F7D0)
-#define KBEHMGFGMGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB7F810)
-#define KBEHMGFGMGK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBB7F8E0)
-#define KBEHMGFGMGK_TICK_OFFSET UNITYSDK_OFFSET(0xBB7F930)
+#define KBEHMGFGMGK_CTOR_OFFSET UNITYSDK_OFFSET(0xC25FD50)
+#define KBEHMGFGMGK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC25FD60)
+#define KBEHMGFGMGK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC25FDA0)
+#define KBEHMGFGMGK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC25FE70)
+#define KBEHMGFGMGK_TICK_OFFSET UNITYSDK_OFFSET(0xC25FEC0)
 
-inline static constexpr unsigned int KBEHMGFGMGK_TypeDefinitionIndex = 59963;
+inline static constexpr unsigned int KBEHMGFGMGK_TypeDefinitionIndex = 61099;
 
 	class KBEHMGFGMGK : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowSwipeGuide* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowSwipeGuide* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowSwipeGuide* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowSwipeGuide*))((::PBYTE)hIl2Cpp + KBEHMGFGMGK_CTOR_OFFSET))(this, a1, a2);

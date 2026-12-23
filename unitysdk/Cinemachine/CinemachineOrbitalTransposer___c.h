@@ -6,25 +6,25 @@ namespace Cinemachine { class CinemachineOrbitalTransposer; }
 namespace Cinemachine { class CinemachineOrbitalTransposer_UpdateHeadingDelegate; }
 namespace System { class Object; }
 
-#define CINEMACHINE_CINEMACHINEORBITALTRANSPOSER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x174DC390)
-#define CINEMACHINE_CINEMACHINEORBITALTRANSPOSER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x174DC3C0)
-#define CINEMACHINE_CINEMACHINEORBITALTRANSPOSER___C___CTOR_B__36_0_OFFSET UNITYSDK_OFFSET(0x174DC3D0)
+#define CINEMACHINE_CINEMACHINEORBITALTRANSPOSER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17DD64A0)
+#define CINEMACHINE_CINEMACHINEORBITALTRANSPOSER___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17DD64D0)
+#define CINEMACHINE_CINEMACHINEORBITALTRANSPOSER___C___CTOR_B__36_0_OFFSET UNITYSDK_OFFSET(0x17DD64E0)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineOrbitalTransposer___c_TypeDefinitionIndex = 40714;
+	inline static constexpr unsigned int CinemachineOrbitalTransposer___c_TypeDefinitionIndex = 41373;
 
 	class CinemachineOrbitalTransposer___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x55540);
+			return (::System::Object**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x22D40);
 		}
 
 		static ::Cinemachine::CinemachineOrbitalTransposer_UpdateHeadingDelegate** StaticGet___9__36_0()
 		{
-			return (::Cinemachine::CinemachineOrbitalTransposer_UpdateHeadingDelegate**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x55548);
+			return (::Cinemachine::CinemachineOrbitalTransposer_UpdateHeadingDelegate**)UnitySDK::FromName("Cinemachine", "<>c")->GetStaticField(0x22D48);
 		}
 
 		static ::System::Void _cctor()

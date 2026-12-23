@@ -6,7 +6,7 @@
 namespace UnityEngine::Rendering { class BatchRendererGroup; }
 namespace UnityEngine::Rendering { class BatchRendererGroup_OnPerformCulling; }
 
-#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_INVOKEONPERFORMCULLING_OFFSET UNITYSDK_OFFSET(0x206CBE60)
+#define UNITYENGINE_RENDERING_BATCHRENDERERGROUP_INVOKEONPERFORMCULLING_OFFSET UNITYSDK_OFFSET(0x215C3F90)
 
 namespace UnityEngine::Rendering
 {

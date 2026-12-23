@@ -7,20 +7,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirSkillRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PIXAIRSKILLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB36CB0)
-#define RPG_GAMECORE_PIXAIRSKILLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB36AB0)
+#define RPG_GAMECORE_PIXAIRSKILLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E1290)
+#define RPG_GAMECORE_PIXAIRSKILLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E1090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirSkillRow_TypeDefinitionIndex = 12218;
+	inline static constexpr unsigned int PixAirSkillRow_TypeDefinitionIndex = 12581;
 
 	class PixAirSkillRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* SkillParams; // 0x10
 		::System::String* JsonConfig; // 0x18
-		::RPG::Client::TextID Desc; // 0x20
-		::System::UInt32 ID; // 0x30
+		::System::UInt32 ID; // 0x20
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Desc; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PIXAIRSKILLROW_CTOR_OFFSET))(this);

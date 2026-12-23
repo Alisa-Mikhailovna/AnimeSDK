@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsEnemy; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJCJMNPMCPF_CTOR_OFFSET UNITYSDK_OFFSET(0x166E4AA0)
-#define FJCJMNPMCPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x166E4AD0)
+#define FJCJMNPMCPF_CTOR_OFFSET UNITYSDK_OFFSET(0x17216890)
+#define FJCJMNPMCPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x172168C0)
 
-inline static constexpr unsigned int FJCJMNPMCPF_TypeDefinitionIndex = 55820;
+inline static constexpr unsigned int FJCJMNPMCPF_TypeDefinitionIndex = 56949;
 
 	class FJCJMNPMCPF
 	{

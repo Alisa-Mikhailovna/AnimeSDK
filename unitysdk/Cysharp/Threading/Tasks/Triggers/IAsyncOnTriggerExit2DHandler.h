@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnTriggerExit2DHandler_TypeDefinitionIndex = 39533;
+	inline static constexpr unsigned int IAsyncOnTriggerExit2DHandler_TypeDefinitionIndex = 40192;
 
 	class IAsyncOnTriggerExit2DHandler
 	{

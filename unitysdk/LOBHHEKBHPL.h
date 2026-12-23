@@ -5,11 +5,11 @@ namespace RPG::GameCore { class TargetFetchPartner; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LOBHHEKBHPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC052690)
-#define LOBHHEKBHPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0526E0)
-#define LOBHHEKBHPL_LILHLFMNACJ_OFFSET UNITYSDK_OFFSET(0xC052950)
+#define LOBHHEKBHPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7C0160)
+#define LOBHHEKBHPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7C01B0)
+#define LOBHHEKBHPL_LILHLFMNACJ_OFFSET UNITYSDK_OFFSET(0xC7C0420)
 
-inline static constexpr unsigned int LOBHHEKBHPL_TypeDefinitionIndex = 60510;
+inline static constexpr unsigned int LOBHHEKBHPL_TypeDefinitionIndex = 61646;
 
 	class LOBHHEKBHPL
 	{

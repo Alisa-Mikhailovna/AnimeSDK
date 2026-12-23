@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define MAAGKBJFMHI_ALJJDGONFDD_OFFSET UNITYSDK_OFFSET(0xC09EBA0)
+#define MAAGKBJFMHI_ALJJDGONFDD_OFFSET UNITYSDK_OFFSET(0xC855720)
 
-inline static constexpr unsigned int MAAGKBJFMHI_TypeDefinitionIndex = 57174;
+inline static constexpr unsigned int MAAGKBJFMHI_TypeDefinitionIndex = 58305;
 
 	struct alignas(8) MAAGKBJFMHI
 	{

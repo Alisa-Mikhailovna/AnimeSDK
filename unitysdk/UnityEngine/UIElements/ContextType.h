@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int ContextType_TypeDefinitionIndex = 5893;
+	inline static constexpr unsigned int ContextType_TypeDefinitionIndex = 5906;
 
 	enum class ContextType : ::System::Int32
 	{

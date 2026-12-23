@@ -6,34 +6,34 @@ namespace RPG::Client { class FateSupportNoVoicePart; }
 namespace RPG::Client { class FateSupportToastPart; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_FATESUPPORTMODULE_CCTOR_OFFSET UNITYSDK_OFFSET(0xD95BF80)
-#define RPG_CLIENT_FATESUPPORTMODULE_CTOR_OFFSET UNITYSDK_OFFSET(0xD95BE20)
-#define RPG_CLIENT_FATESUPPORTMODULE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD95BA10)
-#define RPG_CLIENT_FATESUPPORTMODULE_INIT_OFFSET UNITYSDK_OFFSET(0xD95B2E0)
-#define RPG_CLIENT_FATESUPPORTMODULE_ONLOGINFINISH_OFFSET UNITYSDK_OFFSET(0xD95B820)
-#define RPG_CLIENT_FATESUPPORTMODULE_ONRECONNECT_OFFSET UNITYSDK_OFFSET(0xD95B940)
-#define RPG_CLIENT_FATESUPPORTMODULE__ADDNOTIFYHANDLERS_OFFSET UNITYSDK_OFFSET(0xD95B780)
-#define RPG_CLIENT_FATESUPPORTMODULE__ONFINISHMAINMISSION_OFFSET UNITYSDK_OFFSET(0xD95BB10)
-#define RPG_CLIENT_FATESUPPORTMODULE__TRYTRIGGERTUTORIAL_OFFSET UNITYSDK_OFFSET(0xD95BC80)
+#define RPG_CLIENT_FATESUPPORTMODULE_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2E6640)
+#define RPG_CLIENT_FATESUPPORTMODULE_CTOR_OFFSET UNITYSDK_OFFSET(0xE2E64E0)
+#define RPG_CLIENT_FATESUPPORTMODULE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE2E60E0)
+#define RPG_CLIENT_FATESUPPORTMODULE_INIT_OFFSET UNITYSDK_OFFSET(0xE2E59B0)
+#define RPG_CLIENT_FATESUPPORTMODULE_ONLOGINFINISH_OFFSET UNITYSDK_OFFSET(0xE2E5EF0)
+#define RPG_CLIENT_FATESUPPORTMODULE_ONRECONNECT_OFFSET UNITYSDK_OFFSET(0xE2E6010)
+#define RPG_CLIENT_FATESUPPORTMODULE__ADDNOTIFYHANDLERS_OFFSET UNITYSDK_OFFSET(0xE2E5E50)
+#define RPG_CLIENT_FATESUPPORTMODULE__ONFINISHMAINMISSION_OFFSET UNITYSDK_OFFSET(0xE2E61E0)
+#define RPG_CLIENT_FATESUPPORTMODULE__TRYTRIGGERTUTORIAL_OFFSET UNITYSDK_OFFSET(0xE2E6350)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateSupportModule_TypeDefinitionIndex = 65605;
+	inline static constexpr unsigned int FateSupportModule_TypeDefinitionIndex = 66793;
 
 	class FateSupportModule : public ::RPG::Client::BaseModule
 	{
 	public:
-		::RPG::Client::FateSupportCollectionPart* CollectionPart; // 0x10
-		::RPG::Client::FateSupportNoVoicePart* NoVoicePart; // 0x18
-		::RPG::Client::FateSupportToastPart* ToastPart; // 0x20
+		::RPG::Client::FateSupportNoVoicePart* NoVoicePart; // 0x10
+		::RPG::Client::FateSupportToastPart* ToastPart; // 0x18
+		::RPG::Client::FateSupportCollectionPart* CollectionPart; // 0x20
 		static ::System::UInt32* StaticGet_FateSupportGuideHudID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "FateSupportModule")->GetStaticField(0x14330);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "FateSupportModule")->GetStaticField(0x14D10);
 		}
 
 		static ::System::UInt32* StaticGet_FateSupportPreviewHudID()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "FateSupportModule")->GetStaticField(0x14334);
+			return (::System::UInt32*)UnitySDK::FromName("RPG.Client", "FateSupportModule")->GetStaticField(0x14D14);
 		}
 
 		::System::Void _ctor()

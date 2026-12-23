@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarChangePhase_TypeDefinitionIndex = 57463;
+	inline static constexpr unsigned int AvatarChangePhase_TypeDefinitionIndex = 58595;
 
 	enum class AvatarChangePhase : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MainMissionSubType_TypeDefinitionIndex = 14291;
+	inline static constexpr unsigned int MainMissionSubType_TypeDefinitionIndex = 14657;
 
 	enum class MainMissionSubType : ::System::Int32
 	{

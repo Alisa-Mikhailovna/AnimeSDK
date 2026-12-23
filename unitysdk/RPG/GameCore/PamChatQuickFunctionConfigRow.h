@@ -5,20 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PamChatQuickFunctionConfigRow; }
 
-#define RPG_GAMECORE_PAMCHATQUICKFUNCTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB04CC0)
-#define RPG_GAMECORE_PAMCHATQUICKFUNCTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB04AB0)
+#define RPG_GAMECORE_PAMCHATQUICKFUNCTIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AF290)
+#define RPG_GAMECORE_PAMCHATQUICKFUNCTIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9AF080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PamChatQuickFunctionConfigRow_TypeDefinitionIndex = 14469;
+	inline static constexpr unsigned int PamChatQuickFunctionConfigRow_TypeDefinitionIndex = 14835;
 
 	class PamChatQuickFunctionConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ID; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID PlayerInputText; // 0x18
-		::RPG::Client::TextID BtnName; // 0x28
+		::RPG::Client::TextID BtnName; // 0x10
+		::RPG::Client::TextID PlayerInputText; // 0x20
+		::System::UInt32 ID; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PAMCHATQUICKFUNCTIONCONFIGROW_CTOR_OFFSET))(this);

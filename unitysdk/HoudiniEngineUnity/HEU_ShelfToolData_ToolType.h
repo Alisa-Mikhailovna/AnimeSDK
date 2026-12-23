@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ShelfToolData_ToolType_TypeDefinitionIndex = 41637;
+	inline static constexpr unsigned int HEU_ShelfToolData_ToolType_TypeDefinitionIndex = 42295;
 
 	enum class HEU_ShelfToolData_ToolType : ::System::Int32
 	{

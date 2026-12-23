@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class AddFinishMissionData_ResultValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBBCADPPHKD_CTOR_OFFSET UNITYSDK_OFFSET(0xEB77BC0)
-#define DBBCADPPHKD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEB77BD0)
-#define DBBCADPPHKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEB77C10)
-#define DBBCADPPHKD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xEB77CC0)
-#define DBBCADPPHKD_TICK_OFFSET UNITYSDK_OFFSET(0xEB77D10)
+#define DBBCADPPHKD_CTOR_OFFSET UNITYSDK_OFFSET(0xF5C3690)
+#define DBBCADPPHKD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF5C36A0)
+#define DBBCADPPHKD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5C36E0)
+#define DBBCADPPHKD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF5C3790)
+#define DBBCADPPHKD_TICK_OFFSET UNITYSDK_OFFSET(0xF5C37E0)
 
-inline static constexpr unsigned int DBBCADPPHKD_TypeDefinitionIndex = 53426;
+inline static constexpr unsigned int DBBCADPPHKD_TypeDefinitionIndex = 54539;
 
 	class DBBCADPPHKD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::AddFinishMissionData_ResultValue* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::AddFinishMissionData_ResultValue* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AddFinishMissionData_ResultValue* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AddFinishMissionData_ResultValue*))((::PBYTE)hIl2Cpp + DBBCADPPHKD_CTOR_OFFSET))(this, a1, a2);

@@ -6,10 +6,10 @@ namespace RPG::GameCore { class TargetFilter; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JOAKJOLODCH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAC84A0)
-#define JOAKJOLODCH_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xBAC84C0)
+#define JOAKJOLODCH_CTOR_OFFSET UNITYSDK_OFFSET(0xC1B9370)
+#define JOAKJOLODCH_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC1B9390)
 
-inline static constexpr unsigned int JOAKJOLODCH_TypeDefinitionIndex = 60475;
+inline static constexpr unsigned int JOAKJOLODCH_TypeDefinitionIndex = 61611;
 
 	class JOAKJOLODCH
 	{

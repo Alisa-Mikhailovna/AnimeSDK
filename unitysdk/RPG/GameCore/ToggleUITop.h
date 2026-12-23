@@ -8,13 +8,13 @@ namespace RPG::GameCore { class UIImageNode; }
 namespace RPG::GameCore { class UITextNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TOGGLEUITOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE3BCE0)
-#define RPG_GAMECORE_TOGGLEUITOP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE3BD20)
-#define RPG_GAMECORE_TOGGLEUITOP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE3BC80)
+#define RPG_GAMECORE_TOGGLEUITOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE5C90)
+#define RPG_GAMECORE_TOGGLEUITOP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCE5CD0)
+#define RPG_GAMECORE_TOGGLEUITOP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE5C30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ToggleUITop_TypeDefinitionIndex = 23582;
+	inline static constexpr unsigned int ToggleUITop_TypeDefinitionIndex = 24230;
 
 	class ToggleUITop : public ::RPG::GameCore::TaskConfig
 	{

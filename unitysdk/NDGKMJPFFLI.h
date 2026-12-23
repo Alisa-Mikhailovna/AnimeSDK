@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NDGKMJPFFLI_TypeDefinitionIndex = 32417;
+inline static constexpr unsigned int NDGKMJPFFLI_TypeDefinitionIndex = 33175;
 
 	enum class NDGKMJPFFLI : ::System::Int32
 	{

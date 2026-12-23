@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RollerCoasterCameraAnchorConfig; }
 
-#define RPG_GAMECORE_ROLLERCOASTERCAMERAANCHORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC59B80)
-#define RPG_GAMECORE_ROLLERCOASTERCAMERAANCHORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC59A20)
+#define RPG_GAMECORE_ROLLERCOASTERCAMERAANCHORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB00D10)
+#define RPG_GAMECORE_ROLLERCOASTERCAMERAANCHORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB00B80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RollerCoasterCameraAnchorConfig_TypeDefinitionIndex = 22400;
+	inline static constexpr unsigned int RollerCoasterCameraAnchorConfig_TypeDefinitionIndex = 23047;
 
 	class RollerCoasterCameraAnchorConfig : public ::RPG::GameCore::JsonConfig
 	{

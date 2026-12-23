@@ -5,11 +5,11 @@ class DLNGPHPNPAN;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IJBEHKAGIKO_CTOR_OFFSET UNITYSDK_OFFSET(0x17421790)
-#define IJBEHKAGIKO_LOCK_OFFSET UNITYSDK_OFFSET(0x174217A0)
-#define IJBEHKAGIKO_UNLOCK_OFFSET UNITYSDK_OFFSET(0x17421870)
+#define IJBEHKAGIKO_CTOR_OFFSET UNITYSDK_OFFSET(0xBDEA090)
+#define IJBEHKAGIKO_LOCK_OFFSET UNITYSDK_OFFSET(0xBDEA0A0)
+#define IJBEHKAGIKO_UNLOCK_OFFSET UNITYSDK_OFFSET(0xBDEA170)
 
-inline static constexpr unsigned int IJBEHKAGIKO_TypeDefinitionIndex = 76944;
+inline static constexpr unsigned int IJBEHKAGIKO_TypeDefinitionIndex = 78188;
 
 	class IJBEHKAGIKO : public ::RPG::Client::GamePlayLockTargetFunc
 	{

@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_CurrentHPCompare; }
 
-#define EBNODINBEOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7625C0)
-#define EBNODINBEOD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D77C4D0)
+#define EBNODINBEOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5A5620)
+#define EBNODINBEOD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E5BF560)
 
-inline static constexpr unsigned int EBNODINBEOD_TypeDefinitionIndex = 37283;
+inline static constexpr unsigned int EBNODINBEOD_TypeDefinitionIndex = 37943;
 
 	class EBNODINBEOD : public ::HHOHBHGLHHF
 	{

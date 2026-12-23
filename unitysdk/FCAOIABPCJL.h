@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/PJPHDHBAADE.h"
 
-#define FCAOIABPCJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFA67A0)
+#define FCAOIABPCJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE22D40)
 
-inline static constexpr unsigned int FCAOIABPCJL_TypeDefinitionIndex = 25501;
+inline static constexpr unsigned int FCAOIABPCJL_TypeDefinitionIndex = 26159;
 
 	class FCAOIABPCJL : public ::PJPHDHBAADE
 	{

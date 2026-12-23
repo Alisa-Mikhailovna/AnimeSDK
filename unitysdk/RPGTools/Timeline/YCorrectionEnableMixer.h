@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEMIXER_CTOR_OFFSET UNITYSDK_OFFSET(0xF47B370)
-#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEMIXER_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF47AF90)
+#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEMIXER_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4FB00)
+#define RPGTOOLS_TIMELINE_YCORRECTIONENABLEMIXER_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFE4F720)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int YCorrectionEnableMixer_TypeDefinitionIndex = 49460;
+	inline static constexpr unsigned int YCorrectionEnableMixer_TypeDefinitionIndex = 50321;
 
 	class YCorrectionEnableMixer : public ::UnityEngine::Playables::PlayableBehaviour
 	{

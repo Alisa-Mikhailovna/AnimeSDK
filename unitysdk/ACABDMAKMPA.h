@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialHideNodes; }
 
-#define ACABDMAKMPA_CTOR_OFFSET UNITYSDK_OFFSET(0xB7737A0)
-#define ACABDMAKMPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7737D0)
+#define ACABDMAKMPA_CTOR_OFFSET UNITYSDK_OFFSET(0xBABDC30)
+#define ACABDMAKMPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBABDC60)
 
-inline static constexpr unsigned int ACABDMAKMPA_TypeDefinitionIndex = 60091;
+inline static constexpr unsigned int ACABDMAKMPA_TypeDefinitionIndex = 61227;
 
 	class ACABDMAKMPA
 	{

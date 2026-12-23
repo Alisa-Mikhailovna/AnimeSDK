@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CKNHDOLPFEK_CTOR_OFFSET UNITYSDK_OFFSET(0xE0A4660)
-#define CKNHDOLPFEK_DJIKKEKBCOM_OFFSET UNITYSDK_OFFSET(0xE0A4810)
-#define CKNHDOLPFEK_TOSTRING_OFFSET UNITYSDK_OFFSET(0xE0A46E0)
-#define CKNHDOLPFEK_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xE0A4770)
+#define CKNHDOLPFEK_CTOR_OFFSET UNITYSDK_OFFSET(0xEAB2F40)
+#define CKNHDOLPFEK_DJIKKEKBCOM_OFFSET UNITYSDK_OFFSET(0xEAB30F0)
+#define CKNHDOLPFEK_TOSTRING_OFFSET UNITYSDK_OFFSET(0xEAB2FC0)
+#define CKNHDOLPFEK_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xEAB3050)
 
-inline static constexpr unsigned int CKNHDOLPFEK_TypeDefinitionIndex = 68965;
+inline static constexpr unsigned int CKNHDOLPFEK_TypeDefinitionIndex = 70166;
 
 	class CKNHDOLPFEK : public ::System::Object
 	{

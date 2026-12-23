@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TeammateAttackFormationConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TEAMMATEATTACKFORMATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2DCF0)
-#define RPG_GAMECORE_TEAMMATEATTACKFORMATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2DB50)
+#define RPG_GAMECORE_TEAMMATEATTACKFORMATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD7CD0)
+#define RPG_GAMECORE_TEAMMATEATTACKFORMATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD7B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeammateAttackFormationConfig_TypeDefinitionIndex = 17280;
+	inline static constexpr unsigned int TeammateAttackFormationConfig_TypeDefinitionIndex = 17897;
 
 	class TeammateAttackFormationConfig : public ::RPG::GameCore::JsonConfig
 	{

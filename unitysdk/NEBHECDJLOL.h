@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetMonsterViewPhase; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NEBHECDJLOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E1890)
-#define NEBHECDJLOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3E18C0)
+#define NEBHECDJLOL_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD3CE0)
+#define NEBHECDJLOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBD3D10)
 
-inline static constexpr unsigned int NEBHECDJLOL_TypeDefinitionIndex = 56744;
+inline static constexpr unsigned int NEBHECDJLOL_TypeDefinitionIndex = 57873;
 
 	class NEBHECDJLOL
 	{

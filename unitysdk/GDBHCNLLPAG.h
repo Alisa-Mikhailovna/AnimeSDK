@@ -4,7 +4,7 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-inline static constexpr unsigned int GDBHCNLLPAG_TypeDefinitionIndex = 56690;
+inline static constexpr unsigned int GDBHCNLLPAG_TypeDefinitionIndex = 57819;
 
 	struct alignas(8) GDBHCNLLPAG
 	{

@@ -4,20 +4,20 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class OLHPNPEHEON;
-class OLHPNPEHEON_ADGCENEMEFG;
+class OLHPNPEHEON_PEKPCDNHCHA;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define OLHPNPEHEON_ADPDGGAFEHC_OFFSET UNITYSDK_OFFSET(0xC807A50)
-#define OLHPNPEHEON_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC8071A0)
-#define OLHPNPEHEON_CTOR_OFFSET UNITYSDK_OFFSET(0xC8072E0)
-#define OLHPNPEHEON_DIOEAJEHHND_OFFSET UNITYSDK_OFFSET(0xC807370)
-#define OLHPNPEHEON_HGONPBCKOGM_OFFSET UNITYSDK_OFFSET(0xC807E60)
-#define OLHPNPEHEON_KJGABLPOFKD_OFFSET UNITYSDK_OFFSET(0xC807C00)
+#define OLHPNPEHEON_ADPDGGAFEHC_OFFSET UNITYSDK_OFFSET(0xD003340)
+#define OLHPNPEHEON_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD002A90)
+#define OLHPNPEHEON_CTOR_OFFSET UNITYSDK_OFFSET(0xD002BD0)
+#define OLHPNPEHEON_DIOEAJEHHND_OFFSET UNITYSDK_OFFSET(0xD002C60)
+#define OLHPNPEHEON_HGONPBCKOGM_OFFSET UNITYSDK_OFFSET(0xD003750)
+#define OLHPNPEHEON_KJGABLPOFKD_OFFSET UNITYSDK_OFFSET(0xD0034F0)
 
-inline static constexpr unsigned int OLHPNPEHEON_TypeDefinitionIndex = 67025;
+inline static constexpr unsigned int OLHPNPEHEON_TypeDefinitionIndex = 68217;
 
 	class OLHPNPEHEON : public ::System::Object
 	{
@@ -48,9 +48,9 @@ inline static constexpr unsigned int OLHPNPEHEON_TypeDefinitionIndex = 67025;
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IEnumerable_1<::System::UInt32>*, ::System::UInt32))((::PBYTE)hIl2Cpp + OLHPNPEHEON_DIOEAJEHHND_OFFSET))(this, a1, a2);
 		}
 
-		::OLHPNPEHEON_ADGCENEMEFG* HGONPBCKOGM(::RPG::GameCore::ModifyCalcOpType a1, ::RPG::GameCore::FixPoint a2)
+		::OLHPNPEHEON_PEKPCDNHCHA* HGONPBCKOGM(::RPG::GameCore::ModifyCalcOpType a1, ::RPG::GameCore::FixPoint a2)
 		{
-			return ((::OLHPNPEHEON_ADGCENEMEFG*(*)(::PVOID, ::RPG::GameCore::ModifyCalcOpType, ::RPG::GameCore::FixPoint))((::PBYTE)hIl2Cpp + OLHPNPEHEON_HGONPBCKOGM_OFFSET))(this, a1, a2);
+			return ((::OLHPNPEHEON_PEKPCDNHCHA*(*)(::PVOID, ::RPG::GameCore::ModifyCalcOpType, ::RPG::GameCore::FixPoint))((::PBYTE)hIl2Cpp + OLHPNPEHEON_HGONPBCKOGM_OFFSET))(this, a1, a2);
 		}
 
 	};

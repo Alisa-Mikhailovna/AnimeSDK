@@ -6,22 +6,22 @@ namespace RPG::Client::Compliance::Ftc::DropLink { class IFtcDropLinkJumpCommand
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_CTOR_1_OFFSET UNITYSDK_OFFSET(0xD522660)
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xD522560)
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xD522750)
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_ISDISCOUNT_OFFSET UNITYSDK_OFFSET(0xD522760)
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_JUMPCOMMAND_OFFSET UNITYSDK_OFFSET(0xD522770)
-#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_NAME_OFFSET UNITYSDK_OFFSET(0xD5226F0)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_CTOR_1_OFFSET UNITYSDK_OFFSET(0xDE63650)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDE63550)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_ICONPATH_OFFSET UNITYSDK_OFFSET(0xDE63740)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_ISDISCOUNT_OFFSET UNITYSDK_OFFSET(0xDE63750)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_JUMPCOMMAND_OFFSET UNITYSDK_OFFSET(0xDE63760)
+#define RPG_CLIENT_COMPLIANCE_FTC_DROPLINK_FTCDROPLINKENTRY_GET_NAME_OFFSET UNITYSDK_OFFSET(0xDE636E0)
 
 namespace RPG::Client::Compliance::Ftc::DropLink
 {
-	inline static constexpr unsigned int FtcDropLinkEntry_TypeDefinitionIndex = 76987;
+	inline static constexpr unsigned int FtcDropLinkEntry_TypeDefinitionIndex = 78231;
 
 	class FtcDropLinkEntry : public ::System::Object
 	{
 	public:
-		::System::Func_1<::System::String*>* _NameProvider; // 0x10
-		::System::String* _IconPath_k__BackingField; // 0x18
+		::System::String* _IconPath_k__BackingField; // 0x10
+		::System::Func_1<::System::String*>* _NameProvider; // 0x18
 		::RPG::Client::Compliance::Ftc::DropLink::IFtcDropLinkJumpCommand* _JumpCommand_k__BackingField; // 0x20
 		::System::Boolean _IsDiscount_k__BackingField; // 0x28
 		::System::Void _ctor(::RPG::Client::TextID a1, ::System::String* a2, ::System::Boolean a3, ::RPG::Client::Compliance::Ftc::DropLink::IFtcDropLinkJumpCommand* a4)

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WEBVIEWNATIVERESULTPAYLOAD_CTOR_OFFSET UNITYSDK_OFFSET(0xB6C9450)
+#define MIHOYO_SDK_WEBVIEWNATIVERESULTPAYLOAD_CTOR_OFFSET UNITYSDK_OFFSET(0xBA12590)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int WebViewNativeResultPayload_TypeDefinitionIndex = 47633;
+	inline static constexpr unsigned int WebViewNativeResultPayload_TypeDefinitionIndex = 48470;
 
 	class WebViewNativeResultPayload : public ::System::Object
 	{

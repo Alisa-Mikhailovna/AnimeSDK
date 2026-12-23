@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/SpikeTrapState.h"
 namespace UnityEngine { class Collider; }
 
-inline static constexpr unsigned int PDFKHMDEOGC_TypeDefinitionIndex = 44451;
+inline static constexpr unsigned int PDFKHMDEOGC_TypeDefinitionIndex = 45109;
 
 	struct alignas(8) PDFKHMDEOGC
 	{

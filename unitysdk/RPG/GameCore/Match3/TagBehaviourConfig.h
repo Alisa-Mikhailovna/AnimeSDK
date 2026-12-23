@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore::Match3 { class TagBehaviourConfig; }
 
-#define RPG_GAMECORE_MATCH3_TAGBEHAVIOURCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA6CB40)
-#define RPG_GAMECORE_MATCH3_TAGBEHAVIOURCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA68980)
+#define RPG_GAMECORE_MATCH3_TAGBEHAVIOURCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F916FA0)
+#define RPG_GAMECORE_MATCH3_TAGBEHAVIOURCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F912DE0)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int TagBehaviourConfig_TypeDefinitionIndex = 25432;
+	inline static constexpr unsigned int TagBehaviourConfig_TypeDefinitionIndex = 26090;
 
 	class TagBehaviourConfig : public ::RPG::GameCore::JsonConfig
 	{

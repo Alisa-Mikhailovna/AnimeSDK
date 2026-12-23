@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyShipType_TypeDefinitionIndex = 12681;
+	inline static constexpr unsigned int AlleyShipType_TypeDefinitionIndex = 13046;
 
 	enum class AlleyShipType : ::System::Int32
 	{

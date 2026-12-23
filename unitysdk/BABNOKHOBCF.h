@@ -23,213 +23,213 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Mesh; }
 
-#define BABNOKHOBCF_ACBLHHBEHNO_OFFSET UNITYSDK_OFFSET(0x1DA2F220)
-#define BABNOKHOBCF_AFBLANACMBE_OFFSET UNITYSDK_OFFSET(0x1DA2FE90)
-#define BABNOKHOBCF_AFDKDMPHMMB_OFFSET UNITYSDK_OFFSET(0x1DA2F2A0)
-#define BABNOKHOBCF_CBIBKBNLIHN_OFFSET UNITYSDK_OFFSET(0x1DA2ED80)
-#define BABNOKHOBCF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DA2FF20)
-#define BABNOKHOBCF_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DA2EDD0)
-#define BABNOKHOBCF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA2EAE0)
-#define BABNOKHOBCF_EHNIINGDBIP_OFFSET UNITYSDK_OFFSET(0x1DA2F1C0)
-#define BABNOKHOBCF_EJNCLDHAKDH_OFFSET UNITYSDK_OFFSET(0x1DA2FE70)
-#define BABNOKHOBCF_EODAKMGDCML_OFFSET UNITYSDK_OFFSET(0x1DA2FBC0)
-#define BABNOKHOBCF_FLKKHKCELPJ_OFFSET UNITYSDK_OFFSET(0x1DA2F2E0)
-#define BABNOKHOBCF_FMDAICJBKIO_OFFSET UNITYSDK_OFFSET(0x1DA2F500)
-#define BABNOKHOBCF_FMHDOJAEMGA_OFFSET UNITYSDK_OFFSET(0x1DA2FA00)
-#define BABNOKHOBCF_GET_ALLCONTEXTS_OFFSET UNITYSDK_OFFSET(0x1DA2F360)
-#define BABNOKHOBCF_GET_FOURROTATEVOXELGAME_OFFSET UNITYSDK_OFFSET(0x1DA2F340)
-#define BABNOKHOBCF_GET_GAMECONFIG_OFFSET UNITYSDK_OFFSET(0x1DA2F320)
-#define BABNOKHOBCF_GGGGFDCGNGH_OFFSET UNITYSDK_OFFSET(0x1DA2F4F0)
-#define BABNOKHOBCF_HHKMCHONNGD_OFFSET UNITYSDK_OFFSET(0x1DA2FC70)
-#define BABNOKHOBCF_HJFNBNFJMII_OFFSET UNITYSDK_OFFSET(0x1DA2F6B0)
-#define BABNOKHOBCF_HOEBNEDIAOH_OFFSET UNITYSDK_OFFSET(0x1DA2F4D0)
-#define BABNOKHOBCF_IAFPANKIANM_OFFSET UNITYSDK_OFFSET(0x1DA2F5A0)
-#define BABNOKHOBCF_IAMFCNJBHPE_OFFSET UNITYSDK_OFFSET(0x1DA2F910)
-#define BABNOKHOBCF_IDICMMBDFDP_OFFSET UNITYSDK_OFFSET(0x1DA2FD60)
-#define BABNOKHOBCF_IGANKNKKNPA_OFFSET UNITYSDK_OFFSET(0x1DA2F520)
-#define BABNOKHOBCF_JOKNKNHDCAM_OFFSET UNITYSDK_OFFSET(0x1DA2F670)
-#define BABNOKHOBCF_KDEANPIMKJF_OFFSET UNITYSDK_OFFSET(0x1DA2FAD0)
-#define BABNOKHOBCF_KHHDCODBBGK_OFFSET UNITYSDK_OFFSET(0x1DA2F4E0)
-#define BABNOKHOBCF_LCLGEFPEIFO_OFFSET UNITYSDK_OFFSET(0x1DA2F2C0)
-#define BABNOKHOBCF_LGFBNOBKFEA_OFFSET UNITYSDK_OFFSET(0x1DA2F460)
-#define BABNOKHOBCF_MECAJMNNDCB_OFFSET UNITYSDK_OFFSET(0x1DA2F4C0)
-#define BABNOKHOBCF_MGMIECCAFJO_OFFSET UNITYSDK_OFFSET(0x1DA2F280)
-#define BABNOKHOBCF_MOKMNKDGDBC_OFFSET UNITYSDK_OFFSET(0x1DA2F7A0)
-#define BABNOKHOBCF_NCMEPPPPNMA_OFFSET UNITYSDK_OFFSET(0x1DA2FE50)
-#define BABNOKHOBCF_NLBGNIDJFED_OFFSET UNITYSDK_OFFSET(0x1DA2F300)
-#define BABNOKHOBCF_NMJADFMCBFP_OFFSET UNITYSDK_OFFSET(0x1DA2F690)
-#define BABNOKHOBCF_NOOPGLFIDGM_OFFSET UNITYSDK_OFFSET(0x1DA2F850)
-#define BABNOKHOBCF_OEEJGCFMMJK_OFFSET UNITYSDK_OFFSET(0x1DA2F5C0)
-#define BABNOKHOBCF_OLPKBCMCJBA_OFFSET UNITYSDK_OFFSET(0x1DA2F540)
-#define BABNOKHOBCF_PNJMCGGJPJE_OFFSET UNITYSDK_OFFSET(0x1DA2F380)
-#define BABNOKHOBCF_SET_ALLCONTEXTS_OFFSET UNITYSDK_OFFSET(0x1DA2F370)
-#define BABNOKHOBCF_SET_FOURROTATEVOXELGAME_OFFSET UNITYSDK_OFFSET(0x1DA2F350)
-#define BABNOKHOBCF_SET_GAMECONFIG_OFFSET UNITYSDK_OFFSET(0x1DA2F330)
+#define BABNOKHOBCF_ACBLHHBEHNO_OFFSET UNITYSDK_OFFSET(0x1E87AFF0)
+#define BABNOKHOBCF_AFBLANACMBE_OFFSET UNITYSDK_OFFSET(0x1E87BC60)
+#define BABNOKHOBCF_AFDKDMPHMMB_OFFSET UNITYSDK_OFFSET(0x1E87B070)
+#define BABNOKHOBCF_CBIBKBNLIHN_OFFSET UNITYSDK_OFFSET(0x1E87AB50)
+#define BABNOKHOBCF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E87BCF0)
+#define BABNOKHOBCF_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E87ABA0)
+#define BABNOKHOBCF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87A8B0)
+#define BABNOKHOBCF_EHNIINGDBIP_OFFSET UNITYSDK_OFFSET(0x1E87AF90)
+#define BABNOKHOBCF_EJNCLDHAKDH_OFFSET UNITYSDK_OFFSET(0x1E87BC40)
+#define BABNOKHOBCF_EODAKMGDCML_OFFSET UNITYSDK_OFFSET(0x1E87B990)
+#define BABNOKHOBCF_FLKKHKCELPJ_OFFSET UNITYSDK_OFFSET(0x1E87B0B0)
+#define BABNOKHOBCF_FMDAICJBKIO_OFFSET UNITYSDK_OFFSET(0x1E87B2D0)
+#define BABNOKHOBCF_FMHDOJAEMGA_OFFSET UNITYSDK_OFFSET(0x1E87B7D0)
+#define BABNOKHOBCF_GET_ALLCONTEXTS_OFFSET UNITYSDK_OFFSET(0x1E87B130)
+#define BABNOKHOBCF_GET_FOURROTATEVOXELGAME_OFFSET UNITYSDK_OFFSET(0x1E87B110)
+#define BABNOKHOBCF_GET_GAMECONFIG_OFFSET UNITYSDK_OFFSET(0x1E87B0F0)
+#define BABNOKHOBCF_GGGGFDCGNGH_OFFSET UNITYSDK_OFFSET(0x1E87B2C0)
+#define BABNOKHOBCF_HHKMCHONNGD_OFFSET UNITYSDK_OFFSET(0x1E87BA40)
+#define BABNOKHOBCF_HJFNBNFJMII_OFFSET UNITYSDK_OFFSET(0x1E87B480)
+#define BABNOKHOBCF_HOEBNEDIAOH_OFFSET UNITYSDK_OFFSET(0x1E87B2A0)
+#define BABNOKHOBCF_IAFPANKIANM_OFFSET UNITYSDK_OFFSET(0x1E87B370)
+#define BABNOKHOBCF_IAMFCNJBHPE_OFFSET UNITYSDK_OFFSET(0x1E87B6E0)
+#define BABNOKHOBCF_IDICMMBDFDP_OFFSET UNITYSDK_OFFSET(0x1E87BB30)
+#define BABNOKHOBCF_IGANKNKKNPA_OFFSET UNITYSDK_OFFSET(0x1E87B2F0)
+#define BABNOKHOBCF_JOKNKNHDCAM_OFFSET UNITYSDK_OFFSET(0x1E87B440)
+#define BABNOKHOBCF_KDEANPIMKJF_OFFSET UNITYSDK_OFFSET(0x1E87B8A0)
+#define BABNOKHOBCF_KHHDCODBBGK_OFFSET UNITYSDK_OFFSET(0x1E87B2B0)
+#define BABNOKHOBCF_LCLGEFPEIFO_OFFSET UNITYSDK_OFFSET(0x1E87B090)
+#define BABNOKHOBCF_LGFBNOBKFEA_OFFSET UNITYSDK_OFFSET(0x1E87B230)
+#define BABNOKHOBCF_MECAJMNNDCB_OFFSET UNITYSDK_OFFSET(0x1E87B290)
+#define BABNOKHOBCF_MGMIECCAFJO_OFFSET UNITYSDK_OFFSET(0x1E87B050)
+#define BABNOKHOBCF_MOKMNKDGDBC_OFFSET UNITYSDK_OFFSET(0x1E87B570)
+#define BABNOKHOBCF_NCMEPPPPNMA_OFFSET UNITYSDK_OFFSET(0x1E87BC20)
+#define BABNOKHOBCF_NLBGNIDJFED_OFFSET UNITYSDK_OFFSET(0x1E87B0D0)
+#define BABNOKHOBCF_NMJADFMCBFP_OFFSET UNITYSDK_OFFSET(0x1E87B460)
+#define BABNOKHOBCF_NOOPGLFIDGM_OFFSET UNITYSDK_OFFSET(0x1E87B620)
+#define BABNOKHOBCF_OEEJGCFMMJK_OFFSET UNITYSDK_OFFSET(0x1E87B390)
+#define BABNOKHOBCF_OLPKBCMCJBA_OFFSET UNITYSDK_OFFSET(0x1E87B310)
+#define BABNOKHOBCF_PNJMCGGJPJE_OFFSET UNITYSDK_OFFSET(0x1E87B150)
+#define BABNOKHOBCF_SET_ALLCONTEXTS_OFFSET UNITYSDK_OFFSET(0x1E87B140)
+#define BABNOKHOBCF_SET_FOURROTATEVOXELGAME_OFFSET UNITYSDK_OFFSET(0x1E87B120)
+#define BABNOKHOBCF_SET_GAMECONFIG_OFFSET UNITYSDK_OFFSET(0x1E87B100)
 
-inline static constexpr unsigned int BABNOKHOBCF_TypeDefinitionIndex = 43108;
+inline static constexpr unsigned int BABNOKHOBCF_TypeDefinitionIndex = 43756;
 
 	class BABNOKHOBCF : public ::System::Object
 	{
 	public:
-		::System::String* JNHHIALBKEG; // 0x10
-		::INMMPMDELKE* PLPFIOHDBOH; // 0x18
-		::RPG::GameCore::FourRotateVoxelLevelSettings* NGIGEMJBLKK; // 0x20
-		::INMMPMDELKE* FOHDAENLBFG; // 0x28
-		::System::Collections::Generic::List_1<::INMMPMDELKE*>* KDDLHEAOPOJ; // 0x30
-		::RPG::GameCore::FourRotateVoxelAnimalConfig* OCFNOMADICJ; // 0x38
-		::BCFLJPCHOEB* CLJIMLMCJJO; // 0x40
-		::System::String* KIPDNLCHAJI; // 0x48
-		::INMMPMDELKE* ODPDOBEGCOE; // 0x50
+		::UnityEngine::Mesh* JGDGLKLJEAC; // 0x10
+		::GAFMLDLBCEB* _FourRotateVoxelGame_k__BackingField; // 0x18
+		::System::String* DHMFLAILLJI; // 0x20
+		::INMMPMDELKE* EKMEHBCMOLC; // 0x28
+		::UnityEngine::GameObject* FDFBDBKGIHH; // 0x30
+		::INMMPMDELKE* FOHDAENLBFG; // 0x38
+		::System::String* JNHHIALBKEG; // 0x40
+		::BPGMFAKEGDD* BDEAGPENILK; // 0x48
+		::RPG::GameCore::FourRotateVoxelLevelSettings* NGIGEMJBLKK; // 0x50
 		::System::String* KGGGONDAHDL; // 0x58
-		::System::String* DHMFLAILLJI; // 0x60
-		::RPG::GameCore::FourRotateVoxelGameConfig* _GameConfig_k__BackingField; // 0x68
-		::GAFMLDLBCEB* _FourRotateVoxelGame_k__BackingField; // 0x70
-		::INMMPMDELKE* EKMEHBCMOLC; // 0x78
-		::UnityEngine::Mesh* JGDGLKLJEAC; // 0x80
-		::System::String* CKPKHDCLLID; // 0x88
-		::Il2CppArray<::Entitas::IContext*>* _allContexts_k__BackingField; // 0x90
-		::BPGMFAKEGDD* BDEAGPENILK; // 0x98
-		::UnityEngine::GameObject* FDFBDBKGIHH; // 0xA0
-		::HFEOHNAGBKH* LAAABDCPJEG; // 0xA8
-		::INMMPMDELKE* PFIOEGEPLLH; // 0xB0
-		::RPG::GameCore::FourRotateVoxelGameModeConfig* BNFCFHBIJKD; // 0xB8
-		::System::Boolean FABOGACKPMD; // 0xC0
-		::System::Boolean EEGMCLHEDAO; // 0xC1
-		::System::Boolean KPAAGEIPAGC; // 0xC2
-		::System::Boolean NGELIKBAFCO; // 0xC3
-		::UnityEngine::Vector3 FKJOOKKNHBL; // 0xC4
-		::RPG::GameCore::FourRotateVoxelGameModeType AOKPEABPPGH; // 0xD0
-		::UnityEngine::Vector3 FHIJBONKEEI; // 0xD4
-		::UnityEngine::Quaternion IOLNLPDFJFL; // 0xE0
-		::UnityEngine::Quaternion JDOHKCAJEKO; // 0xF0
-		::System::Single ELBMFKAGNBH; // 0x100
-		::System::Boolean IKFCFMHBBGF; // 0x104
-		::System::Boolean NGAIOLLMLNI; // 0x105
-		::System::Boolean GOOKGBHALHJ; // 0x106
-		::System::Boolean CNKGKDHBPPL; // 0x107
-		::UnityEngine::Vector3 MAKIIIJGLBP; // 0x108
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord LLFNHGBICJI; // 0x114
-		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord NBBEJJOCCEN; // 0x12C
-		::UnityEngine::Vector3 JPBPFFBHJNJ; // 0x144
-		::UnityEngine::Vector3 BCNGLPELJJP; // 0x150
-		::RPG::GameCore::FourRotateVoxelAnimalType CIKNIALOAEA; // 0x15C
-		::System::Single HDCLMLOCNNC; // 0x160
-		::System::Boolean KIPMHMMDPID; // 0x164
-		::System::Boolean MCLOBDBBANM; // 0x165
-		::System::Boolean IBDONJBEMNK; // 0x166
-		::System::Boolean DJILFHHCBKG; // 0x167
-		::System::Boolean KJMIADGNLLP; // 0x168
-		::System::Boolean PGEELBIPJON; // 0x169
-		::System::Boolean JJBJAGEJCMB; // 0x16A
+		::RPG::GameCore::FourRotateVoxelGameModeConfig* BNFCFHBIJKD; // 0x60
+		::INMMPMDELKE* ODPDOBEGCOE; // 0x68
+		::System::String* CKPKHDCLLID; // 0x70
+		::Il2CppArray<::Entitas::IContext*>* _allContexts_k__BackingField; // 0x78
+		::RPG::GameCore::FourRotateVoxelGameConfig* _GameConfig_k__BackingField; // 0x80
+		::RPG::GameCore::FourRotateVoxelAnimalConfig* OCFNOMADICJ; // 0x88
+		::HFEOHNAGBKH* LAAABDCPJEG; // 0x90
+		::System::String* KIPDNLCHAJI; // 0x98
+		::INMMPMDELKE* PFIOEGEPLLH; // 0xA0
+		::INMMPMDELKE* PLPFIOHDBOH; // 0xA8
+		::System::Collections::Generic::List_1<::INMMPMDELKE*>* KDDLHEAOPOJ; // 0xB0
+		::BCFLJPCHOEB* CLJIMLMCJJO; // 0xB8
+		::System::Single ELBMFKAGNBH; // 0xC0
+		::RPG::GameCore::FourRotateVoxelAnimalType CIKNIALOAEA; // 0xC4
+		::System::Single KGLIEBAAAMP; // 0xC8
+		::UnityEngine::Vector3 FHIJBONKEEI; // 0xCC
+		::UnityEngine::Vector3 FKJOOKKNHBL; // 0xD8
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord NBBEJJOCCEN; // 0xE4
+		::UnityEngine::Vector3 JPBPFFBHJNJ; // 0xFC
+		::System::Single HDCLMLOCNNC; // 0x108
+		::System::Boolean FABOGACKPMD; // 0x10C
+		::System::Boolean MCLOBDBBANM; // 0x10D
+		::System::Boolean KIPMHMMDPID; // 0x10E
+		::System::Boolean CNKGKDHBPPL; // 0x10F
+		::System::Single NNFLEAKLBLC; // 0x110
+		::UnityEngine::Quaternion IOLNLPDFJFL; // 0x114
+		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord LLFNHGBICJI; // 0x124
+		::RPG::GameCore::FourRotateVoxelGameModeType AOKPEABPPGH; // 0x13C
+		::UnityEngine::Quaternion JDOHKCAJEKO; // 0x140
+		::System::Boolean GOOKGBHALHJ; // 0x150
+		::System::Boolean PGEELBIPJON; // 0x151
+		::System::Boolean IBDONJBEMNK; // 0x152
+		::System::Boolean DJILFHHCBKG; // 0x153
+		::System::Int32 BJODLJHNLNE; // 0x154
+		::UnityEngine::Vector3 BCNGLPELJJP; // 0x158
+		::System::Single BBACGKBCPND; // 0x164
+		::System::Boolean EEGMCLHEDAO; // 0x168
+		::System::Boolean KPAAGEIPAGC; // 0x169
+		::System::Boolean IKFCFMHBBGF; // 0x16A
 		::System::Byte _padding0[0x1];
-		::System::Int32 BJODLJHNLNE; // 0x16C
-		::System::Single BBACGKBCPND; // 0x170
-		::System::Single NNFLEAKLBLC; // 0x174
-		::System::Single KGLIEBAAAMP; // 0x178
+		::UnityEngine::Vector3 MAKIIIJGLBP; // 0x16C
+		::System::Boolean JJBJAGEJCMB; // 0x178
+		::System::Boolean KJMIADGNLLP; // 0x179
+		::System::Boolean NGAIOLLMLNI; // 0x17A
+		::System::Boolean NGELIKBAFCO; // 0x17B
 		::UnityEngine::Vector3 GCHPCPCPHBE; // 0x17C
-		static ::System::Collections::Generic::List_1<::UnityEngine::Quaternion>** StaticGet_DNHKMMNJFOM()
+		static ::System::String** StaticGet_KGOONLJPKDA()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Quaternion>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBED0);
-		}
-
-		static ::System::String** StaticGet_BCHFLFKLEOJ()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBED8);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_DMJHAANEAEL()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBEE0);
-		}
-
-		static ::System::String** StaticGet_GPMGBPEPDNM()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBEE8);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_HJGEDPFGHIC()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBEF0);
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC7D0);
 		}
 
 		static ::System::String** StaticGet_GPGBELEHIIB()
 		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBEF8);
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC7D8);
 		}
 
-		static ::System::Collections::Generic::List_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewDirection>** StaticGet_JHEJDOKNGGG()
+		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_HJGEDPFGHIC()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewDirection>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF00);
-		}
-
-		static ::System::String** StaticGet_PCHBOBPGDLL()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF08);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_DMCFFNFGKAE()
-		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF10);
-		}
-
-		static ::RPG::GameCore::FiveDimAvatarConfig** StaticGet_CHFHMFODDON()
-		{
-			return (::RPG::GameCore::FiveDimAvatarConfig**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF18);
-		}
-
-		static ::System::String** StaticGet_KMJMKPJCMLO()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF20);
-		}
-
-		static ::System::String** StaticGet_ENAGAHHDOAL()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF28);
-		}
-
-		static ::UnityEngine::GameObject** StaticGet_DAIJNJECBLM()
-		{
-			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF30);
-		}
-
-		static ::System::String** StaticGet_PFLAJLEJLKI()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF38);
-		}
-
-		static ::System::String** StaticGet_EOCOBCIEPHD()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF40);
-		}
-
-		static ::System::String** StaticGet_CMOLDKJPOOA()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF48);
-		}
-
-		static ::System::String** StaticGet_FAJEIJBBJGI()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF50);
-		}
-
-		static ::System::String** StaticGet_KGOONLJPKDA()
-		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF58);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC7E0);
 		}
 
 		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_LBEOHCOMJBH()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF60);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC7E8);
 		}
 
-		static ::System::String** StaticGet_NDJKLDDGGOA()
+		static ::System::String** StaticGet_PFLAJLEJLKI()
 		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF68);
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC7F0);
+		}
+
+		static ::System::String** StaticGet_BCHFLFKLEOJ()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC7F8);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_DMJHAANEAEL()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC800);
+		}
+
+		static ::System::String** StaticGet_CMOLDKJPOOA()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC808);
 		}
 
 		static ::System::String** StaticGet_FGOFKOOPMDH()
 		{
-			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xBF70);
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC810);
+		}
+
+		static ::System::String** StaticGet_ENAGAHHDOAL()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC818);
+		}
+
+		static ::System::Collections::Generic::List_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewDirection>** StaticGet_JHEJDOKNGGG()
+		{
+			return (::System::Collections::Generic::List_1<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewDirection>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC820);
+		}
+
+		static ::UnityEngine::GameObject** StaticGet_DAIJNJECBLM()
+		{
+			return (::UnityEngine::GameObject**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC828);
+		}
+
+		static ::System::String** StaticGet_KMJMKPJCMLO()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC830);
+		}
+
+		static ::System::Collections::Generic::List_1<::UnityEngine::Quaternion>** StaticGet_DNHKMMNJFOM()
+		{
+			return (::System::Collections::Generic::List_1<::UnityEngine::Quaternion>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC838);
+		}
+
+		static ::System::String** StaticGet_GPMGBPEPDNM()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC840);
+		}
+
+		static ::RPG::GameCore::FiveDimAvatarConfig** StaticGet_CHFHMFODDON()
+		{
+			return (::RPG::GameCore::FiveDimAvatarConfig**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC848);
+		}
+
+		static ::System::String** StaticGet_EOCOBCIEPHD()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC850);
+		}
+
+		static ::System::String** StaticGet_NDJKLDDGGOA()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC858);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_DMCFFNFGKAE()
+		{
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC860);
+		}
+
+		static ::System::String** StaticGet_FAJEIJBBJGI()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC868);
+		}
+
+		static ::System::String** StaticGet_PCHBOBPGDLL()
+		{
+			return (::System::String**)UnitySDK::FromName("", "BABNOKHOBCF")->GetStaticField(0xC870);
 		}
 
 		// static const ::System::String* ELCALOLOFEK; // 0x0

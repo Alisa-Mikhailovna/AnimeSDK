@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceSortedItem; }
 namespace RPG::GameCore { class SubMissionSortedItem; }
 
-#define RPG_GAMECORE_SUBMISSIONSORTEDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE7070)
-#define RPG_GAMECORE_SUBMISSIONSORTEDITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE6F50)
+#define RPG_GAMECORE_SUBMISSIONSORTEDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC90EA0)
+#define RPG_GAMECORE_SUBMISSIONSORTEDITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC90D50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubMissionSortedItem_TypeDefinitionIndex = 19219;
+	inline static constexpr unsigned int SubMissionSortedItem_TypeDefinitionIndex = 19840;
 
 	class SubMissionSortedItem : public ::RPG::GameCore::JsonConfig
 	{

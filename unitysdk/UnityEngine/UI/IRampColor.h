@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int IRampColor_TypeDefinitionIndex = 6813;
+	inline static constexpr unsigned int IRampColor_TypeDefinitionIndex = 6826;
 
 	class IRampColor
 	{

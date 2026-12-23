@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VCameraChangeDataState_TypeDefinitionIndex = 71501;
+	inline static constexpr unsigned int VCameraChangeDataState_TypeDefinitionIndex = 72707;
 
 	enum class VCameraChangeDataState : ::System::Int32
 	{

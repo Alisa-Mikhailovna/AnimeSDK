@@ -4,18 +4,18 @@
 class PIGDLDBFEMI;
 namespace System { class Object; }
 
-#define PIGDLDBFEMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2170D0)
-#define PIGDLDBFEMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F217110)
-#define PIGDLDBFEMI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F217120)
+#define PIGDLDBFEMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200DFF90)
+#define PIGDLDBFEMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200DFFD0)
+#define PIGDLDBFEMI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200DFFE0)
 
-inline static constexpr unsigned int PIGDLDBFEMI___c_TypeDefinitionIndex = 30324;
+inline static constexpr unsigned int PIGDLDBFEMI___c_TypeDefinitionIndex = 31082;
 
 	class PIGDLDBFEMI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37FD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DAC0);
 		}
 
 		static ::System::Void _cctor()

@@ -6,34 +6,34 @@
 namespace System { class String; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define UTILITIES_MATERIALQUALITYUTILITIES_CCTOR_OFFSET UNITYSDK_OFFSET(0x20595E90)
-#define UTILITIES_MATERIALQUALITYUTILITIES_FROMINDEX_OFFSET UNITYSDK_OFFSET(0x20595BE0)
-#define UTILITIES_MATERIALQUALITYUTILITIES_GETCLOSESTQUALITY_OFFSET UNITYSDK_OFFSET(0x20595970)
-#define UTILITIES_MATERIALQUALITYUTILITIES_GETHIGHESTQUALITY_OFFSET UNITYSDK_OFFSET(0x205958D0)
-#define UTILITIES_MATERIALQUALITYUTILITIES_SETGLOBALSHADERKEYWORDS_1_OFFSET UNITYSDK_OFFSET(0x20595D20)
-#define UTILITIES_MATERIALQUALITYUTILITIES_SETGLOBALSHADERKEYWORDS_OFFSET UNITYSDK_OFFSET(0x20595BF0)
-#define UTILITIES_MATERIALQUALITYUTILITIES_TOFIRSTINDEX_OFFSET UNITYSDK_OFFSET(0x20595AF0)
+#define UTILITIES_MATERIALQUALITYUTILITIES_CCTOR_OFFSET UNITYSDK_OFFSET(0x2148D300)
+#define UTILITIES_MATERIALQUALITYUTILITIES_FROMINDEX_OFFSET UNITYSDK_OFFSET(0x2148D050)
+#define UTILITIES_MATERIALQUALITYUTILITIES_GETCLOSESTQUALITY_OFFSET UNITYSDK_OFFSET(0x2148CDE0)
+#define UTILITIES_MATERIALQUALITYUTILITIES_GETHIGHESTQUALITY_OFFSET UNITYSDK_OFFSET(0x2148CD40)
+#define UTILITIES_MATERIALQUALITYUTILITIES_SETGLOBALSHADERKEYWORDS_1_OFFSET UNITYSDK_OFFSET(0x2148D190)
+#define UTILITIES_MATERIALQUALITYUTILITIES_SETGLOBALSHADERKEYWORDS_OFFSET UNITYSDK_OFFSET(0x2148D060)
+#define UTILITIES_MATERIALQUALITYUTILITIES_TOFIRSTINDEX_OFFSET UNITYSDK_OFFSET(0x2148CF60)
 
 namespace Utilities
 {
-	inline static constexpr unsigned int MaterialQualityUtilities_TypeDefinitionIndex = 36371;
+	inline static constexpr unsigned int MaterialQualityUtilities_TypeDefinitionIndex = 37129;
 
 	class MaterialQualityUtilities : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::UnityEngine::Rendering::ShaderKeyword>** StaticGet_Keywords()
-		{
-			return (::Il2CppArray<::UnityEngine::Rendering::ShaderKeyword>**)UnitySDK::FromName("Utilities", "MaterialQualityUtilities")->GetStaticField(0x5C170);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_KeywordNames()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("Utilities", "MaterialQualityUtilities")->GetStaticField(0x5C178);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("Utilities", "MaterialQualityUtilities")->GetStaticField(0x3D9E0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_EnumNames()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("Utilities", "MaterialQualityUtilities")->GetStaticField(0x5C180);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("Utilities", "MaterialQualityUtilities")->GetStaticField(0x3D9E8);
+		}
+
+		static ::Il2CppArray<::UnityEngine::Rendering::ShaderKeyword>** StaticGet_Keywords()
+		{
+			return (::Il2CppArray<::UnityEngine::Rendering::ShaderKeyword>**)UnitySDK::FromName("Utilities", "MaterialQualityUtilities")->GetStaticField(0x3D9F0);
 		}
 
 		static ::System::Void _cctor()

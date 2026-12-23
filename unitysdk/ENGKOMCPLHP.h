@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePreShowStanceBreakMonsterRank; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ENGKOMCPLHP_CTOR_OFFSET UNITYSDK_OFFSET(0x164BD150)
-#define ENGKOMCPLHP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164BD180)
+#define ENGKOMCPLHP_CTOR_OFFSET UNITYSDK_OFFSET(0x16F838A0)
+#define ENGKOMCPLHP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F838D0)
 
-inline static constexpr unsigned int ENGKOMCPLHP_TypeDefinitionIndex = 55875;
+inline static constexpr unsigned int ENGKOMCPLHP_TypeDefinitionIndex = 57004;
 
 	class ENGKOMCPLHP
 	{

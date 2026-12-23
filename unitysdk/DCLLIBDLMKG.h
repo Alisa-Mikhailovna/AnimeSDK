@@ -5,11 +5,11 @@ namespace RPG::Client { class IMissionChroniclePathUnlockConditionData; }
 namespace RPG::Client { class MissionChronicleBasePathData; }
 namespace System::Collections::Generic { template <typename T> class ICollection_1; }
 
-#define DCLLIBDLMKG_CTOR_OFFSET UNITYSDK_OFFSET(0xEE0A820)
-#define DCLLIBDLMKG_ILAPNHCEMJF_OFFSET UNITYSDK_OFFSET(0xEE0AA00)
-#define DCLLIBDLMKG_LMNPPAMFNEJ_OFFSET UNITYSDK_OFFSET(0xEE0A830)
+#define DCLLIBDLMKG_CTOR_OFFSET UNITYSDK_OFFSET(0xF8714F0)
+#define DCLLIBDLMKG_ILAPNHCEMJF_OFFSET UNITYSDK_OFFSET(0xF8716D0)
+#define DCLLIBDLMKG_LMNPPAMFNEJ_OFFSET UNITYSDK_OFFSET(0xF871500)
 
-inline static constexpr unsigned int DCLLIBDLMKG_TypeDefinitionIndex = 68045;
+inline static constexpr unsigned int DCLLIBDLMKG_TypeDefinitionIndex = 69237;
 
 	class DCLLIBDLMKG : public ::System::Object
 	{

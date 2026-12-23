@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int IMarker_TypeDefinitionIndex = 39755;
+	inline static constexpr unsigned int IMarker_TypeDefinitionIndex = 40414;
 
 	class IMarker
 	{

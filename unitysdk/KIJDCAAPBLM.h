@@ -7,35 +7,35 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TransformComponent; }
 namespace System { class String; }
 
-#define KIJDCAAPBLM_AOOOLFJDMLP_OFFSET UNITYSDK_OFFSET(0xBCC7E70)
-#define KIJDCAAPBLM_BENPOPFBJDD_OFFSET UNITYSDK_OFFSET(0xBCC8230)
-#define KIJDCAAPBLM_CTOR_OFFSET UNITYSDK_OFFSET(0xBCC8920)
-#define KIJDCAAPBLM_JFENOKLCCME_OFFSET UNITYSDK_OFFSET(0xBCC7EF0)
-#define KIJDCAAPBLM_LCEAJKLNLKJ_OFFSET UNITYSDK_OFFSET(0xBCC8670)
-#define KIJDCAAPBLM_PEKCCGNLGNO_OFFSET UNITYSDK_OFFSET(0xBCC80D0)
+#define KIJDCAAPBLM_AOOOLFJDMLP_OFFSET UNITYSDK_OFFSET(0xC3BDDE0)
+#define KIJDCAAPBLM_BENPOPFBJDD_OFFSET UNITYSDK_OFFSET(0xC3BE1A0)
+#define KIJDCAAPBLM_CTOR_OFFSET UNITYSDK_OFFSET(0xC3BE890)
+#define KIJDCAAPBLM_JFENOKLCCME_OFFSET UNITYSDK_OFFSET(0xC3BDE60)
+#define KIJDCAAPBLM_LCEAJKLNLKJ_OFFSET UNITYSDK_OFFSET(0xC3BE5E0)
+#define KIJDCAAPBLM_PEKCCGNLGNO_OFFSET UNITYSDK_OFFSET(0xC3BE040)
 
-inline static constexpr unsigned int KIJDCAAPBLM_TypeDefinitionIndex = 55357;
+inline static constexpr unsigned int KIJDCAAPBLM_TypeDefinitionIndex = 56486;
 
 	class KIJDCAAPBLM : public ::System::Object
 	{
 	public:
-		::System::String* GBIOGILHAHO; // 0x10
-		::RPG::GameCore::GameEntity* KDPPFKNCKIL; // 0x18
-		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x20
-		::System::Single DLOECBHBAGB; // 0x28
+		::RPG::GameCore::GameEntity* KDPPFKNCKIL; // 0x10
+		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x18
+		::System::String* GBIOGILHAHO; // 0x20
+		::RPG::GameCore::RtBattleAnimMoveOption ALEGIFEHGLH; // 0x28
 		::RPG::MVector3 HFPGLABPMMO; // 0x2C
-		::RPG::MVector3 FJBPOFJPFNP; // 0x38
-		::RPG::MVector3 KEBGGHNKODJ; // 0x44
-		::System::Single HJKMFPPHEJH; // 0x50
-		::RPG::MVector3 LOFKEOFNMKA; // 0x54
-		::System::Single NNNAGHMNFKB; // 0x60
-		::RPG::GameCore::RtBattleAnimMoveOption ALEGIFEHGLH; // 0x64
-		::System::Single ACCBAMDABCA; // 0x68
-		::System::Single KJIOHLANNHA; // 0x6C
-		::System::Single FMHMAHCNDGB; // 0x70
-		::System::Boolean NPEHDAMFOCH; // 0x74
+		::System::Single NNNAGHMNFKB; // 0x38
+		::System::Single DLOECBHBAGB; // 0x3C
+		::RPG::MVector3 KEBGGHNKODJ; // 0x40
+		::RPG::MVector3 FJBPOFJPFNP; // 0x4C
+		::System::Single HJLOCBLHNLD; // 0x58
+		::System::Boolean NPEHDAMFOCH; // 0x5C
 		::System::Byte _padding0[0x3];
-		::System::Single HJLOCBLHNLD; // 0x78
+		::RPG::MVector3 LOFKEOFNMKA; // 0x60
+		::System::Single HJKMFPPHEJH; // 0x6C
+		::System::Single KJIOHLANNHA; // 0x70
+		::System::Single ACCBAMDABCA; // 0x74
+		::System::Single FMHMAHCNDGB; // 0x78
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KIJDCAAPBLM_CTOR_OFFSET))(this);

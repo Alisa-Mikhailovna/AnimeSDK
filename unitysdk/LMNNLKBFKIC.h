@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class MJFEDNFDKDO;
 
-#define LMNNLKBFKIC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAC8520)
+#define LMNNLKBFKIC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E918620)
 
-inline static constexpr unsigned int LMNNLKBFKIC_TypeDefinitionIndex = 43532;
+inline static constexpr unsigned int LMNNLKBFKIC_TypeDefinitionIndex = 44180;
 
 	class LMNNLKBFKIC : public ::System::Object
 	{

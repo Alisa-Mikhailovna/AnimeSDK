@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudioListenerType_TypeDefinitionIndex = 61016;
+	inline static constexpr unsigned int AudioListenerType_TypeDefinitionIndex = 62153;
 
 	enum class AudioListenerType : ::System::Int32
 	{

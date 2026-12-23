@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int FeverOperationKind_TypeDefinitionIndex = 79965;
+	inline static constexpr unsigned int FeverOperationKind_TypeDefinitionIndex = 81546;
 
 	enum class FeverOperationKind : ::System::Int32
 	{

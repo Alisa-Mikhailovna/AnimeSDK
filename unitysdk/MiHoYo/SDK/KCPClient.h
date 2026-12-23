@@ -15,69 +15,69 @@ namespace System::Net { class EndPoint; }
 namespace System::Net { class IPEndPoint; }
 namespace System::Net::Sockets { class Socket; }
 
-#define MIHOYO_SDK_KCPCLIENT_CONNECTCHANNEL_1_OFFSET UNITYSDK_OFFSET(0xB615280)
-#define MIHOYO_SDK_KCPCLIENT_CONNECTCHANNEL_OFFSET UNITYSDK_OFFSET(0xB619200)
-#define MIHOYO_SDK_KCPCLIENT_CREATENEWINSTANCE_OFFSET UNITYSDK_OFFSET(0xB615230)
-#define MIHOYO_SDK_KCPCLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0xB618E20)
-#define MIHOYO_SDK_KCPCLIENT_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB616080)
-#define MIHOYO_SDK_KCPCLIENT_GETCHANNEL_OFFSET UNITYSDK_OFFSET(0xB619080)
-#define MIHOYO_SDK_KCPCLIENT_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xB618E00)
-#define MIHOYO_SDK_KCPCLIENT_ONINTERNALCONNECTTIMEOUT_OFFSET UNITYSDK_OFFSET(0xB619110)
-#define MIHOYO_SDK_KCPCLIENT_ONINTERNALCONNECT_OFFSET UNITYSDK_OFFSET(0xB619090)
-#define MIHOYO_SDK_KCPCLIENT_ONINTERNALDISCONNECT_OFFSET UNITYSDK_OFFSET(0xB6190D0)
-#define MIHOYO_SDK_KCPCLIENT_ONINTERNALERROR_OFFSET UNITYSDK_OFFSET(0xB619180)
-#define MIHOYO_SDK_KCPCLIENT_ONINTERNALLOG_OFFSET UNITYSDK_OFFSET(0xB6191C0)
-#define MIHOYO_SDK_KCPCLIENT_ONINTERNALRECVMSGTIMEOUT_OFFSET UNITYSDK_OFFSET(0xB619150)
-#define MIHOYO_SDK_KCPCLIENT_OUTPUT_OFFSET UNITYSDK_OFFSET(0xB618BD0)
-#define MIHOYO_SDK_KCPCLIENT_RECV_OFFSET UNITYSDK_OFFSET(0xB618F40)
-#define MIHOYO_SDK_KCPCLIENT_SEND_OFFSET UNITYSDK_OFFSET(0xB615CF0)
-#define MIHOYO_SDK_KCPCLIENT_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xB618E10)
-#define MIHOYO_SDK_KCPCLIENT_UPDATE_OFFSET UNITYSDK_OFFSET(0xB615FC0)
+#define MIHOYO_SDK_KCPCLIENT_CONNECTCHANNEL_1_OFFSET UNITYSDK_OFFSET(0xB950DE0)
+#define MIHOYO_SDK_KCPCLIENT_CONNECTCHANNEL_OFFSET UNITYSDK_OFFSET(0xB954D50)
+#define MIHOYO_SDK_KCPCLIENT_CREATENEWINSTANCE_OFFSET UNITYSDK_OFFSET(0xB950D90)
+#define MIHOYO_SDK_KCPCLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0xB954990)
+#define MIHOYO_SDK_KCPCLIENT_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB951BB0)
+#define MIHOYO_SDK_KCPCLIENT_GETCHANNEL_OFFSET UNITYSDK_OFFSET(0xB954BD0)
+#define MIHOYO_SDK_KCPCLIENT_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xB954970)
+#define MIHOYO_SDK_KCPCLIENT_ONINTERNALCONNECTTIMEOUT_OFFSET UNITYSDK_OFFSET(0xB954C60)
+#define MIHOYO_SDK_KCPCLIENT_ONINTERNALCONNECT_OFFSET UNITYSDK_OFFSET(0xB954BE0)
+#define MIHOYO_SDK_KCPCLIENT_ONINTERNALDISCONNECT_OFFSET UNITYSDK_OFFSET(0xB954C20)
+#define MIHOYO_SDK_KCPCLIENT_ONINTERNALERROR_OFFSET UNITYSDK_OFFSET(0xB954CD0)
+#define MIHOYO_SDK_KCPCLIENT_ONINTERNALLOG_OFFSET UNITYSDK_OFFSET(0xB954D10)
+#define MIHOYO_SDK_KCPCLIENT_ONINTERNALRECVMSGTIMEOUT_OFFSET UNITYSDK_OFFSET(0xB954CA0)
+#define MIHOYO_SDK_KCPCLIENT_OUTPUT_OFFSET UNITYSDK_OFFSET(0xB954740)
+#define MIHOYO_SDK_KCPCLIENT_RECV_OFFSET UNITYSDK_OFFSET(0xB954A90)
+#define MIHOYO_SDK_KCPCLIENT_SEND_OFFSET UNITYSDK_OFFSET(0xB951820)
+#define MIHOYO_SDK_KCPCLIENT_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xB954980)
+#define MIHOYO_SDK_KCPCLIENT_UPDATE_OFFSET UNITYSDK_OFFSET(0xB951AF0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int KCPClient_TypeDefinitionIndex = 47158;
+	inline static constexpr unsigned int KCPClient_TypeDefinitionIndex = 47987;
 
 	class KCPClient : public ::MiHoYo::SDK::IKCPClient
 	{
 	public:
-		::System::Net::EndPoint* m_ipEndPoint; // 0x10
-		::MiHoYo::SDK::IKCPChannel* channel; // 0x18
-		::System::Net::Sockets::Socket* socket; // 0x20
-		::Il2CppArray<::System::Byte>* cache; // 0x28
-		static ::MiHoYo::SDK::KCPClient_OnTimeoutDelegate** StaticGet_OnRecvMsgTimeout()
+		::MiHoYo::SDK::IKCPChannel* channel; // 0x10
+		::System::Net::Sockets::Socket* socket; // 0x18
+		::Il2CppArray<::System::Byte>* cache; // 0x20
+		::System::Net::EndPoint* m_ipEndPoint; // 0x28
+		static ::MiHoYo::SDK::KCPClient_OnConnectDelegate** StaticGet_OnConnect()
 		{
-			return (::MiHoYo::SDK::KCPClient_OnTimeoutDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x1F6C0);
-		}
-
-		static ::MiHoYo::SDK::KCPClient_OnLogDelegate** StaticGet_OnLog()
-		{
-			return (::MiHoYo::SDK::KCPClient_OnLogDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x1F6C8);
-		}
-
-		static ::MiHoYo::SDK::KCPClient** StaticGet__Instance_k__BackingField()
-		{
-			return (::MiHoYo::SDK::KCPClient**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x1F6D0);
+			return (::MiHoYo::SDK::KCPClient_OnConnectDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x6AFD0);
 		}
 
 		static ::MiHoYo::SDK::KCPClient_OnTimeoutDelegate** StaticGet_OnConnectTimeout()
 		{
-			return (::MiHoYo::SDK::KCPClient_OnTimeoutDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x1F6D8);
+			return (::MiHoYo::SDK::KCPClient_OnTimeoutDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x6AFD8);
 		}
 
 		static ::MiHoYo::SDK::KCPClient_OnErrorDelegate** StaticGet_OnError()
 		{
-			return (::MiHoYo::SDK::KCPClient_OnErrorDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x1F6E0);
+			return (::MiHoYo::SDK::KCPClient_OnErrorDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x6AFE0);
 		}
 
 		static ::MiHoYo::SDK::KCPClient_OnDisconnetDelegate** StaticGet_OnDisconnet()
 		{
-			return (::MiHoYo::SDK::KCPClient_OnDisconnetDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x1F6E8);
+			return (::MiHoYo::SDK::KCPClient_OnDisconnetDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x6AFE8);
 		}
 
-		static ::MiHoYo::SDK::KCPClient_OnConnectDelegate** StaticGet_OnConnect()
+		static ::MiHoYo::SDK::KCPClient_OnTimeoutDelegate** StaticGet_OnRecvMsgTimeout()
 		{
-			return (::MiHoYo::SDK::KCPClient_OnConnectDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x1F6F0);
+			return (::MiHoYo::SDK::KCPClient_OnTimeoutDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x6AFF0);
+		}
+
+		static ::MiHoYo::SDK::KCPClient** StaticGet__Instance_k__BackingField()
+		{
+			return (::MiHoYo::SDK::KCPClient**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x6AFF8);
+		}
+
+		static ::MiHoYo::SDK::KCPClient_OnLogDelegate** StaticGet_OnLog()
+		{
+			return (::MiHoYo::SDK::KCPClient_OnLogDelegate**)UnitySDK::FromName("MiHoYo.SDK", "KCPClient")->GetStaticField(0x6B000);
 		}
 
 		::System::Void _ctor()

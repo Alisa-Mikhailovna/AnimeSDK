@@ -5,13 +5,13 @@
 namespace SRF::UI { class Style; }
 namespace UnityEngine { class Sprite; }
 
-#define SRF_UI_STYLE_COPYFROM_OFFSET UNITYSDK_OFFSET(0x20031B40)
-#define SRF_UI_STYLE_COPY_OFFSET UNITYSDK_OFFSET(0x20031A80)
-#define SRF_UI_STYLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20031B20)
+#define SRF_UI_STYLE_COPYFROM_OFFSET UNITYSDK_OFFSET(0x20F2D150)
+#define SRF_UI_STYLE_COPY_OFFSET UNITYSDK_OFFSET(0x20F2D090)
+#define SRF_UI_STYLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20F2D130)
 
 namespace SRF::UI
 {
-	inline static constexpr unsigned int Style_TypeDefinitionIndex = 36327;
+	inline static constexpr unsigned int Style_TypeDefinitionIndex = 37085;
 
 	class Style : public ::System::Object
 	{

@@ -5,16 +5,16 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class CapsuleCollider; }
 
-#define EBDJGLDAMEF_CTOR_OFFSET UNITYSDK_OFFSET(0x13A9E300)
+#define EBDJGLDAMEF_CTOR_OFFSET UNITYSDK_OFFSET(0x14B25FB0)
 
-inline static constexpr unsigned int EBDJGLDAMEF_TypeDefinitionIndex = 71228;
+inline static constexpr unsigned int EBDJGLDAMEF_TypeDefinitionIndex = 72434;
 
 	class EBDJGLDAMEF : public ::System::Object
 	{
 	public:
-		::UnityEngine::CapsuleCollider* CJFNAEHMOBN; // 0x10
-		::System::String* LIKKLCIHCHB; // 0x18
-		::System::Collections::Generic::List_1<::UnityEngine::CapsuleCollider*>* HMJOCCAFKKA; // 0x20
+		::System::Collections::Generic::List_1<::UnityEngine::CapsuleCollider*>* HMJOCCAFKKA; // 0x10
+		::UnityEngine::CapsuleCollider* CJFNAEHMOBN; // 0x18
+		::System::String* LIKKLCIHCHB; // 0x20
 		::System::Int32 BAPIGLNCJLL; // 0x28
 		::System::Void _ctor()
 		{

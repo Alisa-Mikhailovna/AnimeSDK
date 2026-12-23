@@ -4,10 +4,10 @@
 class HEJJDLPNKMH;
 namespace RPG::Client { class GridFightRole; }
 
-#define ALKLFNLHFCD___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x163DDCF0)
-#define ALKLFNLHFCD___C__DISPLAYCLASS1_0___GETISACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x163DDE80)
+#define ALKLFNLHFCD___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17087460)
+#define ALKLFNLHFCD___C__DISPLAYCLASS1_0___GETISACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0x170875F0)
 
-inline static constexpr unsigned int ALKLFNLHFCD___c__DisplayClass1_0_TypeDefinitionIndex = 67394;
+inline static constexpr unsigned int ALKLFNLHFCD___c__DisplayClass1_0_TypeDefinitionIndex = 68586;
 
 	class ALKLFNLHFCD___c__DisplayClass1_0 : public ::System::Object
 	{

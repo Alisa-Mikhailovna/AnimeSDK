@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CKGOFMFNIPP_TypeDefinitionIndex = 29321;
+inline static constexpr unsigned int CKGOFMFNIPP_TypeDefinitionIndex = 30081;
 
 	enum class CKGOFMFNIPP : ::System::Int32
 	{

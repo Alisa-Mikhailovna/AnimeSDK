@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WriteFsvToDynamicValue; }
 
-#define FHOIJDCMNJD_CTOR_OFFSET UNITYSDK_OFFSET(0x166B45E0)
-#define FHOIJDCMNJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166B4610)
+#define FHOIJDCMNJD_CTOR_OFFSET UNITYSDK_OFFSET(0x171E5A80)
+#define FHOIJDCMNJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171E5AB0)
 
-inline static constexpr unsigned int FHOIJDCMNJD_TypeDefinitionIndex = 54661;
+inline static constexpr unsigned int FHOIJDCMNJD_TypeDefinitionIndex = 55790;
 
 	class FHOIJDCMNJD
 	{

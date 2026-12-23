@@ -3,10 +3,10 @@
 class MCAIABAKIJJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IGDOFEHHIME_CTOR_OFFSET UNITYSDK_OFFSET(0x173BA610)
-#define IGDOFEHHIME_EVALUATE_OFFSET UNITYSDK_OFFSET(0x173BA640)
+#define IGDOFEHHIME_CTOR_OFFSET UNITYSDK_OFFSET(0xBD6AE70)
+#define IGDOFEHHIME_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBD6AEA0)
 
-inline static constexpr unsigned int IGDOFEHHIME_TypeDefinitionIndex = 56220;
+inline static constexpr unsigned int IGDOFEHHIME_TypeDefinitionIndex = 57349;
 
 	class IGDOFEHHIME
 	{

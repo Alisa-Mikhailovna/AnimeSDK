@@ -3,10 +3,10 @@
 class DPMCAEFILMB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDCJIMGOGJE_CTOR_OFFSET UNITYSDK_OFFSET(0x140CBAC0)
-#define EDCJIMGOGJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140CBAF0)
+#define EDCJIMGOGJE_CTOR_OFFSET UNITYSDK_OFFSET(0x15242810)
+#define EDCJIMGOGJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15242840)
 
-inline static constexpr unsigned int EDCJIMGOGJE_TypeDefinitionIndex = 53970;
+inline static constexpr unsigned int EDCJIMGOGJE_TypeDefinitionIndex = 55099;
 
 	class EDCJIMGOGJE
 	{

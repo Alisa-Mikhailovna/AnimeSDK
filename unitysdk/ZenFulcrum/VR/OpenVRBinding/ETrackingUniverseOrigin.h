@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int ETrackingUniverseOrigin_TypeDefinitionIndex = 40149;
+	inline static constexpr unsigned int ETrackingUniverseOrigin_TypeDefinitionIndex = 40808;
 
 	enum class ETrackingUniverseOrigin : ::System::Int32
 	{

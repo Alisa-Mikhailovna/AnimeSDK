@@ -7,13 +7,13 @@ namespace RPG::GameCore { class LevelAudioSwitch; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELAUDIOSWITCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E92B0)
-#define RPG_GAMECORE_LEVELAUDIOSWITCH_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1E9E92C0)
-#define RPG_GAMECORE_LEVELAUDIOSWITCH_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9E9280)
+#define RPG_GAMECORE_LEVELAUDIOSWITCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F892F60)
+#define RPG_GAMECORE_LEVELAUDIOSWITCH_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F892F70)
+#define RPG_GAMECORE_LEVELAUDIOSWITCH_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F892F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelAudioSwitch_TypeDefinitionIndex = 22916;
+	inline static constexpr unsigned int LevelAudioSwitch_TypeDefinitionIndex = 23564;
 
 	class LevelAudioSwitch : public ::RPG::GameCore::TaskConfig
 	{

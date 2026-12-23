@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTSEASONROLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC6A4F0)
-#define RPG_CLIENT_GRIDFIGHTSEASONROLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC6A530)
-#define RPG_CLIENT_GRIDFIGHTSEASONROLE___C__CREATE_B__78_0_OFFSET UNITYSDK_OFFSET(0xDC6A540)
+#define RPG_CLIENT_GRIDFIGHTSEASONROLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE60D370)
+#define RPG_CLIENT_GRIDFIGHTSEASONROLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE60D3B0)
+#define RPG_CLIENT_GRIDFIGHTSEASONROLE___C__CREATE_B__78_0_OFFSET UNITYSDK_OFFSET(0xE60D3C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSeasonRole___c_TypeDefinitionIndex = 66843;
+	inline static constexpr unsigned int GridFightSeasonRole___c_TypeDefinitionIndex = 68036;
 
 	class GridFightSeasonRole___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xC180);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1C000);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>** StaticGet___9__78_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xC188);
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1C008);
 		}
 
 		static ::System::Void _cctor()

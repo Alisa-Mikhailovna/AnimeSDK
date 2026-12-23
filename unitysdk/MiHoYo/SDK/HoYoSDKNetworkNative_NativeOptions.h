@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_HOYOSDKNETWORKNATIVE_NATIVEOPTIONS_CCTOR_OFFSET UNITYSDK_OFFSET(0xB60CCA0)
+#define MIHOYO_SDK_HOYOSDKNETWORKNATIVE_NATIVEOPTIONS_CCTOR_OFFSET UNITYSDK_OFFSET(0xB948800)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HoYoSDKNetworkNative_NativeOptions_TypeDefinitionIndex = 47151;
+	inline static constexpr unsigned int HoYoSDKNetworkNative_NativeOptions_TypeDefinitionIndex = 47980;
 
 	class HoYoSDKNetworkNative_NativeOptions : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_NETWORK_CONNECTION_LIMIT_OPTION()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "NativeOptions")->GetStaticField(0x1DE70);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "NativeOptions")->GetStaticField(0x6AB10);
 		}
 
 		static ::System::Void _cctor()

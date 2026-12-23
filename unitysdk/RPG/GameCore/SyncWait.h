@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SyncWait; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SYNCWAIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDFFDF0)
-#define RPG_GAMECORE_SYNCWAIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDFFE00)
-#define RPG_GAMECORE_SYNCWAIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDFFDC0)
+#define RPG_GAMECORE_SYNCWAIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCA9A10)
+#define RPG_GAMECORE_SYNCWAIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCA9A20)
+#define RPG_GAMECORE_SYNCWAIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCA99E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SyncWait_TypeDefinitionIndex = 20771;
+	inline static constexpr unsigned int SyncWait_TypeDefinitionIndex = 21418;
 
 	class SyncWait : public ::RPG::GameCore::TaskConfig
 	{

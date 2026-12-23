@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatGameFlowMessage_TypeDefinitionIndex = 78443;
+	inline static constexpr unsigned int DiceCombatGameFlowMessage_TypeDefinitionIndex = 79688;
 
 	enum class DiceCombatGameFlowMessage : ::System::Int32
 	{

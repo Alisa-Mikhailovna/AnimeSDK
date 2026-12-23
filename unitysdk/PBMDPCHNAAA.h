@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class JAACNICGMHN;
 
-#define PBMDPCHNAAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F9440)
+#define PBMDPCHNAAA_CTOR_OFFSET UNITYSDK_OFFSET(0xD1087C0)
 
-inline static constexpr unsigned int PBMDPCHNAAA_TypeDefinitionIndex = 83333;
+inline static constexpr unsigned int PBMDPCHNAAA_TypeDefinitionIndex = 85260;
 
 	class PBMDPCHNAAA : public ::System::Object
 	{

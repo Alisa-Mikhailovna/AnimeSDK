@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityCharacterVOType_TypeDefinitionIndex = 18374;
+	inline static constexpr unsigned int AbilityCharacterVOType_TypeDefinitionIndex = 18994;
 
 	enum class AbilityCharacterVOType : ::System::Int32
 	{

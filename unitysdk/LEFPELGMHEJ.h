@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/MonopolySwitchState.h"
 #include "unitysdk/System/Object.h"
 
-#define LEFPELGMHEJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB9820)
+#define LEFPELGMHEJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E909A30)
 
-inline static constexpr unsigned int LEFPELGMHEJ_TypeDefinitionIndex = 43530;
+inline static constexpr unsigned int LEFPELGMHEJ_TypeDefinitionIndex = 44178;
 
 	class LEFPELGMHEJ : public ::System::Object
 	{

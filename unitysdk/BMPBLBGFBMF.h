@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapSkillSubTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BMPBLBGFBMF_CTOR_OFFSET UNITYSDK_OFFSET(0xC742400)
-#define BMPBLBGFBMF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC742420)
+#define BMPBLBGFBMF_CTOR_OFFSET UNITYSDK_OFFSET(0xCE30080)
+#define BMPBLBGFBMF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCE300A0)
 
-inline static constexpr unsigned int BMPBLBGFBMF_TypeDefinitionIndex = 60396;
+inline static constexpr unsigned int BMPBLBGFBMF_TypeDefinitionIndex = 61532;
 
 	class BMPBLBGFBMF
 	{

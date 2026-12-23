@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PVSREGIONPICKSAMPLERGIZMOSDRAWER_CTOR_OFFSET UNITYSDK_OFFSET(0xCCCFC70)
-#define PVSREGIONPICKSAMPLERGIZMOSDRAWER_DRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0xCCCFA20)
-#define PVSREGIONPICKSAMPLERGIZMOSDRAWER_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0xCCCFC10)
+#define PVSREGIONPICKSAMPLERGIZMOSDRAWER_CTOR_OFFSET UNITYSDK_OFFSET(0xD4FE5B0)
+#define PVSREGIONPICKSAMPLERGIZMOSDRAWER_DRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0xD4FE360)
+#define PVSREGIONPICKSAMPLERGIZMOSDRAWER_ONDRAWGIZMOS_OFFSET UNITYSDK_OFFSET(0xD4FE550)
 
-inline static constexpr unsigned int PVSRegionPickSamplerGizmosDrawer_TypeDefinitionIndex = 48330;
+inline static constexpr unsigned int PVSRegionPickSamplerGizmosDrawer_TypeDefinitionIndex = 49176;
 
 	class PVSRegionPickSamplerGizmosDrawer : public ::UnityEngine::MonoBehaviour
 	{

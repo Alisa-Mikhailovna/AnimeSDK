@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GachaItemData; }
 
-#define GJKAFGJBKNB_KOMHFNNMFJO_OFFSET UNITYSDK_OFFSET(0x169A7360)
+#define GJKAFGJBKNB_KOMHFNNMFJO_OFFSET UNITYSDK_OFFSET(0x17500FE0)
 
-inline static constexpr unsigned int GJKAFGJBKNB_TypeDefinitionIndex = 65746;
+inline static constexpr unsigned int GJKAFGJBKNB_TypeDefinitionIndex = 66934;
 
 	class GJKAFGJBKNB : public ::System::Object
 	{

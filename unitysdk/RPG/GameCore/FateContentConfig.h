@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FateContentConfig; }
 namespace RPG::GameCore { class FateTextDynamicParamConfig; }
 
-#define RPG_GAMECORE_FATECONTENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A7640)
-#define RPG_GAMECORE_FATECONTENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8A7590)
+#define RPG_GAMECORE_FATECONTENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F73C410)
+#define RPG_GAMECORE_FATECONTENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F73C360)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateContentConfig_TypeDefinitionIndex = 16787;
+	inline static constexpr unsigned int FateContentConfig_TypeDefinitionIndex = 17402;
 
 	class FateContentConfig : public ::RPG::GameCore::JsonConfig
 	{

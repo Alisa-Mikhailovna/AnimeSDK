@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NADDHEILBBN_TypeDefinitionIndex = 31905;
+inline static constexpr unsigned int NADDHEILBBN_TypeDefinitionIndex = 32663;
 
 	enum class NADDHEILBBN : ::System::Int32
 	{

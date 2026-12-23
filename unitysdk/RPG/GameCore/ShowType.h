@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowType_TypeDefinitionIndex = 10903;
+	inline static constexpr unsigned int ShowType_TypeDefinitionIndex = 11193;
 
 	enum class ShowType : ::System::Int32
 	{

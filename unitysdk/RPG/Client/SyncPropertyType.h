@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SyncPropertyType_TypeDefinitionIndex = 72084;
+	inline static constexpr unsigned int SyncPropertyType_TypeDefinitionIndex = 73297;
 
 	enum class SyncPropertyType : ::System::Int32
 	{

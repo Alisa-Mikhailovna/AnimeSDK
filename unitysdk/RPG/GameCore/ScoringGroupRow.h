@@ -6,20 +6,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ScoringGroupRow; }
 
-#define RPG_GAMECORE_SCORINGGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9CBC0)
-#define RPG_GAMECORE_SCORINGGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC9C550)
+#define RPG_GAMECORE_SCORINGGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB43F10)
+#define RPG_GAMECORE_SCORINGGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB43860)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ScoringGroupRow_TypeDefinitionIndex = 12956;
+	inline static constexpr unsigned int ScoringGroupRow_TypeDefinitionIndex = 13322;
 
 	class ScoringGroupRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ScoringIDList; // 0x10
-		::System::UInt32 ScoringGroupID; // 0x18
-		::RPG::GameCore::BattleScoringDisplayType DisplayType; // 0x1C
-		::RPG::Client::TextID ScoreName; // 0x20
+		::RPG::Client::TextID ScoreName; // 0x18
+		::RPG::GameCore::BattleScoringDisplayType DisplayType; // 0x28
+		::System::UInt32 ScoringGroupID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SCORINGGROUPROW_CTOR_OFFSET))(this);

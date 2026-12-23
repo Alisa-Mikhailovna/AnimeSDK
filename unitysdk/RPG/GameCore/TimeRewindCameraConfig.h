@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TimeRewindCameraConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TIMEREWINDCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE363C0)
-#define RPG_GAMECORE_TIMEREWINDCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE361E0)
+#define RPG_GAMECORE_TIMEREWINDCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE0370)
+#define RPG_GAMECORE_TIMEREWINDCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE0190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindCameraConfig_TypeDefinitionIndex = 16760;
+	inline static constexpr unsigned int TimeRewindCameraConfig_TypeDefinitionIndex = 17375;
 
 	class TimeRewindCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

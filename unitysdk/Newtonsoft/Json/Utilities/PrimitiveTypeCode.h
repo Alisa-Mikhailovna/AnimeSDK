@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int PrimitiveTypeCode_TypeDefinitionIndex = 9662;
+	inline static constexpr unsigned int PrimitiveTypeCode_TypeDefinitionIndex = 9791;
 
 	enum class PrimitiveTypeCode : ::System::Int32
 	{

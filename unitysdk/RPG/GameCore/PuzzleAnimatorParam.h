@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PuzzleAnimatorParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PUZZLEANIMATORPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB762B0)
-#define RPG_GAMECORE_PUZZLEANIMATORPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB760E0)
+#define RPG_GAMECORE_PUZZLEANIMATORPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4E0D0)
+#define RPG_GAMECORE_PUZZLEANIMATORPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA4DF00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuzzleAnimatorParam_TypeDefinitionIndex = 22631;
+	inline static constexpr unsigned int PuzzleAnimatorParam_TypeDefinitionIndex = 23278;
 
 	class PuzzleAnimatorParam : public ::RPG::GameCore::JsonConfig
 	{

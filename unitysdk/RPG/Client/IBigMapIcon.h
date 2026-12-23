@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IBigMapIcon_TypeDefinitionIndex = 64345;
+	inline static constexpr unsigned int IBigMapIcon_TypeDefinitionIndex = 65523;
 
 	class IBigMapIcon
 	{

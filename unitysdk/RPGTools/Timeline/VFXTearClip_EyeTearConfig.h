@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPGTOOLS_TIMELINE_VFXTEARCLIP_EYETEARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF478BE0)
+#define RPGTOOLS_TIMELINE_VFXTEARCLIP_EYETEARCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4D380)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int VFXTearClip_EyeTearConfig_TypeDefinitionIndex = 49108;
+	inline static constexpr unsigned int VFXTearClip_EyeTearConfig_TypeDefinitionIndex = 49961;
 
 	class VFXTearClip_EyeTearConfig : public ::System::Object
 	{

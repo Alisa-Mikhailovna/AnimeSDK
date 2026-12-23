@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTRECIPE___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD4DC0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPCRAFTRECIPE___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE45D690)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipCraftRecipe___c__DisplayClass16_0_TypeDefinitionIndex = 66043;
+	inline static constexpr unsigned int GridFightEquipCraftRecipe___c__DisplayClass16_0_TypeDefinitionIndex = 67231;
 
 	class GridFightEquipCraftRecipe___c__DisplayClass16_0 : public ::System::Object
 	{

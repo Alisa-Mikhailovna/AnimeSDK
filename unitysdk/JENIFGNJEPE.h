@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define JENIFGNJEPE_CTOR_OFFSET UNITYSDK_OFFSET(0xB95C4E0)
+#define JENIFGNJEPE_CTOR_OFFSET UNITYSDK_OFFSET(0xC06EAA0)
 
-inline static constexpr unsigned int JENIFGNJEPE_TypeDefinitionIndex = 60267;
+inline static constexpr unsigned int JENIFGNJEPE_TypeDefinitionIndex = 61403;
 
 	class JENIFGNJEPE : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DistanceToScoreWeight; }
 namespace RPG::GameCore { class DistanceToScoreWeightMapping; }
 
-#define RPG_GAMECORE_DISTANCETOSCOREWEIGHTMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8561B0)
-#define RPG_GAMECORE_DISTANCETOSCOREWEIGHTMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8560F0)
+#define RPG_GAMECORE_DISTANCETOSCOREWEIGHTMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EB150)
+#define RPG_GAMECORE_DISTANCETOSCOREWEIGHTMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6EB090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DistanceToScoreWeightMapping_TypeDefinitionIndex = 15792;
+	inline static constexpr unsigned int DistanceToScoreWeightMapping_TypeDefinitionIndex = 16162;
 
 	class DistanceToScoreWeightMapping : public ::RPG::GameCore::JsonConfig
 	{

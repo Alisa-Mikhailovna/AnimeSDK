@@ -6,34 +6,34 @@ namespace Newtonsoft::Json::Linq { class JToken; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 
-inline static constexpr unsigned int JDNEAIDOOAN___O_TypeDefinitionIndex = 50006;
+inline static constexpr unsigned int JDNEAIDOOAN___O_TypeDefinitionIndex = 50868;
 
 	class JDNEAIDOOAN___O : public ::System::Object
 	{
 	public:
-		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__2___ValidatePathToken()
+		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__0___ValidateRegionToken()
 		{
-			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x67EC0);
-		}
-
-		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__4___ValidatePathNodeToken()
-		{
-			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x67EC8);
-		}
-
-		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__1___ValidateRouteNodeToken()
-		{
-			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x67ED0);
+			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x789D0);
 		}
 
 		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__3___ValidateConnectorToken()
 		{
-			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x67ED8);
+			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x789D8);
 		}
 
-		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__0___ValidateRegionToken()
+		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__2___ValidatePathToken()
 		{
-			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x67EE0);
+			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x789E0);
+		}
+
+		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__1___ValidateRouteNodeToken()
+		{
+			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x789E8);
+		}
+
+		static ::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>** StaticGet__4___ValidatePathNodeToken()
+		{
+			return (::System::Action_3<::Newtonsoft::Json::Linq::JToken*, ::System::String*, ::HGGENLBDAPM*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x789F0);
 		}
 
 	};

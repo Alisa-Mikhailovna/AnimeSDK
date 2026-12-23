@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetUpTrainVisitorDialogue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNFIEAOMAJD_CTOR_OFFSET UNITYSDK_OFFSET(0x167E0E50)
-#define FNFIEAOMAJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167E0E80)
+#define FNFIEAOMAJD_CTOR_OFFSET UNITYSDK_OFFSET(0x172D9A20)
+#define FNFIEAOMAJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172D9A50)
 
-inline static constexpr unsigned int FNFIEAOMAJD_TypeDefinitionIndex = 54422;
+inline static constexpr unsigned int FNFIEAOMAJD_TypeDefinitionIndex = 55551;
 
 	class FNFIEAOMAJD
 	{

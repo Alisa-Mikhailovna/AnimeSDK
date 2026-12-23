@@ -5,11 +5,11 @@ namespace RPG::Client { class CommonActivityLightConeRewardData; }
 namespace RPG::Client { class CommonActivityLightConeRewardGroup; }
 namespace RPG::GameCore { class PlanetFesOpticalRow; }
 
-#define LNCDGEMHKJA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC032520)
-#define LNCDGEMHKJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC032A60)
-#define LNCDGEMHKJA_NBBMINIOAIP_OFFSET UNITYSDK_OFFSET(0xC032930)
+#define LNCDGEMHKJA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC7A0700)
+#define LNCDGEMHKJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A0C40)
+#define LNCDGEMHKJA_NBBMINIOAIP_OFFSET UNITYSDK_OFFSET(0xC7A0B10)
 
-inline static constexpr unsigned int LNCDGEMHKJA_TypeDefinitionIndex = 68540;
+inline static constexpr unsigned int LNCDGEMHKJA_TypeDefinitionIndex = 69732;
 
 	class LNCDGEMHKJA : public ::System::Object
 	{

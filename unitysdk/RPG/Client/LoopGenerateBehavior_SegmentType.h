@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoopGenerateBehavior_SegmentType_TypeDefinitionIndex = 72891;
+	inline static constexpr unsigned int LoopGenerateBehavior_SegmentType_TypeDefinitionIndex = 74106;
 
 	enum class LoopGenerateBehavior_SegmentType : ::System::Int32
 	{

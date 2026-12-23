@@ -7,13 +7,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StackWeakness; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_STACKWEAKNESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED16DC0)
-#define RPG_GAMECORE_STACKWEAKNESS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED16DD0)
-#define RPG_GAMECORE_STACKWEAKNESS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED16D90)
+#define RPG_GAMECORE_STACKWEAKNESS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5E980)
+#define RPG_GAMECORE_STACKWEAKNESS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC5E990)
+#define RPG_GAMECORE_STACKWEAKNESS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5E950)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackWeakness_TypeDefinitionIndex = 23503;
+	inline static constexpr unsigned int StackWeakness_TypeDefinitionIndex = 24151;
 
 	class StackWeakness : public ::RPG::GameCore::TaskConfig
 	{

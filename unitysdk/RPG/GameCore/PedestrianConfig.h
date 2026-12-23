@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PedestrianConfig; }
 
-#define RPG_GAMECORE_PEDESTRIANCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0E0A0)
-#define RPG_GAMECORE_PEDESTRIANCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB0DFF0)
+#define RPG_GAMECORE_PEDESTRIANCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B8650)
+#define RPG_GAMECORE_PEDESTRIANCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B85A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PedestrianConfig_TypeDefinitionIndex = 17791;
+	inline static constexpr unsigned int PedestrianConfig_TypeDefinitionIndex = 18411;
 
 	class PedestrianConfig : public ::RPG::GameCore::JsonConfig
 	{

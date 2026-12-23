@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2Vec2.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CIRCLE_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D80)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CIRCLE_CTOR_OFFSET UNITYSDK_OFFSET(0xFBAD0)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Circle_TypeDefinitionIndex = 37539;
+	inline static constexpr unsigned int B2Circle_TypeDefinitionIndex = 38199;
 
 	struct alignas(4) B2Circle
 	{

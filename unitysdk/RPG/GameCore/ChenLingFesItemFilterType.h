@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesItemFilterType_TypeDefinitionIndex = 25028;
+	inline static constexpr unsigned int ChenLingFesItemFilterType_TypeDefinitionIndex = 25683;
 
 	enum class ChenLingFesItemFilterType : ::System::Int32
 	{

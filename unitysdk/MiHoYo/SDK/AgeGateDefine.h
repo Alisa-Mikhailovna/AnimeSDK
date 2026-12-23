@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_AGEGATEDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDB2D80)
+#define MIHOYO_SDK_AGEGATEDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCECA0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AgeGateDefine_TypeDefinitionIndex = 7562;
+	inline static constexpr unsigned int AgeGateDefine_TypeDefinitionIndex = 7575;
 
 	class AgeGateDefine : public ::System::Object
 	{

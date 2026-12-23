@@ -4,18 +4,18 @@
 class CLFABOEKMJI;
 namespace System { class Object; }
 
-#define CLFABOEKMJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3EF1F0)
-#define CLFABOEKMJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3EF230)
-#define CLFABOEKMJI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3EF240)
+#define CLFABOEKMJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202BC9F0)
+#define CLFABOEKMJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202BCA30)
+#define CLFABOEKMJI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x202BCA40)
 
-inline static constexpr unsigned int CLFABOEKMJI___c_TypeDefinitionIndex = 30046;
+inline static constexpr unsigned int CLFABOEKMJI___c_TypeDefinitionIndex = 30806;
 
 	class CLFABOEKMJI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x17EC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3340);
 		}
 
 		static ::System::Void _cctor()

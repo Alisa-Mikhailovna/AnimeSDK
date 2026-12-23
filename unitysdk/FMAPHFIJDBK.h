@@ -4,10 +4,10 @@
 namespace RPG::Client { class PlayerModule; }
 namespace System { class Object; }
 
-#define FMAPHFIJDBK_CTOR_OFFSET UNITYSDK_OFFSET(0x167B47B0)
-#define FMAPHFIJDBK_KKKKNGADDHP_OFFSET UNITYSDK_OFFSET(0x167B47C0)
+#define FMAPHFIJDBK_CTOR_OFFSET UNITYSDK_OFFSET(0x172A76D0)
+#define FMAPHFIJDBK_KKKKNGADDHP_OFFSET UNITYSDK_OFFSET(0x172A76E0)
 
-inline static constexpr unsigned int FMAPHFIJDBK_TypeDefinitionIndex = 68620;
+inline static constexpr unsigned int FMAPHFIJDBK_TypeDefinitionIndex = 69812;
 
 	class FMAPHFIJDBK : public ::FFAOGKGJGPO
 	{

@@ -3,7 +3,7 @@
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int TimeVal_TypeDefinitionIndex = 47957;
+	inline static constexpr unsigned int TimeVal_TypeDefinitionIndex = 48803;
 
 	struct alignas(4) TimeVal
 	{

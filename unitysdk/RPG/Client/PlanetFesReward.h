@@ -7,13 +7,13 @@ namespace RPG::Client { class ItemDisplayData; }
 namespace RPG::Client { class PlanetFesReward; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PLANETFESREWARD_CREATE_1_OFFSET UNITYSDK_OFFSET(0xE663850)
-#define RPG_CLIENT_PLANETFESREWARD_CREATE_OFFSET UNITYSDK_OFFSET(0xE663250)
-#define RPG_CLIENT_PLANETFESREWARD_CTOR_OFFSET UNITYSDK_OFFSET(0xE663240)
+#define RPG_CLIENT_PLANETFESREWARD_CREATE_1_OFFSET UNITYSDK_OFFSET(0xF019340)
+#define RPG_CLIENT_PLANETFESREWARD_CREATE_OFFSET UNITYSDK_OFFSET(0xF018D40)
+#define RPG_CLIENT_PLANETFESREWARD_CTOR_OFFSET UNITYSDK_OFFSET(0xF018D30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesReward_TypeDefinitionIndex = 68561;
+	inline static constexpr unsigned int PlanetFesReward_TypeDefinitionIndex = 69753;
 
 	class PlanetFesReward : public ::System::Object
 	{

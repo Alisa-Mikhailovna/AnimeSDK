@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class GCACIOKADOO;
 
-#define GCBNKFDOJCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC3F580)
+#define GCBNKFDOJCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAAE500)
 
-inline static constexpr unsigned int GCBNKFDOJCP_TypeDefinitionIndex = 44218;
+inline static constexpr unsigned int GCBNKFDOJCP_TypeDefinitionIndex = 44876;
 
 	class GCBNKFDOJCP : public ::System::Object
 	{

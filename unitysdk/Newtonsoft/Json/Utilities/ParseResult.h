@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int ParseResult_TypeDefinitionIndex = 9664;
+	inline static constexpr unsigned int ParseResult_TypeDefinitionIndex = 9793;
 
 	enum class ParseResult : ::System::Int32
 	{

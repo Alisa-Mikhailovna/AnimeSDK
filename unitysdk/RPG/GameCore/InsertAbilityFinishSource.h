@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InsertAbilityFinishSource_TypeDefinitionIndex = 18415;
+	inline static constexpr unsigned int InsertAbilityFinishSource_TypeDefinitionIndex = 19035;
 
 	enum class InsertAbilityFinishSource : ::System::Int32
 	{

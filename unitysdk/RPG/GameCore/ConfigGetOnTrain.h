@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConfigGetOnTrain; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONFIGGETONTRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E7AD0)
-#define RPG_GAMECORE_CONFIGGETONTRAIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7E7640)
+#define RPG_GAMECORE_CONFIGGETONTRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A76A0)
+#define RPG_GAMECORE_CONFIGGETONTRAIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6A7210)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigGetOnTrain_TypeDefinitionIndex = 17088;
+	inline static constexpr unsigned int ConfigGetOnTrain_TypeDefinitionIndex = 17703;
 
 	class ConfigGetOnTrain : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooChannelType_TypeDefinitionIndex = 10409;
+	inline static constexpr unsigned int SpaceZooChannelType_TypeDefinitionIndex = 10700;
 
 	enum class SpaceZooChannelType : ::System::Int32
 	{

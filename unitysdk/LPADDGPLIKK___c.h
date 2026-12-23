@@ -4,18 +4,18 @@
 class LPADDGPLIKK;
 namespace System { class Object; }
 
-#define LPADDGPLIKK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCED260)
-#define LPADDGPLIKK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCED290)
-#define LPADDGPLIKK___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FCED2A0)
+#define LPADDGPLIKK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BCCCF0)
+#define LPADDGPLIKK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BCCD20)
+#define LPADDGPLIKK___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x20BCCD30)
 
-inline static constexpr unsigned int LPADDGPLIKK___c_TypeDefinitionIndex = 34561;
+inline static constexpr unsigned int LPADDGPLIKK___c_TypeDefinitionIndex = 35319;
 
 	class LPADDGPLIKK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47000);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28B10);
 		}
 
 		static ::System::Void _cctor()

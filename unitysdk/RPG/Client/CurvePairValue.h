@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/PairValueEntry.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_CURVEPAIRVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xD5509A0)
+#define RPG_CLIENT_CURVEPAIRVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xDE921D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CurvePairValue_TypeDefinitionIndex = 72993;
+	inline static constexpr unsigned int CurvePairValue_TypeDefinitionIndex = 74204;
 
 	class CurvePairValue : public ::RPG::Client::PairValueEntry
 	{

@@ -4,10 +4,10 @@ class IFBFJDCECML;
 class PAPOPANPGIJ;
 namespace RPG::Client::LittleGameShare { class ST_CakeRaceByPropertyCompare; }
 
-#define IOJGBFCBGFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D865AF0)
-#define IOJGBFCBGFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D865B70)
+#define IOJGBFCBGFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6A8DF0)
+#define IOJGBFCBGFG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1E6A8E70)
 
-inline static constexpr unsigned int IOJGBFCBGFG_TypeDefinitionIndex = 37914;
+inline static constexpr unsigned int IOJGBFCBGFG_TypeDefinitionIndex = 38574;
 
 	class IOJGBFCBGFG
 	{

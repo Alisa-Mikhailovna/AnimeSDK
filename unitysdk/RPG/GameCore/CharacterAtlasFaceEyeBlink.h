@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterAtlasFaceEyeBlink; }
 namespace RPG::GameCore { class CharacterAtlasFaceEyeShapeGroup; }
 
-#define RPG_GAMECORE_CHARACTERATLASFACEEYEBLINK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E77A9E0)
-#define RPG_GAMECORE_CHARACTERATLASFACEEYEBLINK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E77A760)
+#define RPG_GAMECORE_CHARACTERATLASFACEEYEBLINK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F629600)
+#define RPG_GAMECORE_CHARACTERATLASFACEEYEBLINK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F629380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterAtlasFaceEyeBlink_TypeDefinitionIndex = 17623;
+	inline static constexpr unsigned int CharacterAtlasFaceEyeBlink_TypeDefinitionIndex = 18243;
 
 	class CharacterAtlasFaceEyeBlink : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int NativeInputOptions_TypeDefinitionIndex = 41846;
+	inline static constexpr unsigned int NativeInputOptions_TypeDefinitionIndex = 42504;
 
 	struct alignas(4) NativeInputOptions
 	{

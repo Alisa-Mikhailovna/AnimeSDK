@@ -5,10 +5,10 @@
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define KNOOGHJPPBL___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBDDDBD0)
-#define KNOOGHJPPBL___C__DISPLAYCLASS19_0__FILLSPECIFICPATHAVATARSBYROLETO_B__0_OFFSET UNITYSDK_OFFSET(0xBDDDCF0)
+#define KNOOGHJPPBL___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E7D00)
+#define KNOOGHJPPBL___C__DISPLAYCLASS19_0__FILLSPECIFICPATHAVATARSBYROLETO_B__0_OFFSET UNITYSDK_OFFSET(0xC4E7E20)
 
-inline static constexpr unsigned int KNOOGHJPPBL___c__DisplayClass19_0_TypeDefinitionIndex = 64108;
+inline static constexpr unsigned int KNOOGHJPPBL___c__DisplayClass19_0_TypeDefinitionIndex = 65286;
 
 	class KNOOGHJPPBL___c__DisplayClass19_0 : public ::System::Object
 	{

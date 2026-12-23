@@ -4,13 +4,13 @@
 namespace RPG::Client { class GridFightMonsterCampConfig; }
 namespace RPG::Client { class GridFightMonsterCampStageData; }
 
-#define RPG_CLIENT_GRIDFIGHTMONSTERCAMPSTAGEDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xDBEE500)
-#define RPG_CLIENT_GRIDFIGHTMONSTERCAMPSTAGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDC074F0)
-#define RPG_CLIENT_GRIDFIGHTMONSTERCAMPSTAGEDATA_SYNC_OFFSET UNITYSDK_OFFSET(0xDC07580)
+#define RPG_CLIENT_GRIDFIGHTMONSTERCAMPSTAGEDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xE50F1C0)
+#define RPG_CLIENT_GRIDFIGHTMONSTERCAMPSTAGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE529440)
+#define RPG_CLIENT_GRIDFIGHTMONSTERCAMPSTAGEDATA_SYNC_OFFSET UNITYSDK_OFFSET(0xE5294D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightMonsterCampStageData_TypeDefinitionIndex = 66684;
+	inline static constexpr unsigned int GridFightMonsterCampStageData_TypeDefinitionIndex = 67876;
 
 	class GridFightMonsterCampStageData : public ::RPG::Client::GridFightMonsterStageData
 	{

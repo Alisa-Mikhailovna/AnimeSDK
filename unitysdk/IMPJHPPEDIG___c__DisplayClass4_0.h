@@ -5,10 +5,10 @@ class ENGBNDIPDJL;
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 
-#define IMPJHPPEDIG___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB815160)
-#define IMPJHPPEDIG___C__DISPLAYCLASS4_0___PRECHECKFORCONDITION_B__0_OFFSET UNITYSDK_OFFSET(0xB815170)
+#define IMPJHPPEDIG___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE9D950)
+#define IMPJHPPEDIG___C__DISPLAYCLASS4_0___PRECHECKFORCONDITION_B__0_OFFSET UNITYSDK_OFFSET(0xBE9D960)
 
-inline static constexpr unsigned int IMPJHPPEDIG___c__DisplayClass4_0_TypeDefinitionIndex = 56980;
+inline static constexpr unsigned int IMPJHPPEDIG___c__DisplayClass4_0_TypeDefinitionIndex = 58109;
 
 	class IMPJHPPEDIG___c__DisplayClass4_0 : public ::System::Object
 	{

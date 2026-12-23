@@ -5,21 +5,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelMasterChallengeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERADUELMASTERCHALLENGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B4750)
-#define RPG_GAMECORE_CHIMERADUELMASTERCHALLENGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7B4540)
+#define RPG_GAMECORE_CHIMERADUELMASTERCHALLENGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F662F30)
+#define RPG_GAMECORE_CHIMERADUELMASTERCHALLENGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F662D20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelMasterChallengeRow_TypeDefinitionIndex = 11169;
+	inline static constexpr unsigned int ChimeraDuelMasterChallengeRow_TypeDefinitionIndex = 11501;
 
 	class ChimeraDuelMasterChallengeRow : public ::System::Object
 	{
 	public:
-		::System::String* MasterHeadIconPath; // 0x10
-		::Il2CppArray<::System::UInt32>* PresetIDList; // 0x18
-		::System::UInt32 ChallengeID; // 0x20
+		::Il2CppArray<::System::UInt32>* PresetIDList; // 0x10
+		::System::String* MasterHeadIconPath; // 0x18
+		::System::UInt32 MasterID; // 0x20
 		::System::UInt32 MasterRankLevel; // 0x24
-		::System::UInt32 MasterID; // 0x28
+		::System::UInt32 ChallengeID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHIMERADUELMASTERCHALLENGEROW_CTOR_OFFSET))(this);

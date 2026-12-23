@@ -8,11 +8,11 @@ class IKAHOOLKHDN;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define IKAHOOLKHDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0FE660)
-#define IKAHOOLKHDN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E0FE670)
-#define IKAHOOLKHDN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0FE620)
+#define IKAHOOLKHDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF876D0)
+#define IKAHOOLKHDN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF876E0)
+#define IKAHOOLKHDN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF87690)
 
-inline static constexpr unsigned int IKAHOOLKHDN_TypeDefinitionIndex = 23782;
+inline static constexpr unsigned int IKAHOOLKHDN_TypeDefinitionIndex = 24430;
 
 	class IKAHOOLKHDN : public ::RPG::GameCore::TaskConfig
 	{
@@ -20,8 +20,9 @@ inline static constexpr unsigned int IKAHOOLKHDN_TypeDefinitionIndex = 23782;
 		::BNCHFPFHIJL* EABKOHGCHFP; // 0x18
 		::System::String* GFNAPNFFGPJ; // 0x20
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
-		::OFFCBOJNNJF GMPGDEINODK; // 0x30
-		::System::Boolean GNDCCBNILML; // 0x34
+		::System::Boolean GNDCCBNILML; // 0x30
+		::System::Byte _padding0[0x3];
+		::OFFCBOJNNJF GMPGDEINODK; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IKAHOOLKHDN_CTOR_OFFSET))(this);

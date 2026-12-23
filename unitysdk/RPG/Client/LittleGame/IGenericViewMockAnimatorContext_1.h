@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IGenericViewMockAnimatorContext_1_TypeDefinitionIndex = 43693;
+	inline static constexpr unsigned int IGenericViewMockAnimatorContext_1_TypeDefinitionIndex = 44347;
 
 	template <typename T>
 	class IGenericViewMockAnimatorContext_1

@@ -5,11 +5,11 @@ namespace RPG::GameCore { class ByCheckMonsterDie; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKLEILNGCDD_CTOR_OFFSET UNITYSDK_OFFSET(0xBFF2DC0)
-#define LKLEILNGCDD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFF2EA0)
-#define LKLEILNGCDD_FEJKOHFHHNN_OFFSET UNITYSDK_OFFSET(0xBFF3060)
+#define LKLEILNGCDD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7568C0)
+#define LKLEILNGCDD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7569A0)
+#define LKLEILNGCDD_FEJKOHFHHNN_OFFSET UNITYSDK_OFFSET(0xC756B70)
 
-inline static constexpr unsigned int LKLEILNGCDD_TypeDefinitionIndex = 59208;
+inline static constexpr unsigned int LKLEILNGCDD_TypeDefinitionIndex = 60340;
 
 	class LKLEILNGCDD
 	{

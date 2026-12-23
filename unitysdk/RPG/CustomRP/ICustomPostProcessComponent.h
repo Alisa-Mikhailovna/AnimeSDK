@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ICustomPostProcessComponent_TypeDefinitionIndex = 36368;
+	inline static constexpr unsigned int ICustomPostProcessComponent_TypeDefinitionIndex = 37126;
 
 	class ICustomPostProcessComponent
 	{

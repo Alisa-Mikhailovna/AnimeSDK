@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define IRICLUSTERBUILDER_IRI2TYPE_CTOR_OFFSET UNITYSDK_OFFSET(0xB860D60)
+#define IRICLUSTERBUILDER_IRI2TYPE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF352A0)
 
 namespace IRIClusterBuilder
 {
-	inline static constexpr unsigned int IRI2Type_TypeDefinitionIndex = 48769;
+	inline static constexpr unsigned int IRI2Type_TypeDefinitionIndex = 49618;
 
 	class IRI2Type : public ::UnityEngine::MonoBehaviour
 	{

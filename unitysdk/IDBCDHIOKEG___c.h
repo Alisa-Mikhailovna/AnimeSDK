@@ -4,18 +4,18 @@
 class IDBCDHIOKEG;
 namespace System { class Object; }
 
-#define IDBCDHIOKEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F944620)
-#define IDBCDHIOKEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F944650)
-#define IDBCDHIOKEG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F944660)
+#define IDBCDHIOKEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2081A0C0)
+#define IDBCDHIOKEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2081A0F0)
+#define IDBCDHIOKEG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2081A100)
 
-inline static constexpr unsigned int IDBCDHIOKEG___c_TypeDefinitionIndex = 35657;
+inline static constexpr unsigned int IDBCDHIOKEG___c_TypeDefinitionIndex = 36415;
 
 	class IDBCDHIOKEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4C670);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BD50);
 		}
 
 		static ::System::Void _cctor()

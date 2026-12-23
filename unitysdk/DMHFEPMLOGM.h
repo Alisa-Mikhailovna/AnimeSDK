@@ -4,11 +4,11 @@ namespace RPG::GameCore { class AdventureAbilityComponent; }
 namespace RPG::GameCore { class ST_ByHasAdvBehaviorFlag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMHFEPMLOGM_CTOR_OFFSET UNITYSDK_OFFSET(0x10639C40)
-#define DMHFEPMLOGM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x10639DB0)
-#define DMHFEPMLOGM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x10639D00)
+#define DMHFEPMLOGM_CTOR_OFFSET UNITYSDK_OFFSET(0x11CC11E0)
+#define DMHFEPMLOGM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x11CC1350)
+#define DMHFEPMLOGM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x11CC12A0)
 
-inline static constexpr unsigned int DMHFEPMLOGM_TypeDefinitionIndex = 53299;
+inline static constexpr unsigned int DMHFEPMLOGM_TypeDefinitionIndex = 54412;
 
 	class DMHFEPMLOGM
 	{

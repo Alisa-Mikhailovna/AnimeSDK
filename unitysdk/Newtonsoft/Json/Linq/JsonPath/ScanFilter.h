@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Newtonsoft/Json/Linq/JsonPath/PathFilter.h"
 
-#define NEWTONSOFT_JSON_LINQ_JSONPATH_SCANFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D557200)
+#define NEWTONSOFT_JSON_LINQ_JSONPATH_SCANFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E396450)
 
 namespace Newtonsoft::Json::Linq::JsonPath
 {
-	inline static constexpr unsigned int ScanFilter_TypeDefinitionIndex = 9819;
+	inline static constexpr unsigned int ScanFilter_TypeDefinitionIndex = 9948;
 
 	class ScanFilter : public ::Newtonsoft::Json::Linq::JsonPath::PathFilter
 	{

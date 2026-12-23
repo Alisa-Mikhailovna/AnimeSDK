@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int JsonConfigListType_TypeDefinitionIndex = 57728;
+	inline static constexpr unsigned int JsonConfigListType_TypeDefinitionIndex = 58859;
 
 	enum class JsonConfigListType : ::System::Int32
 	{

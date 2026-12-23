@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ForceSyncActionDelayLink; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BPFOOCIDIGM_CTOR_OFFSET UNITYSDK_OFFSET(0xCB45550)
-#define BPFOOCIDIGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB45580)
+#define BPFOOCIDIGM_CTOR_OFFSET UNITYSDK_OFFSET(0xD15AA80)
+#define BPFOOCIDIGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD15AAB0)
 
-inline static constexpr unsigned int BPFOOCIDIGM_TypeDefinitionIndex = 56252;
+inline static constexpr unsigned int BPFOOCIDIGM_TypeDefinitionIndex = 57381;
 
 	class BPFOOCIDIGM
 	{

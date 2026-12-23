@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatTaskConfig_MarkWeatherInEffect; }
 
-#define JIALGMPAGJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D876E60)
-#define JIALGMPAGJE_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D876E70)
+#define JIALGMPAGJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6BA230)
+#define JIALGMPAGJE_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E6BA240)
 
-inline static constexpr unsigned int JIALGMPAGJE_TypeDefinitionIndex = 37222;
+inline static constexpr unsigned int JIALGMPAGJE_TypeDefinitionIndex = 37882;
 
 	class JIALGMPAGJE : public ::AJBKGPOEBFG
 	{

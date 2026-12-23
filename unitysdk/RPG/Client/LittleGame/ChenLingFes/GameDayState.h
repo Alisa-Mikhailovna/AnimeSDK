@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLingFes
 {
-	inline static constexpr unsigned int GameDayState_TypeDefinitionIndex = 80472;
+	inline static constexpr unsigned int GameDayState_TypeDefinitionIndex = 82053;
 
 	enum class GameDayState : ::System::Int32
 	{

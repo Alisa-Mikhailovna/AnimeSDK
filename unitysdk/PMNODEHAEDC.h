@@ -5,10 +5,10 @@
 class PMNODEHAEDC;
 namespace RPG::GameCore { class AlleyBaseGridItemData; }
 
-#define PMNODEHAEDC_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCC57C70)
-#define PMNODEHAEDC_CTOR_OFFSET UNITYSDK_OFFSET(0xCC57CF0)
+#define PMNODEHAEDC_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD482740)
+#define PMNODEHAEDC_CTOR_OFFSET UNITYSDK_OFFSET(0xD4827C0)
 
-inline static constexpr unsigned int PMNODEHAEDC_TypeDefinitionIndex = 63711;
+inline static constexpr unsigned int PMNODEHAEDC_TypeDefinitionIndex = 64888;
 
 	class PMNODEHAEDC : public ::System::Object
 	{

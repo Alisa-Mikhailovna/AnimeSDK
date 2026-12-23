@@ -4,17 +4,17 @@
 namespace R3 { template <typename T> class ReactiveProperty_1; }
 namespace System { class String; }
 
-#define BFKICIPPEBD_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF8140)
-#define BFKICIPPEBD_GET_HASUNREADDOT_OFFSET UNITYSDK_OFFSET(0xBAF8240)
-#define BFKICIPPEBD_GET_TITLE_OFFSET UNITYSDK_OFFSET(0xBAF8230)
+#define BFKICIPPEBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC205B20)
+#define BFKICIPPEBD_GET_HASUNREADDOT_OFFSET UNITYSDK_OFFSET(0xC205C20)
+#define BFKICIPPEBD_GET_TITLE_OFFSET UNITYSDK_OFFSET(0xC205C10)
 
-inline static constexpr unsigned int BFKICIPPEBD_TypeDefinitionIndex = 75591;
+inline static constexpr unsigned int BFKICIPPEBD_TypeDefinitionIndex = 76823;
 
 	class BFKICIPPEBD : public ::System::Object
 	{
 	public:
-		::R3::ReactiveProperty_1<::System::String*>* _Title_k__BackingField; // 0x10
-		::R3::ReactiveProperty_1<::System::Boolean>* _HasUnreadDot_k__BackingField; // 0x18
+		::R3::ReactiveProperty_1<::System::Boolean>* _HasUnreadDot_k__BackingField; // 0x10
+		::R3::ReactiveProperty_1<::System::String*>* _Title_k__BackingField; // 0x18
 		::System::Void _ctor(::System::String* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + BFKICIPPEBD_CTOR_OFFSET))(this, a1);

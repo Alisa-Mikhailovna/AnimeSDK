@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector2.h"
 
-inline static constexpr unsigned int OBPMGDHHPHP_TypeDefinitionIndex = 6228;
+inline static constexpr unsigned int OBPMGDHHPHP_TypeDefinitionIndex = 6241;
 
 	struct alignas(4) OBPMGDHHPHP
 	{

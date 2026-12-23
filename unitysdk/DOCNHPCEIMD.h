@@ -3,10 +3,10 @@
 class AFONHNBABGO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DOCNHPCEIMD_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD90F0)
-#define DOCNHPCEIMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DD9120)
+#define DOCNHPCEIMD_CTOR_OFFSET UNITYSDK_OFFSET(0x13E8F270)
+#define DOCNHPCEIMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E8F2A0)
 
-inline static constexpr unsigned int DOCNHPCEIMD_TypeDefinitionIndex = 59759;
+inline static constexpr unsigned int DOCNHPCEIMD_TypeDefinitionIndex = 60893;
 
 	class DOCNHPCEIMD
 	{

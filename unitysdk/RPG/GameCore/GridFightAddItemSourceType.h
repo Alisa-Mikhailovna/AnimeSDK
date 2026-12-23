@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightAddItemSourceType_TypeDefinitionIndex = 10571;
+	inline static constexpr unsigned int GridFightAddItemSourceType_TypeDefinitionIndex = 10862;
 
 	enum class GridFightAddItemSourceType : ::System::Int32
 	{
@@ -19,5 +19,6 @@ namespace RPG::GameCore
 		Supply = 9,
 		ModifierTemp = 10,
 		TraitEffectElationLaughPoint = 11,
+		RecommendEquip = 12,
 	};
 }

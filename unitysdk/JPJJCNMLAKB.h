@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/Client/SwordTraining/SwordTrainingGameStateType.h"
 namespace RPG::Client { class SwordTrainingGameInstance; }
 
-#define JPJJCNMLAKB_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF0B90)
-#define JPJJCNMLAKB_FFKBFPKEPEN_OFFSET UNITYSDK_OFFSET(0xBAF0B40)
-#define JPJJCNMLAKB_JKOKFFCBJLJ_OFFSET UNITYSDK_OFFSET(0xBAF0AF0)
+#define JPJJCNMLAKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E2410)
+#define JPJJCNMLAKB_FFKBFPKEPEN_OFFSET UNITYSDK_OFFSET(0xC1E23C0)
+#define JPJJCNMLAKB_JKOKFFCBJLJ_OFFSET UNITYSDK_OFFSET(0xC1E2370)
 
-inline static constexpr unsigned int JPJJCNMLAKB_TypeDefinitionIndex = 77373;
+inline static constexpr unsigned int JPJJCNMLAKB_TypeDefinitionIndex = 78617;
 
 	class JPJJCNMLAKB : public ::NBEKHGCNJFD
 	{

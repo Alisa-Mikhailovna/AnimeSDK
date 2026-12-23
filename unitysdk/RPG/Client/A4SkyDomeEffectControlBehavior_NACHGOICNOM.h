@@ -4,18 +4,18 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_A4SKYDOMEEFFECTCONTROLBEHAVIOR_NACHGOICNOM_CTOR_OFFSET UNITYSDK_OFFSET(0xCCDBC60)
+#define RPG_CLIENT_A4SKYDOMEEFFECTCONTROLBEHAVIOR_NACHGOICNOM_CTOR_OFFSET UNITYSDK_OFFSET(0xD50A340)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int A4SkyDomeEffectControlBehavior_NACHGOICNOM_TypeDefinitionIndex = 72852;
+	inline static constexpr unsigned int A4SkyDomeEffectControlBehavior_NACHGOICNOM_TypeDefinitionIndex = 74067;
 
 	class A4SkyDomeEffectControlBehavior_NACHGOICNOM : public ::System::Object
 	{
 	public:
 		::UnityEngine::Material* KHFINMBNGBE; // 0x10
-		::System::Single IEHPFADHJFD; // 0x18
-		::UnityEngine::Vector3 GEPMPMGEMFJ; // 0x1C
+		::UnityEngine::Vector3 GEPMPMGEMFJ; // 0x18
+		::System::Single IEHPFADHJFD; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_A4SKYDOMEEFFECTCONTROLBEHAVIOR_NACHGOICNOM_CTOR_OFFSET))(this);

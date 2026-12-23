@@ -6,7 +6,7 @@ namespace UnityEngine::Rendering { template <typename T> class ObjectPool_1; }
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DictionaryPool_2_TypeDefinitionIndex = 36425;
+	inline static constexpr unsigned int DictionaryPool_2_TypeDefinitionIndex = 37183;
 
 	template <typename T1, typename T2>
 	class DictionaryPool_2 : public ::System::Object

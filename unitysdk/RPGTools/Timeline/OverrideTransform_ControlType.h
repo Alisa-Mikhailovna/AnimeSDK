@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int OverrideTransform_ControlType_TypeDefinitionIndex = 49568;
+	inline static constexpr unsigned int OverrideTransform_ControlType_TypeDefinitionIndex = 50430;
 
 	enum class OverrideTransform_ControlType : ::System::Int32
 	{

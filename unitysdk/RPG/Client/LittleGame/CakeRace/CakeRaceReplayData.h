@@ -5,11 +5,11 @@ namespace RPG::Client::LittleGame::CakeRace { class CakeRaceReplayRecord; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LITTLEGAME_CAKERACE_CAKERACEREPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDE58840)
+#define RPG_CLIENT_LITTLEGAME_CAKERACE_CAKERACEREPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE7F52A0)
 
 namespace RPG::Client::LittleGame::CakeRace
 {
-	inline static constexpr unsigned int CakeRaceReplayData_TypeDefinitionIndex = 80829;
+	inline static constexpr unsigned int CakeRaceReplayData_TypeDefinitionIndex = 82410;
 
 	class CakeRaceReplayData : public ::System::Object
 	{

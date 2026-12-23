@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitHideMask_TypeDefinitionIndex = 58684;
+	inline static constexpr unsigned int SummonUnitHideMask_TypeDefinitionIndex = 59815;
 
 	enum class SummonUnitHideMask : ::System::UInt32
 	{

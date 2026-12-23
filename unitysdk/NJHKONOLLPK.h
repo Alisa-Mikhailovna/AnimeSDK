@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define NJHKONOLLPK_FAKEKMHJIBI_OFFSET UNITYSDK_OFFSET(0x26A70)
-#define NJHKONOLLPK_IBLFENNIHDN_OFFSET UNITYSDK_OFFSET(0x26A50)
+#define NJHKONOLLPK_FAKEKMHJIBI_OFFSET UNITYSDK_OFFSET(0x2AA70)
+#define NJHKONOLLPK_IBLFENNIHDN_OFFSET UNITYSDK_OFFSET(0x2AA50)
 
-inline static constexpr unsigned int NJHKONOLLPK_TypeDefinitionIndex = 58396;
+inline static constexpr unsigned int NJHKONOLLPK_TypeDefinitionIndex = 59527;
 
 	struct alignas(4) NJHKONOLLPK
 	{

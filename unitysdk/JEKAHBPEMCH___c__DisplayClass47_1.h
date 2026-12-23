@@ -6,12 +6,11 @@ namespace RPG::GameCore { class FiveDimEffectItem; }
 namespace System { class Object; }
 namespace UnityEngine { class GameObject; }
 
-#define JEKAHBPEMCH___C__DISPLAYCLASS47_1_CTOR_OFFSET UNITYSDK_OFFSET(0xB97E070)
-#define JEKAHBPEMCH___C__DISPLAYCLASS47_1__FIREEFFECTLIST_B__0_OFFSET UNITYSDK_OFFSET(0xB980A90)
+#define JEKAHBPEMCH___C__DISPLAYCLASS47_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC061E80)
+#define JEKAHBPEMCH___C__DISPLAYCLASS47_1__FIREEFFECTLIST_B__0_OFFSET UNITYSDK_OFFSET(0xC0648D0)
 
-inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass47_1_TypeDefinitionIndex = 79042;
+inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass47_1_TypeDefinitionIndex = 80287;
 
-	template <typename T>
 	class JEKAHBPEMCH___c__DisplayClass47_1 : public ::System::Object
 	{
 	public:

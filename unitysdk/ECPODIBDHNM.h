@@ -5,10 +5,10 @@
 class OMACAKFNAOA;
 namespace RPG::Client { class RogueTournPersonaStyleInfo; }
 
-#define ECPODIBDHNM_CTOR_OFFSET UNITYSDK_OFFSET(0x140CA7C0)
-#define ECPODIBDHNM_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0x140CA7D0)
+#define ECPODIBDHNM_CTOR_OFFSET UNITYSDK_OFFSET(0x15241510)
+#define ECPODIBDHNM_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0x15241520)
 
-inline static constexpr unsigned int ECPODIBDHNM_TypeDefinitionIndex = 69053;
+inline static constexpr unsigned int ECPODIBDHNM_TypeDefinitionIndex = 70254;
 
 	class ECPODIBDHNM : public ::LIJALNGMHPK
 	{

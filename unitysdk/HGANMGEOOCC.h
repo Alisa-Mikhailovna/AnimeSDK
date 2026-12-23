@@ -4,16 +4,16 @@
 class LDMKDNCFGKL;
 namespace RPG::GameCore { class GameEntity; }
 
-#define HGANMGEOOCC_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD8F60)
+#define HGANMGEOOCC_CTOR_OFFSET UNITYSDK_OFFSET(0x1774D0A0)
 
-inline static constexpr unsigned int HGANMGEOOCC_TypeDefinitionIndex = 58851;
+inline static constexpr unsigned int HGANMGEOOCC_TypeDefinitionIndex = 59982;
 
 	class HGANMGEOOCC : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* MFIEDDGBIPH; // 0x10
-		::RPG::GameCore::GameEntity* MPCIHMBILNI; // 0x18
-		::LDMKDNCFGKL* DMHBAGOCBJM; // 0x20
+		::LDMKDNCFGKL* DMHBAGOCBJM; // 0x10
+		::RPG::GameCore::GameEntity* MFIEDDGBIPH; // 0x18
+		::RPG::GameCore::GameEntity* MPCIHMBILNI; // 0x20
 		::System::UInt32 FMCGKCIIKCM; // 0x28
 		::System::Void _ctor()
 		{

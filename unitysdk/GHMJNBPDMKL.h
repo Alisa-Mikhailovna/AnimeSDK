@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/B51RacingTREventType.h"
 
-inline static constexpr unsigned int GHMJNBPDMKL_TypeDefinitionIndex = 43919;
+inline static constexpr unsigned int GHMJNBPDMKL_TypeDefinitionIndex = 44577;
 
 	struct alignas(4) GHMJNBPDMKL
 	{

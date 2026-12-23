@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DynamicPatternEmitterBehavior_SimulationSpaceType_TypeDefinitionIndex = 72875;
+	inline static constexpr unsigned int DynamicPatternEmitterBehavior_SimulationSpaceType_TypeDefinitionIndex = 74090;
 
 	enum class DynamicPatternEmitterBehavior_SimulationSpaceType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCurrentRogueHasMiracle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CCAANKIAPKC_CTOR_OFFSET UNITYSDK_OFFSET(0xCE230A0)
-#define CCAANKIAPKC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE230D0)
+#define CCAANKIAPKC_CTOR_OFFSET UNITYSDK_OFFSET(0xD7DC2B0)
+#define CCAANKIAPKC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD7DC2E0)
 
-inline static constexpr unsigned int CCAANKIAPKC_TypeDefinitionIndex = 54302;
+inline static constexpr unsigned int CCAANKIAPKC_TypeDefinitionIndex = 55431;
 
 	class CCAANKIAPKC
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int COELHJDHAMO_LoadingState_TypeDefinitionIndex = 50369;
+inline static constexpr unsigned int COELHJDHAMO_LoadingState_TypeDefinitionIndex = 51226;
 
 	enum class COELHJDHAMO_LoadingState : ::System::Int32
 	{

@@ -4,9 +4,9 @@
 class StageHarmonyDemodulatorUsrInfo;
 namespace System { class String; }
 
-#define STAGEHARMONYDEMODULATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A2C40)
+#define STAGEHARMONYDEMODULATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xFE78DA0)
 
-inline static constexpr unsigned int StageHarmonyDemodulator_TypeDefinitionIndex = 48552;
+inline static constexpr unsigned int StageHarmonyDemodulator_TypeDefinitionIndex = 49398;
 
 	class StageHarmonyDemodulator : public ::System::Object
 	{

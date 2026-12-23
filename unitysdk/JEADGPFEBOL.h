@@ -5,30 +5,30 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define JEADGPFEBOL_CCTOR_OFFSET UNITYSDK_OFFSET(0xB95B1E0)
-#define JEADGPFEBOL_CFFDCFEHJMC_OFFSET UNITYSDK_OFFSET(0xB95B030)
-#define JEADGPFEBOL_FHKABLBOMBF_OFFSET UNITYSDK_OFFSET(0xB95AF30)
-#define JEADGPFEBOL_LEPOJDCMAMN_OFFSET UNITYSDK_OFFSET(0xB95B130)
-#define JEADGPFEBOL_MCOEJCBNOJM_OFFSET UNITYSDK_OFFSET(0xB95AEB0)
+#define JEADGPFEBOL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC03C2B0)
+#define JEADGPFEBOL_CFFDCFEHJMC_OFFSET UNITYSDK_OFFSET(0xC03C100)
+#define JEADGPFEBOL_FHKABLBOMBF_OFFSET UNITYSDK_OFFSET(0xC03C000)
+#define JEADGPFEBOL_LEPOJDCMAMN_OFFSET UNITYSDK_OFFSET(0xC03C200)
+#define JEADGPFEBOL_MCOEJCBNOJM_OFFSET UNITYSDK_OFFSET(0xC03BF80)
 
-inline static constexpr unsigned int JEADGPFEBOL_TypeDefinitionIndex = 55613;
+inline static constexpr unsigned int JEADGPFEBOL_TypeDefinitionIndex = 56742;
 
 	class JEADGPFEBOL : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet_GLPMBHGPMNO()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "JEADGPFEBOL")->GetStaticField(0x68290);
+			return (::System::Object**)UnitySDK::FromName("", "JEADGPFEBOL")->GetStaticField(0x78A10);
 		}
 
 		static ::System::Object** StaticGet_JAFCIONPLCI()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "JEADGPFEBOL")->GetStaticField(0x68298);
+			return (::System::Object**)UnitySDK::FromName("", "JEADGPFEBOL")->GetStaticField(0x78A18);
 		}
 
 		static ::RPG::GameCore::FixPoint* StaticGet_NPKGLMNBMOA()
 		{
-			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "JEADGPFEBOL")->GetStaticField(0x14EF0);
+			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "JEADGPFEBOL")->GetStaticField(0x16790);
 		}
 
 		static ::System::Void _cctor()

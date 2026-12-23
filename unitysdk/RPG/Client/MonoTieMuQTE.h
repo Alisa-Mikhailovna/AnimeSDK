@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_MONOTIEMUQTE_CTOR_OFFSET UNITYSDK_OFFSET(0xE2BCF20)
+#define RPG_CLIENT_MONOTIEMUQTE_CTOR_OFFSET UNITYSDK_OFFSET(0xEC71DD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoTieMuQTE_TypeDefinitionIndex = 74388;
+	inline static constexpr unsigned int MonoTieMuQTE_TypeDefinitionIndex = 75599;
 
 	class MonoTieMuQTE : public ::UnityEngine::MonoBehaviour
 	{

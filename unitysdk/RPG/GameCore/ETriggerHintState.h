@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ETriggerHintState_TypeDefinitionIndex = 58614;
+	inline static constexpr unsigned int ETriggerHintState_TypeDefinitionIndex = 59745;
 
 	enum class ETriggerHintState : ::System::Byte
 	{

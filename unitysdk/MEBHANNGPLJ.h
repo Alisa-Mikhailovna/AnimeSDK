@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MEBHANNGPLJ_TypeDefinitionIndex = 26368;
+inline static constexpr unsigned int MEBHANNGPLJ_TypeDefinitionIndex = 27026;
 
 	enum class MEBHANNGPLJ : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PinballPlateState_TypeDefinitionIndex = 81495;
+	inline static constexpr unsigned int PinballPlateState_TypeDefinitionIndex = 83400;
 
 	enum class PinballPlateState : ::System::Int32
 	{

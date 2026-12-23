@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesItemRare_TypeDefinitionIndex = 11112;
+	inline static constexpr unsigned int ChenLingFesItemRare_TypeDefinitionIndex = 11444;
 
 	enum class ChenLingFesItemRare : ::System::Int32
 	{

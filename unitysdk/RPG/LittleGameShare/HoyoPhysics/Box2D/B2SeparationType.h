@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SeparationType_TypeDefinitionIndex = 37686;
+	inline static constexpr unsigned int B2SeparationType_TypeDefinitionIndex = 38346;
 
 	enum class B2SeparationType : ::System::Int32
 	{

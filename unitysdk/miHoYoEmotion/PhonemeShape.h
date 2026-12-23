@@ -3,12 +3,12 @@
 #include "unitysdk/miHoYoEmotion/Shape.h"
 namespace System { class String; }
 
-#define MIHOYOEMOTION_PHONEMESHAPE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xB720760)
-#define MIHOYOEMOTION_PHONEMESHAPE_CTOR_OFFSET UNITYSDK_OFFSET(0xB720510)
+#define MIHOYOEMOTION_PHONEMESHAPE_CTOR_1_OFFSET UNITYSDK_OFFSET(0xBA696D0)
+#define MIHOYOEMOTION_PHONEMESHAPE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA69430)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int PhonemeShape_TypeDefinitionIndex = 46999;
+	inline static constexpr unsigned int PhonemeShape_TypeDefinitionIndex = 47828;
 
 	class PhonemeShape : public ::miHoYoEmotion::Shape
 	{

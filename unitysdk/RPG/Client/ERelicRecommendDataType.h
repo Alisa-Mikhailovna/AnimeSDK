@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ERelicRecommendDataType_TypeDefinitionIndex = 68750;
+	inline static constexpr unsigned int ERelicRecommendDataType_TypeDefinitionIndex = 69951;
 
 	enum class ERelicRecommendDataType : ::System::Int32
 	{

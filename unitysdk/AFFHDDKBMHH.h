@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareIsWolfBroPuzzleAvatar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AFFHDDKBMHH_CTOR_OFFSET UNITYSDK_OFFSET(0xD5BC7C0)
-#define AFFHDDKBMHH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD5BC7F0)
+#define AFFHDDKBMHH_CTOR_OFFSET UNITYSDK_OFFSET(0xDAA5390)
+#define AFFHDDKBMHH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xDAA53C0)
 
-inline static constexpr unsigned int AFFHDDKBMHH_TypeDefinitionIndex = 53681;
+inline static constexpr unsigned int AFFHDDKBMHH_TypeDefinitionIndex = 54809;
 
 	class AFFHDDKBMHH
 	{

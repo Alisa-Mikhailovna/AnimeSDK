@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvEntityResetCameraRootTransform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBJEEKBIPBK_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F5CF0)
-#define PBJEEKBIPBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8F5D20)
+#define PBJEEKBIPBK_CTOR_OFFSET UNITYSDK_OFFSET(0xD104CD0)
+#define PBJEEKBIPBK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD104D00)
 
-inline static constexpr unsigned int PBJEEKBIPBK_TypeDefinitionIndex = 53473;
+inline static constexpr unsigned int PBJEEKBIPBK_TypeDefinitionIndex = 54586;
 
 	class PBJEEKBIPBK
 	{

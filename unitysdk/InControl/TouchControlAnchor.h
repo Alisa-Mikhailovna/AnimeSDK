@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int TouchControlAnchor_TypeDefinitionIndex = 41861;
+	inline static constexpr unsigned int TouchControlAnchor_TypeDefinitionIndex = 42519;
 
 	enum class TouchControlAnchor : ::System::Int32
 	{

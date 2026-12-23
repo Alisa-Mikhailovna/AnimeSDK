@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindDisableControlReason_TypeDefinitionIndex = 58705;
+	inline static constexpr unsigned int TimeRewindDisableControlReason_TypeDefinitionIndex = 59836;
 
 	enum class TimeRewindDisableControlReason : ::System::Int32
 	{

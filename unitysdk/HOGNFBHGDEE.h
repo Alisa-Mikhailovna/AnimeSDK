@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsHitAllCallBackStack; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOGNFBHGDEE_CTOR_OFFSET UNITYSDK_OFFSET(0x16D59B90)
-#define HOGNFBHGDEE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D59BC0)
+#define HOGNFBHGDEE_CTOR_OFFSET UNITYSDK_OFFSET(0x1789AC80)
+#define HOGNFBHGDEE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1789ACB0)
 
-inline static constexpr unsigned int HOGNFBHGDEE_TypeDefinitionIndex = 55829;
+inline static constexpr unsigned int HOGNFBHGDEE_TypeDefinitionIndex = 56958;
 
 	class HOGNFBHGDEE
 	{

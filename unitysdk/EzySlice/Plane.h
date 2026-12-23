@@ -20,7 +20,7 @@ namespace UnityEngine { class Transform; }
 
 namespace EzySlice
 {
-	inline static constexpr unsigned int Plane_TypeDefinitionIndex = 48026;
+	inline static constexpr unsigned int Plane_TypeDefinitionIndex = 48872;
 
 	struct alignas(4) Plane
 	{

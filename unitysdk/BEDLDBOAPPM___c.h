@@ -4,18 +4,18 @@
 class BEDLDBOAPPM;
 namespace System { class Object; }
 
-#define BEDLDBOAPPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD1F0E0)
-#define BEDLDBOAPPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD1F120)
-#define BEDLDBOAPPM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FD1F130)
+#define BEDLDBOAPPM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BEAFF0)
+#define BEDLDBOAPPM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BEB030)
+#define BEDLDBOAPPM___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20BEB040)
 
-inline static constexpr unsigned int BEDLDBOAPPM___c_TypeDefinitionIndex = 26580;
+inline static constexpr unsigned int BEDLDBOAPPM___c_TypeDefinitionIndex = 27238;
 
 	class BEDLDBOAPPM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F950);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CE60);
 		}
 
 		static ::System::Void _cctor()

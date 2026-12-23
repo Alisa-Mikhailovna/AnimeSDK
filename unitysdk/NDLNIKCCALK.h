@@ -12,55 +12,56 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define NDLNIKCCALK_BIPGANGGAEC_OFFSET UNITYSDK_OFFSET(0x1FE2C660)
-#define NDLNIKCCALK_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FE2CBF0)
-#define NDLNIKCCALK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE2D050)
-#define NDLNIKCCALK_CLONE_OFFSET UNITYSDK_OFFSET(0x1FE2C5D0)
-#define NDLNIKCCALK_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FE2C530)
-#define NDLNIKCCALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE2C4E0)
-#define NDLNIKCCALK_EGDNLCIFBKO_OFFSET UNITYSDK_OFFSET(0x1FE2C630)
-#define NDLNIKCCALK_ENEIEIPBBPN_OFFSET UNITYSDK_OFFSET(0x1FE2C6A0)
-#define NDLNIKCCALK_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FE2C780)
-#define NDLNIKCCALK_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FE2C6B0)
-#define NDLNIKCCALK_FFFDGCMLLAI_OFFSET UNITYSDK_OFFSET(0x1FE2C690)
-#define NDLNIKCCALK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FE2C810)
-#define NDLNIKCCALK_GIJCKNDLBLA_OFFSET UNITYSDK_OFFSET(0x1FE2C640)
-#define NDLNIKCCALK_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FE2C470)
-#define NDLNIKCCALK_LIOLLGPIICP_OFFSET UNITYSDK_OFFSET(0x1FE2C680)
-#define NDLNIKCCALK_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FE2CF20)
-#define NDLNIKCCALK_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FE2CEB0)
-#define NDLNIKCCALK_NEJDALLPIMG_OFFSET UNITYSDK_OFFSET(0x1FE2C650)
-#define NDLNIKCCALK_OBEMPKMPHFN_OFFSET UNITYSDK_OFFSET(0x1FE2C620)
-#define NDLNIKCCALK_OHHLPNGBBGG_OFFSET UNITYSDK_OFFSET(0x1FE2C670)
-#define NDLNIKCCALK_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FE2C4D0)
-#define NDLNIKCCALK_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FE2C940)
-#define NDLNIKCCALK_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FE2C9A0)
+#define NDLNIKCCALK_BIPGANGGAEC_OFFSET UNITYSDK_OFFSET(0x20D131F0)
+#define NDLNIKCCALK_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20D13790)
+#define NDLNIKCCALK_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D13BE0)
+#define NDLNIKCCALK_CLONE_OFFSET UNITYSDK_OFFSET(0x20D13160)
+#define NDLNIKCCALK_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20D130C0)
+#define NDLNIKCCALK_CTOR_OFFSET UNITYSDK_OFFSET(0x20D13070)
+#define NDLNIKCCALK_EGDNLCIFBKO_OFFSET UNITYSDK_OFFSET(0x20D13200)
+#define NDLNIKCCALK_ENEIEIPBBPN_OFFSET UNITYSDK_OFFSET(0x20D13230)
+#define NDLNIKCCALK_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20D13310)
+#define NDLNIKCCALK_EQUALS_OFFSET UNITYSDK_OFFSET(0x20D13240)
+#define NDLNIKCCALK_FFFDGCMLLAI_OFFSET UNITYSDK_OFFSET(0x20D13220)
+#define NDLNIKCCALK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20D133A0)
+#define NDLNIKCCALK_GIJCKNDLBLA_OFFSET UNITYSDK_OFFSET(0x20D13210)
+#define NDLNIKCCALK_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20D13000)
+#define NDLNIKCCALK_LIOLLGPIICP_OFFSET UNITYSDK_OFFSET(0x20D131C0)
+#define NDLNIKCCALK_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20D13AB0)
+#define NDLNIKCCALK_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20D13A40)
+#define NDLNIKCCALK_NEJDALLPIMG_OFFSET UNITYSDK_OFFSET(0x20D131E0)
+#define NDLNIKCCALK_OBEMPKMPHFN_OFFSET UNITYSDK_OFFSET(0x20D131D0)
+#define NDLNIKCCALK_OHHLPNGBBGG_OFFSET UNITYSDK_OFFSET(0x20D131B0)
+#define NDLNIKCCALK_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20D13060)
+#define NDLNIKCCALK_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20D134E0)
+#define NDLNIKCCALK_WRITETO_OFFSET UNITYSDK_OFFSET(0x20D13540)
 
-inline static constexpr unsigned int NDLNIKCCALK_TypeDefinitionIndex = 30498;
+inline static constexpr unsigned int NDLNIKCCALK_TypeDefinitionIndex = 31256;
 
 	class NDLNIKCCALK : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* PFLPFHFLBMH; // 0x18
-		::System::Int64 DPNKODHICIJ; // 0x20
-		::System::Int64 MFHNPAODGGN; // 0x28
-		::System::UInt32 DDGIBCDPLEF; // 0x30
-		::System::Boolean NBCKNGCAFCA; // 0x34
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* PFLPFHFLBMH; // 0x10
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
+		::System::Int64 MFHNPAODGGN; // 0x20
+		::System::Int64 DPNKODHICIJ; // 0x28
+		::System::Boolean NBCKNGCAFCA; // 0x30
+		::System::Byte _padding0[0x3];
+		::System::UInt32 DDGIBCDPLEF; // 0x34
 		static ::Google::Protobuf::MessageParser_1<::NDLNIKCCALK*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::NDLNIKCCALK*>**)UnitySDK::FromName("", "NDLNIKCCALK")->GetStaticField(0x688F0);
+			return (::Google::Protobuf::MessageParser_1<::NDLNIKCCALK*>**)UnitySDK::FromName("", "NDLNIKCCALK")->GetStaticField(0x48720);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_FMDLALGLENN()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "NDLNIKCCALK")->GetStaticField(0x688F8);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "NDLNIKCCALK")->GetStaticField(0x48728);
 		}
 
-		// static const ::System::Object DIFMBKCJENG; // 0x0
-		// static const ::System::Object OJMGLODBDDK; // 0x0
-		// static const ::System::Object ICGAGDOBKAM; // 0x0
 		// static const ::System::Object MNEFDLLPPHJ; // 0x0
+		// static const ::System::Object DIFMBKCJENG; // 0x0
+		// static const ::System::Object ICGAGDOBKAM; // 0x0
+		// static const ::System::Object OJMGLODBDDK; // 0x0
 		// static const ::System::Object FIEMKPOELCD; // 0x0
 		::System::Void _ctor()
 		{
@@ -92,19 +93,19 @@ inline static constexpr unsigned int NDLNIKCCALK_TypeDefinitionIndex = 30498;
 			return ((::NDLNIKCCALK*(*)(::PVOID))((::PBYTE)hIl2Cpp + NDLNIKCCALK_CLONE_OFFSET))(this);
 		}
 
+		::System::Boolean OHHLPNGBBGG()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NDLNIKCCALK_OHHLPNGBBGG_OFFSET))(this);
+		}
+
+		::System::Void LIOLLGPIICP(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NDLNIKCCALK_LIOLLGPIICP_OFFSET))(this, a1);
+		}
+
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* OBEMPKMPHFN()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + NDLNIKCCALK_OBEMPKMPHFN_OFFSET))(this);
-		}
-
-		::System::UInt32 EGDNLCIFBKO()
-		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + NDLNIKCCALK_EGDNLCIFBKO_OFFSET))(this);
-		}
-
-		::System::Void GIJCKNDLBLA(::System::UInt32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NDLNIKCCALK_GIJCKNDLBLA_OFFSET))(this, a1);
 		}
 
 		::System::Int64 NEJDALLPIMG()
@@ -117,14 +118,14 @@ inline static constexpr unsigned int NDLNIKCCALK_TypeDefinitionIndex = 30498;
 			return ((::System::Void(*)(::PVOID, ::System::Int64))((::PBYTE)hIl2Cpp + NDLNIKCCALK_BIPGANGGAEC_OFFSET))(this, a1);
 		}
 
-		::System::Boolean OHHLPNGBBGG()
+		::System::UInt32 EGDNLCIFBKO()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + NDLNIKCCALK_OHHLPNGBBGG_OFFSET))(this);
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + NDLNIKCCALK_EGDNLCIFBKO_OFFSET))(this);
 		}
 
-		::System::Void LIOLLGPIICP(::System::Boolean a1)
+		::System::Void GIJCKNDLBLA(::System::UInt32 a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + NDLNIKCCALK_LIOLLGPIICP_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + NDLNIKCCALK_GIJCKNDLBLA_OFFSET))(this, a1);
 		}
 
 		::System::Int64 FFFDGCMLLAI()

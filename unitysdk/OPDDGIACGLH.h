@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSomatoType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OPDDGIACGLH_CTOR_OFFSET UNITYSDK_OFFSET(0xC8A6E10)
-#define OPDDGIACGLH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8A6E40)
+#define OPDDGIACGLH_CTOR_OFFSET UNITYSDK_OFFSET(0xD0AF640)
+#define OPDDGIACGLH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0AF670)
 
-inline static constexpr unsigned int OPDDGIACGLH_TypeDefinitionIndex = 55733;
+inline static constexpr unsigned int OPDDGIACGLH_TypeDefinitionIndex = 56862;
 
 	class OPDDGIACGLH
 	{

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByCheckSealId; }
 
-#define JFBEGLOIAHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD56980)
-#define JFBEGLOIAHE_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DD569A0)
+#define JFBEGLOIAHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCF920)
+#define JFBEGLOIAHE_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1EBCF940)
 
-inline static constexpr unsigned int JFBEGLOIAHE_TypeDefinitionIndex = 44132;
+inline static constexpr unsigned int JFBEGLOIAHE_TypeDefinitionIndex = 44790;
 
 	class JFBEGLOIAHE : public ::LHJPMDPJPEC
 	{

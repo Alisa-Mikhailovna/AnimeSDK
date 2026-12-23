@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BGLEHLDOFPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3AFC0)
+#define BGLEHLDOFPP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E888F50)
 
-inline static constexpr unsigned int BGLEHLDOFPP_TypeDefinitionIndex = 43518;
+inline static constexpr unsigned int BGLEHLDOFPP_TypeDefinitionIndex = 44166;
 
 	class BGLEHLDOFPP : public ::System::Object
 	{

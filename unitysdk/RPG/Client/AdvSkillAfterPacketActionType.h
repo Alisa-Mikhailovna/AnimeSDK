@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdvSkillAfterPacketActionType_TypeDefinitionIndex = 63431;
+	inline static constexpr unsigned int AdvSkillAfterPacketActionType_TypeDefinitionIndex = 64609;
 
 	enum class AdvSkillAfterPacketActionType : ::System::Int32
 	{

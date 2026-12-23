@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace UnityEngine { class Animator; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define RPG_CLIENT_EFFECT_BGMBEATTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xD6E0C10)
-#define RPG_CLIENT_EFFECT_BGMBEATTRIGGER_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xD6E0BC0)
+#define RPG_CLIENT_EFFECT_BGMBEATTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE076CD0)
+#define RPG_CLIENT_EFFECT_BGMBEATTRIGGER_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE076C80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_BgmBeatTrigger_TypeDefinitionIndex = 72401;
+	inline static constexpr unsigned int Effect_BgmBeatTrigger_TypeDefinitionIndex = 73616;
 
 	class Effect_BgmBeatTrigger
 	{

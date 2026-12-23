@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IUniTaskOrderedAsyncEnumerable_1_TypeDefinitionIndex = 39093;
+	inline static constexpr unsigned int IUniTaskOrderedAsyncEnumerable_1_TypeDefinitionIndex = 39752;
 
 	template <typename T>
 	class IUniTaskOrderedAsyncEnumerable_1

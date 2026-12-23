@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InitFlipperLightDevice; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BLIILGPDPPI_CTOR_OFFSET UNITYSDK_OFFSET(0xC409B60)
-#define BLIILGPDPPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC409B90)
+#define BLIILGPDPPI_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE41E0)
+#define BLIILGPDPPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAE4210)
 
-inline static constexpr unsigned int BLIILGPDPPI_TypeDefinitionIndex = 53910;
+inline static constexpr unsigned int BLIILGPDPPI_TypeDefinitionIndex = 55039;
 
 	class BLIILGPDPPI
 	{

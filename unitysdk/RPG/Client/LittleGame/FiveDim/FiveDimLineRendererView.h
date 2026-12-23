@@ -4,17 +4,17 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class LineRenderer; }
 
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMLINERENDERERVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDEB3780)
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMLINERENDERERVIEW_SETLINERENDERERPOSITIONS_OFFSET UNITYSDK_OFFSET(0xDEB36C0)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMLINERENDERERVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE871F10)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMLINERENDERERVIEW_SETLINERENDERERPOSITIONS_OFFSET UNITYSDK_OFFSET(0xE871E20)
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimLineRendererView_TypeDefinitionIndex = 79520;
+	inline static constexpr unsigned int FiveDimLineRendererView_TypeDefinitionIndex = 80765;
 
 	class FiveDimLineRendererView : public ::RPG::Client::LittleGame::FiveDim::FiveDimView
 	{
 	public:
-		::UnityEngine::LineRenderer* lineRenderer; // 0x208
+		::UnityEngine::LineRenderer* lineRenderer; // 0x230
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMLINERENDERERVIEW_CTOR_OFFSET))(this);

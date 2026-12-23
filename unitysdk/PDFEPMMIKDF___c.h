@@ -4,18 +4,18 @@
 class PDFEPMMIKDF;
 namespace System { class Object; }
 
-#define PDFEPMMIKDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1D9E00)
-#define PDFEPMMIKDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1D9E30)
-#define PDFEPMMIKDF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F1D9E40)
+#define PDFEPMMIKDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200A1E20)
+#define PDFEPMMIKDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200A1E50)
+#define PDFEPMMIKDF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x200A1E60)
 
-inline static constexpr unsigned int PDFEPMMIKDF___c_TypeDefinitionIndex = 32462;
+inline static constexpr unsigned int PDFEPMMIKDF___c_TypeDefinitionIndex = 33220;
 
 	class PDFEPMMIKDF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2E630);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13460);
 		}
 
 		static ::System::Void _cctor()

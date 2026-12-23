@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ChimeraAbility; }
 
-#define KKAAIJLPOGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB1730)
+#define KKAAIJLPOGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E901930)
 
-inline static constexpr unsigned int KKAAIJLPOGB_TypeDefinitionIndex = 42957;
+inline static constexpr unsigned int KKAAIJLPOGB_TypeDefinitionIndex = 43603;
 
 	class KKAAIJLPOGB : public ::System::Object
 	{

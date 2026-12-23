@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityPunkLordBonusRewardRow; }
 
-#define RPG_GAMECORE_ACTIVITYPUNKLORDBONUSREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E57FCC0)
-#define RPG_GAMECORE_ACTIVITYPUNKLORDBONUSREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E57F640)
+#define RPG_GAMECORE_ACTIVITYPUNKLORDBONUSREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F41A690)
+#define RPG_GAMECORE_ACTIVITYPUNKLORDBONUSREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F41A010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityPunkLordBonusRewardRow_TypeDefinitionIndex = 12350;
+	inline static constexpr unsigned int ActivityPunkLordBonusRewardRow_TypeDefinitionIndex = 12715;
 
 	class ActivityPunkLordBonusRewardRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* DropList; // 0x10
-		::System::UInt32 DisplayItemID; // 0x18
-		::System::UInt32 BonusType; // 0x1C
+		::System::UInt32 BonusType; // 0x18
+		::System::UInt32 DisplayItemID; // 0x1C
 		::System::UInt32 BonusID; // 0x20
 		::System::Void _ctor()
 		{

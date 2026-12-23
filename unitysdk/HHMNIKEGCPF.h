@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsDirectKillBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHMNIKEGCPF_CTOR_OFFSET UNITYSDK_OFFSET(0x16C21F00)
-#define HHMNIKEGCPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C21F30)
+#define HHMNIKEGCPF_CTOR_OFFSET UNITYSDK_OFFSET(0x17795F10)
+#define HHMNIKEGCPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17795F40)
 
-inline static constexpr unsigned int HHMNIKEGCPF_TypeDefinitionIndex = 55816;
+inline static constexpr unsigned int HHMNIKEGCPF_TypeDefinitionIndex = 56945;
 
 	class HHMNIKEGCPF
 	{

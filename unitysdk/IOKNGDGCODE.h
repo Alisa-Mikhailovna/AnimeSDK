@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define IOKNGDGCODE_DEHGFAEJGCO_OFFSET UNITYSDK_OFFSET(0xB83C980)
-#define IOKNGDGCODE_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x11050)
+#define IOKNGDGCODE_DEHGFAEJGCO_OFFSET UNITYSDK_OFFSET(0xBECD260)
+#define IOKNGDGCODE_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0x12CC0)
 
-inline static constexpr unsigned int IOKNGDGCODE_TypeDefinitionIndex = 72114;
+inline static constexpr unsigned int IOKNGDGCODE_TypeDefinitionIndex = 73327;
 
 	struct alignas(4) IOKNGDGCODE
 	{

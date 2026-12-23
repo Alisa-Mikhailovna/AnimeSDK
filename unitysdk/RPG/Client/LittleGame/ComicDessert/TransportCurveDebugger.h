@@ -4,11 +4,11 @@
 namespace RPG::Client::LittleGame::ComicDessert { class TransportFlightSettings; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_TRANSPORTCURVEDEBUGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xDE91EA0)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_TRANSPORTCURVEDEBUGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE84B850)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int TransportCurveDebugger_TypeDefinitionIndex = 79748;
+	inline static constexpr unsigned int TransportCurveDebugger_TypeDefinitionIndex = 81329;
 
 	class TransportCurveDebugger : public ::UnityEngine::MonoBehaviour
 	{

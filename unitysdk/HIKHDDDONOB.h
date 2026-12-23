@@ -8,25 +8,25 @@ namespace RPG::GameCore { class WaitPropCurveMoveFinish; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define HIKHDDDONOB_CTOR_OFFSET UNITYSDK_OFFSET(0x16C3F120)
-#define HIKHDDDONOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16C3F1A0)
-#define HIKHDDDONOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C3F420)
-#define HIKHDDDONOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16C3F320)
-#define HIKHDDDONOB_PMNFDCPMFHI_OFFSET UNITYSDK_OFFSET(0x16C3F680)
-#define HIKHDDDONOB_TICK_OFFSET UNITYSDK_OFFSET(0x16C3F5E0)
+#define HIKHDDDONOB_CTOR_OFFSET UNITYSDK_OFFSET(0x177BA320)
+#define HIKHDDDONOB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x177BA3A0)
+#define HIKHDDDONOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177BA5C0)
+#define HIKHDDDONOB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x177BA4F0)
+#define HIKHDDDONOB_PMNFDCPMFHI_OFFSET UNITYSDK_OFFSET(0x177BA800)
+#define HIKHDDDONOB_TICK_OFFSET UNITYSDK_OFFSET(0x177BA760)
 
-inline static constexpr unsigned int HIKHDDDONOB_TypeDefinitionIndex = 60188;
+inline static constexpr unsigned int HIKHDDDONOB_TypeDefinitionIndex = 61324;
 
 	class HIKHDDDONOB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x18
-		::KFELGAIGHAP* HFOFIODMFGB; // 0x20
+		::KFELGAIGHAP* HFOFIODMFGB; // 0x18
+		::RPG::GameCore::GameEntity* OJAHLJGABMJ; // 0x20
 		::RPG::GameCore::WaitPropCurveMoveFinish* OFKGLJOAMLD; // 0x28
 		::System::String* IJMGEMMNNPI; // 0x30
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
-		::System::UInt32 MDFOOOPHGKC; // 0x40
-		::System::UInt32 NNGMJFCCMAI; // 0x44
+		::System::UInt32 NNGMJFCCMAI; // 0x40
+		::System::UInt32 MDFOOOPHGKC; // 0x44
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitPropCurveMoveFinish* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WaitPropCurveMoveFinish*))((::PBYTE)hIl2Cpp + HIKHDDDONOB_CTOR_OFFSET))(this, a1, a2);

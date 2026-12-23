@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Prop { class RubikCubePuzzleBrickData; }
 
-#define RPG_CLIENT_PROP_RUBIKCUBEPUZZLEBLOCKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE7FF0E0)
+#define RPG_CLIENT_PROP_RUBIKCUBEPUZZLEBLOCKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF1B4CD0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RubikCubePuzzleBlockData_TypeDefinitionIndex = 81601;
+	inline static constexpr unsigned int RubikCubePuzzleBlockData_TypeDefinitionIndex = 83506;
 
 	class RubikCubePuzzleBlockData : public ::System::Object
 	{

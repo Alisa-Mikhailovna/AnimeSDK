@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetEntityType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGDDILHJHFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC47EE70)
-#define NGDDILHJHFO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC47EEA0)
+#define NGDDILHJHFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC26160)
+#define NGDDILHJHFO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC26190)
 
-inline static constexpr unsigned int NGDDILHJHFO_TypeDefinitionIndex = 55884;
+inline static constexpr unsigned int NGDDILHJHFO_TypeDefinitionIndex = 57013;
 
 	class NGDDILHJHFO
 	{

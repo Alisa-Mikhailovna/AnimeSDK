@@ -4,18 +4,18 @@
 class ALEEDHCDIAL;
 namespace System { class Object; }
 
-#define ALEEDHCDIAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7C7550)
-#define ALEEDHCDIAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C7590)
-#define ALEEDHCDIAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F7C75A0)
+#define ALEEDHCDIAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2068DAE0)
+#define ALEEDHCDIAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2068DB20)
+#define ALEEDHCDIAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2068DB30)
 
-inline static constexpr unsigned int ALEEDHCDIAL___c_TypeDefinitionIndex = 28612;
+inline static constexpr unsigned int ALEEDHCDIAL___c_TypeDefinitionIndex = 29372;
 
 	class ALEEDHCDIAL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E070);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2E7B0);
 		}
 
 		static ::System::Void _cctor()

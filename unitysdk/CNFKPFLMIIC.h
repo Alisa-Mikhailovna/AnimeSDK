@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CNFKPFLMIIC_CTOR_OFFSET UNITYSDK_OFFSET(0xE5E4BB0)
+#define CNFKPFLMIIC_CTOR_OFFSET UNITYSDK_OFFSET(0xEFEF110)
 
-inline static constexpr unsigned int CNFKPFLMIIC_TypeDefinitionIndex = 84048;
+inline static constexpr unsigned int CNFKPFLMIIC_TypeDefinitionIndex = 86708;
 
 	class CNFKPFLMIIC : public ::System::Object
 	{

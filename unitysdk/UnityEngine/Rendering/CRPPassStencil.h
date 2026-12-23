@@ -6,7 +6,7 @@
 #include "unitysdk/UnityEngine/Rendering/RenderStateMask.h"
 #include "unitysdk/UnityEngine/Rendering/StencilState.h"
 
-#define UNITYENGINE_RENDERING_CRPPASSSTENCIL_SETPASSSTENCIL_OFFSET UNITYSDK_OFFSET(0x206CCA40)
+#define UNITYENGINE_RENDERING_CRPPASSSTENCIL_SETPASSSTENCIL_OFFSET UNITYSDK_OFFSET(0x215C4B70)
 
 namespace UnityEngine::Rendering
 {
@@ -15,12 +15,14 @@ namespace UnityEngine::Rendering
 	struct alignas(4) CRPPassStencil
 	{
 		::System::Int32 replaceType; // 0x10
-		::System::Int32 shaderFilterID; // 0x14
-		::UnityEngine::Rendering::BlendState blendState; // 0x18
+		::System::Boolean enable; // 0x14
+		::System::Byte _padding0[0x1];
+		::UnityEngine::Rendering::BlendState blendState; // 0x16
+		::System::Byte _padding1[0x2];
 		::UnityEngine::Rendering::RasterState rasterState; // 0x5C
 		::UnityEngine::Rendering::DepthState depthState; // 0x6C
 		::UnityEngine::Rendering::StencilState stencilState; // 0x6E
-		::System::Byte _padding0[0x2];
+		::System::Byte _padding2[0x2];
 		::System::Int32 stencilRef; // 0x7C
 		::UnityEngine::Rendering::RenderStateMask mask; // 0x80
 		/*

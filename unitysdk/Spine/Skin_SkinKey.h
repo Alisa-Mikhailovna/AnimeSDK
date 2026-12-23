@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define SPINE_SKIN_SKINKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3EA22C0)
+#define SPINE_SKIN_SKINKEY_CTOR_OFFSET UNITYSDK_OFFSET(0x3EF12A0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Skin_SkinKey_TypeDefinitionIndex = 40627;
+	inline static constexpr unsigned int Skin_SkinKey_TypeDefinitionIndex = 41286;
 
 	struct alignas(8) Skin_SkinKey
 	{

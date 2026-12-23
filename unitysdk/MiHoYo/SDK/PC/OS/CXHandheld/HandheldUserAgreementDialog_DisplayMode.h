@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int HandheldUserAgreementDialog_DisplayMode_TypeDefinitionIndex = 8829;
+	inline static constexpr unsigned int HandheldUserAgreementDialog_DisplayMode_TypeDefinitionIndex = 8934;
 
 	enum class HandheldUserAgreementDialog_DisplayMode : ::System::Int32
 	{

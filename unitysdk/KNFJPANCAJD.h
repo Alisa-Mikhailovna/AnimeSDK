@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define KNFJPANCAJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A7D40)
+#define KNFJPANCAJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E7090)
 
-inline static constexpr unsigned int KNFJPANCAJD_TypeDefinitionIndex = 5084;
+inline static constexpr unsigned int KNFJPANCAJD_TypeDefinitionIndex = 5096;
 
 	class KNFJPANCAJD : public ::System::Attribute
 	{

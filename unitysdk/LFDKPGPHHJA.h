@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetHitBoxActive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LFDKPGPHHJA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEFD830)
-#define LFDKPGPHHJA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEFD860)
+#define LFDKPGPHHJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC64D6C0)
+#define LFDKPGPHHJA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC64D6F0)
 
-inline static constexpr unsigned int LFDKPGPHHJA_TypeDefinitionIndex = 54329;
+inline static constexpr unsigned int LFDKPGPHHJA_TypeDefinitionIndex = 55458;
 
 	class LFDKPGPHHJA
 	{

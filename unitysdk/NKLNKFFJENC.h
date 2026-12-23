@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetLayerWeight; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NKLNKFFJENC_CTOR_OFFSET UNITYSDK_OFFSET(0xC520860)
-#define NKLNKFFJENC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC520890)
+#define NKLNKFFJENC_CTOR_OFFSET UNITYSDK_OFFSET(0xCCCF180)
+#define NKLNKFFJENC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCCF1B0)
 
-inline static constexpr unsigned int NKLNKFFJENC_TypeDefinitionIndex = 56719;
+inline static constexpr unsigned int NKLNKFFJENC_TypeDefinitionIndex = 57848;
 
 	class NKLNKFFJENC
 	{

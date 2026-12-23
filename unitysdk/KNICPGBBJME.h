@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetHpBreakHint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KNICPGBBJME_CTOR_OFFSET UNITYSDK_OFFSET(0xBDD4AC0)
-#define KNICPGBBJME_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBDD4AD0)
-#define KNICPGBBJME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDD4B10)
-#define KNICPGBBJME_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBDD4CB0)
-#define KNICPGBBJME_TICK_OFFSET UNITYSDK_OFFSET(0xBDD4D00)
+#define KNICPGBBJME_CTOR_OFFSET UNITYSDK_OFFSET(0xC4DDAD0)
+#define KNICPGBBJME_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC4DDAE0)
+#define KNICPGBBJME_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4DDB20)
+#define KNICPGBBJME_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC4DDCC0)
+#define KNICPGBBJME_TICK_OFFSET UNITYSDK_OFFSET(0xC4DDD10)
 
-inline static constexpr unsigned int KNICPGBBJME_TypeDefinitionIndex = 56712;
+inline static constexpr unsigned int KNICPGBBJME_TypeDefinitionIndex = 57841;
 
 	class KNICPGBBJME : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::SetHpBreakHint* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::SetHpBreakHint* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetHpBreakHint* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetHpBreakHint*))((::PBYTE)hIl2Cpp + KNICPGBBJME_CTOR_OFFSET))(this, a1, a2);

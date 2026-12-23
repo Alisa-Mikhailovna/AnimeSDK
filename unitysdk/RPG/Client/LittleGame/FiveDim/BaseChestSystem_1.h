@@ -12,7 +12,7 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int BaseChestSystem_1_TypeDefinitionIndex = 79401;
+	inline static constexpr unsigned int BaseChestSystem_1_TypeDefinitionIndex = 80646;
 
 	template <typename T>
 	class BaseChestSystem_1 : public ::System::Object

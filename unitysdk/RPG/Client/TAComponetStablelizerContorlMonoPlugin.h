@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_TACOMPONETSTABLELIZERCONTORLMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xEC385F0)
-#define RPG_CLIENT_TACOMPONETSTABLELIZERCONTORLMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xEC385A0)
+#define RPG_CLIENT_TACOMPONETSTABLELIZERCONTORLMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF630290)
+#define RPG_CLIENT_TACOMPONETSTABLELIZERCONTORLMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xF630240)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TAComponetStablelizerContorlMonoPlugin_TypeDefinitionIndex = 72744;
+	inline static constexpr unsigned int TAComponetStablelizerContorlMonoPlugin_TypeDefinitionIndex = 73959;
 
 	class TAComponetStablelizerContorlMonoPlugin
 	{

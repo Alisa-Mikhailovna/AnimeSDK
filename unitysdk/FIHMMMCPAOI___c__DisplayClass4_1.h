@@ -4,13 +4,12 @@
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class Action; }
 
-#define FIHMMMCPAOI___C__DISPLAYCLASS4_1_CTOR_OFFSET UNITYSDK_OFFSET(0x166CA860)
-#define FIHMMMCPAOI___C__DISPLAYCLASS4_1___PLAYFORMULASTORY_B__1_OFFSET UNITYSDK_OFFSET(0x166CA870)
-#define FIHMMMCPAOI___C__DISPLAYCLASS4_1___PLAYFORMULASTORY_B__2_OFFSET UNITYSDK_OFFSET(0x166CA8F0)
+#define FIHMMMCPAOI___C__DISPLAYCLASS4_1_CTOR_OFFSET UNITYSDK_OFFSET(0x171FBE20)
+#define FIHMMMCPAOI___C__DISPLAYCLASS4_1___PLAYFORMULASTORY_B__1_OFFSET UNITYSDK_OFFSET(0x171FBE30)
+#define FIHMMMCPAOI___C__DISPLAYCLASS4_1___PLAYFORMULASTORY_B__2_OFFSET UNITYSDK_OFFSET(0x171FBEB0)
 
-inline static constexpr unsigned int FIHMMMCPAOI___c__DisplayClass4_1_TypeDefinitionIndex = 69585;
+inline static constexpr unsigned int FIHMMMCPAOI___c__DisplayClass4_1_TypeDefinitionIndex = 70786;
 
-	template <typename T>
 	class FIHMMMCPAOI___c__DisplayClass4_1 : public ::System::Object
 	{
 	public:

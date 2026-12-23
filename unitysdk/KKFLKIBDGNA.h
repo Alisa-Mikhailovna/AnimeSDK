@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KKFLKIBDGNA_TypeDefinitionIndex = 28351;
+inline static constexpr unsigned int KKFLKIBDGNA_TypeDefinitionIndex = 29069;
 
 	enum class KKFLKIBDGNA : ::System::Int32
 	{

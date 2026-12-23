@@ -5,19 +5,19 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HALBAKEJKLC_ABPMPOIPPOD_OFFSET UNITYSDK_OFFSET(0x16B0BA00)
-#define HALBAKEJKLC_BMCFNBKFBEH_OFFSET UNITYSDK_OFFSET(0x16B0B870)
-#define HALBAKEJKLC_CLEAR_OFFSET UNITYSDK_OFFSET(0x16B0B7C0)
-#define HALBAKEJKLC_CTOR_OFFSET UNITYSDK_OFFSET(0x16B0BFE0)
-#define HALBAKEJKLC_LBJLDANOLNN_OFFSET UNITYSDK_OFFSET(0x16B0B970)
+#define HALBAKEJKLC_ABPMPOIPPOD_OFFSET UNITYSDK_OFFSET(0x17634EA0)
+#define HALBAKEJKLC_BMCFNBKFBEH_OFFSET UNITYSDK_OFFSET(0x17634D10)
+#define HALBAKEJKLC_CLEAR_OFFSET UNITYSDK_OFFSET(0x17634C60)
+#define HALBAKEJKLC_CTOR_OFFSET UNITYSDK_OFFSET(0x17635480)
+#define HALBAKEJKLC_LBJLDANOLNN_OFFSET UNITYSDK_OFFSET(0x17634E10)
 
-inline static constexpr unsigned int HALBAKEJKLC_TypeDefinitionIndex = 68594;
+inline static constexpr unsigned int HALBAKEJKLC_TypeDefinitionIndex = 69786;
 
 	class HALBAKEJKLC : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* ANGFOPKGODF; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* INJIAJBIHCN; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* INJIAJBIHCN; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* ANGFOPKGODF; // 0x18
 		// static const ::System::Object PIPLDPEOMBI; // 0x0
 		::System::Void _ctor()
 		{

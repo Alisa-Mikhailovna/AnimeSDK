@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideTopPageWithoutAnim; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DCFGFLGLBGN_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA1F80)
-#define DCFGFLGLBGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEBA1FB0)
+#define DCFGFLGLBGN_CTOR_OFFSET UNITYSDK_OFFSET(0xF860110)
+#define DCFGFLGLBGN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF860140)
 
-inline static constexpr unsigned int DCFGFLGLBGN_TypeDefinitionIndex = 59407;
+inline static constexpr unsigned int DCFGFLGLBGN_TypeDefinitionIndex = 60541;
 
 	class DCFGFLGLBGN
 	{

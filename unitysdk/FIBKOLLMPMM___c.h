@@ -4,18 +4,18 @@
 class FIBKOLLMPMM;
 namespace System { class Object; }
 
-#define FIBKOLLMPMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F69AAD0)
-#define FIBKOLLMPMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69AB10)
-#define FIBKOLLMPMM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F69AB20)
+#define FIBKOLLMPMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2056BE00)
+#define FIBKOLLMPMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2056BE40)
+#define FIBKOLLMPMM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2056BE50)
 
-inline static constexpr unsigned int FIBKOLLMPMM___c_TypeDefinitionIndex = 27593;
+inline static constexpr unsigned int FIBKOLLMPMM___c_TypeDefinitionIndex = 28311;
 
 	class FIBKOLLMPMM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44430);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50F40);
 		}
 
 		static ::System::Void _cctor()

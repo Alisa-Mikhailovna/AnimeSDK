@@ -7,17 +7,17 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define JLJCPILKAEG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA77310)
+#define JLJCPILKAEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC165600)
 
-inline static constexpr unsigned int JLJCPILKAEG_TypeDefinitionIndex = 81040;
+inline static constexpr unsigned int JLJCPILKAEG_TypeDefinitionIndex = 82945;
 
 	class JLJCPILKAEG : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* FDJKPEDGKDG; // 0x10
+		::UnityEngine::GameObject* PNLCBAAIPCH; // 0x10
 		::System::Collections::Generic::Dictionary_2<::RPG::Client::Prop::ChimeraDuelMainPuzzleStateType, ::UnityEngine::GameObject*>* AIPOOKIFBOA; // 0x18
-		::COBPCKBMOCM* BOFGHEHAMKC; // 0x20
-		::UnityEngine::GameObject* PNLCBAAIPCH; // 0x28
+		::UnityEngine::Transform* FDJKPEDGKDG; // 0x20
+		::COBPCKBMOCM* BOFGHEHAMKC; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JLJCPILKAEG_CTOR_OFFSET))(this);

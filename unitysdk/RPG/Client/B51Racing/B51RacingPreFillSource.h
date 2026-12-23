@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingPreFillSource_TypeDefinitionIndex = 84801;
+	inline static constexpr unsigned int B51RacingPreFillSource_TypeDefinitionIndex = 87473;
 
 	enum class B51RacingPreFillSource : ::System::Int32
 	{

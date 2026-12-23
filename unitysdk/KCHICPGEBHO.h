@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BindTimeRewindController; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCHICPGEBHO_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC1360)
-#define KCHICPGEBHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBC1390)
+#define KCHICPGEBHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A5B70)
+#define KCHICPGEBHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2A5BA0)
 
-inline static constexpr unsigned int KCHICPGEBHO_TypeDefinitionIndex = 54524;
+inline static constexpr unsigned int KCHICPGEBHO_TypeDefinitionIndex = 55653;
 
 	class KCHICPGEBHO
 	{

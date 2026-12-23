@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RegionContentLevel_TypeDefinitionIndex = 63598;
+	inline static constexpr unsigned int RegionContentLevel_TypeDefinitionIndex = 64775;
 
 	enum class RegionContentLevel : ::System::Int32
 	{

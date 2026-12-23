@@ -4,18 +4,18 @@
 class ENGHACADBKI;
 namespace System { class Object; }
 
-#define ENGHACADBKI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5D3010)
-#define ENGHACADBKI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5D3050)
-#define ENGHACADBKI___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F5D3060)
+#define ENGHACADBKI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204A2E00)
+#define ENGHACADBKI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204A2E40)
+#define ENGHACADBKI___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x204A2E50)
 
-inline static constexpr unsigned int ENGHACADBKI___c_TypeDefinitionIndex = 35909;
+inline static constexpr unsigned int ENGHACADBKI___c_TypeDefinitionIndex = 36667;
 
 	class ENGHACADBKI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50060);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DEB0);
 		}
 
 		static ::System::Void _cctor()

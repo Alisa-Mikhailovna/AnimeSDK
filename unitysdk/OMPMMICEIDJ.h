@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByBreakStanceDamageType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMPMMICEIDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC847940)
-#define OMPMMICEIDJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC847970)
+#define OMPMMICEIDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD04B0D0)
+#define OMPMMICEIDJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD04B100)
 
-inline static constexpr unsigned int OMPMMICEIDJ_TypeDefinitionIndex = 55651;
+inline static constexpr unsigned int OMPMMICEIDJ_TypeDefinitionIndex = 56780;
 
 	class OMPMMICEIDJ
 	{

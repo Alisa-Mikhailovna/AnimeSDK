@@ -7,12 +7,12 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_TARGETALIASCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE08AA0)
-#define RPG_GAMECORE_TARGETALIASCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE089C0)
+#define RPG_GAMECORE_TARGETALIASCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCB2810)
+#define RPG_GAMECORE_TARGETALIASCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCB2730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetAliasConfigList_TypeDefinitionIndex = 24415;
+	inline static constexpr unsigned int TargetAliasConfigList_TypeDefinitionIndex = 25065;
 
 	class TargetAliasConfigList : public ::RPG::GameCore::JsonConfig
 	{

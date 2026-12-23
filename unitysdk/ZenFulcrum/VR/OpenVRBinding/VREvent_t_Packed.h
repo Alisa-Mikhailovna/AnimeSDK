@@ -3,12 +3,12 @@
 #include "unitysdk/ZenFulcrum/VR/OpenVRBinding/VREvent_Data_t.h"
 #include "unitysdk/ZenFulcrum/VR/OpenVRBinding/VREvent_t.h"
 
-#define ZENFULCRUM_VR_OPENVRBINDING_VREVENT_T_PACKED_CTOR_OFFSET UNITYSDK_OFFSET(0x3EE4110)
-#define ZENFULCRUM_VR_OPENVRBINDING_VREVENT_T_PACKED_UNPACK_OFFSET UNITYSDK_OFFSET(0x3EE4160)
+#define ZENFULCRUM_VR_OPENVRBINDING_VREVENT_T_PACKED_CTOR_OFFSET UNITYSDK_OFFSET(0x3F317E0)
+#define ZENFULCRUM_VR_OPENVRBINDING_VREVENT_T_PACKED_UNPACK_OFFSET UNITYSDK_OFFSET(0x3F31830)
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VREvent_t_Packed_TypeDefinitionIndex = 40232;
+	inline static constexpr unsigned int VREvent_t_Packed_TypeDefinitionIndex = 40891;
 
 	struct alignas(4) VREvent_t_Packed
 	{

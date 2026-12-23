@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTLIDANIMREPORTER_CTOR_OFFSET UNITYSDK_OFFSET(0xDE898F0)
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTLIDANIMREPORTER_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xDE897E0)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTLIDANIMREPORTER_CTOR_OFFSET UNITYSDK_OFFSET(0xE843390)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTLIDANIMREPORTER_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xE843280)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertLidAnimReporter_TypeDefinitionIndex = 80090;
+	inline static constexpr unsigned int ComicDessertLidAnimReporter_TypeDefinitionIndex = 81671;
 
 	class ComicDessertLidAnimReporter : public ::UnityEngine::StateMachineBehaviour
 	{

@@ -8,34 +8,34 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesAvatarRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESAVATARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3BD30)
-#define RPG_GAMECORE_PLANETFESAVATARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3B750)
+#define RPG_GAMECORE_PLANETFESAVATARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E6300)
+#define RPG_GAMECORE_PLANETFESAVATARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E5D20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesAvatarRow_TypeDefinitionIndex = 12246;
+	inline static constexpr unsigned int PlanetFesAvatarRow_TypeDefinitionIndex = 12609;
 
 	class PlanetFesAvatarRow : public ::System::Object
 	{
 	public:
-		::System::String* MiniIcon; // 0x10
-		::System::String* MidIcon; // 0x18
-		::System::String* AnimConfig; // 0x20
-		::System::String* CargoIcon; // 0x28
-		::System::String* Description; // 0x30
-		::Il2CppArray<::System::UInt32>* Skill1List; // 0x38
+		::System::String* MidIcon; // 0x10
+		::System::String* CargoIcon; // 0x18
+		::System::String* Description; // 0x20
+		::Il2CppArray<::System::UInt32>* Skill1List; // 0x28
+		::Il2CppArray<::System::UInt32>* GachaUnlockIDList; // 0x30
+		::Il2CppArray<::System::UInt32>* Skill2List; // 0x38
 		::System::String* HeadIcon; // 0x40
-		::Il2CppArray<::System::UInt32>* Skill2List; // 0x48
-		::Il2CppArray<::System::UInt32>* GachaUnlockIDList; // 0x50
-		::System::String* Body; // 0x58
-		::System::UInt32 IncomeParam; // 0x60
-		::System::UInt32 Rarity; // 0x64
-		::RPG::Client::TextID Name; // 0x68
+		::System::String* Body; // 0x48
+		::System::String* AnimConfig; // 0x50
+		::System::String* MiniIcon; // 0x58
+		::RPG::Client::TextID Name; // 0x60
+		::System::UInt32 ID; // 0x70
+		::System::UInt32 Rarity; // 0x74
 		::RPG::GameCore::PlanetFesLandType LandType; // 0x78
-		::System::UInt32 ID; // 0x7C
-		::System::UInt32 ItemID; // 0x80
+		::System::UInt32 ItemID; // 0x7C
+		::System::UInt32 CD; // 0x80
 		::RPG::GameCore::PlanetFesStandType PlanetType; // 0x84
-		::System::UInt32 CD; // 0x88
+		::System::UInt32 IncomeParam; // 0x88
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLANETFESAVATARROW_CTOR_OFFSET))(this);

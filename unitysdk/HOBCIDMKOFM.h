@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HOBCIDMKOFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6DB2A0)
-#define HOBCIDMKOFM_GET_BASEATTRIBUTEVALUE_OFFSET UNITYSDK_OFFSET(0x1D6DB280)
-#define HOBCIDMKOFM_GET_TALENTLEVEL_OFFSET UNITYSDK_OFFSET(0x1D6DB260)
-#define HOBCIDMKOFM_SET_BASEATTRIBUTEVALUE_OFFSET UNITYSDK_OFFSET(0x1D6DB290)
-#define HOBCIDMKOFM_SET_TALENTLEVEL_OFFSET UNITYSDK_OFFSET(0x1D6DB270)
+#define HOBCIDMKOFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E51E240)
+#define HOBCIDMKOFM_GET_BASEATTRIBUTEVALUE_OFFSET UNITYSDK_OFFSET(0x1E51E220)
+#define HOBCIDMKOFM_GET_TALENTLEVEL_OFFSET UNITYSDK_OFFSET(0x1E51E200)
+#define HOBCIDMKOFM_SET_BASEATTRIBUTEVALUE_OFFSET UNITYSDK_OFFSET(0x1E51E230)
+#define HOBCIDMKOFM_SET_TALENTLEVEL_OFFSET UNITYSDK_OFFSET(0x1E51E210)
 
-inline static constexpr unsigned int HOBCIDMKOFM_TypeDefinitionIndex = 42848;
+inline static constexpr unsigned int HOBCIDMKOFM_TypeDefinitionIndex = 43493;
 
 	class HOBCIDMKOFM : public ::System::Object
 	{
 	public:
-		::System::Int32 _TalentLevel_k__BackingField; // 0x10
-		::System::Int32 _BaseAttributeValue_k__BackingField; // 0x14
+		::System::Int32 _BaseAttributeValue_k__BackingField; // 0x10
+		::System::Int32 _TalentLevel_k__BackingField; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HOBCIDMKOFM_CTOR_OFFSET))(this);

@@ -9,13 +9,13 @@ namespace RPGTools::Timeline { class CharacterDitherBehaviour; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERDITHERCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3A0DD0)
-#define RPGTOOLS_TIMELINE_CHARACTERDITHERCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A0F40)
-#define RPGTOOLS_TIMELINE_CHARACTERDITHERCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF3A0DC0)
+#define RPGTOOLS_TIMELINE_CHARACTERDITHERCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD75220)
+#define RPGTOOLS_TIMELINE_CHARACTERDITHERCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD75390)
+#define RPGTOOLS_TIMELINE_CHARACTERDITHERCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD75210)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterDitherClip_TypeDefinitionIndex = 48976;
+	inline static constexpr unsigned int CharacterDitherClip_TypeDefinitionIndex = 49825;
 
 	class CharacterDitherClip : public ::UnityEngine::Playables::PlayableAsset
 	{

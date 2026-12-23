@@ -5,20 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EnhancedAdventurePlayerRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ENHANCEDADVENTUREPLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8808D0)
-#define RPG_GAMECORE_ENHANCEDADVENTUREPLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E880730)
+#define RPG_GAMECORE_ENHANCEDADVENTUREPLAYERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F715A80)
+#define RPG_GAMECORE_ENHANCEDADVENTUREPLAYERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7158E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnhancedAdventurePlayerRow_TypeDefinitionIndex = 12654;
+	inline static constexpr unsigned int EnhancedAdventurePlayerRow_TypeDefinitionIndex = 13019;
 
 	class EnhancedAdventurePlayerRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* MazeSkillIdList; // 0x10
-		::System::String* PlayerJsonPath; // 0x18
-		::System::UInt32 ID; // 0x20
-		::System::UInt32 EnhancedID; // 0x24
+		::System::String* PlayerJsonPath; // 0x10
+		::Il2CppArray<::System::UInt32>* MazeSkillIdList; // 0x18
+		::System::UInt32 EnhancedID; // 0x20
+		::System::UInt32 ID; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ENHANCEDADVENTUREPLAYERROW_CTOR_OFFSET))(this);

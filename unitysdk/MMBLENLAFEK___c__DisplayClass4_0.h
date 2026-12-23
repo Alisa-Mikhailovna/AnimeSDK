@@ -5,16 +5,16 @@
 class INMMPMDELKE;
 class MMBLENLAFEK;
 
-#define MMBLENLAFEK___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC27B650)
-#define MMBLENLAFEK___C__DISPLAYCLASS4_0___ONENTER_B__0_OFFSET UNITYSDK_OFFSET(0xC27BA40)
+#define MMBLENLAFEK___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCA0D710)
+#define MMBLENLAFEK___C__DISPLAYCLASS4_0___ONENTER_B__0_OFFSET UNITYSDK_OFFSET(0xCA0DC60)
 
-inline static constexpr unsigned int MMBLENLAFEK___c__DisplayClass4_0_TypeDefinitionIndex = 79134;
+inline static constexpr unsigned int MMBLENLAFEK___c__DisplayClass4_0_TypeDefinitionIndex = 80379;
 
 	class MMBLENLAFEK___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::INMMPMDELKE* player; // 0x10
-		::MMBLENLAFEK* __4__this; // 0x18
+		::MMBLENLAFEK* __4__this; // 0x10
+		::INMMPMDELKE* player; // 0x18
 		::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord targetCoord; // 0x20
 		::System::Void _ctor()
 		{

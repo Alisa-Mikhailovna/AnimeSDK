@@ -8,31 +8,31 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace ZXing::Common { class BitMatrix; }
 
-#define ZXING_ONED_MSIWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20974170)
-#define ZXING_ONED_MSIWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x20966D60)
-#define ZXING_ONED_MSIWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x20973A20)
-#define ZXING_ONED_MSIWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x20973970)
+#define ZXING_ONED_MSIWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2186B570)
+#define ZXING_ONED_MSIWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2185E110)
+#define ZXING_ONED_MSIWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x2186AE20)
+#define ZXING_ONED_MSIWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x2186AD70)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int MSIWriter_TypeDefinitionIndex = 7023;
+	inline static constexpr unsigned int MSIWriter_TypeDefinitionIndex = 7036;
 
 	class MSIWriter : public ::ZXing::OneD::OneDimensionalCodeWriter
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_startWidths()
-		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "MSIWriter")->GetStaticField(0x43490);
-		}
-
 		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_numberWidths()
 		{
-			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("ZXing.OneD", "MSIWriter")->GetStaticField(0x43498);
+			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("ZXing.OneD", "MSIWriter")->GetStaticField(0x324B0);
+		}
+
+		static ::Il2CppArray<::System::Int32>** StaticGet_startWidths()
+		{
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "MSIWriter")->GetStaticField(0x324B8);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet_endWidths()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "MSIWriter")->GetStaticField(0x434A0);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "MSIWriter")->GetStaticField(0x324C0);
 		}
 
 		::System::Void _ctor()

@@ -5,14 +5,13 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_PAYERRORHANDLER___C__DISPLAYCLASS9_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C91C0)
-#define MIHOYO_SDK_PC_OS_PAYERRORHANDLER___C__DISPLAYCLASS9_1__SHOWPAYAGELIMITNEWFLOW_B__1_OFFSET UNITYSDK_OFFSET(0x1D0C91D0)
+#define MIHOYO_SDK_PC_OS_PAYERRORHANDLER___C__DISPLAYCLASS9_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF0B150)
+#define MIHOYO_SDK_PC_OS_PAYERRORHANDLER___C__DISPLAYCLASS9_1__SHOWPAYAGELIMITNEWFLOW_B__1_OFFSET UNITYSDK_OFFSET(0x1DF0B160)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int PayErrorHandler___c__DisplayClass9_1_TypeDefinitionIndex = 8728;
+	inline static constexpr unsigned int PayErrorHandler___c__DisplayClass9_1_TypeDefinitionIndex = 8804;
 
-	template <typename T>
 	class PayErrorHandler___c__DisplayClass9_1 : public ::System::Object
 	{
 	public:

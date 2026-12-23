@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int MiniGameCollectCoinState_TypeDefinitionIndex = 44358;
+	inline static constexpr unsigned int MiniGameCollectCoinState_TypeDefinitionIndex = 45016;
 
 	enum class MiniGameCollectCoinState : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HitTimeSlowIntensity_TypeDefinitionIndex = 18379;
+	inline static constexpr unsigned int HitTimeSlowIntensity_TypeDefinitionIndex = 18999;
 
 	enum class HitTimeSlowIntensity : ::System::Int32
 	{

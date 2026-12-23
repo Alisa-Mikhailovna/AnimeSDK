@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class CAKNHIMMBOM;
 
-#define JDKEJJBIGHO_COMPARE_OFFSET UNITYSDK_OFFSET(0x1DD564E0)
-#define JDKEJJBIGHO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD56580)
+#define JDKEJJBIGHO_COMPARE_OFFSET UNITYSDK_OFFSET(0x1EBCF480)
+#define JDKEJJBIGHO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCF520)
 
-inline static constexpr unsigned int JDKEJJBIGHO_TypeDefinitionIndex = 43990;
+inline static constexpr unsigned int JDKEJJBIGHO_TypeDefinitionIndex = 44648;
 
 	class JDKEJJBIGHO : public ::System::Object
 	{

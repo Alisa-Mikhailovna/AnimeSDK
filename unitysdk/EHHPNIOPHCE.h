@@ -7,16 +7,16 @@ namespace RPG::GameCore { class ST_Side_NotifySpecialEvent; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EHHPNIOPHCE_CCTOR_OFFSET UNITYSDK_OFFSET(0x163A90C0)
-#define EHHPNIOPHCE_CTOR_OFFSET UNITYSDK_OFFSET(0x163A7EB0)
-#define EHHPNIOPHCE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x163A8110)
-#define EHHPNIOPHCE_GJAPGIIBMHB_OFFSET UNITYSDK_OFFSET(0x163A81A0)
-#define EHHPNIOPHCE_LIAMCBLLHLD_OFFSET UNITYSDK_OFFSET(0x163A80A0)
-#define EHHPNIOPHCE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163A7EE0)
-#define EHHPNIOPHCE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x163A8000)
-#define EHHPNIOPHCE_PJCGAIICFAH_OFFSET UNITYSDK_OFFSET(0x163A7F50)
+#define EHHPNIOPHCE_CCTOR_OFFSET UNITYSDK_OFFSET(0x16E9A370)
+#define EHHPNIOPHCE_CTOR_OFFSET UNITYSDK_OFFSET(0x16E99160)
+#define EHHPNIOPHCE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16E993C0)
+#define EHHPNIOPHCE_GJAPGIIBMHB_OFFSET UNITYSDK_OFFSET(0x16E99450)
+#define EHHPNIOPHCE_LIAMCBLLHLD_OFFSET UNITYSDK_OFFSET(0x16E99350)
+#define EHHPNIOPHCE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E99190)
+#define EHHPNIOPHCE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16E992B0)
+#define EHHPNIOPHCE_PJCGAIICFAH_OFFSET UNITYSDK_OFFSET(0x16E99200)
 
-inline static constexpr unsigned int EHHPNIOPHCE_TypeDefinitionIndex = 53347;
+inline static constexpr unsigned int EHHPNIOPHCE_TypeDefinitionIndex = 54460;
 
 	class EHHPNIOPHCE
 	{
@@ -24,7 +24,7 @@ inline static constexpr unsigned int EHHPNIOPHCE_TypeDefinitionIndex = 53347;
 		::System::Boolean IKOOHIBMNFK; // 0x28
 		static ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>** StaticGet_IJLNNMPABLK()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "EHHPNIOPHCE")->GetStaticField(0x148C0);
+			return (::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "EHHPNIOPHCE")->GetStaticField(0x786B0);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Side_NotifySpecialEvent* a2)

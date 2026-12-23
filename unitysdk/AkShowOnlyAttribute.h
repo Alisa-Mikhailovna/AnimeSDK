@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define AKSHOWONLYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20870BE0)
+#define AKSHOWONLYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21767860)
 
-inline static constexpr unsigned int AkShowOnlyAttribute_TypeDefinitionIndex = 45926;
+inline static constexpr unsigned int AkShowOnlyAttribute_TypeDefinitionIndex = 46754;
 
 	class AkShowOnlyAttribute : public ::UnityEngine::PropertyAttribute
 	{

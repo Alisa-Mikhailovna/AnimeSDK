@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByMagicUnitCounter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IJNDFEFENJG_CTOR_OFFSET UNITYSDK_OFFSET(0x174424B0)
-#define IJNDFEFENJG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17442590)
+#define IJNDFEFENJG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0EE20)
+#define IJNDFEFENJG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE0EF00)
 
-inline static constexpr unsigned int IJNDFEFENJG_TypeDefinitionIndex = 56639;
+inline static constexpr unsigned int IJNDFEFENJG_TypeDefinitionIndex = 57768;
 
 	class IJNDFEFENJG
 	{

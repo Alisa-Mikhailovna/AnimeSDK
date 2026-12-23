@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int HiddenAreaMesh_t_TypeDefinitionIndex = 40233;
+	inline static constexpr unsigned int HiddenAreaMesh_t_TypeDefinitionIndex = 40892;
 
 	struct alignas(4) HiddenAreaMesh_t
 	{

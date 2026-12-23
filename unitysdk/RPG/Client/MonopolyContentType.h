@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonopolyContentType_TypeDefinitionIndex = 68217;
+	inline static constexpr unsigned int MonopolyContentType_TypeDefinitionIndex = 69409;
 
 	enum class MonopolyContentType : ::System::Int32
 	{

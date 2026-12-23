@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ELFRESTAURANTMODULE_TAKEOUTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD79A300)
+#define RPG_CLIENT_ELFRESTAURANTMODULE_TAKEOUTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE132CA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfRestaurantModule_TakeOutInfo_TypeDefinitionIndex = 65101;
+	inline static constexpr unsigned int ElfRestaurantModule_TakeOutInfo_TypeDefinitionIndex = 66285;
 
 	class ElfRestaurantModule_TakeOutInfo : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParkourTalkType_TypeDefinitionIndex = 12151;
+	inline static constexpr unsigned int ParkourTalkType_TypeDefinitionIndex = 12514;
 
 	enum class ParkourTalkType : ::System::Int32
 	{

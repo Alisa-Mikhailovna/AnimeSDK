@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/RuntimeTypeHandle.h"
 
-inline static constexpr unsigned int BFFKCODOCCC_TypeDefinitionIndex = 59071;
+inline static constexpr unsigned int BFFKCODOCCC_TypeDefinitionIndex = 60203;
 
 	struct alignas(4) BFFKCODOCCC
 	{

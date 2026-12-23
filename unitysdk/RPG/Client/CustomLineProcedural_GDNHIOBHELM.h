@@ -5,7 +5,7 @@ namespace UnityEngine { class LineRenderer; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CustomLineProcedural_GDNHIOBHELM_TypeDefinitionIndex = 72368;
+	inline static constexpr unsigned int CustomLineProcedural_GDNHIOBHELM_TypeDefinitionIndex = 73583;
 
 	struct alignas(8) CustomLineProcedural_GDNHIOBHELM
 	{

@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BHOMIGDKHEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1B130)
+#define BHOMIGDKHEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEF0)
 
-inline static constexpr unsigned int BHOMIGDKHEB_TypeDefinitionIndex = 58812;
+inline static constexpr unsigned int BHOMIGDKHEB_TypeDefinitionIndex = 59943;
 
 	struct alignas(4) BHOMIGDKHEB
 	{

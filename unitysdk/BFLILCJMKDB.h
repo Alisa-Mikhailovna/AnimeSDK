@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BFLILCJMKDB_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFADA0)
+#define BFLILCJMKDB_CTOR_OFFSET UNITYSDK_OFFSET(0xC208820)
 
-inline static constexpr unsigned int BFLILCJMKDB_TypeDefinitionIndex = 63451;
+inline static constexpr unsigned int BFLILCJMKDB_TypeDefinitionIndex = 64629;
 
 	class BFLILCJMKDB : public ::System::Object
 	{

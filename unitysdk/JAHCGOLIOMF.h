@@ -33,271 +33,271 @@ namespace System { template <typename T1, typename T2, typename T3> class Func_3
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JAHCGOLIOMF_AIJCBGKFKBC_OFFSET UNITYSDK_OFFSET(0xB87D8E0)
-#define JAHCGOLIOMF_BAFJOENBECG_OFFSET UNITYSDK_OFFSET(0xB881250)
-#define JAHCGOLIOMF_BHONMMAINDJ_OFFSET UNITYSDK_OFFSET(0xB8818E0)
-#define JAHCGOLIOMF_BKJLCMNMGKA_OFFSET UNITYSDK_OFFSET(0xB87DCF0)
-#define JAHCGOLIOMF_CCTOR_OFFSET UNITYSDK_OFFSET(0xB882770)
-#define JAHCGOLIOMF_DBDFDJKPDLO_OFFSET UNITYSDK_OFFSET(0xB87DFE0)
-#define JAHCGOLIOMF_DBLMOGLEKAC_OFFSET UNITYSDK_OFFSET(0xB880D40)
-#define JAHCGOLIOMF_DMBILPKMIDO_OFFSET UNITYSDK_OFFSET(0xB880780)
-#define JAHCGOLIOMF_EODNHLGAACI_OFFSET UNITYSDK_OFFSET(0xB880890)
-#define JAHCGOLIOMF_FKPFBOMMGBE_OFFSET UNITYSDK_OFFSET(0xB8823B0)
-#define JAHCGOLIOMF_FMPJFMNBJKM_OFFSET UNITYSDK_OFFSET(0xB880640)
-#define JAHCGOLIOMF_GAPMJCEIHKG_OFFSET UNITYSDK_OFFSET(0xB880BB0)
-#define JAHCGOLIOMF_GBNDPJNKOID_OFFSET UNITYSDK_OFFSET(0xB87D870)
-#define JAHCGOLIOMF_IFJOIEOLALC_OFFSET UNITYSDK_OFFSET(0xB880FA0)
-#define JAHCGOLIOMF_IJDAOFAONPK_OFFSET UNITYSDK_OFFSET(0xB881A60)
-#define JAHCGOLIOMF_JFCBOKFBFFC_OFFSET UNITYSDK_OFFSET(0xB87D680)
-#define JAHCGOLIOMF_KBKEFCCEFDD_OFFSET UNITYSDK_OFFSET(0xB87F7E0)
-#define JAHCGOLIOMF_LBOBEPOFCBM_OFFSET UNITYSDK_OFFSET(0xB881420)
-#define JAHCGOLIOMF_LFCBPEMJFPG_OFFSET UNITYSDK_OFFSET(0xB87EAA0)
-#define JAHCGOLIOMF_LGCDLAAGENG_OFFSET UNITYSDK_OFFSET(0xB880E10)
-#define JAHCGOLIOMF_LMGFNLICEDC_OFFSET UNITYSDK_OFFSET(0xB8815F0)
-#define JAHCGOLIOMF_MBPFJIBHHID_OFFSET UNITYSDK_OFFSET(0xB87E0D0)
-#define JAHCGOLIOMF_MJCPLODCNFP_OFFSET UNITYSDK_OFFSET(0xB8809A0)
-#define JAHCGOLIOMF_MNDEJPCMMBG_OFFSET UNITYSDK_OFFSET(0xB87D760)
-#define JAHCGOLIOMF_MOGGNKOHFIB_OFFSET UNITYSDK_OFFSET(0xB87D910)
-#define JAHCGOLIOMF_NGBIODOOGCL_OFFSET UNITYSDK_OFFSET(0xB87DA80)
-#define JAHCGOLIOMF_NJOMMEINNDD_OFFSET UNITYSDK_OFFSET(0xB882110)
-#define JAHCGOLIOMF_OALIBBODAOC_OFFSET UNITYSDK_OFFSET(0xB87DE40)
-#define JAHCGOLIOMF_OLEOOKMBIOF_OFFSET UNITYSDK_OFFSET(0xB87EC70)
-#define JAHCGOLIOMF_PFMNAHPEKKJ_OFFSET UNITYSDK_OFFSET(0xB881080)
-#define JAHCGOLIOMF_POBPPOCFFOJ_OFFSET UNITYSDK_OFFSET(0xB87E8F0)
+#define JAHCGOLIOMF_AIJCBGKFKBC_OFFSET UNITYSDK_OFFSET(0xBF52890)
+#define JAHCGOLIOMF_BAFJOENBECG_OFFSET UNITYSDK_OFFSET(0xBF561F0)
+#define JAHCGOLIOMF_BHONMMAINDJ_OFFSET UNITYSDK_OFFSET(0xBF56880)
+#define JAHCGOLIOMF_BKJLCMNMGKA_OFFSET UNITYSDK_OFFSET(0xBF52CA0)
+#define JAHCGOLIOMF_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF576C0)
+#define JAHCGOLIOMF_DBDFDJKPDLO_OFFSET UNITYSDK_OFFSET(0xBF52F90)
+#define JAHCGOLIOMF_DBLMOGLEKAC_OFFSET UNITYSDK_OFFSET(0xBF55CF0)
+#define JAHCGOLIOMF_DMBILPKMIDO_OFFSET UNITYSDK_OFFSET(0xBF55730)
+#define JAHCGOLIOMF_EODNHLGAACI_OFFSET UNITYSDK_OFFSET(0xBF55840)
+#define JAHCGOLIOMF_FKPFBOMMGBE_OFFSET UNITYSDK_OFFSET(0xBF57300)
+#define JAHCGOLIOMF_FMPJFMNBJKM_OFFSET UNITYSDK_OFFSET(0xBF555F0)
+#define JAHCGOLIOMF_GAPMJCEIHKG_OFFSET UNITYSDK_OFFSET(0xBF55B60)
+#define JAHCGOLIOMF_GBNDPJNKOID_OFFSET UNITYSDK_OFFSET(0xBF52820)
+#define JAHCGOLIOMF_IFJOIEOLALC_OFFSET UNITYSDK_OFFSET(0xBF55F40)
+#define JAHCGOLIOMF_IJDAOFAONPK_OFFSET UNITYSDK_OFFSET(0xBF56A00)
+#define JAHCGOLIOMF_JFCBOKFBFFC_OFFSET UNITYSDK_OFFSET(0xBF52630)
+#define JAHCGOLIOMF_KBKEFCCEFDD_OFFSET UNITYSDK_OFFSET(0xBF54790)
+#define JAHCGOLIOMF_LBOBEPOFCBM_OFFSET UNITYSDK_OFFSET(0xBF563C0)
+#define JAHCGOLIOMF_LFCBPEMJFPG_OFFSET UNITYSDK_OFFSET(0xBF53A50)
+#define JAHCGOLIOMF_LGCDLAAGENG_OFFSET UNITYSDK_OFFSET(0xBF55DB0)
+#define JAHCGOLIOMF_LMGFNLICEDC_OFFSET UNITYSDK_OFFSET(0xBF56590)
+#define JAHCGOLIOMF_MBPFJIBHHID_OFFSET UNITYSDK_OFFSET(0xBF53080)
+#define JAHCGOLIOMF_MJCPLODCNFP_OFFSET UNITYSDK_OFFSET(0xBF55950)
+#define JAHCGOLIOMF_MNDEJPCMMBG_OFFSET UNITYSDK_OFFSET(0xBF52710)
+#define JAHCGOLIOMF_MOGGNKOHFIB_OFFSET UNITYSDK_OFFSET(0xBF528C0)
+#define JAHCGOLIOMF_NGBIODOOGCL_OFFSET UNITYSDK_OFFSET(0xBF52A30)
+#define JAHCGOLIOMF_NJOMMEINNDD_OFFSET UNITYSDK_OFFSET(0xBF570B0)
+#define JAHCGOLIOMF_OALIBBODAOC_OFFSET UNITYSDK_OFFSET(0xBF52DF0)
+#define JAHCGOLIOMF_OLEOOKMBIOF_OFFSET UNITYSDK_OFFSET(0xBF53C20)
+#define JAHCGOLIOMF_PFMNAHPEKKJ_OFFSET UNITYSDK_OFFSET(0xBF56020)
+#define JAHCGOLIOMF_POBPPOCFFOJ_OFFSET UNITYSDK_OFFSET(0xBF538A0)
 
-inline static constexpr unsigned int JAHCGOLIOMF_TypeDefinitionIndex = 60335;
+inline static constexpr unsigned int JAHCGOLIOMF_TypeDefinitionIndex = 61471;
 
 	class JAHCGOLIOMF : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_EJIPPFGACDB()
-		{
-			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xA610);
-		}
-
 		static ::DEEJKBIMHAA** StaticGet_JJNGEGLMCGK()
 		{
-			return (::DEEJKBIMHAA**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xA618);
+			return (::DEEJKBIMHAA**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x5F6B0);
 		}
 
-		static ::OLDDHFANEDA** StaticGet_JCCODBFHFNJ()
+		static ::System::String** StaticGet_EJIPPFGACDB()
 		{
-			return (::OLDDHFANEDA**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xA620);
-		}
-
-		static ::System::String** StaticGet_EKNLIOANFAA()
-		{
-			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xA628);
+			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x5F6B8);
 		}
 
 		static ::System::String** StaticGet_HBPGAJNMCHD()
 		{
-			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xA630);
-		}
-
-		static ::System::String** StaticGet_HHKOPCOCEOG()
-		{
-			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xA638);
+			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x5F6C0);
 		}
 
 		static ::RPG::GameCore::GridFightStageTemplateConfig** StaticGet_OCNEEODCHFE()
 		{
-			return (::RPG::GameCore::GridFightStageTemplateConfig**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xA640);
+			return (::RPG::GameCore::GridFightStageTemplateConfig**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x5F6C8);
 		}
 
-		static ::RPG::GameCore::StringHash* StaticGet_OHLHNOABAMK()
+		static ::System::String** StaticGet_EKNLIOANFAA()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFD0);
+			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x5F6D0);
 		}
 
-		static ::RPG::GameCore::StringHash* StaticGet_NGLHIFLIFBI()
+		static ::OLDDHFANEDA** StaticGet_JCCODBFHFNJ()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFD4);
+			return (::OLDDHFANEDA**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x5F6D8);
 		}
 
-		static ::RPG::GameCore::StringHash* StaticGet_LIFBHELMEAI()
+		static ::System::String** StaticGet_HHKOPCOCEOG()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFD8);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_JBIMLONMJBF()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFDC);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_DMBIOBMBOAN()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFE0);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_ODFBFLBMKEK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFE4);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_IFPMJJLBMID()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFE8);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_HPDOIKGOEOB()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFEC);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_IHKFAFJMCIB()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFF0);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_KAPLBIDKPOM()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFF4);
-		}
-
-		static ::System::UInt32* StaticGet_FCJOJOIEOJD()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFF8);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_FEMNBMBEAKN()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0xFFC);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_GKBBBILMGNC()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1000);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_AFDMMEDFPKN()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1004);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_FOCJBGGBPKN()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1008);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_EHNJDIDABHD()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x100C);
-		}
-
-		static ::System::UInt32* StaticGet_LHDOKKFJMIF()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1010);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_HKMHDAMLOOK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1014);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_MPMAOEFLGEK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1018);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_KMENGMELADF()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x101C);
+			return (::System::String**)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x5F6E0);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_IDJOOLJBFCG()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1020);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_NNDBFAIDKNJ()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1024);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_OMOKHMIGIMC()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1028);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_KONFLEMHELN()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x102C);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_JJJIPEDNLDK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1030);
-		}
-
-		static ::System::UInt32* StaticGet_HNAAIBBKOLK()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1034);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_FCAADPLHHKM()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1038);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_GMHANKLHGGK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x103C);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_ANACELALIEJ()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1040);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_MGPAOPACBDK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1044);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_DLAFLIIPGBJ()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1048);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_IGDGDPJOKDN()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x104C);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_IENABOHGHJJ()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1050);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_HLEDGKCEKGB()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1054);
-		}
-
-		static ::System::Boolean* StaticGet_MGBLMOACGIC()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1058);
-		}
-
-		static ::System::Boolean* StaticGet_GEFPEIAJFOO()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1059);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E30);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_MLHLNECCDPD()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x105C);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E34);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_GMHANKLHGGK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E38);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_MGPAOPACBDK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E3C);
+		}
+
+		static ::System::UInt32* StaticGet_FCJOJOIEOJD()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E40);
+		}
+
+		static ::System::Boolean* StaticGet_MGBLMOACGIC()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E44);
+		}
+
+		static ::System::Boolean* StaticGet_GEFPEIAJFOO()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E45);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_MPMAOEFLGEK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E48);
+		}
+
+		static ::System::UInt32* StaticGet_HNAAIBBKOLK()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E4C);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_CIKHDIJFAED()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1060);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E50);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_IGDGDPJOKDN()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E54);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_KMENGMELADF()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E58);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_ANACELALIEJ()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E5C);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_JJJIPEDNLDK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E60);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_LIFBHELMEAI()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E64);
+		}
+
+		static ::System::UInt32* StaticGet_LHDOKKFJMIF()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E68);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_DMBIOBMBOAN()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E6C);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_GKBBBILMGNC()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E70);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_KAPLBIDKPOM()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E74);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_NNDBFAIDKNJ()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E78);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_HLEDGKCEKGB()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E7C);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_FEMNBMBEAKN()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E80);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_IENABOHGHJJ()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E84);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_OMOKHMIGIMC()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E88);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_AFDMMEDFPKN()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E8C);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_KONFLEMHELN()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E90);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_OHLHNOABAMK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E94);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_IFPMJJLBMID()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E98);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_EHNJDIDABHD()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13E9C);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_JBIMLONMJBF()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EA0);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_FCAADPLHHKM()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EA4);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_NGLHIFLIFBI()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EA8);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_DLAFLIIPGBJ()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EAC);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_FOCJBGGBPKN()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EB0);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_HPDOIKGOEOB()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EB4);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_ODFBFLBMKEK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EB8);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_HKMHDAMLOOK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EBC);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_KOMFCJAFGPA()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x1064);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EC0);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_IHKFAFJMCIB()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "JAHCGOLIOMF")->GetStaticField(0x13EC4);
 		}
 
 		// static const ::System::String* MMLEGFJKACL; // 0x0

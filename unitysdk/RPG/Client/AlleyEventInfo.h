@@ -3,11 +3,11 @@
 #include "unitysdk/AJOCCOAIFIF.h"
 namespace RPG::GameCore { class AlleyEventRow; }
 
-#define RPG_CLIENT_ALLEYEVENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xECF50)
+#define RPG_CLIENT_ALLEYEVENTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF2180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyEventInfo_TypeDefinitionIndex = 63670;
+	inline static constexpr unsigned int AlleyEventInfo_TypeDefinitionIndex = 64847;
 
 	struct alignas(8) AlleyEventInfo
 	{

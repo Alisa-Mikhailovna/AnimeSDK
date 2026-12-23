@@ -7,18 +7,18 @@ class PEEDFBLADEA;
 namespace RPG::Client { class MonoEffect; }
 namespace System { template <typename T> class Action_1; }
 
-#define PEEDFBLADEA___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC93B880)
-#define PEEDFBLADEA___C__DISPLAYCLASS4_0__STARTEXITSWITCHOUT_B__0_OFFSET UNITYSDK_OFFSET(0xC93CC80)
+#define PEEDFBLADEA___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD18B070)
+#define PEEDFBLADEA___C__DISPLAYCLASS4_0__STARTEXITSWITCHOUT_B__0_OFFSET UNITYSDK_OFFSET(0xD18C4E0)
 
-inline static constexpr unsigned int PEEDFBLADEA___c__DisplayClass4_0_TypeDefinitionIndex = 81557;
+inline static constexpr unsigned int PEEDFBLADEA___c__DisplayClass4_0_TypeDefinitionIndex = 83462;
 
 	class PEEDFBLADEA___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Int32>* onLoaded; // 0x10
-		::System::Action_1<::System::Int32>* onLoadFailed; // 0x18
-		::PEEDFBLADEA* __4__this; // 0x20
-		::RPG::Client::TriggerEffectParamsRef triggerParamRef; // 0x28
+		::System::Action_1<::System::Int32>* onLoadFailed; // 0x10
+		::PEEDFBLADEA* __4__this; // 0x18
+		::RPG::Client::TriggerEffectParamsRef triggerParamRef; // 0x20
+		::System::Action_1<::System::Int32>* onLoaded; // 0x30
 		::System::Int32 exitFlightVersion; // 0x38
 		::System::Void _ctor()
 		{

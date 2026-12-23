@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueChestGridItem; }
 
-#define RPG_GAMECORE_ROGUECHESTGRIDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF9B70)
-#define RPG_GAMECORE_ROGUECHESTGRIDITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBF9980)
+#define RPG_GAMECORE_ROGUECHESTGRIDITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAA0D50)
+#define RPG_GAMECORE_ROGUECHESTGRIDITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAA0B60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueChestGridItem_TypeDefinitionIndex = 18078;
+	inline static constexpr unsigned int RogueChestGridItem_TypeDefinitionIndex = 18698;
 
 	class RogueChestGridItem : public ::RPG::GameCore::JsonConfig
 	{

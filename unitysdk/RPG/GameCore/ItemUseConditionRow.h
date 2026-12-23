@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ConditionParam; }
 namespace RPG::GameCore { class ItemUseConditionRow; }
 
-#define RPG_GAMECORE_ITEMUSECONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E2230)
-#define RPG_GAMECORE_ITEMUSECONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9E1C20)
+#define RPG_GAMECORE_ITEMUSECONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F88BDD0)
+#define RPG_GAMECORE_ITEMUSECONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F88B7C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemUseConditionRow_TypeDefinitionIndex = 14038;
+	inline static constexpr unsigned int ItemUseConditionRow_TypeDefinitionIndex = 14404;
 
 	class ItemUseConditionRow : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityFarmMultipleDropType_TypeDefinitionIndex = 11524;
+	inline static constexpr unsigned int ActivityFarmMultipleDropType_TypeDefinitionIndex = 11887;
 
 	enum class ActivityFarmMultipleDropType : ::System::Int32
 	{

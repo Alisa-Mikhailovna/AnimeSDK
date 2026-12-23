@@ -5,10 +5,10 @@ class KMDEHNNGIDD;
 namespace RPG::Client { class BaseLobby; }
 namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 
-#define KMDEHNNGIDD___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBD8E440)
-#define KMDEHNNGIDD___C__DISPLAYCLASS27_0__TRYJOINLOBBY_B__0_OFFSET UNITYSDK_OFFSET(0xBD8E9F0)
+#define KMDEHNNGIDD___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC491910)
+#define KMDEHNNGIDD___C__DISPLAYCLASS27_0__TRYJOINLOBBY_B__0_OFFSET UNITYSDK_OFFSET(0xC491ED0)
 
-inline static constexpr unsigned int KMDEHNNGIDD___c__DisplayClass27_0_TypeDefinitionIndex = 64495;
+inline static constexpr unsigned int KMDEHNNGIDD___c__DisplayClass27_0_TypeDefinitionIndex = 65677;
 
 	class KMDEHNNGIDD___c__DisplayClass27_0 : public ::System::Object
 	{

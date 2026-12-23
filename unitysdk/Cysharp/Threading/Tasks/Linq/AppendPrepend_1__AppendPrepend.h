@@ -9,7 +9,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int AppendPrepend_1__AppendPrepend_TypeDefinitionIndex = 46253;
+	inline static constexpr unsigned int AppendPrepend_1__AppendPrepend_TypeDefinitionIndex = 47081;
 
 	template <typename T>
 	class AppendPrepend_1__AppendPrepend : public ::Cysharp::Threading::Tasks::MoveNextSource

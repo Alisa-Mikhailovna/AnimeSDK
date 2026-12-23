@@ -6,29 +6,29 @@ namespace RPG::Client { class ChimeraDuelItemData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define OFIAIIJCJMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC6FBFB0)
-#define OFIAIIJCJMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC6FBFF0)
-#define OFIAIIJCJMP___C___GETCHIMERAPOOLMAXRARITY_B__14_1_OFFSET UNITYSDK_OFFSET(0xC6FC000)
-#define OFIAIIJCJMP___C___GETITEMPOOLMAXRARITY_B__15_1_OFFSET UNITYSDK_OFFSET(0xC6FC060)
+#define OFIAIIJCJMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF21040)
+#define OFIAIIJCJMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF21080)
+#define OFIAIIJCJMP___C___GETCHIMERAPOOLMAXRARITY_B__14_1_OFFSET UNITYSDK_OFFSET(0xCF21090)
+#define OFIAIIJCJMP___C___GETITEMPOOLMAXRARITY_B__15_1_OFFSET UNITYSDK_OFFSET(0xCF210F0)
 
-inline static constexpr unsigned int OFIAIIJCJMP___c_TypeDefinitionIndex = 64821;
+inline static constexpr unsigned int OFIAIIJCJMP___c_TypeDefinitionIndex = 66005;
 
 	class OFIAIIJCJMP___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::RPG::Client::ChimeraDuelItemData*, ::System::UInt32>** StaticGet___9__15_1()
+		{
+			return (::System::Func_2<::RPG::Client::ChimeraDuelItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61E10);
+		}
+
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68E50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61E18);
 		}
 
 		static ::System::Func_2<::RPG::Client::ChimeraDuelChimeraData*, ::System::UInt32>** StaticGet___9__14_1()
 		{
-			return (::System::Func_2<::RPG::Client::ChimeraDuelChimeraData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68E58);
-		}
-
-		static ::System::Func_2<::RPG::Client::ChimeraDuelItemData*, ::System::UInt32>** StaticGet___9__15_1()
-		{
-			return (::System::Func_2<::RPG::Client::ChimeraDuelItemData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68E60);
+			return (::System::Func_2<::RPG::Client::ChimeraDuelChimeraData*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61E20);
 		}
 
 		static ::System::Void _cctor()

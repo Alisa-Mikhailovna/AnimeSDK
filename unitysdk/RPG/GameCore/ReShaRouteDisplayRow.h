@@ -6,24 +6,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ReShaRouteDisplayRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RESHAROUTEDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB87450)
-#define RPG_GAMECORE_RESHAROUTEDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB86B90)
+#define RPG_GAMECORE_RESHAROUTEDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5F2C0)
+#define RPG_GAMECORE_RESHAROUTEDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA5EA00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ReShaRouteDisplayRow_TypeDefinitionIndex = 13984;
+	inline static constexpr unsigned int ReShaRouteDisplayRow_TypeDefinitionIndex = 14350;
 
 	class ReShaRouteDisplayRow : public ::System::Object
 	{
 	public:
-		::System::String* AssistantImagePanelPrefab; // 0x10
-		::System::String* HiddenRouteClearFloorSavedValueKey; // 0x18
-		::System::String* HiddenRouteUnlockFloorSavedValueKey; // 0x20
+		::System::String* HiddenRouteClearFloorSavedValueKey; // 0x10
+		::System::String* HiddenRouteUnlockFloorSavedValueKey; // 0x18
+		::System::String* AssistantImagePanelPrefab; // 0x20
 		::System::String* RoutePanelPrefab; // 0x28
-		::RPG::Client::TextID NoClueHint; // 0x30
-		::System::UInt32 AssistantItemID; // 0x40
-		::System::UInt32 ID; // 0x44
-		::RPG::Client::TextID HintText; // 0x48
+		::RPG::Client::TextID HintText; // 0x30
+		::RPG::Client::TextID NoClueHint; // 0x40
+		::System::UInt32 AssistantItemID; // 0x50
+		::System::UInt32 ID; // 0x54
 		::RPG::Client::TextID RouteName; // 0x58
 		::System::Void _ctor()
 		{

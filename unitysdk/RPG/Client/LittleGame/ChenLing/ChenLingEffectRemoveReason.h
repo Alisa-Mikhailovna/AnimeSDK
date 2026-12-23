@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLing
 {
-	inline static constexpr unsigned int ChenLingEffectRemoveReason_TypeDefinitionIndex = 80583;
+	inline static constexpr unsigned int ChenLingEffectRemoveReason_TypeDefinitionIndex = 82164;
 
 	enum class ChenLingEffectRemoveReason : ::System::Int32
 	{

@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_RENDERING_FLOATPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2055B7C0)
-#define UNITYENGINE_RENDERING_FLOATPARAMETER_INTERP_OFFSET UNITYSDK_OFFSET(0x20572AD0)
+#define UNITYENGINE_RENDERING_FLOATPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x21452D90)
+#define UNITYENGINE_RENDERING_FLOATPARAMETER_INTERP_OFFSET UNITYSDK_OFFSET(0x2146A070)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int FloatParameter_TypeDefinitionIndex = 36561;
+	inline static constexpr unsigned int FloatParameter_TypeDefinitionIndex = 37319;
 
 	class FloatParameter
 	{

@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExOutputPort_Type_TypeDefinitionIndex = 41025;
+	inline static constexpr unsigned int CriAtomExOutputPort_Type_TypeDefinitionIndex = 41683;
 
 	enum class CriAtomExOutputPort_Type : ::System::Int32
 	{

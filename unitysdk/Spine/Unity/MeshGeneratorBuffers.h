@@ -7,7 +7,7 @@ namespace Spine::Unity { class MeshGenerator; }
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int MeshGeneratorBuffers_TypeDefinitionIndex = 46155;
+	inline static constexpr unsigned int MeshGeneratorBuffers_TypeDefinitionIndex = 46983;
 
 	struct alignas(8) MeshGeneratorBuffers
 	{

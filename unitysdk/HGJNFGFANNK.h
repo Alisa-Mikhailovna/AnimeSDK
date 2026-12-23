@@ -3,10 +3,10 @@
 #include "unitysdk/ODLJOLJDLNI.h"
 namespace System { class String; }
 
-#define HGJNFGFANNK_CTOR_OFFSET UNITYSDK_OFFSET(0x16BF1980)
-#define HGJNFGFANNK_HKILPOPCDPJ_OFFSET UNITYSDK_OFFSET(0x16BF1880)
+#define HGJNFGFANNK_CTOR_OFFSET UNITYSDK_OFFSET(0x17765B70)
+#define HGJNFGFANNK_HKILPOPCDPJ_OFFSET UNITYSDK_OFFSET(0x17765A70)
 
-inline static constexpr unsigned int HGJNFGFANNK_TypeDefinitionIndex = 78686;
+inline static constexpr unsigned int HGJNFGFANNK_TypeDefinitionIndex = 79931;
 
 	class HGJNFGFANNK : public ::ODLJOLJDLNI
 	{

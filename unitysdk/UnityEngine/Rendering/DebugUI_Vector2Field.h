@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_RENDERING_DEBUGUI_VECTOR2FIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x20571750)
+#define UNITYENGINE_RENDERING_DEBUGUI_VECTOR2FIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x21468CD0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_Vector2Field_TypeDefinitionIndex = 36468;
+	inline static constexpr unsigned int DebugUI_Vector2Field_TypeDefinitionIndex = 37226;
 
 	class DebugUI_Vector2Field
 	{

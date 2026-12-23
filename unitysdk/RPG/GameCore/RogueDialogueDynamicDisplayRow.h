@@ -5,18 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDialogueDynamicDisplayRow; }
 
-#define RPG_GAMECORE_ROGUEDIALOGUEDYNAMICDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC11580)
-#define RPG_GAMECORE_ROGUEDIALOGUEDYNAMICDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC11400)
+#define RPG_GAMECORE_ROGUEDIALOGUEDYNAMICDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB8820)
+#define RPG_GAMECORE_ROGUEDIALOGUEDYNAMICDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB86A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDialogueDynamicDisplayRow_TypeDefinitionIndex = 14978;
+	inline static constexpr unsigned int RogueDialogueDynamicDisplayRow_TypeDefinitionIndex = 15346;
 
 	class RogueDialogueDynamicDisplayRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID ContentText; // 0x10
-		::System::UInt32 DisplayID; // 0x20
+		::System::UInt32 DisplayID; // 0x10
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID ContentText; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEDIALOGUEDYNAMICDISPLAYROW_CTOR_OFFSET))(this);

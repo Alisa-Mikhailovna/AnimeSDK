@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_HEADICONUTILS_SORTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF59D0)
+#define RPG_CLIENT_HEADICONUTILS_SORTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFB010)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HeadIconUtils_SortInfo_TypeDefinitionIndex = 67572;
+	inline static constexpr unsigned int HeadIconUtils_SortInfo_TypeDefinitionIndex = 68764;
 
 	struct alignas(4) HeadIconUtils_SortInfo
 	{

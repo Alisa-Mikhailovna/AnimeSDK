@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FMIHMGNLBPN.h"
 
-#define LPPOALBKPIL_CTOR_OFFSET UNITYSDK_OFFSET(0xC098120)
-#define LPPOALBKPIL_FHAAHMEJMCI_OFFSET UNITYSDK_OFFSET(0xC097ED0)
+#define LPPOALBKPIL_CTOR_OFFSET UNITYSDK_OFFSET(0xC84ECB0)
+#define LPPOALBKPIL_FHAAHMEJMCI_OFFSET UNITYSDK_OFFSET(0xC84EA60)
 
-inline static constexpr unsigned int LPPOALBKPIL_TypeDefinitionIndex = 68457;
+inline static constexpr unsigned int LPPOALBKPIL_TypeDefinitionIndex = 69649;
 
 	class LPPOALBKPIL : public ::FMIHMGNLBPN
 	{

@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class ICIMFKPDDMD;
-class ICIMFKPDDMD_CEHBLMGKHHN;
+class ICIMFKPDDMD_NIMOMLGAEID;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Component; }
 namespace UnityEngine { class Transform; }
 
-#define IONGFDBBCIF_CTOR_OFFSET UNITYSDK_OFFSET(0xB848F90)
-#define IONGFDBBCIF_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xB848CF0)
-#define IONGFDBBCIF_IHOIDNEEMKC_OFFSET UNITYSDK_OFFSET(0xB848C30)
-#define IONGFDBBCIF_INIJCJJLPKM_1_OFFSET UNITYSDK_OFFSET(0xB8489A0)
-#define IONGFDBBCIF_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0xB848B20)
+#define IONGFDBBCIF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF1ADD0)
+#define IONGFDBBCIF_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBF1AB00)
+#define IONGFDBBCIF_IHOIDNEEMKC_OFFSET UNITYSDK_OFFSET(0xBF1AA10)
+#define IONGFDBBCIF_INIJCJJLPKM_1_OFFSET UNITYSDK_OFFSET(0xBF1A720)
+#define IONGFDBBCIF_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0xBF1A8D0)
 
-inline static constexpr unsigned int IONGFDBBCIF_TypeDefinitionIndex = 73162;
+inline static constexpr unsigned int IONGFDBBCIF_TypeDefinitionIndex = 74373;
 
 	class IONGFDBBCIF : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::ICIMFKPDDMD*>* EDOMPLHAILA; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::ICIMFKPDDMD*>* KEKLDOLJKBF; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::ICIMFKPDDMD*>* KEKLDOLJKBF; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::ICIMFKPDDMD*>* EDOMPLHAILA; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IONGFDBBCIF_CTOR_OFFSET))(this);
@@ -36,9 +36,9 @@ inline static constexpr unsigned int IONGFDBBCIF_TypeDefinitionIndex = 73162;
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Component*))((::PBYTE)hIl2Cpp + IONGFDBBCIF_MPFKCHHCIMO_OFFSET))(this, a1);
 		}
 
-		::System::Void IHOIDNEEMKC(::System::String* a1, ::ICIMFKPDDMD_CEHBLMGKHHN* a2)
+		::System::Void IHOIDNEEMKC(::System::String* a1, ::ICIMFKPDDMD_NIMOMLGAEID* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::ICIMFKPDDMD_CEHBLMGKHHN*))((::PBYTE)hIl2Cpp + IONGFDBBCIF_IHOIDNEEMKC_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::ICIMFKPDDMD_NIMOMLGAEID*))((::PBYTE)hIl2Cpp + IONGFDBBCIF_IHOIDNEEMKC_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void HADOHLNHHGB()

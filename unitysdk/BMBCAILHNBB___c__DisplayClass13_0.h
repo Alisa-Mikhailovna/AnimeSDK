@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class EvolveBuildGearEquipInfo; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define BMBCAILHNBB___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC41C030)
-#define BMBCAILHNBB___C__DISPLAYCLASS13_0__SORTACCESSORYLIST_B__0_OFFSET UNITYSDK_OFFSET(0xC41C270)
+#define BMBCAILHNBB___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF8A10)
+#define BMBCAILHNBB___C__DISPLAYCLASS13_0__SORTACCESSORYLIST_B__0_OFFSET UNITYSDK_OFFSET(0xCAF8C50)
 
-inline static constexpr unsigned int BMBCAILHNBB___c__DisplayClass13_0_TypeDefinitionIndex = 54744;
+inline static constexpr unsigned int BMBCAILHNBB___c__DisplayClass13_0_TypeDefinitionIndex = 55873;
 
 	class BMBCAILHNBB___c__DisplayClass13_0 : public ::System::Object
 	{

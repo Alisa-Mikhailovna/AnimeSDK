@@ -4,13 +4,12 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define KJHGBANLEIC___C__DISPLAYCLASS21_1_CTOR_OFFSET UNITYSDK_OFFSET(0xBCE6660)
-#define KJHGBANLEIC___C__DISPLAYCLASS21_1___DOACTION_B__0_OFFSET UNITYSDK_OFFSET(0xBCECEF0)
-#define KJHGBANLEIC___C__DISPLAYCLASS21_1___DOACTION_B__1_OFFSET UNITYSDK_OFFSET(0xBCECFE0)
+#define KJHGBANLEIC___C__DISPLAYCLASS21_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E0B90)
+#define KJHGBANLEIC___C__DISPLAYCLASS21_1___DOACTION_B__0_OFFSET UNITYSDK_OFFSET(0xC3E73C0)
+#define KJHGBANLEIC___C__DISPLAYCLASS21_1___DOACTION_B__1_OFFSET UNITYSDK_OFFSET(0xC3E74B0)
 
-inline static constexpr unsigned int KJHGBANLEIC___c__DisplayClass21_1_TypeDefinitionIndex = 60871;
+inline static constexpr unsigned int KJHGBANLEIC___c__DisplayClass21_1_TypeDefinitionIndex = 62008;
 
-	template <typename T>
 	class KJHGBANLEIC___c__DisplayClass21_1 : public ::System::Object
 	{
 	public:

@@ -4,11 +4,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class PlayVoice; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JGOPLLFPDAA_CTOR_OFFSET UNITYSDK_OFFSET(0xB9C7030)
-#define JGOPLLFPDAA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB9C7060)
-#define JGOPLLFPDAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9C71C0)
+#define JGOPLLFPDAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC0ACC50)
+#define JGOPLLFPDAA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0ACC80)
+#define JGOPLLFPDAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0ACDE0)
 
-inline static constexpr unsigned int JGOPLLFPDAA_TypeDefinitionIndex = 57593;
+inline static constexpr unsigned int JGOPLLFPDAA_TypeDefinitionIndex = 58724;
 
 	class JGOPLLFPDAA
 	{

@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Last_TypeDefinitionIndex = 46439;
+	inline static constexpr unsigned int Last_TypeDefinitionIndex = 47267;
 
 	class Last : public ::System::Object
 	{

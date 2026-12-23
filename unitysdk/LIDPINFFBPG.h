@@ -6,10 +6,10 @@ class JCMJBMIKIFO;
 class KKGMHJNMOID;
 namespace System { class String; }
 
-#define LIDPINFFBPG_CTOR_OFFSET UNITYSDK_OFFSET(0xBF60700)
-#define LIDPINFFBPG_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xBF60710)
+#define LIDPINFFBPG_CTOR_OFFSET UNITYSDK_OFFSET(0xC6BFC20)
+#define LIDPINFFBPG_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC6BFC30)
 
-inline static constexpr unsigned int LIDPINFFBPG_TypeDefinitionIndex = 82478;
+inline static constexpr unsigned int LIDPINFFBPG_TypeDefinitionIndex = 84388;
 
 	class LIDPINFFBPG : public ::System::Object
 	{

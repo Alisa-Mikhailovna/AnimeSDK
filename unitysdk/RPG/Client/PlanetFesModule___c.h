@@ -8,31 +8,31 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_PLANETFESMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE65AA80)
-#define RPG_CLIENT_PLANETFESMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE65AAC0)
-#define RPG_CLIENT_PLANETFESMODULE___C__CALCINCOMEAFTERSWITCHAVATAR_B__153_1_OFFSET UNITYSDK_OFFSET(0xE65ABA0)
-#define RPG_CLIENT_PLANETFESMODULE___C___COMBINESAMESOURCEBUFFS_B__42_0_OFFSET UNITYSDK_OFFSET(0xE65AAD0)
+#define RPG_CLIENT_PLANETFESMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEFCE280)
+#define RPG_CLIENT_PLANETFESMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEFCE2C0)
+#define RPG_CLIENT_PLANETFESMODULE___C__CALCINCOMEAFTERSWITCHAVATAR_B__153_1_OFFSET UNITYSDK_OFFSET(0xEFCE3A0)
+#define RPG_CLIENT_PLANETFESMODULE___C___COMBINESAMESOURCEBUFFS_B__42_0_OFFSET UNITYSDK_OFFSET(0xEFCE2D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesModule___c_TypeDefinitionIndex = 68583;
+	inline static constexpr unsigned int PlanetFesModule___c_TypeDefinitionIndex = 69775;
 
 	class PlanetFesModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Collections::Generic::Dictionary_2<::System::Int32, ::ELJLJHFNNLN*>*, ::System::Collections::Generic::IEnumerable_1<::ELJLJHFNNLN*>*>** StaticGet___9__42_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::System::Collections::Generic::Dictionary_2<::System::Int32, ::ELJLJHFNNLN*>*, ::System::Collections::Generic::IEnumerable_1<::ELJLJHFNNLN*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3E150);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3F460);
 		}
 
 		static ::System::Func_2<::RPG::Client::PlanetFesAvatarData*, ::System::Boolean>** StaticGet___9__153_1()
 		{
-			return (::System::Func_2<::RPG::Client::PlanetFesAvatarData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3E158);
+			return (::System::Func_2<::RPG::Client::PlanetFesAvatarData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3F468);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::Collections::Generic::Dictionary_2<::System::Int32, ::ELJLJHFNNLN*>*, ::System::Collections::Generic::IEnumerable_1<::ELJLJHFNNLN*>*>** StaticGet___9__42_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3E160);
+			return (::System::Func_2<::System::Collections::Generic::Dictionary_2<::System::Int32, ::ELJLJHFNNLN*>*, ::System::Collections::Generic::IEnumerable_1<::ELJLJHFNNLN*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3F470);
 		}
 
 		static ::System::Void _cctor()

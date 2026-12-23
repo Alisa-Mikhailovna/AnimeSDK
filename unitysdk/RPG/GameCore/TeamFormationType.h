@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamFormationType_TypeDefinitionIndex = 16739;
+	inline static constexpr unsigned int TeamFormationType_TypeDefinitionIndex = 17174;
 
 	enum class TeamFormationType : ::System::Int32
 	{

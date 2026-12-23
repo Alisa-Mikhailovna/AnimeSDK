@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FFKGOEIGLAJ_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DFC2C60)
-#define FFKGOEIGLAJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFC31E0)
-#define FFKGOEIGLAJ_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DFC2DD0)
-#define FFKGOEIGLAJ_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DFC2750)
-#define FFKGOEIGLAJ_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DFC29E0)
-#define FFKGOEIGLAJ_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DFC2E70)
-#define FFKGOEIGLAJ_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DFC2EC0)
-#define FFKGOEIGLAJ_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DFC2CA0)
-#define FFKGOEIGLAJ_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DFC2980)
-#define FFKGOEIGLAJ_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DFC2B10)
-#define FFKGOEIGLAJ_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DFC2D30)
-#define FFKGOEIGLAJ_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DFC26D0)
+#define FFKGOEIGLAJ_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EE3FC00)
+#define FFKGOEIGLAJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE40180)
+#define FFKGOEIGLAJ_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EE3FD70)
+#define FFKGOEIGLAJ_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EE3F6F0)
+#define FFKGOEIGLAJ_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EE3F980)
+#define FFKGOEIGLAJ_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EE3FE10)
+#define FFKGOEIGLAJ_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EE3FE60)
+#define FFKGOEIGLAJ_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EE3FC40)
+#define FFKGOEIGLAJ_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EE3F920)
+#define FFKGOEIGLAJ_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EE3FAB0)
+#define FFKGOEIGLAJ_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EE3FCD0)
+#define FFKGOEIGLAJ_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EE3F670)
 
-inline static constexpr unsigned int FFKGOEIGLAJ_TypeDefinitionIndex = 14385;
+inline static constexpr unsigned int FFKGOEIGLAJ_TypeDefinitionIndex = 14751;
 
 	class FFKGOEIGLAJ : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MuseumItemRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x42620);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MuseumItemRow*>**)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x604E0);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x42628);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x604E8);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MuseumItemRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::MuseumItemRow*>**)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x42630);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0xE160);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x604F0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0xE161);
+			return (::System::Byte*)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x140A0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "FFKGOEIGLAJ")->GetStaticField(0x140A1);
 		}
 
 		static ::System::Void _cctor()

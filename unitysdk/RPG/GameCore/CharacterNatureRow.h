@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterNatureRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERNATUREROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7849F0)
-#define RPG_GAMECORE_CHARACTERNATUREROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E784430)
+#define RPG_GAMECORE_CHARACTERNATUREROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F633420)
+#define RPG_GAMECORE_CHARACTERNATUREROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F632E60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterNatureRow_TypeDefinitionIndex = 13067;
+	inline static constexpr unsigned int CharacterNatureRow_TypeDefinitionIndex = 13433;
 
 	class CharacterNatureRow : public ::System::Object
 	{

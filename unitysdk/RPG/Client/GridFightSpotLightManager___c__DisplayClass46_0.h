@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightSpotLightTrack; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS46_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC833C0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS46_0__GETTRACK_B__0_OFFSET UNITYSDK_OFFSET(0xDC8D4D0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS46_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE62E510)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS46_0__GETTRACK_B__0_OFFSET UNITYSDK_OFFSET(0xE62E520)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightManager___c__DisplayClass46_0_TypeDefinitionIndex = 66969;
+	inline static constexpr unsigned int GridFightSpotLightManager___c__DisplayClass46_0_TypeDefinitionIndex = 68161;
 
 	class GridFightSpotLightManager___c__DisplayClass46_0 : public ::System::Object
 	{

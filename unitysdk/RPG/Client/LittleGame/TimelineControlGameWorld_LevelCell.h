@@ -6,7 +6,7 @@ class HFGDHMDFFHL;
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TimelineControlGameWorld_LevelCell_TypeDefinitionIndex = 43489;
+	inline static constexpr unsigned int TimelineControlGameWorld_LevelCell_TypeDefinitionIndex = 44137;
 
 	struct alignas(8) TimelineControlGameWorld_LevelCell
 	{

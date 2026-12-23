@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define PHIAOLOAGHH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB71020)
+#define PHIAOLOAGHH_CTOR_OFFSET UNITYSDK_OFFSET(0xD38E030)
 
-inline static constexpr unsigned int PHIAOLOAGHH_TypeDefinitionIndex = 49511;
+inline static constexpr unsigned int PHIAOLOAGHH_TypeDefinitionIndex = 50372;
 
 	class PHIAOLOAGHH : public ::UnityEngine::Playables::PlayableBehaviour
 	{

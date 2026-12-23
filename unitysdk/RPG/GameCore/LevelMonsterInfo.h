@@ -21,13 +21,13 @@ namespace RPG::GameCore { class LevelTriggerInfo; }
 namespace RPG::GameCore { class SOConfigInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELMONSTERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F6770)
-#define RPG_GAMECORE_LEVELMONSTERINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9F67F0)
-#define RPG_GAMECORE_LEVELMONSTERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F66D0)
+#define RPG_GAMECORE_LEVELMONSTERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8A0860)
+#define RPG_GAMECORE_LEVELMONSTERINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8A08E0)
+#define RPG_GAMECORE_LEVELMONSTERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8A07C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelMonsterInfo_TypeDefinitionIndex = 17417;
+	inline static constexpr unsigned int LevelMonsterInfo_TypeDefinitionIndex = 18034;
 
 	class LevelMonsterInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

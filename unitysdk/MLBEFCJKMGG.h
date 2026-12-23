@@ -3,9 +3,9 @@
 #include "unitysdk/OEEKHELGHKF.h"
 #include "unitysdk/System/Object.h"
 
-#define MLBEFCJKMGG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEDE80)
+#define MLBEFCJKMGG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93EB00)
 
-inline static constexpr unsigned int MLBEFCJKMGG_TypeDefinitionIndex = 43000;
+inline static constexpr unsigned int MLBEFCJKMGG_TypeDefinitionIndex = 43646;
 
 	class MLBEFCJKMGG : public ::System::Object
 	{

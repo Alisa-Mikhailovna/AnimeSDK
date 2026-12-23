@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FollowVisibilityType_TypeDefinitionIndex = 72032;
+	inline static constexpr unsigned int FollowVisibilityType_TypeDefinitionIndex = 73245;
 
 	enum class FollowVisibilityType : ::System::Int32
 	{

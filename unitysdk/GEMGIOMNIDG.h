@@ -4,20 +4,20 @@
 namespace System { class Object; }
 namespace System { class Type; }
 
-#define GEMGIOMNIDG_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF1E740)
-#define GEMGIOMNIDG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1E630)
-#define GEMGIOMNIDG_GET_ID_OFFSET UNITYSDK_OFFSET(0x1FF1E840)
-#define GEMGIOMNIDG_GET_MESSAGETYPE_OFFSET UNITYSDK_OFFSET(0x1FF1E830)
-#define GEMGIOMNIDG_GET_SUBSCRIBER_OFFSET UNITYSDK_OFFSET(0x1FF1E820)
+#define GEMGIOMNIDG_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20E07C10)
+#define GEMGIOMNIDG_CTOR_OFFSET UNITYSDK_OFFSET(0x20E07B00)
+#define GEMGIOMNIDG_GET_ID_OFFSET UNITYSDK_OFFSET(0x20E07D10)
+#define GEMGIOMNIDG_GET_MESSAGETYPE_OFFSET UNITYSDK_OFFSET(0x20E07D00)
+#define GEMGIOMNIDG_GET_SUBSCRIBER_OFFSET UNITYSDK_OFFSET(0x20E07CF0)
 
-inline static constexpr unsigned int GEMGIOMNIDG_TypeDefinitionIndex = 45334;
+inline static constexpr unsigned int GEMGIOMNIDG_TypeDefinitionIndex = 46159;
 
 	class GEMGIOMNIDG : public ::System::Exception
 	{
 	public:
-		::System::Object* _Id_k__BackingField; // 0x88
+		::System::Object* _Subscriber_k__BackingField; // 0x88
 		::System::Type* _MessageType_k__BackingField; // 0x90
-		::System::Object* _Subscriber_k__BackingField; // 0x98
+		::System::Object* _Id_k__BackingField; // 0x98
 		::System::Void _ctor(::System::Object* a1, ::System::Type* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Object*, ::System::Type*))((::PBYTE)hIl2Cpp + GEMGIOMNIDG_CTOR_OFFSET))(this, a1, a2);

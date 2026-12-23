@@ -6,13 +6,13 @@ namespace RPG::Client { class ElfFarmCellData; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_ELFCELL_CLEARCELL_OFFSET UNITYSDK_OFFSET(0xD74C810)
-#define RPG_CLIENT_ELFCELL_CTOR_OFFSET UNITYSDK_OFFSET(0xD74C890)
-#define RPG_CLIENT_ELFCELL_FILLCELL_OFFSET UNITYSDK_OFFSET(0xD74C640)
+#define RPG_CLIENT_ELFCELL_CLEARCELL_OFFSET UNITYSDK_OFFSET(0xE0E3730)
+#define RPG_CLIENT_ELFCELL_CTOR_OFFSET UNITYSDK_OFFSET(0xE0E37B0)
+#define RPG_CLIENT_ELFCELL_FILLCELL_OFFSET UNITYSDK_OFFSET(0xE0E3560)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfCell_TypeDefinitionIndex = 70615;
+	inline static constexpr unsigned int ElfCell_TypeDefinitionIndex = 71817;
 
 	class ElfCell : public ::System::Object
 	{

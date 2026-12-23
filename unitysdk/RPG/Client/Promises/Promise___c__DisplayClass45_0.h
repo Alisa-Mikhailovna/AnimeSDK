@@ -5,20 +5,20 @@ namespace RPG::Client::Promises { class Promise; }
 namespace System { class Exception; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD88070)
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0__CATCH_B__0_OFFSET UNITYSDK_OFFSET(0x1DD8A5F0)
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0__CATCH_B__1_OFFSET UNITYSDK_OFFSET(0x1DD8A610)
-#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0__CATCH_B__2_OFFSET UNITYSDK_OFFSET(0x1DD8A730)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBEDEA0)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0__CATCH_B__0_OFFSET UNITYSDK_OFFSET(0x1EBF0420)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0__CATCH_B__1_OFFSET UNITYSDK_OFFSET(0x1EBF0440)
+#define RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0__CATCH_B__2_OFFSET UNITYSDK_OFFSET(0x1EBF0590)
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int Promise___c__DisplayClass45_0_TypeDefinitionIndex = 9923;
+	inline static constexpr unsigned int Promise___c__DisplayClass45_0_TypeDefinitionIndex = 10052;
 
 	class Promise___c__DisplayClass45_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Promises::Promise* resultPromise; // 0x10
-		::System::Action_1<::System::Exception*>* onRejected; // 0x18
+		::System::Action_1<::System::Exception*>* onRejected; // 0x10
+		::RPG::Client::Promises::Promise* resultPromise; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PROMISES_PROMISE___C__DISPLAYCLASS45_0_CTOR_OFFSET))(this);

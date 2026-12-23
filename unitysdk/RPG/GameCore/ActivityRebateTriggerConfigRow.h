@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityRebateTriggerConfigRow; }
 
-#define RPG_GAMECORE_ACTIVITYREBATETRIGGERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E58C520)
-#define RPG_GAMECORE_ACTIVITYREBATETRIGGERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E58C3B0)
+#define RPG_GAMECORE_ACTIVITYREBATETRIGGERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F426F60)
+#define RPG_GAMECORE_ACTIVITYREBATETRIGGERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F426DF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityRebateTriggerConfigRow_TypeDefinitionIndex = 12398;
+	inline static constexpr unsigned int ActivityRebateTriggerConfigRow_TypeDefinitionIndex = 12763;
 
 	class ActivityRebateTriggerConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ActivityRebateTriggerType TriggerType; // 0x10
-		::System::UInt32 TriggerID; // 0x14
+		::System::UInt32 TriggerID; // 0x10
+		::RPG::GameCore::ActivityRebateTriggerType TriggerType; // 0x14
 		::System::UInt32 Param1; // 0x18
 		::System::Void _ctor()
 		{

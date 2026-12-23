@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddReShaEasterEggProp; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LAAPBEDDAFC_CTOR_OFFSET UNITYSDK_OFFSET(0xBE66570)
-#define LAAPBEDDAFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE665A0)
+#define LAAPBEDDAFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC59BFD0)
+#define LAAPBEDDAFC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC59C000)
 
-inline static constexpr unsigned int LAAPBEDDAFC_TypeDefinitionIndex = 53432;
+inline static constexpr unsigned int LAAPBEDDAFC_TypeDefinitionIndex = 54545;
 
 	class LAAPBEDDAFC
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsSubTargetOfHpSharedGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPGELICANBM_CTOR_OFFSET UNITYSDK_OFFSET(0x168496D0)
-#define FPGELICANBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16849700)
+#define FPGELICANBM_CTOR_OFFSET UNITYSDK_OFFSET(0x17345A60)
+#define FPGELICANBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17345A90)
 
-inline static constexpr unsigned int FPGELICANBM_TypeDefinitionIndex = 55853;
+inline static constexpr unsigned int FPGELICANBM_TypeDefinitionIndex = 56982;
 
 	class FPGELICANBM
 	{

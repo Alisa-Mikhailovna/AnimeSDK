@@ -8,30 +8,30 @@ namespace System { class String; }
 namespace System::Diagnostics { class Stopwatch; }
 namespace UnityEngine { class Object; }
 
-#define RPG_CLIENT_RPGPROFILERMARKER_BEGIN_1_OFFSET UNITYSDK_OFFSET(0x1FE69FB0)
-#define RPG_CLIENT_RPGPROFILERMARKER_BEGIN_OFFSET UNITYSDK_OFFSET(0x1FE69DD0)
-#define RPG_CLIENT_RPGPROFILERMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE69CB0)
-#define RPG_CLIENT_RPGPROFILERMARKER_END_OFFSET UNITYSDK_OFFSET(0x1FE6A0B0)
-#define RPG_CLIENT_RPGPROFILERMARKER__BUDGETMARKERBEGIN_OFFSET UNITYSDK_OFFSET(0x1FE6A220)
-#define RPG_CLIENT_RPGPROFILERMARKER__INTMARKEREND_OFFSET UNITYSDK_OFFSET(0x1FE6A3A0)
-#define RPG_CLIENT_RPGPROFILERMARKER__ISBUDGETMARKERACTIVATED_OFFSET UNITYSDK_OFFSET(0x1FE6A210)
-#define RPG_CLIENT_RPGPROFILERMARKER__ISBUDGETMARKER_OFFSET UNITYSDK_OFFSET(0x1FE6A200)
+#define RPG_CLIENT_RPGPROFILERMARKER_BEGIN_1_OFFSET UNITYSDK_OFFSET(0x20D36EA0)
+#define RPG_CLIENT_RPGPROFILERMARKER_BEGIN_OFFSET UNITYSDK_OFFSET(0x20D36CC0)
+#define RPG_CLIENT_RPGPROFILERMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0x20D36BA0)
+#define RPG_CLIENT_RPGPROFILERMARKER_END_OFFSET UNITYSDK_OFFSET(0x20D36FA0)
+#define RPG_CLIENT_RPGPROFILERMARKER__BUDGETMARKERBEGIN_OFFSET UNITYSDK_OFFSET(0x20D37110)
+#define RPG_CLIENT_RPGPROFILERMARKER__INTMARKEREND_OFFSET UNITYSDK_OFFSET(0x20D37290)
+#define RPG_CLIENT_RPGPROFILERMARKER__ISBUDGETMARKERACTIVATED_OFFSET UNITYSDK_OFFSET(0x20D37100)
+#define RPG_CLIENT_RPGPROFILERMARKER__ISBUDGETMARKER_OFFSET UNITYSDK_OFFSET(0x20D370F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGProfilerMarker_TypeDefinitionIndex = 36088;
+	inline static constexpr unsigned int RPGProfilerMarker_TypeDefinitionIndex = 36846;
 
 	class RPGProfilerMarker : public ::System::Object
 	{
 	public:
 		::RPG::Client::RPGProfilerMarkerLevel* m_MarkerLevel; // 0x10
 		::System::Diagnostics::Stopwatch* m_Stopwatch; // 0x18
-		::System::Int32 m_ActivatedMs; // 0x20
-		::System::Int32 m_BudgetCoolDownMax; // 0x24
-		::Unity::Profiling::ProfilerMarkerWithIntData m_IntMarker; // 0x28
-		::System::Int32 m_BudgetCoolDownCurrent; // 0x38
-		::System::Int32 m_BudgetMs; // 0x3C
-		::Unity::Profiling::ProfilerMarker m_Marker; // 0x40
+		::System::Int32 m_BudgetCoolDownMax; // 0x20
+		::System::Int32 m_BudgetMs; // 0x24
+		::System::Int32 m_BudgetCoolDownCurrent; // 0x28
+		::System::Int32 m_ActivatedMs; // 0x2C
+		::Unity::Profiling::ProfilerMarker m_Marker; // 0x30
+		::Unity::Profiling::ProfilerMarkerWithIntData m_IntMarker; // 0x38
 		// static const ::System::String* _INT_MARKER_P1_NAME; // 0x0
 		// static const ::System::String* _INT_MARKER_P2_NAME; // 0x0
 		::System::Void _ctor(::System::String* a1, ::System::Int32 a2, ::System::Int32 a3, ::System::Boolean a4)

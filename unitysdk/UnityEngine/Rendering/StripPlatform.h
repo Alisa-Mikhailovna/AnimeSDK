@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int StripPlatform_TypeDefinitionIndex = 36533;
+	inline static constexpr unsigned int StripPlatform_TypeDefinitionIndex = 37291;
 
 	enum class StripPlatform : ::System::Int32
 	{

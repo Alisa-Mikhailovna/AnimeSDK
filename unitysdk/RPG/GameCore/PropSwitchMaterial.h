@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class PropSwitchMaterial; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPSWITCHMATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB720B0)
-#define RPG_GAMECORE_PROPSWITCHMATERIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB72120)
-#define RPG_GAMECORE_PROPSWITCHMATERIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB72020)
+#define RPG_GAMECORE_PROPSWITCHMATERIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA49E40)
+#define RPG_GAMECORE_PROPSWITCHMATERIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA49EB0)
+#define RPG_GAMECORE_PROPSWITCHMATERIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA49DB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSwitchMaterial_TypeDefinitionIndex = 22569;
+	inline static constexpr unsigned int PropSwitchMaterial_TypeDefinitionIndex = 23216;
 
 	class PropSwitchMaterial : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,10 +3,10 @@
 class IJCKIFGGMDN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GOMIPMJDKMM_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC0360)
-#define GOMIPMJDKMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC0390)
+#define GOMIPMJDKMM_CTOR_OFFSET UNITYSDK_OFFSET(0x175E1870)
+#define GOMIPMJDKMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175E18A0)
 
-inline static constexpr unsigned int GOMIPMJDKMM_TypeDefinitionIndex = 53992;
+inline static constexpr unsigned int GOMIPMJDKMM_TypeDefinitionIndex = 55121;
 
 	class GOMIPMJDKMM
 	{

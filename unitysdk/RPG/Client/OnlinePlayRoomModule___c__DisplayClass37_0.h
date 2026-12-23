@@ -6,21 +6,21 @@ namespace RPG::Client { class EarlyAccessModule; }
 namespace RPG::Client { class OnlinePlayRoomModule; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE48A950)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__DISPLAYCLASS37_0___HANDLEPARKLOCKEDFLOOR_B__0_OFFSET UNITYSDK_OFFSET(0xE48A960)
-#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__DISPLAYCLASS37_0___HANDLEPARKLOCKEDFLOOR_B__1_OFFSET UNITYSDK_OFFSET(0xE48AAD0)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE40E90)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__DISPLAYCLASS37_0___HANDLEPARKLOCKEDFLOOR_B__0_OFFSET UNITYSDK_OFFSET(0xEE40EA0)
+#define RPG_CLIENT_ONLINEPLAYROOMMODULE___C__DISPLAYCLASS37_0___HANDLEPARKLOCKEDFLOOR_B__1_OFFSET UNITYSDK_OFFSET(0xEE41010)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int OnlinePlayRoomModule___c__DisplayClass37_0_TypeDefinitionIndex = 68339;
+	inline static constexpr unsigned int OnlinePlayRoomModule___c__DisplayClass37_0_TypeDefinitionIndex = 69531;
 
 	class OnlinePlayRoomModule___c__DisplayClass37_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::EarlyAccessModule* earlyAccessModule; // 0x10
+		::System::Action* __9__1; // 0x10
 		::RPG::Client::OnlinePlayRoomModule* __4__this; // 0x18
-		::System::Action* __9__1; // 0x20
-		::RPG::Client::EarlyAccessContent* content; // 0x28
+		::RPG::Client::EarlyAccessContent* content; // 0x20
+		::RPG::Client::EarlyAccessModule* earlyAccessModule; // 0x28
 		::System::UInt32 preMissionID; // 0x30
 		::System::Void _ctor()
 		{

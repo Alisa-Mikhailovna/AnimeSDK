@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int VirtualCameraModeInternal_TypeDefinitionIndex = 38619;
+	inline static constexpr unsigned int VirtualCameraModeInternal_TypeDefinitionIndex = 39279;
 
 	enum class VirtualCameraModeInternal : ::System::Int32
 	{

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchProjectileHitPos; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NELAJPKAHLM_CTOR_OFFSET UNITYSDK_OFFSET(0xC44A060)
-#define NELAJPKAHLM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC44A0B0)
+#define NELAJPKAHLM_CTOR_OFFSET UNITYSDK_OFFSET(0xCBECDC0)
+#define NELAJPKAHLM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBECE10)
 
-inline static constexpr unsigned int NELAJPKAHLM_TypeDefinitionIndex = 60502;
+inline static constexpr unsigned int NELAJPKAHLM_TypeDefinitionIndex = 61638;
 
 	class NELAJPKAHLM
 	{

@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace ZenFulcrum::EmbeddedBrowser { class IBrowserUI; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERINPUT_BUTTONHISTORY_BUTTONPRESS_OFFSET UNITYSDK_OFFSET(0x208FAAA0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERINPUT_BUTTONHISTORY_CTOR_OFFSET UNITYSDK_OFFSET(0x208F9E90)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERINPUT_BUTTONHISTORY_BUTTONPRESS_OFFSET UNITYSDK_OFFSET(0x217F1490)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERINPUT_BUTTONHISTORY_CTOR_OFFSET UNITYSDK_OFFSET(0x217F0880)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserInput_ButtonHistory_TypeDefinitionIndex = 40299;
+	inline static constexpr unsigned int BrowserInput_ButtonHistory_TypeDefinitionIndex = 40958;
 
 	class BrowserInput_ButtonHistory : public ::System::Object
 	{

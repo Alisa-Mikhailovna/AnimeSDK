@@ -6,44 +6,44 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BFHGEENHOLP_BOPLBBHAPLG_OFFSET UNITYSDK_OFFSET(0xB7EDCB0)
-#define BFHGEENHOLP_CCTOR_OFFSET UNITYSDK_OFFSET(0xB7EDE60)
-#define BFHGEENHOLP_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EDC40)
-#define BFHGEENHOLP_GET_NAME_OFFSET UNITYSDK_OFFSET(0xB7EDC00)
-#define BFHGEENHOLP_GET_TOTALSIZE_OFFSET UNITYSDK_OFFSET(0xB7EDC20)
-#define BFHGEENHOLP_NDDILBDLICD_OFFSET UNITYSDK_OFFSET(0xB7EDE20)
-#define BFHGEENHOLP_SET_NAME_OFFSET UNITYSDK_OFFSET(0xB7EDC10)
-#define BFHGEENHOLP_SET_TOTALSIZE_OFFSET UNITYSDK_OFFSET(0xB7EDC30)
+#define BFHGEENHOLP_BOPLBBHAPLG_OFFSET UNITYSDK_OFFSET(0xBF0E980)
+#define BFHGEENHOLP_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF0EB30)
+#define BFHGEENHOLP_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0E910)
+#define BFHGEENHOLP_GET_NAME_OFFSET UNITYSDK_OFFSET(0xBF0E8D0)
+#define BFHGEENHOLP_GET_TOTALSIZE_OFFSET UNITYSDK_OFFSET(0xBF0E8F0)
+#define BFHGEENHOLP_NDDILBDLICD_OFFSET UNITYSDK_OFFSET(0xBF0EAF0)
+#define BFHGEENHOLP_SET_NAME_OFFSET UNITYSDK_OFFSET(0xBF0E8E0)
+#define BFHGEENHOLP_SET_TOTALSIZE_OFFSET UNITYSDK_OFFSET(0xBF0E900)
 
-inline static constexpr unsigned int BFHGEENHOLP_TypeDefinitionIndex = 71432;
+inline static constexpr unsigned int BFHGEENHOLP_TypeDefinitionIndex = 72638;
 
 	class BFHGEENHOLP : public ::System::Object
 	{
 	public:
-		::System::String* DCMOCIGCIHJ; // 0x10
+		::System::String* JGGPGNMMKOI; // 0x10
 		::System::String* _Name_k__BackingField; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* FJCAKOIDONG; // 0x20
-		::System::String* CHAGHHONPJN; // 0x28
-		::System::String* JGGPGNMMKOI; // 0x30
+		::System::String* DCMOCIGCIHJ; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* FJCAKOIDONG; // 0x28
+		::System::String* CHAGHHONPJN; // 0x30
 		::System::Int32 _TotalSize_k__BackingField; // 0x38
 		static ::System::String** StaticGet_KFCGOENIDAE()
 		{
-			return (::System::String**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x69E00);
+			return (::System::String**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x4EF70);
 		}
 
 		static ::System::String** StaticGet_OOECCGCHLFC()
 		{
-			return (::System::String**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x69E08);
-		}
-
-		static ::BFHGEENHOLP** StaticGet_NFPNNCGHELC()
-		{
-			return (::BFHGEENHOLP**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x69E10);
+			return (::System::String**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x4EF78);
 		}
 
 		static ::System::String** StaticGet_ACGNKOKELDI()
 		{
-			return (::System::String**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x69E18);
+			return (::System::String**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x4EF80);
+		}
+
+		static ::BFHGEENHOLP** StaticGet_NFPNNCGHELC()
+		{
+			return (::BFHGEENHOLP**)UnitySDK::FromName("", "BFHGEENHOLP")->GetStaticField(0x4EF88);
 		}
 
 		::System::Void _ctor()

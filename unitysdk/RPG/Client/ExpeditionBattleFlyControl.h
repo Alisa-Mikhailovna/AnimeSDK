@@ -5,12 +5,12 @@ namespace System { class Action; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class RectTransform; }
 
-#define RPG_CLIENT_EXPEDITIONBATTLEFLYCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD811DB0)
-#define RPG_CLIENT_EXPEDITIONBATTLEFLYCONTROL_PLAY_OFFSET UNITYSDK_OFFSET(0xD811A50)
+#define RPG_CLIENT_EXPEDITIONBATTLEFLYCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xE1A9950)
+#define RPG_CLIENT_EXPEDITIONBATTLEFLYCONTROL_PLAY_OFFSET UNITYSDK_OFFSET(0xE1A95F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionBattleFlyControl_TypeDefinitionIndex = 65402;
+	inline static constexpr unsigned int ExpeditionBattleFlyControl_TypeDefinitionIndex = 66586;
 
 	class ExpeditionBattleFlyControl : public ::UnityEngine::MonoBehaviour
 	{

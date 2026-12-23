@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/BossHPStanceChangeType.h"
 #include "unitysdk/System/Object.h"
 
-#define PMGOFCCJEDE_CTOR_OFFSET UNITYSDK_OFFSET(0xCC4B720)
+#define PMGOFCCJEDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD4765C0)
 
-inline static constexpr unsigned int PMGOFCCJEDE_TypeDefinitionIndex = 56542;
+inline static constexpr unsigned int PMGOFCCJEDE_TypeDefinitionIndex = 57671;
 
 	class PMGOFCCJEDE : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByTeamOnFieldCount; }
 
-#define PILDPABMIAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBAC610)
-#define PILDPABMIAN_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DBAC630)
+#define PILDPABMIAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA06A70)
+#define PILDPABMIAN_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1EA06A90)
 
-inline static constexpr unsigned int PILDPABMIAN_TypeDefinitionIndex = 44136;
+inline static constexpr unsigned int PILDPABMIAN_TypeDefinitionIndex = 44794;
 
 	class PILDPABMIAN : public ::LHJPMDPJPEC
 	{

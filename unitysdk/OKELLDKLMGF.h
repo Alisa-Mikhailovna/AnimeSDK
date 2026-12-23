@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class OKELLDKLMGF;
 namespace RPG::GameCore { class StageMonsterRewardItem; }
 
-#define OKELLDKLMGF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E495170)
-#define OKELLDKLMGF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E495080)
+#define OKELLDKLMGF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F32C620)
+#define OKELLDKLMGF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F32C530)
 
-inline static constexpr unsigned int OKELLDKLMGF_TypeDefinitionIndex = 15301;
+inline static constexpr unsigned int OKELLDKLMGF_TypeDefinitionIndex = 15671;
 
 	class OKELLDKLMGF : public ::System::Object
 	{

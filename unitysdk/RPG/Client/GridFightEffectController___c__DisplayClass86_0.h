@@ -5,20 +5,20 @@ namespace RPG::Client { class GridFightEffectController; }
 namespace System { class Action; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB77D0)
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS86_0__PLAYUPGRADEEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAB77E0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE43C7B0)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS86_0__PLAYUPGRADEEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xE441130)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass86_0_TypeDefinitionIndex = 65998;
+	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass86_0_TypeDefinitionIndex = 67186;
 
 	class GridFightEffectController___c__DisplayClass86_0 : public ::System::Object
 	{
 	public:
-		::System::Action* __9__0; // 0x10
+		::UnityEngine::Transform* end; // 0x10
 		::System::Action* onFinished; // 0x18
-		::RPG::Client::GridFightEffectController* __4__this; // 0x20
-		::UnityEngine::Transform* end; // 0x28
+		::System::Action* __9__0; // 0x20
+		::RPG::Client::GridFightEffectController* __4__this; // 0x28
 		::System::Boolean isEndPerspective; // 0x30
 		::System::Byte _padding0[0x3];
 		::System::Int32 star; // 0x34

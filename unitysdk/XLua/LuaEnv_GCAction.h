@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaEnv_GCAction_TypeDefinitionIndex = 51257;
+	inline static constexpr unsigned int LuaEnv_GCAction_TypeDefinitionIndex = 52336;
 
 	struct alignas(4) LuaEnv_GCAction
 	{

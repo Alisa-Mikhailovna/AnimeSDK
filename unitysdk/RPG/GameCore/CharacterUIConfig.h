@@ -9,12 +9,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterUIConfig; }
 namespace RPG::GameCore { class EnergyBarConfig; }
 
-#define RPG_GAMECORE_CHARACTERUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78B2C0)
-#define RPG_GAMECORE_CHARACTERUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7807D0)
+#define RPG_GAMECORE_CHARACTERUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F639EE0)
+#define RPG_GAMECORE_CHARACTERUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F639CF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterUIConfig_TypeDefinitionIndex = 16713;
+	inline static constexpr unsigned int CharacterUIConfig_TypeDefinitionIndex = 17148;
 
 	class CharacterUIConfig : public ::RPG::GameCore::JsonConfig
 	{

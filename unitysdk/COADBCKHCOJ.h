@@ -5,9 +5,9 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define COADBCKHCOJ_AGPNBFEAHLI_OFFSET UNITYSDK_OFFSET(0xE5F6670)
+#define COADBCKHCOJ_AGPNBFEAHLI_OFFSET UNITYSDK_OFFSET(0xF000DC0)
 
-inline static constexpr unsigned int COADBCKHCOJ_TypeDefinitionIndex = 60262;
+inline static constexpr unsigned int COADBCKHCOJ_TypeDefinitionIndex = 61398;
 
 	class COADBCKHCOJ : public ::System::Object
 	{

@@ -3,13 +3,13 @@
 #include "unitysdk/SRF/SRMonoBehaviour.h"
 namespace UnityEngine::EventSystems { class BaseEventData; }
 
-#define SRF_UI_UNSELECTABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20032970)
-#define SRF_UI_UNSELECTABLE_ONSELECT_OFFSET UNITYSDK_OFFSET(0x20032840)
-#define SRF_UI_UNSELECTABLE_UPDATE_OFFSET UNITYSDK_OFFSET(0x20032850)
+#define SRF_UI_UNSELECTABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20F2DF80)
+#define SRF_UI_UNSELECTABLE_ONSELECT_OFFSET UNITYSDK_OFFSET(0x20F2DE50)
+#define SRF_UI_UNSELECTABLE_UPDATE_OFFSET UNITYSDK_OFFSET(0x20F2DE60)
 
 namespace SRF::UI
 {
-	inline static constexpr unsigned int Unselectable_TypeDefinitionIndex = 36329;
+	inline static constexpr unsigned int Unselectable_TypeDefinitionIndex = 37087;
 
 	class Unselectable : public ::SRF::SRMonoBehaviour
 	{

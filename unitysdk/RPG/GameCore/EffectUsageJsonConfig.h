@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EffectUsageJsonConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EFFECTUSAGEJSONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86F1A0)
-#define RPG_GAMECORE_EFFECTUSAGEJSONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86F0B0)
+#define RPG_GAMECORE_EFFECTUSAGEJSONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F704020)
+#define RPG_GAMECORE_EFFECTUSAGEJSONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F703F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectUsageJsonConfig_TypeDefinitionIndex = 16659;
+	inline static constexpr unsigned int EffectUsageJsonConfig_TypeDefinitionIndex = 17094;
 
 	class EffectUsageJsonConfig : public ::RPG::GameCore::JsonConfig
 	{

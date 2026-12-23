@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int NotificationBitmap_t_TypeDefinitionIndex = 40254;
+	inline static constexpr unsigned int NotificationBitmap_t_TypeDefinitionIndex = 40913;
 
 	struct alignas(4) NotificationBitmap_t
 	{

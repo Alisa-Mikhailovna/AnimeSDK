@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define CONSTRAINTBONES_CTOR_OFFSET UNITYSDK_OFFSET(0xE916B60)
+#define CONSTRAINTBONES_CTOR_OFFSET UNITYSDK_OFFSET(0xF59E2C0)
 
-inline static constexpr unsigned int ConstraintBones_TypeDefinitionIndex = 48469;
+inline static constexpr unsigned int ConstraintBones_TypeDefinitionIndex = 49315;
 
 	class ConstraintBones : public ::System::Object
 	{

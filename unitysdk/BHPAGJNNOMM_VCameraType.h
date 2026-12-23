@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BHPAGJNNOMM_VCameraType_TypeDefinitionIndex = 71706;
+inline static constexpr unsigned int BHPAGJNNOMM_VCameraType_TypeDefinitionIndex = 72917;
 
 	enum class BHPAGJNNOMM_VCameraType : ::System::Int32
 	{

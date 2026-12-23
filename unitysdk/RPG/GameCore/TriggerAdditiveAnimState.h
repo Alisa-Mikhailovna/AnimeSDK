@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerAdditiveAnimState; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRIGGERADDITIVEANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE55600)
-#define RPG_GAMECORE_TRIGGERADDITIVEANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE556D0)
-#define RPG_GAMECORE_TRIGGERADDITIVEANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE55500)
+#define RPG_GAMECORE_TRIGGERADDITIVEANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCFF450)
+#define RPG_GAMECORE_TRIGGERADDITIVEANIMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCFF520)
+#define RPG_GAMECORE_TRIGGERADDITIVEANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCFF350)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerAdditiveAnimState_TypeDefinitionIndex = 23300;
+	inline static constexpr unsigned int TriggerAdditiveAnimState_TypeDefinitionIndex = 23948;
 
 	class TriggerAdditiveAnimState : public ::RPG::GameCore::TaskConfig
 	{

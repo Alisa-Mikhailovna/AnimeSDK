@@ -8,39 +8,39 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceReplayLogicOverrideRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB1B3C0)
-#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1EB1A740)
-#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB1AD60)
-#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EB1A6B0)
-#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1EB1A710)
+#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C5A30)
+#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1F9C4DB0)
+#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9C53D0)
+#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1F9C4D20)
+#define RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1F9C4D80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceReplayLogicOverrideRow_TypeDefinitionIndex = 14500;
+	inline static constexpr unsigned int PerformanceReplayLogicOverrideRow_TypeDefinitionIndex = 14866;
 
 	class PerformanceReplayLogicOverrideRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::EPPMJHGHPGA*>* OverridePropState; // 0x10
+		::Il2CppArray<::System::UInt32>* OverrideDeactiveGroup; // 0x10
 		::System::String* OverrideMissionAudioState; // 0x18
-		::Il2CppArray<::System::UInt32>* OverrideActiveGroup; // 0x20
-		::System::String* PatchLevelGraph; // 0x28
-		::Il2CppArray<::System::UInt32>* OverrideDeactiveGroup; // 0x30
-		::System::UInt32 IsOverrideDeactiveGroupFlag; // 0x38
-		::RPG::GameCore::ELevelPerformanceType PerformanceType; // 0x3C
-		::System::UInt32 IsOverridePerformancePriorityFlag; // 0x40
-		::System::UInt32 IsOverrideMissionAudioStateFlag; // 0x44
-		::System::Int32 OverridePerformancePriority; // 0x48
-		::System::UInt32 IsOverrideBranchFlag; // 0x4C
-		::System::UInt32 OverrideMissionLGDisable; // 0x50
-		::System::UInt32 IsOverrideActiveGroupFlag; // 0x54
-		::System::UInt32 OverrideIsBranch; // 0x58
-		::System::Int32 OverrideEndBlackType; // 0x5C
-		::System::UInt32 IsOverrideEndBlackTypeFlag; // 0x60
-		::System::UInt32 IsOverrideMissionLGDisableFlag; // 0x64
+		::System::String* PatchLevelGraph; // 0x20
+		::Il2CppArray<::EPPMJHGHPGA*>* OverridePropState; // 0x28
+		::Il2CppArray<::System::UInt32>* OverrideActiveGroup; // 0x30
+		::System::UInt32 IsOverrideMissionLGDisableFlag; // 0x38
+		::System::UInt32 OverrideMissionLGDisable; // 0x3C
+		::System::UInt32 IsOverrideEndBlackTypeFlag; // 0x40
+		::System::Int32 OverridePerformancePriority; // 0x44
+		::System::Int32 OverrideEndBlackType; // 0x48
+		::System::UInt32 IsOverrideMissionAudioStateFlag; // 0x4C
+		::RPG::GameCore::ELevelPerformanceType PerformanceType; // 0x50
+		::System::UInt32 IsOverridePerformancePriorityFlag; // 0x54
+		::System::UInt32 IsOverrideDeactiveGroupFlag; // 0x58
+		::System::UInt32 IsOverrideActiveGroupFlag; // 0x5C
+		::System::UInt32 OverrideIntent; // 0x60
+		::System::UInt32 PerformanceID; // 0x64
 		::System::UInt32 IsOverridePropStateFlag; // 0x68
-		::System::UInt32 PerformanceID; // 0x6C
-		::System::UInt32 OverrideIntent; // 0x70
+		::System::UInt32 IsOverrideBranchFlag; // 0x6C
+		::System::UInt32 OverrideIsBranch; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PERFORMANCEREPLAYLOGICOVERRIDEROW_CTOR_OFFSET))(this);

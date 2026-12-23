@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AetherPassiveSkillTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AETHERPASSIVESKILLTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5FE360)
-#define RPG_GAMECORE_AETHERPASSIVESKILLTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5FDCE0)
+#define RPG_GAMECORE_AETHERPASSIVESKILLTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F498E50)
+#define RPG_GAMECORE_AETHERPASSIVESKILLTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F498810)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherPassiveSkillTypeRow_TypeDefinitionIndex = 10944;
+	inline static constexpr unsigned int AetherPassiveSkillTypeRow_TypeDefinitionIndex = 11236;
 
 	class AetherPassiveSkillTypeRow : public ::System::Object
 	{

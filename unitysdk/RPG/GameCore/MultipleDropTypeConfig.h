@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MultipleDropTypeConfig_TypeDefinitionIndex = 11525;
+	inline static constexpr unsigned int MultipleDropTypeConfig_TypeDefinitionIndex = 11888;
 
 	enum class MultipleDropTypeConfig : ::System::Int32
 	{

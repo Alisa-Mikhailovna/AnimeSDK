@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/LittleGameShare/DiceCombatCore/TacticsBuyFinishResult.h"
 class BKHHFIJCHEP;
 
-#define NDNBMAEMOEC_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DC820)
-#define NDNBMAEMOEC_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC3DC830)
+#define NDNBMAEMOEC_CTOR_OFFSET UNITYSDK_OFFSET(0xCBCECF0)
+#define NDNBMAEMOEC_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xCBCED00)
 
-inline static constexpr unsigned int NDNBMAEMOEC_TypeDefinitionIndex = 61632;
+inline static constexpr unsigned int NDNBMAEMOEC_TypeDefinitionIndex = 62786;
 
 	class NDNBMAEMOEC : public ::EFNJLACKEDH
 	{

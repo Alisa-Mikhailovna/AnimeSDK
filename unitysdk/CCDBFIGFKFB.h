@@ -8,12 +8,12 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define CCDBFIGFKFB_CTOR_OFFSET UNITYSDK_OFFSET(0xCE28BC0)
-#define CCDBFIGFKFB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCE29530)
-#define CCDBFIGFKFB_EHFLDBMLBPM_OFFSET UNITYSDK_OFFSET(0xCE28BD0)
-#define CCDBFIGFKFB_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xCE293A0)
+#define CCDBFIGFKFB_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E1E70)
+#define CCDBFIGFKFB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD7E27E0)
+#define CCDBFIGFKFB_EHFLDBMLBPM_OFFSET UNITYSDK_OFFSET(0xD7E1E80)
+#define CCDBFIGFKFB_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xD7E2650)
 
-inline static constexpr unsigned int CCDBFIGFKFB_TypeDefinitionIndex = 76173;
+inline static constexpr unsigned int CCDBFIGFKFB_TypeDefinitionIndex = 77405;
 
 	class CCDBFIGFKFB : public ::System::Object
 	{

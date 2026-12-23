@@ -6,16 +6,16 @@ class CIEEHMBGEIF;
 class OFAKEFLLHNP;
 namespace RPG::Client { class GridFightElationLaughPointEquipComponent; }
 
-#define FPOBECHAGIL_CTOR_OFFSET UNITYSDK_OFFSET(0x16855DD0)
-#define FPOBECHAGIL_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0x16855EA0)
+#define FPOBECHAGIL_CTOR_OFFSET UNITYSDK_OFFSET(0x17354DC0)
+#define FPOBECHAGIL_PAMKOLICNOL_OFFSET UNITYSDK_OFFSET(0x17354E90)
 
-inline static constexpr unsigned int FPOBECHAGIL_TypeDefinitionIndex = 67189;
+inline static constexpr unsigned int FPOBECHAGIL_TypeDefinitionIndex = 68381;
 
 	class FPOBECHAGIL : public ::System::Object
 	{
 	public:
-		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x10
-		::RPG::Client::GridFightElationLaughPointEquipComponent* GFCOCDCKNLD; // 0x18
+		::RPG::Client::GridFightElationLaughPointEquipComponent* GFCOCDCKNLD; // 0x10
+		::CIEEHMBGEIF* IAFNNMFIMOI; // 0x18
 		::System::Void _ctor(::RPG::Client::GridFightElationLaughPointEquipComponent* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::GridFightElationLaughPointEquipComponent*))((::PBYTE)hIl2Cpp + FPOBECHAGIL_CTOR_OFFSET))(this, a1);

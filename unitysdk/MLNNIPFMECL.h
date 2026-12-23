@@ -5,10 +5,10 @@
 namespace RPG::Client { class NotifyHandler; }
 namespace System { class Object; }
 
-#define MLNNIPFMECL_CTOR_OFFSET UNITYSDK_OFFSET(0xC276F80)
-#define MLNNIPFMECL_INTERNALINVOKE_OFFSET UNITYSDK_OFFSET(0xC276F90)
+#define MLNNIPFMECL_CTOR_OFFSET UNITYSDK_OFFSET(0xCA08F40)
+#define MLNNIPFMECL_INTERNALINVOKE_OFFSET UNITYSDK_OFFSET(0xCA08F50)
 
-inline static constexpr unsigned int MLNNIPFMECL_TypeDefinitionIndex = 75259;
+inline static constexpr unsigned int MLNNIPFMECL_TypeDefinitionIndex = 76491;
 
 	class MLNNIPFMECL : public ::GMBPBAHKLDB
 	{

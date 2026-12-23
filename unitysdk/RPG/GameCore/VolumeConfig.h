@@ -6,12 +6,12 @@ namespace RPG::GameCore { class StageVolumeConfig; }
 namespace RPG::GameCore { class StageVolumeConfigV2WithTAData; }
 namespace RPG::GameCore { class VolumeConfig; }
 
-#define RPG_GAMECORE_VOLUMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA5460)
-#define RPG_GAMECORE_VOLUMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA5330)
+#define RPG_GAMECORE_VOLUMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4F430)
+#define RPG_GAMECORE_VOLUMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD4F300)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VolumeConfig_TypeDefinitionIndex = 19337;
+	inline static constexpr unsigned int VolumeConfig_TypeDefinitionIndex = 19964;
 
 	class VolumeConfig : public ::RPG::GameCore::JsonConfig
 	{

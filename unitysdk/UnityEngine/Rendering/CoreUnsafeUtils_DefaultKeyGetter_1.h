@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CoreUnsafeUtils_DefaultKeyGetter_1_TypeDefinitionIndex = 36406;
+	inline static constexpr unsigned int CoreUnsafeUtils_DefaultKeyGetter_1_TypeDefinitionIndex = 37164;
 
 	template <typename T>
 	struct alignas(4) CoreUnsafeUtils_DefaultKeyGetter_1

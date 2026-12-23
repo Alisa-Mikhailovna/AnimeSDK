@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_PC_OS_HOYOPLAYLOGINTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C5F60)
+#define MIHOYO_SDK_PC_OS_HOYOPLAYLOGINTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF07C50)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoPlayLoginType_TypeDefinitionIndex = 8500;
+	inline static constexpr unsigned int HoYoPlayLoginType_TypeDefinitionIndex = 8561;
 
 	class HoYoPlayLoginType : public ::System::Object
 	{

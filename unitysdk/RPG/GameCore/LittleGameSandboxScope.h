@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxScope_TypeDefinitionIndex = 19089;
+	inline static constexpr unsigned int LittleGameSandboxScope_TypeDefinitionIndex = 19709;
 
 	enum class LittleGameSandboxScope : ::System::Int32
 	{

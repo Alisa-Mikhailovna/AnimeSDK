@@ -4,18 +4,18 @@
 class GMABBKEMPNP;
 namespace System { class Object; }
 
-#define GMABBKEMPNP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7BB620)
-#define GMABBKEMPNP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7BB660)
-#define GMABBKEMPNP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7BB670)
+#define GMABBKEMPNP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206AA140)
+#define GMABBKEMPNP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206AA180)
+#define GMABBKEMPNP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206AA190)
 
-inline static constexpr unsigned int GMABBKEMPNP___c_TypeDefinitionIndex = 35012;
+inline static constexpr unsigned int GMABBKEMPNP___c_TypeDefinitionIndex = 35770;
 
 	class GMABBKEMPNP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16F40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2630);
 		}
 
 		static ::System::Void _cctor()

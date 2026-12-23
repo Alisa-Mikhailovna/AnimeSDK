@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTargetUnselectable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OBKNBDGNNGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC64FB20)
-#define OBKNBDGNNGL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC64FB50)
+#define OBKNBDGNNGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCE68360)
+#define OBKNBDGNNGL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE68390)
 
-inline static constexpr unsigned int OBKNBDGNNGL_TypeDefinitionIndex = 55856;
+inline static constexpr unsigned int OBKNBDGNNGL_TypeDefinitionIndex = 56985;
 
 	class OBKNBDGNNGL
 	{

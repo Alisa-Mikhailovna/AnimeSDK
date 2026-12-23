@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NIMPFIKCPKG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E1360)
-#define NIMPFIKCPKG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xC4E1320)
+#define NIMPFIKCPKG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC8E580)
+#define NIMPFIKCPKG_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xCC8E540)
 
-inline static constexpr unsigned int NIMPFIKCPKG_TypeDefinitionIndex = 58618;
+inline static constexpr unsigned int NIMPFIKCPKG_TypeDefinitionIndex = 59749;
 
 	class NIMPFIKCPKG : public ::System::Object
 	{

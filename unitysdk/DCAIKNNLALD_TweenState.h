@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DCAIKNNLALD_TweenState_TypeDefinitionIndex = 73350;
+inline static constexpr unsigned int DCAIKNNLALD_TweenState_TypeDefinitionIndex = 74561;
 
 	enum class DCAIKNNLALD_TweenState : ::System::Int32
 	{

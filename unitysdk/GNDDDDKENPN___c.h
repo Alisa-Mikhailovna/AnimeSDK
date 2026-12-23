@@ -6,35 +6,35 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define GNDDDDKENPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FECC170)
-#define GNDDDDKENPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FECC1B0)
-#define GNDDDDKENPN___C__REMOVEDIRECTORYREADONLYATTR_B__70_0_OFFSET UNITYSDK_OFFSET(0x1FECC1C0)
-#define GNDDDDKENPN___C__REMOVEDIRECTORYREADONLYATTR_B__70_1_OFFSET UNITYSDK_OFFSET(0x1FECC1D0)
-#define GNDDDDKENPN___C__SORTFILEBYNAME_B__103_0_OFFSET UNITYSDK_OFFSET(0x1FECC1E0)
+#define GNDDDDKENPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D9B500)
+#define GNDDDDKENPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D9B540)
+#define GNDDDDKENPN___C__REMOVEDIRECTORYREADONLYATTR_B__70_0_OFFSET UNITYSDK_OFFSET(0x20D9B550)
+#define GNDDDDKENPN___C__REMOVEDIRECTORYREADONLYATTR_B__70_1_OFFSET UNITYSDK_OFFSET(0x20D9B560)
+#define GNDDDDKENPN___C__SORTFILEBYNAME_B__103_0_OFFSET UNITYSDK_OFFSET(0x20D9B570)
 
-inline static constexpr unsigned int GNDDDDKENPN___c_TypeDefinitionIndex = 36235;
+inline static constexpr unsigned int GNDDDDKENPN___c_TypeDefinitionIndex = 36993;
 
 	class GNDDDDKENPN___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_3<::System::String*, ::System::String*, ::System::String*>** StaticGet___9__70_1()
-		{
-			return (::System::Action_3<::System::String*, ::System::String*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55370);
-		}
-
-		static ::System::Action_3<::System::String*, ::System::String*, ::System::String*>** StaticGet___9__70_0()
-		{
-			return (::System::Action_3<::System::String*, ::System::String*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55378);
-		}
-
 		static ::System::Comparison_1<::System::String*>** StaticGet___9__103_0()
 		{
-			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55380);
+			return (::System::Comparison_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32DD0);
+		}
+
+		static ::System::Action_3<::System::String*, ::System::String*, ::System::String*>** StaticGet___9__70_1()
+		{
+			return (::System::Action_3<::System::String*, ::System::String*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32DD8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55388);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32DE0);
+		}
+
+		static ::System::Action_3<::System::String*, ::System::String*, ::System::String*>** StaticGet___9__70_0()
+		{
+			return (::System::Action_3<::System::String*, ::System::String*, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32DE8);
 		}
 
 		static ::System::Void _cctor()

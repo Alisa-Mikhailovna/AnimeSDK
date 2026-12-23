@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/JOHLECDICBB.h"
 
-#define CKCNLNNFGCN_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3E94180)
-#define CKCNLNNFGCN_CTOR_OFFSET UNITYSDK_OFFSET(0x3E94180)
+#define CKCNLNNFGCN_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3EE1ED0)
+#define CKCNLNNFGCN_CTOR_OFFSET UNITYSDK_OFFSET(0x3EE1ED0)
 
-inline static constexpr unsigned int CKCNLNNFGCN_TypeDefinitionIndex = 6298;
+inline static constexpr unsigned int CKCNLNNFGCN_TypeDefinitionIndex = 6311;
 
 	struct alignas(4) CKCNLNNFGCN
 	{

@@ -7,19 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapProgressConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAPPROGRESSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA48390)
-#define RPG_GAMECORE_MAPPROGRESSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA47D00)
+#define RPG_GAMECORE_MAPPROGRESSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F2880)
+#define RPG_GAMECORE_MAPPROGRESSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8F21F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapProgressConfigRow_TypeDefinitionIndex = 14157;
+	inline static constexpr unsigned int MapProgressConfigRow_TypeDefinitionIndex = 14523;
 
 	class MapProgressConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::RPG::Client::TextID ProgressName; // 0x18
-		::RPG::GameCore::MapPregressShowType ID; // 0x28
+		::RPG::GameCore::MapPregressShowType ID; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID ProgressName; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MAPPROGRESSCONFIGROW_CTOR_OFFSET))(this);

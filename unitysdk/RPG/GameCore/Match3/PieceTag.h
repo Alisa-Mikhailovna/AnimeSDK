@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int PieceTag_TypeDefinitionIndex = 25345;
+	inline static constexpr unsigned int PieceTag_TypeDefinitionIndex = 26003;
 
 	enum class PieceTag : ::System::Int32
 	{

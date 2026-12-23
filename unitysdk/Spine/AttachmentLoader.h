@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int AttachmentLoader_TypeDefinitionIndex = 40580;
+	inline static constexpr unsigned int AttachmentLoader_TypeDefinitionIndex = 41239;
 
 	class AttachmentLoader
 	{

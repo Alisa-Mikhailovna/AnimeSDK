@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client::ActivityAlley { class AlleyPackGoodData; }
 
-#define HACBPONPEJB_CTOR_OFFSET UNITYSDK_OFFSET(0x16AF8770)
+#define HACBPONPEJB_CTOR_OFFSET UNITYSDK_OFFSET(0x17621E10)
 
-inline static constexpr unsigned int HACBPONPEJB_TypeDefinitionIndex = 76256;
+inline static constexpr unsigned int HACBPONPEJB_TypeDefinitionIndex = 77500;
 
 	class HACBPONPEJB : public ::System::Object
 	{

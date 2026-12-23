@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGDYNAMICBONE_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE7AB0)
+#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGDYNAMICBONE_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A8AD0)
 
 namespace RPG::Client::LittleGame::PingPong
 {
-	inline static constexpr unsigned int PingPongDynamicBone_TypeDefinitionIndex = 79008;
+	inline static constexpr unsigned int PingPongDynamicBone_TypeDefinitionIndex = 80253;
 
 	class PingPongDynamicBone : public ::UnityEngine::MonoBehaviour
 	{

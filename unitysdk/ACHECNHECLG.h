@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchOverrideController; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ACHECNHECLG_CTOR_OFFSET UNITYSDK_OFFSET(0xB786300)
-#define ACHECNHECLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB786330)
+#define ACHECNHECLG_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD0BA0)
+#define ACHECNHECLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAD0BD0)
 
-inline static constexpr unsigned int ACHECNHECLG_TypeDefinitionIndex = 56891;
+inline static constexpr unsigned int ACHECNHECLG_TypeDefinitionIndex = 58020;
 
 	class ACHECNHECLG
 	{

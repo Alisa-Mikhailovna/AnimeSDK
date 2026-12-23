@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOJIGSAWFRAMEIKBAKER_CCTOR_OFFSET UNITYSDK_OFFSET(0xE294710)
-#define RPG_CLIENT_MONOJIGSAWFRAMEIKBAKER_CTOR_OFFSET UNITYSDK_OFFSET(0xE294700)
+#define RPG_CLIENT_MONOJIGSAWFRAMEIKBAKER_CCTOR_OFFSET UNITYSDK_OFFSET(0xEC49620)
+#define RPG_CLIENT_MONOJIGSAWFRAMEIKBAKER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC49610)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoJigsawFrameIKBaker_TypeDefinitionIndex = 70555;
+	inline static constexpr unsigned int MonoJigsawFrameIKBaker_TypeDefinitionIndex = 71757;
 
 	class MonoJigsawFrameIKBaker : public ::UnityEngine::MonoBehaviour
 	{
@@ -21,7 +21,7 @@ namespace RPG::Client
 		::UnityEngine::Vector3 ANAHLJABNJF; // 0x28
 		static ::System::String** StaticGet_AnimatorPoseState()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "MonoJigsawFrameIKBaker")->GetStaticField(0x5A790);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "MonoJigsawFrameIKBaker")->GetStaticField(0x50200);
 		}
 
 		::System::Void _ctor()

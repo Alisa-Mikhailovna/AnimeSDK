@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::Formats::Alembic::Sdk { template <typename T> class PinnedList_1; }
 
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_ALEMBICMESH_SUBMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x2041D050)
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_ALEMBICMESH_SUBMESH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x2041EDF0)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_ALEMBICMESH_SUBMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x213145B0)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_ALEMBICMESH_SUBMESH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x21316350)
 
 namespace UnityEngine::Formats::Alembic::Importer
 {
-	inline static constexpr unsigned int AlembicMesh_Submesh_TypeDefinitionIndex = 46884;
+	inline static constexpr unsigned int AlembicMesh_Submesh_TypeDefinitionIndex = 47712;
 
 	class AlembicMesh_Submesh : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Char>* facesetName; // 0x10
-		::UnityEngine::Formats::Alembic::Sdk::PinnedList_1<::System::Int32>* indexes; // 0x18
+		::UnityEngine::Formats::Alembic::Sdk::PinnedList_1<::System::Int32>* indexes; // 0x10
+		::Il2CppArray<::System::Char>* facesetName; // 0x18
 		::System::Boolean update; // 0x20
 		::System::Void _ctor()
 		{

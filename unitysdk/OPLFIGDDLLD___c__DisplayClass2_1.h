@@ -4,12 +4,11 @@
 namespace RPG::GameCore { class ChimeraDuelStatusConfig; }
 namespace System { class Object; }
 
-#define OPLFIGDDLLD___C__DISPLAYCLASS2_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B51E0)
-#define OPLFIGDDLLD___C__DISPLAYCLASS2_1___TRYAPPLY_B__0_OFFSET UNITYSDK_OFFSET(0xC8B5260)
+#define OPLFIGDDLLD___C__DISPLAYCLASS2_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD0BEBF0)
+#define OPLFIGDDLLD___C__DISPLAYCLASS2_1___TRYAPPLY_B__0_OFFSET UNITYSDK_OFFSET(0xD0BEC70)
 
-inline static constexpr unsigned int OPLFIGDDLLD___c__DisplayClass2_1_TypeDefinitionIndex = 80197;
+inline static constexpr unsigned int OPLFIGDDLLD___c__DisplayClass2_1_TypeDefinitionIndex = 81778;
 
-	template <typename T>
 	class OPLFIGDDLLD___c__DisplayClass2_1 : public ::System::Object
 	{
 	public:

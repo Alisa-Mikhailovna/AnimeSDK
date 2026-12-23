@@ -5,11 +5,11 @@
 namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 
-#define PDFBDEEPPKF_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1DE3B4B0)
-#define PDFBDEEPPKF_CONVERT_OFFSET UNITYSDK_OFFSET(0x1DE3B400)
-#define PDFBDEEPPKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE3B090)
+#define PDFBDEEPPKF_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1ECA2E80)
+#define PDFBDEEPPKF_CONVERT_OFFSET UNITYSDK_OFFSET(0x1ECA2DD0)
+#define PDFBDEEPPKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA2A60)
 
-inline static constexpr unsigned int PDFBDEEPPKF_TypeDefinitionIndex = 44969;
+inline static constexpr unsigned int PDFBDEEPPKF_TypeDefinitionIndex = 45692;
 
 	class PDFBDEEPPKF : public ::System::Object
 	{

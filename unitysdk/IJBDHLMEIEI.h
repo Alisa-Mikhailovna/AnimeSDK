@@ -6,21 +6,21 @@ namespace RPG::Client { class Stage; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define IJBDHLMEIEI_CTOR_OFFSET UNITYSDK_OFFSET(0x17421450)
-#define IJBDHLMEIEI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174216E0)
-#define IJBDHLMEIEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174214C0)
-#define IJBDHLMEIEI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17421600)
-#define IJBDHLMEIEI_TICK_OFFSET UNITYSDK_OFFSET(0x17421730)
+#define IJBDHLMEIEI_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE9D50)
+#define IJBDHLMEIEI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBDE9FE0)
+#define IJBDHLMEIEI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDE9DC0)
+#define IJBDHLMEIEI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBDE9F00)
+#define IJBDHLMEIEI_TICK_OFFSET UNITYSDK_OFFSET(0xBDEA030)
 
-inline static constexpr unsigned int IJBDHLMEIEI_TypeDefinitionIndex = 59314;
+inline static constexpr unsigned int IJBDHLMEIEI_TypeDefinitionIndex = 60446;
 
 	class IJBDHLMEIEI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::Client::Stage* PKLNPNKEJOO; // 0x20
-		::System::String* FKFFINDOLOJ; // 0x28
-		::PIFNKBOOHNB* OFKGLJOAMLD; // 0x30
+		::PIFNKBOOHNB* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::Client::Stage* PKLNPNKEJOO; // 0x28
+		::System::String* FKFFINDOLOJ; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::PIFNKBOOHNB* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::PIFNKBOOHNB*))((::PBYTE)hIl2Cpp + IJBDHLMEIEI_CTOR_OFFSET))(this, a1, a2);

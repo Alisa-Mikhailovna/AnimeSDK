@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityFindTrotterConstValueRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYFINDTROTTERCONSTVALUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E574E40)
-#define RPG_GAMECORE_ACTIVITYFINDTROTTERCONSTVALUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5748C0)
+#define RPG_GAMECORE_ACTIVITYFINDTROTTERCONSTVALUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F40F870)
+#define RPG_GAMECORE_ACTIVITYFINDTROTTERCONSTVALUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F40F2F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityFindTrotterConstValueRow_TypeDefinitionIndex = 11664;
+	inline static constexpr unsigned int ActivityFindTrotterConstValueRow_TypeDefinitionIndex = 12027;
 
 	class ActivityFindTrotterConstValueRow : public ::System::Object
 	{

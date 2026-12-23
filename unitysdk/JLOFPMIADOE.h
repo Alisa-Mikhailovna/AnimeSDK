@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetPropInteractTriggerState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JLOFPMIADOE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7E300)
-#define JLOFPMIADOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA7E330)
+#define JLOFPMIADOE_CTOR_OFFSET UNITYSDK_OFFSET(0xC16D870)
+#define JLOFPMIADOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC16D8A0)
 
-inline static constexpr unsigned int JLOFPMIADOE_TypeDefinitionIndex = 59835;
+inline static constexpr unsigned int JLOFPMIADOE_TypeDefinitionIndex = 60969;
 
 	class JLOFPMIADOE
 	{

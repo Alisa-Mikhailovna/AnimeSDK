@@ -4,10 +4,10 @@
 class LMFOOOLDECA;
 class OMNJCDDMLHI;
 
-#define HBJFGFAFGDN_CTOR_OFFSET UNITYSDK_OFFSET(0x16B4CAA0)
-#define HBJFGFAFGDN_EXECUTE_OFFSET UNITYSDK_OFFSET(0x16B4CAB0)
+#define HBJFGFAFGDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1766E650)
+#define HBJFGFAFGDN_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1766E660)
 
-inline static constexpr unsigned int HBJFGFAFGDN_TypeDefinitionIndex = 80699;
+inline static constexpr unsigned int HBJFGFAFGDN_TypeDefinitionIndex = 82280;
 
 	class HBJFGFAFGDN : public ::System::Object
 	{

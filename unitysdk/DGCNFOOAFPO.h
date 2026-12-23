@@ -4,22 +4,22 @@
 #include "unitysdk/System/Object.h"
 class EKFMIDBJDIA;
 
-#define DGCNFOOAFPO_CTOR_OFFSET UNITYSDK_OFFSET(0xF415C60)
-#define DGCNFOOAFPO_GET_EVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF415C90)
-#define DGCNFOOAFPO_GET_MUTED_OFFSET UNITYSDK_OFFSET(0xF415C70)
-#define DGCNFOOAFPO_GET_RUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF415CA0)
-#define DGCNFOOAFPO_INVOKE_OFFSET UNITYSDK_OFFSET(0xF415CB0)
-#define DGCNFOOAFPO_SET_MUTED_OFFSET UNITYSDK_OFFSET(0xF415C80)
+#define DGCNFOOAFPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1035B960)
+#define DGCNFOOAFPO_GET_EVENTTYPE_OFFSET UNITYSDK_OFFSET(0x1035B990)
+#define DGCNFOOAFPO_GET_MUTED_OFFSET UNITYSDK_OFFSET(0x1035B970)
+#define DGCNFOOAFPO_GET_RUNTIMEID_OFFSET UNITYSDK_OFFSET(0x1035B9A0)
+#define DGCNFOOAFPO_INVOKE_OFFSET UNITYSDK_OFFSET(0x1035B9B0)
+#define DGCNFOOAFPO_SET_MUTED_OFFSET UNITYSDK_OFFSET(0x1035B980)
 
-inline static constexpr unsigned int DGCNFOOAFPO_TypeDefinitionIndex = 75258;
+inline static constexpr unsigned int DGCNFOOAFPO_TypeDefinitionIndex = 76490;
 
 	class DGCNFOOAFPO : public ::System::Object
 	{
 	public:
 		::System::Boolean _Muted_k__BackingField; // 0x10
 		::System::Byte _padding0[0x3];
-		::RPG::GameCore::EventType _EventType_k__BackingField; // 0x14
-		::System::UInt32 _RuntimeID_k__BackingField; // 0x18
+		::System::UInt32 _RuntimeID_k__BackingField; // 0x14
+		::RPG::GameCore::EventType _EventType_k__BackingField; // 0x18
 		::System::Void _ctor(::RPG::GameCore::EventType a1, ::System::UInt32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::EventType, ::System::UInt32))((::PBYTE)hIl2Cpp + DGCNFOOAFPO_CTOR_OFFSET))(this, a1, a2);

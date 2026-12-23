@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HADIEBGEOMM;
 
-#define FKMJCOHPKCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1677E310)
+#define FKMJCOHPKCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1726D530)
 
-inline static constexpr unsigned int FKMJCOHPKCG_TypeDefinitionIndex = 80924;
+inline static constexpr unsigned int FKMJCOHPKCG_TypeDefinitionIndex = 82829;
 
 	class FKMJCOHPKCG : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierEventFilterMask_TypeDefinitionIndex = 10517;
+	inline static constexpr unsigned int ModifierEventFilterMask_TypeDefinitionIndex = 10808;
 
 	enum class ModifierEventFilterMask : ::System::UInt16
 	{

@@ -3,10 +3,10 @@
 class OAKAGIALIDL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HACHMDMAFEO_CTOR_OFFSET UNITYSDK_OFFSET(0x16AF8780)
-#define HACHMDMAFEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AF87B0)
+#define HACHMDMAFEO_CTOR_OFFSET UNITYSDK_OFFSET(0x17621E20)
+#define HACHMDMAFEO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17621E50)
 
-inline static constexpr unsigned int HACHMDMAFEO_TypeDefinitionIndex = 56310;
+inline static constexpr unsigned int HACHMDMAFEO_TypeDefinitionIndex = 57439;
 
 	class HACHMDMAFEO
 	{

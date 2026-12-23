@@ -4,16 +4,16 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class Action; }
 
-#define OIEAECJBMNO_CTOR_OFFSET UNITYSDK_OFFSET(0xC736080)
+#define OIEAECJBMNO_CTOR_OFFSET UNITYSDK_OFFSET(0xCF64B90)
 
-inline static constexpr unsigned int OIEAECJBMNO_TypeDefinitionIndex = 73461;
+inline static constexpr unsigned int OIEAECJBMNO_TypeDefinitionIndex = 74672;
 
 	class OIEAECJBMNO : public ::System::Object
 	{
 	public:
 		::System::Action* BDMPBAPEBOH; // 0x10
-		::System::Single HKGPLKJOCDH; // 0x18
-		::UnityEngine::Vector3 BLBPHAKCCLL; // 0x1C
+		::UnityEngine::Vector3 BLBPHAKCCLL; // 0x18
+		::System::Single HKGPLKJOCDH; // 0x24
 		::UnityEngine::Vector3 GIFHGOPLGEO; // 0x28
 		::System::Void _ctor()
 		{

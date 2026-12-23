@@ -3,11 +3,11 @@
 namespace RPG::GameCore { class ModifyCurvePropGroupObjectState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JEKMCICEIIB_CTOR_OFFSET UNITYSDK_OFFSET(0xB986950)
-#define JEKMCICEIIB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB986980)
-#define JEKMCICEIIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9869C0)
+#define JEKMCICEIIB_CTOR_OFFSET UNITYSDK_OFFSET(0xC06AA20)
+#define JEKMCICEIIB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC06AA50)
+#define JEKMCICEIIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC06AA90)
 
-inline static constexpr unsigned int JEKMCICEIIB_TypeDefinitionIndex = 59470;
+inline static constexpr unsigned int JEKMCICEIIB_TypeDefinitionIndex = 60604;
 
 	class JEKMCICEIIB
 	{

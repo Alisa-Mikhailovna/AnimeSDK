@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CAMERALOOKATKEYFRAME_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F3490)
+#define CAMERALOOKATKEYFRAME_CTOR_OFFSET UNITYSDK_OFFSET(0xF3107C0)
 
-inline static constexpr unsigned int CameraLookatKeyFrame_TypeDefinitionIndex = 48310;
+inline static constexpr unsigned int CameraLookatKeyFrame_TypeDefinitionIndex = 49156;
 
 	class CameraLookatKeyFrame : public ::System::Object
 	{

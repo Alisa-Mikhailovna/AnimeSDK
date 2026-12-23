@@ -3,10 +3,10 @@
 #include "unitysdk/HCODNLKAGHK.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-#define GCHIOHGGHNE_CTOR_OFFSET UNITYSDK_OFFSET(0x168A7C90)
-#define GCHIOHGGHNE_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0x168A7C80)
+#define GCHIOHGGHNE_CTOR_OFFSET UNITYSDK_OFFSET(0x173EE030)
+#define GCHIOHGGHNE_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0x173EE020)
 
-inline static constexpr unsigned int GCHIOHGGHNE_TypeDefinitionIndex = 79326;
+inline static constexpr unsigned int GCHIOHGGHNE_TypeDefinitionIndex = 80571;
 
 	class GCHIOHGGHNE : public ::HCODNLKAGHK
 	{

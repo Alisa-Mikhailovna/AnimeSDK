@@ -3,19 +3,19 @@
 #include "unitysdk/RPG/GameCore/EventType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_GAMECORE_LEVELCOMBOCHANGEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xF1E5EE0)
-#define RPG_GAMECORE_LEVELCOMBOCHANGEEVENT_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF1E5E90)
-#define RPG_GAMECORE_LEVELCOMBOCHANGEEVENT_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF1E5E40)
+#define RPG_GAMECORE_LEVELCOMBOCHANGEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xFBAD7D0)
+#define RPG_GAMECORE_LEVELCOMBOCHANGEEVENT_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xFBAD780)
+#define RPG_GAMECORE_LEVELCOMBOCHANGEEVENT_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xFBAD730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelComboChangeEvent_TypeDefinitionIndex = 58036;
+	inline static constexpr unsigned int LevelComboChangeEvent_TypeDefinitionIndex = 59167;
 
 	class LevelComboChangeEvent : public ::System::Object
 	{
 	public:
-		::System::Int32 ComboGear; // 0x10
-		::System::Single DamageAddedRatio; // 0x14
+		::System::Single DamageAddedRatio; // 0x10
+		::System::Int32 ComboGear; // 0x14
 		::System::Single ComboBarRatio; // 0x18
 		::System::Void _ctor()
 		{

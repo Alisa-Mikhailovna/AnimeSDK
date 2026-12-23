@@ -5,12 +5,12 @@ class JNKPPLPLFOM;
 namespace RPG::Client { class WolfBroGunTargetProjectile; }
 namespace System { class String; }
 
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_FIRE_CTOR_OFFSET UNITYSDK_OFFSET(0xEF34AE0)
-#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_FIRE_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xEF34A60)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_FIRE_CTOR_OFFSET UNITYSDK_OFFSET(0xF92B450)
+#define RPG_CLIENT_WOLFBROGUNPLAYTARGETACTIONCONFIG_FIRE_EINKGFCBAJI_OFFSET UNITYSDK_OFFSET(0xF92B3D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_Fire_TypeDefinitionIndex = 70665;
+	inline static constexpr unsigned int WolfBroGunPlayTargetActionConfig_Fire_TypeDefinitionIndex = 71867;
 
 	class WolfBroGunPlayTargetActionConfig_Fire : public ::RPG::Client::WolfBroGunPlayTargetActionConfig
 	{

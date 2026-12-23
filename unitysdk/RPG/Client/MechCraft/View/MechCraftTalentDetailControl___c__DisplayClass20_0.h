@@ -7,19 +7,19 @@ namespace RPG::Client::MechCraft::View { class MechCraftTalentDetailControl; }
 namespace RPG::Client::MechCraft::ViewModel { class MechCraftTalentDetailViewModel; }
 namespace XLua { class LuaTable; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTDETAILCONTROL___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0F7C20)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTDETAILCONTROL___C__DISPLAYCLASS20_0___REFRESHCONTENT_B__0_OFFSET UNITYSDK_OFFSET(0xE0F85F0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTDETAILCONTROL___C__DISPLAYCLASS20_0___REFRESHCONTENT_B__1_OFFSET UNITYSDK_OFFSET(0xE0F8740)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTDETAILCONTROL___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA7C3B0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTDETAILCONTROL___C__DISPLAYCLASS20_0___REFRESHCONTENT_B__0_OFFSET UNITYSDK_OFFSET(0xEA7CD80)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTDETAILCONTROL___C__DISPLAYCLASS20_0___REFRESHCONTENT_B__1_OFFSET UNITYSDK_OFFSET(0xEA7CED0)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftTalentDetailControl___c__DisplayClass20_0_TypeDefinitionIndex = 82842;
+	inline static constexpr unsigned int MechCraftTalentDetailControl___c__DisplayClass20_0_TypeDefinitionIndex = 84750;
 
 	class MechCraftTalentDetailControl___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::MechCraft::View::MechCraftTalentDetailControl* __4__this; // 0x10
-		::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel* vm; // 0x18
+		::RPG::Client::MechCraft::ViewModel::MechCraftTalentDetailViewModel* vm; // 0x10
+		::RPG::Client::MechCraft::View::MechCraftTalentDetailControl* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTTALENTDETAILCONTROL___C__DISPLAYCLASS20_0_CTOR_OFFSET))(this);

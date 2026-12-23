@@ -9,12 +9,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyCollection_1; }
 
-#define NGLADGNHAML_CTOR_OFFSET UNITYSDK_OFFSET(0xC488850)
-#define NGLADGNHAML_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0xC489120)
-#define NGLADGNHAML_ENEILDHIDON_OFFSET UNITYSDK_OFFSET(0xC488DB0)
-#define NGLADGNHAML_JCLLIEODOAL_OFFSET UNITYSDK_OFFSET(0xC488860)
+#define NGLADGNHAML_CTOR_OFFSET UNITYSDK_OFFSET(0xCC31700)
+#define NGLADGNHAML_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0xCC31FD0)
+#define NGLADGNHAML_ENEILDHIDON_OFFSET UNITYSDK_OFFSET(0xCC31C60)
+#define NGLADGNHAML_JCLLIEODOAL_OFFSET UNITYSDK_OFFSET(0xCC31710)
 
-inline static constexpr unsigned int NGLADGNHAML_TypeDefinitionIndex = 77084;
+inline static constexpr unsigned int NGLADGNHAML_TypeDefinitionIndex = 78328;
 
 	class NGLADGNHAML : public ::System::Object
 	{

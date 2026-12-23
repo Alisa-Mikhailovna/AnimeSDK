@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HNEJCOLGHNN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D32400)
-#define HNEJCOLGHNN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16D326E0)
+#define HNEJCOLGHNN_CTOR_OFFSET UNITYSDK_OFFSET(0x17870150)
+#define HNEJCOLGHNN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17870430)
 
-inline static constexpr unsigned int HNEJCOLGHNN_TypeDefinitionIndex = 72118;
+inline static constexpr unsigned int HNEJCOLGHNN_TypeDefinitionIndex = 73331;
 
 	class HNEJCOLGHNN : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Int32>* FEECLLNNNLF; // 0x10
+		::System::Collections::Generic::List_1<::System::Int32>* KMNGCDGOEDH; // 0x10
 		::Il2CppArray<::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::System::Int32>*>*>* OABGIBHDCGE; // 0x18
-		::System::Collections::Generic::List_1<::System::Int32>* KMNGCDGOEDH; // 0x20
+		::Il2CppArray<::System::Int32>* FEECLLNNNLF; // 0x20
 		::System::Void _ctor(::Il2CppArray<::System::Int32>* a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::Int32>*, ::System::Int32))((::PBYTE)hIl2Cpp + HNEJCOLGHNN_CTOR_OFFSET))(this, a1, a2);

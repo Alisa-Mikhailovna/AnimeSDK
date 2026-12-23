@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityRealityShow
 {
-	inline static constexpr unsigned int RealityShowMedalIconSize_TypeDefinitionIndex = 84927;
+	inline static constexpr unsigned int RealityShowMedalIconSize_TypeDefinitionIndex = 87599;
 
 	enum class RealityShowMedalIconSize : ::System::Int32
 	{

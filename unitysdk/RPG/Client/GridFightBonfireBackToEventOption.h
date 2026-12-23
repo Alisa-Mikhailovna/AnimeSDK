@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/GridFightBonfireEventOption.h"
 
-#define RPG_CLIENT_GRIDFIGHTBONFIREBACKTOEVENTOPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDA7D720)
-#define RPG_CLIENT_GRIDFIGHTBONFIREBACKTOEVENTOPTION_GET_ISBACKTOEVENT_OFFSET UNITYSDK_OFFSET(0xDA7D930)
+#define RPG_CLIENT_GRIDFIGHTBONFIREBACKTOEVENTOPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE4089D0)
+#define RPG_CLIENT_GRIDFIGHTBONFIREBACKTOEVENTOPTION_GET_ISBACKTOEVENT_OFFSET UNITYSDK_OFFSET(0xE408BE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBonfireBackToEventOption_TypeDefinitionIndex = 65873;
+	inline static constexpr unsigned int GridFightBonfireBackToEventOption_TypeDefinitionIndex = 67061;
 
 	class GridFightBonfireBackToEventOption : public ::RPG::Client::GridFightBonfireEventOption
 	{

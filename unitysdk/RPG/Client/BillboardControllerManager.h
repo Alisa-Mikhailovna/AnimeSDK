@@ -4,22 +4,22 @@
 namespace RPG::Client { class BillboardController; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xD1E9E20)
-#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xD1E9B60)
-#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_REGIST_OFFSET UNITYSDK_OFFSET(0xD1E9C10)
-#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_UNREGIST_OFFSET UNITYSDK_OFFSET(0xD1E9D60)
-#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0xD1E9B20)
+#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xDB1F750)
+#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xDB1F490)
+#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_REGIST_OFFSET UNITYSDK_OFFSET(0xDB1F540)
+#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_UNREGIST_OFFSET UNITYSDK_OFFSET(0xDB1F690)
+#define RPG_CLIENT_BILLBOARDCONTROLLERMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0xDB1F450)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BillboardControllerManager_TypeDefinitionIndex = 72354;
+	inline static constexpr unsigned int BillboardControllerManager_TypeDefinitionIndex = 73569;
 
 	class BillboardControllerManager : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::RPG::Client::BillboardController*>** StaticGet_PJKKBCDKCGL()
 		{
-			return (::System::Collections::Generic::List_1<::RPG::Client::BillboardController*>**)UnitySDK::FromName("RPG.Client", "BillboardControllerManager")->GetStaticField(0x5B0C0);
+			return (::System::Collections::Generic::List_1<::RPG::Client::BillboardController*>**)UnitySDK::FromName("RPG.Client", "BillboardControllerManager")->GetStaticField(0x6B7E0);
 		}
 
 		::System::Void _ctor()

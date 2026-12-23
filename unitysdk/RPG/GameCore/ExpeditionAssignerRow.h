@@ -5,19 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ExpeditionAssignerRow; }
 
-#define RPG_GAMECORE_EXPEDITIONASSIGNERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89A710)
-#define RPG_GAMECORE_EXPEDITIONASSIGNERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E89A0D0)
+#define RPG_GAMECORE_EXPEDITIONASSIGNERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F72F500)
+#define RPG_GAMECORE_EXPEDITIONASSIGNERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F72EEC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionAssignerRow_TypeDefinitionIndex = 13337;
+	inline static constexpr unsigned int ExpeditionAssignerRow_TypeDefinitionIndex = 13703;
 
 	class ExpeditionAssignerRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 AssignerID; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID AssignerName; // 0x18
+		::RPG::Client::TextID AssignerName; // 0x10
+		::System::UInt32 AssignerID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_EXPEDITIONASSIGNERROW_CTOR_OFFSET))(this);

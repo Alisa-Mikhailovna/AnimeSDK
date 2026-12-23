@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/RegionVolume.h"
 
-#define RPG_CLIENT_RUNTIMEREGIONVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xEAEFFA0)
+#define RPG_CLIENT_RUNTIMEREGIONVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xF4ACA50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RuntimeRegionVolume_TypeDefinitionIndex = 63603;
+	inline static constexpr unsigned int RuntimeRegionVolume_TypeDefinitionIndex = 64780;
 
 	class RuntimeRegionVolume : public ::RPG::Client::RegionVolume
 	{

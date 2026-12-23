@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleCharacterExtendLayerConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FREESTYLECHARACTEREXTENDLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FDF90)
-#define RPG_GAMECORE_FREESTYLECHARACTEREXTENDLAYERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FDE90)
+#define RPG_GAMECORE_FREESTYLECHARACTEREXTENDLAYERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F793880)
+#define RPG_GAMECORE_FREESTYLECHARACTEREXTENDLAYERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F793780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleCharacterExtendLayerConfig_TypeDefinitionIndex = 16472;
+	inline static constexpr unsigned int FreeStyleCharacterExtendLayerConfig_TypeDefinitionIndex = 16903;
 
 	class FreeStyleCharacterExtendLayerConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int EAICarState_TypeDefinitionIndex = 43879;
+	inline static constexpr unsigned int EAICarState_TypeDefinitionIndex = 44537;
 
 	enum class EAICarState : ::System::Int32
 	{

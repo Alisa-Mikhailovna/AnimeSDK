@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CAPMMOEDEKG_CTOR_OFFSET UNITYSDK_OFFSET(0xCE05D80)
+#define CAPMMOEDEKG_CTOR_OFFSET UNITYSDK_OFFSET(0xD7A2690)
 
-inline static constexpr unsigned int CAPMMOEDEKG_TypeDefinitionIndex = 84047;
+inline static constexpr unsigned int CAPMMOEDEKG_TypeDefinitionIndex = 86707;
 
 	class CAPMMOEDEKG : public ::System::Object
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class LegacyConflictStateBinder; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_LEGACYCONFLICTSTATEBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E6B60)
-#define RPG_GAMECORE_LEGACYCONFLICTSTATEBINDER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9E6B70)
-#define RPG_GAMECORE_LEGACYCONFLICTSTATEBINDER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9E6B30)
+#define RPG_GAMECORE_LEGACYCONFLICTSTATEBINDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F890810)
+#define RPG_GAMECORE_LEGACYCONFLICTSTATEBINDER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F890820)
+#define RPG_GAMECORE_LEGACYCONFLICTSTATEBINDER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8907E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LegacyConflictStateBinder_TypeDefinitionIndex = 21377;
+	inline static constexpr unsigned int LegacyConflictStateBinder_TypeDefinitionIndex = 22024;
 
 	class LegacyConflictStateBinder : public ::RPG::GameCore::TaskConfig
 	{

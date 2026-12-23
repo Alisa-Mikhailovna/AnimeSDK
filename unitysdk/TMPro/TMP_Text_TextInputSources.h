@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_Text_TextInputSources_TypeDefinitionIndex = 45732;
+	inline static constexpr unsigned int TMP_Text_TextInputSources_TypeDefinitionIndex = 46560;
 
 	enum class TMP_Text_TextInputSources : ::System::Int32
 	{

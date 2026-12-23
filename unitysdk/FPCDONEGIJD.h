@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class RebuildPipeConfig; }
 
-#define FPCDONEGIJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC35D10)
+#define FPCDONEGIJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA5F40)
 
-inline static constexpr unsigned int FPCDONEGIJD_TypeDefinitionIndex = 44488;
+inline static constexpr unsigned int FPCDONEGIJD_TypeDefinitionIndex = 45146;
 
 	class FPCDONEGIJD : public ::System::Object
 	{

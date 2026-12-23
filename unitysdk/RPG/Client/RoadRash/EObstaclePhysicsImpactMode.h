@@ -3,7 +3,7 @@
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int EObstaclePhysicsImpactMode_TypeDefinitionIndex = 78193;
+	inline static constexpr unsigned int EObstaclePhysicsImpactMode_TypeDefinitionIndex = 79438;
 
 	enum class EObstaclePhysicsImpactMode : ::System::Int32
 	{

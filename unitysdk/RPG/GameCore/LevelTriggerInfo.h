@@ -7,12 +7,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelTriggerInfo; }
 
-#define RPG_GAMECORE_LEVELTRIGGERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA10820)
-#define RPG_GAMECORE_LEVELTRIGGERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA0C050)
+#define RPG_GAMECORE_LEVELTRIGGERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BA240)
+#define RPG_GAMECORE_LEVELTRIGGERINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F898010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelTriggerInfo_TypeDefinitionIndex = 17396;
+	inline static constexpr unsigned int LevelTriggerInfo_TypeDefinitionIndex = 18013;
 
 	class LevelTriggerInfo : public ::RPG::GameCore::JsonConfig
 	{

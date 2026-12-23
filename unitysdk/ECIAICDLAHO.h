@@ -7,18 +7,18 @@ class OHGIOJLKBJD;
 namespace System { class String; }
 namespace System { class Type; }
 
-#define ECIAICDLAHO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF15FA0)
-#define ECIAICDLAHO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1FF19BB0)
-#define ECIAICDLAHO_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FF19AE0)
+#define ECIAICDLAHO_CTOR_OFFSET UNITYSDK_OFFSET(0x20DED800)
+#define ECIAICDLAHO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x20DFF470)
+#define ECIAICDLAHO_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20DFF3A0)
 
-inline static constexpr unsigned int ECIAICDLAHO_TypeDefinitionIndex = 45356;
+inline static constexpr unsigned int ECIAICDLAHO_TypeDefinitionIndex = 46180;
 
 	class ECIAICDLAHO : public ::System::Object
 	{
 	public:
 		::HCHOPEJMBPP* FNDHDEOILCK; // 0x10
-		::System::Type* DNJCEPOHKGN; // 0x18
-		::OHGIOJLKBJD* CGFMKDGPGHP; // 0x20
+		::OHGIOJLKBJD* CGFMKDGPGHP; // 0x18
+		::System::Type* DNJCEPOHKGN; // 0x20
 		::System::Guid DKHNNMHCBPJ; // 0x28
 		::System::Void _ctor()
 		{

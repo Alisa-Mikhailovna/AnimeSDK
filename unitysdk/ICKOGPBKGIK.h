@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FMPCODLIOLG.h"
 
-#define ICKOGPBKGIK_CTOR_OFFSET UNITYSDK_OFFSET(0x16DFEC60)
+#define ICKOGPBKGIK_CTOR_OFFSET UNITYSDK_OFFSET(0x17942F20)
 
-inline static constexpr unsigned int ICKOGPBKGIK_TypeDefinitionIndex = 73281;
+inline static constexpr unsigned int ICKOGPBKGIK_TypeDefinitionIndex = 74492;
 
 	class ICKOGPBKGIK : public ::FMPCODLIOLG
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNavmapAreaConnectType_TypeDefinitionIndex = 17392;
+	inline static constexpr unsigned int LevelNavmapAreaConnectType_TypeDefinitionIndex = 18009;
 
 	enum class LevelNavmapAreaConnectType : ::System::Int32
 	{

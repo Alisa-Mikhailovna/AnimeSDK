@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class WaitAnimEvent; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITANIMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA5D80)
-#define RPG_GAMECORE_WAITANIMEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEA5D90)
-#define RPG_GAMECORE_WAITANIMEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA5D50)
+#define RPG_GAMECORE_WAITANIMEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4FD50)
+#define RPG_GAMECORE_WAITANIMEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD4FD60)
+#define RPG_GAMECORE_WAITANIMEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD4FD20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitAnimEvent_TypeDefinitionIndex = 23303;
+	inline static constexpr unsigned int WaitAnimEvent_TypeDefinitionIndex = 23951;
 
 	class WaitAnimEvent : public ::RPG::GameCore::TaskConfig
 	{

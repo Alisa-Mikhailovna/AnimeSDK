@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIStateCtrlStatus_TypeDefinitionIndex = 71069;
+	inline static constexpr unsigned int UIStateCtrlStatus_TypeDefinitionIndex = 72275;
 
 	enum class UIStateCtrlStatus : ::System::Int32
 	{

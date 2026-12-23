@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvNPCSetFrozen; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IPBMNDDMDAE_CTOR_OFFSET UNITYSDK_OFFSET(0xB851B30)
-#define IPBMNDDMDAE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB851B60)
+#define IPBMNDDMDAE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF23A10)
+#define IPBMNDDMDAE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF23A40)
 
-inline static constexpr unsigned int IPBMNDDMDAE_TypeDefinitionIndex = 53547;
+inline static constexpr unsigned int IPBMNDDMDAE_TypeDefinitionIndex = 54660;
 
 	class IPBMNDDMDAE
 	{

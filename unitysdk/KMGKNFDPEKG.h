@@ -6,23 +6,23 @@ namespace R3 { template <typename T> class Observable_1; }
 namespace R3 { template <typename T> class ReactiveProperty_1; }
 namespace System { class String; }
 
-#define KMGKNFDPEKG_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA0AF0)
-#define KMGKNFDPEKG_FJFGOONJFAP_OFFSET UNITYSDK_OFFSET(0xBDA09E0)
-#define KMGKNFDPEKG_GET_CLICKCOMMAND_OFFSET UNITYSDK_OFFSET(0xBDA0AE0)
-#define KMGKNFDPEKG_HHMDNILOCOL_OFFSET UNITYSDK_OFFSET(0xBDA0AA0)
-#define KMGKNFDPEKG_IHEFFDKFAOA_OFFSET UNITYSDK_OFFSET(0xBDA0A20)
-#define KMGKNFDPEKG_MJPCMPJLGMG_OFFSET UNITYSDK_OFFSET(0xBDA0A60)
+#define KMGKNFDPEKG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A4E00)
+#define KMGKNFDPEKG_FJFGOONJFAP_OFFSET UNITYSDK_OFFSET(0xC4A4CF0)
+#define KMGKNFDPEKG_GET_CLICKCOMMAND_OFFSET UNITYSDK_OFFSET(0xC4A4DF0)
+#define KMGKNFDPEKG_HHMDNILOCOL_OFFSET UNITYSDK_OFFSET(0xC4A4DB0)
+#define KMGKNFDPEKG_IHEFFDKFAOA_OFFSET UNITYSDK_OFFSET(0xC4A4D30)
+#define KMGKNFDPEKG_MJPCMPJLGMG_OFFSET UNITYSDK_OFFSET(0xC4A4D70)
 
-inline static constexpr unsigned int KMGKNFDPEKG_TypeDefinitionIndex = 84027;
+inline static constexpr unsigned int KMGKNFDPEKG_TypeDefinitionIndex = 86687;
 
 	class KMGKNFDPEKG : public ::System::Object
 	{
 	public:
-		::CEEGMMCFCBG* _ClickCommand_k__BackingField; // 0x10
-		::R3::ReactiveProperty_1<::System::String*>* HADHHFFPFIL; // 0x18
-		::R3::ReactiveProperty_1<::System::Boolean>* OOFAMMJEKLC; // 0x20
-		::R3::ReactiveProperty_1<::System::String*>* DFCELAPKGIB; // 0x28
-		::R3::ReactiveProperty_1<::System::String*>* FADILKPGCEM; // 0x30
+		::R3::ReactiveProperty_1<::System::String*>* DFCELAPKGIB; // 0x10
+		::R3::ReactiveProperty_1<::System::String*>* FADILKPGCEM; // 0x18
+		::CEEGMMCFCBG* _ClickCommand_k__BackingField; // 0x20
+		::R3::ReactiveProperty_1<::System::String*>* HADHHFFPFIL; // 0x28
+		::R3::ReactiveProperty_1<::System::Boolean>* OOFAMMJEKLC; // 0x30
 		::System::Void _ctor(::CEEGMMCFCBG* a1, ::System::String* a2, ::System::String* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::CEEGMMCFCBG*, ::System::String*, ::System::String*))((::PBYTE)hIl2Cpp + KMGKNFDPEKG_CTOR_OFFSET))(this, a1, a2, a3);

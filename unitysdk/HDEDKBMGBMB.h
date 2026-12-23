@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HDEDKBMGBMB_PEFLJDOKOIL_OFFSET UNITYSDK_OFFSET(0x3E98ED0)
+#define HDEDKBMGBMB_PEFLJDOKOIL_OFFSET UNITYSDK_OFFSET(0x3EE6C20)
 
-inline static constexpr unsigned int HDEDKBMGBMB_TypeDefinitionIndex = 6286;
+inline static constexpr unsigned int HDEDKBMGBMB_TypeDefinitionIndex = 6299;
 
 	struct alignas(4) HDEDKBMGBMB
 	{

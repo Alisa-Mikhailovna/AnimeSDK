@@ -4,14 +4,13 @@
 namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightEquipTrackQuickDressParam; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS28_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDAEF7A0)
-#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS28_1__ONBEFOREUSECONSUMABLEITEM_B__1_OFFSET UNITYSDK_OFFSET(0xDAEF7B0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS28_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE477870)
+#define RPG_CLIENT_GRIDFIGHTEQUIPTRACKDATA___C__DISPLAYCLASS28_1__ONBEFOREUSECONSUMABLEITEM_B__1_OFFSET UNITYSDK_OFFSET(0xE479D40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipTrackData___c__DisplayClass28_1_TypeDefinitionIndex = 67102;
+	inline static constexpr unsigned int GridFightEquipTrackData___c__DisplayClass28_1_TypeDefinitionIndex = 68294;
 
-	template <typename T>
 	class GridFightEquipTrackData___c__DisplayClass28_1 : public ::System::Object
 	{
 	public:

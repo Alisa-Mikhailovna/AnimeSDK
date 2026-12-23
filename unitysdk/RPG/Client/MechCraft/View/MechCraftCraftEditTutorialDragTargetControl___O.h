@@ -6,14 +6,14 @@ namespace System { template <typename T1, typename T2, typename T3> class Func_3
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftEditTutorialDragTargetControl___O_TypeDefinitionIndex = 82662;
+	inline static constexpr unsigned int MechCraftCraftEditTutorialDragTargetControl___O_TypeDefinitionIndex = 84572;
 
 	class MechCraftCraftEditTutorialDragTargetControl___O : public ::System::Object
 	{
 	public:
 		static ::System::Func_3<::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int>** StaticGet__0___Min()
 		{
-			return (::System::Func_3<::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>O")->GetStaticField(0x5F880);
+			return (::System::Func_3<::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int, ::UnityEngine::Vector2Int>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>O")->GetStaticField(0x5BDC0);
 		}
 
 	};

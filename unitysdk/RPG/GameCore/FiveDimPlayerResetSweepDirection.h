@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPlayerResetSweepDirection_TypeDefinitionIndex = 18695;
+	inline static constexpr unsigned int FiveDimPlayerResetSweepDirection_TypeDefinitionIndex = 19315;
 
 	enum class FiveDimPlayerResetSweepDirection : ::System::Int32
 	{

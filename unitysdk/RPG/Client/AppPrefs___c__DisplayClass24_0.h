@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_APPPREFS___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFEA550)
-#define RPG_CLIENT_APPPREFS___C__DISPLAYCLASS24_0__UPDATERECENTSERVER_B__0_OFFSET UNITYSDK_OFFSET(0xCFEAB30)
+#define RPG_CLIENT_APPPREFS___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8DAFF0)
+#define RPG_CLIENT_APPPREFS___C__DISPLAYCLASS24_0__UPDATERECENTSERVER_B__0_OFFSET UNITYSDK_OFFSET(0xD8DB5D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AppPrefs___c__DisplayClass24_0_TypeDefinitionIndex = 60628;
+	inline static constexpr unsigned int AppPrefs___c__DisplayClass24_0_TypeDefinitionIndex = 61765;
 
 	class AppPrefs___c__DisplayClass24_0 : public ::System::Object
 	{

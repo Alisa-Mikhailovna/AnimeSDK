@@ -6,25 +6,25 @@ namespace UnityEngine::ProBuilder::Poly2Tri { class DTSweepConstraint; }
 namespace UnityEngine::ProBuilder::Poly2Tri { class DelaunayTriangle; }
 namespace UnityEngine::ProBuilder::Poly2Tri { class TriangulationPoint; }
 
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_CLEAR_OFFSET UNITYSDK_OFFSET(0x20440BC0)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_ACTIVECONSTRAINT_OFFSET UNITYSDK_OFFSET(0x20439670)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_ACTIVENODE_OFFSET UNITYSDK_OFFSET(0x2043A630)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_ACTIVEPOINT_OFFSET UNITYSDK_OFFSET(0x20440B70)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_PRIMARYTRIANGLE_OFFSET UNITYSDK_OFFSET(0x2043BB50)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_SECONDARYTRIANGLE_OFFSET UNITYSDK_OFFSET(0x2043DF20)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_CLEAR_OFFSET UNITYSDK_OFFSET(0x21338140)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_ACTIVECONSTRAINT_OFFSET UNITYSDK_OFFSET(0x21330BC0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_ACTIVENODE_OFFSET UNITYSDK_OFFSET(0x21331B80)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_ACTIVEPOINT_OFFSET UNITYSDK_OFFSET(0x213380F0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_PRIMARYTRIANGLE_OFFSET UNITYSDK_OFFSET(0x213330A0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_SECONDARYTRIANGLE_OFFSET UNITYSDK_OFFSET(0x21335480)
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int DTSweepDebugContext_TypeDefinitionIndex = 39673;
+	inline static constexpr unsigned int DTSweepDebugContext_TypeDefinitionIndex = 40332;
 
 	class DTSweepDebugContext : public ::UnityEngine::ProBuilder::Poly2Tri::TriangulationDebugContext
 	{
 	public:
 		::UnityEngine::ProBuilder::Poly2Tri::AdvancingFrontNode* _activeNode; // 0x18
-		::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* _secondaryTriangle; // 0x20
-		::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* _activePoint; // 0x28
+		::UnityEngine::ProBuilder::Poly2Tri::TriangulationPoint* _activePoint; // 0x20
+		::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* _primaryTriangle; // 0x28
 		::UnityEngine::ProBuilder::Poly2Tri::DTSweepConstraint* _activeConstraint; // 0x30
-		::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* _primaryTriangle; // 0x38
+		::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* _secondaryTriangle; // 0x38
 		::System::Void set_PrimaryTriangle(::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::ProBuilder::Poly2Tri::DelaunayTriangle*))((::PBYTE)hIl2Cpp + UNITYENGINE_PROBUILDER_POLY2TRI_DTSWEEPDEBUGCONTEXT_SET_PRIMARYTRIANGLE_OFFSET))(this, a1);

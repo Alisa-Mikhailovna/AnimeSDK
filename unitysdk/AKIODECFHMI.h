@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define AKIODECFHMI_CTOR_OFFSET UNITYSDK_OFFSET(0x12DBAE50)
+#define AKIODECFHMI_CTOR_OFFSET UNITYSDK_OFFSET(0x16D2ED50)
 
-inline static constexpr unsigned int AKIODECFHMI_TypeDefinitionIndex = 56137;
+inline static constexpr unsigned int AKIODECFHMI_TypeDefinitionIndex = 57266;
 
 	class AKIODECFHMI : public ::System::Object
 	{

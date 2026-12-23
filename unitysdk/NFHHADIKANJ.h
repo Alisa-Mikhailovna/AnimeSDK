@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define NFHHADIKANJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC46D430)
+#define NFHHADIKANJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCC13CC0)
 
-inline static constexpr unsigned int NFHHADIKANJ_TypeDefinitionIndex = 69728;
+inline static constexpr unsigned int NFHHADIKANJ_TypeDefinitionIndex = 70929;
 
 	class NFHHADIKANJ : public ::System::Object
 	{
 	public:
-		::System::String* IsAppliedStr; // 0x10
-		::System::String* BuildRefID; // 0x18
+		::System::String* BuildRefID; // 0x10
+		::System::String* IsAppliedStr; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NFHHADIKANJ_CTOR_OFFSET))(this);

@@ -5,17 +5,17 @@ class FCOEMCEDLNL;
 class PLDMCDGDGNF;
 namespace RPG::GameCore { class TaskConfig; }
 
-#define PLDMCDGDGNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E50BE70)
-#define PLDMCDGDGNF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E50BE80)
-#define PLDMCDGDGNF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E50BE40)
+#define PLDMCDGDGNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3A5AD0)
+#define PLDMCDGDGNF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F3A5AE0)
+#define PLDMCDGDGNF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3A5AA0)
 
-inline static constexpr unsigned int PLDMCDGDGNF_TypeDefinitionIndex = 21799;
+inline static constexpr unsigned int PLDMCDGDGNF_TypeDefinitionIndex = 22446;
 
 	class PLDMCDGDGNF : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* NBICDNOLJCO; // 0x18
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* DAPMIHGAIOF; // 0x20
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* DAPMIHGAIOF; // 0x18
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* NBICDNOLJCO; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PLDMCDGDGNF_CTOR_OFFSET))(this);

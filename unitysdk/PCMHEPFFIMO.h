@@ -3,17 +3,18 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define PCMHEPFFIMO_AOLBPOLCJGJ_OFFSET UNITYSDK_OFFSET(0xC90DE90)
-#define PCMHEPFFIMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC90DF50)
-#define PCMHEPFFIMO_PJLGNEPKOGE_OFFSET UNITYSDK_OFFSET(0xC90DF00)
+#define PCMHEPFFIMO_AOLBPOLCJGJ_OFFSET UNITYSDK_OFFSET(0xD11EB00)
+#define PCMHEPFFIMO_CTOR_OFFSET UNITYSDK_OFFSET(0xD11EBC0)
+#define PCMHEPFFIMO_PJLGNEPKOGE_OFFSET UNITYSDK_OFFSET(0xD11EB70)
 
-inline static constexpr unsigned int PCMHEPFFIMO_TypeDefinitionIndex = 55442;
+inline static constexpr unsigned int PCMHEPFFIMO_TypeDefinitionIndex = 56571;
 
 	class PCMHEPFFIMO : public ::System::Object
 	{
 	public:
-		::System::Double CHHDAKCOACO; // 0x10
-		::System::UInt32 JIDLKIHJLFL; // 0x18
+		::System::UInt32 JIDLKIHJLFL; // 0x10
+		::System::Byte _padding0[0x4];
+		::System::Double CHHDAKCOACO; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PCMHEPFFIMO_CTOR_OFFSET))(this);

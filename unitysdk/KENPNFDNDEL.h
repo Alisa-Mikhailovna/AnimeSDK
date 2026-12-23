@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class EOABGMGNKGA;
 
-#define KENPNFDNDEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBC0ACB0)
-#define KENPNFDNDEL_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0xBC0ACC0)
+#define KENPNFDNDEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F7B30)
+#define KENPNFDNDEL_KEOKEELBKHI_OFFSET UNITYSDK_OFFSET(0xC2F7B40)
 
-inline static constexpr unsigned int KENPNFDNDEL_TypeDefinitionIndex = 60544;
+inline static constexpr unsigned int KENPNFDNDEL_TypeDefinitionIndex = 61680;
 
 	class KENPNFDNDEL : public ::System::Object
 	{

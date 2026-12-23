@@ -53,7 +53,7 @@
 #include "unitysdk/_PrivateImplementationDetails____StaticArrayInitTypeSize_998.h"
 namespace System { class String; }
 
-#define _PRIVATEIMPLEMENTATIONDETAILS__COMPUTESTRINGHASH_OFFSET UNITYSDK_OFFSET(0x1D1D3BB0)
+#define _PRIVATEIMPLEMENTATIONDETAILS__COMPUTESTRINGHASH_OFFSET UNITYSDK_OFFSET(0x1E0119B0)
 
 inline static constexpr unsigned int _PrivateImplementationDetails__TypeDefinitionIndex = 1717;
 

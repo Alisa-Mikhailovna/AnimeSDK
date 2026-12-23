@@ -3,10 +3,10 @@
 class FDLLLCJCOPH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DIPBBMJFMCF_CTOR_OFFSET UNITYSDK_OFFSET(0xF98C570)
-#define DIPBBMJFMCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF98C5A0)
+#define DIPBBMJFMCF_CTOR_OFFSET UNITYSDK_OFFSET(0x10A02E80)
+#define DIPBBMJFMCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10A02EB0)
 
-inline static constexpr unsigned int DIPBBMJFMCF_TypeDefinitionIndex = 56393;
+inline static constexpr unsigned int DIPBBMJFMCF_TypeDefinitionIndex = 57522;
 
 	class DIPBBMJFMCF
 	{

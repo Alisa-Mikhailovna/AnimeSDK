@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartBattleLevelGraphOperation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BMNFEEFMOEM_CTOR_OFFSET UNITYSDK_OFFSET(0xC73DC30)
-#define BMNFEEFMOEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC73DC60)
+#define BMNFEEFMOEM_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2B8E0)
+#define BMNFEEFMOEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE2B910)
 
-inline static constexpr unsigned int BMNFEEFMOEM_TypeDefinitionIndex = 59986;
+inline static constexpr unsigned int BMNFEEFMOEM_TypeDefinitionIndex = 61122;
 
 	class BMNFEEFMOEM
 	{

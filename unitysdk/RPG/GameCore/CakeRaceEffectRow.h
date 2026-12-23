@@ -8,25 +8,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceEffectRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKERACEEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E760B70)
-#define RPG_GAMECORE_CAKERACEEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7607A0)
+#define RPG_GAMECORE_CAKERACEEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F60F7D0)
+#define RPG_GAMECORE_CAKERACEEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F60F400)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceEffectRow_TypeDefinitionIndex = 11015;
+	inline static constexpr unsigned int CakeRaceEffectRow_TypeDefinitionIndex = 11347;
 
 	class CakeRaceEffectRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::CakeRaceRegionTag>* AllowRegionTagList; // 0x10
-		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x18
-		::Il2CppArray<::System::UInt32>* AllowSectionIndex; // 0x20
-		::System::String* EffectIcon; // 0x28
-		::Il2CppArray<::RPG::GameCore::CakeRaceRegionTag>* NotAllowRegionTagList; // 0x30
-		::System::String* AbilityJson; // 0x38
-		::System::UInt32 EffectID; // 0x40
+		::System::String* EffectIcon; // 0x10
+		::Il2CppArray<::System::UInt32>* AllowSectionIndex; // 0x18
+		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x20
+		::System::String* AbilityJson; // 0x28
+		::Il2CppArray<::RPG::GameCore::CakeRaceRegionTag>* AllowRegionTagList; // 0x30
+		::Il2CppArray<::RPG::GameCore::CakeRaceRegionTag>* NotAllowRegionTagList; // 0x38
+		::RPG::Client::TextID EffectDesc; // 0x40
+		::System::UInt32 EffectID; // 0x50
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID EffectDesc; // 0x48
 		::RPG::Client::TextID EffectName; // 0x58
 		::System::Void _ctor()
 		{

@@ -6,18 +6,18 @@ namespace RPG::Client { class RPGAnimationEvent; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Animation; }
 
-#define FJJDEHFCIIL_BCBKCCIEEGK_OFFSET UNITYSDK_OFFSET(0x1673CA90)
-#define FJJDEHFCIIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1673CBF0)
-#define FJJDEHFCIIL_HDPGCOKHMDC_OFFSET UNITYSDK_OFFSET(0x1673CAE0)
-#define FJJDEHFCIIL__ONBIND_OFFSET UNITYSDK_OFFSET(0x1673C530)
+#define FJJDEHFCIIL_BCBKCCIEEGK_OFFSET UNITYSDK_OFFSET(0x1722AB60)
+#define FJJDEHFCIIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1722ACC0)
+#define FJJDEHFCIIL_HDPGCOKHMDC_OFFSET UNITYSDK_OFFSET(0x1722ABB0)
+#define FJJDEHFCIIL__ONBIND_OFFSET UNITYSDK_OFFSET(0x1722A600)
 
-inline static constexpr unsigned int FJJDEHFCIIL_TypeDefinitionIndex = 73429;
+inline static constexpr unsigned int FJJDEHFCIIL_TypeDefinitionIndex = 74640;
 
 	class FJJDEHFCIIL : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x60
 		::RPG::Client::RPGAnimationEvent* MEDGLNFKGDC; // 0x68
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJJDEHFCIIL_CTOR_OFFSET))(this);

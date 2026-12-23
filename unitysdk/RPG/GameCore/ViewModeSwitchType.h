@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ViewModeSwitchType_TypeDefinitionIndex = 25142;
+	inline static constexpr unsigned int ViewModeSwitchType_TypeDefinitionIndex = 25799;
 
 	enum class ViewModeSwitchType : ::System::Int32
 	{

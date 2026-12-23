@@ -7,7 +7,7 @@ namespace Entitas { template <typename T> class Context_1; }
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int SnapshotProcessor_1_TypeDefinitionIndex = 37856;
+	inline static constexpr unsigned int SnapshotProcessor_1_TypeDefinitionIndex = 38516;
 
 	template <typename T>
 	class SnapshotProcessor_1 : public ::System::Object

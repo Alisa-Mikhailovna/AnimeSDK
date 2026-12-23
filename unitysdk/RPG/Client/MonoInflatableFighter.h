@@ -6,11 +6,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Collider; }
 
-#define RPG_CLIENT_MONOINFLATABLEFIGHTER_CTOR_OFFSET UNITYSDK_OFFSET(0xE2935B0)
+#define RPG_CLIENT_MONOINFLATABLEFIGHTER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC484C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoInflatableFighter_TypeDefinitionIndex = 70634;
+	inline static constexpr unsigned int MonoInflatableFighter_TypeDefinitionIndex = 71836;
 
 	class MonoInflatableFighter : public ::UnityEngine::MonoBehaviour
 	{

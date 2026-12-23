@@ -6,12 +6,12 @@ namespace RPG::GameCore { class FiveDimCameraFollowConfig; }
 namespace RPG::GameCore { class FiveDimCameraLensConfig; }
 namespace RPG::GameCore { class FourRotateVoxelCameraConfig; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F7710)
-#define RPG_GAMECORE_FOURROTATEVOXELCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F7630)
+#define RPG_GAMECORE_FOURROTATEVOXELCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78CE60)
+#define RPG_GAMECORE_FOURROTATEVOXELCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78CD80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelCameraConfig_TypeDefinitionIndex = 16904;
+	inline static constexpr unsigned int FourRotateVoxelCameraConfig_TypeDefinitionIndex = 17519;
 
 	class FourRotateVoxelCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

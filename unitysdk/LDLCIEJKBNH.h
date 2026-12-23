@@ -10,7 +10,7 @@
 class ALMFLCJCHKP;
 class FLDCOAJPMEP;
 class KHNIAFDBHCD;
-class LDLCIEJKBNH_OFMKBFBJDAO;
+class LDLCIEJKBNH_AALIGKBHAPN;
 class OMNJCDDMLHI;
 namespace RPG::Client { class MonoEffect; }
 namespace RPG::Client { class TriggerEffectParams; }
@@ -23,50 +23,50 @@ namespace System::Collections::Generic { template <typename T> class LinkedList_
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define LDLCIEJKBNH_APBDACELPEF_OFFSET UNITYSDK_OFFSET(0xBECEC70)
-#define LDLCIEJKBNH_BEIPHHKFHCK_OFFSET UNITYSDK_OFFSET(0xBED1A60)
-#define LDLCIEJKBNH_BGEBEKMJIPD_OFFSET UNITYSDK_OFFSET(0xBECE2C0)
-#define LDLCIEJKBNH_CPNEMOBKHEL_OFFSET UNITYSDK_OFFSET(0xBED08A0)
-#define LDLCIEJKBNH_CTOR_OFFSET UNITYSDK_OFFSET(0xBECCDF0)
-#define LDLCIEJKBNH_DPKGMOFJDPG_OFFSET UNITYSDK_OFFSET(0xBED0CA0)
-#define LDLCIEJKBNH_FNANPPAGLIF_OFFSET UNITYSDK_OFFSET(0xBED0390)
-#define LDLCIEJKBNH_GOPDCOOEBBA_OFFSET UNITYSDK_OFFSET(0xBECE850)
-#define LDLCIEJKBNH_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBECD400)
-#define LDLCIEJKBNH_HDBCOLDGNEI_OFFSET UNITYSDK_OFFSET(0xBECE110)
-#define LDLCIEJKBNH_INCHKLCPAOD_OFFSET UNITYSDK_OFFSET(0xBECCD90)
-#define LDLCIEJKBNH_JIJNOPCPOEF_OFFSET UNITYSDK_OFFSET(0xBECF410)
-#define LDLCIEJKBNH_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBECE270)
-#define LDLCIEJKBNH_JLIMIJFLOPO_OFFSET UNITYSDK_OFFSET(0xBECF990)
-#define LDLCIEJKBNH_KBMDPKFIHIH_1_OFFSET UNITYSDK_OFFSET(0xBED1C70)
-#define LDLCIEJKBNH_KBMDPKFIHIH_OFFSET UNITYSDK_OFFSET(0xBED1100)
-#define LDLCIEJKBNH_LGAAPOLJIMK_OFFSET UNITYSDK_OFFSET(0xBECCD80)
-#define LDLCIEJKBNH_LMDNLMIAEAP_OFFSET UNITYSDK_OFFSET(0xBED12F0)
-#define LDLCIEJKBNH_LPOBAPPMDAM_OFFSET UNITYSDK_OFFSET(0xBED0030)
-#define LDLCIEJKBNH_NJMOCEKCJPK_OFFSET UNITYSDK_OFFSET(0xBECE500)
-#define LDLCIEJKBNH_NMDDHCFBDMN_OFFSET UNITYSDK_OFFSET(0xBED09F0)
-#define LDLCIEJKBNH_OBFHLCLHHFN_OFFSET UNITYSDK_OFFSET(0xBED1D10)
-#define LDLCIEJKBNH_OCJHFIOFDIA_OFFSET UNITYSDK_OFFSET(0xBECF6E0)
-#define LDLCIEJKBNH_OHLPNMKCIFI_OFFSET UNITYSDK_OFFSET(0xBED0B30)
-#define LDLCIEJKBNH_OIPCIGEEIHL_OFFSET UNITYSDK_OFFSET(0xBECF020)
+#define LDLCIEJKBNH_APBDACELPEF_OFFSET UNITYSDK_OFFSET(0xC61B390)
+#define LDLCIEJKBNH_BEIPHHKFHCK_OFFSET UNITYSDK_OFFSET(0xC61E180)
+#define LDLCIEJKBNH_BGEBEKMJIPD_OFFSET UNITYSDK_OFFSET(0xC61AA50)
+#define LDLCIEJKBNH_CPNEMOBKHEL_OFFSET UNITYSDK_OFFSET(0xC61CFC0)
+#define LDLCIEJKBNH_CTOR_OFFSET UNITYSDK_OFFSET(0xC619570)
+#define LDLCIEJKBNH_DPKGMOFJDPG_OFFSET UNITYSDK_OFFSET(0xC61D3C0)
+#define LDLCIEJKBNH_FNANPPAGLIF_OFFSET UNITYSDK_OFFSET(0xC61CAB0)
+#define LDLCIEJKBNH_GOPDCOOEBBA_OFFSET UNITYSDK_OFFSET(0xC61AF70)
+#define LDLCIEJKBNH_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC619B90)
+#define LDLCIEJKBNH_HDBCOLDGNEI_OFFSET UNITYSDK_OFFSET(0xC61A8A0)
+#define LDLCIEJKBNH_INCHKLCPAOD_OFFSET UNITYSDK_OFFSET(0xC619510)
+#define LDLCIEJKBNH_JIJNOPCPOEF_OFFSET UNITYSDK_OFFSET(0xC61BB30)
+#define LDLCIEJKBNH_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC61AA00)
+#define LDLCIEJKBNH_JLIMIJFLOPO_OFFSET UNITYSDK_OFFSET(0xC61C0B0)
+#define LDLCIEJKBNH_KBMDPKFIHIH_1_OFFSET UNITYSDK_OFFSET(0xC61E390)
+#define LDLCIEJKBNH_KBMDPKFIHIH_OFFSET UNITYSDK_OFFSET(0xC61D820)
+#define LDLCIEJKBNH_LGAAPOLJIMK_OFFSET UNITYSDK_OFFSET(0xC619500)
+#define LDLCIEJKBNH_LMDNLMIAEAP_OFFSET UNITYSDK_OFFSET(0xC61DA10)
+#define LDLCIEJKBNH_LPOBAPPMDAM_OFFSET UNITYSDK_OFFSET(0xC61C750)
+#define LDLCIEJKBNH_NJMOCEKCJPK_OFFSET UNITYSDK_OFFSET(0xC61AC90)
+#define LDLCIEJKBNH_NMDDHCFBDMN_OFFSET UNITYSDK_OFFSET(0xC61D110)
+#define LDLCIEJKBNH_OBFHLCLHHFN_OFFSET UNITYSDK_OFFSET(0xC61E430)
+#define LDLCIEJKBNH_OCJHFIOFDIA_OFFSET UNITYSDK_OFFSET(0xC61BE00)
+#define LDLCIEJKBNH_OHLPNMKCIFI_OFFSET UNITYSDK_OFFSET(0xC61D250)
+#define LDLCIEJKBNH_OIPCIGEEIHL_OFFSET UNITYSDK_OFFSET(0xC61B740)
 
-inline static constexpr unsigned int LDLCIEJKBNH_TypeDefinitionIndex = 80545;
+inline static constexpr unsigned int LDLCIEJKBNH_TypeDefinitionIndex = 82126;
 
 	class LDLCIEJKBNH : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::ValueTuple_2<::System::Int32, ::System::String*>>* JFMJKAGKGPC; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::Int32, ::System::String*>, ::System::Collections::Generic::HashSet_1<::System::UInt32>*>* AJKKAKMLHND; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::MonoEffect*, ::System::UInt32>* IJEJEGFJACH; // 0x20
-		::KHNIAFDBHCD* HMKJADKFFEF; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::LinkedListNode_1<::RPG::Client::MonoEffect*>*>* CGHPJDOGGAG; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::LittleGame::ChenLing::ChenLingEffectRemoveReason>* MOPAAKDPILE; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::ValueTuple_2<::RPG::GameCore::ChenLingBattleEffectConfig*, ::System::Int32>>* AHDCNHCPKAP; // 0x40
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::Int32, ::System::String*>, ::System::Collections::Generic::HashSet_1<::RPG::Client::MonoEffect*>*>* DJKCDMJGLIP; // 0x48
-		::System::Collections::Generic::List_1<::System::UInt32>* GGLCDLGHDLL; // 0x50
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::TriggerEffectParamsRef>* NEBGLFDCODO; // 0x58
-		::OMNJCDDMLHI* FKINCGODJEP; // 0x60
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::Int32, ::System::String*>, ::System::Collections::Generic::LinkedList_1<::RPG::Client::MonoEffect*>*>* NKDNNHIPHFF; // 0x68
-		::System::Collections::Generic::List_1<::System::UInt32>* GIFBCMHFGFM; // 0x70
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::Int32, ::System::String*>, ::System::Collections::Generic::HashSet_1<::System::UInt32>*>* AJKKAKMLHND; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* GIFBCMHFGFM; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::Int32, ::System::String*>, ::System::Collections::Generic::LinkedList_1<::RPG::Client::MonoEffect*>*>* NKDNNHIPHFF; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::LinkedListNode_1<::RPG::Client::MonoEffect*>*>* CGHPJDOGGAG; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::LittleGame::ChenLing::ChenLingEffectRemoveReason>* MOPAAKDPILE; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::Int32, ::System::String*>, ::System::Collections::Generic::HashSet_1<::RPG::Client::MonoEffect*>*>* DJKCDMJGLIP; // 0x38
+		::System::Collections::Generic::List_1<::System::UInt32>* GGLCDLGHDLL; // 0x40
+		::OMNJCDDMLHI* FKINCGODJEP; // 0x48
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::ValueTuple_2<::RPG::GameCore::ChenLingBattleEffectConfig*, ::System::Int32>>* AHDCNHCPKAP; // 0x50
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::ValueTuple_2<::System::Int32, ::System::String*>>* JFMJKAGKGPC; // 0x58
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::MonoEffect*, ::System::UInt32>* IJEJEGFJACH; // 0x60
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::TriggerEffectParamsRef>* NEBGLFDCODO; // 0x68
+		::KHNIAFDBHCD* HMKJADKFFEF; // 0x70
 		::System::Boolean PPIGLCIEIIM; // 0x78
 		::System::Void _ctor(::OMNJCDDMLHI* a1)
 		{
@@ -93,9 +93,9 @@ inline static constexpr unsigned int LDLCIEJKBNH_TypeDefinitionIndex = 80545;
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::FixPoint))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_JLANKNHFKCN_OFFSET))(this, a1);
 		}
 
-		::RPG::Client::MonoEffect* BGEBEKMJIPD(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_OFMKBFBJDAO* a3)
+		::RPG::Client::MonoEffect* BGEBEKMJIPD(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_AALIGKBHAPN* a3)
 		{
-			return ((::RPG::Client::MonoEffect*(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_OFMKBFBJDAO*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_BGEBEKMJIPD_OFFSET))(this, a1, a2, a3);
+			return ((::RPG::Client::MonoEffect*(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_AALIGKBHAPN*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_BGEBEKMJIPD_OFFSET))(this, a1, a2, a3);
 		}
 
 		::System::Void JIJNOPCPOEF(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::RPG::Client::MonoEffect* a3)
@@ -103,9 +103,9 @@ inline static constexpr unsigned int LDLCIEJKBNH_TypeDefinitionIndex = 80545;
 			return ((::System::Void(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::RPG::Client::MonoEffect*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_JIJNOPCPOEF_OFFSET))(this, a1, a2, a3);
 		}
 
-		::System::Void LPOBAPPMDAM(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_OFMKBFBJDAO* a3)
+		::System::Void LPOBAPPMDAM(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_AALIGKBHAPN* a3)
 		{
-			return ((::System::Void(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_OFMKBFBJDAO*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_LPOBAPPMDAM_OFFSET))(this, a1, a2, a3);
+			return ((::System::Void(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_AALIGKBHAPN*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_LPOBAPPMDAM_OFFSET))(this, a1, a2, a3);
 		}
 
 		::System::Void FNANPPAGLIF(::RPG::Client::MonoEffect* a1)
@@ -148,9 +148,9 @@ inline static constexpr unsigned int LDLCIEJKBNH_TypeDefinitionIndex = 80545;
 			return ((::System::Void(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::RPG::Client::MonoEffect*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_OCJHFIOFDIA_OFFSET))(this, a1, a2, a3);
 		}
 
-		::RPG::Client::TriggerEffectParamsRef GOPDCOOEBBA(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_OFMKBFBJDAO* a3)
+		::RPG::Client::TriggerEffectParamsRef GOPDCOOEBBA(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_AALIGKBHAPN* a3)
 		{
-			return ((::RPG::Client::TriggerEffectParamsRef(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_OFMKBFBJDAO*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_GOPDCOOEBBA_OFFSET))(this, a1, a2, a3);
+			return ((::RPG::Client::TriggerEffectParamsRef(*)(::PVOID, ::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_AALIGKBHAPN*))((::PBYTE)hIl2Cpp + LDLCIEJKBNH_GOPDCOOEBBA_OFFSET))(this, a1, a2, a3);
 		}
 
 		::System::Void BEIPHHKFHCK(::RPG::Client::MonoEffect* a1)

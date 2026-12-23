@@ -5,22 +5,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightPetPalEffHandbookConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTPETPALEFFHANDBOOKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E949190)
-#define RPG_GAMECORE_GRIDFIGHTPETPALEFFHANDBOOKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E948EB0)
+#define RPG_GAMECORE_GRIDFIGHTPETPALEFFHANDBOOKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D9400)
+#define RPG_GAMECORE_GRIDFIGHTPETPALEFFHANDBOOKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7D9120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPetPalEffHandbookConfigRow_TypeDefinitionIndex = 13578;
+	inline static constexpr unsigned int GridFightPetPalEffHandbookConfigRow_TypeDefinitionIndex = 13944;
 
 	class GridFightPetPalEffHandbookConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* PetPalEffList; // 0x10
-		::System::UInt32 PetPalID; // 0x18
-		::System::UInt32 CategoryID; // 0x1C
-		::RPG::Client::TextID GroupDesc; // 0x20
+		::RPG::Client::TextID GroupDesc; // 0x18
+		::System::UInt32 GroupID; // 0x28
+		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID CategoryDesc; // 0x30
-		::System::UInt32 GroupID; // 0x40
+		::System::UInt32 CategoryID; // 0x40
+		::System::UInt32 PetPalID; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTPETPALEFFHANDBOOKCONFIGROW_CTOR_OFFSET))(this);

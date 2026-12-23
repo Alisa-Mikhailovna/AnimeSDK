@@ -4,12 +4,12 @@
 class FBNGHMHHHLL;
 namespace RPG::Client { class GridFightTrait; }
 
-#define RPG_CLIENT_GRIDFIGHTSETTLERECORD___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC71B50)
-#define RPG_CLIENT_GRIDFIGHTSETTLERECORD___C__DISPLAYCLASS47_0___SYNCTEAM_B__0_OFFSET UNITYSDK_OFFSET(0xDC795A0)
+#define RPG_CLIENT_GRIDFIGHTSETTLERECORD___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6193E0)
+#define RPG_CLIENT_GRIDFIGHTSETTLERECORD___C__DISPLAYCLASS47_0___SYNCTEAM_B__0_OFFSET UNITYSDK_OFFSET(0xE61BB80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSettleRecord___c__DisplayClass47_0_TypeDefinitionIndex = 66920;
+	inline static constexpr unsigned int GridFightSettleRecord___c__DisplayClass47_0_TypeDefinitionIndex = 68113;
 
 	class GridFightSettleRecord___c__DisplayClass47_0 : public ::System::Object
 	{

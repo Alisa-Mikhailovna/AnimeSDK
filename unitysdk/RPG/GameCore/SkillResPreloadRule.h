@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillResPreloadRule_TypeDefinitionIndex = 18350;
+	inline static constexpr unsigned int SkillResPreloadRule_TypeDefinitionIndex = 18970;
 
 	enum class SkillResPreloadRule : ::System::Int32
 	{

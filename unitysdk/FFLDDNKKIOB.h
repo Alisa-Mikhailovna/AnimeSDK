@@ -4,15 +4,15 @@
 class DIDMPBAABII;
 namespace RPG::GameCore { class FiveDimMusicDirectorComponentConfig; }
 
-#define FFLDDNKKIOB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC31C80)
+#define FFLDDNKKIOB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA1EC0)
 
-inline static constexpr unsigned int FFLDDNKKIOB_TypeDefinitionIndex = 44383;
+inline static constexpr unsigned int FFLDDNKKIOB_TypeDefinitionIndex = 45041;
 
 	class FFLDDNKKIOB : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FiveDimMusicDirectorComponentConfig* EABKOHGCHFP; // 0x10
-		::DIDMPBAABII* MEPFOEEGBEA; // 0x18
+		::DIDMPBAABII* MEPFOEEGBEA; // 0x10
+		::RPG::GameCore::FiveDimMusicDirectorComponentConfig* EABKOHGCHFP; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FFLDDNKKIOB_CTOR_OFFSET))(this);

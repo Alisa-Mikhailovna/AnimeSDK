@@ -4,9 +4,9 @@
 class AkCallbackManager_BGMCallback;
 namespace System { class Object; }
 
-#define AKCALLBACKMANAGER_BGMCALLBACKPACKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x2082F0A0)
+#define AKCALLBACKMANAGER_BGMCALLBACKPACKAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x21725D60)
 
-inline static constexpr unsigned int AkCallbackManager_BGMCallbackPackage_TypeDefinitionIndex = 45904;
+inline static constexpr unsigned int AkCallbackManager_BGMCallbackPackage_TypeDefinitionIndex = 46732;
 
 	class AkCallbackManager_BGMCallbackPackage : public ::System::Object
 	{

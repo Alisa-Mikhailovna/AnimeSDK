@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FloatMessageType_TypeDefinitionIndex = 25091;
+	inline static constexpr unsigned int FloatMessageType_TypeDefinitionIndex = 25747;
 
 	enum class FloatMessageType : ::System::Int32
 	{

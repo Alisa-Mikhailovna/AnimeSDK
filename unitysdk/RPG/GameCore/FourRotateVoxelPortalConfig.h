@@ -7,13 +7,13 @@ namespace RPG::GameCore { class FourRotateVoxelPortalConfig; }
 namespace RPG::GameCore { class FourRotateVoxelPortalTarget; }
 namespace RPG::GameCore { class PropButtonConfig; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELPORTALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FB4B0)
-#define RPG_GAMECORE_FOURROTATEVOXELPORTALCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8FB4C0)
-#define RPG_GAMECORE_FOURROTATEVOXELPORTALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FB480)
+#define RPG_GAMECORE_FOURROTATEVOXELPORTALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F790D90)
+#define RPG_GAMECORE_FOURROTATEVOXELPORTALCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F790DA0)
+#define RPG_GAMECORE_FOURROTATEVOXELPORTALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F790D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelPortalConfig_TypeDefinitionIndex = 16918;
+	inline static constexpr unsigned int FourRotateVoxelPortalConfig_TypeDefinitionIndex = 17533;
 
 	class FourRotateVoxelPortalConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

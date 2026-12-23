@@ -4,18 +4,18 @@
 class IHBOLKMEEMG;
 namespace System { class Object; }
 
-#define IHBOLKMEEMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F97A890)
-#define IHBOLKMEEMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F97A8D0)
-#define IHBOLKMEEMG___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x1F97A8E0)
+#define IHBOLKMEEMG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208502E0)
+#define IHBOLKMEEMG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20850320)
+#define IHBOLKMEEMG___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x20850330)
 
-inline static constexpr unsigned int IHBOLKMEEMG___c_TypeDefinitionIndex = 28052;
+inline static constexpr unsigned int IHBOLKMEEMG___c_TypeDefinitionIndex = 28770;
 
 	class IHBOLKMEEMG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BB50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32A30);
 		}
 
 		static ::System::Void _cctor()

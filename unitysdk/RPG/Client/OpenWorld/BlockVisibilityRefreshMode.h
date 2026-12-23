@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int BlockVisibilityRefreshMode_TypeDefinitionIndex = 76050;
+	inline static constexpr unsigned int BlockVisibilityRefreshMode_TypeDefinitionIndex = 77282;
 
 	enum class BlockVisibilityRefreshMode : ::System::Int32
 	{

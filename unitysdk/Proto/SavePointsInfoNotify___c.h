@@ -4,20 +4,20 @@
 namespace Proto { class SavePointsInfoNotify; }
 namespace System { class Object; }
 
-#define PROTO_SAVEPOINTSINFONOTIFY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2E1030)
-#define PROTO_SAVEPOINTSINFONOTIFY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2E1070)
-#define PROTO_SAVEPOINTSINFONOTIFY___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F2E1080)
+#define PROTO_SAVEPOINTSINFONOTIFY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201A98A0)
+#define PROTO_SAVEPOINTSINFONOTIFY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201A98E0)
+#define PROTO_SAVEPOINTSINFONOTIFY___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x201A98F0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int SavePointsInfoNotify___c_TypeDefinitionIndex = 34943;
+	inline static constexpr unsigned int SavePointsInfoNotify___c_TypeDefinitionIndex = 35701;
 
 	class SavePointsInfoNotify___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x51F20);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2FAC0);
 		}
 
 		static ::System::Void _cctor()

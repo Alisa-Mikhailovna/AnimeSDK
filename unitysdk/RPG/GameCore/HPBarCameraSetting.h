@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HPBarCameraSetting; }
 
-#define RPG_GAMECORE_HPBARCAMERASETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9652A0)
-#define RPG_GAMECORE_HPBARCAMERASETTING_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9650D0)
+#define RPG_GAMECORE_HPBARCAMERASETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F83EED0)
+#define RPG_GAMECORE_HPBARCAMERASETTING_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F83ED20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HPBarCameraSetting_TypeDefinitionIndex = 17323;
+	inline static constexpr unsigned int HPBarCameraSetting_TypeDefinitionIndex = 17940;
 
 	class HPBarCameraSetting : public ::RPG::GameCore::JsonConfig
 	{

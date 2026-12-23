@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PumanHuntTriggerEscapeEvent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IJNLKOIDIDC_CTOR_OFFSET UNITYSDK_OFFSET(0x17444230)
-#define IJNLKOIDIDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17444260)
+#define IJNLKOIDIDC_CTOR_OFFSET UNITYSDK_OFFSET(0xBE12AC0)
+#define IJNLKOIDIDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE12AF0)
 
-inline static constexpr unsigned int IJNLKOIDIDC_TypeDefinitionIndex = 54350;
+inline static constexpr unsigned int IJNLKOIDIDC_TypeDefinitionIndex = 55479;
 
 	class IJNLKOIDIDC
 	{

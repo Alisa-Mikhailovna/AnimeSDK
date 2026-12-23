@@ -5,10 +5,10 @@ class KJHIAECCGBD;
 namespace MiHoYo::SDK { class JSONNode; }
 namespace System { class String; }
 
-#define KJHIAECCGBD_CTOR_OFFSET UNITYSDK_OFFSET(0xBCEDAC0)
-#define KJHIAECCGBD_MPGEGIHLLLE_OFFSET UNITYSDK_OFFSET(0xBCED4D0)
+#define KJHIAECCGBD_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E7F90)
+#define KJHIAECCGBD_MPGEGIHLLLE_OFFSET UNITYSDK_OFFSET(0xC3E79A0)
 
-inline static constexpr unsigned int KJHIAECCGBD_TypeDefinitionIndex = 68678;
+inline static constexpr unsigned int KJHIAECCGBD_TypeDefinitionIndex = 69879;
 
 	class KJHIAECCGBD : public ::System::Object
 	{

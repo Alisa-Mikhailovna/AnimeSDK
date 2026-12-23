@@ -4,7 +4,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int NonGenericListFormatter_1_TypeDefinitionIndex = 7411;
+	inline static constexpr unsigned int NonGenericListFormatter_1_TypeDefinitionIndex = 7424;
 
 	template <typename T>
 	class NonGenericListFormatter_1 : public ::System::Object

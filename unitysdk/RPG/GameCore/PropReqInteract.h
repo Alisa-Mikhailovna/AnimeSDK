@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PropReqInteract; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PROPREQINTERACT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6B700)
-#define RPG_GAMECORE_PROPREQINTERACT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB6B730)
-#define RPG_GAMECORE_PROPREQINTERACT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6B6B0)
+#define RPG_GAMECORE_PROPREQINTERACT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA43460)
+#define RPG_GAMECORE_PROPREQINTERACT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA43490)
+#define RPG_GAMECORE_PROPREQINTERACT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA43410)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropReqInteract_TypeDefinitionIndex = 22731;
+	inline static constexpr unsigned int PropReqInteract_TypeDefinitionIndex = 23378;
 
 	class PropReqInteract : public ::RPG::GameCore::TaskConfig
 	{

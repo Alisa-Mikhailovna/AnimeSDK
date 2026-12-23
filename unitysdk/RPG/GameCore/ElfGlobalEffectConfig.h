@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfGlobalEffectConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELFGLOBALEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E873F20)
-#define RPG_GAMECORE_ELFGLOBALEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E873DF0)
+#define RPG_GAMECORE_ELFGLOBALEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7090B0)
+#define RPG_GAMECORE_ELFGLOBALEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F708F80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfGlobalEffectConfig_TypeDefinitionIndex = 18616;
+	inline static constexpr unsigned int ElfGlobalEffectConfig_TypeDefinitionIndex = 19236;
 
 	class ElfGlobalEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/Entitas/Systems.h"
 class MDOLOOKKHJM;
 
-#define FLAINONONFA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7A4690)
+#define FLAINONONFA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5E7740)
 
-inline static constexpr unsigned int FLAINONONFA_TypeDefinitionIndex = 38121;
+inline static constexpr unsigned int FLAINONONFA_TypeDefinitionIndex = 38781;
 
 	class FLAINONONFA : public ::Entitas::Systems
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class BaseAdventureCameraLookAt; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DCNGKJFOJEC_CTOR_OFFSET UNITYSDK_OFFSET(0xEE0D3A0)
-#define DCNGKJFOJEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE0D3D0)
+#define DCNGKJFOJEC_CTOR_OFFSET UNITYSDK_OFFSET(0xF875E60)
+#define DCNGKJFOJEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF875E90)
 
-inline static constexpr unsigned int DCNGKJFOJEC_TypeDefinitionIndex = 56043;
+inline static constexpr unsigned int DCNGKJFOJEC_TypeDefinitionIndex = 57172;
 
 	class DCNGKJFOJEC
 	{

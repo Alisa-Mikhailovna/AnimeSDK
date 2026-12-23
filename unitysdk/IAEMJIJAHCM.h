@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IAEMJIJAHCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0CBC00)
+#define IAEMJIJAHCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF51E30)
 
-inline static constexpr unsigned int IAEMJIJAHCM_TypeDefinitionIndex = 25511;
+inline static constexpr unsigned int IAEMJIJAHCM_TypeDefinitionIndex = 26169;
 
 	class IAEMJIJAHCM : public ::System::Attribute
 	{

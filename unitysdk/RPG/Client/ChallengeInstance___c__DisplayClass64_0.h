@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class IGLLJCAMGMO;
 
-#define RPG_CLIENT_CHALLENGEINSTANCE___C__DISPLAYCLASS64_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD2EECC0)
-#define RPG_CLIENT_CHALLENGEINSTANCE___C__DISPLAYCLASS64_0__REFRESHCHALLENGETARGET_B__0_OFFSET UNITYSDK_OFFSET(0xD2EFAC0)
+#define RPG_CLIENT_CHALLENGEINSTANCE___C__DISPLAYCLASS64_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC24BC0)
+#define RPG_CLIENT_CHALLENGEINSTANCE___C__DISPLAYCLASS64_0__REFRESHCHALLENGETARGET_B__0_OFFSET UNITYSDK_OFFSET(0xDC256E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChallengeInstance___c__DisplayClass64_0_TypeDefinitionIndex = 64529;
+	inline static constexpr unsigned int ChallengeInstance___c__DisplayClass64_0_TypeDefinitionIndex = 65711;
 
 	class ChallengeInstance___c__DisplayClass64_0 : public ::System::Object
 	{

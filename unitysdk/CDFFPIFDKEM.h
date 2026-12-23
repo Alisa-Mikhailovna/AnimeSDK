@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define CDFFPIFDKEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA5E220)
+#define CDFFPIFDKEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA315C0)
 
-inline static constexpr unsigned int CDFFPIFDKEM_TypeDefinitionIndex = 43784;
+inline static constexpr unsigned int CDFFPIFDKEM_TypeDefinitionIndex = 44440;
 
 	class CDFFPIFDKEM : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

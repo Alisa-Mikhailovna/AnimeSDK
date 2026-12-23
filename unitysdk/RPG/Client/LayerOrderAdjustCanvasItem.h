@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Canvas; }
 
-#define RPG_CLIENT_LAYERORDERADJUSTCANVASITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xDDC4B60)
+#define RPG_CLIENT_LAYERORDERADJUSTCANVASITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE769DD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LayerOrderAdjustCanvasItem_TypeDefinitionIndex = 75187;
+	inline static constexpr unsigned int LayerOrderAdjustCanvasItem_TypeDefinitionIndex = 76419;
 
 	class LayerOrderAdjustCanvasItem : public ::System::Object
 	{

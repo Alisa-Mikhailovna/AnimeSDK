@@ -4,16 +4,16 @@
 namespace RPG::Client { class LocalizedText; }
 namespace System { class String; }
 
-#define PFGOGHJFMGF_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF1840)
-#define PFGOGHJFMGF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCAF17E0)
-#define PFGOGHJFMGF__ONBIND_OFFSET UNITYSDK_OFFSET(0xCAF1730)
+#define PFGOGHJFMGF_CTOR_OFFSET UNITYSDK_OFFSET(0xD342A20)
+#define PFGOGHJFMGF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xD3429C0)
+#define PFGOGHJFMGF__ONBIND_OFFSET UNITYSDK_OFFSET(0xD342910)
 
-inline static constexpr unsigned int PFGOGHJFMGF_TypeDefinitionIndex = 74369;
+inline static constexpr unsigned int PFGOGHJFMGF_TypeDefinitionIndex = 75579;
 
 	class PFGOGHJFMGF : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::LocalizedText* GEPFFDDHPAI; // 0x60
+		::RPG::Client::LocalizedText* GEPFFDDHPAI; // 0x68
 		// static const ::System::String* GJBENKGMEKA; // 0x0
 		// static const ::System::String* INLJCPEEBJB; // 0x0
 		::System::Void _ctor()

@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_AUDIO_WWISEEXTERNALAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF38CE60)
+#define RPGTOOLS_TIMELINE_AUDIO_WWISEEXTERNALAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD60A80)
 
 namespace RPGTools::Timeline::Audio
 {
-	inline static constexpr unsigned int WwiseExternalAudioConfig_TypeDefinitionIndex = 49889;
+	inline static constexpr unsigned int WwiseExternalAudioConfig_TypeDefinitionIndex = 50751;
 
 	class WwiseExternalAudioConfig : public ::System::Object
 	{

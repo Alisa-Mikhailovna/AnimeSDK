@@ -6,17 +6,17 @@ class ICCLDNDNHPD;
 class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelSwapPositionNode; }
 
-#define DADDJLABCNM_CTOR_OFFSET UNITYSDK_OFFSET(0xE923F20)
-#define DADDJLABCNM_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xE923E80)
+#define DADDJLABCNM_CTOR_OFFSET UNITYSDK_OFFSET(0xF5AB1F0)
+#define DADDJLABCNM_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xF5AB150)
 
-inline static constexpr unsigned int DADDJLABCNM_TypeDefinitionIndex = 80433;
+inline static constexpr unsigned int DADDJLABCNM_TypeDefinitionIndex = 82014;
 
 	class DADDJLABCNM : public ::HBLDGJCDJPF
 	{
 	public:
 		::RPG::GameCore::ChimeraDuelSwapPositionNode* EABKOHGCHFP; // 0x10
-		::System::Nullable_1<::System::Int32> ICGKFDEILKA; // 0x18
-		::System::Nullable_1<::System::Int32> OLCHHDKKPLI; // 0x20
+		::System::Nullable_1<::System::Int32> OLCHHDKKPLI; // 0x18
+		::System::Nullable_1<::System::Int32> ICGKFDEILKA; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DADDJLABCNM_CTOR_OFFSET))(this);

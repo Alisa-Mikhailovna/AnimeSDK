@@ -4,16 +4,16 @@
 class IFEABBJBIGK;
 class OFGBOCFGHEE;
 
-#define OFGBOCFGHEE___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC6FAEE0)
-#define OFGBOCFGHEE___C__DISPLAYCLASS4_0__EXECUTESEQUENCE_B__0_OFFSET UNITYSDK_OFFSET(0xC6FAEF0)
+#define OFGBOCFGHEE___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCF1C660)
+#define OFGBOCFGHEE___C__DISPLAYCLASS4_0__EXECUTESEQUENCE_B__0_OFFSET UNITYSDK_OFFSET(0xCF1C770)
 
-inline static constexpr unsigned int OFGBOCFGHEE___c__DisplayClass4_0_TypeDefinitionIndex = 78905;
+inline static constexpr unsigned int OFGBOCFGHEE___c__DisplayClass4_0_TypeDefinitionIndex = 80150;
 
 	class OFGBOCFGHEE___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::IFEABBJBIGK* seq; // 0x10
-		::OFGBOCFGHEE* __4__this; // 0x18
+		::OFGBOCFGHEE* __4__this; // 0x10
+		::IFEABBJBIGK* seq; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OFGBOCFGHEE___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

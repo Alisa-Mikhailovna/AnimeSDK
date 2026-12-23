@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define BEEBYTE_OBFUSCATOR_OBFUSCATELITERALSATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB570010)
+#define BEEBYTE_OBFUSCATOR_OBFUSCATELITERALSATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A7010)
 
 namespace Beebyte::Obfuscator
 {
-	inline static constexpr unsigned int ObfuscateLiteralsAttribute_TypeDefinitionIndex = 48063;
+	inline static constexpr unsigned int ObfuscateLiteralsAttribute_TypeDefinitionIndex = 48909;
 
 	class ObfuscateLiteralsAttribute : public ::System::Attribute
 	{

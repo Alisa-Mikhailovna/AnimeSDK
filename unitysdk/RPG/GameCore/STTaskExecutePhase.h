@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int STTaskExecutePhase_TypeDefinitionIndex = 25088;
+	inline static constexpr unsigned int STTaskExecutePhase_TypeDefinitionIndex = 25744;
 
 	enum class STTaskExecutePhase : ::System::Int32
 	{

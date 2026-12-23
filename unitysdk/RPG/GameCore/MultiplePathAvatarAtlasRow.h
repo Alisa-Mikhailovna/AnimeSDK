@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MultiplePathAvatarAtlasRow; }
 
-#define RPG_GAMECORE_MULTIPLEPATHAVATARATLASROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD9B10)
-#define RPG_GAMECORE_MULTIPLEPATHAVATARATLASROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAD9970)
+#define RPG_GAMECORE_MULTIPLEPATHAVATARATLASROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9840F0)
+#define RPG_GAMECORE_MULTIPLEPATHAVATARATLASROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F983F50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MultiplePathAvatarAtlasRow_TypeDefinitionIndex = 12752;
+	inline static constexpr unsigned int MultiplePathAvatarAtlasRow_TypeDefinitionIndex = 13117;
 
 	class MultiplePathAvatarAtlasRow : public ::System::Object
 	{

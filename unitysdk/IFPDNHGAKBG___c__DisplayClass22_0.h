@@ -4,10 +4,10 @@
 class IFPDNHGAKBG;
 namespace RPG::Client::Promises { class IPromise; }
 
-#define IFPDNHGAKBG___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16EA1240)
-#define IFPDNHGAKBG___C__DISPLAYCLASS22_0___PERFORMELITEANDBOSSSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0x16EA2100)
+#define IFPDNHGAKBG___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17A31A80)
+#define IFPDNHGAKBG___C__DISPLAYCLASS22_0___PERFORMELITEANDBOSSSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0x17A32940)
 
-inline static constexpr unsigned int IFPDNHGAKBG___c__DisplayClass22_0_TypeDefinitionIndex = 77592;
+inline static constexpr unsigned int IFPDNHGAKBG___c__DisplayClass22_0_TypeDefinitionIndex = 78836;
 
 	class IFPDNHGAKBG___c__DisplayClass22_0 : public ::System::Object
 	{

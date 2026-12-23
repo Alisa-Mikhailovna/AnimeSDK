@@ -8,27 +8,28 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class RtModifierConfig; }
 namespace System { class String; }
 
-#define LNCJILCLGPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC032C30)
-#define LNCJILCLGPD_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC032BE0)
-#define LNCJILCLGPD_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xC032B90)
-#define LNCJILCLGPD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC032A70)
+#define LNCJILCLGPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A0E10)
+#define LNCJILCLGPD_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC7A0DC0)
+#define LNCJILCLGPD_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xC7A0D70)
+#define LNCJILCLGPD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC7A0C50)
 
-inline static constexpr unsigned int LNCJILCLGPD_TypeDefinitionIndex = 55240;
+inline static constexpr unsigned int LNCJILCLGPD_TypeDefinitionIndex = 56369;
 
 	class LNCJILCLGPD : public ::CMPGEAFHHDC
 	{
 	public:
-		::RPG::GameCore::GameEntity* DOAPLIILBKP; // 0x18
-		::System::String* IFNAGLOMHBK; // 0x20
-		::RPG::GameCore::GameEntity* GDCCJFKJGPD; // 0x28
-		::System::String* KBKOGLCAEKG; // 0x30
-		::RPG::GameCore::RtModifierConfig* ALMAIAIDFHM; // 0x38
-		::RPG::GameCore::FixPoint KIPAGNCANAJ; // 0x40
-		::RPG::GameCore::FixPoint KAHOALBCMNE; // 0x48
+		::System::String* KBKOGLCAEKG; // 0x18
+		::RPG::GameCore::GameEntity* DOAPLIILBKP; // 0x20
+		::System::String* IFNAGLOMHBK; // 0x28
+		::RPG::GameCore::RtModifierConfig* ALMAIAIDFHM; // 0x30
+		::RPG::GameCore::GameEntity* GDCCJFKJGPD; // 0x38
+		::RPG::GameCore::FixPoint KAHOALBCMNE; // 0x40
+		::System::Boolean NGDAIHFFEBC; // 0x48
+		::System::Boolean EBFMNCJNMPF; // 0x49
+		::System::Boolean EIIMAEHCGBC; // 0x4A
+		::System::Byte _padding0[0x5];
 		::RPG::GameCore::FixPoint LKFNPPCHCII; // 0x50
-		::System::Boolean NGDAIHFFEBC; // 0x58
-		::System::Boolean EIIMAEHCGBC; // 0x59
-		::System::Boolean EBFMNCJNMPF; // 0x5A
+		::RPG::GameCore::FixPoint KIPAGNCANAJ; // 0x58
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LNCJILCLGPD_CTOR_OFFSET))(this);

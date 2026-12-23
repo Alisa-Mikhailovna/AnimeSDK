@@ -6,16 +6,16 @@ class HNLKNLJBHDD;
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class Transform; }
 
-#define JLMJPNBAOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7B730)
-#define JLMJPNBAOCK_DJMAKDCNPDA_OFFSET UNITYSDK_OFFSET(0xBA7B740)
+#define JLMJPNBAOCK_CTOR_OFFSET UNITYSDK_OFFSET(0xC16AC90)
+#define JLMJPNBAOCK_DJMAKDCNPDA_OFFSET UNITYSDK_OFFSET(0xC16ACA0)
 
-inline static constexpr unsigned int JLMJPNBAOCK_TypeDefinitionIndex = 81875;
+inline static constexpr unsigned int JLMJPNBAOCK_TypeDefinitionIndex = 83780;
 
 	class JLMJPNBAOCK : public ::System::Object
 	{
 	public:
-		::UnityEngine::Camera* IEMGKEFBPCG; // 0x10
-		::UnityEngine::Transform* GKNBCPMJHMN; // 0x18
+		::UnityEngine::Transform* GKNBCPMJHMN; // 0x10
+		::UnityEngine::Camera* IEMGKEFBPCG; // 0x18
 		::System::Single NJFJFGDCNNK; // 0x20
 		::System::Void _ctor(::UnityEngine::Transform* a1, ::UnityEngine::Camera* a2, ::System::Single a3)
 		{

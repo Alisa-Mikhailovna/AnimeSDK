@@ -5,35 +5,35 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Reflection { class MemberInfo; }
 
-#define NAKENCHKLAJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC328340)
-#define NAKENCHKLAJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC328370)
-#define NAKENCHKLAJ___C___GETMEMBERSTOPARSE_B__1_0_OFFSET UNITYSDK_OFFSET(0xC328380)
-#define NAKENCHKLAJ___C___GETMEMBERSTOPARSE_B__1_1_OFFSET UNITYSDK_OFFSET(0xC328440)
-#define NAKENCHKLAJ___C___GETMEMBERSTOPARSE_B__1_2_OFFSET UNITYSDK_OFFSET(0xC328470)
+#define NAKENCHKLAJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAC6F90)
+#define NAKENCHKLAJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCAC6FC0)
+#define NAKENCHKLAJ___C___GETMEMBERSTOPARSE_B__1_0_OFFSET UNITYSDK_OFFSET(0xCAC6FD0)
+#define NAKENCHKLAJ___C___GETMEMBERSTOPARSE_B__1_1_OFFSET UNITYSDK_OFFSET(0xCAC7090)
+#define NAKENCHKLAJ___C___GETMEMBERSTOPARSE_B__1_2_OFFSET UNITYSDK_OFFSET(0xCAC70C0)
 
-inline static constexpr unsigned int NAKENCHKLAJ___c_TypeDefinitionIndex = 69188;
+inline static constexpr unsigned int NAKENCHKLAJ___c_TypeDefinitionIndex = 70389;
 
 	class NAKENCHKLAJ___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14DC0);
-		}
-
 		static ::System::Func_2<::System::Reflection::MemberInfo*, ::System::Reflection::MemberInfo*>** StaticGet___9__1_2()
 		{
-			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Reflection::MemberInfo*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14DC8);
+			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Reflection::MemberInfo*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A900);
 		}
 
-		static ::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>** StaticGet___9__1_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14DD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A908);
 		}
 
 		static ::System::Func_2<::System::Reflection::MemberInfo*, ::System::Int32>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14DD8);
+			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A910);
+		}
+
+		static ::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>** StaticGet___9__1_0()
+		{
+			return (::System::Func_2<::System::Reflection::MemberInfo*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A918);
 		}
 
 		static ::System::Void _cctor()

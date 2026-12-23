@@ -7,13 +7,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRPLANESTATISTICS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCCC00)
-#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRPLANESTATISTICS_GETEQUIPSTATSSORTEDBYUSECOUNT_OFFSET UNITYSDK_OFFSET(0x1DBCC980)
-#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRPLANESTATISTICS_GETORCREATEEQUIPSTATS_OFFSET UNITYSDK_OFFSET(0x1DBCC810)
+#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRPLANESTATISTICS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA27170)
+#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRPLANESTATISTICS_GETEQUIPSTATSSORTEDBYUSECOUNT_OFFSET UNITYSDK_OFFSET(0x1EA26EF0)
+#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRPLANESTATISTICS_GETORCREATEEQUIPSTATS_OFFSET UNITYSDK_OFFSET(0x1EA26D80)
 
 namespace RPG::Client::LittleGame::PixAir
 {
-	inline static constexpr unsigned int PixAirPlaneStatistics_TypeDefinitionIndex = 44659;
+	inline static constexpr unsigned int PixAirPlaneStatistics_TypeDefinitionIndex = 45356;
 
 	class PixAirPlaneStatistics : public ::System::Object
 	{
@@ -21,9 +21,10 @@ namespace RPG::Client::LittleGame::PixAir
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::RPG::Client::LittleGame::PixAir::PixAirEquipStatistics*>* EquipStatistics; // 0x10
 		::System::String* ModelPath; // 0x18
 		::RPG::GameCore::FixPoint FinalHp; // 0x20
-		::RPG::GameCore::FixPoint InitialHp; // 0x28
-		::RPG::GameCore::FixPoint FinalShield; // 0x30
-		::System::Int32 FinalBurnStacks; // 0x38
+		::System::Int32 FinalBurnStacks; // 0x28
+		::System::Byte _padding0[0x4];
+		::RPG::GameCore::FixPoint InitialHp; // 0x30
+		::RPG::GameCore::FixPoint FinalShield; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRPLANESTATISTICS_CTOR_OFFSET))(this);

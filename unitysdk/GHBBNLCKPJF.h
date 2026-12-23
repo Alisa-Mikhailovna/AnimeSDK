@@ -7,30 +7,30 @@ namespace UnityEngine { class Animator; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define GHBBNLCKPJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1694ED30)
-#define GHBBNLCKPJF_CTOR_OFFSET UNITYSDK_OFFSET(0x1694E420)
-#define GHBBNLCKPJF_MHLLCNCOMOL_OFFSET UNITYSDK_OFFSET(0x1694ECD0)
-#define GHBBNLCKPJF_MKFMCMKILOB_OFFSET UNITYSDK_OFFSET(0x1694E480)
+#define GHBBNLCKPJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x174A13F0)
+#define GHBBNLCKPJF_CTOR_OFFSET UNITYSDK_OFFSET(0x174A0AD0)
+#define GHBBNLCKPJF_MHLLCNCOMOL_OFFSET UNITYSDK_OFFSET(0x174A1380)
+#define GHBBNLCKPJF_MKFMCMKILOB_OFFSET UNITYSDK_OFFSET(0x174A0B30)
 
-inline static constexpr unsigned int GHBBNLCKPJF_TypeDefinitionIndex = 81221;
+inline static constexpr unsigned int GHBBNLCKPJF_TypeDefinitionIndex = 83126;
 
 	class GHBBNLCKPJF : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* MIDIOOAFHDM; // 0x10
-		::UnityEngine::Transform* KJMDDAHEODL; // 0x18
-		::UnityEngine::GameObject* INCICLMMBFL; // 0x20
-		::RPG::Client::Prop::ChimeraEntranceAnchorConfig* IGHAHBNLIJA; // 0x28
+		::RPG::Client::Prop::ChimeraEntranceAnchorConfig* IGHAHBNLIJA; // 0x10
+		::UnityEngine::Animator* APPGGMLEPLN; // 0x18
+		::UnityEngine::GameObject* MIDIOOAFHDM; // 0x20
+		::UnityEngine::Transform* KJMDDAHEODL; // 0x28
 		::RPG::Client::Prop::ChimeraGameObjectBuilder* LIOJKFIGGIJ; // 0x30
-		::UnityEngine::Animator* APPGGMLEPLN; // 0x38
-		static ::System::Int32* StaticGet_FCBMOJDECKL()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "GHBBNLCKPJF")->GetStaticField(0x14F20);
-		}
-
+		::UnityEngine::GameObject* INCICLMMBFL; // 0x38
 		static ::System::Int32* StaticGet_EKKFGDBABLD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "GHBBNLCKPJF")->GetStaticField(0x14F24);
+			return (::System::Int32*)UnitySDK::FromName("", "GHBBNLCKPJF")->GetStaticField(0x14180);
+		}
+
+		static ::System::Int32* StaticGet_FCBMOJDECKL()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "GHBBNLCKPJF")->GetStaticField(0x14184);
 		}
 
 		// static const ::System::String* OGPHPKMGMKG; // 0x0

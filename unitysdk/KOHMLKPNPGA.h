@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareCurrentModifierStatusType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KOHMLKPNPGA_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE9CE0)
-#define KOHMLKPNPGA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBDE9D10)
+#define KOHMLKPNPGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4FEAF0)
+#define KOHMLKPNPGA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4FEB20)
 
-inline static constexpr unsigned int KOHMLKPNPGA_TypeDefinitionIndex = 55692;
+inline static constexpr unsigned int KOHMLKPNPGA_TypeDefinitionIndex = 56821;
 
 	class KOHMLKPNPGA
 	{

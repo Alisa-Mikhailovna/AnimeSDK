@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueValueChangeInfo; }
 
-#define RPG_GAMECORE_ROGUEVALUECHANGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC57C20)
-#define RPG_GAMECORE_ROGUEVALUECHANGEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC57AE0)
+#define RPG_GAMECORE_ROGUEVALUECHANGEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFED80)
+#define RPG_GAMECORE_ROGUEVALUECHANGEINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAFEC40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueValueChangeInfo_TypeDefinitionIndex = 10610;
+	inline static constexpr unsigned int RogueValueChangeInfo_TypeDefinitionIndex = 10901;
 
 	class RogueValueChangeInfo : public ::RPG::GameCore::JsonConfig
 	{

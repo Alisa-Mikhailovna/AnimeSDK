@@ -3,9 +3,9 @@
 #include "unitysdk/BILMKGHAIOC.h"
 #include "unitysdk/System/Object.h"
 
-#define BEJNCHOBACA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA39580)
+#define BEJNCHOBACA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8874D0)
 
-inline static constexpr unsigned int BEJNCHOBACA_TypeDefinitionIndex = 43755;
+inline static constexpr unsigned int BEJNCHOBACA_TypeDefinitionIndex = 44409;
 
 	class BEJNCHOBACA : public ::System::Object
 	{

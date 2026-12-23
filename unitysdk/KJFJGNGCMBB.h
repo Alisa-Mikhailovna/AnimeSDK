@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Exception; }
 
-#define KJFJGNGCMBB_JDAKLMKCKKL_OFFSET UNITYSDK_OFFSET(0xBCDFE80)
+#define KJFJGNGCMBB_JDAKLMKCKKL_OFFSET UNITYSDK_OFFSET(0xC3DA350)
 
-inline static constexpr unsigned int KJFJGNGCMBB_TypeDefinitionIndex = 62648;
+inline static constexpr unsigned int KJFJGNGCMBB_TypeDefinitionIndex = 63809;
 
 	class KJFJGNGCMBB : public ::System::Object
 	{

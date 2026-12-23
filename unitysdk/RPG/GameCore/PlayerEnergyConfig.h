@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerEnergyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYERENERGYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4CC60)
-#define RPG_GAMECORE_PLAYERENERGYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB4CA70)
+#define RPG_GAMECORE_PLAYERENERGYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F71C0)
+#define RPG_GAMECORE_PLAYERENERGYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F6FD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerEnergyConfig_TypeDefinitionIndex = 17199;
+	inline static constexpr unsigned int PlayerEnergyConfig_TypeDefinitionIndex = 17814;
 
 	class PlayerEnergyConfig : public ::RPG::GameCore::JsonConfig
 	{

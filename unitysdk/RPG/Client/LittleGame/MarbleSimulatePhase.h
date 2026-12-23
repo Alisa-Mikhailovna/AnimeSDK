@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int MarbleSimulatePhase_TypeDefinitionIndex = 43149;
+	inline static constexpr unsigned int MarbleSimulatePhase_TypeDefinitionIndex = 43797;
 
 	enum class MarbleSimulatePhase : ::System::Int32
 	{

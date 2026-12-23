@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int IngredientType_TypeDefinitionIndex = 44746;
+	inline static constexpr unsigned int IngredientType_TypeDefinitionIndex = 45443;
 
 	enum class IngredientType : ::System::Int32
 	{

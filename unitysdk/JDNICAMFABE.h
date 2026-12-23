@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByFateContent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDNICAMFABE_CTOR_OFFSET UNITYSDK_OFFSET(0xB959550)
-#define JDNICAMFABE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB959630)
+#define JDNICAMFABE_CTOR_OFFSET UNITYSDK_OFFSET(0xC03A570)
+#define JDNICAMFABE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC03A650)
 
-inline static constexpr unsigned int JDNICAMFABE_TypeDefinitionIndex = 56619;
+inline static constexpr unsigned int JDNICAMFABE_TypeDefinitionIndex = 57748;
 
 	class JDNICAMFABE
 	{

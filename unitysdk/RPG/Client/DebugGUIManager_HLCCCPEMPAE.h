@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DebugGUIManager_HLCCCPEMPAE_TypeDefinitionIndex = 70282;
+	inline static constexpr unsigned int DebugGUIManager_HLCCCPEMPAE_TypeDefinitionIndex = 71484;
 
 	struct alignas(4) DebugGUIManager_HLCCCPEMPAE
 	{

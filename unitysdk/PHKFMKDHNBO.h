@@ -7,27 +7,27 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class SkillCharacterComponent; }
 namespace RPG::GameCore { class SkillData; }
 
-#define PHKFMKDHNBO_CTOR_OFFSET UNITYSDK_OFFSET(0xCB786C0)
-#define PHKFMKDHNBO_GET_ELATIONCONFIG_OFFSET UNITYSDK_OFFSET(0xCB78800)
-#define PHKFMKDHNBO_GET_ELATIONSKILLROW_OFFSET UNITYSDK_OFFSET(0xCB78820)
-#define PHKFMKDHNBO_GET_OWNER_OFFSET UNITYSDK_OFFSET(0xCB78840)
-#define PHKFMKDHNBO_GET_SKILLDATA_OFFSET UNITYSDK_OFFSET(0xCB78770)
-#define PHKFMKDHNBO_LHMKCOHPLMN_OFFSET UNITYSDK_OFFSET(0xCB78860)
-#define PHKFMKDHNBO_PCKEJOJIOOM_OFFSET UNITYSDK_OFFSET(0xCB78790)
-#define PHKFMKDHNBO_SET_ELATIONCONFIG_OFFSET UNITYSDK_OFFSET(0xCB78810)
-#define PHKFMKDHNBO_SET_ELATIONSKILLROW_OFFSET UNITYSDK_OFFSET(0xCB78830)
-#define PHKFMKDHNBO_SET_OWNER_OFFSET UNITYSDK_OFFSET(0xCB78850)
-#define PHKFMKDHNBO_SET_SKILLDATA_OFFSET UNITYSDK_OFFSET(0xCB78780)
+#define PHKFMKDHNBO_CTOR_OFFSET UNITYSDK_OFFSET(0xD395680)
+#define PHKFMKDHNBO_GET_ELATIONCONFIG_OFFSET UNITYSDK_OFFSET(0xD3957C0)
+#define PHKFMKDHNBO_GET_ELATIONSKILLROW_OFFSET UNITYSDK_OFFSET(0xD3957E0)
+#define PHKFMKDHNBO_GET_OWNER_OFFSET UNITYSDK_OFFSET(0xD395800)
+#define PHKFMKDHNBO_GET_SKILLDATA_OFFSET UNITYSDK_OFFSET(0xD395730)
+#define PHKFMKDHNBO_LHMKCOHPLMN_OFFSET UNITYSDK_OFFSET(0xD395820)
+#define PHKFMKDHNBO_PCKEJOJIOOM_OFFSET UNITYSDK_OFFSET(0xD395750)
+#define PHKFMKDHNBO_SET_ELATIONCONFIG_OFFSET UNITYSDK_OFFSET(0xD3957D0)
+#define PHKFMKDHNBO_SET_ELATIONSKILLROW_OFFSET UNITYSDK_OFFSET(0xD3957F0)
+#define PHKFMKDHNBO_SET_OWNER_OFFSET UNITYSDK_OFFSET(0xD395810)
+#define PHKFMKDHNBO_SET_SKILLDATA_OFFSET UNITYSDK_OFFSET(0xD395740)
 
-inline static constexpr unsigned int PHKFMKDHNBO_TypeDefinitionIndex = 58894;
+inline static constexpr unsigned int PHKFMKDHNBO_TypeDefinitionIndex = 60025;
 
 	class PHKFMKDHNBO : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ElationSkillRow* _ElationSkillRow_k__BackingField; // 0x10
-		::RPG::GameCore::SkillData* _SkillData_k__BackingField; // 0x18
-		::RPG::GameCore::ElationConfig* _ElationConfig_k__BackingField; // 0x20
-		::RPG::GameCore::SkillCharacterComponent* _Owner_k__BackingField; // 0x28
+		::RPG::GameCore::ElationConfig* _ElationConfig_k__BackingField; // 0x10
+		::RPG::GameCore::SkillCharacterComponent* _Owner_k__BackingField; // 0x18
+		::RPG::GameCore::ElationSkillRow* _ElationSkillRow_k__BackingField; // 0x20
+		::RPG::GameCore::SkillData* _SkillData_k__BackingField; // 0x28
 		::System::Void _ctor(::RPG::GameCore::SkillCharacterComponent* a1, ::RPG::GameCore::ElationConfig* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::SkillCharacterComponent*, ::RPG::GameCore::ElationConfig*))((::PBYTE)hIl2Cpp + PHKFMKDHNBO_CTOR_OFFSET))(this, a1, a2);

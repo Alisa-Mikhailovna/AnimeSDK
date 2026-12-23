@@ -7,7 +7,7 @@ namespace System::Collections::Immutable { template <typename T> class SecurePoo
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int ImmutableSortedSet_1_Enumerator_TypeDefinitionIndex = 6666;
+	inline static constexpr unsigned int ImmutableSortedSet_1_Enumerator_TypeDefinitionIndex = 6679;
 
 	template <typename T>
 	struct alignas(8) ImmutableSortedSet_1_Enumerator

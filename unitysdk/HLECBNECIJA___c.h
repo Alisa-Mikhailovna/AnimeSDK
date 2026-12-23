@@ -4,18 +4,18 @@
 class HLECBNECIJA;
 namespace System { class Object; }
 
-#define HLECBNECIJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8B89C0)
-#define HLECBNECIJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B8A00)
-#define HLECBNECIJA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F8B8A10)
+#define HLECBNECIJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2078E580)
+#define HLECBNECIJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2078E5C0)
+#define HLECBNECIJA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2078E5D0)
 
-inline static constexpr unsigned int HLECBNECIJA___c_TypeDefinitionIndex = 29017;
+inline static constexpr unsigned int HLECBNECIJA___c_TypeDefinitionIndex = 29777;
 
 	class HLECBNECIJA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37DC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22200);
 		}
 
 		static ::System::Void _cctor()

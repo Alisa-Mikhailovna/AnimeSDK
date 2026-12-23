@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CumulativeConsumptionActivity_IServerAgent_TypeDefinitionIndex = 64979;
+	inline static constexpr unsigned int CumulativeConsumptionActivity_IServerAgent_TypeDefinitionIndex = 66163;
 
 	class CumulativeConsumptionActivity_IServerAgent
 	{

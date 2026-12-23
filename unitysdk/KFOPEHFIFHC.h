@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class OverrideWaveMonsterPerform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KFOPEHFIFHC_CTOR_OFFSET UNITYSDK_OFFSET(0xBC592B0)
-#define KFOPEHFIFHC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBC592C0)
-#define KFOPEHFIFHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC59300)
-#define KFOPEHFIFHC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBC594A0)
-#define KFOPEHFIFHC_TICK_OFFSET UNITYSDK_OFFSET(0xBC594F0)
+#define KFOPEHFIFHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC345E70)
+#define KFOPEHFIFHC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC345E80)
+#define KFOPEHFIFHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC345EC0)
+#define KFOPEHFIFHC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC346060)
+#define KFOPEHFIFHC_TICK_OFFSET UNITYSDK_OFFSET(0xC3460B0)
 
-inline static constexpr unsigned int KFOPEHFIFHC_TypeDefinitionIndex = 59502;
+inline static constexpr unsigned int KFOPEHFIFHC_TypeDefinitionIndex = 60636;
 
 	class KFOPEHFIFHC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::OverrideWaveMonsterPerform* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::OverrideWaveMonsterPerform* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::OverrideWaveMonsterPerform* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::OverrideWaveMonsterPerform*))((::PBYTE)hIl2Cpp + KFOPEHFIFHC_CTOR_OFFSET))(this, a1, a2);

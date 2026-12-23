@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int CustomPropMoveType_TypeDefinitionIndex = 44526;
+	inline static constexpr unsigned int CustomPropMoveType_TypeDefinitionIndex = 45184;
 
 	enum class CustomPropMoveType : ::System::Int32
 	{

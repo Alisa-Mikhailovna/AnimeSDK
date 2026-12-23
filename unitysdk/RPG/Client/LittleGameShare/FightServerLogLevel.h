@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int FightServerLogLevel_TypeDefinitionIndex = 37872;
+	inline static constexpr unsigned int FightServerLogLevel_TypeDefinitionIndex = 38532;
 
 	enum class FightServerLogLevel : ::System::Int32
 	{

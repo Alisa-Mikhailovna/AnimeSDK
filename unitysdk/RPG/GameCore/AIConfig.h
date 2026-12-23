@@ -10,12 +10,12 @@ namespace RPG::GameCore { class StateTreeRootStateConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E547900)
-#define RPG_GAMECORE_AICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E547630)
+#define RPG_GAMECORE_AICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E21A0)
+#define RPG_GAMECORE_AICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3E1ED0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AIConfig_TypeDefinitionIndex = 15645;
+	inline static constexpr unsigned int AIConfig_TypeDefinitionIndex = 16015;
 
 	class AIConfig : public ::RPG::GameCore::JsonConfig
 	{

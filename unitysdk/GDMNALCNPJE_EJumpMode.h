@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GDMNALCNPJE_EJumpMode_TypeDefinitionIndex = 85086;
+inline static constexpr unsigned int GDMNALCNPJE_EJumpMode_TypeDefinitionIndex = 88445;
 
 	enum class GDMNALCNPJE_EJumpMode : ::System::Int32
 	{

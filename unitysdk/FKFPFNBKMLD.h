@@ -4,9 +4,9 @@
 namespace RPG::Client { class ChimeraDuelTalkData; }
 namespace RPG::GameCore { class ChimeraDuelBubbleEventListener; }
 
-#define FKFPFNBKMLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1675CF40)
+#define FKFPFNBKMLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1724B810)
 
-inline static constexpr unsigned int FKFPFNBKMLD_TypeDefinitionIndex = 81013;
+inline static constexpr unsigned int FKFPFNBKMLD_TypeDefinitionIndex = 82918;
 
 	class FKFPFNBKMLD : public ::System::Object
 	{

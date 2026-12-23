@@ -5,11 +5,11 @@ class GMDKMIHKKOA;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GMDKMIHKKOA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16A4CFB0)
-#define GMDKMIHKKOA_CTOR_OFFSET UNITYSDK_OFFSET(0x16A4CFF0)
-#define GMDKMIHKKOA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x16A4D000)
+#define GMDKMIHKKOA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17569EC0)
+#define GMDKMIHKKOA_CTOR_OFFSET UNITYSDK_OFFSET(0x17569F00)
+#define GMDKMIHKKOA_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x17569F10)
 
-inline static constexpr unsigned int GMDKMIHKKOA_TypeDefinitionIndex = 63973;
+inline static constexpr unsigned int GMDKMIHKKOA_TypeDefinitionIndex = 65150;
 
 	class GMDKMIHKKOA : public ::System::Object
 	{

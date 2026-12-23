@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace Coffee::UIParticleInternal
 {
-	inline static constexpr unsigned int FastActionBase_1___c_TypeDefinitionIndex = 40840;
+	inline static constexpr unsigned int FastActionBase_1___c_TypeDefinitionIndex = 41499;
 
 	template <typename T>
 	class FastActionBase_1___c : public ::System::Object

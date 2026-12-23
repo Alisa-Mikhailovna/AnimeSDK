@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSummonUnitCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FKFOKIMEFDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1675CC50)
-#define FKFOKIMEFDP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1675CC80)
+#define FKFOKIMEFDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1724B520)
+#define FKFOKIMEFDP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1724B550)
 
-inline static constexpr unsigned int FKFOKIMEFDP_TypeDefinitionIndex = 55742;
+inline static constexpr unsigned int FKFOKIMEFDP_TypeDefinitionIndex = 56871;
 
 	class FKFOKIMEFDP
 	{

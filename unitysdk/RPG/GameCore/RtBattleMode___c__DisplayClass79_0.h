@@ -4,12 +4,12 @@
 class AENGOKAEEOA;
 class ANGGDDJJBKO;
 
-#define RPG_GAMECORE_RTBATTLEMODE___C__DISPLAYCLASS79_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF243A20)
-#define RPG_GAMECORE_RTBATTLEMODE___C__DISPLAYCLASS79_0___INITTEAMCHARACTERS_B__0_OFFSET UNITYSDK_OFFSET(0xF243A30)
+#define RPG_GAMECORE_RTBATTLEMODE___C__DISPLAYCLASS79_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFC097E0)
+#define RPG_GAMECORE_RTBATTLEMODE___C__DISPLAYCLASS79_0___INITTEAMCHARACTERS_B__0_OFFSET UNITYSDK_OFFSET(0xFC0B2E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleMode___c__DisplayClass79_0_TypeDefinitionIndex = 55435;
+	inline static constexpr unsigned int RtBattleMode___c__DisplayClass79_0_TypeDefinitionIndex = 56564;
 
 	class RtBattleMode___c__DisplayClass79_0 : public ::System::Object
 	{

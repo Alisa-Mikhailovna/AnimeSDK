@@ -5,25 +5,25 @@ namespace RPG::Client { class MonsterData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ACTIVITYSUMMONLEVEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF02140)
-#define RPG_CLIENT_ACTIVITYSUMMONLEVEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF02180)
-#define RPG_CLIENT_ACTIVITYSUMMONLEVEL___C__GETSORTEDMONSTERS_B__23_0_OFFSET UNITYSDK_OFFSET(0xCF02190)
+#define RPG_CLIENT_ACTIVITYSUMMONLEVEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD79D890)
+#define RPG_CLIENT_ACTIVITYSUMMONLEVEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD79D8D0)
+#define RPG_CLIENT_ACTIVITYSUMMONLEVEL___C__GETSORTEDMONSTERS_B__23_0_OFFSET UNITYSDK_OFFSET(0xD79D8E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivitySummonLevel___c_TypeDefinitionIndex = 63334;
+	inline static constexpr unsigned int ActivitySummonLevel___c_TypeDefinitionIndex = 64512;
 
 	class ActivitySummonLevel___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::MonsterData*>** StaticGet___9__23_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::MonsterData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x347D0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x347D8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x40EB0);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::MonsterData*>** StaticGet___9__23_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::MonsterData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x40EB8);
 		}
 
 		static ::System::Void _cctor()

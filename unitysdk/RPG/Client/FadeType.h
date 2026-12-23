@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FadeType_TypeDefinitionIndex = 72023;
+	inline static constexpr unsigned int FadeType_TypeDefinitionIndex = 73236;
 
 	enum class FadeType : ::System::Int32
 	{

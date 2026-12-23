@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkCurveInterpolation_TypeDefinitionIndex = 45806;
+inline static constexpr unsigned int AkCurveInterpolation_TypeDefinitionIndex = 46634;
 
 	enum class AkCurveInterpolation : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/ParkourGame/ParkourSkillConfig.h"
 namespace RPG::Client::ParkourGame { class MonoParkourProjectile; }
 
-#define RPG_CLIENT_PARKOURGAME_PARKOURSKILLCONFIG_FIRE_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D23A0)
+#define RPG_CLIENT_PARKOURGAME_PARKOURSKILLCONFIG_FIRE_CTOR_OFFSET UNITYSDK_OFFSET(0xEE89160)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int ParkourSkillConfig_Fire_TypeDefinitionIndex = 76274;
+	inline static constexpr unsigned int ParkourSkillConfig_Fire_TypeDefinitionIndex = 77518;
 
 	class ParkourSkillConfig_Fire : public ::RPG::Client::ParkourGame::ParkourSkillConfig
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class NBFCOGKMDGA;
 
-#define HEHGNAHJINL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC83A10)
+#define HEHGNAHJINL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF4A20)
 
-inline static constexpr unsigned int HEHGNAHJINL_TypeDefinitionIndex = 42933;
+inline static constexpr unsigned int HEHGNAHJINL_TypeDefinitionIndex = 43579;
 
 	class HEHGNAHJINL : public ::System::Object
 	{

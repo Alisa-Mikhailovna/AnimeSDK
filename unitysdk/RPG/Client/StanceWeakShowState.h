@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StanceWeakShowState_TypeDefinitionIndex = 75285;
+	inline static constexpr unsigned int StanceWeakShowState_TypeDefinitionIndex = 76517;
 
 	enum class StanceWeakShowState : ::System::Int32
 	{

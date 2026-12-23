@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChallengeBossEntranceLevelTeamViewModel_TypeDefinitionIndex = 64522;
+	inline static constexpr unsigned int IChallengeBossEntranceLevelTeamViewModel_TypeDefinitionIndex = 65704;
 
 	class IChallengeBossEntranceLevelTeamViewModel
 	{

@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FPNCFGCJNJL_ProcessorType.h"
 #include "unitysdk/System/Object.h"
-class FPNCFGCJNJL_EEGAKEAECHN;
+class FPNCFGCJNJL_JNNKHGNIIII;
 namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define FPNCFGCJNJL_CTOR_OFFSET UNITYSDK_OFFSET(0x168547D0)
-#define FPNCFGCJNJL_GHIMCEMDDOA_OFFSET UNITYSDK_OFFSET(0x16854260)
-#define FPNCFGCJNJL_JLBHBIPIDCO_1_OFFSET UNITYSDK_OFFSET(0x16854910)
-#define FPNCFGCJNJL_JLBHBIPIDCO_OFFSET UNITYSDK_OFFSET(0x168548B0)
-#define FPNCFGCJNJL_NPLMOGNCNLD_OFFSET UNITYSDK_OFFSET(0x16854180)
+#define FPNCFGCJNJL_CTOR_OFFSET UNITYSDK_OFFSET(0x17353820)
+#define FPNCFGCJNJL_GHIMCEMDDOA_OFFSET UNITYSDK_OFFSET(0x173532B0)
+#define FPNCFGCJNJL_JLBHBIPIDCO_1_OFFSET UNITYSDK_OFFSET(0x17353960)
+#define FPNCFGCJNJL_JLBHBIPIDCO_OFFSET UNITYSDK_OFFSET(0x17353900)
+#define FPNCFGCJNJL_NPLMOGNCNLD_OFFSET UNITYSDK_OFFSET(0x173531D0)
 
-inline static constexpr unsigned int FPNCFGCJNJL_TypeDefinitionIndex = 50158;
+inline static constexpr unsigned int FPNCFGCJNJL_TypeDefinitionIndex = 51015;
 
 	class FPNCFGCJNJL : public ::System::Object
 	{
@@ -35,14 +35,14 @@ inline static constexpr unsigned int FPNCFGCJNJL_TypeDefinitionIndex = 50158;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FPNCFGCJNJL_GHIMCEMDDOA_OFFSET))(this);
 		}
 
-		::FPNCFGCJNJL_EEGAKEAECHN* JLBHBIPIDCO(::FPNCFGCJNJL_ProcessorType a1)
+		::FPNCFGCJNJL_JNNKHGNIIII* JLBHBIPIDCO(::FPNCFGCJNJL_ProcessorType a1)
 		{
-			return ((::FPNCFGCJNJL_EEGAKEAECHN*(*)(::PVOID, ::FPNCFGCJNJL_ProcessorType))((::PBYTE)hIl2Cpp + FPNCFGCJNJL_JLBHBIPIDCO_OFFSET))(this, a1);
+			return ((::FPNCFGCJNJL_JNNKHGNIIII*(*)(::PVOID, ::FPNCFGCJNJL_ProcessorType))((::PBYTE)hIl2Cpp + FPNCFGCJNJL_JLBHBIPIDCO_OFFSET))(this, a1);
 		}
 
-		::FPNCFGCJNJL_EEGAKEAECHN* JLBHBIPIDCO_1(::System::Type* a1)
+		::FPNCFGCJNJL_JNNKHGNIIII* JLBHBIPIDCO_1(::System::Type* a1)
 		{
-			return ((::FPNCFGCJNJL_EEGAKEAECHN*(*)(::PVOID, ::System::Type*))((::PBYTE)hIl2Cpp + FPNCFGCJNJL_JLBHBIPIDCO_1_OFFSET))(this, a1);
+			return ((::FPNCFGCJNJL_JNNKHGNIIII*(*)(::PVOID, ::System::Type*))((::PBYTE)hIl2Cpp + FPNCFGCJNJL_JLBHBIPIDCO_1_OFFSET))(this, a1);
 		}
 
 	};

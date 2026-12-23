@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_DicePointCountCompare; }
 
-#define JICGALIJJJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D877000)
-#define JICGALIJJJL_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D877020)
+#define JICGALIJJJL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6BA3D0)
+#define JICGALIJJJL_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E6BA3F0)
 
-inline static constexpr unsigned int JICGALIJJJL_TypeDefinitionIndex = 37289;
+inline static constexpr unsigned int JICGALIJJJL_TypeDefinitionIndex = 37949;
 
 	class JICGALIJJJL : public ::HHOHBHGLHHF
 	{

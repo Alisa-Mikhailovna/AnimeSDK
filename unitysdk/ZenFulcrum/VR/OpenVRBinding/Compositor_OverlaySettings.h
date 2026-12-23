@@ -4,7 +4,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int Compositor_OverlaySettings_TypeDefinitionIndex = 40237;
+	inline static constexpr unsigned int Compositor_OverlaySettings_TypeDefinitionIndex = 40896;
 
 	struct alignas(4) Compositor_OverlaySettings
 	{

@@ -5,25 +5,25 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define COFFEE_UIPARTICLEINTERNAL_FASTACTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17508E00)
-#define COFFEE_UIPARTICLEINTERNAL_FASTACTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17508E30)
-#define COFFEE_UIPARTICLEINTERNAL_FASTACTION___C__INVOKE_B__0_0_OFFSET UNITYSDK_OFFSET(0x17508E40)
+#define COFFEE_UIPARTICLEINTERNAL_FASTACTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17E02E10)
+#define COFFEE_UIPARTICLEINTERNAL_FASTACTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17E02E40)
+#define COFFEE_UIPARTICLEINTERNAL_FASTACTION___C__INVOKE_B__0_0_OFFSET UNITYSDK_OFFSET(0x17E02E50)
 
 namespace Coffee::UIParticleInternal
 {
-	inline static constexpr unsigned int FastAction___c_TypeDefinitionIndex = 40842;
+	inline static constexpr unsigned int FastAction___c_TypeDefinitionIndex = 41501;
 
 	class FastAction___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xBD0);
-		}
-
 		static ::System::Action_1<::System::Action*>** StaticGet___9__0_0()
 		{
-			return (::System::Action_1<::System::Action*>**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xBD8);
+			return (::System::Action_1<::System::Action*>**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC50);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC58);
 		}
 
 		static ::System::Void _cctor()

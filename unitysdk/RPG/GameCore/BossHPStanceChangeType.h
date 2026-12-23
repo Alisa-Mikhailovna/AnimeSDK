@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BossHPStanceChangeType_TypeDefinitionIndex = 25245;
+	inline static constexpr unsigned int BossHPStanceChangeType_TypeDefinitionIndex = 25902;
 
 	enum class BossHPStanceChangeType : ::System::Int32
 	{

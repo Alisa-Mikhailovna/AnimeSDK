@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class RemoveDitherGroup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DOAMKIOFOGD_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD5E40)
-#define DOAMKIOFOGD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x12DD5E50)
-#define DOAMKIOFOGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DD5E90)
-#define DOAMKIOFOGD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x12DD5F50)
-#define DOAMKIOFOGD_TICK_OFFSET UNITYSDK_OFFSET(0x12DD5FA0)
+#define DOAMKIOFOGD_CTOR_OFFSET UNITYSDK_OFFSET(0x13E8BED0)
+#define DOAMKIOFOGD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13E8BEE0)
+#define DOAMKIOFOGD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E8BF20)
+#define DOAMKIOFOGD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x13E8BFE0)
+#define DOAMKIOFOGD_TICK_OFFSET UNITYSDK_OFFSET(0x13E8C030)
 
-inline static constexpr unsigned int DOAMKIOFOGD_TypeDefinitionIndex = 55033;
+inline static constexpr unsigned int DOAMKIOFOGD_TypeDefinitionIndex = 56162;
 
 	class DOAMKIOFOGD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::RemoveDitherGroup* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::RemoveDitherGroup* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RemoveDitherGroup* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RemoveDitherGroup*))((::PBYTE)hIl2Cpp + DOAMKIOFOGD_CTOR_OFFSET))(this, a1, a2);

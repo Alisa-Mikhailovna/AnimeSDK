@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BuildTimelineEntityState; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_BUILDTIMELINEENTITYSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6900A0)
-#define RPG_GAMECORE_BUILDTIMELINEENTITYSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E6900B0)
-#define RPG_GAMECORE_BUILDTIMELINEENTITYSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E690070)
+#define RPG_GAMECORE_BUILDTIMELINEENTITYSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F53EB30)
+#define RPG_GAMECORE_BUILDTIMELINEENTITYSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F53EB40)
+#define RPG_GAMECORE_BUILDTIMELINEENTITYSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F53EB00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BuildTimelineEntityState_TypeDefinitionIndex = 20975;
+	inline static constexpr unsigned int BuildTimelineEntityState_TypeDefinitionIndex = 21622;
 
 	class BuildTimelineEntityState : public ::RPG::GameCore::TaskConfig
 	{

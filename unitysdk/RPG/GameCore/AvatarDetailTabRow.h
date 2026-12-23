@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarDetailTabRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AVATARDETAILTABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E632490)
-#define RPG_GAMECORE_AVATARDETAILTABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E631E50)
+#define RPG_GAMECORE_AVATARDETAILTABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4CCE80)
+#define RPG_GAMECORE_AVATARDETAILTABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4CC840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarDetailTabRow_TypeDefinitionIndex = 12835;
+	inline static constexpr unsigned int AvatarDetailTabRow_TypeDefinitionIndex = 13198;
 
 	class AvatarDetailTabRow : public ::System::Object
 	{

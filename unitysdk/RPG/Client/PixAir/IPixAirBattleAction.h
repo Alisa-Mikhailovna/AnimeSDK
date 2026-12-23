@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int IPixAirBattleAction_TypeDefinitionIndex = 82056;
+	inline static constexpr unsigned int IPixAirBattleAction_TypeDefinitionIndex = 83967;
 
 	class IPixAirBattleAction
 	{

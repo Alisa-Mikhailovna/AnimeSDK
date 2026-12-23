@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournBuildRefDataItem_TypeDefinitionIndex = 69456;
+	inline static constexpr unsigned int IRogueTournBuildRefDataItem_TypeDefinitionIndex = 70657;
 
 	class IRogueTournBuildRefDataItem
 	{

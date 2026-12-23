@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaidCollectionType_TypeDefinitionIndex = 12374;
+	inline static constexpr unsigned int RaidCollectionType_TypeDefinitionIndex = 12739;
 
 	enum class RaidCollectionType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TutorialForbidAutoBattle; }
 
-#define OOGGAMDPJJI_CTOR_OFFSET UNITYSDK_OFFSET(0xC87D220)
-#define OOGGAMDPJJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC87D250)
+#define OOGGAMDPJJI_CTOR_OFFSET UNITYSDK_OFFSET(0xD081E80)
+#define OOGGAMDPJJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD081EB0)
 
-inline static constexpr unsigned int OOGGAMDPJJI_TypeDefinitionIndex = 56985;
+inline static constexpr unsigned int OOGGAMDPJJI_TypeDefinitionIndex = 58114;
 
 	class OOGGAMDPJJI
 	{

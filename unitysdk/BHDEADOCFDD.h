@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimWaterReflectionConfig; }
 
-#define BHDEADOCFDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3BB00)
+#define BHDEADOCFDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E889A90)
 
-inline static constexpr unsigned int BHDEADOCFDD_TypeDefinitionIndex = 44475;
+inline static constexpr unsigned int BHDEADOCFDD_TypeDefinitionIndex = 45133;
 
 	class BHDEADOCFDD : public ::System::Object
 	{

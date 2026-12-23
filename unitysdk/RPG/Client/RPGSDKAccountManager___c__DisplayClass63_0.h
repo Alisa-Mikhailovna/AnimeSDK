@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS63_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE896E10)
-#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS63_0__SHOWEXITUI_B__0_OFFSET UNITYSDK_OFFSET(0xE8A4900)
+#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS63_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF24CF00)
+#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS63_0__SHOWEXITUI_B__0_OFFSET UNITYSDK_OFFSET(0xF25A9E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGSDKAccountManager___c__DisplayClass63_0_TypeDefinitionIndex = 62476;
+	inline static constexpr unsigned int RPGSDKAccountManager___c__DisplayClass63_0_TypeDefinitionIndex = 63637;
 
 	class RPGSDKAccountManager___c__DisplayClass63_0 : public ::System::Object
 	{

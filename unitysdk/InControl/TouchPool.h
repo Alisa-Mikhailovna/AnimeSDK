@@ -5,24 +5,24 @@ namespace InControl { class Touch; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::ObjectModel { template <typename T> class ReadOnlyCollection_1; }
 
-#define INCONTROL_TOUCHPOOL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1CC06250)
-#define INCONTROL_TOUCHPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC08420)
-#define INCONTROL_TOUCHPOOL_FINDORCREATETOUCH_OFFSET UNITYSDK_OFFSET(0x1CC06390)
-#define INCONTROL_TOUCHPOOL_FINDTOUCH_OFFSET UNITYSDK_OFFSET(0x1CC07080)
-#define INCONTROL_TOUCHPOOL_FREEENDEDTOUCHES_OFFSET UNITYSDK_OFFSET(0x1CC06260)
-#define INCONTROL_TOUCHPOOL_FREETOUCH_OFFSET UNITYSDK_OFFSET(0x1CC08660)
-#define INCONTROL_TOUCHPOOL_NEWTOUCH_OFFSET UNITYSDK_OFFSET(0x1CC085C0)
+#define INCONTROL_TOUCHPOOL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DA21D50)
+#define INCONTROL_TOUCHPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA23EF0)
+#define INCONTROL_TOUCHPOOL_FINDORCREATETOUCH_OFFSET UNITYSDK_OFFSET(0x1DA21E90)
+#define INCONTROL_TOUCHPOOL_FINDTOUCH_OFFSET UNITYSDK_OFFSET(0x1DA22B80)
+#define INCONTROL_TOUCHPOOL_FREEENDEDTOUCHES_OFFSET UNITYSDK_OFFSET(0x1DA21D60)
+#define INCONTROL_TOUCHPOOL_FREETOUCH_OFFSET UNITYSDK_OFFSET(0x1DA24130)
+#define INCONTROL_TOUCHPOOL_NEWTOUCH_OFFSET UNITYSDK_OFFSET(0x1DA24090)
 
 namespace InControl
 {
-	inline static constexpr unsigned int TouchPool_TypeDefinitionIndex = 41866;
+	inline static constexpr unsigned int TouchPool_TypeDefinitionIndex = 42524;
 
 	class TouchPool : public ::System::Object
 	{
 	public:
-		::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::Touch*>* Touches; // 0x10
-		::System::Collections::Generic::List_1<::InControl::Touch*>* usedTouches; // 0x18
-		::System::Collections::Generic::List_1<::InControl::Touch*>* freeTouches; // 0x20
+		::System::Collections::Generic::List_1<::InControl::Touch*>* freeTouches; // 0x10
+		::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::Touch*>* Touches; // 0x18
+		::System::Collections::Generic::List_1<::InControl::Touch*>* usedTouches; // 0x20
 		::System::Void _ctor(::System::Int32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + INCONTROL_TOUCHPOOL_CTOR_OFFSET))(this, a1);

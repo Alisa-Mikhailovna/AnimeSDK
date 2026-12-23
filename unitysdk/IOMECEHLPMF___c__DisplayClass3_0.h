@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class RelicItemData; }
 
-#define IOMECEHLPMF___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB846AB0)
-#define IOMECEHLPMF___C__DISPLAYCLASS3_0__GETRELICRESULTINFOS_B__0_OFFSET UNITYSDK_OFFSET(0xB8471B0)
+#define IOMECEHLPMF___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBED7460)
+#define IOMECEHLPMF___C__DISPLAYCLASS3_0__GETRELICRESULTINFOS_B__0_OFFSET UNITYSDK_OFFSET(0xBF18F10)
 
-inline static constexpr unsigned int IOMECEHLPMF___c__DisplayClass3_0_TypeDefinitionIndex = 76584;
+inline static constexpr unsigned int IOMECEHLPMF___c__DisplayClass3_0_TypeDefinitionIndex = 77828;
 
 	class IOMECEHLPMF___c__DisplayClass3_0 : public ::System::Object
 	{

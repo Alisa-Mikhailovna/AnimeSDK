@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FCDLCHGAHFE___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0x165CE300)
-#define FCDLCHGAHFE___C__DISPLAYCLASS29_0__GETSORTEDLINEUPINDICES_B__0_OFFSET UNITYSDK_OFFSET(0x165CEEC0)
+#define FCDLCHGAHFE___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0x170EBDB0)
+#define FCDLCHGAHFE___C__DISPLAYCLASS29_0__GETSORTEDLINEUPINDICES_B__0_OFFSET UNITYSDK_OFFSET(0x170EC970)
 
-inline static constexpr unsigned int FCDLCHGAHFE___c__DisplayClass29_0_TypeDefinitionIndex = 65363;
+inline static constexpr unsigned int FCDLCHGAHFE___c__DisplayClass29_0_TypeDefinitionIndex = 66547;
 
 	class FCDLCHGAHFE___c__DisplayClass29_0 : public ::System::Object
 	{

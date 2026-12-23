@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemShapeTextureChannel_TypeDefinitionIndex = 5264;
+	inline static constexpr unsigned int ParticleSystemShapeTextureChannel_TypeDefinitionIndex = 5276;
 
 	enum class ParticleSystemShapeTextureChannel : ::System::Int32
 	{

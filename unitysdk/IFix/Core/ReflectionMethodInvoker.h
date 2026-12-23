@@ -9,34 +9,33 @@ namespace System { class Type; }
 namespace System::Reflection { class ConstructorInfo; }
 namespace System::Reflection { class MethodBase; }
 
-#define IFIX_CORE_REFLECTIONMETHODINVOKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB57C90)
-#define IFIX_CORE_REFLECTIONMETHODINVOKER_GET_DECLARINGTYPE_OFFSET UNITYSDK_OFFSET(0x1CB58B10)
-#define IFIX_CORE_REFLECTIONMETHODINVOKER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1CB58BD0)
-#define IFIX_CORE_REFLECTIONMETHODINVOKER_ISWRITABLEVALUETYPETHISREFERENCE_OFFSET UNITYSDK_OFFSET(0x1CB58BB0)
+#define IFIX_CORE_REFLECTIONMETHODINVOKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D973350)
+#define IFIX_CORE_REFLECTIONMETHODINVOKER_GET_DECLARINGTYPE_OFFSET UNITYSDK_OFFSET(0x1D9741D0)
+#define IFIX_CORE_REFLECTIONMETHODINVOKER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D974290)
+#define IFIX_CORE_REFLECTIONMETHODINVOKER_ISWRITABLEVALUETYPETHISREFERENCE_OFFSET UNITYSDK_OFFSET(0x1D974270)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int ReflectionMethodInvoker_TypeDefinitionIndex = 7141;
+	inline static constexpr unsigned int ReflectionMethodInvoker_TypeDefinitionIndex = 7154;
 
 	class ReflectionMethodInvoker : public ::System::Object
 	{
 	public:
-		::System::Type* returnType; // 0x10
-		::Il2CppArray<::System::Boolean>* outFlags; // 0x18
-		::Il2CppArray<::System::Boolean>* refFlags; // 0x20
-		::Il2CppArray<::System::Type*>* rawTypes; // 0x28
-		::System::Reflection::ConstructorInfo* ctor; // 0x30
-		::IFix::Core::TypeInfo* retTypeInfo; // 0x38
-		::System::Reflection::MethodBase* method; // 0x40
-		::System::Type* mDeclaringType; // 0x48
-		::System::Boolean isNullableValue; // 0x50
-		::System::Boolean hasThis; // 0x51
-		::System::Boolean isNullableHasValue; // 0x52
-		::System::Boolean IsDirectCall; // 0x53
-		::System::Boolean hasReturn; // 0x54
-		::System::Boolean IsConstructor; // 0x55
-		::System::Byte _padding0[0x2];
-		::System::Int32 paramCount; // 0x58
+		::Il2CppArray<::System::Boolean>* refFlags; // 0x10
+		::IFix::Core::TypeInfo* retTypeInfo; // 0x18
+		::System::Reflection::ConstructorInfo* ctor; // 0x20
+		::System::Reflection::MethodBase* method; // 0x28
+		::Il2CppArray<::System::Boolean>* outFlags; // 0x30
+		::Il2CppArray<::System::Type*>* rawTypes; // 0x38
+		::System::Type* mDeclaringType; // 0x40
+		::System::Type* returnType; // 0x48
+		::System::Int32 paramCount; // 0x50
+		::System::Boolean IsConstructor; // 0x54
+		::System::Boolean hasThis; // 0x55
+		::System::Boolean IsDirectCall; // 0x56
+		::System::Boolean hasReturn; // 0x57
+		::System::Boolean isNullableHasValue; // 0x58
+		::System::Boolean isNullableValue; // 0x59
 		::System::Void _ctor(::System::Reflection::MethodBase* a1, ::System::Boolean a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Reflection::MethodBase*, ::System::Boolean))((::PBYTE)hIl2Cpp + IFIX_CORE_REFLECTIONMETHODINVOKER_CTOR_OFFSET))(this, a1, a2);

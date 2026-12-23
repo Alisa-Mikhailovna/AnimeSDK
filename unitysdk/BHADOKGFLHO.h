@@ -6,19 +6,19 @@ namespace RPG::Client { class ItemCostCalculateResult; }
 namespace RPG::Client { class ItemCostCalculator; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BHADOKGFLHO_CCTOR_OFFSET UNITYSDK_OFFSET(0xBB26870)
-#define BHADOKGFLHO_DFLBMLAMMIN_OFFSET UNITYSDK_OFFSET(0xBB26730)
-#define BHADOKGFLHO_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xBB26440)
-#define BHADOKGFLHO_LFPEICPKKMF_OFFSET UNITYSDK_OFFSET(0xBB26510)
+#define BHADOKGFLHO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC2399C0)
+#define BHADOKGFLHO_DFLBMLAMMIN_OFFSET UNITYSDK_OFFSET(0xC239880)
+#define BHADOKGFLHO_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xC239590)
+#define BHADOKGFLHO_LFPEICPKKMF_OFFSET UNITYSDK_OFFSET(0xC239660)
 
-inline static constexpr unsigned int BHADOKGFLHO_TypeDefinitionIndex = 67658;
+inline static constexpr unsigned int BHADOKGFLHO_TypeDefinitionIndex = 68850;
 
 	class BHADOKGFLHO : public ::System::Object
 	{
 	public:
 		static ::System::UInt32* StaticGet_GDDICPCFJON()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "BHADOKGFLHO")->GetStaticField(0x15800);
+			return (::System::UInt32*)UnitySDK::FromName("", "BHADOKGFLHO")->GetStaticField(0x128E0);
 		}
 
 		static ::System::Void _cctor()

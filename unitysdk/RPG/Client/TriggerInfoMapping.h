@@ -5,11 +5,11 @@ namespace RPG::Client { class AttachMappingItem; }
 namespace RPG::Client { class TriggerInfoConfigItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_TRIGGERINFOMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0xED9DEA0)
+#define RPG_CLIENT_TRIGGERINFOMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0xF796500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TriggerInfoMapping_TypeDefinitionIndex = 70865;
+	inline static constexpr unsigned int TriggerInfoMapping_TypeDefinitionIndex = 72068;
 
 	class TriggerInfoMapping : public ::UnityEngine::MonoBehaviour
 	{

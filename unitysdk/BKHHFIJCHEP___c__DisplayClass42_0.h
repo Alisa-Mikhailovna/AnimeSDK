@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BKHHFIJCHEP___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC111FB0)
-#define BKHHFIJCHEP___C__DISPLAYCLASS42_0__ONROBOTCOMMUNICATEPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0xC11EDC0)
+#define BKHHFIJCHEP___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC823260)
+#define BKHHFIJCHEP___C__DISPLAYCLASS42_0__ONROBOTCOMMUNICATEPERFORMANCE_B__0_OFFSET UNITYSDK_OFFSET(0xC830130)
 
-inline static constexpr unsigned int BKHHFIJCHEP___c__DisplayClass42_0_TypeDefinitionIndex = 61666;
+inline static constexpr unsigned int BKHHFIJCHEP___c__DisplayClass42_0_TypeDefinitionIndex = 62820;
 
 	class BKHHFIJCHEP___c__DisplayClass42_0 : public ::System::Object
 	{
 	public:
-		::System::UInt32 communicateID; // 0x10
-		::System::UInt32 playerUID; // 0x14
+		::System::UInt32 playerUID; // 0x10
+		::System::UInt32 communicateID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BKHHFIJCHEP___C__DISPLAYCLASS42_0_CTOR_OFFSET))(this);

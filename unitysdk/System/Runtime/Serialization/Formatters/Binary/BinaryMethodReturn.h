@@ -6,10 +6,10 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryWriter; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D49C290)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D49C320)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_DUMP_OFFSET UNITYSDK_OFFSET(0x1D49C760)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_WRITE_OFFSET UNITYSDK_OFFSET(0x1D49C330)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2DB840)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2DB8D0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_DUMP_OFFSET UNITYSDK_OFFSET(0x1E2DBD10)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYMETHODRETURN_WRITE_OFFSET UNITYSDK_OFFSET(0x1E2DB8E0)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -18,17 +18,17 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class BinaryMethodReturn : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Object*>* args; // 0x10
-		::System::Object* returnValue; // 0x18
+		::System::Object* callContext; // 0x10
+		::Il2CppArray<::System::Object*>* args; // 0x18
 		::System::Type* returnType; // 0x20
-		::System::Object* callContext; // 0x28
-		::Il2CppArray<::System::Type*>* argTypes; // 0x30
+		::Il2CppArray<::System::Type*>* argTypes; // 0x28
+		::System::Object* returnValue; // 0x30
 		::System::Boolean bArgsPrimitive; // 0x38
 		::System::Byte _padding0[0x3];
 		::System::Runtime::Serialization::Formatters::Binary::MessageEnum messageEnum; // 0x3C
 		static ::System::Object** StaticGet_instanceOfVoid()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "BinaryMethodReturn")->GetStaticField(0x1CDF0);
+			return (::System::Object**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "BinaryMethodReturn")->GetStaticField(0x1E400);
 		}
 
 		static ::System::Void _cctor()

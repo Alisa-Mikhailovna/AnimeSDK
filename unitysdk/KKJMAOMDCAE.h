@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define KKJMAOMDCAE_CTOR_OFFSET UNITYSDK_OFFSET(0xBD172D0)
+#define KKJMAOMDCAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC417FC0)
 
-inline static constexpr unsigned int KKJMAOMDCAE_TypeDefinitionIndex = 66311;
+inline static constexpr unsigned int KKJMAOMDCAE_TypeDefinitionIndex = 67499;
 
 	class KKJMAOMDCAE : public ::System::Object
 	{

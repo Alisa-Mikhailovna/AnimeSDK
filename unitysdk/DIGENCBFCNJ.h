@@ -6,26 +6,26 @@ namespace RPG::GameCore { class PlayMusicRhythmTimeline; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define DIGENCBFCNJ_CCTOR_OFFSET UNITYSDK_OFFSET(0xF968C40)
-#define DIGENCBFCNJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF968790)
-#define DIGENCBFCNJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF9687A0)
-#define DIGENCBFCNJ_FHOBEDMEJAN_OFFSET UNITYSDK_OFFSET(0xF9689E0)
-#define DIGENCBFCNJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF9687E0)
-#define DIGENCBFCNJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF968A70)
-#define DIGENCBFCNJ_TICK_OFFSET UNITYSDK_OFFSET(0xF968AC0)
+#define DIGENCBFCNJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x109DDDF0)
+#define DIGENCBFCNJ_CTOR_OFFSET UNITYSDK_OFFSET(0x109DD940)
+#define DIGENCBFCNJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0x109DD950)
+#define DIGENCBFCNJ_FHOBEDMEJAN_OFFSET UNITYSDK_OFFSET(0x109DDB90)
+#define DIGENCBFCNJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x109DD990)
+#define DIGENCBFCNJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x109DDC20)
+#define DIGENCBFCNJ_TICK_OFFSET UNITYSDK_OFFSET(0x109DDC70)
 
-inline static constexpr unsigned int DIGENCBFCNJ_TypeDefinitionIndex = 54260;
+inline static constexpr unsigned int DIGENCBFCNJ_TypeDefinitionIndex = 55389;
 
 	class DIGENCBFCNJ : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::Client::MusicRhythmBoard* MNBHJEELNBA; // 0x18
-		::RPG::GameCore::PlayMusicRhythmTimeline* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::PlayMusicRhythmTimeline* IGHAHBNLIJA; // 0x18
+		::RPG::Client::MusicRhythmBoard* MNBHJEELNBA; // 0x20
 		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
 		::System::Boolean HANAHDNCPJM; // 0x30
 		static ::System::String** StaticGet_IMOALFMKIHP()
 		{
-			return (::System::String**)UnitySDK::FromName("", "DIGENCBFCNJ")->GetStaticField(0x65E20);
+			return (::System::String**)UnitySDK::FromName("", "DIGENCBFCNJ")->GetStaticField(0x39140);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PlayMusicRhythmTimeline* a2)

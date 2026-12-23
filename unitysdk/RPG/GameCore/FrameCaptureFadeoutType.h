@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FrameCaptureFadeoutType_TypeDefinitionIndex = 25193;
+	inline static constexpr unsigned int FrameCaptureFadeoutType_TypeDefinitionIndex = 25850;
 
 	enum class FrameCaptureFadeoutType : ::System::Int32
 	{

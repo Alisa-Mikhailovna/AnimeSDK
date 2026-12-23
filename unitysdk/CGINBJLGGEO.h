@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/Client/TextID.h"
 namespace System { class String; }
 
-#define CGINBJLGGEO_AFIFMGOAMHF_OFFSET UNITYSDK_OFFSET(0xD6379A0)
-#define CGINBJLGGEO_CTOR_OFFSET UNITYSDK_OFFSET(0xD637AA0)
+#define CGINBJLGGEO_AFIFMGOAMHF_OFFSET UNITYSDK_OFFSET(0xE02A680)
+#define CGINBJLGGEO_CTOR_OFFSET UNITYSDK_OFFSET(0xE02A780)
 
-inline static constexpr unsigned int CGINBJLGGEO_TypeDefinitionIndex = 83832;
+inline static constexpr unsigned int CGINBJLGGEO_TypeDefinitionIndex = 85759;
 
 	class CGINBJLGGEO : public ::System::Object
 	{

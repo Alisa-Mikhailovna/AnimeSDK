@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TABehaviorBase.h"
 
-#define RPG_CLIENT_CAMERABAKINGBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xD2912B0)
+#define RPG_CLIENT_CAMERABAKINGBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xDBC7F10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraBakingBehavior_TypeDefinitionIndex = 73017;
+	inline static constexpr unsigned int CameraBakingBehavior_TypeDefinitionIndex = 74228;
 
 	class CameraBakingBehavior : public ::RPG::Client::TABehaviorBase
 	{

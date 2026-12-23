@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPropertyBindType_TypeDefinitionIndex = 13781;
+	inline static constexpr unsigned int GridFightPropertyBindType_TypeDefinitionIndex = 14147;
 
 	enum class GridFightPropertyBindType : ::System::Int32
 	{

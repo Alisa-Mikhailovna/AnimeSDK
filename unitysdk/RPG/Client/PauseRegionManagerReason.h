@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PauseRegionManagerReason_TypeDefinitionIndex = 63594;
+	inline static constexpr unsigned int PauseRegionManagerReason_TypeDefinitionIndex = 64771;
 
 	enum class PauseRegionManagerReason : ::System::Int32
 	{

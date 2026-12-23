@@ -10,34 +10,34 @@ namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_AAIKOBEGLFB_OFFSET UNITYSDK_OFFSET(0xE6FD0D0)
-#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_CLEAR_OFFSET UNITYSDK_OFFSET(0xE6FBDE0)
-#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_CTOR_OFFSET UNITYSDK_OFFSET(0xE6FCE70)
-#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_EPHFABNKFGJ_OFFSET UNITYSDK_OFFSET(0xE6FCF40)
-#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xE6FC030)
+#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_AAIKOBEGLFB_OFFSET UNITYSDK_OFFSET(0xF0B32C0)
+#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_CLEAR_OFFSET UNITYSDK_OFFSET(0xF0B20B0)
+#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_CTOR_OFFSET UNITYSDK_OFFSET(0xF0B3060)
+#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_EPHFABNKFGJ_OFFSET UNITYSDK_OFFSET(0xF0B3130)
+#define RPG_CLIENT_PROP_CHIMERADUELFIREBULLETMANAGER_HCNJKCKGECD_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xF0B2300)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraDuelFireBulletManager_HCNJKCKGECD_TypeDefinitionIndex = 81035;
+	inline static constexpr unsigned int ChimeraDuelFireBulletManager_HCNJKCKGECD_TypeDefinitionIndex = 82940;
 
 	class ChimeraDuelFireBulletManager_HCNJKCKGECD : public ::System::Object
 	{
 	public:
 		::System::Action_1<::System::Int32>* EGMGFMKIOHL; // 0x10
-		::UnityEngine::Transform* DEIMGIGLHLK; // 0x18
-		::RPG::GameCore::ChimeraDuelFireBulletNode* JKLBAAHFJDJ; // 0x20
-		::UnityEngine::Transform* GLDEBFOKEMJ; // 0x28
-		::UnityEngine::Transform* ONLEMJPMBDH; // 0x30
-		::UnityEngine::AnimationCurve* EKBEMMMNOFI; // 0x38
-		::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelAnimatorView* LBLGJLNJMDL; // 0x40
-		::RPG::Client::LittleGame::ChimeraDuel::DuelChimeraBattleView* MMAHLODIDCB; // 0x48
+		::RPG::GameCore::ChimeraDuelFireBulletNode* JKLBAAHFJDJ; // 0x18
+		::RPG::Client::LittleGame::ChimeraDuel::DuelChimeraBattleView* MMAHLODIDCB; // 0x20
+		::UnityEngine::AnimationCurve* EKBEMMMNOFI; // 0x28
+		::UnityEngine::Transform* GLDEBFOKEMJ; // 0x30
+		::RPG::Client::LittleGame::ChimeraDuel::ChimeraDuelAnimatorView* LBLGJLNJMDL; // 0x38
+		::UnityEngine::Transform* ONLEMJPMBDH; // 0x40
+		::RPG::Client::Prop::ChimeraDuelModelVfxPlayer* AHDAHAAGNCL; // 0x48
 		::UnityEngine::AnimationCurve* NPFCIFDPHPP; // 0x50
-		::RPG::Client::Prop::ChimeraDuelModelVfxPlayer* AHDAHAAGNCL; // 0x58
-		::System::Int32 CGDICMBIBPP; // 0x60
+		::UnityEngine::Transform* DEIMGIGLHLK; // 0x58
+		::System::Single KKPEIMJKION; // 0x60
 		::UnityEngine::Quaternion PACGNNNBPEI; // 0x64
-		::System::Single KKPEIMJKION; // 0x74
-		::System::Boolean MABFMALCGKF; // 0x78
-		::System::Boolean BNBMIBGDDNE; // 0x79
+		::System::Int32 CGDICMBIBPP; // 0x74
+		::System::Boolean BNBMIBGDDNE; // 0x78
+		::System::Boolean MABFMALCGKF; // 0x79
 		::System::Boolean HCPFCJBJLHG; // 0x7A
 		::System::Byte _padding0[0x1];
 		::System::Single LLNIGIGFCEA; // 0x7C

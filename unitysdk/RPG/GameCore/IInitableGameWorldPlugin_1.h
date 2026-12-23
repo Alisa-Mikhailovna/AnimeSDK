@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IInitableGameWorldPlugin_1_TypeDefinitionIndex = 59070;
+	inline static constexpr unsigned int IInitableGameWorldPlugin_1_TypeDefinitionIndex = 60202;
 
 	template <typename T>
 	class IInitableGameWorldPlugin_1

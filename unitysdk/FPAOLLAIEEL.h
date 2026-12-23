@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByCompareDimensionID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FPAOLLAIEEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1683AB20)
-#define FPAOLLAIEEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1683AB50)
+#define FPAOLLAIEEL_CTOR_OFFSET UNITYSDK_OFFSET(0x173369C0)
+#define FPAOLLAIEEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x173369F0)
 
-inline static constexpr unsigned int FPAOLLAIEEL_TypeDefinitionIndex = 54271;
+inline static constexpr unsigned int FPAOLLAIEEL_TypeDefinitionIndex = 55400;
 
 	class FPAOLLAIEEL
 	{

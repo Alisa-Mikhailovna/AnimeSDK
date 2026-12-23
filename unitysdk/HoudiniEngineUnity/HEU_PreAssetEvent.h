@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HOUDINIENGINEUNITY_HEU_PREASSETEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB04B60)
+#define HOUDINIENGINEUNITY_HEU_PREASSETEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D920480)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PreAssetEvent_TypeDefinitionIndex = 41339;
+	inline static constexpr unsigned int HEU_PreAssetEvent_TypeDefinitionIndex = 41997;
 
 	class HEU_PreAssetEvent
 	{

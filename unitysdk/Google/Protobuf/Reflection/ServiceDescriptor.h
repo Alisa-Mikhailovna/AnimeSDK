@@ -9,20 +9,20 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_CROSSLINK_OFFSET UNITYSDK_OFFSET(0x1CA22170)
-#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA21E80)
-#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_GETNESTEDDESCRIPTORLISTFORFIELD_OFFSET UNITYSDK_OFFSET(0x1CA22100)
-#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1CA22090)
+#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_CROSSLINK_OFFSET UNITYSDK_OFFSET(0x1D83DA60)
+#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1D83D770)
+#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_GETNESTEDDESCRIPTORLISTFORFIELD_OFFSET UNITYSDK_OFFSET(0x1D83D9F0)
+#define GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1D83D980)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int ServiceDescriptor_TypeDefinitionIndex = 5577;
+	inline static constexpr unsigned int ServiceDescriptor_TypeDefinitionIndex = 5589;
 
 	class ServiceDescriptor : public ::Google::Protobuf::Reflection::DescriptorBase
 	{
 	public:
-		::System::Collections::Generic::IList_1<::Google::Protobuf::Reflection::MethodDescriptor*>* methods; // 0x28
-		::Google::Protobuf::Reflection::ServiceDescriptorProto* proto; // 0x30
+		::Google::Protobuf::Reflection::ServiceDescriptorProto* proto; // 0x28
+		::System::Collections::Generic::IList_1<::Google::Protobuf::Reflection::MethodDescriptor*>* methods; // 0x30
 		::System::Void _ctor(::Google::Protobuf::Reflection::ServiceDescriptorProto* a1, ::Google::Protobuf::Reflection::FileDescriptor* a2, ::System::Int32 a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::Reflection::ServiceDescriptorProto*, ::Google::Protobuf::Reflection::FileDescriptor*, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_SERVICEDESCRIPTOR_CTOR_OFFSET))(this, a1, a2, a3);

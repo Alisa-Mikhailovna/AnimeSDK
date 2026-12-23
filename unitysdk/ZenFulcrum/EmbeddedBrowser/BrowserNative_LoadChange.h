@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_LoadChange_TypeDefinitionIndex = 40314;
+	inline static constexpr unsigned int BrowserNative_LoadChange_TypeDefinitionIndex = 40973;
 
 	enum class BrowserNative_LoadChange : ::System::Int32
 	{

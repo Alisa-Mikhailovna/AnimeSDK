@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantEventPerformanceType_TypeDefinitionIndex = 11434;
+	inline static constexpr unsigned int RestaurantEventPerformanceType_TypeDefinitionIndex = 11797;
 
 	enum class RestaurantEventPerformanceType : ::System::Int32
 	{

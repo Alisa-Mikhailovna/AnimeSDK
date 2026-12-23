@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftSettleStage_TypeDefinitionIndex = 82501;
+	inline static constexpr unsigned int MechCraftSettleStage_TypeDefinitionIndex = 84411;
 
 	enum class MechCraftSettleStage : ::System::Int32
 	{

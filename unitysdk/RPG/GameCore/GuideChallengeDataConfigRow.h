@@ -7,23 +7,23 @@ namespace RPG::GameCore { class ConditionParam; }
 namespace RPG::GameCore { class GuideChallengeDataConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GUIDECHALLENGEDATACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9610B0)
-#define RPG_GAMECORE_GUIDECHALLENGEDATACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E960DA0)
+#define RPG_GAMECORE_GUIDECHALLENGEDATACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F83AD40)
+#define RPG_GAMECORE_GUIDECHALLENGEDATACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F83AA30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GuideChallengeDataConfigRow_TypeDefinitionIndex = 13459;
+	inline static constexpr unsigned int GuideChallengeDataConfigRow_TypeDefinitionIndex = 13825;
 
 	class GuideChallengeDataConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::ConditionParam*>* UnlockConditions; // 0x10
-		::System::String* TabIconPath; // 0x18
-		::System::String* IconPath; // 0x20
-		::System::UInt32 MapEntranceID; // 0x28
-		::System::UInt32 RelatedID; // 0x2C
-		::System::UInt32 TabID; // 0x30
-		::System::UInt32 ID; // 0x34
+		::System::String* TabIconPath; // 0x10
+		::System::String* IconPath; // 0x18
+		::Il2CppArray<::RPG::GameCore::ConditionParam*>* UnlockConditions; // 0x20
+		::System::UInt32 ID; // 0x28
+		::System::UInt32 MapEntranceID; // 0x2C
+		::System::UInt32 RelatedID; // 0x30
+		::System::UInt32 TabID; // 0x34
 		::RPG::Client::TextID Name; // 0x38
 		::System::Void _ctor()
 		{

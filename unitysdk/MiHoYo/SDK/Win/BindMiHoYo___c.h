@@ -5,25 +5,25 @@ namespace MiHoYo::SDK::Win { class BindMiHoYo; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_BINDMIHOYO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE83180)
-#define MIHOYO_SDK_WIN_BINDMIHOYO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE831C0)
-#define MIHOYO_SDK_WIN_BINDMIHOYO___C__SHOW_B__29_0_OFFSET UNITYSDK_OFFSET(0x1CE831D0)
+#define MIHOYO_SDK_WIN_BINDMIHOYO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DCA9DD0)
+#define MIHOYO_SDK_WIN_BINDMIHOYO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCA9E10)
+#define MIHOYO_SDK_WIN_BINDMIHOYO___C__SHOW_B__29_0_OFFSET UNITYSDK_OFFSET(0x1DCA9E20)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int BindMiHoYo___c_TypeDefinitionIndex = 9511;
+	inline static constexpr unsigned int BindMiHoYo___c_TypeDefinitionIndex = 9624;
 
 	class BindMiHoYo___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::MiHoYo::SDK::Win::BindMiHoYo*>** StaticGet___9__29_0()
-		{
-			return (::System::Action_1<::MiHoYo::SDK::Win::BindMiHoYo*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x272B0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x272B8);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x1AE10);
+		}
+
+		static ::System::Action_1<::MiHoYo::SDK::Win::BindMiHoYo*>** StaticGet___9__29_0()
+		{
+			return (::System::Action_1<::MiHoYo::SDK::Win::BindMiHoYo*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x1AE18);
 		}
 
 		static ::System::Void _cctor()

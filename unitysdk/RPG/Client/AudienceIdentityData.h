@@ -5,13 +5,13 @@
 namespace RPG::Client { class AudienceFeatureData; }
 namespace System { class String; }
 
-#define RPG_CLIENT_AUDIENCEIDENTITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD00DE30)
-#define RPG_CLIENT_AUDIENCEIDENTITYDATA_PAABEMLAHOL_OFFSET UNITYSDK_OFFSET(0xD00C020)
-#define RPG_CLIENT_AUDIENCEIDENTITYDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD00DDF0)
+#define RPG_CLIENT_AUDIENCEIDENTITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FEAE0)
+#define RPG_CLIENT_AUDIENCEIDENTITYDATA_PAABEMLAHOL_OFFSET UNITYSDK_OFFSET(0xD8FEA50)
+#define RPG_CLIENT_AUDIENCEIDENTITYDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD8FEA10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceIdentityData_TypeDefinitionIndex = 71075;
+	inline static constexpr unsigned int AudienceIdentityData_TypeDefinitionIndex = 72281;
 
 	class AudienceIdentityData : public ::System::Object
 	{

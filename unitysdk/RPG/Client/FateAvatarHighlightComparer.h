@@ -5,12 +5,12 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_FATEAVATARHIGHLIGHTCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xD8434C0)
-#define RPG_CLIENT_FATEAVATARHIGHLIGHTCOMPARER__COMPAREIMPL_OFFSET UNITYSDK_OFFSET(0xD8435D0)
+#define RPG_CLIENT_FATEAVATARHIGHLIGHTCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xE1DB590)
+#define RPG_CLIENT_FATEAVATARHIGHLIGHTCOMPARER__COMPAREIMPL_OFFSET UNITYSDK_OFFSET(0xE1DB6A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateAvatarHighlightComparer_TypeDefinitionIndex = 65468;
+	inline static constexpr unsigned int FateAvatarHighlightComparer_TypeDefinitionIndex = 66656;
 
 	class FateAvatarHighlightComparer : public ::RPG::Client::AvatarComparerBase
 	{

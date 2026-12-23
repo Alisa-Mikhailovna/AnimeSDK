@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int EventModifiers_TypeDefinitionIndex = 5167;
+	inline static constexpr unsigned int EventModifiers_TypeDefinitionIndex = 5179;
 
 	enum class EventModifiers : ::System::Int32
 	{

@@ -12,39 +12,47 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define JNKMLCAKGND_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FAC7C60)
-#define JNKMLCAKGND_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAC7F20)
-#define JNKMLCAKGND_CLONE_OFFSET UNITYSDK_OFFSET(0x1FAC77E0)
-#define JNKMLCAKGND_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FAC7750)
-#define JNKMLCAKGND_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC7700)
-#define JNKMLCAKGND_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FAC7960)
-#define JNKMLCAKGND_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FAC7840)
-#define JNKMLCAKGND_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FAC7A50)
-#define JNKMLCAKGND_JDFFEJFPHBJ_OFFSET UNITYSDK_OFFSET(0x1FAC7830)
-#define JNKMLCAKGND_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FAC7690)
-#define JNKMLCAKGND_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FAC7D50)
-#define JNKMLCAKGND_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FAC7D00)
-#define JNKMLCAKGND_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FAC76F0)
-#define JNKMLCAKGND_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FAC7B50)
-#define JNKMLCAKGND_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FAC7BB0)
+#define JNKMLCAKGND_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x209A2C10)
+#define JNKMLCAKGND_CCTOR_OFFSET UNITYSDK_OFFSET(0x209A2E80)
+#define JNKMLCAKGND_CLONE_OFFSET UNITYSDK_OFFSET(0x209A2640)
+#define JNKMLCAKGND_CTOR_1_OFFSET UNITYSDK_OFFSET(0x209A2550)
+#define JNKMLCAKGND_CTOR_OFFSET UNITYSDK_OFFSET(0x209A24C0)
+#define JNKMLCAKGND_EBPKBBDOBNC_OFFSET UNITYSDK_OFFSET(0x209A2690)
+#define JNKMLCAKGND_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x209A2800)
+#define JNKMLCAKGND_EQUALS_OFFSET UNITYSDK_OFFSET(0x209A26B0)
+#define JNKMLCAKGND_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x209A2910)
+#define JNKMLCAKGND_JDFFEJFPHBJ_OFFSET UNITYSDK_OFFSET(0x209A26A0)
+#define JNKMLCAKGND_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x209A2450)
+#define JNKMLCAKGND_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x209A2D40)
+#define JNKMLCAKGND_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x209A2CE0)
+#define JNKMLCAKGND_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x209A24B0)
+#define JNKMLCAKGND_TOSTRING_OFFSET UNITYSDK_OFFSET(0x209A2AD0)
+#define JNKMLCAKGND_WRITETO_OFFSET UNITYSDK_OFFSET(0x209A2B30)
 
-inline static constexpr unsigned int JNKMLCAKGND_TypeDefinitionIndex = 30372;
+inline static constexpr unsigned int JNKMLCAKGND_TypeDefinitionIndex = 31130;
 
 	class JNKMLCAKGND : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JBEPELLPAJC; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* IPHOFPDFOLJ; // 0x18
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JBEPELLPAJC; // 0x20
+		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_PMCJBHIIPDN()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JNKMLCAKGND")->GetStaticField(0x55E90);
+		}
+
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_OKDIKGNLFBH()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JNKMLCAKGND")->GetStaticField(0x570D0);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "JNKMLCAKGND")->GetStaticField(0x55E98);
 		}
 
 		static ::Google::Protobuf::MessageParser_1<::JNKMLCAKGND*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::JNKMLCAKGND*>**)UnitySDK::FromName("", "JNKMLCAKGND")->GetStaticField(0x570D8);
+			return (::Google::Protobuf::MessageParser_1<::JNKMLCAKGND*>**)UnitySDK::FromName("", "JNKMLCAKGND")->GetStaticField(0x55EA0);
 		}
 
+		// static const ::System::Object MPGNKBCIMDA; // 0x0
 		// static const ::System::Object PDFFAKHMEPI; // 0x0
 		::System::Void _ctor()
 		{
@@ -74,6 +82,11 @@ inline static constexpr unsigned int JNKMLCAKGND_TypeDefinitionIndex = 30372;
 		::JNKMLCAKGND* Clone()
 		{
 			return ((::JNKMLCAKGND*(*)(::PVOID))((::PBYTE)hIl2Cpp + JNKMLCAKGND_CLONE_OFFSET))(this);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* EBPKBBDOBNC()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>*(*)(::PVOID))((::PBYTE)hIl2Cpp + JNKMLCAKGND_EBPKBBDOBNC_OFFSET))(this);
 		}
 
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JDFFEJFPHBJ()

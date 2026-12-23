@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopAnimatorLayerEmotion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILFMGEMFCIB_CTOR_OFFSET UNITYSDK_OFFSET(0x17486200)
-#define ILFMGEMFCIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17486230)
+#define ILFMGEMFCIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5A620)
+#define ILFMGEMFCIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE5A650)
 
-inline static constexpr unsigned int ILFMGEMFCIB_TypeDefinitionIndex = 57103;
+inline static constexpr unsigned int ILFMGEMFCIB_TypeDefinitionIndex = 58234;
 
 	class ILFMGEMFCIB
 	{

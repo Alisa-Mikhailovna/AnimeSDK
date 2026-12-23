@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlertMode_TypeDefinitionIndex = 58562;
+	inline static constexpr unsigned int AlertMode_TypeDefinitionIndex = 59693;
 
 	enum class AlertMode : ::System::Int32
 	{

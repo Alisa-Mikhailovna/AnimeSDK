@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class ICollection
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int DictionaryValueCollectionDebugView_2_TypeDefinitionIndex = 5099;
+	inline static constexpr unsigned int DictionaryValueCollectionDebugView_2_TypeDefinitionIndex = 5111;
 
 	template <typename T1, typename T2>
 	class DictionaryValueCollectionDebugView_2 : public ::System::Object

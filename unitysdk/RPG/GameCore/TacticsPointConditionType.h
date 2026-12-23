@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TacticsPointConditionType_TypeDefinitionIndex = 11357;
+	inline static constexpr unsigned int TacticsPointConditionType_TypeDefinitionIndex = 11689;
 
 	enum class TacticsPointConditionType : ::System::Int32
 	{

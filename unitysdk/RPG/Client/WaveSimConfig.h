@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_WAVESIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEF22AD0)
+#define RPG_CLIENT_WAVESIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF9193C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WaveSimConfig_TypeDefinitionIndex = 72849;
+	inline static constexpr unsigned int WaveSimConfig_TypeDefinitionIndex = 74064;
 
 	class WaveSimConfig : public ::UnityEngine::ScriptableObject
 	{

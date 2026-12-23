@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int TextPosition_TypeDefinitionIndex = 6769;
+	inline static constexpr unsigned int TextPosition_TypeDefinitionIndex = 6782;
 
 	struct alignas(4) TextPosition
 	{

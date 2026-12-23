@@ -4,11 +4,11 @@ namespace RPG::GameCore { class NPCComponent; }
 namespace RPG::GameCore { class ST_Side_MuteAlertValueDecline; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OIOCPENEBOH_CTOR_OFFSET UNITYSDK_OFFSET(0xC7998E0)
-#define OIOCPENEBOH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7999A0)
-#define OIOCPENEBOH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC799A30)
+#define OIOCPENEBOH_CTOR_OFFSET UNITYSDK_OFFSET(0xCF8EC30)
+#define OIOCPENEBOH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF8ECF0)
+#define OIOCPENEBOH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCF8ED80)
 
-inline static constexpr unsigned int OIOCPENEBOH_TypeDefinitionIndex = 53345;
+inline static constexpr unsigned int OIOCPENEBOH_TypeDefinitionIndex = 54458;
 
 	class OIOCPENEBOH
 	{

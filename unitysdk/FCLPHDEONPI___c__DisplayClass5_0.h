@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FCLPHDEONPI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D795E20)
-#define FCLPHDEONPI___C__DISPLAYCLASS5_0__ISDICECONTENTODDOREVENSPECIFICNUM_B__0_OFFSET UNITYSDK_OFFSET(0x1D796BF0)
+#define FCLPHDEONPI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D8E20)
+#define FCLPHDEONPI___C__DISPLAYCLASS5_0__ISDICECONTENTODDOREVENSPECIFICNUM_B__0_OFFSET UNITYSDK_OFFSET(0x1E5D9CA0)
 
-inline static constexpr unsigned int FCLPHDEONPI___c__DisplayClass5_0_TypeDefinitionIndex = 37214;
+inline static constexpr unsigned int FCLPHDEONPI___c__DisplayClass5_0_TypeDefinitionIndex = 37874;
 
 	class FCLPHDEONPI___c__DisplayClass5_0 : public ::System::Object
 	{

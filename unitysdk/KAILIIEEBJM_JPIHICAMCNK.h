@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int KAILIIEEBJM_JPIHICAMCNK_TypeDefinitionIndex = 31683;
+
+	enum class KAILIIEEBJM_JPIHICAMCNK : ::System::Int32
+	{
+		NLCDGIPGFDJ = 0,
+		NBDDJGJOIEH = 3,
+		BBBEGOLJKHJ = 1,
+		IFDLLJHHOGL = 11,
+		PJJGPDNKMJH = 8,
+		KGMIIKKGJFH = 5,
+		LNGGONNOBHM = 7,
+		NJKHFPICPLK = 10,
+		OLAAFALFKIH = 13,
+		DLILJLGKBEK = 14,
+		FFFBADMIMLF = 12,
+		DGBFGDIMKND = 42,
+		EIJHKECFBLA = 1247,
+		POLADDGLAEH = 254,
+		NOAKIEIOKIB = 988,
+		HAEIEPPAJFH = 245,
+	};

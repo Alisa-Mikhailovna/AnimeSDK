@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesDialogStyleType_TypeDefinitionIndex = 18594;
+	inline static constexpr unsigned int ChenLingFesDialogStyleType_TypeDefinitionIndex = 19214;
 
 	enum class ChenLingFesDialogStyleType : ::System::Int32
 	{

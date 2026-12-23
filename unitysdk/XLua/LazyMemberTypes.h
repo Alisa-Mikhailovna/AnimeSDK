@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int LazyMemberTypes_TypeDefinitionIndex = 51315;
+	inline static constexpr unsigned int LazyMemberTypes_TypeDefinitionIndex = 52394;
 
 	enum class LazyMemberTypes : ::System::Int32
 	{

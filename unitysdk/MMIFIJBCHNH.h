@@ -4,9 +4,9 @@
 namespace RPG::Client::ChenLingFes { class ChenLingFesGameplayItemViewModel; }
 namespace System { class Object; }
 
-#define MMIFIJBCHNH_CTOR_OFFSET UNITYSDK_OFFSET(0xC28C960)
+#define MMIFIJBCHNH_CTOR_OFFSET UNITYSDK_OFFSET(0xCA1EB80)
 
-inline static constexpr unsigned int MMIFIJBCHNH_TypeDefinitionIndex = 84053;
+inline static constexpr unsigned int MMIFIJBCHNH_TypeDefinitionIndex = 86713;
 
 	class MMIFIJBCHNH : public ::System::Object
 	{

@@ -4,18 +4,17 @@
 class FCOEMCEDLNL;
 class IFHFADIDGGD;
 
-#define IFHFADIDGGD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0E58F0)
-#define IFHFADIDGGD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E0E5900)
-#define IFHFADIDGGD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0E58B0)
+#define IFHFADIDGGD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF6E070)
+#define IFHFADIDGGD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF6E080)
+#define IFHFADIDGGD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF6E030)
 
-inline static constexpr unsigned int IFHFADIDGGD_TypeDefinitionIndex = 24189;
+inline static constexpr unsigned int IFHFADIDGGD_TypeDefinitionIndex = 24839;
 
 	class IFHFADIDGGD : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::Boolean EKGDOELGLFK; // 0x18
-		::System::Byte _padding0[0x3];
-		::System::Single PAPLHBDJLMM; // 0x1C
+		::System::Single PAPLHBDJLMM; // 0x18
+		::System::Boolean EKGDOELGLFK; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IFHFADIDGGD_CTOR_OFFSET))(this);

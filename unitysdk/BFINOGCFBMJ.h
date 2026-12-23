@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define BFINOGCFBMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB7F7840)
+#define BFINOGCFBMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC201580)
 
-inline static constexpr unsigned int BFINOGCFBMJ_TypeDefinitionIndex = 54818;
+inline static constexpr unsigned int BFINOGCFBMJ_TypeDefinitionIndex = 55947;
 
 	class BFINOGCFBMJ : public ::System::Object
 	{

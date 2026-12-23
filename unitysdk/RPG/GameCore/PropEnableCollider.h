@@ -8,13 +8,13 @@ namespace RPG::GameCore { class PropEnableCollider; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPENABLECOLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB635C0)
-#define RPG_GAMECORE_PROPENABLECOLLIDER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB635F0)
-#define RPG_GAMECORE_PROPENABLECOLLIDER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB63570)
+#define RPG_GAMECORE_PROPENABLECOLLIDER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3B2A0)
+#define RPG_GAMECORE_PROPENABLECOLLIDER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3B2D0)
+#define RPG_GAMECORE_PROPENABLECOLLIDER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3B250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropEnableCollider_TypeDefinitionIndex = 20731;
+	inline static constexpr unsigned int PropEnableCollider_TypeDefinitionIndex = 21378;
 
 	class PropEnableCollider : public ::RPG::GameCore::TaskConfig
 	{

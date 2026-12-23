@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EHiddenAreaMeshType_TypeDefinitionIndex = 40158;
+	inline static constexpr unsigned int EHiddenAreaMeshType_TypeDefinitionIndex = 40817;
 
 	enum class EHiddenAreaMeshType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 
-#define JBBKJFCDLEJ___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB89E940)
-#define JBBKJFCDLEJ___C__DISPLAYCLASS50_0__ONNORMALEVENTDONE_B__0_OFFSET UNITYSDK_OFFSET(0xB89EEF0)
+#define JBBKJFCDLEJ___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF73EA0)
+#define JBBKJFCDLEJ___C__DISPLAYCLASS50_0__ONNORMALEVENTDONE_B__0_OFFSET UNITYSDK_OFFSET(0xBF74450)
 
-inline static constexpr unsigned int JBBKJFCDLEJ___c__DisplayClass50_0_TypeDefinitionIndex = 61673;
+inline static constexpr unsigned int JBBKJFCDLEJ___c__DisplayClass50_0_TypeDefinitionIndex = 62827;
 
 	class JBBKJFCDLEJ___c__DisplayClass50_0 : public ::System::Object
 	{

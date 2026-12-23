@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AnimWeighted; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ANIMWEIGHTED_CTOR_OFFSET UNITYSDK_OFFSET(0x1E613700)
-#define RPG_GAMECORE_ANIMWEIGHTED_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E613560)
+#define RPG_GAMECORE_ANIMWEIGHTED_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AE130)
+#define RPG_GAMECORE_ANIMWEIGHTED_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4ADF90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimWeighted_TypeDefinitionIndex = 16447;
+	inline static constexpr unsigned int AnimWeighted_TypeDefinitionIndex = 16878;
 
 	class AnimWeighted : public ::RPG::GameCore::JsonConfig
 	{

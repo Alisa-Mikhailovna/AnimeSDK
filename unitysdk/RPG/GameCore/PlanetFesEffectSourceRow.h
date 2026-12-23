@@ -7,20 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesEffectSourceRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESEFFECTSOURCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3EA30)
-#define RPG_GAMECORE_PLANETFESEFFECTSOURCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3E840)
+#define RPG_GAMECORE_PLANETFESEFFECTSOURCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E9000)
+#define RPG_GAMECORE_PLANETFESEFFECTSOURCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E8E10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesEffectSourceRow_TypeDefinitionIndex = 12256;
+	inline static constexpr unsigned int PlanetFesEffectSourceRow_TypeDefinitionIndex = 12619;
 
 	class PlanetFesEffectSourceRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::RPG::GameCore::PlanetFesSourceSystemType Type; // 0x18
-		::System::UInt32 ID; // 0x1C
-		::RPG::Client::TextID Name; // 0x20
+		::RPG::Client::TextID Name; // 0x18
+		::System::UInt32 ID; // 0x28
+		::RPG::GameCore::PlanetFesSourceSystemType Type; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLANETFESEFFECTSOURCEROW_CTOR_OFFSET))(this);

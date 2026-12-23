@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureMoveDestType_TypeDefinitionIndex = 58275;
+	inline static constexpr unsigned int AdventureMoveDestType_TypeDefinitionIndex = 59407;
 
 	enum class AdventureMoveDestType : ::System::Int32
 	{

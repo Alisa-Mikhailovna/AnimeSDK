@@ -4,10 +4,10 @@
 namespace RPG::Client { class GridFightRole; }
 namespace RPG::GameCore { class GridFightDragOpRoleSelector; }
 
-#define MJKAAFGONCL___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC2275B0)
-#define MJKAAFGONCL___C__DISPLAYCLASS2_0__GETROLE_B__0_OFFSET UNITYSDK_OFFSET(0xC227920)
+#define MJKAAFGONCL___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC9B68A0)
+#define MJKAAFGONCL___C__DISPLAYCLASS2_0__GETROLE_B__0_OFFSET UNITYSDK_OFFSET(0xC9B6BE0)
 
-inline static constexpr unsigned int MJKAAFGONCL___c__DisplayClass2_0_TypeDefinitionIndex = 67418;
+inline static constexpr unsigned int MJKAAFGONCL___c__DisplayClass2_0_TypeDefinitionIndex = 68610;
 
 	class MJKAAFGONCL___c__DisplayClass2_0 : public ::System::Object
 	{

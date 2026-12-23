@@ -4,18 +4,18 @@
 class AMELHLBNKAM;
 namespace System { class Object; }
 
-#define AMELHLBNKAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7D9CE0)
-#define AMELHLBNKAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D9D20)
-#define AMELHLBNKAM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7D9D30)
+#define AMELHLBNKAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206A0270)
+#define AMELHLBNKAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206A02B0)
+#define AMELHLBNKAM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206A02C0)
 
-inline static constexpr unsigned int AMELHLBNKAM___c_TypeDefinitionIndex = 30466;
+inline static constexpr unsigned int AMELHLBNKAM___c_TypeDefinitionIndex = 31224;
 
 	class AMELHLBNKAM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F700);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30420);
 		}
 
 		static ::System::Void _cctor()

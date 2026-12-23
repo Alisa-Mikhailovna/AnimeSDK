@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class RogueResidentActivityPanelData; }
 
-#define RPG_CLIENT_ACTIVITYMODULE___C__DISPLAYCLASS58_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCEAFA30)
-#define RPG_CLIENT_ACTIVITYMODULE___C__DISPLAYCLASS58_0__GETROGUERESIDENTPANELDATA_B__0_OFFSET UNITYSDK_OFFSET(0xCEAFA40)
+#define RPG_CLIENT_ACTIVITYMODULE___C__DISPLAYCLASS58_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7392A0)
+#define RPG_CLIENT_ACTIVITYMODULE___C__DISPLAYCLASS58_0__GETROGUERESIDENTPANELDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD74B690)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityModule___c__DisplayClass58_0_TypeDefinitionIndex = 63098;
+	inline static constexpr unsigned int ActivityModule___c__DisplayClass58_0_TypeDefinitionIndex = 64276;
 
 	class ActivityModule___c__DisplayClass58_0 : public ::System::Object
 	{

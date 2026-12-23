@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeChestRow; }
 
-#define RPG_GAMECORE_MAZECHESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA7ED00)
-#define RPG_GAMECORE_MAZECHESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA7EB70)
+#define RPG_GAMECORE_MAZECHESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F929170)
+#define RPG_GAMECORE_MAZECHESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F928FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeChestRow_TypeDefinitionIndex = 14541;
+	inline static constexpr unsigned int MazeChestRow_TypeDefinitionIndex = 14907;
 
 	class MazeChestRow : public ::System::Object
 	{

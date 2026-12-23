@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EJEGHJPAMPI_TypeDefinitionIndex = 32383;
+inline static constexpr unsigned int EJEGHJPAMPI_TypeDefinitionIndex = 33141;
 
 	enum class EJEGHJPAMPI : ::System::Int32
 	{

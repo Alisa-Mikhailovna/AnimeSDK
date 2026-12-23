@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TalkConvinceTalkingSide_TypeDefinitionIndex = 62058;
+	inline static constexpr unsigned int TalkConvinceTalkingSide_TypeDefinitionIndex = 63219;
 
 	enum class TalkConvinceTalkingSide : ::System::Int32
 	{

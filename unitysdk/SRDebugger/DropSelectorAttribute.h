@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define SRDEBUGGER_DROPSELECTORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE6370)
+#define SRDEBUGGER_DROPSELECTORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE18F0)
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int DropSelectorAttribute_TypeDefinitionIndex = 38887;
+	inline static constexpr unsigned int DropSelectorAttribute_TypeDefinitionIndex = 39546;
 
 	class DropSelectorAttribute : public ::System::Attribute
 	{

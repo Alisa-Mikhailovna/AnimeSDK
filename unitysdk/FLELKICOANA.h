@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IIJLENHLAIJ.h"
 
-#define FLELKICOANA_CTOR_OFFSET UNITYSDK_OFFSET(0x1679EB60)
-#define FLELKICOANA_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1679EBA0)
+#define FLELKICOANA_CTOR_OFFSET UNITYSDK_OFFSET(0x1728EDA0)
+#define FLELKICOANA_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1728EDE0)
 
-inline static constexpr unsigned int FLELKICOANA_TypeDefinitionIndex = 62723;
+inline static constexpr unsigned int FLELKICOANA_TypeDefinitionIndex = 63884;
 
 	class FLELKICOANA : public ::IIJLENHLAIJ
 	{

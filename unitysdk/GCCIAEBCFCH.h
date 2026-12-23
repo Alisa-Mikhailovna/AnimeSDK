@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class EKFKFEBANDA;
 
-#define GCCIAEBCFCH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1689B8D0)
-#define GCCIAEBCFCH_CTOR_OFFSET UNITYSDK_OFFSET(0x1689B980)
+#define GCCIAEBCFCH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x173E00D0)
+#define GCCIAEBCFCH_CTOR_OFFSET UNITYSDK_OFFSET(0x173E0180)
 
-inline static constexpr unsigned int GCCIAEBCFCH_TypeDefinitionIndex = 82881;
+inline static constexpr unsigned int GCCIAEBCFCH_TypeDefinitionIndex = 84789;
 
 	class GCCIAEBCFCH : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryBlackType_TypeDefinitionIndex = 10479;
+	inline static constexpr unsigned int StoryBlackType_TypeDefinitionIndex = 10770;
 
 	enum class StoryBlackType : ::System::Int32
 	{

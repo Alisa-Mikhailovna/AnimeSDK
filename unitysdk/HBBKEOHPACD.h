@@ -3,10 +3,10 @@
 class FCCIDFIMONC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HBBKEOHPACD_CTOR_OFFSET UNITYSDK_OFFSET(0x16B28040)
-#define HBBKEOHPACD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B28070)
+#define HBBKEOHPACD_CTOR_OFFSET UNITYSDK_OFFSET(0x176488D0)
+#define HBBKEOHPACD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17648900)
 
-inline static constexpr unsigned int HBBKEOHPACD_TypeDefinitionIndex = 56439;
+inline static constexpr unsigned int HBBKEOHPACD_TypeDefinitionIndex = 57568;
 
 	class HBBKEOHPACD
 	{

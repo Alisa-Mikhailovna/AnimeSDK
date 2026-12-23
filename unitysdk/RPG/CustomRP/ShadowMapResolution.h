@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShadowMapResolution_TypeDefinitionIndex = 38469;
+	inline static constexpr unsigned int ShadowMapResolution_TypeDefinitionIndex = 39129;
 
 	enum class ShadowMapResolution : ::System::Int32
 	{

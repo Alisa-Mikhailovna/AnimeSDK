@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int Key_TypeDefinitionIndex = 41774;
+	inline static constexpr unsigned int Key_TypeDefinitionIndex = 42432;
 
 	enum class Key : ::System::Int32
 	{

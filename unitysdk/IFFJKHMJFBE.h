@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IFFJKHMJFBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D81B9F0)
+#define IFFJKHMJFBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E65ECD0)
 
-inline static constexpr unsigned int IFFJKHMJFBE_TypeDefinitionIndex = 37368;
+inline static constexpr unsigned int IFFJKHMJFBE_TypeDefinitionIndex = 38028;
 
 	class IFFJKHMJFBE : public ::System::Object
 	{
 	public:
-		::System::UInt32 CABBFBKCBCE; // 0x10
-		::System::Int32 JIAOEIMMPBB; // 0x14
+		::System::Int32 JIAOEIMMPBB; // 0x10
+		::System::UInt32 CABBFBKCBCE; // 0x14
 		::System::Int32 OGKKJKFNCFL; // 0x18
 		::System::Void _ctor()
 		{

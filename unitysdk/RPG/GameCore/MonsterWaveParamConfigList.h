@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonsterWaveParamConfig; }
 namespace RPG::GameCore { class MonsterWaveParamConfigList; }
 
-#define RPG_GAMECORE_MONSTERWAVEPARAMCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD6D80)
-#define RPG_GAMECORE_MONSTERWAVEPARAMCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD6C90)
+#define RPG_GAMECORE_MONSTERWAVEPARAMCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F981360)
+#define RPG_GAMECORE_MONSTERWAVEPARAMCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F981270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterWaveParamConfigList_TypeDefinitionIndex = 18333;
+	inline static constexpr unsigned int MonsterWaveParamConfigList_TypeDefinitionIndex = 18953;
 
 	class MonsterWaveParamConfigList : public ::RPG::GameCore::JsonConfig
 	{

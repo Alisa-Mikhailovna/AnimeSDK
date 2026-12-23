@@ -5,14 +5,14 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubMissionInfoConfig___O_TypeDefinitionIndex = 15631;
+	inline static constexpr unsigned int SubMissionInfoConfig___O_TypeDefinitionIndex = 16001;
 
 	class SubMissionInfoConfig___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x1F880);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0xD8B0);
 		}
 
 	};

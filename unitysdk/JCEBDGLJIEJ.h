@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class JCEBDGLJIEJ;
 
-#define JCEBDGLJIEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C9240)
-#define JCEBDGLJIEJ_FOGDIFNBEKO_OFFSET UNITYSDK_OFFSET(0xB8C9130)
+#define JCEBDGLJIEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBFA5950)
+#define JCEBDGLJIEJ_FOGDIFNBEKO_OFFSET UNITYSDK_OFFSET(0xBFA5840)
 
-inline static constexpr unsigned int JCEBDGLJIEJ_TypeDefinitionIndex = 66834;
+inline static constexpr unsigned int JCEBDGLJIEJ_TypeDefinitionIndex = 68027;
 
 	class JCEBDGLJIEJ : public ::System::Object
 	{

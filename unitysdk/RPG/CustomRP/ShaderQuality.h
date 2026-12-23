@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ShaderQuality_TypeDefinitionIndex = 38466;
+	inline static constexpr unsigned int ShaderQuality_TypeDefinitionIndex = 39126;
 
 	enum class ShaderQuality : ::System::Int32
 	{

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesEffectTypeConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLANETFESEFFECTTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3EBF0)
-#define RPG_GAMECORE_PLANETFESEFFECTTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3EA40)
+#define RPG_GAMECORE_PLANETFESEFFECTTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E91C0)
+#define RPG_GAMECORE_PLANETFESEFFECTTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E9010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesEffectTypeConfigRow_TypeDefinitionIndex = 12258;
+	inline static constexpr unsigned int PlanetFesEffectTypeConfigRow_TypeDefinitionIndex = 12621;
 
 	class PlanetFesEffectTypeConfigRow : public ::System::Object
 	{

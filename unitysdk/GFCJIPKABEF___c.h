@@ -4,18 +4,18 @@
 class GFCJIPKABEF;
 namespace System { class Object; }
 
-#define GFCJIPKABEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F74F660)
-#define GFCJIPKABEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74F6A0)
-#define GFCJIPKABEF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F74F6B0)
+#define GFCJIPKABEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206203B0)
+#define GFCJIPKABEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206203F0)
+#define GFCJIPKABEF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20620400)
 
-inline static constexpr unsigned int GFCJIPKABEF___c_TypeDefinitionIndex = 35601;
+inline static constexpr unsigned int GFCJIPKABEF___c_TypeDefinitionIndex = 36359;
 
 	class GFCJIPKABEF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA140);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68890);
 		}
 
 		static ::System::Void _cctor()

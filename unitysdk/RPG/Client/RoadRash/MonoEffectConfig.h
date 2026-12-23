@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int MonoEffectConfig_TypeDefinitionIndex = 78178;
+	inline static constexpr unsigned int MonoEffectConfig_TypeDefinitionIndex = 79423;
 
 	struct alignas(8) MonoEffectConfig
 	{

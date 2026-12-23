@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define JLFAONJDFEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA676F0)
+#define JLFAONJDFEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC155A20)
 
-inline static constexpr unsigned int JLFAONJDFEL_TypeDefinitionIndex = 83354;
+inline static constexpr unsigned int JLFAONJDFEL_TypeDefinitionIndex = 85281;
 
 	class JLFAONJDFEL : public ::System::Object
 	{

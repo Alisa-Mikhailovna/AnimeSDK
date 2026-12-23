@@ -4,20 +4,20 @@
 namespace Proto { class EraFlipperSnapshot; }
 namespace System { class Object; }
 
-#define PROTO_ERAFLIPPERSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2A2220)
-#define PROTO_ERAFLIPPERSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2A2260)
-#define PROTO_ERAFLIPPERSNAPSHOT___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F2A2270)
+#define PROTO_ERAFLIPPERSNAPSHOT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20189350)
+#define PROTO_ERAFLIPPERSNAPSHOT___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20189390)
+#define PROTO_ERAFLIPPERSNAPSHOT___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x201893A0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int EraFlipperSnapshot___c_TypeDefinitionIndex = 26342;
+	inline static constexpr unsigned int EraFlipperSnapshot___c_TypeDefinitionIndex = 27000;
 
 	class EraFlipperSnapshot___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4C9C0);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2C0B0);
 		}
 
 		static ::System::Void _cctor()

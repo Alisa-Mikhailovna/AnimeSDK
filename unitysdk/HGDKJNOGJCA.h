@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-inline static constexpr unsigned int HGDKJNOGJCA_TypeDefinitionIndex = 77398;
+inline static constexpr unsigned int HGDKJNOGJCA_TypeDefinitionIndex = 78642;
 
 	struct alignas(4) HGDKJNOGJCA
 	{

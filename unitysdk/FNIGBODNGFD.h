@@ -4,10 +4,10 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define FNIGBODNGFD_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC34E80)
-#define FNIGBODNGFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34ED0)
+#define FNIGBODNGFD_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EAA50C0)
+#define FNIGBODNGFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA5110)
 
-inline static constexpr unsigned int FNIGBODNGFD_TypeDefinitionIndex = 43083;
+inline static constexpr unsigned int FNIGBODNGFD_TypeDefinitionIndex = 43731;
 
 	class FNIGBODNGFD : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareRogueMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DKOFLEAOAOI_CTOR_OFFSET UNITYSDK_OFFSET(0xFFF21D0)
-#define DKOFLEAOAOI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xFFF2200)
+#define DKOFLEAOAOI_CTOR_OFFSET UNITYSDK_OFFSET(0x1165F200)
+#define DKOFLEAOAOI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1165F230)
 
-inline static constexpr unsigned int DKOFLEAOAOI_TypeDefinitionIndex = 55726;
+inline static constexpr unsigned int DKOFLEAOAOI_TypeDefinitionIndex = 56855;
 
 	class DKOFLEAOAOI
 	{

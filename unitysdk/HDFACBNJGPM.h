@@ -3,10 +3,10 @@
 #include "unitysdk/KABEJCFNEJA.h"
 class BKFDFLNHKIF;
 
-#define HDFACBNJGPM_CTOR_OFFSET UNITYSDK_OFFSET(0x20CB0)
-#define HDFACBNJGPM_JACCIPIIGNO_OFFSET UNITYSDK_OFFSET(0x3E791F0)
+#define HDFACBNJGPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1C830)
+#define HDFACBNJGPM_JACCIPIIGNO_OFFSET UNITYSDK_OFFSET(0x3EC6F70)
 
-inline static constexpr unsigned int HDFACBNJGPM_TypeDefinitionIndex = 37875;
+inline static constexpr unsigned int HDFACBNJGPM_TypeDefinitionIndex = 38535;
 
 	struct alignas(8) HDFACBNJGPM
 	{

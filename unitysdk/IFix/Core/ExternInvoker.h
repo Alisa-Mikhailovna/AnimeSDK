@@ -7,14 +7,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define IFIX_CORE_EXTERNINVOKER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1CB45880)
-#define IFIX_CORE_EXTERNINVOKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB45770)
-#define IFIX_CORE_EXTERNINVOKER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1CB45920)
-#define IFIX_CORE_EXTERNINVOKER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1CB45860)
+#define IFIX_CORE_EXTERNINVOKER_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1D960EB0)
+#define IFIX_CORE_EXTERNINVOKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D960DA0)
+#define IFIX_CORE_EXTERNINVOKER_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1D960F50)
+#define IFIX_CORE_EXTERNINVOKER_INVOKE_OFFSET UNITYSDK_OFFSET(0x1D960E90)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int ExternInvoker_TypeDefinitionIndex = 7149;
+	inline static constexpr unsigned int ExternInvoker_TypeDefinitionIndex = 7162;
 
 	class ExternInvoker : public ::System::MulticastDelegate
 	{

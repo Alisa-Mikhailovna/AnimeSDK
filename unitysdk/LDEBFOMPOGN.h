@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LDEBFOMPOGN_TypeDefinitionIndex = 28694;
+inline static constexpr unsigned int LDEBFOMPOGN_TypeDefinitionIndex = 29454;
 
 	enum class LDEBFOMPOGN : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		OPAIFJPGJKA = 6555,
-		DDHFJFAKPCB = 6570,
-		DDFCEHMLIAL = 6554,
-		HGACHEAMGPI = 6558,
-		HBIJLNGMBIB = 6565,
-		LBIGAGOEINK = 6562,
-		KHMGHMMCJEM = 6561,
-		DANCIMOJIJM = 6566,
-		GKOKHIOBJDM = 6557,
+		KHMGHMMCJEM = 6572,
+		DANCIMOJIJM = 6568,
+		GKOKHIOBJDM = 6558,
+		DDHFJFAKPCB = 6564,
+		OPAIFJPGJKA = 6573,
+		HBIJLNGMBIB = 6569,
+		HGACHEAMGPI = 6570,
+		LBIGAGOEINK = 6561,
+		DDFCEHMLIAL = 6562,
 	};

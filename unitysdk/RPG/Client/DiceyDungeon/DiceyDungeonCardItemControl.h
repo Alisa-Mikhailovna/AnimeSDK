@@ -1,0 +1,224 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/POHHCLONHCI.h"
+#include "unitysdk/LFKBKMDMAEM.h"
+#include "unitysdk/NHKHPNIILCE.h"
+class HIKAAGHELPH;
+class JJLLMEENHJC;
+class OEMCMBANDGL;
+namespace R3 { template <typename T> class Observable_1; }
+namespace RPG::Client { class AnimatorButton; }
+namespace RPG::Client { class LocalizedText; }
+namespace RPG::Client { class UIStateCtrl; }
+namespace RPG::UINavigation { class UINavigationButton; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace UnityEngine { class Animation; }
+namespace UnityEngine { class RectTransform; }
+
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xDF398E0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDCONTENT_OFFSET UNITYSDK_OFFSET(0xDF36440)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xDF35420)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDINTERACTIONS_OFFSET UNITYSDK_OFFSET(0xDF35490)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDPAIRTEXT_OFFSET UNITYSDK_OFFSET(0xDF37E90)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDSLOTDISPLAY_OFFSET UNITYSDK_OFFSET(0xDF36DA0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDUPGRADEHINTS_OFFSET UNITYSDK_OFFSET(0xDF37C00)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__CONVERTSELECTEDTOSTATE_OFFSET UNITYSDK_OFFSET(0xDF397E0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__GETCARDNUMBERSTATE_OFFSET UNITYSDK_OFFSET(0xDF39840)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__GETCARDTYPESTATE_OFFSET UNITYSDK_OFFSET(0xDF396B0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__GETCARDUPGRADESTATE_OFFSET UNITYSDK_OFFSET(0xDF39750)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__OBSERVESLOTDISPLAY_OFFSET UNITYSDK_OFFSET(0xDF394A0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__POPULATING_OFFSET UNITYSDK_OFFSET(0xDF380A0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_10_OFFSET UNITYSDK_OFFSET(0xDF39C20)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_12_OFFSET UNITYSDK_OFFSET(0xDF39D10)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_13_OFFSET UNITYSDK_OFFSET(0xDF39DB0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_16_OFFSET UNITYSDK_OFFSET(0xDF39EA0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_19_OFFSET UNITYSDK_OFFSET(0xDF39F90)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_1_OFFSET UNITYSDK_OFFSET(0xDF39950)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_22_OFFSET UNITYSDK_OFFSET(0xDF3A080)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_24_OFFSET UNITYSDK_OFFSET(0xDF3A170)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_25_OFFSET UNITYSDK_OFFSET(0xDF3A190)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_26_OFFSET UNITYSDK_OFFSET(0xDF3A1A0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_27_OFFSET UNITYSDK_OFFSET(0xDF3A1C0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_28_OFFSET UNITYSDK_OFFSET(0xDF3A1D0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_29_OFFSET UNITYSDK_OFFSET(0xDF3A1F0)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_4_OFFSET UNITYSDK_OFFSET(0xDF39A40)
+#define RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_7_OFFSET UNITYSDK_OFFSET(0xDF39B30)
+
+namespace RPG::Client::DiceyDungeon
+{
+	inline static constexpr unsigned int DiceyDungeonCardItemControl_TypeDefinitionIndex = 86406;
+
+	class DiceyDungeonCardItemControl
+	{
+	public:
+		::RPG::Client::AnimatorButton* _Button; // 0x60
+		::RPG::Client::AnimatorButton* _GlossaryButton; // 0x68
+		::RPG::Client::AnimatorButton* _GlossaryShortcutButton; // 0x70
+		::RPG::UINavigation::UINavigationButton* _NavigationButton; // 0x78
+		::RPG::Client::LocalizedText* _TitleText; // 0x80
+		::RPG::Client::LocalizedText* _DescriptionText; // 0x88
+		::RPG::Client::LocalizedText* _ValueText; // 0x90
+		::RPG::Client::UIStateCtrl* _UseTimeUpgradeState; // 0x98
+		::RPG::Client::LocalizedText* _UseTimeIncreaseText; // 0xA0
+		::RPG::Client::UIStateCtrl* _SlotRestrictionUpgradeState; // 0xA8
+		::RPG::Client::UIStateCtrl* _CardTypeState; // 0xB0
+		::RPG::Client::UIStateCtrl* _CardUpgradeState; // 0xB8
+		::RPG::Client::UIStateCtrl* _CardNumberState; // 0xC0
+		::RPG::Client::LocalizedText* _SlotRuleText; // 0xC8
+		::RPG::Client::LocalizedText* _SlotAccumulatePointText; // 0xD0
+		::UnityEngine::RectTransform* _PairNumPanelRoot; // 0xD8
+		::UnityEngine::RectTransform* _PairIconPanelRoot; // 0xE0
+		::RPG::Client::UIStateCtrl* _PairNum1State; // 0xE8
+		::RPG::Client::UIStateCtrl* _PairNum2State; // 0xF0
+		::RPG::Client::UIStateCtrl* _CardSelectState; // 0xF8
+		::System::String* _StateSelected; // 0x100
+		::System::String* _StateNotSelected; // 0x108
+		::UnityEngine::RectTransform* _CoreMarkRoot; // 0x110
+		::UnityEngine::Animation* _RootAnimation; // 0x118
+		// static const ::System::String* PairTextStateName; // 0x0
+		// static const ::System::String* _RewardEnterClip; // 0x0
+		// static const ::System::String* _RewardRefreshClip; // 0x0
+		// static const ::System::String* _Refresh3Clip; // 0x0
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _Binding(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDING_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindInteractions(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDINTERACTIONS_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindContent(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDCONTENT_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindSlotDisplay(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDSLOTDISPLAY_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindUpgradeHints(::HIKAAGHELPH* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::HIKAAGHELPH*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDUPGRADEHINTS_OFFSET))(this, a1);
+		}
+
+		::System::Void _BindPairText()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__BINDPAIRTEXT_OFFSET))(this);
+		}
+
+		::System::Void _Populating(::JJLLMEENHJC* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::JJLLMEENHJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__POPULATING_OFFSET))(this, a1);
+		}
+
+		static ::R3::Observable_1<::NHKHPNIILCE>* _ObserveSlotDisplay(::OEMCMBANDGL* a1)
+		{
+			return ((::R3::Observable_1<::NHKHPNIILCE>*(*)(::OEMCMBANDGL*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__OBSERVESLOTDISPLAY_OFFSET))(a1);
+		}
+
+		static ::System::String* _GetCardTypeState(::POHHCLONHCI a1)
+		{
+			return ((::System::String*(*)(::POHHCLONHCI))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__GETCARDTYPESTATE_OFFSET))(a1);
+		}
+
+		static ::System::String* _GetCardUpgradeState(::System::UInt32 a1, ::System::Boolean a2)
+		{
+			return ((::System::String*(*)(::System::UInt32, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__GETCARDUPGRADESTATE_OFFSET))(a1, a2);
+		}
+
+		::System::String* _ConvertSelectedToState(::System::Boolean a1)
+		{
+			return ((::System::String*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__CONVERTSELECTEDTOSTATE_OFFSET))(this, a1);
+		}
+
+		static ::System::String* _GetCardNumberState(::NHKHPNIILCE a1)
+		{
+			return ((::System::String*(*)(::NHKHPNIILCE))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL__GETCARDNUMBERSTATE_OFFSET))(a1);
+		}
+
+		::System::Boolean __Populating_b__34_1(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_1_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_4(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_4_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_7(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_7_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_10(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_10_OFFSET))(this, a1);
+		}
+
+		::R3::Observable_1<::System::String*>* __Populating_b__34_12(::OEMCMBANDGL* a1)
+		{
+			return ((::R3::Observable_1<::System::String*>*(*)(::PVOID, ::OEMCMBANDGL*))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_12_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_13(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_13_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_16(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_16_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_19(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_19_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_22(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_22_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_24(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_24_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::Animation* __Populating_b__34_25(::LFKBKMDMAEM a1)
+		{
+			return ((::UnityEngine::Animation*(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_25_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_26(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_26_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::Animation* __Populating_b__34_27(::LFKBKMDMAEM a1)
+		{
+			return ((::UnityEngine::Animation*(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_27_OFFSET))(this, a1);
+		}
+
+		::System::Boolean __Populating_b__34_28(::LFKBKMDMAEM a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_28_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::Animation* __Populating_b__34_29(::LFKBKMDMAEM a1)
+		{
+			return ((::UnityEngine::Animation*(*)(::PVOID, ::LFKBKMDMAEM))((::PBYTE)hIl2Cpp + RPG_CLIENT_DICEYDUNGEON_DICEYDUNGEONCARDITEMCONTROL___POPULATING_B__34_29_OFFSET))(this, a1);
+		}
+
+	};
+}

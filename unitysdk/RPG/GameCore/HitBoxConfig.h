@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HitBoxConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HITBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E983750)
-#define RPG_GAMECORE_HITBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E983510)
+#define RPG_GAMECORE_HITBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85D180)
+#define RPG_GAMECORE_HITBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85CF40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HitBoxConfig_TypeDefinitionIndex = 16670;
+	inline static constexpr unsigned int HitBoxConfig_TypeDefinitionIndex = 17105;
 
 	class HitBoxConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,17 +6,17 @@ class HFFMLLBLAMH;
 namespace RPG::GameCore { class FateRinCaseBoardBaseTeamInfo; }
 namespace RPG::GameCore { class FateRinCaseBoardEffectInfo; }
 
-#define HFFMLLBLAMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E07D5D0)
-#define HFFMLLBLAMH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E07D5E0)
-#define HFFMLLBLAMH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E07D5A0)
+#define HFFMLLBLAMH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF013E0)
+#define HFFMLLBLAMH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF013F0)
+#define HFFMLLBLAMH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF013B0)
 
-inline static constexpr unsigned int HFFMLLBLAMH_TypeDefinitionIndex = 20257;
+inline static constexpr unsigned int HFFMLLBLAMH_TypeDefinitionIndex = 20904;
 
 	class HFFMLLBLAMH : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FateRinCaseBoardEffectInfo*>* LDCJONHGDAN; // 0x18
-		::RPG::GameCore::FateRinCaseBoardBaseTeamInfo* BJODJNFGMCB; // 0x20
+		::RPG::GameCore::FateRinCaseBoardBaseTeamInfo* BJODJNFGMCB; // 0x18
+		::Il2CppArray<::RPG::GameCore::FateRinCaseBoardEffectInfo*>* LDCJONHGDAN; // 0x20
 		::System::Boolean GNDCCBNILML; // 0x28
 		::System::Void _ctor()
 		{

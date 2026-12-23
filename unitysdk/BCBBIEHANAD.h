@@ -6,18 +6,19 @@ class BCBBIEHANAD;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define BCBBIEHANAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEA1300)
-#define BCBBIEHANAD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEA10E0)
+#define BCBBIEHANAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED0C6C0)
+#define BCBBIEHANAD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED0C4A0)
 
-inline static constexpr unsigned int BCBBIEHANAD_TypeDefinitionIndex = 11366;
+inline static constexpr unsigned int BCBBIEHANAD_TypeDefinitionIndex = 11698;
 
 	class BCBBIEHANAD : public ::System::Object
 	{
 	public:
 		::System::String* ABJGONAEFCB; // 0x10
 		::Il2CppArray<::System::Int32>* JCNCDOOLACB; // 0x18
-		::RPG::Client::TextID OENAMINOLLF; // 0x20
-		::System::UInt32 PHFMCACHFIJ; // 0x30
+		::System::UInt32 PHFMCACHFIJ; // 0x20
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID OENAMINOLLF; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BCBBIEHANAD_CTOR_OFFSET))(this);

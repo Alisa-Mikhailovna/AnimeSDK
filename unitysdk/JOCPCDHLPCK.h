@@ -4,10 +4,10 @@
 class BABNOKHOBCF;
 class MNCOPNHONHO;
 
-#define JOCPCDHLPCK_CTOR_OFFSET UNITYSDK_OFFSET(0xBACA360)
-#define JOCPCDHLPCK_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBACA370)
+#define JOCPCDHLPCK_CTOR_OFFSET UNITYSDK_OFFSET(0xC1BB220)
+#define JOCPCDHLPCK_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC1BB230)
 
-inline static constexpr unsigned int JOCPCDHLPCK_TypeDefinitionIndex = 79102;
+inline static constexpr unsigned int JOCPCDHLPCK_TypeDefinitionIndex = 80347;
 
 	class JOCPCDHLPCK : public ::System::Object
 	{

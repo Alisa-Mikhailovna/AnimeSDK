@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define JIFJCBNMOHA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA11900)
+#define JIFJCBNMOHA_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F9000)
 
-inline static constexpr unsigned int JIFJCBNMOHA_TypeDefinitionIndex = 63538;
+inline static constexpr unsigned int JIFJCBNMOHA_TypeDefinitionIndex = 64716;
 
 	class JIFJCBNMOHA : public ::System::Object
 	{

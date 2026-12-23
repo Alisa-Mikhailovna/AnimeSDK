@@ -6,21 +6,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class DoubleFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCFAE30)
-#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCFAD70)
-#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFAD90)
-#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFAD80)
+#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB16970)
+#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB168B0)
+#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB168D0)
+#define MESSAGEPACK_FORMATTERS_DOUBLEFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB168C0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int DoubleFormatter_TypeDefinitionIndex = 7476;
+	inline static constexpr unsigned int DoubleFormatter_TypeDefinitionIndex = 7489;
 
 	class DoubleFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::DoubleFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::DoubleFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DoubleFormatter")->GetStaticField(0x46C50);
+			return (::MessagePack::Formatters::DoubleFormatter**)UnitySDK::FromName("MessagePack.Formatters", "DoubleFormatter")->GetStaticField(0x34570);
 		}
 
 		::System::Void _ctor()

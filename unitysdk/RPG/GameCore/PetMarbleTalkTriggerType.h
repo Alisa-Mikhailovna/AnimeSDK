@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetMarbleTalkTriggerType_TypeDefinitionIndex = 14597;
+	inline static constexpr unsigned int PetMarbleTalkTriggerType_TypeDefinitionIndex = 14963;
 
 	enum class PetMarbleTalkTriggerType : ::System::Int32
 	{

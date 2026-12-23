@@ -6,10 +6,10 @@
 class FCOEMCEDLNL;
 class OJNEALELKJB;
 
-#define OJNEALELKJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E491EE0)
-#define OJNEALELKJB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E491C50)
+#define OJNEALELKJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1F329390)
+#define OJNEALELKJB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F329100)
 
-inline static constexpr unsigned int OJNEALELKJB_TypeDefinitionIndex = 12546;
+inline static constexpr unsigned int OJNEALELKJB_TypeDefinitionIndex = 12911;
 
 	class OJNEALELKJB : public ::System::Object
 	{
@@ -18,8 +18,8 @@ inline static constexpr unsigned int OJNEALELKJB_TypeDefinitionIndex = 12546;
 		::RPG::Client::TextID NMAHGFAPENI; // 0x18
 		::System::Boolean GNLGHALIPLD; // 0x28
 		::System::Byte _padding0[0x3];
-		::System::UInt32 PHFMCACHFIJ; // 0x2C
-		::RPG::GameCore::TeamTowersStatisticType GMPGDEINODK; // 0x30
+		::RPG::GameCore::TeamTowersStatisticType GMPGDEINODK; // 0x2C
+		::System::UInt32 PHFMCACHFIJ; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OJNEALELKJB_CTOR_OFFSET))(this);

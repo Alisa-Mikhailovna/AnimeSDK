@@ -18,13 +18,13 @@ namespace MiHoYo::SDK { class UICameraConfig; }
 namespace MiHoYo::SDK { class WebViewModel; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_CONFIGMODEL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDE5700)
-#define MIHOYO_SDK_CONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE51D0)
-#define MIHOYO_SDK_CONFIGMODEL_ISMAINTHREAD_OFFSET UNITYSDK_OFFSET(0x1CDE5650)
+#define MIHOYO_SDK_CONFIGMODEL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC044B0)
+#define MIHOYO_SDK_CONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC03F70)
+#define MIHOYO_SDK_CONFIGMODEL_ISMAINTHREAD_OFFSET UNITYSDK_OFFSET(0x1DC04400)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigModel_TypeDefinitionIndex = 7894;
+	inline static constexpr unsigned int ConfigModel_TypeDefinitionIndex = 7939;
 
 	class ConfigModel : public ::System::Object
 	{
@@ -50,19 +50,19 @@ namespace MiHoYo::SDK
 		::System::Boolean showLoginCloseButton; // 0x91
 		::System::Boolean heartbeat; // 0x92
 		::System::Boolean use_new_compliance_flow; // 0x93
-		static ::System::String** StaticGet_launcherId()
-		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ConfigModel")->GetStaticField(0x1200);
-		}
-
 		static ::System::String** StaticGet_loginLifecycleId()
 		{
-			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ConfigModel")->GetStaticField(0x1208);
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ConfigModel")->GetStaticField(0x1210);
+		}
+
+		static ::System::String** StaticGet_launcherId()
+		{
+			return (::System::String**)UnitySDK::FromName("MiHoYo.SDK", "ConfigModel")->GetStaticField(0x1218);
 		}
 
 		static ::MiHoYo::SDK::ConfigModel** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::ConfigModel**)UnitySDK::FromName("MiHoYo.SDK", "ConfigModel")->GetStaticField(0x1210);
+			return (::MiHoYo::SDK::ConfigModel**)UnitySDK::FromName("MiHoYo.SDK", "ConfigModel")->GetStaticField(0x1220);
 		}
 
 		::System::Void _ctor()

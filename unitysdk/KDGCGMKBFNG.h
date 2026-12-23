@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define KDGCGMKBFNG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD82D60)
+#define KDGCGMKBFNG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B39D0)
 
-inline static constexpr unsigned int KDGCGMKBFNG_TypeDefinitionIndex = 43260;
+inline static constexpr unsigned int KDGCGMKBFNG_TypeDefinitionIndex = 43908;
 
 	class KDGCGMKBFNG : public ::System::Object
 	{

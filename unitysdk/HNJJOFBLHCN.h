@@ -12,33 +12,33 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HNJJOFBLHCN_BILPCHDOHME_OFFSET UNITYSDK_OFFSET(0x1D7F8A60)
-#define HNJJOFBLHCN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7F8B80)
-#define HNJJOFBLHCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7F5D60)
-#define HNJJOFBLHCN_DLMLLDMJNAC_OFFSET UNITYSDK_OFFSET(0x1D7F7CC0)
-#define HNJJOFBLHCN_FPNKHPOEKBC_OFFSET UNITYSDK_OFFSET(0x1D7F8460)
-#define HNJJOFBLHCN_HFMKGNFGPBG_OFFSET UNITYSDK_OFFSET(0x1D7F84C0)
-#define HNJJOFBLHCN_IJEICDDOFPG_OFFSET UNITYSDK_OFFSET(0x1D7F65D0)
-#define HNJJOFBLHCN_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1D7F5F00)
-#define HNJJOFBLHCN_KGBGFLLIAPA_OFFSET UNITYSDK_OFFSET(0x1D7F6F20)
-#define HNJJOFBLHCN_LAJHNFIEBCE_OFFSET UNITYSDK_OFFSET(0x1D7F7540)
-#define HNJJOFBLHCN_MJLFFJHOLEB_OFFSET UNITYSDK_OFFSET(0x1D7F63C0)
-#define HNJJOFBLHCN_MMBFGDHCENM_OFFSET UNITYSDK_OFFSET(0x1D7F82B0)
-#define HNJJOFBLHCN_MONLKGNABLM_OFFSET UNITYSDK_OFFSET(0x1D7F6970)
+#define HNJJOFBLHCN_BILPCHDOHME_OFFSET UNITYSDK_OFFSET(0x1E63BA80)
+#define HNJJOFBLHCN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E63BBA0)
+#define HNJJOFBLHCN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E638D80)
+#define HNJJOFBLHCN_DLMLLDMJNAC_OFFSET UNITYSDK_OFFSET(0x1E63ACE0)
+#define HNJJOFBLHCN_FPNKHPOEKBC_OFFSET UNITYSDK_OFFSET(0x1E63B480)
+#define HNJJOFBLHCN_HFMKGNFGPBG_OFFSET UNITYSDK_OFFSET(0x1E63B4E0)
+#define HNJJOFBLHCN_IJEICDDOFPG_OFFSET UNITYSDK_OFFSET(0x1E6395F0)
+#define HNJJOFBLHCN_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E638F20)
+#define HNJJOFBLHCN_KGBGFLLIAPA_OFFSET UNITYSDK_OFFSET(0x1E639F40)
+#define HNJJOFBLHCN_LAJHNFIEBCE_OFFSET UNITYSDK_OFFSET(0x1E63A560)
+#define HNJJOFBLHCN_MJLFFJHOLEB_OFFSET UNITYSDK_OFFSET(0x1E6393E0)
+#define HNJJOFBLHCN_MMBFGDHCENM_OFFSET UNITYSDK_OFFSET(0x1E63B2D0)
+#define HNJJOFBLHCN_MONLKGNABLM_OFFSET UNITYSDK_OFFSET(0x1E639990)
 
-inline static constexpr unsigned int HNJJOFBLHCN_TypeDefinitionIndex = 37402;
+inline static constexpr unsigned int HNJJOFBLHCN_TypeDefinitionIndex = 38062;
 
 	class HNJJOFBLHCN : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Collections::Generic::List_1<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*>*>* CLMEMMHEICD; // 0x10
-		::PLAJONHLDJN* IBGLIGGOIEK; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::DiceCombatV2DialogPerformanceTiming, ::System::Collections::Generic::List_1<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*>*>* PDDIHGBPBKG; // 0x20
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*, ::System::Int32>* JJCAJBJICFO; // 0x28
-		::AIMNKMEFBKE* EEFMDEHLLFI; // 0x30
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*, ::System::Int32>* JJCAJBJICFO; // 0x18
+		::PLAJONHLDJN* IBGLIGGOIEK; // 0x20
+		::AIMNKMEFBKE* EEFMDEHLLFI; // 0x28
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::DiceCombatV2DialogPerformanceTiming, ::System::Collections::Generic::List_1<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*>*>* PDDIHGBPBKG; // 0x30
 		static ::System::Collections::Generic::IReadOnlyList_1<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*>** StaticGet_EJGPIOKBPCN()
 		{
-			return (::System::Collections::Generic::IReadOnlyList_1<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*>**)UnitySDK::FromName("", "HNJJOFBLHCN")->GetStaticField(0x6B380);
+			return (::System::Collections::Generic::IReadOnlyList_1<::RPG::GameCore::DiceCombatV2SingleDialogPerformance*>**)UnitySDK::FromName("", "HNJJOFBLHCN")->GetStaticField(0x56570);
 		}
 
 		::System::Void _ctor(::PLAJONHLDJN* a1, ::AIMNKMEFBKE* a2)

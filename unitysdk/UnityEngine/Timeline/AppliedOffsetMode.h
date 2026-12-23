@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int AppliedOffsetMode_TypeDefinitionIndex = 39707;
+	inline static constexpr unsigned int AppliedOffsetMode_TypeDefinitionIndex = 40366;
 
 	enum class AppliedOffsetMode : ::System::Int32
 	{

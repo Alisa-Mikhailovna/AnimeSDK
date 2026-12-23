@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CompleteMove; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHFCDOBKLAO_CTOR_OFFSET UNITYSDK_OFFSET(0x16C17DC0)
-#define HHFCDOBKLAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C17DF0)
+#define HHFCDOBKLAO_CTOR_OFFSET UNITYSDK_OFFSET(0x1778B850)
+#define HHFCDOBKLAO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1778B880)
 
-inline static constexpr unsigned int HHFCDOBKLAO_TypeDefinitionIndex = 56146;
+inline static constexpr unsigned int HHFCDOBKLAO_TypeDefinitionIndex = 57275;
 
 	class HHFCDOBKLAO
 	{

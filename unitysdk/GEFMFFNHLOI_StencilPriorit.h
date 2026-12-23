@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GEFMFFNHLOI_StencilPriorit_TypeDefinitionIndex = 72161;
+inline static constexpr unsigned int GEFMFFNHLOI_StencilPriorit_TypeDefinitionIndex = 73374;
 
 	enum class GEFMFFNHLOI_StencilPriorit : ::System::Int32
 	{

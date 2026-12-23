@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int TouchControl_ButtonTarget_TypeDefinitionIndex = 41858;
+	inline static constexpr unsigned int TouchControl_ButtonTarget_TypeDefinitionIndex = 42516;
 
 	enum class TouchControl_ButtonTarget : ::System::Int32
 	{

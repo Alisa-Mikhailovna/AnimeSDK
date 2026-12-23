@@ -9,7 +9,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtFlagComponent_1_TypeDefinitionIndex = 55157;
+	inline static constexpr unsigned int RtFlagComponent_1_TypeDefinitionIndex = 56286;
 
 	template <typename T>
 	class RtFlagComponent_1 : public ::RPG::GameCore::GameComponentBase

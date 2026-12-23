@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int AABBCPNIPGL_TypeDefinitionIndex = 50985;
+inline static constexpr unsigned int AABBCPNIPGL_TypeDefinitionIndex = 52029;
 
 	class AABBCPNIPGL : public ::System::Object
 	{

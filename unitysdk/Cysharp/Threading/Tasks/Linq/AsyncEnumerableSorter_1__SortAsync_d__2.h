@@ -6,15 +6,15 @@ namespace Cysharp::Threading::Tasks::Linq { template <typename T> class AsyncEnu
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int AsyncEnumerableSorter_1__SortAsync_d__2_TypeDefinitionIndex = 46548;
+	inline static constexpr unsigned int AsyncEnumerableSorter_1__SortAsync_d__2_TypeDefinitionIndex = 47376;
 
-	template <typename T1, typename T2>
+	template <typename T>
 	struct alignas(8) AsyncEnumerableSorter_1__SortAsync_d__2
 	{
 		::System::Int32 __1__state; // 0x0
 		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder_1<::Il2CppArray<::System::Int32>*> __t__builder; // 0x0
-		::Cysharp::Threading::Tasks::Linq::AsyncEnumerableSorter_1<T1>* __4__this; // 0x0
-		::Il2CppArray<T1>* elements; // 0x0
+		::Cysharp::Threading::Tasks::Linq::AsyncEnumerableSorter_1<T>* __4__this; // 0x0
+		::Il2CppArray<T>* elements; // 0x0
 		::System::Int32 count; // 0x0
 		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x0
 	};

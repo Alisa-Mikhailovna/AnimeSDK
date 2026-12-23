@@ -5,12 +5,11 @@
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 namespace System { class Object; }
 
-#define EFKIODJNHHJ___C__DISPLAYCLASS3_1_CTOR_OFFSET UNITYSDK_OFFSET(0x14818770)
-#define EFKIODJNHHJ___C__DISPLAYCLASS3_1__FILTERMODIFIERTOINFECT_B__3_OFFSET UNITYSDK_OFFSET(0x148188B0)
+#define EFKIODJNHHJ___C__DISPLAYCLASS3_1_CTOR_OFFSET UNITYSDK_OFFSET(0x162F1C00)
+#define EFKIODJNHHJ___C__DISPLAYCLASS3_1__FILTERMODIFIERTOINFECT_B__3_OFFSET UNITYSDK_OFFSET(0x162F1D40)
 
-inline static constexpr unsigned int EFKIODJNHHJ___c__DisplayClass3_1_TypeDefinitionIndex = 56288;
+inline static constexpr unsigned int EFKIODJNHHJ___c__DisplayClass3_1_TypeDefinitionIndex = 57417;
 
-	template <typename T>
 	class EFKIODJNHHJ___c__DisplayClass3_1 : public ::System::Object
 	{
 	public:

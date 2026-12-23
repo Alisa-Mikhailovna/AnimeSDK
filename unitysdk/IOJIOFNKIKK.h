@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define IOJIOFNKIKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD50A30)
+#define IOJIOFNKIKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC9A30)
 
-inline static constexpr unsigned int IOJIOFNKIKK_TypeDefinitionIndex = 44819;
+inline static constexpr unsigned int IOJIOFNKIKK_TypeDefinitionIndex = 45516;
 
 	class IOJIOFNKIKK : public ::System::Object
 	{

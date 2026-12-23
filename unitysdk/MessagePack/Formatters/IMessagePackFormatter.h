@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int IMessagePackFormatter_TypeDefinitionIndex = 7446;
+	inline static constexpr unsigned int IMessagePackFormatter_TypeDefinitionIndex = 7459;
 
 	class IMessagePackFormatter
 	{

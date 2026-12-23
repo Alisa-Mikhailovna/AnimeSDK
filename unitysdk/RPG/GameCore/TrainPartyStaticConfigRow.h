@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyStaticConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TRAINPARTYSTATICCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE48B10)
-#define RPG_GAMECORE_TRAINPARTYSTATICCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE488C0)
+#define RPG_GAMECORE_TRAINPARTYSTATICCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF2960)
+#define RPG_GAMECORE_TRAINPARTYSTATICCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCF2710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyStaticConfigRow_TypeDefinitionIndex = 15485;
+	inline static constexpr unsigned int TrainPartyStaticConfigRow_TypeDefinitionIndex = 15855;
 
 	class TrainPartyStaticConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
 		::Il2CppArray<::System::UInt32>* SlotList; // 0x18
-		::System::Boolean UseLowLight; // 0x20
-		::System::Byte _padding0[0x3];
+		::RPG::GameCore::TrainPartyStaticType Type; // 0x20
 		::System::UInt32 ID; // 0x24
-		::RPG::GameCore::TrainPartyStaticType Type; // 0x28
+		::System::Boolean UseLowLight; // 0x28
+		::System::Byte _padding0[0x3];
 		::System::UInt32 AreaID; // 0x2C
 		::System::Void _ctor()
 		{

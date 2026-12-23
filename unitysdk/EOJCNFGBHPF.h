@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerMarbleAfterStreamingAction; }
 
-#define EOJCNFGBHPF_CTOR_OFFSET UNITYSDK_OFFSET(0x164D6340)
-#define EOJCNFGBHPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164D6370)
+#define EOJCNFGBHPF_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA54D0)
+#define EOJCNFGBHPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FA5500)
 
-inline static constexpr unsigned int EOJCNFGBHPF_TypeDefinitionIndex = 53416;
+inline static constexpr unsigned int EOJCNFGBHPF_TypeDefinitionIndex = 54529;
 
 	class EOJCNFGBHPF
 	{

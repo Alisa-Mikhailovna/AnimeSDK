@@ -5,10 +5,10 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define EKKAKHININL_AIJHHGPIBJG_OFFSET UNITYSDK_OFFSET(0x16453E00)
-#define EKKAKHININL_FBHHGMHOCLA_OFFSET UNITYSDK_OFFSET(0x16453450)
+#define EKKAKHININL_AIJHHGPIBJG_OFFSET UNITYSDK_OFFSET(0x16F13F00)
+#define EKKAKHININL_FBHHGMHOCLA_OFFSET UNITYSDK_OFFSET(0x16F13550)
 
-inline static constexpr unsigned int EKKAKHININL_TypeDefinitionIndex = 54010;
+inline static constexpr unsigned int EKKAKHININL_TypeDefinitionIndex = 55139;
 
 	class EKKAKHININL : public ::System::Object
 	{

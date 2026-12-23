@@ -7,7 +7,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int ProjectileParams_TypeDefinitionIndex = 43915;
+	inline static constexpr unsigned int ProjectileParams_TypeDefinitionIndex = 44573;
 
 	struct alignas(8) ProjectileParams
 	{

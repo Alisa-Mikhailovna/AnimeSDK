@@ -4,7 +4,7 @@
 
 namespace RPG::Client::Prop::ChimePuzzle
 {
-	inline static constexpr unsigned int ChimeProxy_TypeDefinitionIndex = 81758;
+	inline static constexpr unsigned int ChimeProxy_TypeDefinitionIndex = 83663;
 
 	struct alignas(8) ChimeProxy
 	{

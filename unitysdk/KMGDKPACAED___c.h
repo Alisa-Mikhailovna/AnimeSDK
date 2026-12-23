@@ -4,18 +4,18 @@
 class KMGDKPACAED;
 namespace System { class Object; }
 
-#define KMGDKPACAED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBB4560)
-#define KMGDKPACAED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBB45A0)
-#define KMGDKPACAED___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FBB45B0)
+#define KMGDKPACAED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AAFDE0)
+#define KMGDKPACAED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AAFE20)
+#define KMGDKPACAED___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20AAFE30)
 
-inline static constexpr unsigned int KMGDKPACAED___c_TypeDefinitionIndex = 28304;
+inline static constexpr unsigned int KMGDKPACAED___c_TypeDefinitionIndex = 29022;
 
 	class KMGDKPACAED___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AA50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2990);
 		}
 
 		static ::System::Void _cctor()

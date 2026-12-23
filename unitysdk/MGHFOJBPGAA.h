@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class BeginUseSharedSummonUnit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MGHFOJBPGAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D1620)
-#define MGHFOJBPGAA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1D1630)
-#define MGHFOJBPGAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1D1670)
-#define MGHFOJBPGAA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1D18E0)
-#define MGHFOJBPGAA_TICK_OFFSET UNITYSDK_OFFSET(0xC1D1930)
+#define MGHFOJBPGAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC955CE0)
+#define MGHFOJBPGAA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC955CF0)
+#define MGHFOJBPGAA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC955D30)
+#define MGHFOJBPGAA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC955FA0)
+#define MGHFOJBPGAA_TICK_OFFSET UNITYSDK_OFFSET(0xC955FF0)
 
-inline static constexpr unsigned int MGHFOJBPGAA_TypeDefinitionIndex = 59196;
+inline static constexpr unsigned int MGHFOJBPGAA_TypeDefinitionIndex = 60328;
 
 	class MGHFOJBPGAA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::BeginUseSharedSummonUnit* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::BeginUseSharedSummonUnit* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::BeginUseSharedSummonUnit* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::BeginUseSharedSummonUnit*))((::PBYTE)hIl2Cpp + MGHFOJBPGAA_CTOR_OFFSET))(this, a1, a2);

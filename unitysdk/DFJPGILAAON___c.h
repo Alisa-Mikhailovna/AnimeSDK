@@ -4,18 +4,18 @@
 class DFJPGILAAON;
 namespace System { class Object; }
 
-#define DFJPGILAAON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F47E120)
-#define DFJPGILAAON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F47E150)
-#define DFJPGILAAON___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F47E160)
+#define DFJPGILAAON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2034BD20)
+#define DFJPGILAAON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2034BD50)
+#define DFJPGILAAON___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x2034BD60)
 
-inline static constexpr unsigned int DFJPGILAAON___c_TypeDefinitionIndex = 28520;
+inline static constexpr unsigned int DFJPGILAAON___c_TypeDefinitionIndex = 29280;
 
 	class DFJPGILAAON___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D560);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19E60);
 		}
 
 		static ::System::Void _cctor()

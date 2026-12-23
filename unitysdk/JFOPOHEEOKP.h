@@ -4,16 +4,16 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_AttackEffect_Cutout; }
 
-#define JFOPOHEEOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D876930)
-#define JFOPOHEEOKP_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D876940)
+#define JFOPOHEEOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B9D00)
+#define JFOPOHEEOKP_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E6B9D10)
 
-inline static constexpr unsigned int JFOPOHEEOKP_TypeDefinitionIndex = 37238;
+inline static constexpr unsigned int JFOPOHEEOKP_TypeDefinitionIndex = 37898;
 
 	class JFOPOHEEOKP : public ::AJBKGPOEBFG
 	{
 	public:
-		::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutout* IGHAHBNLIJA; // 0x18
-		::EHMBINMCDGN* EEFMDEHLLFI; // 0x20
+		::EHMBINMCDGN* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutout* IGHAHBNLIJA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutout* a1, ::EHMBINMCDGN* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_AttackEffect_Cutout*, ::EHMBINMCDGN*))((::PBYTE)hIl2Cpp + JFOPOHEEOKP_CTOR_OFFSET))(this, a1, a2);

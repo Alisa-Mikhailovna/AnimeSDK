@@ -4,18 +4,18 @@
 class ALCDAEIDEAM;
 namespace System { class Object; }
 
-#define ALCDAEIDEAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7C3B90)
-#define ALCDAEIDEAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C3BC0)
-#define ALCDAEIDEAM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7C3BD0)
+#define ALCDAEIDEAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2068A0F0)
+#define ALCDAEIDEAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2068A120)
+#define ALCDAEIDEAM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2068A130)
 
-inline static constexpr unsigned int ALCDAEIDEAM___c_TypeDefinitionIndex = 31809;
+inline static constexpr unsigned int ALCDAEIDEAM___c_TypeDefinitionIndex = 32567;
 
 	class ALCDAEIDEAM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DE30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2DD10);
 		}
 
 		static ::System::Void _cctor()

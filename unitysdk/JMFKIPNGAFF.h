@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByCheckGameMode; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JMFKIPNGAFF_CTOR_OFFSET UNITYSDK_OFFSET(0xBA8D9A0)
-#define JMFKIPNGAFF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA8D9D0)
+#define JMFKIPNGAFF_CTOR_OFFSET UNITYSDK_OFFSET(0xC17E220)
+#define JMFKIPNGAFF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC17E250)
 
-inline static constexpr unsigned int JMFKIPNGAFF_TypeDefinitionIndex = 55614;
+inline static constexpr unsigned int JMFKIPNGAFF_TypeDefinitionIndex = 56743;
 
 	class JMFKIPNGAFF
 	{

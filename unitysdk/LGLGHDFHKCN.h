@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchAudioListenerToTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGLGHDFHKCN_CTOR_OFFSET UNITYSDK_OFFSET(0xBF335D0)
-#define LGLGHDFHKCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF33600)
+#define LGLGHDFHKCN_CTOR_OFFSET UNITYSDK_OFFSET(0xC690CE0)
+#define LGLGHDFHKCN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC690D10)
 
-inline static constexpr unsigned int LGLGHDFHKCN_TypeDefinitionIndex = 60010;
+inline static constexpr unsigned int LGLGHDFHKCN_TypeDefinitionIndex = 61146;
 
 	class LGLGHDFHKCN
 	{

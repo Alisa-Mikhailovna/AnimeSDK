@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdvSetSkillSlotDataItem; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVSETSKILLSLOTDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C0A60)
-#define RPG_GAMECORE_ADVSETSKILLSLOTDATAITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C07E0)
+#define RPG_GAMECORE_ADVSETSKILLSLOTDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F46C580)
+#define RPG_GAMECORE_ADVSETSKILLSLOTDATAITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F46C2C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSetSkillSlotDataItem_TypeDefinitionIndex = 20536;
+	inline static constexpr unsigned int AdvSetSkillSlotDataItem_TypeDefinitionIndex = 21183;
 
 	class AdvSetSkillSlotDataItem : public ::RPG::GameCore::JsonConfig
 	{
@@ -24,6 +24,8 @@ namespace RPG::GameCore
 		::System::String* SkillBtnPrefab; // 0x20
 		::System::String* SkillBtnEffect; // 0x28
 		::System::Boolean TaskInputOnly; // 0x30
+		::System::Byte _padding1[0x7];
+		::System::String* SkillBtnDisplayEffect; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ADVSETSKILLSLOTDATAITEM_CTOR_OFFSET))(this);

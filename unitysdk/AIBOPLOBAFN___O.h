@@ -3,14 +3,14 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class OnAssetOperationDelegate; }
 
-inline static constexpr unsigned int AIBOPLOBAFN___O_TypeDefinitionIndex = 60662;
+inline static constexpr unsigned int AIBOPLOBAFN___O_TypeDefinitionIndex = 61799;
 
 	class AIBOPLOBAFN___O : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::OnAssetOperationDelegate** StaticGet__0____OnAsyncLoadFinish()
 		{
-			return (::RPG::Client::OnAssetOperationDelegate**)UnitySDK::FromName("", "<>O")->GetStaticField(0x53580);
+			return (::RPG::Client::OnAssetOperationDelegate**)UnitySDK::FromName("", "<>O")->GetStaticField(0x2C520);
 		}
 
 	};

@@ -7,11 +7,11 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace RPG::GameCore { class ChimeraDuelEventTargetsSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define BHENDBGDCMJ_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xBB2D200)
-#define BHENDBGDCMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBB2D740)
-#define BHENDBGDCMJ_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xBB2D2C0)
+#define BHENDBGDCMJ_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xC240500)
+#define BHENDBGDCMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC240A40)
+#define BHENDBGDCMJ_FEOIFJONLCH_OFFSET UNITYSDK_OFFSET(0xC2405C0)
 
-inline static constexpr unsigned int BHENDBGDCMJ_TypeDefinitionIndex = 80263;
+inline static constexpr unsigned int BHENDBGDCMJ_TypeDefinitionIndex = 81844;
 
 	class BHENDBGDCMJ : public ::System::Object
 	{

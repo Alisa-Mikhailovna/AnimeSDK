@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class GLAKFODMCPH;
 
-#define FHIDMALJNKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC31F30)
+#define FHIDMALJNKJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA2170)
 
-inline static constexpr unsigned int FHIDMALJNKJ_TypeDefinitionIndex = 43009;
+inline static constexpr unsigned int FHIDMALJNKJ_TypeDefinitionIndex = 43655;
 
 	class FHIDMALJNKJ : public ::System::Object
 	{

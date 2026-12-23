@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int DiceCombatModifierEvent_TypeDefinitionIndex = 37359;
+	inline static constexpr unsigned int DiceCombatModifierEvent_TypeDefinitionIndex = 38019;
 
 	enum class DiceCombatModifierEvent : ::System::Int32
 	{

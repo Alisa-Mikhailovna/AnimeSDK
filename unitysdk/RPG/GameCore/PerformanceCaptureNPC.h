@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceCaptureNPC; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PERFORMANCECAPTURENPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB11B80)
-#define RPG_GAMECORE_PERFORMANCECAPTURENPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB11940)
+#define RPG_GAMECORE_PERFORMANCECAPTURENPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9BC160)
+#define RPG_GAMECORE_PERFORMANCECAPTURENPC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9BBF20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceCaptureNPC_TypeDefinitionIndex = 22246;
+	inline static constexpr unsigned int PerformanceCaptureNPC_TypeDefinitionIndex = 22893;
 
 	class PerformanceCaptureNPC : public ::RPG::GameCore::JsonConfig
 	{

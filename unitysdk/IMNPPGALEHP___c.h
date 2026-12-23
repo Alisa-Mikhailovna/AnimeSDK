@@ -4,18 +4,18 @@
 class IMNPPGALEHP;
 namespace System { class Object; }
 
-#define IMNPPGALEHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9C1500)
-#define IMNPPGALEHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9C1540)
-#define IMNPPGALEHP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F9C1550)
+#define IMNPPGALEHP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20898F20)
+#define IMNPPGALEHP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20898F60)
+#define IMNPPGALEHP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20898F70)
 
-inline static constexpr unsigned int IMNPPGALEHP___c_TypeDefinitionIndex = 32168;
+inline static constexpr unsigned int IMNPPGALEHP___c_TypeDefinitionIndex = 32926;
 
 	class IMNPPGALEHP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54A20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BFE0);
 		}
 
 		static ::System::Void _cctor()

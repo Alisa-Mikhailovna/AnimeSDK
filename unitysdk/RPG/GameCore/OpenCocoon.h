@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class OpenCocoon; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_OPENCOCOON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF98C0)
-#define RPG_GAMECORE_OPENCOCOON_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAF9950)
-#define RPG_GAMECORE_OPENCOCOON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF9810)
+#define RPG_GAMECORE_OPENCOCOON_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A3EB0)
+#define RPG_GAMECORE_OPENCOCOON_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9A3F40)
+#define RPG_GAMECORE_OPENCOCOON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A3E00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OpenCocoon_TypeDefinitionIndex = 22489;
+	inline static constexpr unsigned int OpenCocoon_TypeDefinitionIndex = 23136;
 
 	class OpenCocoon : public ::RPG::GameCore::TaskConfig
 	{

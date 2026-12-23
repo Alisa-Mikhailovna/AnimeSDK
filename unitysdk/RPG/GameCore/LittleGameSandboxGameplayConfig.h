@@ -5,13 +5,14 @@
 #include "unitysdk/RPG/GameCore/LittleGameSandboxScope.h"
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameSandboxGameplayConfig; }
+namespace RPG::GameCore { class LittleGameSandboxSceneInteractionConfig; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXGAMEPLAYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA27570)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXGAMEPLAYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA27350)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXGAMEPLAYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D1A90)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXGAMEPLAYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D1850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxGameplayConfig_TypeDefinitionIndex = 19108;
+	inline static constexpr unsigned int LittleGameSandboxGameplayConfig_TypeDefinitionIndex = 19728;
 
 	class LittleGameSandboxGameplayConfig : public ::RPG::GameCore::JsonConfig
 	{
@@ -21,6 +22,8 @@ namespace RPG::GameCore
 		::Il2CppArray<::RPG::Client::LockSource>* LockSources; // 0x18
 		::System::Boolean DisableCameraProtect; // 0x20
 		::System::Boolean StopMissionTalkOnAcquire; // 0x21
+		::System::Byte _padding1[0x6];
+		::RPG::GameCore::LittleGameSandboxSceneInteractionConfig* SceneInteraction; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LITTLEGAMESANDBOXGAMEPLAYCONFIG_CTOR_OFFSET))(this);

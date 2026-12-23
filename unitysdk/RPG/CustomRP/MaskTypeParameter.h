@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CUSTOMRP_MASKTYPEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDE3F0)
+#define RPG_CUSTOMRP_MASKTYPEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC46090)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MaskTypeParameter_TypeDefinitionIndex = 38747;
+	inline static constexpr unsigned int MaskTypeParameter_TypeDefinitionIndex = 39407;
 
 	class MaskTypeParameter
 	{

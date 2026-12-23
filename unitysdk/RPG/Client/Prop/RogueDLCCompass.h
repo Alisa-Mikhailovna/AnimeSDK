@@ -8,21 +8,21 @@ namespace RPG::Client { class MultiLightEffectMaterialBlock; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_CCTOR_OFFSET UNITYSDK_OFFSET(0xE7ED340)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_CGMJDCGIKNI_OFFSET UNITYSDK_OFFSET(0xE7ECC70)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_CTOR_OFFSET UNITYSDK_OFFSET(0xE7ED000)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_EPACFKIMEKB_OFFSET UNITYSDK_OFFSET(0xE7EC070)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_MOOMLIBMBFD_OFFSET UNITYSDK_OFFSET(0xE7EC6F0)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_OCLOBFJDOPH_OFFSET UNITYSDK_OFFSET(0xE7EBFB0)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_OHPCADPGKOG_OFFSET UNITYSDK_OFFSET(0xE7ECEA0)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_PKMJLIADPOD_OFFSET UNITYSDK_OFFSET(0xE7ECB20)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_STOP_OFFSET UNITYSDK_OFFSET(0xE7EBBB0)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_TRYINIT_OFFSET UNITYSDK_OFFSET(0xE7EB2F0)
-#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_UPDATE_OFFSET UNITYSDK_OFFSET(0xE7EBD70)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_CCTOR_OFFSET UNITYSDK_OFFSET(0xF1A2B20)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_CGMJDCGIKNI_OFFSET UNITYSDK_OFFSET(0xF1A2400)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_CTOR_OFFSET UNITYSDK_OFFSET(0xF1A2790)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_EPACFKIMEKB_OFFSET UNITYSDK_OFFSET(0xF1A1800)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_MOOMLIBMBFD_OFFSET UNITYSDK_OFFSET(0xF1A1E80)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_OCLOBFJDOPH_OFFSET UNITYSDK_OFFSET(0xF1A1740)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_OHPCADPGKOG_OFFSET UNITYSDK_OFFSET(0xF1A2630)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_PKMJLIADPOD_OFFSET UNITYSDK_OFFSET(0xF1A22B0)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_STOP_OFFSET UNITYSDK_OFFSET(0xF1A1340)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_TRYINIT_OFFSET UNITYSDK_OFFSET(0xF1A0A70)
+#define RPG_CLIENT_PROP_ROGUEDLCCOMPASS_UPDATE_OFFSET UNITYSDK_OFFSET(0xF1A1500)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RogueDLCCompass_TypeDefinitionIndex = 81730;
+	inline static constexpr unsigned int RogueDLCCompass_TypeDefinitionIndex = 83635;
 
 	class RogueDLCCompass : public ::UnityEngine::MonoBehaviour
 	{
@@ -61,104 +61,104 @@ namespace RPG::Client::Prop
 		::System::Single BFILFBPDLEF; // 0xB0
 		::System::Single PIAJMODAKGK; // 0xB4
 		::System::Single FJMMAGJDJDC; // 0xB8
-		static ::System::String** StaticGet_COUNTDOWN_START()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CD90);
-		}
-
-		static ::System::String** StaticGet_THREE_OVERLAP()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CD98);
-		}
-
 		static ::System::String** StaticGet_COMPASS_FINISH_LV3()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDA0);
-		}
-
-		static ::System::String** StaticGet_MIDDLE_SELECT()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDA8);
-		}
-
-		static ::System::String** StaticGet_OUTER_ROTATE()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDB0);
-		}
-
-		static ::System::String** StaticGet_MIDDLE_ROTATE()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDB8);
-		}
-
-		static ::System::String** StaticGet_INNER_ROTATE()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDC0);
-		}
-
-		static ::System::String** StaticGet_COMPASS_FINISH()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDC8);
-		}
-
-		static ::System::String** StaticGet_RTPC_INNER()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDD0);
-		}
-
-		static ::System::String** StaticGet_TWO_OVERLAP()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDD8);
-		}
-
-		static ::System::String** StaticGet_OUTER_STOP()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDE0);
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F60);
 		}
 
 		static ::System::String** StaticGet_COUNTDOWN_END()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDE8);
-		}
-
-		static ::System::String** StaticGet_FINISH_STRONG_EFFECT()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDF0);
-		}
-
-		static ::System::String** StaticGet_INNER_SELECT()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CDF8);
-		}
-
-		static ::System::String** StaticGet_MIDDLE_STOP()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CE00);
-		}
-
-		static ::System::String** StaticGet_FINISH_WEAK_EFFECT()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CE08);
-		}
-
-		static ::System::String** StaticGet_RTPC_MIDDLE()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CE10);
-		}
-
-		static ::System::String** StaticGet_INNER_STOP()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CE18);
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F68);
 		}
 
 		static ::System::String** StaticGet_OUTER_SELECT()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CE20);
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F70);
+		}
+
+		static ::System::String** StaticGet_INNER_ROTATE()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F78);
+		}
+
+		static ::System::String** StaticGet_MIDDLE_ROTATE()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F80);
 		}
 
 		static ::System::String** StaticGet_RTPC_OUTER()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x5CE28);
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F88);
+		}
+
+		static ::System::String** StaticGet_MIDDLE_STOP()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F90);
+		}
+
+		static ::System::String** StaticGet_THREE_OVERLAP()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58F98);
+		}
+
+		static ::System::String** StaticGet_TWO_OVERLAP()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FA0);
+		}
+
+		static ::System::String** StaticGet_OUTER_ROTATE()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FA8);
+		}
+
+		static ::System::String** StaticGet_FINISH_STRONG_EFFECT()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FB0);
+		}
+
+		static ::System::String** StaticGet_FINISH_WEAK_EFFECT()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FB8);
+		}
+
+		static ::System::String** StaticGet_COMPASS_FINISH()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FC0);
+		}
+
+		static ::System::String** StaticGet_RTPC_INNER()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FC8);
+		}
+
+		static ::System::String** StaticGet_MIDDLE_SELECT()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FD0);
+		}
+
+		static ::System::String** StaticGet_INNER_STOP()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FD8);
+		}
+
+		static ::System::String** StaticGet_OUTER_STOP()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FE0);
+		}
+
+		static ::System::String** StaticGet_INNER_SELECT()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FE8);
+		}
+
+		static ::System::String** StaticGet_RTPC_MIDDLE()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FF0);
+		}
+
+		static ::System::String** StaticGet_COUNTDOWN_START()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client.Prop", "RogueDLCCompass")->GetStaticField(0x58FF8);
 		}
 
 		::System::Void _ctor()

@@ -7,18 +7,18 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define DANFCLODJNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEEFBA0)
-#define DANFCLODJNK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEEFBE0)
-#define DANFCLODJNK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEEFB40)
+#define DANFCLODJNK_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED1C1D0)
+#define DANFCLODJNK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED1C210)
+#define DANFCLODJNK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1C170)
 
-inline static constexpr unsigned int DANFCLODJNK_TypeDefinitionIndex = 23551;
+inline static constexpr unsigned int DANFCLODJNK_TypeDefinitionIndex = 24199;
 
 	class DANFCLODJNK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::System::String* CIDCEJCGOGB; // 0x18
-		::Il2CppArray<::RPG::GameCore::JsonEnum*>* DCLGGMAEMAO; // 0x20
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::Il2CppArray<::RPG::GameCore::JsonEnum*>* DCLGGMAEMAO; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DANFCLODJNK_CTOR_OFFSET))(this);

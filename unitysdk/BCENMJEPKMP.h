@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int BCENMJEPKMP_TypeDefinitionIndex = 61806;
+inline static constexpr unsigned int BCENMJEPKMP_TypeDefinitionIndex = 62960;
 
 	struct alignas(4) BCENMJEPKMP
 	{

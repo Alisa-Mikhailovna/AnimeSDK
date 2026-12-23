@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleCollegeAimConfigRow; }
 
-#define RPG_GAMECORE_BATTLECOLLEGEAIMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6638D0)
-#define RPG_GAMECORE_BATTLECOLLEGEAIMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E663680)
+#define RPG_GAMECORE_BATTLECOLLEGEAIMCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F511DA0)
+#define RPG_GAMECORE_BATTLECOLLEGEAIMCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F511B50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleCollegeAimConfigRow_TypeDefinitionIndex = 12914;
+	inline static constexpr unsigned int BattleCollegeAimConfigRow_TypeDefinitionIndex = 13280;
 
 	class BattleCollegeAimConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID AimTitle; // 0x10
-		::System::UInt32 AimID; // 0x20
-		::System::UInt32 AimProgress; // 0x24
+		::System::UInt32 AimID; // 0x10
+		::System::UInt32 AimProgress; // 0x14
+		::RPG::Client::TextID AimTitle; // 0x18
 		::RPG::Client::TextID AimDesc; // 0x28
 		::System::Void _ctor()
 		{

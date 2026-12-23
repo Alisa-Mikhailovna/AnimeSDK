@@ -5,9 +5,9 @@
 class FHPMJLMOMFL;
 class GEMBPMMMGBP;
 
-#define BCFMLECMEMO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1709EFC0)
+#define BCFMLECMEMO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBB07590)
 
-inline static constexpr unsigned int BCFMLECMEMO_TypeDefinitionIndex = 76590;
+inline static constexpr unsigned int BCFMLECMEMO_TypeDefinitionIndex = 77834;
 
 	class BCFMLECMEMO : public ::System::Object
 	{

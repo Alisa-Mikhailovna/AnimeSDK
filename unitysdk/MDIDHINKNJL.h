@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AttachNishastagaItemToScene; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MDIDHINKNJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC15A330)
-#define MDIDHINKNJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC15A360)
+#define MDIDHINKNJL_CTOR_OFFSET UNITYSDK_OFFSET(0xC8DC650)
+#define MDIDHINKNJL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8DC680)
 
-inline static constexpr unsigned int MDIDHINKNJL_TypeDefinitionIndex = 59173;
+inline static constexpr unsigned int MDIDHINKNJL_TypeDefinitionIndex = 60305;
 
 	class MDIDHINKNJL
 	{

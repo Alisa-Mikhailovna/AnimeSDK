@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetActionDelay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLLMAJPOMOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16A3F300)
-#define GLLMAJPOMOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A3F330)
+#define GLLMAJPOMOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1755BE20)
+#define GLLMAJPOMOJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1755BE50)
 
-inline static constexpr unsigned int GLLMAJPOMOJ_TypeDefinitionIndex = 56496;
+inline static constexpr unsigned int GLLMAJPOMOJ_TypeDefinitionIndex = 57625;
 
 	class GLLMAJPOMOJ
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FirstPerformanceRow; }
 
-#define RPG_GAMECORE_FIRSTPERFORMANCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B9C00)
-#define RPG_GAMECORE_FIRSTPERFORMANCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8B9B40)
+#define RPG_GAMECORE_FIRSTPERFORMANCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74EA20)
+#define RPG_GAMECORE_FIRSTPERFORMANCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F74E960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FirstPerformanceRow_TypeDefinitionIndex = 13214;
+	inline static constexpr unsigned int FirstPerformanceRow_TypeDefinitionIndex = 13580;
 
 	class FirstPerformanceRow : public ::System::Object
 	{

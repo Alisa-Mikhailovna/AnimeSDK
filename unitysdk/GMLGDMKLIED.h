@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KPMHFPMPBBD;
 
-#define GMLGDMKLIED_CTOR_OFFSET UNITYSDK_OFFSET(0x16A57F60)
-#define GMLGDMKLIED_GIGJMNCIFMJ_OFFSET UNITYSDK_OFFSET(0x16A57E20)
+#define GMLGDMKLIED_CTOR_OFFSET UNITYSDK_OFFSET(0x17575260)
+#define GMLGDMKLIED_GIGJMNCIFMJ_OFFSET UNITYSDK_OFFSET(0x17575120)
 
-inline static constexpr unsigned int GMLGDMKLIED_TypeDefinitionIndex = 85011;
+inline static constexpr unsigned int GMLGDMKLIED_TypeDefinitionIndex = 88370;
 
 	class GMLGDMKLIED : public ::System::Object
 	{

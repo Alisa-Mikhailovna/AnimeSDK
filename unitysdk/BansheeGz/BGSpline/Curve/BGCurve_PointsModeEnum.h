@@ -3,7 +3,7 @@
 
 namespace BansheeGz::BGSpline::Curve
 {
-	inline static constexpr unsigned int BGCurve_PointsModeEnum_TypeDefinitionIndex = 36920;
+	inline static constexpr unsigned int BGCurve_PointsModeEnum_TypeDefinitionIndex = 37580;
 
 	enum class BGCurve_PointsModeEnum : ::System::Int32
 	{

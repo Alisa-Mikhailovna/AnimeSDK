@@ -4,19 +4,18 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_1_CTOR_OFFSET UNITYSDK_OFFSET(0xEEFFC90)
-#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_1__STARTLOCALASSETVERIFY_B__2_OFFSET UNITYSDK_OFFSET(0xEF00410)
+#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF8F3AB0)
+#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_1__STARTLOCALASSETVERIFY_B__2_OFFSET UNITYSDK_OFFSET(0xF8F4230)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VersionUpdateCheck___c__DisplayClass22_1_TypeDefinitionIndex = 62645;
+	inline static constexpr unsigned int VersionUpdateCheck___c__DisplayClass22_1_TypeDefinitionIndex = 63806;
 
-	template <typename T>
 	class VersionUpdateCheck___c__DisplayClass22_1 : public ::System::Object
 	{
 	public:
-		::System::String* message; // 0x10
-		::System::Object* CS___8__locals1; // 0x18
+		::System::Object* CS___8__locals1; // 0x10
+		::System::String* message; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_1_CTOR_OFFSET))(this);

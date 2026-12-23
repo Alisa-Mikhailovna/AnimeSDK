@@ -5,7 +5,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToUniTaskAsyncEnumerableUniTask_1_TypeDefinitionIndex = 46736;
+	inline static constexpr unsigned int ToUniTaskAsyncEnumerableUniTask_1_TypeDefinitionIndex = 47564;
 
 	template <typename T>
 	class ToUniTaskAsyncEnumerableUniTask_1 : public ::System::Object

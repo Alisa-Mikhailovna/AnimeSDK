@@ -4,18 +4,18 @@
 class CHIBEKJIAMC;
 namespace System { class Object; }
 
-#define CHIBEKJIAMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F397740)
-#define CHIBEKJIAMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F397780)
-#define CHIBEKJIAMC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F397790)
+#define CHIBEKJIAMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20264D20)
+#define CHIBEKJIAMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20264D60)
+#define CHIBEKJIAMC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20264D70)
 
-inline static constexpr unsigned int CHIBEKJIAMC___c_TypeDefinitionIndex = 32282;
+inline static constexpr unsigned int CHIBEKJIAMC___c_TypeDefinitionIndex = 33040;
 
 	class CHIBEKJIAMC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xFC30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B7A0);
 		}
 
 		static ::System::Void _cctor()

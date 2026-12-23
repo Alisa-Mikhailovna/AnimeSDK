@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropInitFastDeliverPuzzle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BOAMCIDJEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC768070)
-#define BOAMCIDJEHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7680A0)
+#define BOAMCIDJEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xD137960)
+#define BOAMCIDJEHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD137990)
 
-inline static constexpr unsigned int BOAMCIDJEHM_TypeDefinitionIndex = 59585;
+inline static constexpr unsigned int BOAMCIDJEHM_TypeDefinitionIndex = 60719;
 
 	class BOAMCIDJEHM
 	{

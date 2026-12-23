@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeDragCameraConfig; }
 
-#define RPG_GAMECORE_MAZEDRAGCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA7FD00)
-#define RPG_GAMECORE_MAZEDRAGCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA7F8A0)
+#define RPG_GAMECORE_MAZEDRAGCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F92A2C0)
+#define RPG_GAMECORE_MAZEDRAGCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F929D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeDragCameraConfig_TypeDefinitionIndex = 17797;
+	inline static constexpr unsigned int MazeDragCameraConfig_TypeDefinitionIndex = 18417;
 
 	class MazeDragCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

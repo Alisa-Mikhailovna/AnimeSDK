@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyDamageDisplayData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NKFIEDBMMED_CTOR_OFFSET UNITYSDK_OFFSET(0xC516FF0)
-#define NKFIEDBMMED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC517020)
+#define NKFIEDBMMED_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC5450)
+#define NKFIEDBMMED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCC5480)
 
-inline static constexpr unsigned int NKFIEDBMMED_TypeDefinitionIndex = 56374;
+inline static constexpr unsigned int NKFIEDBMMED_TypeDefinitionIndex = 57503;
 
 	class NKFIEDBMMED
 	{

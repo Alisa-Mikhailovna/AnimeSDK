@@ -6,19 +6,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AbilityPropertyValue; }
 
-#define RPG_GAMECORE_ABILITYPROPERTYVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E54E890)
-#define RPG_GAMECORE_ABILITYPROPERTYVALUE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E54E740)
+#define RPG_GAMECORE_ABILITYPROPERTYVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3E9130)
+#define RPG_GAMECORE_ABILITYPROPERTYVALUE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F3E8FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityPropertyValue_TypeDefinitionIndex = 12826;
+	inline static constexpr unsigned int AbilityPropertyValue_TypeDefinitionIndex = 13189;
 
 	class AbilityPropertyValue : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::AbilityProperty PropertyType; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint Value; // 0x18
+		::RPG::GameCore::FixPoint Value; // 0x10
+		::RPG::GameCore::AbilityProperty PropertyType; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ABILITYPROPERTYVALUE_CTOR_OFFSET))(this);

@@ -7,27 +7,26 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerReturnJourneyItemRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYERRETURNJOURNEYITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB53220)
-#define RPG_GAMECORE_PLAYERRETURNJOURNEYITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB52910)
+#define RPG_GAMECORE_PLAYERRETURNJOURNEYITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FD790)
+#define RPG_GAMECORE_PLAYERRETURNJOURNEYITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9FCEC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerReturnJourneyItemRow_TypeDefinitionIndex = 14693;
+	inline static constexpr unsigned int PlayerReturnJourneyItemRow_TypeDefinitionIndex = 15059;
 
 	class PlayerReturnJourneyItemRow : public ::System::Object
 	{
 	public:
 		::System::String* BgPath; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::System::UInt32 ActivityModuleID; // 0x28
-		::System::Boolean IsHideInBeta; // 0x2C
+		::RPG::Client::TextID ExtraDesc; // 0x18
+		::RPG::Client::TextID Title; // 0x28
+		::System::Boolean IsHideInBeta; // 0x38
 		::System::Byte _padding0[0x3];
-		::System::UInt32 ID; // 0x30
-		::System::Byte _padding1[0x4];
-		::RPG::Client::TextID ExtraDesc; // 0x38
-		::RPG::Client::TextID Title; // 0x48
-		::System::UInt32 Sort; // 0x58
-		::RPG::GameCore::PlayerReturnJourneyItemType Type; // 0x5C
+		::System::UInt32 ID; // 0x3C
+		::RPG::Client::TextID Name; // 0x40
+		::System::UInt32 Sort; // 0x50
+		::RPG::GameCore::PlayerReturnJourneyItemType Type; // 0x54
+		::System::UInt32 ActivityModuleID; // 0x58
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLAYERRETURNJOURNEYITEMROW_CTOR_OFFSET))(this);

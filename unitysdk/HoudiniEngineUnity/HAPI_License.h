@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_License_TypeDefinitionIndex = 41420;
+	inline static constexpr unsigned int HAPI_License_TypeDefinitionIndex = 42078;
 
 	enum class HAPI_License : ::System::Int32
 	{

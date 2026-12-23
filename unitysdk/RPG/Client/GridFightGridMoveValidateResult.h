@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_GRIDFIGHTGRIDMOVEVALIDATERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xDB60B00)
+#define RPG_CLIENT_GRIDFIGHTGRIDMOVEVALIDATERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xE4EADA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGridMoveValidateResult_TypeDefinitionIndex = 66404;
+	inline static constexpr unsigned int GridFightGridMoveValidateResult_TypeDefinitionIndex = 67592;
 
 	class GridFightGridMoveValidateResult : public ::System::Object
 	{

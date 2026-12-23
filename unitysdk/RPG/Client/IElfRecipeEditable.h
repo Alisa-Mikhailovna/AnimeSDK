@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IElfRecipeEditable_TypeDefinitionIndex = 65171;
+	inline static constexpr unsigned int IElfRecipeEditable_TypeDefinitionIndex = 66355;
 
 	class IElfRecipeEditable
 	{

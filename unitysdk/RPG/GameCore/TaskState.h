@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TaskState_TypeDefinitionIndex = 55942;
+	inline static constexpr unsigned int TaskState_TypeDefinitionIndex = 57071;
 
 	enum class TaskState : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 namespace System::Collections { class Hashtable; }
 namespace System::Runtime::Serialization::Formatters::Binary { class SerStack; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SEROBJECTINFOINIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4A2730)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_SEROBJECTINFOINIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2E1C80)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {

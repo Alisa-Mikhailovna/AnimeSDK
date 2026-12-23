@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MenuStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MENUSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA8E0D0)
-#define RPG_GAMECORE_MENUSTATECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA8DED0)
+#define RPG_GAMECORE_MENUSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F938280)
+#define RPG_GAMECORE_MENUSTATECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F938080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MenuStateConfig_TypeDefinitionIndex = 16546;
+	inline static constexpr unsigned int MenuStateConfig_TypeDefinitionIndex = 16977;
 
 	class MenuStateConfig : public ::RPG::GameCore::JsonConfig
 	{

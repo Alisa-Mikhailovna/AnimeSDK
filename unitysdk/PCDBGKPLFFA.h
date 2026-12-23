@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PCDBGKPLFFA_TypeDefinitionIndex = 55184;
+inline static constexpr unsigned int PCDBGKPLFFA_TypeDefinitionIndex = 56313;
 
 	class PCDBGKPLFFA
 	{

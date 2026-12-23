@@ -5,13 +5,13 @@ namespace SRDebugger::Scripts { class DebuggerTabController; }
 namespace UnityEngine { class Canvas; }
 namespace UnityEngine { class CanvasGroup; }
 
-#define SRDEBUGGER_UI_DEBUGPANELROOT_CLOSEANDDESTROY_OFFSET UNITYSDK_OFFSET(0x2000F020)
-#define SRDEBUGGER_UI_DEBUGPANELROOT_CLOSE_OFFSET UNITYSDK_OFFSET(0x2000EEE0)
-#define SRDEBUGGER_UI_DEBUGPANELROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x2000F0B0)
+#define SRDEBUGGER_UI_DEBUGPANELROOT_CLOSEANDDESTROY_OFFSET UNITYSDK_OFFSET(0x20F0A560)
+#define SRDEBUGGER_UI_DEBUGPANELROOT_CLOSE_OFFSET UNITYSDK_OFFSET(0x20F0A420)
+#define SRDEBUGGER_UI_DEBUGPANELROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x20F0A5F0)
 
 namespace SRDebugger::UI
 {
-	inline static constexpr unsigned int DebugPanelRoot_TypeDefinitionIndex = 38912;
+	inline static constexpr unsigned int DebugPanelRoot_TypeDefinitionIndex = 39571;
 
 	class DebugPanelRoot : public ::SRF::SRMonoBehaviourEx
 	{

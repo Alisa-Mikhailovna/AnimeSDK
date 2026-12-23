@@ -5,10 +5,10 @@
 namespace Entitas { class IExecuteSystem; }
 namespace Entitas { class ISystem; }
 
-#define PGCLCBNLNDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCAFF520)
-#define PGCLCBNLNDJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCAFF610)
+#define PGCLCBNLNDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD351210)
+#define PGCLCBNLNDJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD351300)
 
-inline static constexpr unsigned int PGCLCBNLNDJ_TypeDefinitionIndex = 79105;
+inline static constexpr unsigned int PGCLCBNLNDJ_TypeDefinitionIndex = 80350;
 
 	class PGCLCBNLNDJ : public ::System::Object
 	{

@@ -5,15 +5,15 @@
 class AkCallbackInfo;
 namespace UnityEngine { class GameObject; }
 
-#define AKEVENTCALLBACKMSG_CTOR_OFFSET UNITYSDK_OFFSET(0x2083FDD0)
+#define AKEVENTCALLBACKMSG_CTOR_OFFSET UNITYSDK_OFFSET(0x21736A90)
 
-inline static constexpr unsigned int AkEventCallbackMsg_TypeDefinitionIndex = 45996;
+inline static constexpr unsigned int AkEventCallbackMsg_TypeDefinitionIndex = 46824;
 
 	class AkEventCallbackMsg : public ::System::Object
 	{
 	public:
-		::AkCallbackInfo* info; // 0x10
-		::UnityEngine::GameObject* sender; // 0x18
+		::UnityEngine::GameObject* sender; // 0x10
+		::AkCallbackInfo* info; // 0x18
 		::AkCallbackType type; // 0x20
 		::System::Void _ctor()
 		{

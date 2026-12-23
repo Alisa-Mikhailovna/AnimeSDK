@@ -3,7 +3,7 @@
 
 namespace OceanSystem
 {
-	inline static constexpr unsigned int OceanRenderer_RendererType_TypeDefinitionIndex = 50044;
+	inline static constexpr unsigned int OceanRenderer_RendererType_TypeDefinitionIndex = 50908;
 
 	enum class OceanRenderer_RendererType : ::System::Int32
 	{

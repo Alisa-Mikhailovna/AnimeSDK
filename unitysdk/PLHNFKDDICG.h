@@ -6,19 +6,19 @@ namespace RPG::GameCore { class AdventureCameraLookAt; }
 namespace RPG::GameCore { class AdventureCameraLookAtSimple; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PLHNFKDDICG_CTOR_OFFSET UNITYSDK_OFFSET(0xCC35750)
-#define PLHNFKDDICG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC359B0)
-#define PLHNFKDDICG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC35A80)
-#define PLHNFKDDICG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC35F40)
-#define PLHNFKDDICG_TICK_OFFSET UNITYSDK_OFFSET(0xCC35A10)
+#define PLHNFKDDICG_CTOR_OFFSET UNITYSDK_OFFSET(0xD45DD00)
+#define PLHNFKDDICG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD45DF60)
+#define PLHNFKDDICG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD45E020)
+#define PLHNFKDDICG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD45E4E0)
+#define PLHNFKDDICG_TICK_OFFSET UNITYSDK_OFFSET(0xD45DFB0)
 
-inline static constexpr unsigned int PLHNFKDDICG_TypeDefinitionIndex = 56000;
+inline static constexpr unsigned int PLHNFKDDICG_TypeDefinitionIndex = 57129;
 
 	class PLHNFKDDICG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::AdventureCameraLookAt* ADKMHJGCAOH; // 0x18
-		::JPIOEBIPJPC* GJBPIKOJDLM; // 0x20
+		::JPIOEBIPJPC* GJBPIKOJDLM; // 0x18
+		::RPG::GameCore::AdventureCameraLookAt* ADKMHJGCAOH; // 0x20
 		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdventureCameraLookAtSimple* a2)
 		{

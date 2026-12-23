@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define AFAPNIFHDAC_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B6AA0)
-#define AFAPNIFHDAC_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xD5B6A00)
+#define AFAPNIFHDAC_CTOR_OFFSET UNITYSDK_OFFSET(0xDA9F590)
+#define AFAPNIFHDAC_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xDA9F4F0)
 
-inline static constexpr unsigned int AFAPNIFHDAC_TypeDefinitionIndex = 63865;
+inline static constexpr unsigned int AFAPNIFHDAC_TypeDefinitionIndex = 65042;
 
 	class AFAPNIFHDAC : public ::System::Object
 	{

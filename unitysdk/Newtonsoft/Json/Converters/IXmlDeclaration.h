@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Converters
 {
-	inline static constexpr unsigned int IXmlDeclaration_TypeDefinitionIndex = 9839;
+	inline static constexpr unsigned int IXmlDeclaration_TypeDefinitionIndex = 9968;
 
 	class IXmlDeclaration
 	{

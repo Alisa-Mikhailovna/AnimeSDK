@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetTrackingMission; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AMMGHLONNLD_CTOR_OFFSET UNITYSDK_OFFSET(0x163F5DF0)
-#define AMMGHLONNLD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x163F5E00)
-#define AMMGHLONNLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163F5E40)
-#define AMMGHLONNLD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x163F5F80)
-#define AMMGHLONNLD_TICK_OFFSET UNITYSDK_OFFSET(0x163F5FD0)
+#define AMMGHLONNLD_CTOR_OFFSET UNITYSDK_OFFSET(0x170A1BB0)
+#define AMMGHLONNLD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x170A1BC0)
+#define AMMGHLONNLD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170A1C00)
+#define AMMGHLONNLD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x170A1D40)
+#define AMMGHLONNLD_TICK_OFFSET UNITYSDK_OFFSET(0x170A1D90)
 
-inline static constexpr unsigned int AMMGHLONNLD_TypeDefinitionIndex = 54420;
+inline static constexpr unsigned int AMMGHLONNLD_TypeDefinitionIndex = 55549;
 
 	class AMMGHLONNLD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetTrackingMission* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetTrackingMission* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetTrackingMission* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetTrackingMission*))((::PBYTE)hIl2Cpp + AMMGHLONNLD_CTOR_OFFSET))(this, a1, a2);

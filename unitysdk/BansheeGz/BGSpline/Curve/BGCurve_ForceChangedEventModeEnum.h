@@ -3,7 +3,7 @@
 
 namespace BansheeGz::BGSpline::Curve
 {
-	inline static constexpr unsigned int BGCurve_ForceChangedEventModeEnum_TypeDefinitionIndex = 36919;
+	inline static constexpr unsigned int BGCurve_ForceChangedEventModeEnum_TypeDefinitionIndex = 37579;
 
 	enum class BGCurve_ForceChangedEventModeEnum : ::System::Int32
 	{

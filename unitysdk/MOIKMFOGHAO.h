@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define MOIKMFOGHAO_EQUALS_OFFSET UNITYSDK_OFFSET(0x22D80)
+#define MOIKMFOGHAO_EQUALS_OFFSET UNITYSDK_OFFSET(0x269E0)
 
-inline static constexpr unsigned int MOIKMFOGHAO_TypeDefinitionIndex = 59056;
+inline static constexpr unsigned int MOIKMFOGHAO_TypeDefinitionIndex = 60188;
 
 	struct alignas(8) MOIKMFOGHAO
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MaterialIDLUTColor_TypeDefinitionIndex = 38811;
+	inline static constexpr unsigned int MaterialIDLUTColor_TypeDefinitionIndex = 39470;
 
 	enum class MaterialIDLUTColor : ::System::Int32
 	{

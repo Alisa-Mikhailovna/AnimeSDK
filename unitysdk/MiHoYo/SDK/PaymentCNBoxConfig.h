@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PAYMENTCNBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D108300)
+#define MIHOYO_SDK_PAYMENTCNBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF50CB0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PaymentCNBoxConfig_TypeDefinitionIndex = 7925;
+	inline static constexpr unsigned int PaymentCNBoxConfig_TypeDefinitionIndex = 7968;
 
 	class PaymentCNBoxConfig : public ::System::Object
 	{

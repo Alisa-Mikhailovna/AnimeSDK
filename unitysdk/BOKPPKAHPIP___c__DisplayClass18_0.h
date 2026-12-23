@@ -6,16 +6,16 @@ class BOKPPKAHPIP;
 namespace RPG::Client { class MonoEffect; }
 namespace UnityEngine { class Transform; }
 
-#define BOKPPKAHPIP___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB350C0)
-#define BOKPPKAHPIP___C__DISPLAYCLASS18_0___STARTROUTEBGCURVEEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xCB35110)
+#define BOKPPKAHPIP___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD148290)
+#define BOKPPKAHPIP___C__DISPLAYCLASS18_0___STARTROUTEBGCURVEEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xD148300)
 
-inline static constexpr unsigned int BOKPPKAHPIP___c__DisplayClass18_0_TypeDefinitionIndex = 81573;
+inline static constexpr unsigned int BOKPPKAHPIP___c__DisplayClass18_0_TypeDefinitionIndex = 83478;
 
 	class BOKPPKAHPIP___c__DisplayClass18_0 : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* attachTransform; // 0x10
-		::BOKPPKAHPIP* __4__this; // 0x18
+		::BOKPPKAHPIP* __4__this; // 0x10
+		::UnityEngine::Transform* attachTransform; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BOKPPKAHPIP___C__DISPLAYCLASS18_0_CTOR_OFFSET))(this);

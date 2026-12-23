@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int Channel_1_TypeDefinitionIndex = 39070;
+	inline static constexpr unsigned int Channel_1_TypeDefinitionIndex = 39729;
 
 	template <typename T>
 	class Channel_1

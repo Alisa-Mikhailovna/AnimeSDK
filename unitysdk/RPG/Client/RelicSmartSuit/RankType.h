@@ -3,7 +3,7 @@
 
 namespace RPG::Client::RelicSmartSuit
 {
-	inline static constexpr unsigned int RankType_TypeDefinitionIndex = 76564;
+	inline static constexpr unsigned int RankType_TypeDefinitionIndex = 77808;
 
 	enum class RankType : ::System::Int32
 	{

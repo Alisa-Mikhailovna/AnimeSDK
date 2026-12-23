@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerBlendShapesEmotion; }
 
-#define OOGEHPFDKOI_CTOR_OFFSET UNITYSDK_OFFSET(0xC87D020)
-#define OOGEHPFDKOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC87D050)
+#define OOGEHPFDKOI_CTOR_OFFSET UNITYSDK_OFFSET(0xD081C80)
+#define OOGEHPFDKOI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD081CB0)
 
-inline static constexpr unsigned int OOGEHPFDKOI_TypeDefinitionIndex = 57107;
+inline static constexpr unsigned int OOGEHPFDKOI_TypeDefinitionIndex = 58238;
 
 	class OOGEHPFDKOI
 	{

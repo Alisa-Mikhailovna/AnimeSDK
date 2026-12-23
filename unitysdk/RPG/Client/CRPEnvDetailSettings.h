@@ -12,11 +12,11 @@ namespace RPG::Client { class StreamingFeature; }
 namespace RPG::CustomRP { class ScreenColorCopySettingsData; }
 namespace RPG::CustomRP { class WaterSettingsData; }
 
-#define RPG_CLIENT_CRPENVDETAILSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xD231630)
+#define RPG_CLIENT_CRPENVDETAILSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xDB66EC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CRPEnvDetailSettings_TypeDefinitionIndex = 69875;
+	inline static constexpr unsigned int CRPEnvDetailSettings_TypeDefinitionIndex = 71076;
 
 	class CRPEnvDetailSettings : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define DNCDEMIMHEH_CTOR_1_OFFSET UNITYSDK_OFFSET(0x126D2070)
-#define DNCDEMIMHEH_CTOR_OFFSET UNITYSDK_OFFSET(0x126D2010)
+#define DNCDEMIMHEH_CTOR_1_OFFSET UNITYSDK_OFFSET(0x137E4FF0)
+#define DNCDEMIMHEH_CTOR_OFFSET UNITYSDK_OFFSET(0x137E4F90)
 
-inline static constexpr unsigned int DNCDEMIMHEH_TypeDefinitionIndex = 69449;
+inline static constexpr unsigned int DNCDEMIMHEH_TypeDefinitionIndex = 70650;
 
 	class DNCDEMIMHEH : public ::System::Exception
 	{

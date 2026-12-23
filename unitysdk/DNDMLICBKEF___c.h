@@ -4,18 +4,18 @@
 class DNDMLICBKEF;
 namespace System { class Object; }
 
-#define DNDMLICBKEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4D12F0)
-#define DNDMLICBKEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D1330)
-#define DNDMLICBKEF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F4D1340)
+#define DNDMLICBKEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203A00F0)
+#define DNDMLICBKEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203A0130)
+#define DNDMLICBKEF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x203A0140)
 
-inline static constexpr unsigned int DNDMLICBKEF___c_TypeDefinitionIndex = 33556;
+inline static constexpr unsigned int DNDMLICBKEF___c_TypeDefinitionIndex = 34314;
 
 	class DNDMLICBKEF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3B1C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x23010);
 		}
 
 		static ::System::Void _cctor()

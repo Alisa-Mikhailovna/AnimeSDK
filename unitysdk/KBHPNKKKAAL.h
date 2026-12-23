@@ -3,7 +3,7 @@
 class BJHMBGLPOLB;
 class OOCCBMLAELL;
 
-inline static constexpr unsigned int KBHPNKKKAAL_TypeDefinitionIndex = 57201;
+inline static constexpr unsigned int KBHPNKKKAAL_TypeDefinitionIndex = 58332;
 
 	struct alignas(8) KBHPNKKKAAL
 	{

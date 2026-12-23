@@ -7,17 +7,17 @@ class FDLLLCJCOPH;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define FDLLLCJCOPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB6A40)
-#define FDLLLCJCOPH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DFB6A50)
-#define FDLLLCJCOPH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFB6A00)
+#define FDLLLCJCOPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE33720)
+#define FDLLLCJCOPH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE33730)
+#define FDLLLCJCOPH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE336E0)
 
-inline static constexpr unsigned int FDLLLCJCOPH_TypeDefinitionIndex = 24053;
+inline static constexpr unsigned int FDLLLCJCOPH_TypeDefinitionIndex = 24703;
 
 	class FDLLLCJCOPH : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* ALDLOOKHHGI; // 0x18
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
+		::RPG::GameCore::DynamicFloat* ALDLOOKHHGI; // 0x20
 		::RPG::GameCore::PropertyModifyFunction DNKFJMBHINL; // 0x28
 		::System::Void _ctor()
 		{

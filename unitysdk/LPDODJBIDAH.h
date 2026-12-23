@@ -3,33 +3,33 @@
 #include "unitysdk/KIDPCOMKMKJ.h"
 class BOGCBDLBHFK;
 
-#define LPDODJBIDAH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DACEAD0)
-#define LPDODJBIDAH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DACD7A0)
-#define LPDODJBIDAH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1DACD7B0)
-#define LPDODJBIDAH_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1DACD860)
-#define LPDODJBIDAH_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1DACE570)
+#define LPDODJBIDAH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E91ED10)
+#define LPDODJBIDAH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E91D9D0)
+#define LPDODJBIDAH_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E91D9E0)
+#define LPDODJBIDAH_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1E91DA90)
+#define LPDODJBIDAH_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x1E91E7B0)
 
-inline static constexpr unsigned int LPDODJBIDAH_TypeDefinitionIndex = 43445;
+inline static constexpr unsigned int LPDODJBIDAH_TypeDefinitionIndex = 44093;
 
 	class LPDODJBIDAH : public ::KIDPCOMKMKJ
 	{
 	public:
 		::BOGCBDLBHFK* LHLOGDGCOHK; // 0x18
-		::System::Single FNNLDNCIIKI; // 0x20
-		::System::Single OBJJIELNFLP; // 0x24
+		::System::Single OBJJIELNFLP; // 0x20
+		::System::Single FNNLDNCIIKI; // 0x24
 		static ::System::Int32* StaticGet_OGPJNMKBNOM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "LPDODJBIDAH")->GetStaticField(0xFC60);
+			return (::System::Int32*)UnitySDK::FromName("", "LPDODJBIDAH")->GetStaticField(0x85D0);
 		}
 
 		static ::System::Int32* StaticGet_CFPDLJNJNJL()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "LPDODJBIDAH")->GetStaticField(0xFC64);
+			return (::System::Int32*)UnitySDK::FromName("", "LPDODJBIDAH")->GetStaticField(0x85D4);
 		}
 
 		static ::System::Int32* StaticGet_NICCHCOPMAD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "LPDODJBIDAH")->GetStaticField(0xFC68);
+			return (::System::Int32*)UnitySDK::FromName("", "LPDODJBIDAH")->GetStaticField(0x85D8);
 		}
 
 		::System::Void _ctor(::System::Single a1)

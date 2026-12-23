@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/EventType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IMJLNAHPPOO_CTOR_OFFSET UNITYSDK_OFFSET(0xB80CB60)
-#define IMJLNAHPPOO_GET_TARGETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xB80CB70)
+#define IMJLNAHPPOO_CTOR_OFFSET UNITYSDK_OFFSET(0xBE913E0)
+#define IMJLNAHPPOO_GET_TARGETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xBE913F0)
 
-inline static constexpr unsigned int IMJLNAHPPOO_TypeDefinitionIndex = 57237;
+inline static constexpr unsigned int IMJLNAHPPOO_TypeDefinitionIndex = 58368;
 
 	class IMJLNAHPPOO : public ::System::Attribute
 	{

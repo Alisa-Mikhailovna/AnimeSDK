@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace BansheeGz::BGSpline::Curve { class BGCurve; }
 
-#define RPG_CLIENT_CURVEUNDIRECTEDCONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD550A40)
+#define RPG_CLIENT_CURVEUNDIRECTEDCONNECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDE92270)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CurveUndirectedConnection_TypeDefinitionIndex = 70512;
+	inline static constexpr unsigned int CurveUndirectedConnection_TypeDefinitionIndex = 71714;
 
 	class CurveUndirectedConnection : public ::System::Object
 	{

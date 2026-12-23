@@ -4,12 +4,12 @@
 namespace HoudiniEngineUnity { class HEU_TreePrototypeInfo; }
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_TREEPROTOTYPEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB14EB0)
-#define HOUDINIENGINEUNITY_HEU_TREEPROTOTYPEINFO_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB22B10)
+#define HOUDINIENGINEUNITY_HEU_TREEPROTOTYPEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9307B0)
+#define HOUDINIENGINEUNITY_HEU_TREEPROTOTYPEINFO_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D93E430)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_TreePrototypeInfo_TypeDefinitionIndex = 41747;
+	inline static constexpr unsigned int HEU_TreePrototypeInfo_TypeDefinitionIndex = 42405;
 
 	class HEU_TreePrototypeInfo : public ::System::Object
 	{

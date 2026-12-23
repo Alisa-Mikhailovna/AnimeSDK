@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByMainMissionFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKFBPFBKFEJ_CTOR_OFFSET UNITYSDK_OFFSET(0x169D31F0)
-#define GKFBPFBKFEJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x169D3220)
+#define GKFBPFBKFEJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17533400)
+#define GKFBPFBKFEJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17533430)
 
-inline static constexpr unsigned int GKFBPFBKFEJ_TypeDefinitionIndex = 53710;
+inline static constexpr unsigned int GKFBPFBKFEJ_TypeDefinitionIndex = 54838;
 
 	class GKFBPFBKFEJ
 	{

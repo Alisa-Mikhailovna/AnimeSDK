@@ -5,12 +5,12 @@
 namespace Cinemachine { class CinemachineTriggerAction_ActionSettings_TriggerEvent; }
 namespace UnityEngine { class Object; }
 
-#define CINEMACHINE_CINEMACHINETRIGGERACTION_ACTIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x3059F90)
-#define CINEMACHINE_CINEMACHINETRIGGERACTION_ACTIONSETTINGS_INVOKE_OFFSET UNITYSDK_OFFSET(0x305A000)
+#define CINEMACHINE_CINEMACHINETRIGGERACTION_ACTIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x3082720)
+#define CINEMACHINE_CINEMACHINETRIGGERACTION_ACTIONSETTINGS_INVOKE_OFFSET UNITYSDK_OFFSET(0x3082790)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineTriggerAction_ActionSettings_TypeDefinitionIndex = 40787;
+	inline static constexpr unsigned int CinemachineTriggerAction_ActionSettings_TypeDefinitionIndex = 41446;
 
 	struct alignas(8) CinemachineTriggerAction_ActionSettings
 	{

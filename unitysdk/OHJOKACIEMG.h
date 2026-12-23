@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddRegardAsAttackType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OHJOKACIEMG_CTOR_OFFSET UNITYSDK_OFFSET(0xC729450)
-#define OHJOKACIEMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC729480)
+#define OHJOKACIEMG_CTOR_OFFSET UNITYSDK_OFFSET(0xCF537F0)
+#define OHJOKACIEMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF53820)
 
-inline static constexpr unsigned int OHJOKACIEMG_TypeDefinitionIndex = 55987;
+inline static constexpr unsigned int OHJOKACIEMG_TypeDefinitionIndex = 57116;
 
 	class OHJOKACIEMG
 	{

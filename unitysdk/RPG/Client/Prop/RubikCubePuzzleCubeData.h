@@ -5,11 +5,11 @@ namespace RPG::Client::Prop { class RubikCubePuzzleBlockData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_PROP_RUBIKCUBEPUZZLECUBEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE817600)
+#define RPG_CLIENT_PROP_RUBIKCUBEPUZZLECUBEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF1CCB60)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RubikCubePuzzleCubeData_TypeDefinitionIndex = 81602;
+	inline static constexpr unsigned int RubikCubePuzzleCubeData_TypeDefinitionIndex = 83507;
 
 	class RubikCubePuzzleCubeData : public ::System::Object
 	{

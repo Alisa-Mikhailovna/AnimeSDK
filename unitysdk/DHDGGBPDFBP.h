@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DHDGGBPDFBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBECFF0)
+#define DHDGGBPDFBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5CDC0)
 
-inline static constexpr unsigned int DHDGGBPDFBP_TypeDefinitionIndex = 43227;
+inline static constexpr unsigned int DHDGGBPDFBP_TypeDefinitionIndex = 43875;
 
 	class DHDGGBPDFBP : public ::System::Object
 	{

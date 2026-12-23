@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimBillboardConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMBILLBOARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8C0340)
-#define RPG_GAMECORE_FIVEDIMBILLBOARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8C0240)
+#define RPG_GAMECORE_FIVEDIMBILLBOARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F752B50)
+#define RPG_GAMECORE_FIVEDIMBILLBOARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F752A50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimBillboardConfigRow_TypeDefinitionIndex = 12620;
+	inline static constexpr unsigned int FiveDimBillboardConfigRow_TypeDefinitionIndex = 12985;
 
 	class FiveDimBillboardConfigRow : public ::System::Object
 	{

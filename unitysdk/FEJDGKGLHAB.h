@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HFHPLJLKOKJ;
 
-#define FEJDGKGLHAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC30280)
+#define FEJDGKGLHAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA0990)
 
-inline static constexpr unsigned int FEJDGKGLHAB_TypeDefinitionIndex = 43338;
+inline static constexpr unsigned int FEJDGKGLHAB_TypeDefinitionIndex = 43986;
 
 	class FEJDGKGLHAB : public ::System::Object
 	{

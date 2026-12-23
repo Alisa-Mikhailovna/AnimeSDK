@@ -7,22 +7,22 @@ namespace RPG::GameCore { class ChallengeGeneralConfigRow; }
 namespace RPG::GameCore { class ConditionParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHALLENGEGENERALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E76F130)
-#define RPG_GAMECORE_CHALLENGEGENERALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E76EA80)
+#define RPG_GAMECORE_CHALLENGEGENERALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F61DD90)
+#define RPG_GAMECORE_CHALLENGEGENERALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F61D6E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeGeneralConfigRow_TypeDefinitionIndex = 13016;
+	inline static constexpr unsigned int ChallengeGeneralConfigRow_TypeDefinitionIndex = 13382;
 
 	class ChallengeGeneralConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* TabImgPath; // 0x10
-		::Il2CppArray<::RPG::GameCore::ConditionParam*>* PreConditions; // 0x18
-		::Il2CppArray<::RPG::GameCore::ConditionParam*>* GuideConditions; // 0x20
-		::System::UInt32 EarlyAccessContentID; // 0x28
+		::Il2CppArray<::RPG::GameCore::ConditionParam*>* GuideConditions; // 0x10
+		::System::String* TabImgPath; // 0x18
+		::Il2CppArray<::RPG::GameCore::ConditionParam*>* PreConditions; // 0x20
+		::RPG::GameCore::ChallengeGroupType ChallengeGroupType; // 0x28
 		::System::UInt32 GotoID; // 0x2C
-		::RPG::GameCore::ChallengeGroupType ChallengeGroupType; // 0x30
+		::System::UInt32 EarlyAccessContentID; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHALLENGEGENERALCONFIGROW_CTOR_OFFSET))(this);

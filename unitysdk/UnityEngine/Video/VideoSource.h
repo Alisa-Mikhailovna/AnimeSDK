@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Video
 {
-	inline static constexpr unsigned int VideoSource_TypeDefinitionIndex = 6062;
+	inline static constexpr unsigned int VideoSource_TypeDefinitionIndex = 6075;
 
 	enum class VideoSource : ::System::Int32
 	{

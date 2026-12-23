@@ -5,11 +5,11 @@ namespace System { class String; }
 namespace UnityEngine::UI { class SmoothMask; }
 namespace UnityEngine::UI { class Text; }
 
-#define FLLDADGFACE_CTOR_OFFSET UNITYSDK_OFFSET(0x167AECE0)
-#define FLLDADGFACE_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x167AEC70)
-#define FLLDADGFACE_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x167AEBB0)
+#define FLLDADGFACE_CTOR_OFFSET UNITYSDK_OFFSET(0x172A1BC0)
+#define FLLDADGFACE_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x172A1B50)
+#define FLLDADGFACE_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x172A1A90)
 
-inline static constexpr unsigned int FLLDADGFACE_TypeDefinitionIndex = 75311;
+inline static constexpr unsigned int FLLDADGFACE_TypeDefinitionIndex = 76543;
 
 	class FLLDADGFACE : public ::LBAMBIMMJKB
 	{

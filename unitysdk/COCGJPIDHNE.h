@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartAdvSkillCombo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define COCGJPIDHNE_CTOR_OFFSET UNITYSDK_OFFSET(0xE5FF840)
-#define COCGJPIDHNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE5FF870)
+#define COCGJPIDHNE_CTOR_OFFSET UNITYSDK_OFFSET(0xF009F20)
+#define COCGJPIDHNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF009F50)
 
-inline static constexpr unsigned int COCGJPIDHNE_TypeDefinitionIndex = 59982;
+inline static constexpr unsigned int COCGJPIDHNE_TypeDefinitionIndex = 61118;
 
 	class COCGJPIDHNE
 	{

@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TeamTowersInfiniteModeConfig; }
 namespace RPG::GameCore { class TeamTowersLevelSettings; }
 namespace RPG::GameCore { class TeamTowersRaceModeConfig; }
 
-#define RPG_GAMECORE_TEAMTOWERSLEVELSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2CD00)
-#define RPG_GAMECORE_TEAMTOWERSLEVELSETTINGS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE2CD20)
-#define RPG_GAMECORE_TEAMTOWERSLEVELSETTINGS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2CCC0)
+#define RPG_GAMECORE_TEAMTOWERSLEVELSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD69F0)
+#define RPG_GAMECORE_TEAMTOWERSLEVELSETTINGS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCD6A10)
+#define RPG_GAMECORE_TEAMTOWERSLEVELSETTINGS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD69B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersLevelSettings_TypeDefinitionIndex = 19142;
+	inline static constexpr unsigned int TeamTowersLevelSettings_TypeDefinitionIndex = 19763;
 
 	class TeamTowersLevelSettings : public ::RPG::GameCore::LittleGameLevelSettings
 	{

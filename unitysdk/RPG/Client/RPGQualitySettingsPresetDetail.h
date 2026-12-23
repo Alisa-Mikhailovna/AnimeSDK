@@ -4,15 +4,16 @@
 namespace RPG::Client { class CRPCharacterSettings; }
 namespace RPG::Client { class CRPEnvDetailSettings; }
 namespace RPG::Client { class CRPLightSettings; }
+namespace RPG::Client { class CRPRTXSettings; }
 namespace RPG::Client { class CRPReflectionSettings; }
 namespace RPG::Client { class CRPSFXSettings; }
 namespace RPG::Client { class CRPShadowSettings; }
 
-#define RPG_CLIENT_RPGQUALITYSETTINGSPRESETDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0xE88FD60)
+#define RPG_CLIENT_RPGQUALITYSETTINGSPRESETDETAIL_CTOR_OFFSET UNITYSDK_OFFSET(0xF245E40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGQualitySettingsPresetDetail_TypeDefinitionIndex = 69884;
+	inline static constexpr unsigned int RPGQualitySettingsPresetDetail_TypeDefinitionIndex = 71086;
 
 	class RPGQualitySettingsPresetDetail : public ::System::Object
 	{
@@ -38,10 +39,13 @@ namespace RPG::Client
 		::RPG::Client::CRPReflectionSettings* Reflection_Medium; // 0xA0
 		::RPG::Client::CRPReflectionSettings* Reflection_Low; // 0xA8
 		::RPG::Client::CRPReflectionSettings* Reflection_VeryLow; // 0xB0
-		::RPG::Client::CRPSFXSettings* SFX_High; // 0xB8
-		::RPG::Client::CRPSFXSettings* SFX_Medium; // 0xC0
-		::RPG::Client::CRPSFXSettings* SFX_Low; // 0xC8
-		::RPG::Client::CRPSFXSettings* SFX_VeryLow; // 0xD0
+		::RPG::Client::CRPRTXSettings* RTX_High; // 0xB8
+		::RPG::Client::CRPRTXSettings* RTX_Medium; // 0xC0
+		::RPG::Client::CRPRTXSettings* RTX_Low; // 0xC8
+		::RPG::Client::CRPSFXSettings* SFX_High; // 0xD0
+		::RPG::Client::CRPSFXSettings* SFX_Medium; // 0xD8
+		::RPG::Client::CRPSFXSettings* SFX_Low; // 0xE0
+		::RPG::Client::CRPSFXSettings* SFX_VeryLow; // 0xE8
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_RPGQUALITYSETTINGSPRESETDETAIL_CTOR_OFFSET))(this);

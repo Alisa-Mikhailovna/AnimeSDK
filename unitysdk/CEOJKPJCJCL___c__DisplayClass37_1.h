@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 class HFKKKFJHPHJ;
 
-#define CEOJKPJCJCL___C__DISPLAYCLASS37_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD357730)
-#define CEOJKPJCJCL___C__DISPLAYCLASS37_1__TOPROTO_B__1_OFFSET UNITYSDK_OFFSET(0xD35B8F0)
+#define CEOJKPJCJCL___C__DISPLAYCLASS37_1_CTOR_OFFSET UNITYSDK_OFFSET(0xDD5E6D0)
+#define CEOJKPJCJCL___C__DISPLAYCLASS37_1__TOPROTO_B__1_OFFSET UNITYSDK_OFFSET(0xDD62870)
 
-inline static constexpr unsigned int CEOJKPJCJCL___c__DisplayClass37_1_TypeDefinitionIndex = 58844;
+inline static constexpr unsigned int CEOJKPJCJCL___c__DisplayClass37_1_TypeDefinitionIndex = 59975;
 
-	template <typename T>
 	class CEOJKPJCJCL___c__DisplayClass37_1 : public ::System::Object
 	{
 	public:

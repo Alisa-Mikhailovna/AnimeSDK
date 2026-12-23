@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Object; }
 
-#define ENVIROMENTSYSTEM_ENVIROASSETPROPERTY_IFHBMIMLLLK_CTOR_OFFSET UNITYSDK_OFFSET(0x164F9800)
+#define ENVIROMENTSYSTEM_ENVIROASSETPROPERTY_IFHBMIMLLLK_CTOR_OFFSET UNITYSDK_OFFSET(0x16FD3920)
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroAssetProperty_IFHBMIMLLLK_TypeDefinitionIndex = 50692;
+	inline static constexpr unsigned int EnviroAssetProperty_IFHBMIMLLLK_TypeDefinitionIndex = 51549;
 
 	class EnviroAssetProperty_IFHBMIMLLLK : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveAvatarUpgradeLimitRow; }
 
-#define RPG_GAMECORE_IDLELIVEAVATARUPGRADELIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98BC80)
-#define RPG_GAMECORE_IDLELIVEAVATARUPGRADELIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98BB60)
+#define RPG_GAMECORE_IDLELIVEAVATARUPGRADELIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F865640)
+#define RPG_GAMECORE_IDLELIVEAVATARUPGRADELIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F865520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveAvatarUpgradeLimitRow_TypeDefinitionIndex = 11773;
+	inline static constexpr unsigned int IdleLiveAvatarUpgradeLimitRow_TypeDefinitionIndex = 12136;
 
 	class IdleLiveAvatarUpgradeLimitRow : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int ExceptionResource_TypeDefinitionIndex = 5141;
+	inline static constexpr unsigned int ExceptionResource_TypeDefinitionIndex = 5153;
 
 	enum class ExceptionResource : ::System::Int32
 	{

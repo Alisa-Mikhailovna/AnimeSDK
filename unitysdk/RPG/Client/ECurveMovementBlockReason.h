@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ECurveMovementBlockReason_TypeDefinitionIndex = 70492;
+	inline static constexpr unsigned int ECurveMovementBlockReason_TypeDefinitionIndex = 71694;
 
 	enum class ECurveMovementBlockReason : ::System::Int32
 	{

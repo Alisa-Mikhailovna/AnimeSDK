@@ -5,13 +5,13 @@ namespace RPG::Client { class GridFightBonusResultData; }
 namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightRole; }
 
-#define RPG_CLIENT_GRIDFIGHTEQUIPBONUSEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDACC190)
-#define RPG_CLIENT_GRIDFIGHTEQUIPBONUSEVENT_GET_EQUIPPEDBYROLE_OFFSET UNITYSDK_OFFSET(0xDACC140)
-#define RPG_CLIENT_GRIDFIGHTEQUIPBONUSEVENT_GET_EQUIPPEDUID_OFFSET UNITYSDK_OFFSET(0xDACC0D0)
+#define RPG_CLIENT_GRIDFIGHTEQUIPBONUSEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE454090)
+#define RPG_CLIENT_GRIDFIGHTEQUIPBONUSEVENT_GET_EQUIPPEDBYROLE_OFFSET UNITYSDK_OFFSET(0xE454040)
+#define RPG_CLIENT_GRIDFIGHTEQUIPBONUSEVENT_GET_EQUIPPEDUID_OFFSET UNITYSDK_OFFSET(0xE453FD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEquipBonusEvent_TypeDefinitionIndex = 66520;
+	inline static constexpr unsigned int GridFightEquipBonusEvent_TypeDefinitionIndex = 67712;
 
 	class GridFightEquipBonusEvent : public ::System::Object
 	{

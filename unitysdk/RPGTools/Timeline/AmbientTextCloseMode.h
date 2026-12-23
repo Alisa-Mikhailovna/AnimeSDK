@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int AmbientTextCloseMode_TypeDefinitionIndex = 48874;
+	inline static constexpr unsigned int AmbientTextCloseMode_TypeDefinitionIndex = 49723;
 
 	enum class AmbientTextCloseMode : ::System::Int32
 	{

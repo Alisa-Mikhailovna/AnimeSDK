@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareCityAtmosphereSubwayArrived; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CFFOCGGNMPF_CTOR_OFFSET UNITYSDK_OFFSET(0xD37BDF0)
-#define CFFOCGGNMPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD37BE20)
+#define CFFOCGGNMPF_CTOR_OFFSET UNITYSDK_OFFSET(0xDD83550)
+#define CFFOCGGNMPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xDD83580)
 
-inline static constexpr unsigned int CFFOCGGNMPF_TypeDefinitionIndex = 53660;
+inline static constexpr unsigned int CFFOCGGNMPF_TypeDefinitionIndex = 54788;
 
 	class CFFOCGGNMPF
 	{

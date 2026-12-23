@@ -3,12 +3,12 @@
 #include "unitysdk/System/Attribute.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_TIMELINE_TRACKCOLORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20658D50)
-#define UNITYENGINE_TIMELINE_TRACKCOLORATTRIBUTE_GET_COLOR_OFFSET UNITYSDK_OFFSET(0x20658D40)
+#define UNITYENGINE_TIMELINE_TRACKCOLORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21550660)
+#define UNITYENGINE_TIMELINE_TRACKCOLORATTRIBUTE_GET_COLOR_OFFSET UNITYSDK_OFFSET(0x21550650)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackColorAttribute_TypeDefinitionIndex = 39731;
+	inline static constexpr unsigned int TrackColorAttribute_TypeDefinitionIndex = 40390;
 
 	class TrackColorAttribute : public ::System::Attribute
 	{

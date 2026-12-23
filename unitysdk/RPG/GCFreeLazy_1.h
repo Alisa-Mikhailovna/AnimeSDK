@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace RPG
 {
-	inline static constexpr unsigned int GCFreeLazy_1_TypeDefinitionIndex = 6374;
+	inline static constexpr unsigned int GCFreeLazy_1_TypeDefinitionIndex = 6387;
 
 	template <typename T>
 	class GCFreeLazy_1 : public ::System::Object

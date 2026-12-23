@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityRaidCollectionModeRow; }
 
-#define RPG_GAMECORE_ACTIVITYRAIDCOLLECTIONMODEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E588340)
-#define RPG_GAMECORE_ACTIVITYRAIDCOLLECTIONMODEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E587CA0)
+#define RPG_GAMECORE_ACTIVITYRAIDCOLLECTIONMODEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F422D80)
+#define RPG_GAMECORE_ACTIVITYRAIDCOLLECTIONMODEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4226E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityRaidCollectionModeRow_TypeDefinitionIndex = 12377;
+	inline static constexpr unsigned int ActivityRaidCollectionModeRow_TypeDefinitionIndex = 12742;
 
 	class ActivityRaidCollectionModeRow : public ::System::Object
 	{

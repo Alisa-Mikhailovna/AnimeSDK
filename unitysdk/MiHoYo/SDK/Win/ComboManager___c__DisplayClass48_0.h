@@ -1,0 +1,57 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+namespace MiHoYo::SDK { class AccountModel; }
+namespace MiHoYo::SDK { class NetworkResponseModel; }
+namespace MiHoYo::SDK::Win { class ComboManager; }
+namespace System { class String; }
+namespace System { template <typename T> class Action_1; }
+
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCD4FF0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__0_OFFSET UNITYSDK_OFFSET(0x1DCE3D40)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__1_OFFSET UNITYSDK_OFFSET(0x1DCE3D70)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__2_OFFSET UNITYSDK_OFFSET(0x1DCE3DA0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__3_OFFSET UNITYSDK_OFFSET(0x1DCE3DD0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__4_OFFSET UNITYSDK_OFFSET(0x1DCE3E00)
+
+namespace MiHoYo::SDK::Win
+{
+	inline static constexpr unsigned int ComboManager___c__DisplayClass48_0_TypeDefinitionIndex = 9553;
+
+	class ComboManager___c__DisplayClass48_0 : public ::System::Object
+	{
+	public:
+		::System::Action_1<::System::String*>* callback; // 0x10
+		::MiHoYo::SDK::Win::ComboManager* __4__this; // 0x18
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _Bind_b__0()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__0_OFFSET))(this);
+		}
+
+		::System::Void _Bind_b__1()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__1_OFFSET))(this);
+		}
+
+		::System::Void _Bind_b__2()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__2_OFFSET))(this);
+		}
+
+		::System::Void _Bind_b__3()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__3_OFFSET))(this);
+		}
+
+		::System::Void _Bind_b__4(::MiHoYo::SDK::NetworkResponseModel* a1, ::MiHoYo::SDK::AccountModel* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModel*, ::MiHoYo::SDK::AccountModel*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS48_0__BIND_B__4_OFFSET))(this, a1, a2);
+		}
+
+	};
+}

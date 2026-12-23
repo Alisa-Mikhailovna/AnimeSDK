@@ -6,19 +6,19 @@ class OPBLGCPAKKI;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define OPBLGCPAKKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4C5910)
-#define OPBLGCPAKKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4C5950)
-#define OPBLGCPAKKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4C58B0)
+#define OPBLGCPAKKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F35DD70)
+#define OPBLGCPAKKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F35DDB0)
+#define OPBLGCPAKKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F35DD10)
 
-inline static constexpr unsigned int OPBLGCPAKKI_TypeDefinitionIndex = 23627;
+inline static constexpr unsigned int OPBLGCPAKKI_TypeDefinitionIndex = 24275;
 
 	class OPBLGCPAKKI : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* HPLBJMDGFGJ; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
 		::System::String* MPBNJEOANHL; // 0x20
 		::System::String* JOLPLFBLCJG; // 0x28
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x30
+		::System::String* HPLBJMDGFGJ; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OPBLGCPAKKI_CTOR_OFFSET))(this);

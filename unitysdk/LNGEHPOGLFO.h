@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/Client/LittleGame/ChimeraDuelTurnBasedStageType.h"
 #include "unitysdk/System/Object.h"
 
-#define LNGEHPOGLFO_AOKLJHMAIOG_OFFSET UNITYSDK_OFFSET(0x1DACAD00)
-#define LNGEHPOGLFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DACAD10)
+#define LNGEHPOGLFO_AOKLJHMAIOG_OFFSET UNITYSDK_OFFSET(0x1E91AEE0)
+#define LNGEHPOGLFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E91AEF0)
 
-inline static constexpr unsigned int LNGEHPOGLFO_TypeDefinitionIndex = 42945;
+inline static constexpr unsigned int LNGEHPOGLFO_TypeDefinitionIndex = 43591;
 
 	class LNGEHPOGLFO : public ::System::Object
 	{

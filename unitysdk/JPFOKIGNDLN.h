@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetFloorCustomBool; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JPFOKIGNDLN_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE9060)
-#define JPFOKIGNDLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAE9090)
+#define JPFOKIGNDLN_CTOR_OFFSET UNITYSDK_OFFSET(0xC1DA610)
+#define JPFOKIGNDLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1DA640)
 
-inline static constexpr unsigned int JPFOKIGNDLN_TypeDefinitionIndex = 54392;
+inline static constexpr unsigned int JPFOKIGNDLN_TypeDefinitionIndex = 55521;
 
 	class JPFOKIGNDLN
 	{

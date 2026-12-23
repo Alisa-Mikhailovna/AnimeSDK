@@ -3,10 +3,10 @@
 class CFBFPOLPBIE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GJCLBPHPINK_CTOR_OFFSET UNITYSDK_OFFSET(0x16998400)
-#define GJCLBPHPINK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16998430)
+#define GJCLBPHPINK_CTOR_OFFSET UNITYSDK_OFFSET(0x174F2100)
+#define GJCLBPHPINK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x174F2130)
 
-inline static constexpr unsigned int GJCLBPHPINK_TypeDefinitionIndex = 56208;
+inline static constexpr unsigned int GJCLBPHPINK_TypeDefinitionIndex = 57337;
 
 	class GJCLBPHPINK
 	{

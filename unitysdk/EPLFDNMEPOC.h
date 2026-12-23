@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnterFlipperLightDeviceControl; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EPLFDNMEPOC_CTOR_OFFSET UNITYSDK_OFFSET(0x164EA230)
-#define EPLFDNMEPOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164EA260)
+#define EPLFDNMEPOC_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC2C60)
+#define EPLFDNMEPOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16FC2C90)
 
-inline static constexpr unsigned int EPLFDNMEPOC_TypeDefinitionIndex = 53904;
+inline static constexpr unsigned int EPLFDNMEPOC_TypeDefinitionIndex = 55033;
 
 	class EPLFDNMEPOC
 	{

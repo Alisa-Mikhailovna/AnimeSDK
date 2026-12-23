@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveSpineAnimTriggerType_TypeDefinitionIndex = 11869;
+	inline static constexpr unsigned int IdleLiveSpineAnimTriggerType_TypeDefinitionIndex = 12232;
 
 	enum class IdleLiveSpineAnimTriggerType : ::System::Int32
 	{

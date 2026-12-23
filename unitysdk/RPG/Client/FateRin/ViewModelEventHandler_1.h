@@ -4,7 +4,7 @@
 
 namespace RPG::Client::FateRin
 {
-	inline static constexpr unsigned int ViewModelEventHandler_1_TypeDefinitionIndex = 83410;
+	inline static constexpr unsigned int ViewModelEventHandler_1_TypeDefinitionIndex = 85337;
 
 	template <typename T>
 	class ViewModelEventHandler_1 : public ::System::MulticastDelegate

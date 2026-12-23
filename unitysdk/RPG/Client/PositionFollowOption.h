@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PositionFollowOption_TypeDefinitionIndex = 72026;
+	inline static constexpr unsigned int PositionFollowOption_TypeDefinitionIndex = 73239;
 
 	enum class PositionFollowOption : ::System::Int32
 	{

@@ -8,29 +8,29 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define AOILEMOBPJN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16727E80)
-#define AOILEMOBPJN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16727EC0)
-#define AOILEMOBPJN___C___LISTENLEVELVAR_B__23_0_OFFSET UNITYSDK_OFFSET(0x16727EF0)
-#define AOILEMOBPJN___C___REGISTERLOADCALLBACK_B__17_0_OFFSET UNITYSDK_OFFSET(0x16727ED0)
+#define AOILEMOBPJN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17397DC0)
+#define AOILEMOBPJN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17397E00)
+#define AOILEMOBPJN___C___LISTENLEVELVAR_B__23_0_OFFSET UNITYSDK_OFFSET(0x17397E30)
+#define AOILEMOBPJN___C___REGISTERLOADCALLBACK_B__17_0_OFFSET UNITYSDK_OFFSET(0x17397E10)
 
-inline static constexpr unsigned int AOILEMOBPJN___c_TypeDefinitionIndex = 79159;
+inline static constexpr unsigned int AOILEMOBPJN___c_TypeDefinitionIndex = 80404;
 
 	class AOILEMOBPJN___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ADD0);
-		}
-
 		static ::System::Action_3<::AOILEMOBPJN*, ::System::Int32, ::System::String*>** StaticGet___9__23_0()
 		{
-			return (::System::Action_3<::AOILEMOBPJN*, ::System::Int32, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ADD8);
+			return (::System::Action_3<::AOILEMOBPJN*, ::System::Int32, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CFA0);
 		}
 
 		static ::System::Action_2<::AOILEMOBPJN*, ::INMMPMDELKE*>** StaticGet___9__17_0()
 		{
-			return (::System::Action_2<::AOILEMOBPJN*, ::INMMPMDELKE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ADE0);
+			return (::System::Action_2<::AOILEMOBPJN*, ::INMMPMDELKE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CFA8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3CFB0);
 		}
 
 		static ::System::Void _cctor()

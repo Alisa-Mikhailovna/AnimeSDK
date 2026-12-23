@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByDynamicSkillButtonInputSlot; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FLLJMACLEEL_CTOR_OFFSET UNITYSDK_OFFSET(0x167AECF0)
-#define FLLJMACLEEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x167AED20)
+#define FLLJMACLEEL_CTOR_OFFSET UNITYSDK_OFFSET(0x172A1BD0)
+#define FLLJMACLEEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0x172A1C00)
 
-inline static constexpr unsigned int FLLJMACLEEL_TypeDefinitionIndex = 56067;
+inline static constexpr unsigned int FLLJMACLEEL_TypeDefinitionIndex = 57196;
 
 	class FLLJMACLEEL
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NetworkManager_ConnectState_TypeDefinitionIndex = 71324;
+	inline static constexpr unsigned int NetworkManager_ConnectState_TypeDefinitionIndex = 72530;
 
 	enum class NetworkManager_ConnectState : ::System::Int32
 	{

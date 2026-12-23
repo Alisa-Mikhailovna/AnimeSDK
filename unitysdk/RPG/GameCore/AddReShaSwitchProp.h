@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AddReShaSwitchProp; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADDRESHASWITCHPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59AF90)
-#define RPG_GAMECORE_ADDRESHASWITCHPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E59AFC0)
-#define RPG_GAMECORE_ADDRESHASWITCHPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E59AF40)
+#define RPG_GAMECORE_ADDRESHASWITCHPROP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F435A40)
+#define RPG_GAMECORE_ADDRESHASWITCHPROP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F435A70)
+#define RPG_GAMECORE_ADDRESHASWITCHPROP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4359F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddReShaSwitchProp_TypeDefinitionIndex = 22435;
+	inline static constexpr unsigned int AddReShaSwitchProp_TypeDefinitionIndex = 23082;
 
 	class AddReShaSwitchProp : public ::RPG::GameCore::TaskConfig
 	{

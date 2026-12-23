@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureSkillAbortReason_TypeDefinitionIndex = 58086;
+	inline static constexpr unsigned int AdventureSkillAbortReason_TypeDefinitionIndex = 59218;
 
 	enum class AdventureSkillAbortReason : ::System::Int32
 	{

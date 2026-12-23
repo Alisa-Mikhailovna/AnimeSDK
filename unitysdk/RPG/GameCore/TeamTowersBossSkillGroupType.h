@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersBossSkillGroupType_TypeDefinitionIndex = 12564;
+	inline static constexpr unsigned int TeamTowersBossSkillGroupType_TypeDefinitionIndex = 12929;
 
 	enum class TeamTowersBossSkillGroupType : ::System::Int32
 	{

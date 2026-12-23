@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetConfineFeatureParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BOMLHFMOLAG_CTOR_OFFSET UNITYSDK_OFFSET(0xCB36FD0)
-#define BOMLHFMOLAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB37000)
+#define BOMLHFMOLAG_CTOR_OFFSET UNITYSDK_OFFSET(0xD14A1A0)
+#define BOMLHFMOLAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD14A1D0)
 
-inline static constexpr unsigned int BOMLHFMOLAG_TypeDefinitionIndex = 53599;
+inline static constexpr unsigned int BOMLHFMOLAG_TypeDefinitionIndex = 54712;
 
 	class BOMLHFMOLAG
 	{

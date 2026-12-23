@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_AVATAREMOTIONCLIPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD030190)
+#define RPG_CLIENT_AVATAREMOTIONCLIPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD920930)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarEmotionClipConfig_TypeDefinitionIndex = 71371;
+	inline static constexpr unsigned int AvatarEmotionClipConfig_TypeDefinitionIndex = 72577;
 
 	class AvatarEmotionClipConfig : public ::UnityEngine::ScriptableObject
 	{

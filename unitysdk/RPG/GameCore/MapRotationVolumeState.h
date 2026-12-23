@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationVolumeState_TypeDefinitionIndex = 17211;
+	inline static constexpr unsigned int MapRotationVolumeState_TypeDefinitionIndex = 17826;
 
 	enum class MapRotationVolumeState : ::System::Int32
 	{

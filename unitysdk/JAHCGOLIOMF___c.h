@@ -5,41 +5,41 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 
-#define JAHCGOLIOMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB883F30)
-#define JAHCGOLIOMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB883F70)
-#define JAHCGOLIOMF___C___APPLYRANKSKILLPARAMSMODIFICATIONSFORBATTLEEVENTSKILL_B__71_0_OFFSET UNITYSDK_OFFSET(0xB884050)
-#define JAHCGOLIOMF___C___APPLYSPECIALSKILLPARAMSMODIFICATIONSFORAVATARSKILL_B__68_0_OFFSET UNITYSDK_OFFSET(0xB883F80)
-#define JAHCGOLIOMF___C___APPLYSPECIALSKILLPARAMSMODIFICATIONSFORBATTLEEVENTSKILL_B__69_0_OFFSET UNITYSDK_OFFSET(0xB883FC0)
-#define JAHCGOLIOMF___C___APPLYSPECIALSKILLPARAMSMODIFICATIONSFORSERVANTSKILL_B__70_0_OFFSET UNITYSDK_OFFSET(0xB884010)
+#define JAHCGOLIOMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF58E60)
+#define JAHCGOLIOMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBF58EA0)
+#define JAHCGOLIOMF___C___APPLYRANKSKILLPARAMSMODIFICATIONSFORBATTLEEVENTSKILL_B__71_0_OFFSET UNITYSDK_OFFSET(0xBF58F80)
+#define JAHCGOLIOMF___C___APPLYSPECIALSKILLPARAMSMODIFICATIONSFORAVATARSKILL_B__68_0_OFFSET UNITYSDK_OFFSET(0xBF58EB0)
+#define JAHCGOLIOMF___C___APPLYSPECIALSKILLPARAMSMODIFICATIONSFORBATTLEEVENTSKILL_B__69_0_OFFSET UNITYSDK_OFFSET(0xBF58EF0)
+#define JAHCGOLIOMF___C___APPLYSPECIALSKILLPARAMSMODIFICATIONSFORSERVANTSKILL_B__70_0_OFFSET UNITYSDK_OFFSET(0xBF58F40)
 
-inline static constexpr unsigned int JAHCGOLIOMF___c_TypeDefinitionIndex = 60336;
+inline static constexpr unsigned int JAHCGOLIOMF___c_TypeDefinitionIndex = 61472;
 
 	class JAHCGOLIOMF___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>** StaticGet___9__71_0()
-		{
-			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CA80);
-		}
-
-		static ::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>** StaticGet___9__68_0()
-		{
-			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CA88);
-		}
-
-		static ::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>** StaticGet___9__69_0()
-		{
-			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CA90);
-		}
-
 		static ::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>** StaticGet___9__70_0()
 		{
-			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CA98);
+			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77DF0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CAA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77DF8);
+		}
+
+		static ::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>** StaticGet___9__68_0()
+		{
+			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77E00);
+		}
+
+		static ::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>** StaticGet___9__71_0()
+		{
+			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77E08);
+		}
+
+		static ::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>** StaticGet___9__69_0()
+		{
+			return (::System::Func_3<::System::UInt32, ::System::UInt32, ::Il2CppArray<::RPG::GameCore::FixPoint>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77E10);
 		}
 
 		static ::System::Void _cctor()

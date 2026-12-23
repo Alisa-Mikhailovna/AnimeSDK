@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int BlendMode_TypeDefinitionIndex = 50560;
+	inline static constexpr unsigned int BlendMode_TypeDefinitionIndex = 51417;
 
 	enum class BlendMode : ::System::Int32
 	{

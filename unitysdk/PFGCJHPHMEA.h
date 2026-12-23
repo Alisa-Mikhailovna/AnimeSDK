@@ -6,21 +6,21 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define PFGCJHPHMEA_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF0620)
-#define PFGCJHPHMEA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCAF0630)
-#define PFGCJHPHMEA_GHNPDHFIFOI_OFFSET UNITYSDK_OFFSET(0xCAF0A80)
-#define PFGCJHPHMEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAF0730)
-#define PFGCJHPHMEA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCAF09F0)
-#define PFGCJHPHMEA_TICK_OFFSET UNITYSDK_OFFSET(0xCAF06D0)
+#define PFGCJHPHMEA_CTOR_OFFSET UNITYSDK_OFFSET(0xD341810)
+#define PFGCJHPHMEA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD341820)
+#define PFGCJHPHMEA_GHNPDHFIFOI_OFFSET UNITYSDK_OFFSET(0xD341C70)
+#define PFGCJHPHMEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD341920)
+#define PFGCJHPHMEA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD341BE0)
+#define PFGCJHPHMEA_TICK_OFFSET UNITYSDK_OFFSET(0xD3418C0)
 
-inline static constexpr unsigned int PFGCJHPHMEA_TypeDefinitionIndex = 59714;
+inline static constexpr unsigned int PFGCJHPHMEA_TypeDefinitionIndex = 60848;
 
 	class PFGCJHPHMEA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::RogueDLC1Dot3PictureFrameDisappear* OFKGLJOAMLD; // 0x18
-		::System::String* ONNNFNOIHLF; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::RogueDLC1Dot3PictureFrameDisappear* OFKGLJOAMLD; // 0x20
+		::System::String* ONNNFNOIHLF; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RogueDLC1Dot3PictureFrameDisappear* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RogueDLC1Dot3PictureFrameDisappear*))((::PBYTE)hIl2Cpp + PFGCJHPHMEA_CTOR_OFFSET))(this, a1, a2);

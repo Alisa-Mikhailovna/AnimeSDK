@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CompareType_TypeDefinitionIndex = 16616;
+	inline static constexpr unsigned int CompareType_TypeDefinitionIndex = 17051;
 
 	enum class CompareType : ::System::Int32
 	{

@@ -4,10 +4,10 @@
 class GEDMHFPPBHN;
 namespace RPG::GameCore { class GameEntity; }
 
-#define DMOJAEDFBID___C__DISPLAYCLASS78_0_CTOR_OFFSET UNITYSDK_OFFSET(0x10C3B640)
-#define DMOJAEDFBID___C__DISPLAYCLASS78_0___FINDITEM_B__0_OFFSET UNITYSDK_OFFSET(0x10C3B650)
+#define DMOJAEDFBID___C__DISPLAYCLASS78_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11CD0E40)
+#define DMOJAEDFBID___C__DISPLAYCLASS78_0___FINDITEM_B__0_OFFSET UNITYSDK_OFFSET(0x11CD1760)
 
-inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass78_0_TypeDefinitionIndex = 73300;
+inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass78_0_TypeDefinitionIndex = 74511;
 
 	class DMOJAEDFBID___c__DisplayClass78_0 : public ::System::Object
 	{

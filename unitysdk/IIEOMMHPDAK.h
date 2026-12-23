@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropWormCompassSetItemVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IIEOMMHPDAK_CTOR_OFFSET UNITYSDK_OFFSET(0x173F3300)
-#define IIEOMMHPDAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173F3330)
+#define IIEOMMHPDAK_CTOR_OFFSET UNITYSDK_OFFSET(0xBDBABB0)
+#define IIEOMMHPDAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDBABE0)
 
-inline static constexpr unsigned int IIEOMMHPDAK_TypeDefinitionIndex = 59623;
+inline static constexpr unsigned int IIEOMMHPDAK_TypeDefinitionIndex = 60757;
 
 	class IIEOMMHPDAK
 	{

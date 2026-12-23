@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ADAOFPMEPDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9630)
+#define ADAOFPMEPDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83D5C0)
 
-inline static constexpr unsigned int ADAOFPMEPDA_TypeDefinitionIndex = 43113;
+inline static constexpr unsigned int ADAOFPMEPDA_TypeDefinitionIndex = 43761;
 
 	class ADAOFPMEPDA : public ::System::Object
 	{

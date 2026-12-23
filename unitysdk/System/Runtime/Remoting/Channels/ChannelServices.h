@@ -14,19 +14,19 @@ namespace System::Runtime::Remoting::Messaging { class IMessage; }
 namespace System::Runtime::Remoting::Messaging { class IMessageSink; }
 namespace System::Runtime::Remoting::Messaging { class ReturnMessage; }
 
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D45B2B0)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CHECKINCOMINGMESSAGE_OFFSET UNITYSDK_OFFSET(0x1D45A7A0)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CHECKRETURNMESSAGE_OFFSET UNITYSDK_OFFSET(0x1D45AB50)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CREATECLIENTCHANNELSINKCHAIN_1_OFFSET UNITYSDK_OFFSET(0x1D4580A0)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CREATECLIENTCHANNELSINKCHAIN_OFFSET UNITYSDK_OFFSET(0x1D456FD0)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CREATEPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D45A360)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_GETCURRENTCHANNELINFO_OFFSET UNITYSDK_OFFSET(0x1D4563F0)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_GET_CROSSCONTEXTCHANNEL_OFFSET UNITYSDK_OFFSET(0x1D456F70)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_ISLOCALCALL_OFFSET UNITYSDK_OFFSET(0x1D45B1D0)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_REGISTERCHANNELCONFIG_OFFSET UNITYSDK_OFFSET(0x1D458D30)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_REGISTERCHANNEL_1_OFFSET UNITYSDK_OFFSET(0x1D458480)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_REGISTERCHANNEL_OFFSET UNITYSDK_OFFSET(0x1D458290)
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_SYNCDISPATCHMESSAGE_OFFSET UNITYSDK_OFFSET(0x1D45A6D0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E29A910)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CHECKINCOMINGMESSAGE_OFFSET UNITYSDK_OFFSET(0x1E299E00)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CHECKRETURNMESSAGE_OFFSET UNITYSDK_OFFSET(0x1E29A1B0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CREATECLIENTCHANNELSINKCHAIN_1_OFFSET UNITYSDK_OFFSET(0x1E2977C0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CREATECLIENTCHANNELSINKCHAIN_OFFSET UNITYSDK_OFFSET(0x1E2966F0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_CREATEPROVIDER_OFFSET UNITYSDK_OFFSET(0x1E299A30)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_GETCURRENTCHANNELINFO_OFFSET UNITYSDK_OFFSET(0x1E295AA0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_GET_CROSSCONTEXTCHANNEL_OFFSET UNITYSDK_OFFSET(0x1E296690)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_ISLOCALCALL_OFFSET UNITYSDK_OFFSET(0x1E29A830)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_REGISTERCHANNELCONFIG_OFFSET UNITYSDK_OFFSET(0x1E298450)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_REGISTERCHANNEL_1_OFFSET UNITYSDK_OFFSET(0x1E297BA0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_REGISTERCHANNEL_OFFSET UNITYSDK_OFFSET(0x1E2979B0)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_CHANNELSERVICES_SYNCDISPATCHMESSAGE_OFFSET UNITYSDK_OFFSET(0x1E299D30)
 
 namespace System::Runtime::Remoting::Channels
 {
@@ -35,29 +35,29 @@ namespace System::Runtime::Remoting::Channels
 	class ChannelServices : public ::System::Object
 	{
 	public:
-		static ::System::Collections::ArrayList** StaticGet_registeredChannels()
+		static ::System::Runtime::Remoting::Contexts::CrossContextChannel** StaticGet__crossContextSink()
 		{
-			return (::System::Collections::ArrayList**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x19B90);
-		}
-
-		static ::System::String** StaticGet_CrossContextUrl()
-		{
-			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x19B98);
-		}
-
-		static ::System::Collections::IList** StaticGet_oldStartModeTypes()
-		{
-			return (::System::Collections::IList**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x19BA0);
+			return (::System::Runtime::Remoting::Contexts::CrossContextChannel**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x1C4E0);
 		}
 
 		static ::System::Collections::ArrayList** StaticGet_delayedClientChannels()
 		{
-			return (::System::Collections::ArrayList**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x19BA8);
+			return (::System::Collections::ArrayList**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x1C4E8);
 		}
 
-		static ::System::Runtime::Remoting::Contexts::CrossContextChannel** StaticGet__crossContextSink()
+		static ::System::Collections::ArrayList** StaticGet_registeredChannels()
 		{
-			return (::System::Runtime::Remoting::Contexts::CrossContextChannel**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x19BB0);
+			return (::System::Collections::ArrayList**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x1C4F0);
+		}
+
+		static ::System::String** StaticGet_CrossContextUrl()
+		{
+			return (::System::String**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x1C4F8);
+		}
+
+		static ::System::Collections::IList** StaticGet_oldStartModeTypes()
+		{
+			return (::System::Collections::IList**)UnitySDK::FromName("System.Runtime.Remoting.Channels", "ChannelServices")->GetStaticField(0x1C500);
 		}
 
 		static ::System::Void _cctor()

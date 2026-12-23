@@ -7,10 +7,10 @@
 #include "unitysdk/RPG/Client/TextID.h"
 class LACLKDPNNLH;
 
-#define HDIEJLMEELG_CTOR_OFFSET UNITYSDK_OFFSET(0x16B7AB60)
-#define HDIEJLMEELG_MOFFKFKMAIP_OFFSET UNITYSDK_OFFSET(0x16B7AD40)
+#define HDIEJLMEELG_CTOR_OFFSET UNITYSDK_OFFSET(0x176E70D0)
+#define HDIEJLMEELG_MOFFKFKMAIP_OFFSET UNITYSDK_OFFSET(0x176E72B0)
 
-inline static constexpr unsigned int HDIEJLMEELG_TypeDefinitionIndex = 57393;
+inline static constexpr unsigned int HDIEJLMEELG_TypeDefinitionIndex = 58523;
 
 	class HDIEJLMEELG : public ::System::Object
 	{

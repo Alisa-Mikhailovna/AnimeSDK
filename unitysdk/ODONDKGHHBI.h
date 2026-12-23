@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ExtraEffectRow; }
 
-#define ODONDKGHHBI_CBHGELFFLKG_OFFSET UNITYSDK_OFFSET(0xC6A7AC0)
-#define ODONDKGHHBI_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A7B30)
+#define ODONDKGHHBI_CBHGELFFLKG_OFFSET UNITYSDK_OFFSET(0xCEC55C0)
+#define ODONDKGHHBI_CTOR_OFFSET UNITYSDK_OFFSET(0xCEC5630)
 
-inline static constexpr unsigned int ODONDKGHHBI_TypeDefinitionIndex = 83827;
+inline static constexpr unsigned int ODONDKGHHBI_TypeDefinitionIndex = 85754;
 
 	class ODONDKGHHBI : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LittleGame { class TimelineControlGameWorld_LevelGroupAction; }
 
-#define BEMLFGJGOKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA395A0)
+#define BEMLFGJGOKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8874F0)
 
-inline static constexpr unsigned int BEMLFGJGOKN_TypeDefinitionIndex = 43500;
+inline static constexpr unsigned int BEMLFGJGOKN_TypeDefinitionIndex = 44148;
 
 	class BEMLFGJGOKN : public ::System::Object
 	{

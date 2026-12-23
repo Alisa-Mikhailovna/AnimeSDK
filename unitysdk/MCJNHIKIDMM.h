@@ -5,17 +5,17 @@ namespace RPG::Client { class LocalizedTextSDF; }
 namespace System { class String; }
 namespace UnityEngine::UI { class Image; }
 
-#define MCJNHIKIDMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC0E97D0)
-#define MCJNHIKIDMM_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0xC0E9710)
-#define MCJNHIKIDMM_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0xC0E9760)
+#define MCJNHIKIDMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC8AD060)
+#define MCJNHIKIDMM_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0xC8ACFA0)
+#define MCJNHIKIDMM_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0xC8ACFF0)
 
-inline static constexpr unsigned int MCJNHIKIDMM_TypeDefinitionIndex = 75218;
+inline static constexpr unsigned int MCJNHIKIDMM_TypeDefinitionIndex = 76450;
 
 	class MCJNHIKIDMM : public ::LBAMBIMMJKB
 	{
 	public:
-		::RPG::Client::LocalizedTextSDF* KBEPAIAFLHL; // 0x18
-		::UnityEngine::UI::Image* FPADKHELMCF; // 0x20
+		::UnityEngine::UI::Image* FPADKHELMCF; // 0x18
+		::RPG::Client::LocalizedTextSDF* KBEPAIAFLHL; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MCJNHIKIDMM_CTOR_OFFSET))(this);

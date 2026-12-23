@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_BINDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDADA10)
-#define MIHOYO_SDK_BINDINFO_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1CDC50F0)
+#define MIHOYO_SDK_BINDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC99D0)
+#define MIHOYO_SDK_BINDINFO_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1DBE12E0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BindInfo_TypeDefinitionIndex = 7962;
+	inline static constexpr unsigned int BindInfo_TypeDefinitionIndex = 8005;
 
 	class BindInfo : public ::System::Object
 	{

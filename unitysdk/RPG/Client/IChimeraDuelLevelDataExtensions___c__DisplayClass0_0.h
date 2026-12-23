@@ -4,12 +4,12 @@
 namespace RPG::Client { class IChimeraDuelSkillData; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_ICHIMERADUELLEVELDATAEXTENSIONS___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD69D30)
-#define RPG_CLIENT_ICHIMERADUELLEVELDATAEXTENSIONS___C__DISPLAYCLASS0_0___TRYGETFIRSTSKILLDATA_B__0_OFFSET UNITYSDK_OFFSET(0xDD6A140)
+#define RPG_CLIENT_ICHIMERADUELLEVELDATAEXTENSIONS___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE70F010)
+#define RPG_CLIENT_ICHIMERADUELLEVELDATAEXTENSIONS___C__DISPLAYCLASS0_0___TRYGETFIRSTSKILLDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE70F420)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChimeraDuelLevelDataExtensions___c__DisplayClass0_0_TypeDefinitionIndex = 64786;
+	inline static constexpr unsigned int IChimeraDuelLevelDataExtensions___c__DisplayClass0_0_TypeDefinitionIndex = 65970;
 
 	class IChimeraDuelLevelDataExtensions___c__DisplayClass0_0 : public ::System::Object
 	{

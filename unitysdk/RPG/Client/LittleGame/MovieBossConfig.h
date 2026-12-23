@@ -8,11 +8,11 @@ namespace RPG::Client::LittleGame { class PlacementConfig; }
 namespace RPG::Client::LittleGame { class PlacementGroupConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_LITTLEGAME_MOVIEBOSSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCC350)
+#define RPG_CLIENT_LITTLEGAME_MOVIEBOSSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA268C0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int MovieBossConfig_TypeDefinitionIndex = 43291;
+	inline static constexpr unsigned int MovieBossConfig_TypeDefinitionIndex = 43939;
 
 	class MovieBossConfig : public ::RPG::Client::LittleGame::MovieEnemyConfig
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class OfflineCullingLod; }
 namespace RPG::GameCore { class StageLightData; }
 namespace RPG::GameCore { class StagePVSData; }
 
-#define RPG_GAMECORE_STAGEPVSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED23B70)
-#define RPG_GAMECORE_STAGEPVSDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED23700)
+#define RPG_GAMECORE_STAGEPVSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6B960)
+#define RPG_GAMECORE_STAGEPVSDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6B4F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StagePVSData_TypeDefinitionIndex = 19364;
+	inline static constexpr unsigned int StagePVSData_TypeDefinitionIndex = 19991;
 
 	class StagePVSData : public ::RPG::GameCore::JsonConfig
 	{

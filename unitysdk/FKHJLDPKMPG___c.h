@@ -4,23 +4,23 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define FKHJLDPKMPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16767430)
-#define FKHJLDPKMPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16767460)
-#define FKHJLDPKMPG___C___CLOSESCREENTRANSFER_B__24_0_OFFSET UNITYSDK_OFFSET(0x16767470)
+#define FKHJLDPKMPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17255CC0)
+#define FKHJLDPKMPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17255CF0)
+#define FKHJLDPKMPG___C___CLOSESCREENTRANSFER_B__24_0_OFFSET UNITYSDK_OFFSET(0x17255D00)
 
-inline static constexpr unsigned int FKHJLDPKMPG___c_TypeDefinitionIndex = 68067;
+inline static constexpr unsigned int FKHJLDPKMPG___c_TypeDefinitionIndex = 69259;
 
 	class FKHJLDPKMPG___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66620);
-		}
-
 		static ::System::Action** StaticGet___9__24_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66628);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AC50);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3AC58);
 		}
 
 		static ::System::Void _cctor()

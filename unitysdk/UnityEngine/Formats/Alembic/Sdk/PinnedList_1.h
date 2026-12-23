@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int PinnedList_1_TypeDefinitionIndex = 46876;
+	inline static constexpr unsigned int PinnedList_1_TypeDefinitionIndex = 47704;
 
 	template <typename T>
 	class PinnedList_1 : public ::System::Object

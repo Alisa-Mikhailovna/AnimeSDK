@@ -4,7 +4,7 @@
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-inline static constexpr unsigned int LOKABAGIKFG_TypeDefinitionIndex = 57691;
+inline static constexpr unsigned int LOKABAGIKFG_TypeDefinitionIndex = 58822;
 
 	struct alignas(8) LOKABAGIKFG
 	{

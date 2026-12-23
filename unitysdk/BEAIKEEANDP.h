@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BEAIKEEANDP_TypeDefinitionIndex = 33739;
+inline static constexpr unsigned int BEAIKEEANDP_TypeDefinitionIndex = 34497;
 
 	enum class BEAIKEEANDP : ::System::Int32
 	{

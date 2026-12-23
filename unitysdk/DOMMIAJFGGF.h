@@ -6,10 +6,10 @@
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DOMMIAJFGGF_IMHBALDLAHP_OFFSET UNITYSDK_OFFSET(0x12DEBF30)
-#define DOMMIAJFGGF_KGLOPGFNBMI_OFFSET UNITYSDK_OFFSET(0x12DEC360)
+#define DOMMIAJFGGF_IMHBALDLAHP_OFFSET UNITYSDK_OFFSET(0x144B3E40)
+#define DOMMIAJFGGF_KGLOPGFNBMI_OFFSET UNITYSDK_OFFSET(0x144B4270)
 
-inline static constexpr unsigned int DOMMIAJFGGF_TypeDefinitionIndex = 68402;
+inline static constexpr unsigned int DOMMIAJFGGF_TypeDefinitionIndex = 69594;
 
 	class DOMMIAJFGGF : public ::System::Object
 	{

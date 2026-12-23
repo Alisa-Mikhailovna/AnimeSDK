@@ -3,7 +3,7 @@
 
 namespace SRF::Service
 {
-	inline static constexpr unsigned int SRSceneServiceBase_2_TypeDefinitionIndex = 36341;
+	inline static constexpr unsigned int SRSceneServiceBase_2_TypeDefinitionIndex = 37099;
 
 	template <typename T1, typename T2>
 	class SRSceneServiceBase_2

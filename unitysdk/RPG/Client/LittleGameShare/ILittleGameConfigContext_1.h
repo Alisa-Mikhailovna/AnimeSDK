@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int ILittleGameConfigContext_1_TypeDefinitionIndex = 37961;
+	inline static constexpr unsigned int ILittleGameConfigContext_1_TypeDefinitionIndex = 38621;
 
 	template <typename T>
 	class ILittleGameConfigContext_1

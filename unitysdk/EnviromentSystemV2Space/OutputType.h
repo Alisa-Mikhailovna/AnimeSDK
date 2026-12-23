@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int OutputType_TypeDefinitionIndex = 50536;
+	inline static constexpr unsigned int OutputType_TypeDefinitionIndex = 51393;
 
 	enum class OutputType : ::System::Int32
 	{

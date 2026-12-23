@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirNodeCase_TypeDefinitionIndex = 82072;
+	inline static constexpr unsigned int PixAirNodeCase_TypeDefinitionIndex = 83983;
 
 	enum class PixAirNodeCase : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class ABPFEDEHLIA;
 namespace System { class Object; }
 
-#define ABPFEDEHLIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFD6B90)
-#define ABPFEDEHLIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFD6BC0)
-#define ABPFEDEHLIA___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1EFD6BD0)
+#define ABPFEDEHLIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE7F440)
+#define ABPFEDEHLIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE7F470)
+#define ABPFEDEHLIA___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1FE7F480)
 
-inline static constexpr unsigned int ABPFEDEHLIA___c_TypeDefinitionIndex = 35059;
+inline static constexpr unsigned int ABPFEDEHLIA___c_TypeDefinitionIndex = 35817;
 
 	class ABPFEDEHLIA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x35230);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22050);
 		}
 
 		static ::System::Void _cctor()

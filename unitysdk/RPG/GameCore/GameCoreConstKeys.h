@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GameCoreConstKeys; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GAMECORECONSTKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E91F800)
-#define RPG_GAMECORE_GAMECORECONSTKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E910500)
+#define RPG_GAMECORE_GAMECORECONSTKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7AFE10)
+#define RPG_GAMECORE_GAMECORECONSTKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7A35B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameCoreConstKeys_TypeDefinitionIndex = 17265;
+	inline static constexpr unsigned int GameCoreConstKeys_TypeDefinitionIndex = 17882;
 
 	class GameCoreConstKeys : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::Move
 {
-	inline static constexpr unsigned int MoveState_TypeDefinitionIndex = 44643;
+	inline static constexpr unsigned int MoveState_TypeDefinitionIndex = 45340;
 
 	enum class MoveState : ::System::Int32
 	{

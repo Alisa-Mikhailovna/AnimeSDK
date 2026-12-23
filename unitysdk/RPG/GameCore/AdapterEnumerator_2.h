@@ -4,7 +4,7 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdapterEnumerator_2_TypeDefinitionIndex = 10882;
+	inline static constexpr unsigned int AdapterEnumerator_2_TypeDefinitionIndex = 11172;
 
 	template <typename T1, typename T2>
 	struct alignas(8) AdapterEnumerator_2

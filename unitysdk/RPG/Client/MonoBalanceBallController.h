@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOBALANCEBALLCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xE1C0E10)
+#define RPG_CLIENT_MONOBALANCEBALLCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xEB73BF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoBalanceBallController_TypeDefinitionIndex = 70593;
+	inline static constexpr unsigned int MonoBalanceBallController_TypeDefinitionIndex = 71795;
 
 	class MonoBalanceBallController : public ::UnityEngine::MonoBehaviour
 	{

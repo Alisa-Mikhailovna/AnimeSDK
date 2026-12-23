@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DOGLFGFPPDN_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1DF237F0)
+#define DOGLFGFPPDN_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1ED9D240)
 
-inline static constexpr unsigned int DOGLFGFPPDN_TypeDefinitionIndex = 10712;
+inline static constexpr unsigned int DOGLFGFPPDN_TypeDefinitionIndex = 11003;
 
 	class DOGLFGFPPDN : public ::System::Object
 	{

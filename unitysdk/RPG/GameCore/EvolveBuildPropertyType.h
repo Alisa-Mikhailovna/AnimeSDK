@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildPropertyType_TypeDefinitionIndex = 25166;
+	inline static constexpr unsigned int EvolveBuildPropertyType_TypeDefinitionIndex = 25823;
 
 	enum class EvolveBuildPropertyType : ::System::Int32
 	{

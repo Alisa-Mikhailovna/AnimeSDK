@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_ATTACHMENTBONE_CTOR_OFFSET UNITYSDK_OFFSET(0xD005B60)
+#define RPG_CLIENT_ATTACHMENTBONE_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F6440)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AttachmentBone_TypeDefinitionIndex = 70387;
+	inline static constexpr unsigned int AttachmentBone_TypeDefinitionIndex = 71589;
 
 	class AttachmentBone : public ::System::Object
 	{

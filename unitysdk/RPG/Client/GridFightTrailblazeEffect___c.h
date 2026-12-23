@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightTrailblazeBoughtProperty; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCBAD80)
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCBADC0)
-#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__GETBOUGHTPROPERTY_B__29_0_OFFSET UNITYSDK_OFFSET(0xDCBADD0)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE65C050)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE65C090)
+#define RPG_CLIENT_GRIDFIGHTTRAILBLAZEEFFECT___C__GETBOUGHTPROPERTY_B__29_0_OFFSET UNITYSDK_OFFSET(0xE65C0A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTrailblazeEffect___c_TypeDefinitionIndex = 67275;
+	inline static constexpr unsigned int GridFightTrailblazeEffect___c_TypeDefinitionIndex = 68467;
 
 	class GridFightTrailblazeEffect___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x120C0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x20600);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightTrailblazeBoughtProperty*, ::System::Int32>** StaticGet___9__29_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightTrailblazeBoughtProperty*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x120C8);
+			return (::System::Func_2<::RPG::Client::GridFightTrailblazeBoughtProperty*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x20608);
 		}
 
 		static ::System::Void _cctor()

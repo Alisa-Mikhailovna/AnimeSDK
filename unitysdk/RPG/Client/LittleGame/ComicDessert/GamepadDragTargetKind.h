@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int GamepadDragTargetKind_TypeDefinitionIndex = 79903;
+	inline static constexpr unsigned int GamepadDragTargetKind_TypeDefinitionIndex = 81484;
 
 	enum class GamepadDragTargetKind : ::System::Int32
 	{

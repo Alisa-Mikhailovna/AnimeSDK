@@ -8,13 +8,13 @@ namespace RPG::GameCore { class PlayCollectionMorse; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PLAYCOLLECTIONMORSE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB45F10)
-#define RPG_GAMECORE_PLAYCOLLECTIONMORSE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB45F20)
-#define RPG_GAMECORE_PLAYCOLLECTIONMORSE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB45EE0)
+#define RPG_GAMECORE_PLAYCOLLECTIONMORSE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F0470)
+#define RPG_GAMECORE_PLAYCOLLECTIONMORSE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F0480)
+#define RPG_GAMECORE_PLAYCOLLECTIONMORSE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F0440)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayCollectionMorse_TypeDefinitionIndex = 20748;
+	inline static constexpr unsigned int PlayCollectionMorse_TypeDefinitionIndex = 21395;
 
 	class PlayCollectionMorse : public ::RPG::GameCore::TaskConfig
 	{

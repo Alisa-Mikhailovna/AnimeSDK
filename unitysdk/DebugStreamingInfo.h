@@ -4,10 +4,10 @@
 class LJFHKAJPFNE;
 namespace RPG::Client { class Stage; }
 
-#define DEBUGSTREAMINGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x13456770)
-#define DEBUGSTREAMINGINFO_INITCMPT_OFFSET UNITYSDK_OFFSET(0x13456710)
+#define DEBUGSTREAMINGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x144F86A0)
+#define DEBUGSTREAMINGINFO_INITCMPT_OFFSET UNITYSDK_OFFSET(0x144F8640)
 
-inline static constexpr unsigned int DebugStreamingInfo_TypeDefinitionIndex = 48273;
+inline static constexpr unsigned int DebugStreamingInfo_TypeDefinitionIndex = 49119;
 
 	class DebugStreamingInfo : public ::UnityEngine::MonoBehaviour
 	{

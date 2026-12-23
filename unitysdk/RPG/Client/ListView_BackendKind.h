@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ListView_BackendKind_TypeDefinitionIndex = 74636;
+	inline static constexpr unsigned int ListView_BackendKind_TypeDefinitionIndex = 75850;
 
 	enum class ListView_BackendKind : ::System::Int32
 	{

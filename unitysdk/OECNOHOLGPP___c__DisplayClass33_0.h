@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/OECNOHOLGPP_IFNIHBGFAOH.h"
+#include "unitysdk/OECNOHOLGPP_NDGMFFOEKKI.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-#define OECNOHOLGPP___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6F6B30)
-#define OECNOHOLGPP___C__DISPLAYCLASS33_0__PLACE_B__0_OFFSET UNITYSDK_OFFSET(0x1D6F9B30)
+#define OECNOHOLGPP___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E539AA0)
+#define OECNOHOLGPP___C__DISPLAYCLASS33_0__PLACE_B__0_OFFSET UNITYSDK_OFFSET(0x1E53CA90)
 
-inline static constexpr unsigned int OECNOHOLGPP___c__DisplayClass33_0_TypeDefinitionIndex = 42770;
+inline static constexpr unsigned int OECNOHOLGPP___c__DisplayClass33_0_TypeDefinitionIndex = 43415;
 
 	class OECNOHOLGPP___c__DisplayClass33_0 : public ::System::Object
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int OECNOHOLGPP___c__DisplayClass33_0_TypeDefin
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS33_0_CTOR_OFFSET))(this);
 		}
 
-		::OECNOHOLGPP_IFNIHBGFAOH _Place_b__0(::UnityEngine::Vector2Int a1)
+		::OECNOHOLGPP_NDGMFFOEKKI _Place_b__0(::UnityEngine::Vector2Int a1)
 		{
-			return ((::OECNOHOLGPP_IFNIHBGFAOH(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS33_0__PLACE_B__0_OFFSET))(this, a1);
+			return ((::OECNOHOLGPP_NDGMFFOEKKI(*)(::PVOID, ::UnityEngine::Vector2Int))((::PBYTE)hIl2Cpp + OECNOHOLGPP___C__DISPLAYCLASS33_0__PLACE_B__0_OFFSET))(this, a1);
 		}
 
 	};

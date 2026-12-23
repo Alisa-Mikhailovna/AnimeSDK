@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_MONOUIAUTOACTIVE_AWAKE_OFFSET UNITYSDK_OFFSET(0xE2CD210)
-#define RPG_CLIENT_MONOUIAUTOACTIVE_CTOR_OFFSET UNITYSDK_OFFSET(0xE2CD340)
+#define RPG_CLIENT_MONOUIAUTOACTIVE_AWAKE_OFFSET UNITYSDK_OFFSET(0xEC82060)
+#define RPG_CLIENT_MONOUIAUTOACTIVE_CTOR_OFFSET UNITYSDK_OFFSET(0xEC82190)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoUIAutoActive_TypeDefinitionIndex = 74691;
+	inline static constexpr unsigned int MonoUIAutoActive_TypeDefinitionIndex = 75905;
 
 	class MonoUIAutoActive : public ::UnityEngine::MonoBehaviour
 	{

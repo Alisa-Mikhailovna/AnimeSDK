@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatV2LobbyMode_TypeDefinitionIndex = 78529;
+	inline static constexpr unsigned int DiceCombatV2LobbyMode_TypeDefinitionIndex = 79774;
 
 	enum class DiceCombatV2LobbyMode : ::System::Int32
 	{

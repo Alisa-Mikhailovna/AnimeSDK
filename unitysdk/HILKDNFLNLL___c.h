@@ -4,18 +4,18 @@
 class HILKDNFLNLL;
 namespace System { class Object; }
 
-#define HILKDNFLNLL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F896480)
-#define HILKDNFLNLL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8964C0)
-#define HILKDNFLNLL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F8964D0)
+#define HILKDNFLNLL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2076A0D0)
+#define HILKDNFLNLL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2076A110)
+#define HILKDNFLNLL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2076A120)
 
-inline static constexpr unsigned int HILKDNFLNLL___c_TypeDefinitionIndex = 35681;
+inline static constexpr unsigned int HILKDNFLNLL___c_TypeDefinitionIndex = 36439;
 
 	class HILKDNFLNLL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32000);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE10);
 		}
 
 		static ::System::Void _cctor()

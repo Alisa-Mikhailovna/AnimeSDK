@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnumStatusTypeMask_TypeDefinitionIndex = 10426;
+	inline static constexpr unsigned int EnumStatusTypeMask_TypeDefinitionIndex = 10717;
 
 	enum class EnumStatusTypeMask : ::System::Int32
 	{

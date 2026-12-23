@@ -4,18 +4,18 @@
 class PMPCIBGILIE;
 namespace System { class Object; }
 
-#define PMPCIBGILIE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F261E70)
-#define PMPCIBGILIE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F261EB0)
-#define PMPCIBGILIE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F261EC0)
+#define PMPCIBGILIE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2012AC80)
+#define PMPCIBGILIE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2012ACC0)
+#define PMPCIBGILIE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2012ACD0)
 
-inline static constexpr unsigned int PMPCIBGILIE___c_TypeDefinitionIndex = 26147;
+inline static constexpr unsigned int PMPCIBGILIE___c_TypeDefinitionIndex = 26805;
 
 	class PMPCIBGILIE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40DA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26320);
 		}
 
 		static ::System::Void _cctor()

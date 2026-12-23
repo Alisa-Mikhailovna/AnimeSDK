@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2SurfaceMaterial_TypeDefinitionIndex = 37713;
+	inline static constexpr unsigned int B2SurfaceMaterial_TypeDefinitionIndex = 38373;
 
 	struct alignas(4) B2SurfaceMaterial
 	{

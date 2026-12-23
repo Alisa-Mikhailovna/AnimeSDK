@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideSkillDisplayInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CPNFFNCNNAP_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F1550)
-#define CPNFFNCNNAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE8F1580)
+#define CPNFFNCNNAP_CTOR_OFFSET UNITYSDK_OFFSET(0xF30E860)
+#define CPNFFNCNNAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF30E890)
 
-inline static constexpr unsigned int CPNFFNCNNAP_TypeDefinitionIndex = 56277;
+inline static constexpr unsigned int CPNFFNCNNAP_TypeDefinitionIndex = 57406;
 
 	class CPNFFNCNNAP
 	{

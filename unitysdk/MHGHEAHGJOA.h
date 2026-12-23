@@ -5,22 +5,22 @@ namespace RPG::GameCore { class AdventureCharacterController; }
 namespace RPG::GameCore { class CharacterHeadAddLookAtCurve; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHGHEAHGJOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E8380)
-#define MHGHEAHGJOA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1E85B0)
-#define MHGHEAHGJOA_GET_FORCESKIP_OFFSET UNITYSDK_OFFSET(0xC1E8370)
-#define MHGHEAHGJOA_ONSKIP_OFFSET UNITYSDK_OFFSET(0xC1E86C0)
-#define MHGHEAHGJOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1E8390)
-#define MHGHEAHGJOA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1E85F0)
-#define MHGHEAHGJOA_TICK_OFFSET UNITYSDK_OFFSET(0xC1E8640)
+#define MHGHEAHGJOA_CTOR_OFFSET UNITYSDK_OFFSET(0xC970940)
+#define MHGHEAHGJOA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC970B80)
+#define MHGHEAHGJOA_GET_FORCESKIP_OFFSET UNITYSDK_OFFSET(0xC970930)
+#define MHGHEAHGJOA_ONSKIP_OFFSET UNITYSDK_OFFSET(0xC970C90)
+#define MHGHEAHGJOA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC970950)
+#define MHGHEAHGJOA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC970BC0)
+#define MHGHEAHGJOA_TICK_OFFSET UNITYSDK_OFFSET(0xC970C10)
 
-inline static constexpr unsigned int MHGHEAHGJOA_TypeDefinitionIndex = 59241;
+inline static constexpr unsigned int MHGHEAHGJOA_TypeDefinitionIndex = 60373;
 
 	class MHGHEAHGJOA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::CharacterHeadAddLookAtCurve* OFKGLJOAMLD; // 0x18
 		::RPG::GameCore::AdventureCharacterController* NGCHOMCMKPI; // 0x20
-		::RPG::GameCore::CharacterHeadAddLookAtCurve* OFKGLJOAMLD; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CharacterHeadAddLookAtCurve* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::CharacterHeadAddLookAtCurve*))((::PBYTE)hIl2Cpp + MHGHEAHGJOA_CTOR_OFFSET))(this, a1, a2);

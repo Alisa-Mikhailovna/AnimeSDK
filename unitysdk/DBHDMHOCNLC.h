@@ -4,9 +4,9 @@
 class MHINANAPELB;
 namespace RPG::GameCore { class FiveDimWindowControllerComponentConfig; }
 
-#define DBHDMHOCNLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD79A0)
+#define DBHDMHOCNLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA45150)
 
-inline static constexpr unsigned int DBHDMHOCNLC_TypeDefinitionIndex = 44553;
+inline static constexpr unsigned int DBHDMHOCNLC_TypeDefinitionIndex = 45211;
 
 	class DBHDMHOCNLC : public ::System::Object
 	{

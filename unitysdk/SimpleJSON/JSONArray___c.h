@@ -5,25 +5,25 @@ namespace SimpleJSON { class JSONNode; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define SIMPLEJSON_JSONARRAY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF06EA0)
-#define SIMPLEJSON_JSONARRAY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF06EE0)
-#define SIMPLEJSON_JSONARRAY___C__CLONE_B__19_0_OFFSET UNITYSDK_OFFSET(0x1FF06EF0)
+#define SIMPLEJSON_JSONARRAY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20DD6160)
+#define SIMPLEJSON_JSONARRAY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20DD61A0)
+#define SIMPLEJSON_JSONARRAY___C__CLONE_B__19_0_OFFSET UNITYSDK_OFFSET(0x20DD61B0)
 
 namespace SimpleJSON
 {
-	inline static constexpr unsigned int JSONArray___c_TypeDefinitionIndex = 9965;
+	inline static constexpr unsigned int JSONArray___c_TypeDefinitionIndex = 10092;
 
 	class JSONArray___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::SimpleJSON::JSONNode*, ::SimpleJSON::JSONNode*>** StaticGet___9__19_0()
-		{
-			return (::System::Func_2<::SimpleJSON::JSONNode*, ::SimpleJSON::JSONNode*>**)UnitySDK::FromName("SimpleJSON", "<>c")->GetStaticField(0x680);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("SimpleJSON", "<>c")->GetStaticField(0x688);
+			return (::System::Object**)UnitySDK::FromName("SimpleJSON", "<>c")->GetStaticField(0x6B0);
+		}
+
+		static ::System::Func_2<::SimpleJSON::JSONNode*, ::SimpleJSON::JSONNode*>** StaticGet___9__19_0()
+		{
+			return (::System::Func_2<::SimpleJSON::JSONNode*, ::SimpleJSON::JSONNode*>**)UnitySDK::FromName("SimpleJSON", "<>c")->GetStaticField(0x6B8);
 		}
 
 		static ::System::Void _cctor()

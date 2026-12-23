@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideTopPage; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FLPCLFKPMNE_CTOR_OFFSET UNITYSDK_OFFSET(0x167B4370)
-#define FLPCLFKPMNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167B43A0)
+#define FLPCLFKPMNE_CTOR_OFFSET UNITYSDK_OFFSET(0x172A7290)
+#define FLPCLFKPMNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172A72C0)
 
-inline static constexpr unsigned int FLPCLFKPMNE_TypeDefinitionIndex = 59406;
+inline static constexpr unsigned int FLPCLFKPMNE_TypeDefinitionIndex = 60540;
 
 	class FLPCLFKPMNE
 	{

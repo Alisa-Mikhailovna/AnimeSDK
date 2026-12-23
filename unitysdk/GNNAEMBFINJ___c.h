@@ -4,18 +4,18 @@
 class GNNAEMBFINJ;
 namespace System { class Object; }
 
-#define GNNAEMBFINJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7F81B0)
-#define GNNAEMBFINJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7F81E0)
-#define GNNAEMBFINJ___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F7F81F0)
+#define GNNAEMBFINJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206C8D30)
+#define GNNAEMBFINJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206C8D60)
+#define GNNAEMBFINJ___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x206C8D70)
 
-inline static constexpr unsigned int GNNAEMBFINJ___c_TypeDefinitionIndex = 35523;
+inline static constexpr unsigned int GNNAEMBFINJ___c_TypeDefinitionIndex = 36281;
 
 	class GNNAEMBFINJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AE50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65D0);
 		}
 
 		static ::System::Void _cctor()

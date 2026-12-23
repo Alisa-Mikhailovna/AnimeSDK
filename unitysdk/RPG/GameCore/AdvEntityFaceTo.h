@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AdvEntityFaceTo; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTITYFACETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5ACE20)
-#define RPG_GAMECORE_ADVENTITYFACETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5ACE50)
-#define RPG_GAMECORE_ADVENTITYFACETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5ACDD0)
+#define RPG_GAMECORE_ADVENTITYFACETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4478A0)
+#define RPG_GAMECORE_ADVENTITYFACETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F4478D0)
+#define RPG_GAMECORE_ADVENTITYFACETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F447850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvEntityFaceTo_TypeDefinitionIndex = 20881;
+	inline static constexpr unsigned int AdvEntityFaceTo_TypeDefinitionIndex = 21528;
 
 	class AdvEntityFaceTo : public ::RPG::GameCore::TaskConfig
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfWaveConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELFWAVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8777F0)
-#define RPG_GAMECORE_ELFWAVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8775E0)
+#define RPG_GAMECORE_ELFWAVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70C980)
+#define RPG_GAMECORE_ELFWAVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F70C770)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfWaveConfig_TypeDefinitionIndex = 18637;
+	inline static constexpr unsigned int ElfWaveConfig_TypeDefinitionIndex = 19257;
 
 	class ElfWaveConfig : public ::RPG::GameCore::JsonConfig
 	{

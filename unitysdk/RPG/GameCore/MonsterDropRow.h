@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ItemConfig; }
 namespace RPG::GameCore { class MonsterDropRow; }
 
-#define RPG_GAMECORE_MONSTERDROPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EACB230)
-#define RPG_GAMECORE_MONSTERDROPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EACAB60)
+#define RPG_GAMECORE_MONSTERDROPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9756A0)
+#define RPG_GAMECORE_MONSTERDROPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F974FD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterDropRow_TypeDefinitionIndex = 14350;
+	inline static constexpr unsigned int MonsterDropRow_TypeDefinitionIndex = 14716;
 
 	class MonsterDropRow : public ::System::Object
 	{

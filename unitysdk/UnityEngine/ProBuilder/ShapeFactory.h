@@ -6,12 +6,12 @@ namespace System { class Type; }
 namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 namespace UnityEngine::ProBuilder::Shapes { class Shape; }
 
-#define UNITYENGINE_PROBUILDER_SHAPEFACTORY_INSTANTIATE_1_OFFSET UNITYSDK_OFFSET(0x2051E6B0)
-#define UNITYENGINE_PROBUILDER_SHAPEFACTORY_INSTANTIATE_2_OFFSET UNITYSDK_OFFSET(0x2051E910)
+#define UNITYENGINE_PROBUILDER_SHAPEFACTORY_INSTANTIATE_1_OFFSET UNITYSDK_OFFSET(0x21415C50)
+#define UNITYENGINE_PROBUILDER_SHAPEFACTORY_INSTANTIATE_2_OFFSET UNITYSDK_OFFSET(0x21415EB0)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int ShapeFactory_TypeDefinitionIndex = 45505;
+	inline static constexpr unsigned int ShapeFactory_TypeDefinitionIndex = 46333;
 
 	class ShapeFactory : public ::System::Object
 	{

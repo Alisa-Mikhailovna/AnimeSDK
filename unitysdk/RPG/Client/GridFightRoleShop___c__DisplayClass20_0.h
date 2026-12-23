@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightShopRole; }
 
-#define RPG_CLIENT_GRIDFIGHTROLESHOP___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC570B0)
-#define RPG_CLIENT_GRIDFIGHTROLESHOP___C__DISPLAYCLASS20_0__GETROLELEVELUP_B__0_OFFSET UNITYSDK_OFFSET(0xDC5B630)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE5FCC40)
+#define RPG_CLIENT_GRIDFIGHTROLESHOP___C__DISPLAYCLASS20_0__GETROLELEVELUP_B__0_OFFSET UNITYSDK_OFFSET(0xE5FCC50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRoleShop___c__DisplayClass20_0_TypeDefinitionIndex = 66940;
+	inline static constexpr unsigned int GridFightRoleShop___c__DisplayClass20_0_TypeDefinitionIndex = 68133;
 
 	class GridFightRoleShop___c__DisplayClass20_0 : public ::System::Object
 	{

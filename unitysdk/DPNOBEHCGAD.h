@@ -6,11 +6,11 @@ namespace RPG::GameCore { class TargetSequence; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DPNOBEHCGAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1344D730)
-#define DPNOBEHCGAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1344DAA0)
-#define DPNOBEHCGAD_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x1344D8A0)
+#define DPNOBEHCGAD_CTOR_OFFSET UNITYSDK_OFFSET(0x144EF940)
+#define DPNOBEHCGAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x144EFCB0)
+#define DPNOBEHCGAD_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x144EFAB0)
 
-inline static constexpr unsigned int DPNOBEHCGAD_TypeDefinitionIndex = 60476;
+inline static constexpr unsigned int DPNOBEHCGAD_TypeDefinitionIndex = 61612;
 
 	class DPNOBEHCGAD
 	{

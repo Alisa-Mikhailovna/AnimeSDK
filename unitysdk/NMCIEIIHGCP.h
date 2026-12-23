@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NMCIEIIHGCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB31E00)
+#define NMCIEIIHGCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E984820)
 
-inline static constexpr unsigned int NMCIEIIHGCP_TypeDefinitionIndex = 43118;
+inline static constexpr unsigned int NMCIEIIHGCP_TypeDefinitionIndex = 43766;
 
 	class NMCIEIIHGCP : public ::System::Object
 	{

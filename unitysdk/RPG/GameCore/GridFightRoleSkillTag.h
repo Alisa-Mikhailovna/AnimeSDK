@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleSkillTag_TypeDefinitionIndex = 10574;
+	inline static constexpr unsigned int GridFightRoleSkillTag_TypeDefinitionIndex = 10865;
 
 	enum class GridFightRoleSkillTag : ::System::Int32
 	{

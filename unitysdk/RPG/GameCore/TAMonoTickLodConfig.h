@@ -7,12 +7,12 @@ namespace RPG::GameCore { class TAMonoTickLodTemplate; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_TAMONOTICKLODCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE02340)
-#define RPG_GAMECORE_TAMONOTICKLODCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE02260)
+#define RPG_GAMECORE_TAMONOTICKLODCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCAC0D0)
+#define RPG_GAMECORE_TAMONOTICKLODCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCABFF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TAMonoTickLodConfig_TypeDefinitionIndex = 19391;
+	inline static constexpr unsigned int TAMonoTickLodConfig_TypeDefinitionIndex = 20018;
 
 	class TAMonoTickLodConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -9,13 +9,13 @@ namespace RPG::GameCore { class LevelCrowdMemberInfo; }
 namespace RPG::GameCore { class MunicipalChatCrowdInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELCROWDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EA5A0)
-#define RPG_GAMECORE_LEVELCROWDINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9EA5B0)
-#define RPG_GAMECORE_LEVELCROWDINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9EA560)
+#define RPG_GAMECORE_LEVELCROWDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F894250)
+#define RPG_GAMECORE_LEVELCROWDINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F894260)
+#define RPG_GAMECORE_LEVELCROWDINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F894210)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelCrowdInfo_TypeDefinitionIndex = 17449;
+	inline static constexpr unsigned int LevelCrowdInfo_TypeDefinitionIndex = 18068;
 
 	class LevelCrowdInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

@@ -4,9 +4,9 @@
 class HNMPDFBGEFH;
 namespace System { class String; }
 
-#define BMGKNMGCEDD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC43CB60)
+#define BMGKNMGCEDD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCE15EB0)
 
-inline static constexpr unsigned int BMGKNMGCEDD_TypeDefinitionIndex = 85143;
+inline static constexpr unsigned int BMGKNMGCEDD_TypeDefinitionIndex = 88502;
 
 	class BMGKNMGCEDD : public ::System::Object
 	{

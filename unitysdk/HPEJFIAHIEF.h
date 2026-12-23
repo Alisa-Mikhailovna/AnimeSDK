@@ -3,10 +3,10 @@
 class IIFNNEDICFK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPEJFIAHIEF_CTOR_OFFSET UNITYSDK_OFFSET(0x16D66540)
-#define HPEJFIAHIEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D66570)
+#define HPEJFIAHIEF_CTOR_OFFSET UNITYSDK_OFFSET(0x178A98A0)
+#define HPEJFIAHIEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178A98D0)
 
-inline static constexpr unsigned int HPEJFIAHIEF_TypeDefinitionIndex = 56914;
+inline static constexpr unsigned int HPEJFIAHIEF_TypeDefinitionIndex = 58043;
 
 	class HPEJFIAHIEF
 	{

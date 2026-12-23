@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTeamFormationRowIndex; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NBCDECGINIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC342AD0)
-#define NBCDECGINIE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC342B00)
+#define NBCDECGINIE_CTOR_OFFSET UNITYSDK_OFFSET(0xCB24670)
+#define NBCDECGINIE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB246A0)
 
-inline static constexpr unsigned int NBCDECGINIE_TypeDefinitionIndex = 55747;
+inline static constexpr unsigned int NBCDECGINIE_TypeDefinitionIndex = 56876;
 
 	class NBCDECGINIE
 	{

@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/Client/Pet/PetInstanceIdentifier.h"
 namespace Proto { class Item; }
 
-#define LKEHADCKJBP_GKPPCEAGAOK_OFFSET UNITYSDK_OFFSET(0xBFCBC20)
+#define LKEHADCKJBP_GKPPCEAGAOK_OFFSET UNITYSDK_OFFSET(0xC72F2B0)
 
-inline static constexpr unsigned int LKEHADCKJBP_TypeDefinitionIndex = 77992;
+inline static constexpr unsigned int LKEHADCKJBP_TypeDefinitionIndex = 79236;
 
 	class LKEHADCKJBP : public ::System::Object
 	{

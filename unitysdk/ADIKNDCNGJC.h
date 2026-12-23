@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UniversalHotFixPredicateC; }
 
-#define ADIKNDCNGJC_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A64E0)
-#define ADIKNDCNGJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB7A6560)
+#define ADIKNDCNGJC_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF43F0)
+#define ADIKNDCNGJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAF4470)
 
-inline static constexpr unsigned int ADIKNDCNGJC_TypeDefinitionIndex = 56995;
+inline static constexpr unsigned int ADIKNDCNGJC_TypeDefinitionIndex = 58124;
 
 	class ADIKNDCNGJC : public ::OGEFLHNGAEH
 	{

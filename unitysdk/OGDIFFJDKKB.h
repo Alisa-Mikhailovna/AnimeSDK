@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_AddCurrentTurnMaxRollCount; }
 
-#define OGDIFFJDKKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D94F940)
-#define OGDIFFJDKKB_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D94F950)
+#define OGDIFFJDKKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E793360)
+#define OGDIFFJDKKB_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E793370)
 
-inline static constexpr unsigned int OGDIFFJDKKB_TypeDefinitionIndex = 37247;
+inline static constexpr unsigned int OGDIFFJDKKB_TypeDefinitionIndex = 37907;
 
 	class OGDIFFJDKKB : public ::AJBKGPOEBFG
 	{

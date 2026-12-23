@@ -5,10 +5,10 @@ class EKAOMMDILDD;
 class FOPJIACKHCC;
 namespace RPG::GameCore { class GameEntity; }
 
-#define EKAOMMDILDD___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x164427B0)
-#define EKAOMMDILDD___C__DISPLAYCLASS3_0__SETFOLLOW_B__0_OFFSET UNITYSDK_OFFSET(0x16443000)
+#define EKAOMMDILDD___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16F01F00)
+#define EKAOMMDILDD___C__DISPLAYCLASS3_0__SETFOLLOW_B__0_OFFSET UNITYSDK_OFFSET(0x16F02810)
 
-inline static constexpr unsigned int EKAOMMDILDD___c__DisplayClass3_0_TypeDefinitionIndex = 73525;
+inline static constexpr unsigned int EKAOMMDILDD___c__DisplayClass3_0_TypeDefinitionIndex = 74736;
 
 	class EKAOMMDILDD___c__DisplayClass3_0 : public ::System::Object
 	{

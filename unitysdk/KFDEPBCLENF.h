@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KFDEPBCLENF_TypeDefinitionIndex = 29420;
+inline static constexpr unsigned int KFDEPBCLENF_TypeDefinitionIndex = 30180;
 
 	enum class KFDEPBCLENF : ::System::Int32
 	{

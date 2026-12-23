@@ -7,12 +7,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MMBPALNBLOC_CTOR_OFFSET UNITYSDK_OFFSET(0xC27BAD0)
-#define MMBPALNBLOC_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC27BD70)
-#define MMBPALNBLOC_FILTER_OFFSET UNITYSDK_OFFSET(0xC27BCC0)
-#define MMBPALNBLOC_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC27BB30)
+#define MMBPALNBLOC_CTOR_OFFSET UNITYSDK_OFFSET(0xCA0DCF0)
+#define MMBPALNBLOC_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCA0DF90)
+#define MMBPALNBLOC_FILTER_OFFSET UNITYSDK_OFFSET(0xCA0DEE0)
+#define MMBPALNBLOC_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xCA0DD50)
 
-inline static constexpr unsigned int MMBPALNBLOC_TypeDefinitionIndex = 80019;
+inline static constexpr unsigned int MMBPALNBLOC_TypeDefinitionIndex = 81600;
 
 	class MMBPALNBLOC
 	{

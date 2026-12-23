@@ -3,7 +3,7 @@
 
 namespace SRDebugger::UI::Controls::Data
 {
-	inline static constexpr unsigned int NumberControl_ValueRange_TypeDefinitionIndex = 38974;
+	inline static constexpr unsigned int NumberControl_ValueRange_TypeDefinitionIndex = 39633;
 
 	struct alignas(4) NumberControl_ValueRange
 	{

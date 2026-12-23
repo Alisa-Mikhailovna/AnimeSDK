@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define DNNCLMDGIFH_CTOR_OFFSET UNITYSDK_OFFSET(0x16980)
+#define DNNCLMDGIFH_CTOR_OFFSET UNITYSDK_OFFSET(0x19340)
 
-inline static constexpr unsigned int DNNCLMDGIFH_TypeDefinitionIndex = 70882;
+inline static constexpr unsigned int DNNCLMDGIFH_TypeDefinitionIndex = 72085;
 
 	struct alignas(4) DNNCLMDGIFH
 	{

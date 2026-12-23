@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class VCameraConfig; }
 
-#define HCNGKAOKNEB_MCNGJFOADFK_OFFSET UNITYSDK_OFFSET(0x16B6CEC0)
+#define HCNGKAOKNEB_MCNGJFOADFK_OFFSET UNITYSDK_OFFSET(0x176D8290)
 
-inline static constexpr unsigned int HCNGKAOKNEB_TypeDefinitionIndex = 75368;
+inline static constexpr unsigned int HCNGKAOKNEB_TypeDefinitionIndex = 76602;
 
 	class HCNGKAOKNEB : public ::System::Object
 	{

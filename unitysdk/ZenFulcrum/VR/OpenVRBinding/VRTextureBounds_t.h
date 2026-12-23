@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VRTextureBounds_t_TypeDefinitionIndex = 40207;
+	inline static constexpr unsigned int VRTextureBounds_t_TypeDefinitionIndex = 40866;
 
 	struct alignas(4) VRTextureBounds_t
 	{

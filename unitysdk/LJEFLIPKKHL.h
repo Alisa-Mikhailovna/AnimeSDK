@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define LJEFLIPKKHL_CTOR_OFFSET UNITYSDK_OFFSET(0xBF7CE80)
+#define LJEFLIPKKHL_CTOR_OFFSET UNITYSDK_OFFSET(0xC6DD670)
 
-inline static constexpr unsigned int LJEFLIPKKHL_TypeDefinitionIndex = 49356;
+inline static constexpr unsigned int LJEFLIPKKHL_TypeDefinitionIndex = 50216;
 
 	class LJEFLIPKKHL : public ::UnityEngine::Playables::PlayableBehaviour
 	{

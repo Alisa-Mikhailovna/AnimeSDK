@@ -4,16 +4,16 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimCrystalConfig; }
 
-#define MNJFHFEFFGF_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAEF1F0)
-#define MNJFHFEFFGF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEF240)
+#define MNJFHFEFFGF_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E93FE80)
+#define MNJFHFEFFGF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93FED0)
 
-inline static constexpr unsigned int MNJFHFEFFGF_TypeDefinitionIndex = 44497;
+inline static constexpr unsigned int MNJFHFEFFGF_TypeDefinitionIndex = 45155;
 
 	class MNJFHFEFFGF : public ::System::Object
 	{
 	public:
-		::MGHOGONCDLM BPAPBAFOMCH; // 0x10
-		::RPG::GameCore::FiveDimCrystalConfig* EABKOHGCHFP; // 0x58
+		::RPG::GameCore::FiveDimCrystalConfig* EABKOHGCHFP; // 0x10
+		::MGHOGONCDLM BPAPBAFOMCH; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MNJFHFEFFGF_CTOR_OFFSET))(this);

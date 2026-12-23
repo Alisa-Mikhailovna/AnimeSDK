@@ -10,7 +10,7 @@ namespace System::IO { class BinaryWriter; }
 
 namespace Hdg
 {
-	inline static constexpr unsigned int rdtTcpMessageGameObjects_TypeDefinitionIndex = 48010;
+	inline static constexpr unsigned int rdtTcpMessageGameObjects_TypeDefinitionIndex = 48856;
 
 	struct alignas(8) rdtTcpMessageGameObjects
 	{

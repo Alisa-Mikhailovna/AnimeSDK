@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_AttributeOwner_TypeDefinitionIndex = 41438;
+	inline static constexpr unsigned int HAPI_AttributeOwner_TypeDefinitionIndex = 42096;
 
 	enum class HAPI_AttributeOwner : ::System::Int32
 	{

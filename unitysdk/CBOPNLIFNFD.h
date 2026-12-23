@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByHasPatrolPath; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CBOPNLIFNFD_CTOR_OFFSET UNITYSDK_OFFSET(0xCE1ECD0)
-#define CBOPNLIFNFD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE1ED00)
+#define CBOPNLIFNFD_CTOR_OFFSET UNITYSDK_OFFSET(0xD7D7E50)
+#define CBOPNLIFNFD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD7D7E80)
 
-inline static constexpr unsigned int CBOPNLIFNFD_TypeDefinitionIndex = 53301;
+inline static constexpr unsigned int CBOPNLIFNFD_TypeDefinitionIndex = 54414;
 
 	class CBOPNLIFNFD
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_ACCOUNTLIST_ACCOUNTLISTITEMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE64BB0)
+#define MIHOYO_SDK_WIN_ACCOUNTLIST_ACCOUNTLISTITEMINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8BFE0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int AccountList_AccountListItemInfo_TypeDefinitionIndex = 9301;
+	inline static constexpr unsigned int AccountList_AccountListItemInfo_TypeDefinitionIndex = 9420;
 
 	class AccountList_AccountListItemInfo : public ::System::Object
 	{

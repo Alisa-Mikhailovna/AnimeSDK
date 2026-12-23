@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitCustomString; }
 
-#define FOBLEKNLHAE_CTOR_OFFSET UNITYSDK_OFFSET(0x1680FAC0)
+#define FOBLEKNLHAE_CTOR_OFFSET UNITYSDK_OFFSET(0x1730BAA0)
 
-inline static constexpr unsigned int FOBLEKNLHAE_TypeDefinitionIndex = 60153;
+inline static constexpr unsigned int FOBLEKNLHAE_TypeDefinitionIndex = 61289;
 
 	class FOBLEKNLHAE : public ::MPLFJICIMNH
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TalkDialogDecorationType_TypeDefinitionIndex = 25008;
+	inline static constexpr unsigned int TalkDialogDecorationType_TypeDefinitionIndex = 25663;
 
 	enum class TalkDialogDecorationType : ::System::Int32
 	{

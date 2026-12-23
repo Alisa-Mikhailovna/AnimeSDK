@@ -6,23 +6,23 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::Events { class UnityAction; }
 
-#define AGEJMDMLAKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD5DE600)
-#define AGEJMDMLAKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD5DE640)
-#define AGEJMDMLAKO___C__ASOBSERVABLE_B__0_0_OFFSET UNITYSDK_OFFSET(0xD5DE650)
+#define AGEJMDMLAKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF55CE70)
+#define AGEJMDMLAKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF55CEB0)
+#define AGEJMDMLAKO___C__ASOBSERVABLE_B__0_0_OFFSET UNITYSDK_OFFSET(0xF55CEC0)
 
-inline static constexpr unsigned int AGEJMDMLAKO___c_TypeDefinitionIndex = 51032;
+inline static constexpr unsigned int AGEJMDMLAKO___c_TypeDefinitionIndex = 52105;
 
 	class AGEJMDMLAKO___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Action*, ::UnityEngine::Events::UnityAction*>** StaticGet___9__0_0()
 		{
-			return (::System::Func_2<::System::Action*, ::UnityEngine::Events::UnityAction*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A2F0);
+			return (::System::Func_2<::System::Action*, ::UnityEngine::Events::UnityAction*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27B90);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A2F8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27B98);
 		}
 
 		static ::System::Void _cctor()

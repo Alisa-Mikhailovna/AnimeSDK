@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCanAutoUseItemToRecoverMP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CFMKDOLABJG_CTOR_OFFSET UNITYSDK_OFFSET(0xD601BE0)
-#define CFMKDOLABJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD601C10)
+#define CFMKDOLABJG_CTOR_OFFSET UNITYSDK_OFFSET(0xDFF2E40)
+#define CFMKDOLABJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xDFF2E70)
 
-inline static constexpr unsigned int CFMKDOLABJG_TypeDefinitionIndex = 53654;
+inline static constexpr unsigned int CFMKDOLABJG_TypeDefinitionIndex = 54782;
 
 	class CFMKDOLABJG
 	{

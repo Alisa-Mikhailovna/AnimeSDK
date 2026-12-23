@@ -8,13 +8,13 @@ namespace RPG::GameCore { class PlayFullScreenTransfer; }
 namespace RPG::GameCore { class ScreenTransferBaseAction; }
 namespace RPG::GameCore { class ScreenTransferTextInfo; }
 
-#define RPG_GAMECORE_PLAYFULLSCREENTRANSFER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB46580)
-#define RPG_GAMECORE_PLAYFULLSCREENTRANSFER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB465A0)
-#define RPG_GAMECORE_PLAYFULLSCREENTRANSFER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB46530)
+#define RPG_GAMECORE_PLAYFULLSCREENTRANSFER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F0AE0)
+#define RPG_GAMECORE_PLAYFULLSCREENTRANSFER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F0B00)
+#define RPG_GAMECORE_PLAYFULLSCREENTRANSFER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F0A90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayFullScreenTransfer_TypeDefinitionIndex = 21199;
+	inline static constexpr unsigned int PlayFullScreenTransfer_TypeDefinitionIndex = 21846;
 
 	class PlayFullScreenTransfer : public ::RPG::GameCore::TaskConfig
 	{

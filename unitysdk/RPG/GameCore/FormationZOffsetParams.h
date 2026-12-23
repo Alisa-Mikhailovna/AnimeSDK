@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FormationZOffsetParams; }
 
-#define RPG_GAMECORE_FORMATIONZOFFSETPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F66F0)
-#define RPG_GAMECORE_FORMATIONZOFFSETPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F65C0)
+#define RPG_GAMECORE_FORMATIONZOFFSETPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78BDF0)
+#define RPG_GAMECORE_FORMATIONZOFFSETPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78BCC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FormationZOffsetParams_TypeDefinitionIndex = 16740;
+	inline static constexpr unsigned int FormationZOffsetParams_TypeDefinitionIndex = 17175;
 
 	class FormationZOffsetParams : public ::RPG::GameCore::JsonConfig
 	{

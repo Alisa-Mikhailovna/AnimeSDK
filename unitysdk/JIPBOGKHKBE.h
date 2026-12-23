@@ -5,10 +5,10 @@ class DBEILICHGCG;
 class JBACCAGFHON;
 namespace RPG::Client::CakeRace { class CakeRacePerformanceDataItem; }
 
-#define JIPBOGKHKBE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA218B0)
-#define JIPBOGKHKBE_FANJEMOGFGH_OFFSET UNITYSDK_OFFSET(0xBA218C0)
+#define JIPBOGKHKBE_CTOR_OFFSET UNITYSDK_OFFSET(0xC10A0A0)
+#define JIPBOGKHKBE_FANJEMOGFGH_OFFSET UNITYSDK_OFFSET(0xC10A0B0)
 
-inline static constexpr unsigned int JIPBOGKHKBE_TypeDefinitionIndex = 80833;
+inline static constexpr unsigned int JIPBOGKHKBE_TypeDefinitionIndex = 82414;
 
 	class JIPBOGKHKBE : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionCustomValueCalculation_TypeDefinitionIndex = 24966;
+	inline static constexpr unsigned int MissionCustomValueCalculation_TypeDefinitionIndex = 25621;
 
 	enum class MissionCustomValueCalculation : ::System::Int32
 	{

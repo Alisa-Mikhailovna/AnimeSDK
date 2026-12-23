@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EntityMoveTrack; }
 
-#define RPG_GAMECORE_ENTITYMOVETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E885730)
-#define RPG_GAMECORE_ENTITYMOVETRACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E885680)
+#define RPG_GAMECORE_ENTITYMOVETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71A880)
+#define RPG_GAMECORE_ENTITYMOVETRACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F71A7D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityMoveTrack_TypeDefinitionIndex = 20504;
+	inline static constexpr unsigned int EntityMoveTrack_TypeDefinitionIndex = 21151;
 
 	class EntityMoveTrack : public ::RPG::GameCore::JsonConfig
 	{

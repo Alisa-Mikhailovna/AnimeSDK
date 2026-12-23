@@ -11,35 +11,35 @@
 namespace RPG { template <typename T> class PoolList_1; }
 namespace System { class String; }
 
-#define IHAJEPBCCFP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD3CC30)
-#define IHAJEPBCCFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3D0C0)
-#define IHAJEPBCCFP_EMAMCEEHNAH_OFFSET UNITYSDK_OFFSET(0x1DD3D020)
-#define IHAJEPBCCFP_FHCKGKJCMAA_OFFSET UNITYSDK_OFFSET(0x1DD3CF50)
-#define IHAJEPBCCFP_JIFPPKNBGMH_OFFSET UNITYSDK_OFFSET(0x1DD3CD30)
-#define IHAJEPBCCFP_MMNDFOADHLB_OFFSET UNITYSDK_OFFSET(0x1DD3CE90)
-#define IHAJEPBCCFP_ONALLOC_OFFSET UNITYSDK_OFFSET(0x1DD3CB70)
-#define IHAJEPBCCFP_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x1DD3CBD0)
+#define IHAJEPBCCFP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EBB2530)
+#define IHAJEPBCCFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB29B0)
+#define IHAJEPBCCFP_EMAMCEEHNAH_OFFSET UNITYSDK_OFFSET(0x1EBB2910)
+#define IHAJEPBCCFP_FHCKGKJCMAA_OFFSET UNITYSDK_OFFSET(0x1EBB2850)
+#define IHAJEPBCCFP_JIFPPKNBGMH_OFFSET UNITYSDK_OFFSET(0x1EBB2630)
+#define IHAJEPBCCFP_MMNDFOADHLB_OFFSET UNITYSDK_OFFSET(0x1EBB2790)
+#define IHAJEPBCCFP_ONALLOC_OFFSET UNITYSDK_OFFSET(0x1EBB2470)
+#define IHAJEPBCCFP_ONRECYCLE_OFFSET UNITYSDK_OFFSET(0x1EBB24D0)
 
-inline static constexpr unsigned int IHAJEPBCCFP_TypeDefinitionIndex = 44538;
+inline static constexpr unsigned int IHAJEPBCCFP_TypeDefinitionIndex = 45196;
 
 	class IHAJEPBCCFP : public ::System::Object
 	{
 	public:
-		::RPG::PoolList_1<::RPG::Client::LittleGame::FiveDim::SplineMoveEvent>* BBAAGLNGLAB; // 0x10
-		::JHHIMNANJHP MMNBDLPBJAG; // 0x18
+		::JHHIMNANJHP MMNBDLPBJAG; // 0x10
+		::RPG::PoolList_1<::RPG::Client::LittleGame::FiveDim::SplineMoveEvent>* BBAAGLNGLAB; // 0x38
 		::System::String* ODMGJKCAICF; // 0x40
-		::OOKOJKPGDDP KOLJBCGKDJP; // 0x48
-		::System::Single JEJEAABCFLB; // 0x68
-		::System::Single LBHOAPLLECN; // 0x6C
-		::RPG::Client::LittleGame::FiveDim::SplineMoveHideLineTraceReason BPJGFIHELIF; // 0x70
-		::RPG::Client::LittleGame::FiveDim::SplineMoveState MEPFOEEGBEA; // 0x74
-		::System::Boolean NOOJOFHAIAA; // 0x78
+		::UnityEngine::Vector3 IPECNJCOCLC; // 0x48
+		::System::Boolean NOOJOFHAIAA; // 0x54
 		::System::Byte _padding0[0x3];
-		::System::Single HLIBNBMOCIC; // 0x7C
-		::RPG::Client::LittleGame::FiveDim::SplineMoveState EOCKCIGOFMG; // 0x80
-		::UnityEngine::Vector3 IPECNJCOCLC; // 0x84
-		::RPG::GameCore::FiveDimSplineMoveDirection LJDHGFECMHJ; // 0x90
-		::System::Single JBCFPAEELBL; // 0x94
+		::RPG::GameCore::FiveDimSplineMoveDirection LJDHGFECMHJ; // 0x58
+		::System::Single JBCFPAEELBL; // 0x5C
+		::OOKOJKPGDDP KOLJBCGKDJP; // 0x60
+		::RPG::Client::LittleGame::FiveDim::SplineMoveState MEPFOEEGBEA; // 0x80
+		::RPG::Client::LittleGame::FiveDim::SplineMoveHideLineTraceReason BPJGFIHELIF; // 0x84
+		::System::Single JEJEAABCFLB; // 0x88
+		::RPG::Client::LittleGame::FiveDim::SplineMoveState EOCKCIGOFMG; // 0x8C
+		::System::Single LBHOAPLLECN; // 0x90
+		::System::Single HLIBNBMOCIC; // 0x94
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IHAJEPBCCFP_CTOR_OFFSET))(this);

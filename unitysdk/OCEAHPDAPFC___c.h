@@ -4,18 +4,18 @@
 class OCEAHPDAPFC;
 namespace System { class Object; }
 
-#define OCEAHPDAPFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0B1D90)
-#define OCEAHPDAPFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0B1DC0)
-#define OCEAHPDAPFC___C___CCTOR_B__76_0_OFFSET UNITYSDK_OFFSET(0x1F0B1DD0)
+#define OCEAHPDAPFC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF77A30)
+#define OCEAHPDAPFC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF77A70)
+#define OCEAHPDAPFC___C___CCTOR_B__76_0_OFFSET UNITYSDK_OFFSET(0x1FF77A80)
 
-inline static constexpr unsigned int OCEAHPDAPFC___c_TypeDefinitionIndex = 31211;
+inline static constexpr unsigned int OCEAHPDAPFC___c_TypeDefinitionIndex = 31969;
 
 	class OCEAHPDAPFC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC740);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62C80);
 		}
 
 		static ::System::Void _cctor()

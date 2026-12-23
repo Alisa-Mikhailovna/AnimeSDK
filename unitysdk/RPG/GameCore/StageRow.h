@@ -16,62 +16,63 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define RPG_GAMECORE_STAGEROW_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED270B0)
-#define RPG_GAMECORE_STAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED26140)
-#define RPG_GAMECORE_STAGEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1ED1D630)
-#define RPG_GAMECORE_STAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED1E040)
-#define RPG_GAMECORE_STAGEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1ED26150)
-#define RPG_GAMECORE_STAGEROW_GETCHALLENGESTORYTYPE_OFFSET UNITYSDK_OFFSET(0x1ED26790)
-#define RPG_GAMECORE_STAGEROW_GET_PROCESSEDSUBLEVELGRAPHLIST_OFFSET UNITYSDK_OFFSET(0x1ED267C0)
-#define RPG_GAMECORE_STAGEROW_GET_PROCESSEDTEMPLATEVARIABLES_OFFSET UNITYSDK_OFFSET(0x1ED26D80)
-#define RPG_GAMECORE_STAGEROW_PARSETEMPLATEVARIABLE_OFFSET UNITYSDK_OFFSET(0x1ED26F00)
-#define RPG_GAMECORE_STAGEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1ED261B0)
-#define RPG_GAMECORE_STAGEROW_TRYGETSTAGECONFIGSTRING_OFFSET UNITYSDK_OFFSET(0x1ED26200)
-#define RPG_GAMECORE_STAGEROW_TRYGETSTAGECONFIGUINTARRAY_OFFSET UNITYSDK_OFFSET(0x1ED264B0)
-#define RPG_GAMECORE_STAGEROW_TRYGETSTAGECONFIGUINT_OFFSET UNITYSDK_OFFSET(0x1ED26300)
-#define RPG_GAMECORE_STAGEROW__TRYADDSTR_OFFSET UNITYSDK_OFFSET(0x1ED26CF0)
+#define RPG_GAMECORE_STAGEROW_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC6EED0)
+#define RPG_GAMECORE_STAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6DF30)
+#define RPG_GAMECORE_STAGEROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1FC653F0)
+#define RPG_GAMECORE_STAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC65DF0)
+#define RPG_GAMECORE_STAGEROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1FC6DF40)
+#define RPG_GAMECORE_STAGEROW_GETCHALLENGESTORYTYPE_OFFSET UNITYSDK_OFFSET(0x1FC6E580)
+#define RPG_GAMECORE_STAGEROW_GET_PROCESSEDSUBLEVELGRAPHLIST_OFFSET UNITYSDK_OFFSET(0x1FC6E5B0)
+#define RPG_GAMECORE_STAGEROW_GET_PROCESSEDTEMPLATEVARIABLES_OFFSET UNITYSDK_OFFSET(0x1FC6EBA0)
+#define RPG_GAMECORE_STAGEROW_PARSETEMPLATEVARIABLE_OFFSET UNITYSDK_OFFSET(0x1FC6ED20)
+#define RPG_GAMECORE_STAGEROW_RESET_OFFSET UNITYSDK_OFFSET(0x1FC6DFA0)
+#define RPG_GAMECORE_STAGEROW_TRYGETSTAGECONFIGSTRING_OFFSET UNITYSDK_OFFSET(0x1FC6DFF0)
+#define RPG_GAMECORE_STAGEROW_TRYGETSTAGECONFIGUINTARRAY_OFFSET UNITYSDK_OFFSET(0x1FC6E2A0)
+#define RPG_GAMECORE_STAGEROW_TRYGETSTAGECONFIGUINT_OFFSET UNITYSDK_OFFSET(0x1FC6E0F0)
+#define RPG_GAMECORE_STAGEROW__TRYADDSTR_OFFSET UNITYSDK_OFFSET(0x1FC6EB10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageRow_TypeDefinitionIndex = 15298;
+	inline static constexpr unsigned int StageRow_TypeDefinitionIndex = 15668;
 
 	class StageRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* LevelWinCondition; // 0x10
-		::Il2CppArray<::System::String*>* StageAbilityConfig; // 0x18
-		::System::String* LevelGraphPath; // 0x20
-		::Il2CppArray<::System::UInt32>* TrialAvatarList; // 0x28
-		::Il2CppArray<::System::String*>* LevelLoseCondition; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* _ProcessedTemplateVariables; // 0x38
-		::Il2CppArray<::KHBIBLMGMGC*>* SubLevelGraphs; // 0x40
-		::Il2CppArray<::RPG::GameCore::StageMonsterWave*>* MonsterList; // 0x48
+		::Il2CppArray<::RPG::GameCore::StageMonsterWave*>* MonsterList; // 0x10
+		::Il2CppArray<::System::UInt32>* TrialAvatarList; // 0x18
+		::Il2CppArray<::KHBIBLMGMGC*>* SubLevelGraphs; // 0x20
+		::Il2CppArray<::PJECBIOOJKI*>* StageConfigData; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::Il2CppArray<::System::String*>*>* _ProcessedSubLevelGraphList; // 0x30
+		::Il2CppArray<::System::String*>* LevelLoseCondition; // 0x38
+		::Il2CppArray<::System::String*>* StageAbilityConfig; // 0x40
+		::Il2CppArray<::System::String*>* LevelWinCondition; // 0x48
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::Il2CppArray<::System::String*>*>* _ProcessedCustomStringList; // 0x50
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::Il2CppArray<::System::String*>*>* _ProcessedSubLevelGraphList; // 0x58
-		::Il2CppArray<::PJECBIOOJKI*>* StageConfigData; // 0x60
-		::System::UInt32 StageID; // 0x68
-		::System::UInt32 BattleScoringGroup; // 0x6C
-		::RPG::Client::TextID StageName; // 0x70
-		::System::Boolean ForbidAutoBattle; // 0x80
-		::System::Boolean Release; // 0x81
-		::System::Boolean ForbidExitBattle; // 0x82
-		::System::Byte _padding0[0x1];
-		::RPG::GameCore::StageType StageType; // 0x84
-		::System::Single MonsterWarningRatio; // 0x88
-		::System::Boolean ForbidViewMode; // 0x8C
-		::System::Boolean ResetBattleSpeed; // 0x8D
-		::System::Byte _padding1[0x2];
-		::System::UInt32 HardLevelGroup; // 0x90
-		::System::UInt32 Level; // 0x94
-		::System::UInt32 EliteGroup; // 0x98
-		static ::System::Text::RegularExpressions::Regex** StaticGet_s_RegexFloat()
-		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.GameCore", "StageRow")->GetStaticField(0x1D060);
-		}
-
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* _ProcessedTemplateVariables; // 0x58
+		::System::String* LevelGraphPath; // 0x60
+		::System::Boolean ForbidExitBattle; // 0x68
+		::System::Boolean ForbidAutoBattle; // 0x69
+		::System::Byte _padding0[0x2];
+		::System::UInt32 Level; // 0x6C
+		::RPG::GameCore::StageType StageType; // 0x70
+		::System::UInt32 StageID; // 0x74
+		::System::UInt32 HardLevelGroup; // 0x78
+		::System::Byte _padding1[0x4];
+		::RPG::Client::TextID StageName; // 0x80
+		::System::Boolean ResetBattleSpeed; // 0x90
+		::System::Boolean Release; // 0x91
+		::System::Boolean ForbidViewMode; // 0x92
+		::System::Byte _padding2[0x1];
+		::System::UInt32 BattleScoringGroup; // 0x94
+		::System::Single MonsterWarningRatio; // 0x98
+		::System::UInt32 EliteGroup; // 0x9C
 		static ::System::Text::RegularExpressions::Regex** StaticGet_s_RegexInteger()
 		{
-			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.GameCore", "StageRow")->GetStaticField(0x1D068);
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.GameCore", "StageRow")->GetStaticField(0xC1D0);
+		}
+
+		static ::System::Text::RegularExpressions::Regex** StaticGet_s_RegexFloat()
+		{
+			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("RPG.GameCore", "StageRow")->GetStaticField(0xC1D8);
 		}
 
 		::System::Void _ctor()

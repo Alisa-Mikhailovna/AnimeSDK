@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GLBAOKOHKCF_TypeDefinitionIndex = 27561;
+inline static constexpr unsigned int GLBAOKOHKCF_TypeDefinitionIndex = 28279;
 
 	enum class GLBAOKOHKCF : ::System::Int32
 	{

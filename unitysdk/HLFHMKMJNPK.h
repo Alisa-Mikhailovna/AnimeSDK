@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class PLAGENLANML;
 
-#define HLFHMKMJNPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB15B0)
+#define HLFHMKMJNPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23860)
 
-inline static constexpr unsigned int HLFHMKMJNPK_TypeDefinitionIndex = 43134;
+inline static constexpr unsigned int HLFHMKMJNPK_TypeDefinitionIndex = 43782;
 
 	class HLFHMKMJNPK : public ::System::Object
 	{

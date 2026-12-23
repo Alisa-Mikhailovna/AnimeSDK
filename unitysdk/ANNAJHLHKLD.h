@@ -7,21 +7,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define ANNAJHLHKLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE8FF20)
-#define ANNAJHLHKLD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DE8FF40)
-#define ANNAJHLHKLD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE8FEE0)
+#define ANNAJHLHKLD_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFA120)
+#define ANNAJHLHKLD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECFA140)
+#define ANNAJHLHKLD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECFA0E0)
 
-inline static constexpr unsigned int ANNAJHLHKLD_TypeDefinitionIndex = 24179;
+inline static constexpr unsigned int ANNAJHLHKLD_TypeDefinitionIndex = 24829;
 
 	class ANNAJHLHKLD : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* FKGOBKPKAAD; // 0x18
-		::RPG::GameCore::DynamicFloat* AJHHCOHFIFA; // 0x20
-		::RPG::GameCore::DynamicFloat* IKGOAIEHFJD; // 0x28
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x30
-		::RPG::GameCore::PropertyModifyFunction OPILAJBILKM; // 0x38
-		::RPG::GameCore::PropertyModifyFunction NFCPJINGLGA; // 0x3C
+		::RPG::GameCore::DynamicFloat* IKGOAIEHFJD; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::RPG::GameCore::DynamicFloat* FKGOBKPKAAD; // 0x28
+		::RPG::GameCore::DynamicFloat* AJHHCOHFIFA; // 0x30
+		::RPG::GameCore::PropertyModifyFunction NFCPJINGLGA; // 0x38
+		::RPG::GameCore::PropertyModifyFunction OPILAJBILKM; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ANNAJHLHKLD_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MainMissionState_TypeDefinitionIndex = 24957;
+	inline static constexpr unsigned int MainMissionState_TypeDefinitionIndex = 25612;
 
 	enum class MainMissionState : ::System::Int32
 	{

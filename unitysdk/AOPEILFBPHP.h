@@ -3,7 +3,7 @@
 class EANJILGOKBE;
 class GBJHJNNIFMB;
 
-inline static constexpr unsigned int AOPEILFBPHP_TypeDefinitionIndex = 73428;
+inline static constexpr unsigned int AOPEILFBPHP_TypeDefinitionIndex = 74639;
 
 	struct alignas(8) AOPEILFBPHP
 	{

@@ -8,12 +8,12 @@ namespace RPG::GameCore { class FormationData; }
 namespace RPG::GameCore { class LocationData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FORMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F4F10)
-#define RPG_GAMECORE_FORMATIONDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F4B90)
+#define RPG_GAMECORE_FORMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78A610)
+#define RPG_GAMECORE_FORMATIONDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78A290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FormationData_TypeDefinitionIndex = 17300;
+	inline static constexpr unsigned int FormationData_TypeDefinitionIndex = 17917;
 
 	class FormationData : public ::RPG::GameCore::JsonConfig
 	{

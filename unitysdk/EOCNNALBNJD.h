@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EOCNNALBNJD_TypeDefinitionIndex = 14553;
+inline static constexpr unsigned int EOCNNALBNJD_TypeDefinitionIndex = 14919;
 
 	enum class EOCNNALBNJD : ::System::Int32
 	{

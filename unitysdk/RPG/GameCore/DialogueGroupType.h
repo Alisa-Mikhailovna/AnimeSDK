@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DialogueGroupType_TypeDefinitionIndex = 14434;
+	inline static constexpr unsigned int DialogueGroupType_TypeDefinitionIndex = 14800;
 
 	enum class DialogueGroupType : ::System::Int32
 	{

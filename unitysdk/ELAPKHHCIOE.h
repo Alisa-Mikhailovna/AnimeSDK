@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ELAPKHHCIOE_TypeDefinitionIndex = 42596;
+inline static constexpr unsigned int ELAPKHHCIOE_TypeDefinitionIndex = 43241;
 
 	class ELAPKHHCIOE
 	{

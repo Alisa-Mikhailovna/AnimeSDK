@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class RedDotGraphConfig; }
 
-#define GGDOIOHKOGJ_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1693D700)
-#define GGDOIOHKOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1693D7A0)
+#define GGDOIOHKOGJ_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1748F0C0)
+#define GGDOIOHKOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1748F140)
 
-inline static constexpr unsigned int GGDOIOHKOGJ_TypeDefinitionIndex = 81941;
+inline static constexpr unsigned int GGDOIOHKOGJ_TypeDefinitionIndex = 83850;
 
 	class GGDOIOHKOGJ : public ::System::Object
 	{

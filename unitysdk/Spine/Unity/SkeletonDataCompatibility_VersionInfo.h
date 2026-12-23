@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define SPINE_UNITY_SKELETONDATACOMPATIBILITY_VERSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFC3660)
+#define SPINE_UNITY_SKELETONDATACOMPATIBILITY_VERSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x20EBEB70)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonDataCompatibility_VersionInfo_TypeDefinitionIndex = 46080;
+	inline static constexpr unsigned int SkeletonDataCompatibility_VersionInfo_TypeDefinitionIndex = 46908;
 
 	class SkeletonDataCompatibility_VersionInfo : public ::System::Object
 	{

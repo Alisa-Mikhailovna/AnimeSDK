@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetActivityTelevisionBuffInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PNLCCIFGICC_CTOR_OFFSET UNITYSDK_OFFSET(0xCC7F1A0)
-#define PNLCCIFGICC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC7F1D0)
+#define PNLCCIFGICC_CTOR_OFFSET UNITYSDK_OFFSET(0xD4AAFB0)
+#define PNLCCIFGICC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4AAFE0)
 
-inline static constexpr unsigned int PNLCCIFGICC_TypeDefinitionIndex = 56522;
+inline static constexpr unsigned int PNLCCIFGICC_TypeDefinitionIndex = 57651;
 
 	class PNLCCIFGICC
 	{

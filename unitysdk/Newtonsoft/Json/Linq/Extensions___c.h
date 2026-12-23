@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D53A5E0)
-#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D53A620)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E379730)
+#define NEWTONSOFT_JSON_LINQ_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E379770)
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int Extensions___c_TypeDefinitionIndex = 9774;
+	inline static constexpr unsigned int Extensions___c_TypeDefinitionIndex = 9903;
 
 	class Extensions___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Newtonsoft.Json.Linq", "<>c")->GetStaticField(0x2BAA0);
+			return (::System::Object**)UnitySDK::FromName("Newtonsoft.Json.Linq", "<>c")->GetStaticField(0x2B8C0);
 		}
 
 		static ::System::Void _cctor()

@@ -5,18 +5,18 @@ class EJHONGHJCNB;
 class FCOEMCEDLNL;
 class FHJKNCMMMON;
 
-#define EJHONGHJCNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF63940)
-#define EJHONGHJCNB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF63750)
+#define EJHONGHJCNB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDDE980)
+#define EJHONGHJCNB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDDE790)
 
-inline static constexpr unsigned int EJHONGHJCNB_TypeDefinitionIndex = 12041;
+inline static constexpr unsigned int EJHONGHJCNB_TypeDefinitionIndex = 12404;
 
 	class EJHONGHJCNB : public ::System::Object
 	{
 	public:
 		::FHJKNCMMMON* BBFOLEOPPPL; // 0x10
-		::System::UInt32 PHFMCACHFIJ; // 0x18
-		::System::UInt32 LNKOLCOBLMO; // 0x1C
-		::System::Int32 KBDAHAAAIBO; // 0x20
+		::System::Int32 KBDAHAAAIBO; // 0x18
+		::System::UInt32 PHFMCACHFIJ; // 0x1C
+		::System::UInt32 LNKOLCOBLMO; // 0x20
 		::System::UInt32 PFDHNIJBGKO; // 0x24
 		::System::Void _ctor()
 		{

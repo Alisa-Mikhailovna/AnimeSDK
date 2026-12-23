@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class AlleyPackGoodItemConfig; }
 
-#define JLBNMIJCNNI_CTOR_OFFSET UNITYSDK_OFFSET(0xBA5BFE0)
+#define JLBNMIJCNNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC149690)
 
-inline static constexpr unsigned int JLBNMIJCNNI_TypeDefinitionIndex = 76254;
+inline static constexpr unsigned int JLBNMIJCNNI_TypeDefinitionIndex = 77498;
 
 	class JLBNMIJCNNI : public ::System::Object
 	{

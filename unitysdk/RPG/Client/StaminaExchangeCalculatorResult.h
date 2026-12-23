@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_STAMINAEXCHANGECALCULATORRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xEBD3050)
+#define RPG_CLIENT_STAMINAEXCHANGECALCULATORRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xF54C0B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StaminaExchangeCalculatorResult_TypeDefinitionIndex = 67669;
+	inline static constexpr unsigned int StaminaExchangeCalculatorResult_TypeDefinitionIndex = 68861;
 
 	class StaminaExchangeCalculatorResult : public ::System::Object
 	{
 	public:
 		::System::UInt32 FuelItemNum; // 0x10
-		::System::UInt32 FuelItemID; // 0x14
-		::System::UInt32 ReserveStaminaNum; // 0x18
+		::System::UInt32 ReserveStaminaNum; // 0x14
+		::System::UInt32 FuelItemID; // 0x18
 		::System::UInt32 StaminaNum; // 0x1C
 		::System::Boolean IsEnough; // 0x20
 		::System::Void _ctor()

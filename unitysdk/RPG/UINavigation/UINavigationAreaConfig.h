@@ -5,11 +5,11 @@
 #include "unitysdk/RPG/UINavigation/UINavigationArea_StartCorner.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_UINAVIGATION_UINAVIGATIONAREACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF35E3B0)
+#define RPG_UINAVIGATION_UINAVIGATIONAREACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD2AD70)
 
 namespace RPG::UINavigation
 {
-	inline static constexpr unsigned int UINavigationAreaConfig_TypeDefinitionIndex = 52822;
+	inline static constexpr unsigned int UINavigationAreaConfig_TypeDefinitionIndex = 53911;
 
 	class UINavigationAreaConfig : public ::System::Object
 	{

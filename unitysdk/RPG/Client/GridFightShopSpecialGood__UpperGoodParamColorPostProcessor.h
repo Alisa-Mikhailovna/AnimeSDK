@@ -7,12 +7,12 @@ class FIMAFJNMOGM;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_GRIDFIGHTSHOPSPECIALGOOD__UPPERGOODPARAMCOLORPOSTPROCESSOR_CTOR_OFFSET UNITYSDK_OFFSET(0xDC7FD40)
-#define RPG_CLIENT_GRIDFIGHTSHOPSPECIALGOOD__UPPERGOODPARAMCOLORPOSTPROCESSOR_POSTPROCESS_OFFSET UNITYSDK_OFFSET(0xDC7FE60)
+#define RPG_CLIENT_GRIDFIGHTSHOPSPECIALGOOD__UPPERGOODPARAMCOLORPOSTPROCESSOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE6207E0)
+#define RPG_CLIENT_GRIDFIGHTSHOPSPECIALGOOD__UPPERGOODPARAMCOLORPOSTPROCESSOR_POSTPROCESS_OFFSET UNITYSDK_OFFSET(0xE6207F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightShopSpecialGood__UpperGoodParamColorPostProcessor_TypeDefinitionIndex = 66949;
+	inline static constexpr unsigned int GridFightShopSpecialGood__UpperGoodParamColorPostProcessor_TypeDefinitionIndex = 68142;
 
 	class GridFightShopSpecialGood__UpperGoodParamColorPostProcessor : public ::System::Object
 	{

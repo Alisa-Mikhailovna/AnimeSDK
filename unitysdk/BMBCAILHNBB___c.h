@@ -6,41 +6,41 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define BMBCAILHNBB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC41C0C0)
-#define BMBCAILHNBB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC41C100)
-#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_0_OFFSET UNITYSDK_OFFSET(0xC41C110)
-#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_1_OFFSET UNITYSDK_OFFSET(0xC41C180)
-#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_3_OFFSET UNITYSDK_OFFSET(0xC41C200)
-#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_4_OFFSET UNITYSDK_OFFSET(0xC41C220)
+#define BMBCAILHNBB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAF8AA0)
+#define BMBCAILHNBB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF8AE0)
+#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_0_OFFSET UNITYSDK_OFFSET(0xCAF8AF0)
+#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_1_OFFSET UNITYSDK_OFFSET(0xCAF8B60)
+#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_3_OFFSET UNITYSDK_OFFSET(0xCAF8BE0)
+#define BMBCAILHNBB___C__SORTWEAPONLIST_B__1_4_OFFSET UNITYSDK_OFFSET(0xCAF8C00)
 
-inline static constexpr unsigned int BMBCAILHNBB___c_TypeDefinitionIndex = 54742;
+inline static constexpr unsigned int BMBCAILHNBB___c_TypeDefinitionIndex = 55871;
 
 	class BMBCAILHNBB___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__1_3()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x717F0);
-		}
-
-		static ::System::Func_2<::System::Object*, ::RPG::GameCore::EvolveBuildGearEquipInfo*>** StaticGet___9__1_4()
-		{
-			return (::System::Func_2<::System::Object*, ::RPG::GameCore::EvolveBuildGearEquipInfo*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x717F8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x639C0);
 		}
 
 		static ::System::Func_2<::System::Object*, ::System::Boolean>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71800);
+			return (::System::Func_2<::System::Object*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x639C8);
+		}
+
+		static ::System::Func_2<::System::Object*, ::RPG::GameCore::EvolveBuildGearEquipInfo*>** StaticGet___9__1_4()
+		{
+			return (::System::Func_2<::System::Object*, ::RPG::GameCore::EvolveBuildGearEquipInfo*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x639D0);
 		}
 
 		static ::System::Func_3<::RPG::GameCore::EvolveBuildGearEquipInfo*, ::System::Int32, ::System::Object*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_3<::RPG::GameCore::EvolveBuildGearEquipInfo*, ::System::Int32, ::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71808);
+			return (::System::Func_3<::RPG::GameCore::EvolveBuildGearEquipInfo*, ::System::Int32, ::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x639D8);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::Object*, ::System::Int32>** StaticGet___9__1_3()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71810);
+			return (::System::Func_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x639E0);
 		}
 
 		static ::System::Void _cctor()

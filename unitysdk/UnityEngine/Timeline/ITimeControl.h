@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ITimeControl_TypeDefinitionIndex = 39775;
+	inline static constexpr unsigned int ITimeControl_TypeDefinitionIndex = 40434;
 
 	class ITimeControl
 	{

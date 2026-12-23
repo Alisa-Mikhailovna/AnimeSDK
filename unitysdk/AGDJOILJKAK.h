@@ -7,9 +7,9 @@ class MEIJGMHFPLB;
 class NDDFLGNNMDK;
 class PEEDLCHFAFL;
 
-#define AGDJOILJKAK_GGJGNNDGOPJ_OFFSET UNITYSDK_OFFSET(0xD5DCF10)
+#define AGDJOILJKAK_GGJGNNDGOPJ_OFFSET UNITYSDK_OFFSET(0xF55B740)
 
-inline static constexpr unsigned int AGDJOILJKAK_TypeDefinitionIndex = 79377;
+inline static constexpr unsigned int AGDJOILJKAK_TypeDefinitionIndex = 80622;
 
 	class AGDJOILJKAK : public ::System::Object
 	{

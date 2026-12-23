@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TimeRewindEntityAnimOverride; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TIMEREWINDENTITYANIMOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE37200)
-#define RPG_GAMECORE_TIMEREWINDENTITYANIMOVERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE37060)
+#define RPG_GAMECORE_TIMEREWINDENTITYANIMOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE11B0)
+#define RPG_GAMECORE_TIMEREWINDENTITYANIMOVERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCE1010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimeRewindEntityAnimOverride_TypeDefinitionIndex = 17750;
+	inline static constexpr unsigned int TimeRewindEntityAnimOverride_TypeDefinitionIndex = 18370;
 
 	class TimeRewindEntityAnimOverride : public ::RPG::GameCore::JsonConfig
 	{

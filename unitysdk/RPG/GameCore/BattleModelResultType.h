@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleModelResultType_TypeDefinitionIndex = 54874;
+	inline static constexpr unsigned int BattleModelResultType_TypeDefinitionIndex = 56003;
 
 	enum class BattleModelResultType : ::System::Int32
 	{

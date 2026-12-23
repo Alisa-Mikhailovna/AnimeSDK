@@ -9,87 +9,87 @@ class IJFIHJJPHNA;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define EGDGOMKKEJI_AKPBOOEELBC_OFFSET UNITYSDK_OFFSET(0x1D77F810)
-#define EGDGOMKKEJI_BHEMCMFHINL_OFFSET UNITYSDK_OFFSET(0x1D77F5A0)
-#define EGDGOMKKEJI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D77FC50)
-#define EGDGOMKKEJI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D75D250)
-#define EGDGOMKKEJI_EFKCHBJPNCE_OFFSET UNITYSDK_OFFSET(0x1D77E370)
-#define EGDGOMKKEJI_ENNKDANHLCH_OFFSET UNITYSDK_OFFSET(0x1D77F140)
-#define EGDGOMKKEJI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1D76A470)
-#define EGDGOMKKEJI_GET_ABILITYTARGETENTITY_OFFSET UNITYSDK_OFFSET(0x1D77DCC0)
-#define EGDGOMKKEJI_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1D77DC90)
-#define EGDGOMKKEJI_GET_OWNER_OFFSET UNITYSDK_OFFSET(0x1D77DCA0)
-#define EGDGOMKKEJI_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0x1D77DCB0)
-#define EGDGOMKKEJI_HFDHNPKKBBJ_OFFSET UNITYSDK_OFFSET(0x1D77F480)
-#define EGDGOMKKEJI_KKILBCEMLOI_OFFSET UNITYSDK_OFFSET(0x1D77E680)
-#define EGDGOMKKEJI_LFOCGKOJIGB_OFFSET UNITYSDK_OFFSET(0x1D77DEE0)
-#define EGDGOMKKEJI_LGICBGOHKNE_OFFSET UNITYSDK_OFFSET(0x1D77F510)
-#define EGDGOMKKEJI_LOHICDMHPBJ_OFFSET UNITYSDK_OFFSET(0x1D77EEA0)
-#define EGDGOMKKEJI_MAMCGFMOFIK_OFFSET UNITYSDK_OFFSET(0x1D77EAF0)
-#define EGDGOMKKEJI_NAFJICONCNI_OFFSET UNITYSDK_OFFSET(0x1D76F460)
-#define EGDGOMKKEJI_NHIILBAILML_OFFSET UNITYSDK_OFFSET(0x1D77F3F0)
-#define EGDGOMKKEJI_PHCOMCAIDOL_OFFSET UNITYSDK_OFFSET(0x1D77EB80)
-#define EGDGOMKKEJI_PMNNDDAPAPB_OFFSET UNITYSDK_OFFSET(0x1D77DCE0)
-#define EGDGOMKKEJI_SET_ABILITYTARGETENTITY_OFFSET UNITYSDK_OFFSET(0x1D77DCD0)
+#define EGDGOMKKEJI_AKPBOOEELBC_OFFSET UNITYSDK_OFFSET(0x1E5C2890)
+#define EGDGOMKKEJI_BHEMCMFHINL_OFFSET UNITYSDK_OFFSET(0x1E5C2620)
+#define EGDGOMKKEJI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E5C2CD0)
+#define EGDGOMKKEJI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5A02B0)
+#define EGDGOMKKEJI_EFKCHBJPNCE_OFFSET UNITYSDK_OFFSET(0x1E5C13F0)
+#define EGDGOMKKEJI_ENNKDANHLCH_OFFSET UNITYSDK_OFFSET(0x1E5C21C0)
+#define EGDGOMKKEJI_GET_ABILITYTARGETENTITY_OFFSET UNITYSDK_OFFSET(0x1E5C0D40)
+#define EGDGOMKKEJI_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1E5C0D10)
+#define EGDGOMKKEJI_GET_OWNER_OFFSET UNITYSDK_OFFSET(0x1E5C0D20)
+#define EGDGOMKKEJI_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0x1E5C0D30)
+#define EGDGOMKKEJI_HFDHNPKKBBJ_OFFSET UNITYSDK_OFFSET(0x1E5C2500)
+#define EGDGOMKKEJI_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E5AD4D0)
+#define EGDGOMKKEJI_KKILBCEMLOI_OFFSET UNITYSDK_OFFSET(0x1E5C1700)
+#define EGDGOMKKEJI_LFOCGKOJIGB_OFFSET UNITYSDK_OFFSET(0x1E5C0F60)
+#define EGDGOMKKEJI_LGICBGOHKNE_OFFSET UNITYSDK_OFFSET(0x1E5C2590)
+#define EGDGOMKKEJI_LOHICDMHPBJ_OFFSET UNITYSDK_OFFSET(0x1E5C1F20)
+#define EGDGOMKKEJI_MAMCGFMOFIK_OFFSET UNITYSDK_OFFSET(0x1E5C1B70)
+#define EGDGOMKKEJI_NAFJICONCNI_OFFSET UNITYSDK_OFFSET(0x1E5B24C0)
+#define EGDGOMKKEJI_NHIILBAILML_OFFSET UNITYSDK_OFFSET(0x1E5C2470)
+#define EGDGOMKKEJI_PHCOMCAIDOL_OFFSET UNITYSDK_OFFSET(0x1E5C1C00)
+#define EGDGOMKKEJI_PMNNDDAPAPB_OFFSET UNITYSDK_OFFSET(0x1E5C0D60)
+#define EGDGOMKKEJI_SET_ABILITYTARGETENTITY_OFFSET UNITYSDK_OFFSET(0x1E5C0D50)
 
-inline static constexpr unsigned int EGDGOMKKEJI_TypeDefinitionIndex = 37320;
+inline static constexpr unsigned int EGDGOMKKEJI_TypeDefinitionIndex = 37980;
 
 	class EGDGOMKKEJI : public ::System::Object
 	{
 	public:
-		::BPHJOOGJPKD* _Instance_k__BackingField; // 0x10
-		::Il2CppArray<::RPG::GameCore::FixPoint>* _ParamList_k__BackingField; // 0x18
-		::IJFIHJJPHNA* _Owner_k__BackingField; // 0x20
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::StringHash, ::RPG::GameCore::FixPoint>* ADGCHLFGGGB; // 0x28
-		::IJFIHJJPHNA* _AbilityTargetEntity_k__BackingField; // 0x30
-		static ::RPG::GameCore::StringHash* StaticGet_GMBCFNFKDLK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15260);
-		}
-
+		::IJFIHJJPHNA* _Owner_k__BackingField; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::StringHash, ::RPG::GameCore::FixPoint>* ADGCHLFGGGB; // 0x18
+		::BPHJOOGJPKD* _Instance_k__BackingField; // 0x20
+		::IJFIHJJPHNA* _AbilityTargetEntity_k__BackingField; // 0x28
+		::Il2CppArray<::RPG::GameCore::FixPoint>* _ParamList_k__BackingField; // 0x30
 		static ::RPG::GameCore::StringHash* StaticGet_LBNKCOEFJKG()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15264);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11720);
 		}
 
-		static ::RPG::GameCore::StringHash* StaticGet_DOLMNCLFKIE()
+		static ::RPG::GameCore::StringHash* StaticGet_GMBCFNFKDLK()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15268);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11724);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_AEMNJPLONOB()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x1526C);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11728);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_PMHDIGAKEEN()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15270);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_BOLHCIBPOMG()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15274);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_GOFPMAECICK()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15278);
-		}
-
-		static ::RPG::GameCore::StringHash* StaticGet_ONHCEJLJHAC()
-		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x1527C);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x1172C);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_KBHKLKIMAOH()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15280);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11730);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_ONHCEJLJHAC()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11734);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_DOLMNCLFKIE()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11738);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_GOFPMAECICK()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x1173C);
 		}
 
 		static ::RPG::GameCore::StringHash* StaticGet_MDOAJGBBOOI()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x15284);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11740);
+		}
+
+		static ::RPG::GameCore::StringHash* StaticGet_BOLHCIBPOMG()
+		{
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "EGDGOMKKEJI")->GetStaticField(0x11744);
 		}
 
 		::System::Void _ctor(::BPHJOOGJPKD* a1, ::IJFIHJJPHNA* a2, ::Il2CppArray<::RPG::GameCore::FixPoint>* a3)
@@ -192,9 +192,9 @@ inline static constexpr unsigned int EGDGOMKKEJI_TypeDefinitionIndex = 37320;
 			return ((::RPG::GameCore::FixPoint(*)(::PVOID, ::RPG::GameCore::StringHash))((::PBYTE)hIl2Cpp + EGDGOMKKEJI_AKPBOOEELBC_OFFSET))(this, a1);
 		}
 
-		::RPG::GameCore::FixPoint Evaluate(::RPG::GameCore::DynamicFloat* a1)
+		::RPG::GameCore::FixPoint KFGJEKJHIMB(::RPG::GameCore::DynamicFloat* a1)
 		{
-			return ((::RPG::GameCore::FixPoint(*)(::PVOID, ::RPG::GameCore::DynamicFloat*))((::PBYTE)hIl2Cpp + EGDGOMKKEJI_EVALUATE_OFFSET))(this, a1);
+			return ((::RPG::GameCore::FixPoint(*)(::PVOID, ::RPG::GameCore::DynamicFloat*))((::PBYTE)hIl2Cpp + EGDGOMKKEJI_KFGJEKJHIMB_OFFSET))(this, a1);
 		}
 
 		::HBAHBGCOOML* NAFJICONCNI()

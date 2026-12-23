@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerDialogueEvent; }
 
-#define LBEGLKNAMAG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE8BCD0)
-#define LBEGLKNAMAG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE8BCE0)
-#define LBEGLKNAMAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE8BD20)
-#define LBEGLKNAMAG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE8BD70)
-#define LBEGLKNAMAG_TICK_OFFSET UNITYSDK_OFFSET(0xBE8BDC0)
+#define LBEGLKNAMAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C4440)
+#define LBEGLKNAMAG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC5C4450)
+#define LBEGLKNAMAG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5C4490)
+#define LBEGLKNAMAG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC5C44E0)
+#define LBEGLKNAMAG_TICK_OFFSET UNITYSDK_OFFSET(0xC5C4530)
 
-inline static constexpr unsigned int LBEGLKNAMAG_TypeDefinitionIndex = 60045;
+inline static constexpr unsigned int LBEGLKNAMAG_TypeDefinitionIndex = 61181;
 
 	class LBEGLKNAMAG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TriggerDialogueEvent* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TriggerDialogueEvent* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerDialogueEvent* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerDialogueEvent*))((::PBYTE)hIl2Cpp + LBEGLKNAMAG_CTOR_OFFSET))(this, a1, a2);

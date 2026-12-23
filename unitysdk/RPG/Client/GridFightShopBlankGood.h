@@ -4,12 +4,12 @@
 #include "unitysdk/RPG/Client/GridFightShopGoodType.h"
 class HDEIAANGMDB;
 
-#define RPG_CLIENT_GRIDFIGHTSHOPBLANKGOOD_CTOR_OFFSET UNITYSDK_OFFSET(0xDC7B440)
-#define RPG_CLIENT_GRIDFIGHTSHOPBLANKGOOD_GET_GOODTYPE_OFFSET UNITYSDK_OFFSET(0xDC7B460)
+#define RPG_CLIENT_GRIDFIGHTSHOPBLANKGOOD_CTOR_OFFSET UNITYSDK_OFFSET(0xE61D4B0)
+#define RPG_CLIENT_GRIDFIGHTSHOPBLANKGOOD_GET_GOODTYPE_OFFSET UNITYSDK_OFFSET(0xE61D4D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightShopBlankGood_TypeDefinitionIndex = 66953;
+	inline static constexpr unsigned int GridFightShopBlankGood_TypeDefinitionIndex = 68146;
 
 	class GridFightShopBlankGood : public ::RPG::Client::GridFightShopGood
 	{

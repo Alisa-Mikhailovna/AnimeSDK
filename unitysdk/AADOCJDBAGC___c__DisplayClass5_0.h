@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class JPKFKDGPDLJ_KEGCODDOJDF;
+class JPKFKDGPDLJ_GMAKHOBGGPH;
 class KAKADGHNMFK;
 
-#define AADOCJDBAGC___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB725680)
-#define AADOCJDBAGC___C__DISPLAYCLASS5_0___STATISTICDEATH_B__0_OFFSET UNITYSDK_OFFSET(0xB725760)
+#define AADOCJDBAGC___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA6E6C0)
+#define AADOCJDBAGC___C__DISPLAYCLASS5_0___STATISTICDEATH_B__0_OFFSET UNITYSDK_OFFSET(0xBA6E7A0)
 
-inline static constexpr unsigned int AADOCJDBAGC___c__DisplayClass5_0_TypeDefinitionIndex = 80339;
+inline static constexpr unsigned int AADOCJDBAGC___c__DisplayClass5_0_TypeDefinitionIndex = 81920;
 
 	class AADOCJDBAGC___c__DisplayClass5_0 : public ::System::Object
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int AADOCJDBAGC___c__DisplayClass5_0_TypeDefini
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AADOCJDBAGC___C__DISPLAYCLASS5_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Boolean __StatisticDeath_b__0(::JPKFKDGPDLJ_KEGCODDOJDF* a1)
+		::System::Boolean __StatisticDeath_b__0(::JPKFKDGPDLJ_GMAKHOBGGPH* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::JPKFKDGPDLJ_KEGCODDOJDF*))((::PBYTE)hIl2Cpp + AADOCJDBAGC___C__DISPLAYCLASS5_0___STATISTICDEATH_B__0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::JPKFKDGPDLJ_GMAKHOBGGPH*))((::PBYTE)hIl2Cpp + AADOCJDBAGC___C__DISPLAYCLASS5_0___STATISTICDEATH_B__0_OFFSET))(this, a1);
 		}
 
 	};

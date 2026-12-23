@@ -1,0 +1,31 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+namespace MiHoYo::SDK { class NetworkResponseModelEx; }
+namespace MiHoYo::SDK::Common::OS { class AgeGatePayValidationManager; }
+namespace MiHoYo::SDK::UI::OS { class IAgeGateParentalPermissionDialog; }
+
+#define MIHOYO_SDK_COMMON_OS_AGEGATEPAYVALIDATIONMANAGER___C__DISPLAYCLASS53_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF3860)
+#define MIHOYO_SDK_COMMON_OS_AGEGATEPAYVALIDATIONMANAGER___C__DISPLAYCLASS53_0__ONPARENTALCONSENTEMAILSENT_B__0_OFFSET UNITYSDK_OFFSET(0x1DBF4D80)
+
+namespace MiHoYo::SDK::Common::OS
+{
+	inline static constexpr unsigned int AgeGatePayValidationManager___c__DisplayClass53_0_TypeDefinitionIndex = 8947;
+
+	class AgeGatePayValidationManager___c__DisplayClass53_0 : public ::System::Object
+	{
+	public:
+		::MiHoYo::SDK::Common::OS::AgeGatePayValidationManager* __4__this; // 0x10
+		::MiHoYo::SDK::UI::OS::IAgeGateParentalPermissionDialog* dialog; // 0x18
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_COMMON_OS_AGEGATEPAYVALIDATIONMANAGER___C__DISPLAYCLASS53_0_CTOR_OFFSET))(this);
+		}
+
+		::System::Void _OnParentalConsentEmailSent_b__0(::MiHoYo::SDK::NetworkResponseModelEx* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::MiHoYo::SDK::NetworkResponseModelEx*))((::PBYTE)hIl2Cpp + MIHOYO_SDK_COMMON_OS_AGEGATEPAYVALIDATIONMANAGER___C__DISPLAYCLASS53_0__ONPARENTALCONSENTEMAILSENT_B__0_OFFSET))(this, a1);
+		}
+
+	};
+}

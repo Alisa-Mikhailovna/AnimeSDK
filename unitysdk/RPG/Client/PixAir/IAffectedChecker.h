@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int IAffectedChecker_TypeDefinitionIndex = 82086;
+	inline static constexpr unsigned int IAffectedChecker_TypeDefinitionIndex = 83997;
 
 	class IAffectedChecker
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/MLKDDLHNNHH.h"
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define KNOBILGOMNE_CTOR_OFFSET UNITYSDK_OFFSET(0xBDDCB80)
-#define KNOBILGOMNE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xBDDCB10)
+#define KNOBILGOMNE_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E6CB0)
+#define KNOBILGOMNE_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC4E6C40)
 
-inline static constexpr unsigned int KNOBILGOMNE_TypeDefinitionIndex = 78581;
+inline static constexpr unsigned int KNOBILGOMNE_TypeDefinitionIndex = 79826;
 
 	class KNOBILGOMNE : public ::MLKDDLHNNHH
 	{

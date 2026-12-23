@@ -3,7 +3,7 @@
 
 namespace Coffee::UIExtensions
 {
-	inline static constexpr unsigned int UIParticle_PositionMode_TypeDefinitionIndex = 40866;
+	inline static constexpr unsigned int UIParticle_PositionMode_TypeDefinitionIndex = 41524;
 
 	enum class UIParticle_PositionMode : ::System::Int32
 	{

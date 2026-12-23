@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterEnergyBarNumColor_TypeDefinitionIndex = 25247;
+	inline static constexpr unsigned int MonsterEnergyBarNumColor_TypeDefinitionIndex = 25904;
 
 	enum class MonsterEnergyBarNumColor : ::System::Int32
 	{

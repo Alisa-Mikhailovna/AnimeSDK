@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LMCPKMHMLFA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABCE40)
+#define LMCPKMHMLFA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90D070)
 
-inline static constexpr unsigned int LMCPKMHMLFA_TypeDefinitionIndex = 43136;
+inline static constexpr unsigned int LMCPKMHMLFA_TypeDefinitionIndex = 43784;
 
 	class LMCPKMHMLFA : public ::System::Object
 	{

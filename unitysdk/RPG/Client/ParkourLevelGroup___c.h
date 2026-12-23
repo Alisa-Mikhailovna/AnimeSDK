@@ -5,31 +5,31 @@ namespace RPG::Client { class ParkourLevel; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_PARKOURLEVELGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE4DC470)
-#define RPG_CLIENT_PARKOURLEVELGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE4DC4B0)
-#define RPG_CLIENT_PARKOURLEVELGROUP___C__GET_HASUNLOCKED_B__16_0_OFFSET UNITYSDK_OFFSET(0xE4DC4C0)
-#define RPG_CLIENT_PARKOURLEVELGROUP___C__GET_ISNEW_B__18_0_OFFSET UNITYSDK_OFFSET(0xE4DC4F0)
+#define RPG_CLIENT_PARKOURLEVELGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE931F0)
+#define RPG_CLIENT_PARKOURLEVELGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEE93230)
+#define RPG_CLIENT_PARKOURLEVELGROUP___C__GET_HASUNLOCKED_B__16_0_OFFSET UNITYSDK_OFFSET(0xEE93240)
+#define RPG_CLIENT_PARKOURLEVELGROUP___C__GET_ISNEW_B__18_0_OFFSET UNITYSDK_OFFSET(0xEE93270)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParkourLevelGroup___c_TypeDefinitionIndex = 63262;
+	inline static constexpr unsigned int ParkourLevelGroup___c_TypeDefinitionIndex = 64440;
 
 	class ParkourLevelGroup___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::ParkourLevel*, ::System::Boolean>** StaticGet___9__18_0()
 		{
-			return (::System::Func_2<::RPG::Client::ParkourLevel*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x205E0);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x205E8);
+			return (::System::Func_2<::RPG::Client::ParkourLevel*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2C430);
 		}
 
 		static ::System::Func_2<::RPG::Client::ParkourLevel*, ::System::Boolean>** StaticGet___9__16_0()
 		{
-			return (::System::Func_2<::RPG::Client::ParkourLevel*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x205F0);
+			return (::System::Func_2<::RPG::Client::ParkourLevel*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2C438);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2C440);
 		}
 
 		static ::System::Void _cctor()

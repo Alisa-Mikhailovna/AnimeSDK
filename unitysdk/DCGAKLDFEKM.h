@@ -6,17 +6,17 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingFesTargetConfig; }
 namespace System { class String; }
 
-#define DCGAKLDFEKM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEB16D0)
-#define DCGAKLDFEKM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DEB16E0)
-#define DCGAKLDFEKM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEB16A0)
+#define DCGAKLDFEKM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED28910)
+#define DCGAKLDFEKM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED28920)
+#define DCGAKLDFEKM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED288E0)
 
-inline static constexpr unsigned int DCGAKLDFEKM_TypeDefinitionIndex = 21866;
+inline static constexpr unsigned int DCGAKLDFEKM_TypeDefinitionIndex = 22513;
 
 	class DCGAKLDFEKM : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::ChenLingFesTargetConfig* GMJKHCGCNKA; // 0x18
-		::System::String* MNDFOPKBHKP; // 0x20
+		::System::String* MNDFOPKBHKP; // 0x18
+		::RPG::GameCore::ChenLingFesTargetConfig* GMJKHCGCNKA; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DCGAKLDFEKM_CTOR_OFFSET))(this);

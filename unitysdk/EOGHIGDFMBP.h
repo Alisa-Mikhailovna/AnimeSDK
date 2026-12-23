@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define EOGHIGDFMBP_CTOR_OFFSET UNITYSDK_OFFSET(0x164D1AA0)
+#define EOGHIGDFMBP_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA0A30)
 
-inline static constexpr unsigned int EOGHIGDFMBP_TypeDefinitionIndex = 72120;
+inline static constexpr unsigned int EOGHIGDFMBP_TypeDefinitionIndex = 73333;
 
 	class EOGHIGDFMBP : public ::System::Attribute
 	{

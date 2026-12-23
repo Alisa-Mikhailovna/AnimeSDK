@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class TaskContext; }
 
-inline static constexpr unsigned int AJHEPIMIGBG___c__DisplayClass3_0_TypeDefinitionIndex = 56155;
+inline static constexpr unsigned int AJHEPIMIGBG___c__DisplayClass3_0_TypeDefinitionIndex = 57284;
 
 	struct alignas(8) AJHEPIMIGBG___c__DisplayClass3_0
 	{

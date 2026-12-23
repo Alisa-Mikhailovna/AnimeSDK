@@ -4,11 +4,11 @@
 #include "unitysdk/TMPro/TextAlignmentOptions.h"
 #include "unitysdk/UnityEngine/TextAnchor.h"
 
-#define RPG_CLIENT_BOOKDISPLAYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD2139A0)
+#define RPG_CLIENT_BOOKDISPLAYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDB492C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BookDisplayConfig_TypeDefinitionIndex = 68312;
+	inline static constexpr unsigned int BookDisplayConfig_TypeDefinitionIndex = 69504;
 
 	class BookDisplayConfig : public ::System::Object
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JFBHAFJNFIJ_COMPARE_OFFSET UNITYSDK_OFFSET(0xB98EFC0)
-#define JFBHAFJNFIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB98EBE0)
-#define JFBHAFJNFIJ_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xB98EEC0)
-#define JFBHAFJNFIJ_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xB98EC00)
+#define JFBHAFJNFIJ_COMPARE_OFFSET UNITYSDK_OFFSET(0xC072BD0)
+#define JFBHAFJNFIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC0727F0)
+#define JFBHAFJNFIJ_JIGJDOFEJMI_OFFSET UNITYSDK_OFFSET(0xC072AD0)
+#define JFBHAFJNFIJ_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC072810)
 
-inline static constexpr unsigned int JFBHAFJNFIJ_TypeDefinitionIndex = 60454;
+inline static constexpr unsigned int JFBHAFJNFIJ_TypeDefinitionIndex = 61590;
 
 	class JFBHAFJNFIJ
 	{

@@ -7,11 +7,11 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define GHHFHKBJFIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E021C60)
-#define GHHFHKBJFIL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E021C70)
-#define GHHFHKBJFIL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E021C20)
+#define GHHFHKBJFIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA3360)
+#define GHHFHKBJFIL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEA3370)
+#define GHHFHKBJFIL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA3320)
 
-inline static constexpr unsigned int GHHFHKBJFIL_TypeDefinitionIndex = 22729;
+inline static constexpr unsigned int GHHFHKBJFIL_TypeDefinitionIndex = 23376;
 
 	class GHHFHKBJFIL : public ::RPG::GameCore::AdvWaitingEventBase
 	{

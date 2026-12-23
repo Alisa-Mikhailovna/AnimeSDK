@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LALJHJPAMOD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E2C7C30)
-#define LALJHJPAMOD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2C81B0)
-#define LALJHJPAMOD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E2C7DA0)
-#define LALJHJPAMOD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E2C76E0)
-#define LALJHJPAMOD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E2C7970)
-#define LALJHJPAMOD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2C7E40)
-#define LALJHJPAMOD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E2C7E90)
-#define LALJHJPAMOD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2C7C70)
-#define LALJHJPAMOD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E2C7910)
-#define LALJHJPAMOD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E2C7AA0)
-#define LALJHJPAMOD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E2C7D00)
-#define LALJHJPAMOD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E2C7660)
+#define LALJHJPAMOD_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F157EF0)
+#define LALJHJPAMOD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F158470)
+#define LALJHJPAMOD_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F158060)
+#define LALJHJPAMOD_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1579A0)
+#define LALJHJPAMOD_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F157C30)
+#define LALJHJPAMOD_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F158100)
+#define LALJHJPAMOD_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F158150)
+#define LALJHJPAMOD_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F157F30)
+#define LALJHJPAMOD_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F157BD0)
+#define LALJHJPAMOD_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F157D60)
+#define LALJHJPAMOD_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F157FC0)
+#define LALJHJPAMOD_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F157920)
 
-inline static constexpr unsigned int LALJHJPAMOD_TypeDefinitionIndex = 12255;
+inline static constexpr unsigned int LALJHJPAMOD_TypeDefinitionIndex = 12618;
 
 	class LALJHJPAMOD : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0x30A50);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesEffectRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesEffectRow*>**)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0x30A58);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0x3D330);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0x30A60);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0x3D338);
 		}
 
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesEffectRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0xA450);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesEffectRow*>**)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0x3D340);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0xA451);
+			return (::System::Boolean*)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0xE440);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "LALJHJPAMOD")->GetStaticField(0xE441);
 		}
 
 		static ::System::Void _cctor()

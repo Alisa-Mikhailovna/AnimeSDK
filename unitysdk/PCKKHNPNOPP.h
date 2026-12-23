@@ -5,10 +5,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client::LittleGame::ComicDessert { class TransportFlightSettings; }
 
-#define PCKKHNPNOPP_KHJNHDOJDDP_1_OFFSET UNITYSDK_OFFSET(0xC9085D0)
-#define PCKKHNPNOPP_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xC907DC0)
+#define PCKKHNPNOPP_KHJNHDOJDDP_1_OFFSET UNITYSDK_OFFSET(0xD119240)
+#define PCKKHNPNOPP_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xD118A00)
 
-inline static constexpr unsigned int PCKKHNPNOPP_TypeDefinitionIndex = 79746;
+inline static constexpr unsigned int PCKKHNPNOPP_TypeDefinitionIndex = 81327;
 
 	class PCKKHNPNOPP : public ::System::Object
 	{

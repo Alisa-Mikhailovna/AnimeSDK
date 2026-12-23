@@ -4,21 +4,21 @@
 #include "unitysdk/UnityEngine/ProBuilder/Poly2Tri/Orientation.h"
 namespace UnityEngine::ProBuilder::Poly2Tri { class TriangulationPoint; }
 
-#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x20443210)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_INSCANAREA_OFFSET UNITYSDK_OFFSET(0x2043DF70)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_ORIENT2D_OFFSET UNITYSDK_OFFSET(0x2043A680)
-#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_SMARTINCIRCLE_OFFSET UNITYSDK_OFFSET(0x2043F150)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x2133A790)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_INSCANAREA_OFFSET UNITYSDK_OFFSET(0x213354D0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_ORIENT2D_OFFSET UNITYSDK_OFFSET(0x21331BD0)
+#define UNITYENGINE_PROBUILDER_POLY2TRI_TRIANGULATIONUTIL_SMARTINCIRCLE_OFFSET UNITYSDK_OFFSET(0x213366D0)
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int TriangulationUtil_TypeDefinitionIndex = 39685;
+	inline static constexpr unsigned int TriangulationUtil_TypeDefinitionIndex = 40344;
 
 	class TriangulationUtil : public ::System::Object
 	{
 	public:
 		static ::System::Double* StaticGet_EPSILON()
 		{
-			return (::System::Double*)UnitySDK::FromName("UnityEngine.ProBuilder.Poly2Tri", "TriangulationUtil")->GetStaticField(0x560);
+			return (::System::Double*)UnitySDK::FromName("UnityEngine.ProBuilder.Poly2Tri", "TriangulationUtil")->GetStaticField(0x590);
 		}
 
 		static ::System::Void _cctor()

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class MCDOIAPPMBF;
 
-#define IPAKGEMFHCP_LKEDAANNIAL_OFFSET UNITYSDK_OFFSET(0xB851940)
+#define IPAKGEMFHCP_LKEDAANNIAL_OFFSET UNITYSDK_OFFSET(0xBF23820)
 
-inline static constexpr unsigned int IPAKGEMFHCP_TypeDefinitionIndex = 85031;
+inline static constexpr unsigned int IPAKGEMFHCP_TypeDefinitionIndex = 88390;
 
 	class IPAKGEMFHCP : public ::System::Object
 	{

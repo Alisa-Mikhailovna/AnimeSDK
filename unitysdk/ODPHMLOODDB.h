@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int ODPHMLOODDB_TypeDefinitionIndex = 81876;
+inline static constexpr unsigned int ODPHMLOODDB_TypeDefinitionIndex = 83781;
 
 	class ODPHMLOODDB : public ::System::Object
 	{

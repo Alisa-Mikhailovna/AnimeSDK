@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int AUiProgressBar_OPCHIOOKPJE_TypeDefinitionIndex = 48760;
+	inline static constexpr unsigned int AUiProgressBar_OPCHIOOKPJE_TypeDefinitionIndex = 49609;
 
 	enum class AUiProgressBar_OPCHIOOKPJE : ::System::Int32
 	{

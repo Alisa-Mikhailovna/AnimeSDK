@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDialogueConditionEffectConfig; }
 
-#define RPG_GAMECORE_ROGUEDIALOGUECONDITIONEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC113F0)
-#define RPG_GAMECORE_ROGUEDIALOGUECONDITIONEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC113B0)
+#define RPG_GAMECORE_ROGUEDIALOGUECONDITIONEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB8690)
+#define RPG_GAMECORE_ROGUEDIALOGUECONDITIONEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAB8650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDialogueConditionEffectConfig_TypeDefinitionIndex = 19965;
+	inline static constexpr unsigned int RogueDialogueConditionEffectConfig_TypeDefinitionIndex = 20593;
 
 	class RogueDialogueConditionEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_InputField_InputType_TypeDefinitionIndex = 45670;
+	inline static constexpr unsigned int TMP_InputField_InputType_TypeDefinitionIndex = 46498;
 
 	enum class TMP_InputField_InputType : ::System::Int32
 	{

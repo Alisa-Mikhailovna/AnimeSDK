@@ -4,14 +4,14 @@
 class DKNHOGCDNHH;
 namespace System { template <typename T> class Comparison_1; }
 
-inline static constexpr unsigned int KLFNFKJKMLG___O_TypeDefinitionIndex = 42442;
+inline static constexpr unsigned int KLFNFKJKMLG___O_TypeDefinitionIndex = 43087;
 
 	class KLFNFKJKMLG___O : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::DKNHOGCDNHH*>** StaticGet__0___SortAsbManifestItemFunctor()
 		{
-			return (::System::Comparison_1<::DKNHOGCDNHH*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0xA6F0);
+			return (::System::Comparison_1<::DKNHOGCDNHH*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x4DD00);
 		}
 
 	};

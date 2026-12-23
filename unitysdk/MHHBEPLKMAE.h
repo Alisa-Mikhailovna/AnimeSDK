@@ -8,12 +8,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MHHBEPLKMAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EBA00)
-#define MHHBEPLKMAE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC1EBCD0)
-#define MHHBEPLKMAE_FILTER_OFFSET UNITYSDK_OFFSET(0xC1EBC80)
-#define MHHBEPLKMAE_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC1EBA70)
+#define MHHBEPLKMAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC973FD0)
+#define MHHBEPLKMAE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC9742A0)
+#define MHHBEPLKMAE_FILTER_OFFSET UNITYSDK_OFFSET(0xC974250)
+#define MHHBEPLKMAE_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC974040)
 
-inline static constexpr unsigned int MHHBEPLKMAE_TypeDefinitionIndex = 80006;
+inline static constexpr unsigned int MHHBEPLKMAE_TypeDefinitionIndex = 81587;
 
 	class MHHBEPLKMAE
 	{

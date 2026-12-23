@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityTelevisionQuestRow; }
 
-#define RPG_GAMECORE_ACTIVITYTELEVISIONQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E592BB0)
-#define RPG_GAMECORE_ACTIVITYTELEVISIONQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E592500)
+#define RPG_GAMECORE_ACTIVITYTELEVISIONQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42D630)
+#define RPG_GAMECORE_ACTIVITYTELEVISIONQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F42CF40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityTelevisionQuestRow_TypeDefinitionIndex = 12573;
+	inline static constexpr unsigned int ActivityTelevisionQuestRow_TypeDefinitionIndex = 12938;
 
 	class ActivityTelevisionQuestRow : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatTaskConfig_WriteCustomValue_EntityData; }
 
-#define HNJMJBHDOGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7F8C50)
-#define HNJMJBHDOGK_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D7F8C60)
+#define HNJMJBHDOGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E63BC70)
+#define HNJMJBHDOGK_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E63BC80)
 
-inline static constexpr unsigned int HNJMJBHDOGK_TypeDefinitionIndex = 37296;
+inline static constexpr unsigned int HNJMJBHDOGK_TypeDefinitionIndex = 37956;
 
 	class HNJMJBHDOGK : public ::AJBKGPOEBFG
 	{

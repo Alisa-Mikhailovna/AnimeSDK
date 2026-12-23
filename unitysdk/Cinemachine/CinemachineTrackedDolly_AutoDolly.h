@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CINEMACHINE_CINEMACHINETRACKEDDOLLY_AUTODOLLY_CTOR_OFFSET UNITYSDK_OFFSET(0x3059F50)
+#define CINEMACHINE_CINEMACHINETRACKEDDOLLY_AUTODOLLY_CTOR_OFFSET UNITYSDK_OFFSET(0x30826E0)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineTrackedDolly_AutoDolly_TypeDefinitionIndex = 40720;
+	inline static constexpr unsigned int CinemachineTrackedDolly_AutoDolly_TypeDefinitionIndex = 41379;
 
 	struct alignas(4) CinemachineTrackedDolly_AutoDolly
 	{

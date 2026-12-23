@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PERFORMANCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D108510)
+#define MIHOYO_SDK_PERFORMANCEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF50EC0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PerformanceInfo_TypeDefinitionIndex = 7888;
+	inline static constexpr unsigned int PerformanceInfo_TypeDefinitionIndex = 7933;
 
 	class PerformanceInfo : public ::System::Object
 	{

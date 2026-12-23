@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LineupAvatarDynamicParamType_TypeDefinitionIndex = 18285;
+	inline static constexpr unsigned int LineupAvatarDynamicParamType_TypeDefinitionIndex = 18905;
 
 	enum class LineupAvatarDynamicParamType : ::System::Int32
 	{

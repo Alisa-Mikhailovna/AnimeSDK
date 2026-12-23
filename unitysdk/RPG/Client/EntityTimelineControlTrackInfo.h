@@ -4,12 +4,12 @@
 namespace RPG::Client { class EntityTimelineControlNode; }
 namespace RPG::Client { class TimeRewindPathRuntime; }
 
-#define RPG_CLIENT_ENTITYTIMELINECONTROLTRACKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD7BC490)
-#define RPG_CLIENT_ENTITYTIMELINECONTROLTRACKINFO_PAKPBDDBLII_OFFSET UNITYSDK_OFFSET(0xD7BC310)
+#define RPG_CLIENT_ENTITYTIMELINECONTROLTRACKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE1534A0)
+#define RPG_CLIENT_ENTITYTIMELINECONTROLTRACKINFO_PAKPBDDBLII_OFFSET UNITYSDK_OFFSET(0xE153320)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EntityTimelineControlTrackInfo_TypeDefinitionIndex = 65213;
+	inline static constexpr unsigned int EntityTimelineControlTrackInfo_TypeDefinitionIndex = 66397;
 
 	class EntityTimelineControlTrackInfo : public ::System::Object
 	{

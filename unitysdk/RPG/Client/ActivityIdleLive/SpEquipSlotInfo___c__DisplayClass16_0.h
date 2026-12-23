@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::ActivityIdleLive { class SpEquipSlotData; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_SPEQUIPSLOTINFO___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE543F0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_SPEQUIPSLOTINFO___C__DISPLAYCLASS16_0__TRYGETWORNEQUIPBYEQUIPID_B__0_OFFSET UNITYSDK_OFFSET(0xCE556C0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_SPEQUIPSLOTINFO___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD6EE390)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_SPEQUIPSLOTINFO___C__DISPLAYCLASS16_0__TRYGETWORNEQUIPBYEQUIPID_B__0_OFFSET UNITYSDK_OFFSET(0xD6EF2C0)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int SpEquipSlotInfo___c__DisplayClass16_0_TypeDefinitionIndex = 77567;
+	inline static constexpr unsigned int SpEquipSlotInfo___c__DisplayClass16_0_TypeDefinitionIndex = 78811;
 
 	class SpEquipSlotInfo___c__DisplayClass16_0 : public ::System::Object
 	{

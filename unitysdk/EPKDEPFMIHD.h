@@ -16,30 +16,30 @@ namespace System { template <typename T1, typename T2, typename T3> class Action
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define EPKDEPFMIHD_AFOLPEHDGEP_OFFSET UNITYSDK_OFFSET(0x164E9880)
-#define EPKDEPFMIHD_CTOR_OFFSET UNITYSDK_OFFSET(0x164E9DA0)
-#define EPKDEPFMIHD_DAMDMJJKLON_OFFSET UNITYSDK_OFFSET(0x164E8CC0)
-#define EPKDEPFMIHD_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0x164E9200)
-#define EPKDEPFMIHD_EFKLLLLPAJH_OFFSET UNITYSDK_OFFSET(0x164E8CB0)
-#define EPKDEPFMIHD_FFGMGGDEDOD_OFFSET UNITYSDK_OFFSET(0x164E9A70)
-#define EPKDEPFMIHD_FIOOLGJCKLK_OFFSET UNITYSDK_OFFSET(0x164E8F00)
-#define EPKDEPFMIHD_HOKBCNGMDDO_OFFSET UNITYSDK_OFFSET(0x164E9D10)
-#define EPKDEPFMIHD_IOEFCHEEDGC_OFFSET UNITYSDK_OFFSET(0x164E9BF0)
-#define EPKDEPFMIHD_NFOLJPPLKDH_OFFSET UNITYSDK_OFFSET(0x164E9C80)
-#define EPKDEPFMIHD_NLBNJGKAMII_OFFSET UNITYSDK_OFFSET(0x164E8E40)
+#define EPKDEPFMIHD_AFOLPEHDGEP_OFFSET UNITYSDK_OFFSET(0x16FC22B0)
+#define EPKDEPFMIHD_CTOR_OFFSET UNITYSDK_OFFSET(0x16FC27D0)
+#define EPKDEPFMIHD_DAMDMJJKLON_OFFSET UNITYSDK_OFFSET(0x16FC0550)
+#define EPKDEPFMIHD_DLAILGNMFGI_OFFSET UNITYSDK_OFFSET(0x16FC1C30)
+#define EPKDEPFMIHD_EFKLLLLPAJH_OFFSET UNITYSDK_OFFSET(0x16FC0540)
+#define EPKDEPFMIHD_FFGMGGDEDOD_OFFSET UNITYSDK_OFFSET(0x16FC24A0)
+#define EPKDEPFMIHD_FIOOLGJCKLK_OFFSET UNITYSDK_OFFSET(0x16FC1930)
+#define EPKDEPFMIHD_HOKBCNGMDDO_OFFSET UNITYSDK_OFFSET(0x16FC2740)
+#define EPKDEPFMIHD_IOEFCHEEDGC_OFFSET UNITYSDK_OFFSET(0x16FC2620)
+#define EPKDEPFMIHD_NFOLJPPLKDH_OFFSET UNITYSDK_OFFSET(0x16FC26B0)
+#define EPKDEPFMIHD_NLBNJGKAMII_OFFSET UNITYSDK_OFFSET(0x16FC1870)
 
-inline static constexpr unsigned int EPKDEPFMIHD_TypeDefinitionIndex = 54917;
+inline static constexpr unsigned int EPKDEPFMIHD_TypeDefinitionIndex = 56046;
 
 	class EPKDEPFMIHD : public ::GJPFGOGOLBI
 	{
 	public:
 		::RPG::GameCore::GameEntity* KKFCJOJLGCO; // 0x18
-		::System::Action_3<::RPG::GameCore::StringHash, ::System::Nullable_1<::RPG::GameCore::FixPoint>, ::RPG::GameCore::FixPoint>* HPKBJIDDHKH; // 0x20
+		::System::Action_3<::RPG::GameCore::StringHash, ::System::Nullable_1<::RPG::GameCore::FixPoint>, ::RPG::GameCore::FixPoint>* NNDONLIHELA; // 0x20
 		::System::Action_3<::RPG::GameCore::StringHash, ::System::Nullable_1<::RPG::GameCore::FixPoint>, ::RPG::GameCore::FixPoint>* HNOLNCCAEEB; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::GameCore::StringHash, ::RPG::GameCore::DynamicValueContextScope>, ::EKJEHDDDBII*>* MAJIBJBAIHG; // 0x30
-		::System::Action_3<::RPG::GameCore::StringHash, ::System::Nullable_1<::RPG::GameCore::FixPoint>, ::RPG::GameCore::FixPoint>* NNDONLIHELA; // 0x38
-		::System::Action_1<::MNBNFBAMKKI*>* MIJEEJDKJEO; // 0x40
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x48
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
+		::System::Action_1<::MNBNFBAMKKI*>* MIJEEJDKJEO; // 0x38
+		::System::Action_3<::RPG::GameCore::StringHash, ::System::Nullable_1<::RPG::GameCore::FixPoint>, ::RPG::GameCore::FixPoint>* HPKBJIDDHKH; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::GameCore::StringHash, ::RPG::GameCore::DynamicValueContextScope>, ::EKJEHDDDBII*>* MAJIBJBAIHG; // 0x48
 		::System::UInt32 CBPPMDNFIMG; // 0x50
 		::System::Void _ctor()
 		{

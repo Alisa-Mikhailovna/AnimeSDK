@@ -5,17 +5,17 @@ class EGDPGOHKLPI;
 class PDEFOKILHLE;
 namespace System { class String; }
 
-#define MKJKIMJKFKP_CTOR_OFFSET UNITYSDK_OFFSET(0xC2537C0)
-#define MKJKIMJKFKP_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC2536C0)
+#define MKJKIMJKFKP_CTOR_OFFSET UNITYSDK_OFFSET(0xC9E4A40)
+#define MKJKIMJKFKP_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC9E4940)
 
-inline static constexpr unsigned int MKJKIMJKFKP_TypeDefinitionIndex = 61191;
+inline static constexpr unsigned int MKJKIMJKFKP_TypeDefinitionIndex = 62328;
 
 	class MKJKIMJKFKP : public ::System::Object
 	{
 	public:
 		static ::EGDPGOHKLPI** StaticGet_IFCMENDDFIK()
 		{
-			return (::EGDPGOHKLPI**)UnitySDK::FromName("", "MKJKIMJKFKP")->GetStaticField(0x738C0);
+			return (::EGDPGOHKLPI**)UnitySDK::FromName("", "MKJKIMJKFKP")->GetStaticField(0x3E30);
 		}
 
 		::System::Void _ctor()

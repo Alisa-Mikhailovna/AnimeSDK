@@ -5,10 +5,10 @@
 namespace RPG::Client { class LuaUIController; }
 namespace RPG::Client { class MonopolyRandomOptionContentData; }
 
-#define FELMMAJHJLG_CTOR_OFFSET UNITYSDK_OFFSET(0x1663F5E0)
-#define FELMMAJHJLG_TRIGGER_OFFSET UNITYSDK_OFFSET(0x1663F600)
+#define FELMMAJHJLG_CTOR_OFFSET UNITYSDK_OFFSET(0x17167190)
+#define FELMMAJHJLG_TRIGGER_OFFSET UNITYSDK_OFFSET(0x171671B0)
 
-inline static constexpr unsigned int FELMMAJHJLG_TypeDefinitionIndex = 68224;
+inline static constexpr unsigned int FELMMAJHJLG_TypeDefinitionIndex = 69416;
 
 	class FELMMAJHJLG : public ::RPG::Client::MonopolyContentTrigger
 	{

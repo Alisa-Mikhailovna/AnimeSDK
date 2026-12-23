@@ -7,17 +7,17 @@ class FCOEMCEDLNL;
 class GPOKNODKHGL;
 namespace System { class String; }
 
-#define GPOKNODKHGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E056430)
-#define GPOKNODKHGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E056220)
+#define GPOKNODKHGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EED9610)
+#define GPOKNODKHGL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EED9400)
 
-inline static constexpr unsigned int GPOKNODKHGL_TypeDefinitionIndex = 11364;
+inline static constexpr unsigned int GPOKNODKHGL_TypeDefinitionIndex = 11696;
 
 	class GPOKNODKHGL : public ::System::Object
 	{
 	public:
 		::System::String* OOLEAPLDIEA; // 0x10
-		::MAKCGPLBAFI LLBDOPKHHEB; // 0x18
-		::System::UInt32 PHFMCACHFIJ; // 0x1C
+		::System::UInt32 PHFMCACHFIJ; // 0x18
+		::MAKCGPLBAFI LLBDOPKHHEB; // 0x1C
 		::RPG::Client::TextID PEPOHJHNFHF; // 0x20
 		::System::Void _ctor()
 		{

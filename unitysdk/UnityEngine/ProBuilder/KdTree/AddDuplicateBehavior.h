@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder::KdTree
 {
-	inline static constexpr unsigned int AddDuplicateBehavior_TypeDefinitionIndex = 39649;
+	inline static constexpr unsigned int AddDuplicateBehavior_TypeDefinitionIndex = 40308;
 
 	enum class AddDuplicateBehavior : ::System::Int32
 	{

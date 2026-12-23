@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvTrackNpcLockAlert; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FIPBLECCMPO_CTOR_OFFSET UNITYSDK_OFFSET(0x166D26D0)
-#define FIPBLECCMPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166D2700)
+#define FIPBLECCMPO_CTOR_OFFSET UNITYSDK_OFFSET(0x17203FA0)
+#define FIPBLECCMPO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17203FD0)
 
-inline static constexpr unsigned int FIPBLECCMPO_TypeDefinitionIndex = 53618;
+inline static constexpr unsigned int FIPBLECCMPO_TypeDefinitionIndex = 54731;
 
 	class FIPBLECCMPO
 	{

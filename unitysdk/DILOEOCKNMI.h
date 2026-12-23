@@ -6,11 +6,11 @@ class CDEAABODKCP;
 namespace RPG::Client { class GridFightTrailblazeEffect; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DILOEOCKNMI_CTOR_OFFSET UNITYSDK_OFFSET(0xF979990)
-#define DILOEOCKNMI_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0xF9799A0)
-#define DILOEOCKNMI_UPDATEADDROLE_OFFSET UNITYSDK_OFFSET(0xF979C80)
+#define DILOEOCKNMI_CTOR_OFFSET UNITYSDK_OFFSET(0x109EFFB0)
+#define DILOEOCKNMI_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0x109EFFC0)
+#define DILOEOCKNMI_UPDATEADDROLE_OFFSET UNITYSDK_OFFSET(0x109F02A0)
 
-inline static constexpr unsigned int DILOEOCKNMI_TypeDefinitionIndex = 67291;
+inline static constexpr unsigned int DILOEOCKNMI_TypeDefinitionIndex = 68483;
 
 	class DILOEOCKNMI : public ::RPG::Client::GridFightUpdateSummarizer
 	{

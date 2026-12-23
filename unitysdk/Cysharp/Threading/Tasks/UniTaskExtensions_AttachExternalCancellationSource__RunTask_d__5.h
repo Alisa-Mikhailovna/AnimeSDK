@@ -6,14 +6,13 @@
 namespace Cysharp::Threading::Tasks { class UniTaskExtensions_AttachExternalCancellationSource; }
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_ATTACHEXTERNALCANCELLATIONSOURCE__RUNTASK_D__5_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x3EAE5C0)
+#define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_ATTACHEXTERNALCANCELLATIONSOURCE__RUNTASK_D__5_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x3EFD300)
 #define CYSHARP_THREADING_TASKS_UNITASKEXTENSIONS_ATTACHEXTERNALCANCELLATIONSOURCE__RUNTASK_D__5_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x10B0)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskExtensions_AttachExternalCancellationSource__RunTask_d__5_TypeDefinitionIndex = 39332;
+	inline static constexpr unsigned int UniTaskExtensions_AttachExternalCancellationSource__RunTask_d__5_TypeDefinitionIndex = 39991;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5>
 	struct alignas(8) UniTaskExtensions_AttachExternalCancellationSource__RunTask_d__5
 	{
 		::Cysharp::Threading::Tasks::UniTaskExtensions_AttachExternalCancellationSource* __4__this; // 0x10

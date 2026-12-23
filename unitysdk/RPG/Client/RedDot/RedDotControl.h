@@ -3,12 +3,12 @@
 class CHLKFLECHIP;
 class HIKAAGHELPH;
 
-#define RPG_CLIENT_REDDOT_REDDOTCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xE8CC4A0)
-#define RPG_CLIENT_REDDOT_REDDOTCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xE8CBDC0)
+#define RPG_CLIENT_REDDOT_REDDOTCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xF283550)
+#define RPG_CLIENT_REDDOT_REDDOTCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xF282D70)
 
 namespace RPG::Client::RedDot
 {
-	inline static constexpr unsigned int RedDotControl_TypeDefinitionIndex = 81958;
+	inline static constexpr unsigned int RedDotControl_TypeDefinitionIndex = 83869;
 
 	class RedDotControl
 	{

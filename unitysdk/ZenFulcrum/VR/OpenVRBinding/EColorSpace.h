@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EColorSpace_TypeDefinitionIndex = 40145;
+	inline static constexpr unsigned int EColorSpace_TypeDefinitionIndex = 40804;
 
 	enum class EColorSpace : ::System::Int32
 	{

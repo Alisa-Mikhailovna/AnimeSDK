@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PROP_MUSICRHYTHMPROP_CTOR_OFFSET UNITYSDK_OFFSET(0xE78B440)
+#define RPG_CLIENT_PROP_MUSICRHYTHMPROP_CTOR_OFFSET UNITYSDK_OFFSET(0xF140D00)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int MusicRhythmProp_TypeDefinitionIndex = 80917;
+	inline static constexpr unsigned int MusicRhythmProp_TypeDefinitionIndex = 82822;
 
 	class MusicRhythmProp : public ::UnityEngine::MonoBehaviour
 	{

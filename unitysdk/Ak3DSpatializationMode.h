@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int Ak3DSpatializationMode_TypeDefinitionIndex = 45786;
+inline static constexpr unsigned int Ak3DSpatializationMode_TypeDefinitionIndex = 46614;
 
 	enum class Ak3DSpatializationMode : ::System::Int32
 	{

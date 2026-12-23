@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TriggerBattle; }
 
-#define RPG_GAMECORE_TRIGGERBATTLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE57240)
-#define RPG_GAMECORE_TRIGGERBATTLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE57250)
-#define RPG_GAMECORE_TRIGGERBATTLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE57210)
+#define RPG_GAMECORE_TRIGGERBATTLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD01060)
+#define RPG_GAMECORE_TRIGGERBATTLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD01070)
+#define RPG_GAMECORE_TRIGGERBATTLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD01030)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerBattle_TypeDefinitionIndex = 22085;
+	inline static constexpr unsigned int TriggerBattle_TypeDefinitionIndex = 22732;
 
 	class TriggerBattle : public ::RPG::GameCore::TaskConfig
 	{

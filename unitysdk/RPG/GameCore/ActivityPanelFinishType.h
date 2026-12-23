@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityPanelFinishType_TypeDefinitionIndex = 11250;
+	inline static constexpr unsigned int ActivityPanelFinishType_TypeDefinitionIndex = 11582;
 
 	enum class ActivityPanelFinishType : ::System::Int32
 	{

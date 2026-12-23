@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SimulateAvatarLineupConfig; }
 namespace RPG::GameCore { class SimulateLineupConfig; }
 
-#define RPG_GAMECORE_SIMULATELINEUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFC8A0)
-#define RPG_GAMECORE_SIMULATELINEUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECFC7B0)
+#define RPG_GAMECORE_SIMULATELINEUPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC44280)
+#define RPG_GAMECORE_SIMULATELINEUPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC44190)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SimulateLineupConfig_TypeDefinitionIndex = 18305;
+	inline static constexpr unsigned int SimulateLineupConfig_TypeDefinitionIndex = 18925;
 
 	class SimulateLineupConfig : public ::RPG::GameCore::JsonConfig
 	{

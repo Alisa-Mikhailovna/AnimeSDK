@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/ELevelPerformanceType.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/BFOGLEGJOLK.h"
-#include "unitysdk/GELFIFJALFN_LFOBILAOEFG.h"
+#include "unitysdk/GELFIFJALFN_NKBPAOFFPLM.h"
 #include "unitysdk/RPG/GameCore/AdapterEnumerator_2.h"
 #include "unitysdk/System/ValueTuple_3.h"
 class FCOEMCEDLNL;
@@ -16,71 +16,71 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GELFIFJALFN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E012B90)
-#define GELFIFJALFN_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1E012260)
-#define GELFIFJALFN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E0134E0)
-#define GELFIFJALFN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E012F50)
-#define GELFIFJALFN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E012350)
-#define GELFIFJALFN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E012570)
-#define GELFIFJALFN_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1E0121B0)
-#define GELFIFJALFN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E012FB0)
-#define GELFIFJALFN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E013000)
-#define GELFIFJALFN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E012BD0)
-#define GELFIFJALFN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E012500)
-#define GELFIFJALFN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E0127C0)
-#define GELFIFJALFN_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1E012DC0)
-#define GELFIFJALFN_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1E012870)
-#define GELFIFJALFN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E012D60)
-#define GELFIFJALFN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E0122D0)
+#define GELFIFJALFN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EE93430)
+#define GELFIFJALFN_BHDOMIGFBCJ_OFFSET UNITYSDK_OFFSET(0x1EE92B20)
+#define GELFIFJALFN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE93D70)
+#define GELFIFJALFN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EE937E0)
+#define GELFIFJALFN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EE92C10)
+#define GELFIFJALFN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EE92E30)
+#define GELFIFJALFN_HLPLHCPAKNF_OFFSET UNITYSDK_OFFSET(0x1EE92A70)
+#define GELFIFJALFN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EE93840)
+#define GELFIFJALFN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EE93890)
+#define GELFIFJALFN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EE93470)
+#define GELFIFJALFN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EE92DC0)
+#define GELFIFJALFN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EE93080)
+#define GELFIFJALFN_MDDEBCEINEJ_OFFSET UNITYSDK_OFFSET(0x1EE93660)
+#define GELFIFJALFN_OKONOOJEJMJ_OFFSET UNITYSDK_OFFSET(0x1EE93130)
+#define GELFIFJALFN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EE93600)
+#define GELFIFJALFN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EE92B90)
 
-inline static constexpr unsigned int GELFIFJALFN_TypeDefinitionIndex = 14504;
+inline static constexpr unsigned int GELFIFJALFN_TypeDefinitionIndex = 14870;
 
 	class GELFIFJALFN : public ::System::Object
 	{
 	public:
-		static ::OFLIAAOJPJC** StaticGet_MLGLBKACPBD()
+		static ::Il2CppArray<::System::String*>** StaticGet_KGADENKPMFA()
 		{
-			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0xEA90);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0xEA98);
-		}
-
-		static ::System::String** StaticGet_PCJBKGCDGPO()
-		{
-			return (::System::String**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0xEAA0);
-		}
-
-		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceReplayExcludeRow*>** StaticGet_LMHLKOHMNAL()
-		{
-			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceReplayExcludeRow*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0xEAA8);
-		}
-
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0xEAB0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x63390);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::PerformanceReplayExcludeRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::PerformanceReplayExcludeRow*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0xEAB8);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::GameCore::PerformanceReplayExcludeRow*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x63398);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_KGADENKPMFA()
+		static ::System::String** StaticGet_PCJBKGCDGPO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0xEAC0);
+			return (::System::String**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x633A0);
+		}
+
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x633A8);
+		}
+
+		static ::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceReplayExcludeRow*>** StaticGet_LMHLKOHMNAL()
+		{
+			return (::RPG::GameCore::TableLRUCache_2<::System::Object*, ::RPG::GameCore::PerformanceReplayExcludeRow*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x633B0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x633B8);
+		}
+
+		static ::OFLIAAOJPJC** StaticGet_MLGLBKACPBD()
+		{
+			return (::OFLIAAOJPJC**)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x633C0);
 		}
 
 		static ::System::Boolean* StaticGet_GDOFOFOCOLC()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x3080);
+			return (::System::Boolean*)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x14A10);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x3081);
+			return (::System::Boolean*)UnitySDK::FromName("", "GELFIFJALFN")->GetStaticField(0x14A11);
 		}
 
 		static ::System::Void _cctor()
@@ -138,9 +138,9 @@ inline static constexpr unsigned int GELFIFJALFN_TypeDefinitionIndex = 14504;
 			return ((::System::Void(*)(::System::ValueTuple_3<::System::Int32, ::System::Int32, ::System::Byte>, ::RPG::GameCore::PerformanceReplayExcludeRow*))((::PBYTE)hIl2Cpp + GELFIFJALFN_MDDEBCEINEJ_OFFSET))(a1, a2);
 		}
 
-		static ::System::Boolean OKONOOJEJMJ(::GELFIFJALFN_LFOBILAOEFG a1, ::RPG::GameCore::PerformanceReplayExcludeRow* a2)
+		static ::System::Boolean OKONOOJEJMJ(::GELFIFJALFN_NKBPAOFFPLM a1, ::RPG::GameCore::PerformanceReplayExcludeRow* a2)
 		{
-			return ((::System::Boolean(*)(::GELFIFJALFN_LFOBILAOEFG, ::RPG::GameCore::PerformanceReplayExcludeRow*))((::PBYTE)hIl2Cpp + GELFIFJALFN_OKONOOJEJMJ_OFFSET))(a1, a2);
+			return ((::System::Boolean(*)(::GELFIFJALFN_NKBPAOFFPLM, ::RPG::GameCore::PerformanceReplayExcludeRow*))((::PBYTE)hIl2Cpp + GELFIFJALFN_OKONOOJEJMJ_OFFSET))(a1, a2);
 		}
 
 		static ::System::Void PKPJFCDOFML(::System::String* a1)

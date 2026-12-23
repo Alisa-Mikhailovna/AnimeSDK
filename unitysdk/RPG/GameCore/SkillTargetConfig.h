@@ -11,12 +11,12 @@ namespace RPG::GameCore { class SkillTargetConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SKILLTARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED01D90)
-#define RPG_GAMECORE_SKILLTARGETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED00210)
+#define RPG_GAMECORE_SKILLTARGETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC497D0)
+#define RPG_GAMECORE_SKILLTARGETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC47BF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillTargetConfig_TypeDefinitionIndex = 18339;
+	inline static constexpr unsigned int SkillTargetConfig_TypeDefinitionIndex = 18959;
 
 	class SkillTargetConfig : public ::RPG::GameCore::JsonConfig
 	{

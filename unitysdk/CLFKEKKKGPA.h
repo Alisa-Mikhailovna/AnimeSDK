@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CLFKEKKKGPA_CTOR_OFFSET UNITYSDK_OFFSET(0xE0B8260)
-#define CLFKEKKKGPA_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xE0B8290)
+#define CLFKEKKKGPA_CTOR_OFFSET UNITYSDK_OFFSET(0xED4C2D0)
+#define CLFKEKKKGPA_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xED4C300)
 
-inline static constexpr unsigned int CLFKEKKKGPA_TypeDefinitionIndex = 63861;
+inline static constexpr unsigned int CLFKEKKKGPA_TypeDefinitionIndex = 65038;
 
 	class CLFKEKKKGPA : public ::System::Object
 	{

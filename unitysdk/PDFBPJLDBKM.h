@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAutoBlinkMaskRenderer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDFBPJLDBKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC9174C0)
-#define PDFBPJLDBKM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9174F0)
+#define PDFBPJLDBKM_CTOR_OFFSET UNITYSDK_OFFSET(0xD128170)
+#define PDFBPJLDBKM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1281A0)
 
-inline static constexpr unsigned int PDFBPJLDBKM_TypeDefinitionIndex = 57092;
+inline static constexpr unsigned int PDFBPJLDBKM_TypeDefinitionIndex = 58222;
 
 	class PDFBPJLDBKM
 	{

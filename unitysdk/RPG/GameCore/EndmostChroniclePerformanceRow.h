@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EndmostChroniclePerformanceRow; }
 
-#define RPG_GAMECORE_ENDMOSTCHRONICLEPERFORMANCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87F790)
-#define RPG_GAMECORE_ENDMOSTCHRONICLEPERFORMANCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E87F5B0)
+#define RPG_GAMECORE_ENDMOSTCHRONICLEPERFORMANCEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F714920)
+#define RPG_GAMECORE_ENDMOSTCHRONICLEPERFORMANCEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F714740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EndmostChroniclePerformanceRow_TypeDefinitionIndex = 14288;
+	inline static constexpr unsigned int EndmostChroniclePerformanceRow_TypeDefinitionIndex = 14654;
 
 	class EndmostChroniclePerformanceRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ELevelPerformanceType Type; // 0x10
+		::System::UInt32 EndmostChronicleID; // 0x10
 		::System::UInt32 ID; // 0x14
-		::System::UInt32 EndmostChronicleID; // 0x18
+		::RPG::GameCore::ELevelPerformanceType Type; // 0x18
 		::System::Int32 Order; // 0x1C
 		::System::Void _ctor()
 		{

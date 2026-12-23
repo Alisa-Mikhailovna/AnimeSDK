@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int ICollector_1_TypeDefinitionIndex = 9991;
+	inline static constexpr unsigned int ICollector_1_TypeDefinitionIndex = 10120;
 
 	template <typename T>
 	class ICollector_1

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DiceCombatColorfulDiceSkillConfig; }
 namespace RPG::GameCore { class DiceCombatNotAvatarPreviewConfig; }
 
-#define RPG_GAMECORE_DICECOMBATCOLORFULDICESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E845130)
-#define RPG_GAMECORE_DICECOMBATCOLORFULDICESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E844FE0)
+#define RPG_GAMECORE_DICECOMBATCOLORFULDICESKILLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6DA060)
+#define RPG_GAMECORE_DICECOMBATCOLORFULDICESKILLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D9F10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatColorfulDiceSkillConfig_TypeDefinitionIndex = 16285;
+	inline static constexpr unsigned int DiceCombatColorfulDiceSkillConfig_TypeDefinitionIndex = 16655;
 
 	class DiceCombatColorfulDiceSkillConfig : public ::RPG::GameCore::JsonConfig
 	{

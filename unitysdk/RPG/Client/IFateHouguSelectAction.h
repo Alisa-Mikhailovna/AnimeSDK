@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IFateHouguSelectAction_TypeDefinitionIndex = 65528;
+	inline static constexpr unsigned int IFateHouguSelectAction_TypeDefinitionIndex = 66716;
 
 	class IFateHouguSelectAction
 	{

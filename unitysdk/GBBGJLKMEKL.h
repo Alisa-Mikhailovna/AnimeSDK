@@ -6,10 +6,10 @@ class OHHPOGMFPBF;
 namespace RPG::GameCore { class NewFireWaveProjectile; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GBBGJLKMEKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1687BB60)
-#define GBBGJLKMEKL_EEKEIPKOEKN_OFFSET UNITYSDK_OFFSET(0x1687BB80)
+#define GBBGJLKMEKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1737BF40)
+#define GBBGJLKMEKL_EEKEIPKOEKN_OFFSET UNITYSDK_OFFSET(0x1737BF60)
 
-inline static constexpr unsigned int GBBGJLKMEKL_TypeDefinitionIndex = 56414;
+inline static constexpr unsigned int GBBGJLKMEKL_TypeDefinitionIndex = 57543;
 
 	class GBBGJLKMEKL : public ::EFJMGDGAGJM
 	{

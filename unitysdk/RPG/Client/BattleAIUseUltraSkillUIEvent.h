@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_CLIENT_BATTLEAIUSEULTRASKILLUIEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xD157B90)
+#define RPG_CLIENT_BATTLEAIUSEULTRASKILLUIEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xD9F85E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleAIUseUltraSkillUIEvent_TypeDefinitionIndex = 74845;
+	inline static constexpr unsigned int BattleAIUseUltraSkillUIEvent_TypeDefinitionIndex = 76071;
 
 	class BattleAIUseUltraSkillUIEvent : public ::System::Object
 	{

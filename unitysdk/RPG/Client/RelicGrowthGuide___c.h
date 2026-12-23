@@ -5,25 +5,25 @@ class NHPAANINLPK;
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_RELICGROWTHGUIDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE8DCEF0)
-#define RPG_CLIENT_RELICGROWTHGUIDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE8DCF30)
-#define RPG_CLIENT_RELICGROWTHGUIDE___C__GET_ISGROWABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0xE8DCF40)
+#define RPG_CLIENT_RELICGROWTHGUIDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF294090)
+#define RPG_CLIENT_RELICGROWTHGUIDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF2940D0)
+#define RPG_CLIENT_RELICGROWTHGUIDE___C__GET_ISGROWABLE_B__2_0_OFFSET UNITYSDK_OFFSET(0xF2940E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RelicGrowthGuide___c_TypeDefinitionIndex = 67472;
+	inline static constexpr unsigned int RelicGrowthGuide___c_TypeDefinitionIndex = 68664;
 
 	class RelicGrowthGuide___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x698C0);
-		}
-
 		static ::System::Predicate_1<::NHPAANINLPK*>** StaticGet___9__2_0()
 		{
-			return (::System::Predicate_1<::NHPAANINLPK*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x698C8);
+			return (::System::Predicate_1<::NHPAANINLPK*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69160);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69168);
 		}
 
 		static ::System::Void _cctor()

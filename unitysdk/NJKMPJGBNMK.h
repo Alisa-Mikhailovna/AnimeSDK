@@ -6,19 +6,20 @@ class FCOEMCEDLNL;
 class NJKMPJGBNMK;
 namespace RPG::GameCore { class DynamicString; }
 
-#define NJKMPJGBNMK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E42D970)
-#define NJKMPJGBNMK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E42D980)
-#define NJKMPJGBNMK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E42D940)
+#define NJKMPJGBNMK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2C3BA0)
+#define NJKMPJGBNMK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2C3BB0)
+#define NJKMPJGBNMK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2C3B70)
 
-inline static constexpr unsigned int NJKMPJGBNMK_TypeDefinitionIndex = 21791;
+inline static constexpr unsigned int NJKMPJGBNMK_TypeDefinitionIndex = 22438;
 
 	class NJKMPJGBNMK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::DynamicString* HCKELNILFPJ; // 0x18
-		::System::Single JBBMBCMJBJM; // 0x20
-		::RPG::GameCore::FiveDimCameraFollowClampMask HAPJILPJJGB; // 0x24
-		::System::Boolean HOPHHGMFDHD; // 0x28
+		::RPG::GameCore::FiveDimCameraFollowClampMask HAPJILPJJGB; // 0x20
+		::System::Boolean HOPHHGMFDHD; // 0x24
+		::System::Byte _padding0[0x3];
+		::System::Single JBBMBCMJBJM; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NJKMPJGBNMK_CTOR_OFFSET))(this);

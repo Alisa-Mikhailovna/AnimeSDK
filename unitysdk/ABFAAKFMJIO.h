@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/HoyoTagContainer.h"
 namespace RPG::GameCore { class HoyoTagContainer; }
 
-#define ABFAAKFMJIO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1D9F8F40)
-#define ABFAAKFMJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9100)
-#define ABFAAKFMJIO_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1D9F8F90)
+#define ABFAAKFMJIO_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E83CEB0)
+#define ABFAAKFMJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83D070)
+#define ABFAAKFMJIO_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1E83CF00)
 
-inline static constexpr unsigned int ABFAAKFMJIO_TypeDefinitionIndex = 43012;
+inline static constexpr unsigned int ABFAAKFMJIO_TypeDefinitionIndex = 43658;
 
 	class ABFAAKFMJIO : public ::RPG::GameCore::HoyoTagContainer
 	{

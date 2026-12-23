@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPamNormalActionSwitch; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNLMFEGOOHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC5B6A90)
-#define NNLMFEGOOHP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5B6AC0)
+#define NNLMFEGOOHP_CTOR_OFFSET UNITYSDK_OFFSET(0xCD71860)
+#define NNLMFEGOOHP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCD71890)
 
-inline static constexpr unsigned int NNLMFEGOOHP_TypeDefinitionIndex = 54321;
+inline static constexpr unsigned int NNLMFEGOOHP_TypeDefinitionIndex = 55450;
 
 	class NNLMFEGOOHP
 	{

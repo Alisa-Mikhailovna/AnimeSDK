@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkPanningRule_TypeDefinitionIndex = 45848;
+inline static constexpr unsigned int AkPanningRule_TypeDefinitionIndex = 46676;
 
 	enum class AkPanningRule : ::System::Int32
 	{

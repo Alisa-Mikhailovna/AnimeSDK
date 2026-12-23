@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_SafePhoneElements_TypeDefinitionIndex = 47870;
+	inline static constexpr unsigned int UIConstants_SafePhoneElements_TypeDefinitionIndex = 48713;
 
 	class UIConstants_SafePhoneElements : public ::System::Object
 	{

@@ -9,14 +9,14 @@ namespace System::Linq::Expressions::Interpreter { class ThrowInstruction; }
 namespace System::Reflection { class ConstructorInfo; }
 namespace System::Runtime::CompilerServices { class RuntimeWrappedException; }
 
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x200DB740)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x200DB270)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_GET_CONSUMEDSTACK_OFFSET UNITYSDK_OFFSET(0x200DB2A0)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_GET_INSTRUCTIONNAME_OFFSET UNITYSDK_OFFSET(0x200DB280)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_GET_PRODUCEDSTACK_OFFSET UNITYSDK_OFFSET(0x200DB290)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_RUNTIMEWRAP_OFFSET UNITYSDK_OFFSET(0x200DB470)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_RUN_OFFSET UNITYSDK_OFFSET(0x200DB2B0)
-#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_WRAPTHROWNOBJECT_OFFSET UNITYSDK_OFFSET(0x200DB3E0)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20FD6CF0)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20FD67F0)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_GET_CONSUMEDSTACK_OFFSET UNITYSDK_OFFSET(0x20FD6850)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_GET_INSTRUCTIONNAME_OFFSET UNITYSDK_OFFSET(0x20FD6800)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_GET_PRODUCEDSTACK_OFFSET UNITYSDK_OFFSET(0x20FD6840)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_RUNTIMEWRAP_OFFSET UNITYSDK_OFFSET(0x20FD6A20)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_RUN_OFFSET UNITYSDK_OFFSET(0x20FD6860)
+#define SYSTEM_LINQ_EXPRESSIONS_INTERPRETER_THROWINSTRUCTION_WRAPTHROWNOBJECT_OFFSET UNITYSDK_OFFSET(0x20FD6990)
 
 namespace System::Linq::Expressions::Interpreter
 {
@@ -27,29 +27,29 @@ namespace System::Linq::Expressions::Interpreter
 	public:
 		::System::Boolean _hasResult; // 0x10
 		::System::Boolean _rethrow; // 0x11
-		static ::System::Linq::Expressions::Interpreter::ThrowInstruction** StaticGet_VoidRethrow()
-		{
-			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x41E00);
-		}
-
 		static ::System::Linq::Expressions::Interpreter::ThrowInstruction** StaticGet_Throw()
 		{
-			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x41E08);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::ThrowInstruction** StaticGet_Rethrow()
-		{
-			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x41E10);
-		}
-
-		static ::System::Linq::Expressions::Interpreter::ThrowInstruction** StaticGet_VoidThrow()
-		{
-			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x41E18);
+			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x529C0);
 		}
 
 		static ::System::Reflection::ConstructorInfo** StaticGet__runtimeWrappedExceptionCtor()
 		{
-			return (::System::Reflection::ConstructorInfo**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x41E20);
+			return (::System::Reflection::ConstructorInfo**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x529C8);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::ThrowInstruction** StaticGet_Rethrow()
+		{
+			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x529D0);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::ThrowInstruction** StaticGet_VoidThrow()
+		{
+			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x529D8);
+		}
+
+		static ::System::Linq::Expressions::Interpreter::ThrowInstruction** StaticGet_VoidRethrow()
+		{
+			return (::System::Linq::Expressions::Interpreter::ThrowInstruction**)UnitySDK::FromName("System.Linq.Expressions.Interpreter", "ThrowInstruction")->GetStaticField(0x529E0);
 		}
 
 		::System::Void _ctor(::System::Boolean a1, ::System::Boolean a2)

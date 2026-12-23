@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/LevelDirector.h"
 namespace RPG::GameCore { class GameWorld; }
 
-#define JLDNJKKGJKA_CTOR_OFFSET UNITYSDK_OFFSET(0xBA65300)
-#define JLDNJKKGJKA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBA65340)
-#define JLDNJKKGJKA_TICK_OFFSET UNITYSDK_OFFSET(0xBA653B0)
+#define JLDNJKKGJKA_CTOR_OFFSET UNITYSDK_OFFSET(0xC152B70)
+#define JLDNJKKGJKA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC152BB0)
+#define JLDNJKKGJKA_TICK_OFFSET UNITYSDK_OFFSET(0xC152C20)
 
-inline static constexpr unsigned int JLDNJKKGJKA_TypeDefinitionIndex = 60575;
+inline static constexpr unsigned int JLDNJKKGJKA_TypeDefinitionIndex = 61711;
 
 	class JLDNJKKGJKA : public ::RPG::Client::LevelDirector
 	{

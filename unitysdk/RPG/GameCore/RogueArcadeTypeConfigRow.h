@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueArcadeTypeConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEARCADETYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF3050)
-#define RPG_GAMECORE_ROGUEARCADETYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBF27D0)
+#define RPG_GAMECORE_ROGUEARCADETYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA9A230)
+#define RPG_GAMECORE_ROGUEARCADETYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA999F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueArcadeTypeConfigRow_TypeDefinitionIndex = 14832;
+	inline static constexpr unsigned int RogueArcadeTypeConfigRow_TypeDefinitionIndex = 15200;
 
 	class RogueArcadeTypeConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::String*>* PicPathList; // 0x10
-		::System::UInt32 ArcadeID; // 0x18
+		::RPG::Client::TextID ExitDesc; // 0x18
+		::System::UInt32 ArcadeID; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Desc; // 0x20
-		::RPG::Client::TextID ExitDesc; // 0x30
-		::RPG::Client::TextID BriefName; // 0x40
-		::RPG::Client::TextID DetailedName; // 0x50
+		::RPG::Client::TextID DetailedName; // 0x30
+		::RPG::Client::TextID Desc; // 0x40
+		::RPG::Client::TextID BriefName; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEARCADETYPECONFIGROW_CTOR_OFFSET))(this);

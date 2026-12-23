@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CLNAFFPLPDC_TypeDefinitionIndex = 44505;
+inline static constexpr unsigned int CLNAFFPLPDC_TypeDefinitionIndex = 45163;
 
 	struct alignas(4) CLNAFFPLPDC
 	{

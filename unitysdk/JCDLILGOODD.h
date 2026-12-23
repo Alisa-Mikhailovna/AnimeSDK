@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Nullable_1.h"
 
-inline static constexpr unsigned int JCDLILGOODD_TypeDefinitionIndex = 37787;
+inline static constexpr unsigned int JCDLILGOODD_TypeDefinitionIndex = 38447;
 
 	struct alignas(8) JCDLILGOODD
 	{

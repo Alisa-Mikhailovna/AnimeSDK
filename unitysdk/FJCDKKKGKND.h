@@ -7,18 +7,18 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class GameObject; }
 
-#define FJCDKKKGKND_CTOR_OFFSET UNITYSDK_OFFSET(0x166DF530)
-#define FJCDKKKGKND_GET_SOURCEOBJECT_OFFSET UNITYSDK_OFFSET(0x166DF350)
-#define FJCDKKKGKND_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x166DF370)
-#define FJCDKKKGKND_SET_SOURCEOBJECT_OFFSET UNITYSDK_OFFSET(0x166DF360)
+#define FJCDKKKGKND_CTOR_OFFSET UNITYSDK_OFFSET(0x172112B0)
+#define FJCDKKKGKND_GET_SOURCEOBJECT_OFFSET UNITYSDK_OFFSET(0x172110D0)
+#define FJCDKKKGKND_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x172110F0)
+#define FJCDKKKGKND_SET_SOURCEOBJECT_OFFSET UNITYSDK_OFFSET(0x172110E0)
 
-inline static constexpr unsigned int FJCDKKKGKND_TypeDefinitionIndex = 49886;
+inline static constexpr unsigned int FJCDKKKGKND_TypeDefinitionIndex = 50748;
 
 	class FJCDKKKGKND : public ::UnityEngine::Playables::PlayableBehaviour
 	{
 	public:
-		::UnityEngine::GameObject* _SourceObject_k__BackingField; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* GEDIEOINCDK; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* GEDIEOINCDK; // 0x10
+		::UnityEngine::GameObject* _SourceObject_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJCDKKKGKND_CTOR_OFFSET))(this);

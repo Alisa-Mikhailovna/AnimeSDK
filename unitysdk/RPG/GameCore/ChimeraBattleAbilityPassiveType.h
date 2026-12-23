@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraBattleAbilityPassiveType_TypeDefinitionIndex = 15997;
+	inline static constexpr unsigned int ChimeraBattleAbilityPassiveType_TypeDefinitionIndex = 16367;
 
 	enum class ChimeraBattleAbilityPassiveType : ::System::Int32
 	{

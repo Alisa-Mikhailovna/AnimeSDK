@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class LJIBOGDPPCA;
 namespace System { class String; }
 
-#define LJIBOGDPPCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2FD000)
-#define LJIBOGDPPCA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2FCE90)
+#define LJIBOGDPPCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F18D6D0)
+#define LJIBOGDPPCA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F18D560)
 
-inline static constexpr unsigned int LJIBOGDPPCA_TypeDefinitionIndex = 12067;
+inline static constexpr unsigned int LJIBOGDPPCA_TypeDefinitionIndex = 12430;
 
 	class LJIBOGDPPCA : public ::System::Object
 	{

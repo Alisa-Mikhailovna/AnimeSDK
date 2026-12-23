@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightOrbTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTORBTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E946B00)
-#define RPG_GAMECORE_GRIDFIGHTORBTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E946980)
+#define RPG_GAMECORE_GRIDFIGHTORBTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D6D70)
+#define RPG_GAMECORE_GRIDFIGHTORBTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7D6BF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightOrbTypeRow_TypeDefinitionIndex = 13496;
+	inline static constexpr unsigned int GridFightOrbTypeRow_TypeDefinitionIndex = 13862;
 
 	class GridFightOrbTypeRow : public ::System::Object
 	{

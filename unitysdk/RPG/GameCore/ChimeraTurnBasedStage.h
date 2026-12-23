@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraTurnBasedStage_TypeDefinitionIndex = 15979;
+	inline static constexpr unsigned int ChimeraTurnBasedStage_TypeDefinitionIndex = 16349;
 
 	enum class ChimeraTurnBasedStage : ::System::Int32
 	{

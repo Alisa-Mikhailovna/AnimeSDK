@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyEventType_TypeDefinitionIndex = 12084;
+	inline static constexpr unsigned int MonopolyEventType_TypeDefinitionIndex = 12447;
 
 	enum class MonopolyEventType : ::System::Int32
 	{

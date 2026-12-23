@@ -6,12 +6,12 @@ namespace System { class IAsyncResult; }
 namespace System { class Object; }
 namespace UnityEngine::Rendering { class BatchAnimationInstance; }
 
-#define KLDLJMJNFHJ_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xBD38570)
-#define KLDLJMJNFHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBD384F0)
-#define KLDLJMJNFHJ_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xBD385A0)
-#define KLDLJMJNFHJ_INVOKE_OFFSET UNITYSDK_OFFSET(0xBD38560)
+#define KLDLJMJNFHJ_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0xC43DAE0)
+#define KLDLJMJNFHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC43DA60)
+#define KLDLJMJNFHJ_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0xC43DB10)
+#define KLDLJMJNFHJ_INVOKE_OFFSET UNITYSDK_OFFSET(0xC43DAD0)
 
-inline static constexpr unsigned int KLDLJMJNFHJ_TypeDefinitionIndex = 71477;
+inline static constexpr unsigned int KLDLJMJNFHJ_TypeDefinitionIndex = 72683;
 
 	class KLDLJMJNFHJ : public ::System::MulticastDelegate
 	{

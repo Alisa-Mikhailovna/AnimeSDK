@@ -5,10 +5,10 @@
 namespace RPG::Client { class MonoCharacterHeadPoint; }
 namespace UnityEngine { class Transform; }
 
-#define EHHAOKBNDII_HHHBOFNGHCK_OFFSET UNITYSDK_OFFSET(0x3047770)
-#define EHHAOKBNDII_LJBCDJNNBJH_OFFSET UNITYSDK_OFFSET(0x30477B0)
+#define EHHAOKBNDII_HHHBOFNGHCK_OFFSET UNITYSDK_OFFSET(0x306F950)
+#define EHHAOKBNDII_LJBCDJNNBJH_OFFSET UNITYSDK_OFFSET(0x306F990)
 
-inline static constexpr unsigned int EHHAOKBNDII_TypeDefinitionIndex = 58328;
+inline static constexpr unsigned int EHHAOKBNDII_TypeDefinitionIndex = 59460;
 
 	struct alignas(8) EHHAOKBNDII
 	{

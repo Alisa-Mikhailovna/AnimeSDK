@@ -3,10 +3,10 @@
 class OEPOKOJHKEL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NLABOOBJODO_CTOR_OFFSET UNITYSDK_OFFSET(0xC531F00)
-#define NLABOOBJODO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC531F30)
+#define NLABOOBJODO_CTOR_OFFSET UNITYSDK_OFFSET(0xCCE3DC0)
+#define NLABOOBJODO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCE3DF0)
 
-inline static constexpr unsigned int NLABOOBJODO_TypeDefinitionIndex = 56126;
+inline static constexpr unsigned int NLABOOBJODO_TypeDefinitionIndex = 57255;
 
 	class NLABOOBJODO
 	{

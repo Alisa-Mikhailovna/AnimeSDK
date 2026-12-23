@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace System::Runtime::InteropServices
 {
-	inline static constexpr unsigned int CollectionsMarshal_FillCollection_1_TypeDefinitionIndex = 6091;
+	inline static constexpr unsigned int CollectionsMarshal_FillCollection_1_TypeDefinitionIndex = 6104;
 
 	template <typename T>
 	class CollectionsMarshal_FillCollection_1 : public ::System::Object

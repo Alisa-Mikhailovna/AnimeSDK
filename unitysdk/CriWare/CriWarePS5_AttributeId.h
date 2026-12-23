@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriWarePS5_AttributeId_TypeDefinitionIndex = 40901;
+	inline static constexpr unsigned int CriWarePS5_AttributeId_TypeDefinitionIndex = 41559;
 
 	enum class CriWarePS5_AttributeId : ::System::Int32
 	{

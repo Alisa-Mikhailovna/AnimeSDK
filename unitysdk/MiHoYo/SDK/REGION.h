@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int REGION_TypeDefinitionIndex = 8100;
+	inline static constexpr unsigned int REGION_TypeDefinitionIndex = 8144;
 
 	enum class REGION : ::System::Int32
 	{

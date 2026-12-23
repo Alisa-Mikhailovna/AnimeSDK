@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CFCKJENMNJL_CTOR_OFFSET UNITYSDK_OFFSET(0xD36F5D0)
-#define CFCKJENMNJL_GGNBOEIMEPM_OFFSET UNITYSDK_OFFSET(0xD36F030)
+#define CFCKJENMNJL_CTOR_OFFSET UNITYSDK_OFFSET(0xDD76930)
+#define CFCKJENMNJL_GGNBOEIMEPM_OFFSET UNITYSDK_OFFSET(0xDD76400)
 
-inline static constexpr unsigned int CFCKJENMNJL_TypeDefinitionIndex = 70650;
+inline static constexpr unsigned int CFCKJENMNJL_TypeDefinitionIndex = 71852;
 
 	class CFCKJENMNJL
 	{

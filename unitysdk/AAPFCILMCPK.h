@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AAPFCILMCPK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DE41290)
-#define AAPFCILMCPK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE41810)
-#define AAPFCILMCPK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DE41400)
-#define AAPFCILMCPK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DE40D40)
-#define AAPFCILMCPK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DE40FD0)
-#define AAPFCILMCPK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DE414A0)
-#define AAPFCILMCPK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DE414F0)
-#define AAPFCILMCPK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DE412D0)
-#define AAPFCILMCPK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DE40F70)
-#define AAPFCILMCPK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DE41100)
-#define AAPFCILMCPK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DE41360)
-#define AAPFCILMCPK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DE40CC0)
+#define AAPFCILMCPK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ECA8DA0)
+#define AAPFCILMCPK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ECA9320)
+#define AAPFCILMCPK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ECA8F10)
+#define AAPFCILMCPK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ECA8850)
+#define AAPFCILMCPK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ECA8AE0)
+#define AAPFCILMCPK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ECA8FB0)
+#define AAPFCILMCPK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ECA9000)
+#define AAPFCILMCPK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ECA8DE0)
+#define AAPFCILMCPK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ECA8A80)
+#define AAPFCILMCPK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ECA8C10)
+#define AAPFCILMCPK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ECA8E70)
+#define AAPFCILMCPK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ECA87D0)
 
-inline static constexpr unsigned int AAPFCILMCPK_TypeDefinitionIndex = 13180;
+inline static constexpr unsigned int AAPFCILMCPK_TypeDefinitionIndex = 13546;
 
 	class AAPFCILMCPK : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CycleScoreRewardRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CycleScoreRewardRow*>**)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x2B1C0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::CycleScoreRewardRow*>**)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x335A0);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x2B1C8);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x335A8);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x2B1D0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x335B0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x8DA0);
+			return (::System::Byte*)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x9FC0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x8DA1);
+			return (::System::Boolean*)UnitySDK::FromName("", "AAPFCILMCPK")->GetStaticField(0x9FC1);
 		}
 
 		static ::System::Void _cctor()

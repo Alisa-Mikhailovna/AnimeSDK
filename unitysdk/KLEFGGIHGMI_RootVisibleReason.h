@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KLEFGGIHGMI_RootVisibleReason_TypeDefinitionIndex = 76036;
+inline static constexpr unsigned int KLEFGGIHGMI_RootVisibleReason_TypeDefinitionIndex = 77268;
 
 	enum class KLEFGGIHGMI_RootVisibleReason : ::System::Int32
 	{

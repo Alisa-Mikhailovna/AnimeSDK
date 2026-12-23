@@ -3,10 +3,10 @@
 class LDMOAIJBDBP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MMGBCFIDLGL_CTOR_OFFSET UNITYSDK_OFFSET(0xC280490)
-#define MMGBCFIDLGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2804C0)
+#define MMGBCFIDLGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCA126C0)
+#define MMGBCFIDLGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA126F0)
 
-inline static constexpr unsigned int MMGBCFIDLGL_TypeDefinitionIndex = 54033;
+inline static constexpr unsigned int MMGBCFIDLGL_TypeDefinitionIndex = 55162;
 
 	class MMGBCFIDLGL
 	{

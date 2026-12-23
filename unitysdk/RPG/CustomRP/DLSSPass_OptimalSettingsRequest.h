@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Rect.h"
 #include "unitysdk/RPG/CustomRP/DLSSPass_Resolution.h"
 
-#define RPG_CUSTOMRP_DLSSPASS_OPTIMALSETTINGSREQUEST_CANFIT_OFFSET UNITYSDK_OFFSET(0x3E83610)
+#define RPG_CUSTOMRP_DLSSPASS_OPTIMALSETTINGSREQUEST_CANFIT_OFFSET UNITYSDK_OFFSET(0x3ED14E0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DLSSPass_OptimalSettingsRequest_TypeDefinitionIndex = 38487;
+	inline static constexpr unsigned int DLSSPass_OptimalSettingsRequest_TypeDefinitionIndex = 39147;
 
 	struct alignas(4) DLSSPass_OptimalSettingsRequest
 	{

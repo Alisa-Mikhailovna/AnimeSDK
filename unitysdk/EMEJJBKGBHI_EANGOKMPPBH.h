@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class NFCPIKFFCNA;
+
+#define EMEJJBKGBHI_EANGOKMPPBH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E438D40)
+
+inline static constexpr unsigned int EMEJJBKGBHI_EANGOKMPPBH_TypeDefinitionIndex = 43207;
+
+	class EMEJJBKGBHI_EANGOKMPPBH : public ::System::Object
+	{
+	public:
+		::NFCPIKFFCNA* ECPJEBHMMHC; // 0x10
+		::System::Int32 NPBFLDGDPAD; // 0x18
+		::System::Single FIOBCFHNFPE; // 0x1C
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EMEJJBKGBHI_EANGOKMPPBH_CTOR_OFFSET))(this);
+		}
+
+	};

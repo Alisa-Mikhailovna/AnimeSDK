@@ -3,7 +3,7 @@
 namespace RPG::GameCore { class TeamDataComponent; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-inline static constexpr unsigned int HPHEBLCCOOK_TypeDefinitionIndex = 58119;
+inline static constexpr unsigned int HPHEBLCCOOK_TypeDefinitionIndex = 59251;
 
 	struct alignas(8) HPHEBLCCOOK
 	{

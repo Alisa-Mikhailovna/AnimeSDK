@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DestroyCurvePropGroupPuzzle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CKEMABPIKFB_CTOR_OFFSET UNITYSDK_OFFSET(0xE092C10)
-#define CKEMABPIKFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE092C40)
+#define CKEMABPIKFB_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA15A0)
+#define CKEMABPIKFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEAA15D0)
 
-inline static constexpr unsigned int CKEMABPIKFB_TypeDefinitionIndex = 59313;
+inline static constexpr unsigned int CKEMABPIKFB_TypeDefinitionIndex = 60445;
 
 	class CKEMABPIKFB
 	{

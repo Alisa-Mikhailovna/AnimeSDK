@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int TexType_TypeDefinitionIndex = 38822;
+	inline static constexpr unsigned int TexType_TypeDefinitionIndex = 39481;
 
 	enum class TexType : ::System::Int32
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimGrenadierProjectileConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMGRENADIERPROJECTILECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D05B0)
-#define RPG_GAMECORE_FIVEDIMGRENADIERPROJECTILECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8D0500)
+#define RPG_GAMECORE_FIVEDIMGRENADIERPROJECTILECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F764BE0)
+#define RPG_GAMECORE_FIVEDIMGRENADIERPROJECTILECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F764B10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimGrenadierProjectileConfig_TypeDefinitionIndex = 16868;
+	inline static constexpr unsigned int FiveDimGrenadierProjectileConfig_TypeDefinitionIndex = 17483;
 
 	class FiveDimGrenadierProjectileConfig : public ::RPG::GameCore::JsonConfig
 	{

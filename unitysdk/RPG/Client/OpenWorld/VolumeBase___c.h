@@ -6,25 +6,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_OPENWORLD_VOLUMEBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE4A8810)
-#define RPG_CLIENT_OPENWORLD_VOLUMEBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE4A8850)
-#define RPG_CLIENT_OPENWORLD_VOLUMEBASE___C__WRITEREGIONTOSTAGEVOLUMECONFIGV2_B__2_0_OFFSET UNITYSDK_OFFSET(0xE4A8860)
+#define RPG_CLIENT_OPENWORLD_VOLUMEBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE5F5F0)
+#define RPG_CLIENT_OPENWORLD_VOLUMEBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEE5F630)
+#define RPG_CLIENT_OPENWORLD_VOLUMEBASE___C__WRITEREGIONTOSTAGEVOLUMECONFIGV2_B__2_0_OFFSET UNITYSDK_OFFSET(0xEE5F640)
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int VolumeBase___c_TypeDefinitionIndex = 76126;
+	inline static constexpr unsigned int VolumeBase___c_TypeDefinitionIndex = 77358;
 
 	class VolumeBase___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.OpenWorld", "<>c")->GetStaticField(0x1BEC0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.OpenWorld", "<>c")->GetStaticField(0x29270);
 		}
 
 		static ::System::Func_2<::UnityEngine::Vector2, ::RPG::MVector2>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::UnityEngine::Vector2, ::RPG::MVector2>**)UnitySDK::FromName("RPG.Client.OpenWorld", "<>c")->GetStaticField(0x1BEC8);
+			return (::System::Func_2<::UnityEngine::Vector2, ::RPG::MVector2>**)UnitySDK::FromName("RPG.Client.OpenWorld", "<>c")->GetStaticField(0x29278);
 		}
 
 		static ::System::Void _cctor()

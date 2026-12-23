@@ -4,18 +4,18 @@
 class DICEFIGKFCL;
 namespace System { class Object; }
 
-#define DICEFIGKFCL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4976F0)
-#define DICEFIGKFCL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F497730)
-#define DICEFIGKFCL___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1F497740)
+#define DICEFIGKFCL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20365410)
+#define DICEFIGKFCL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20365450)
+#define DICEFIGKFCL___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x20365460)
 
-inline static constexpr unsigned int DICEFIGKFCL___c_TypeDefinitionIndex = 30813;
+inline static constexpr unsigned int DICEFIGKFCL___c_TypeDefinitionIndex = 31571;
 
 	class DICEFIGKFCL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31830);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BF60);
 		}
 
 		static ::System::Void _cctor()

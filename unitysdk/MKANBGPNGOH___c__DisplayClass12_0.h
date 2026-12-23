@@ -6,18 +6,18 @@
 namespace RPG::Client { class MonoEffect; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MKANBGPNGOH___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC240AB0)
-#define MKANBGPNGOH___C__DISPLAYCLASS12_0___PLAYDAMAGEHITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xC240C80)
+#define MKANBGPNGOH___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC9D01A0)
+#define MKANBGPNGOH___C__DISPLAYCLASS12_0___PLAYDAMAGEHITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xC9D0370)
 
-inline static constexpr unsigned int MKANBGPNGOH___c__DisplayClass12_0_TypeDefinitionIndex = 55018;
+inline static constexpr unsigned int MKANBGPNGOH___c__DisplayClass12_0_TypeDefinitionIndex = 56147;
 
 	class MKANBGPNGOH___c__DisplayClass12_0 : public ::System::Object
 	{
 	public:
 		::System::Action_2<::RPG::Client::MonoEffect*, ::RPG::Client::TriggerEffectCallbackParams>* __9__0; // 0x10
-		::System::Single fConfigEffectHeight; // 0x18
-		::RPG::MVector3 vHitSourcePos; // 0x1C
-		::RPG::MVector3 vHitPos; // 0x28
+		::RPG::MVector3 vHitPos; // 0x18
+		::RPG::MVector3 vHitSourcePos; // 0x24
+		::System::Single fConfigEffectHeight; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MKANBGPNGOH___C__DISPLAYCLASS12_0_CTOR_OFFSET))(this);

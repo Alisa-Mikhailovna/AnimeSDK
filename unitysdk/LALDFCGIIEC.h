@@ -8,11 +8,11 @@ class MEHEMFNHEMK;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define LALDFCGIIEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D62F970)
-#define LALDFCGIIEC_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x1D62E6E0)
-#define LALDFCGIIEC_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1D62DFE0)
+#define LALDFCGIIEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E472980)
+#define LALDFCGIIEC_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0x1E4716F0)
+#define LALDFCGIIEC_OHCJOIANPFG_OFFSET UNITYSDK_OFFSET(0x1E470FF0)
 
-inline static constexpr unsigned int LALDFCGIIEC_TypeDefinitionIndex = 42499;
+inline static constexpr unsigned int LALDFCGIIEC_TypeDefinitionIndex = 43144;
 
 	class LALDFCGIIEC : public ::System::Object
 	{

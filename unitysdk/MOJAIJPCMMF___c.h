@@ -5,29 +5,29 @@ class MOJAIJPCMMF;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MOJAIJPCMMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC2F10A0)
-#define MOJAIJPCMMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F10E0)
-#define MOJAIJPCMMF___C__GET__FIXEDUPDATEACTION_B__29_0_OFFSET UNITYSDK_OFFSET(0xC2F10F0)
-#define MOJAIJPCMMF___C__GET__LATEFIXEDUPDATEACTION_B__31_0_OFFSET UNITYSDK_OFFSET(0xC2F1110)
+#define MOJAIJPCMMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCA8DA50)
+#define MOJAIJPCMMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCA8DA90)
+#define MOJAIJPCMMF___C__GET__FIXEDUPDATEACTION_B__29_0_OFFSET UNITYSDK_OFFSET(0xCA8DAA0)
+#define MOJAIJPCMMF___C__GET__LATEFIXEDUPDATEACTION_B__31_0_OFFSET UNITYSDK_OFFSET(0xCA8DAC0)
 
-inline static constexpr unsigned int MOJAIJPCMMF___c_TypeDefinitionIndex = 79266;
+inline static constexpr unsigned int MOJAIJPCMMF___c_TypeDefinitionIndex = 80511;
 
 	class MOJAIJPCMMF___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::MOJAIJPCMMF*>** StaticGet___9__29_0()
 		{
-			return (::System::Action_1<::MOJAIJPCMMF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10440);
+			return (::System::Action_1<::MOJAIJPCMMF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12450);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10448);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12458);
 		}
 
 		static ::System::Action_1<::MOJAIJPCMMF*>** StaticGet___9__31_0()
 		{
-			return (::System::Action_1<::MOJAIJPCMMF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10450);
+			return (::System::Action_1<::MOJAIJPCMMF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12460);
 		}
 
 		static ::System::Void _cctor()

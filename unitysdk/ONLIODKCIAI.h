@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DeployPuzzleFadeout; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ONLIODKCIAI_CTOR_OFFSET UNITYSDK_OFFSET(0xC8576E0)
-#define ONLIODKCIAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC857710)
+#define ONLIODKCIAI_CTOR_OFFSET UNITYSDK_OFFSET(0xD05B0A0)
+#define ONLIODKCIAI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD05B0D0)
 
-inline static constexpr unsigned int ONLIODKCIAI_TypeDefinitionIndex = 59309;
+inline static constexpr unsigned int ONLIODKCIAI_TypeDefinitionIndex = 60441;
 
 	class ONLIODKCIAI
 	{

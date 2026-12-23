@@ -5,18 +5,18 @@
 namespace System { class String; }
 namespace UnityEngine { class Animation; }
 
-#define ENFICJLBDAB_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0x164BC000)
-#define ENFICJLBDAB_CTOR_OFFSET UNITYSDK_OFFSET(0x164BC050)
-#define ENFICJLBDAB_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x164BBEB0)
-#define ENFICJLBDAB__ONBIND_OFFSET UNITYSDK_OFFSET(0x164BBE00)
+#define ENFICJLBDAB_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0x16F81CD0)
+#define ENFICJLBDAB_CTOR_OFFSET UNITYSDK_OFFSET(0x16F81D20)
+#define ENFICJLBDAB_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x16F81B80)
+#define ENFICJLBDAB__ONBIND_OFFSET UNITYSDK_OFFSET(0x16F81AD0)
 
-inline static constexpr unsigned int ENFICJLBDAB_TypeDefinitionIndex = 73954;
+inline static constexpr unsigned int ENFICJLBDAB_TypeDefinitionIndex = 75165;
 
 	class ENFICJLBDAB : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x60
-		::System::Boolean IAPJFCPEOBL; // 0x68
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x68
+		::System::Boolean IAPJFCPEOBL; // 0x70
 		// static const ::System::String* FBJEELGJKLK; // 0x0
 		// static const ::System::String* IJHFOIAGGDI; // 0x0
 		// static const ::System::String* PFBDHNPIBOH; // 0x0

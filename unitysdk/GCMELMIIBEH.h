@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 class BMJHAHOLEGH;
 
-#define GCMELMIIBEH_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x304FA90)
+#define GCMELMIIBEH_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0x30783E0)
 
-inline static constexpr unsigned int GCMELMIIBEH_TypeDefinitionIndex = 68256;
+inline static constexpr unsigned int GCMELMIIBEH_TypeDefinitionIndex = 69448;
 
 	struct alignas(4) GCMELMIIBEH
 	{

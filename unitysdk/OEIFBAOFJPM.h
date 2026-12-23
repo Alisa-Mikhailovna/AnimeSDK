@@ -6,7 +6,7 @@
 namespace RPG { template <typename T> class PoolList_1; }
 namespace System { class String; }
 
-inline static constexpr unsigned int OEIFBAOFJPM_TypeDefinitionIndex = 44443;
+inline static constexpr unsigned int OEIFBAOFJPM_TypeDefinitionIndex = 45101;
 
 	struct alignas(8) OEIFBAOFJPM
 	{

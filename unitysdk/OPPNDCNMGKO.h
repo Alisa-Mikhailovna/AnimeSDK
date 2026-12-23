@@ -4,10 +4,10 @@
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OPPNDCNMGKO_EAFFFCIIBMF_OFFSET UNITYSDK_OFFSET(0xC8B8250)
-#define OPPNDCNMGKO_FLHPDOLCBDN_OFFSET UNITYSDK_OFFSET(0xC8B8070)
+#define OPPNDCNMGKO_EAFFFCIIBMF_OFFSET UNITYSDK_OFFSET(0xD0C2EA0)
+#define OPPNDCNMGKO_FLHPDOLCBDN_OFFSET UNITYSDK_OFFSET(0xD0C2CC0)
 
-inline static constexpr unsigned int OPPNDCNMGKO_TypeDefinitionIndex = 77886;
+inline static constexpr unsigned int OPPNDCNMGKO_TypeDefinitionIndex = 79130;
 
 	class OPPNDCNMGKO : public ::System::Object
 	{

@@ -5,10 +5,10 @@ class EBBOJACNHEC;
 class ODNBCBEINNC;
 namespace RPG::Client { class RogueTournClassicRoomTypeData; }
 
-#define AKJILFAGADN_BNGLDMFFPDF_OFFSET UNITYSDK_OFFSET(0x12DBAE70)
-#define AKJILFAGADN_JHLGANONJBP_OFFSET UNITYSDK_OFFSET(0x12DBAEC0)
+#define AKJILFAGADN_BNGLDMFFPDF_OFFSET UNITYSDK_OFFSET(0x16D2ED70)
+#define AKJILFAGADN_JHLGANONJBP_OFFSET UNITYSDK_OFFSET(0x16D2EDC0)
 
-inline static constexpr unsigned int AKJILFAGADN_TypeDefinitionIndex = 69589;
+inline static constexpr unsigned int AKJILFAGADN_TypeDefinitionIndex = 70790;
 
 	class AKJILFAGADN : public ::System::Object
 	{

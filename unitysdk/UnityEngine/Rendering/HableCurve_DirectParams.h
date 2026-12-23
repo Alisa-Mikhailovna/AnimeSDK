@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int HableCurve_DirectParams_TypeDefinitionIndex = 36530;
+	inline static constexpr unsigned int HableCurve_DirectParams_TypeDefinitionIndex = 37288;
 
 	struct alignas(4) HableCurve_DirectParams
 	{

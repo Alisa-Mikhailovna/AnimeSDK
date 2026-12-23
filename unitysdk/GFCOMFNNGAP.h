@@ -6,18 +6,18 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GFCOMFNNGAP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF60260)
-#define GFCOMFNNGAP_ICLOCNNCPFG_1_OFFSET UNITYSDK_OFFSET(0x1EF5FFA0)
-#define GFCOMFNNGAP_ICLOCNNCPFG_2_OFFSET UNITYSDK_OFFSET(0x1EF60190)
+#define GFCOMFNNGAP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE07560)
+#define GFCOMFNNGAP_ICLOCNNCPFG_1_OFFSET UNITYSDK_OFFSET(0x1FE072A0)
+#define GFCOMFNNGAP_ICLOCNNCPFG_2_OFFSET UNITYSDK_OFFSET(0x1FE07490)
 
-inline static constexpr unsigned int GFCOMFNNGAP_TypeDefinitionIndex = 6402;
+inline static constexpr unsigned int GFCOMFNNGAP_TypeDefinitionIndex = 6415;
 
 	class GFCOMFNNGAP : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>** StaticGet_DDPHAPFKNPL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("", "GFCOMFNNGAP")->GetStaticField(0x30AA0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::String*>**)UnitySDK::FromName("", "GFCOMFNNGAP")->GetStaticField(0x25C70);
 		}
 
 		static ::System::Void _cctor()

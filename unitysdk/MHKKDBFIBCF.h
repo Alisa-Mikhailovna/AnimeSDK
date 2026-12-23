@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MainMissionData; }
 
-#define MHKKDBFIBCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F9C90)
-#define MHKKDBFIBCF_HDILBJHMBMF_OFFSET UNITYSDK_OFFSET(0xC1F9750)
-#define MHKKDBFIBCF_JCFLHOGOBAP_OFFSET UNITYSDK_OFFSET(0xC1F9AC0)
+#define MHKKDBFIBCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC9826B0)
+#define MHKKDBFIBCF_HDILBJHMBMF_OFFSET UNITYSDK_OFFSET(0xC982170)
+#define MHKKDBFIBCF_JCFLHOGOBAP_OFFSET UNITYSDK_OFFSET(0xC9824E0)
 
-inline static constexpr unsigned int MHKKDBFIBCF_TypeDefinitionIndex = 68118;
+inline static constexpr unsigned int MHKKDBFIBCF_TypeDefinitionIndex = 69310;
 
 	class MHKKDBFIBCF : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class JOLAHHGIFHA;
 
-#define DHGNBCEBBKC___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4508E0)
-#define DHGNBCEBBKC___C__DISPLAYCLASS3_0__SYNCMOTIONINFO_B__0_OFFSET UNITYSDK_OFFSET(0xF452860)
+#define DHGNBCEBBKC___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x10399710)
+#define DHGNBCEBBKC___C__DISPLAYCLASS3_0__SYNCMOTIONINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1039B600)
 
-inline static constexpr unsigned int DHGNBCEBBKC___c__DisplayClass3_0_TypeDefinitionIndex = 68325;
+inline static constexpr unsigned int DHGNBCEBBKC___c__DisplayClass3_0_TypeDefinitionIndex = 69517;
 
 	class DHGNBCEBBKC___c__DisplayClass3_0 : public ::System::Object
 	{

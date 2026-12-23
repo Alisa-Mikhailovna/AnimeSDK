@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class ABTestInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_CONFIGMANAGER_PAYPLATCONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE5180)
+#define MIHOYO_SDK_CONFIGMANAGER_PAYPLATCONFIGMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC03F20)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfigManager_PayPlatConfigModel_TypeDefinitionIndex = 8213;
+	inline static constexpr unsigned int ConfigManager_PayPlatConfigModel_TypeDefinitionIndex = 8258;
 
 	class ConfigManager_PayPlatConfigModel : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int ERoadRashBlurChannel_TypeDefinitionIndex = 43875;
+	inline static constexpr unsigned int ERoadRashBlurChannel_TypeDefinitionIndex = 44533;
 
 	enum class ERoadRashBlurChannel : ::System::Int32
 	{

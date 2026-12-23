@@ -4,15 +4,15 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define CCHGIFFBECE_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2F360)
+#define CCHGIFFBECE_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E9770)
 
-inline static constexpr unsigned int CCHGIFFBECE_TypeDefinitionIndex = 76846;
+inline static constexpr unsigned int CCHGIFFBECE_TypeDefinitionIndex = 78090;
 
 	class CCHGIFFBECE : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IList_1<::DCHICFMEANN>* EKDKIPEAEHK; // 0x10
-		::System::Collections::Generic::IList_1<::DCHICFMEANN>* PLHIMEKGKEB; // 0x18
+		::System::Collections::Generic::IList_1<::DCHICFMEANN>* PLHIMEKGKEB; // 0x10
+		::System::Collections::Generic::IList_1<::DCHICFMEANN>* EKDKIPEAEHK; // 0x18
 		::System::UInt32 FDMIEICBBNB; // 0x20
 		::System::Void _ctor()
 		{

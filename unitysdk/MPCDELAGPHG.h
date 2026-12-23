@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TimeRewindForbidSelect; }
 
-#define MPCDELAGPHG_CTOR_OFFSET UNITYSDK_OFFSET(0xC2F7DD0)
-#define MPCDELAGPHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2F7E00)
+#define MPCDELAGPHG_CTOR_OFFSET UNITYSDK_OFFSET(0xCA95C30)
+#define MPCDELAGPHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA95C60)
 
-inline static constexpr unsigned int MPCDELAGPHG_TypeDefinitionIndex = 54561;
+inline static constexpr unsigned int MPCDELAGPHG_TypeDefinitionIndex = 55690;
 
 	class MPCDELAGPHG
 	{

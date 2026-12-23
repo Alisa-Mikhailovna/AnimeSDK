@@ -8,14 +8,14 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_UVMOVELOOKATSOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0xEEC8760)
-#define RPG_CLIENT_UVMOVELOOKATSOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0xEEC8720)
-#define RPG_CLIENT_UVMOVELOOKATSOLVER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xEEC8640)
-#define RPG_CLIENT_UVMOVELOOKATSOLVER_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xEEC82D0)
+#define RPG_CLIENT_UVMOVELOOKATSOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0xF8BC9F0)
+#define RPG_CLIENT_UVMOVELOOKATSOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0xF8BC9B0)
+#define RPG_CLIENT_UVMOVELOOKATSOLVER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xF8BC8F0)
+#define RPG_CLIENT_UVMOVELOOKATSOLVER_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xF8BC5B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UVMoveLookAtSolver_TypeDefinitionIndex = 72241;
+	inline static constexpr unsigned int UVMoveLookAtSolver_TypeDefinitionIndex = 73454;
 
 	class UVMoveLookAtSolver : public ::System::Object
 	{
@@ -30,7 +30,7 @@ namespace RPG::Client
 		::UnityEngine::MaterialPropertyBlock* _MPB; // 0x50
 		static ::System::Int32* StaticGet__MainTexSTShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "UVMoveLookAtSolver")->GetStaticField(0xF8B0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "UVMoveLookAtSolver")->GetStaticField(0xFD20);
 		}
 
 		::System::Void _ctor()

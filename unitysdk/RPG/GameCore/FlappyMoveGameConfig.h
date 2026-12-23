@@ -7,13 +7,13 @@ namespace RPG::GameCore { class FlappyMoveGameConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_FLAPPYMOVEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EDD80)
-#define RPG_GAMECORE_FLAPPYMOVEGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8EDD90)
-#define RPG_GAMECORE_FLAPPYMOVEGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8EDD50)
+#define RPG_GAMECORE_FLAPPYMOVEGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F783280)
+#define RPG_GAMECORE_FLAPPYMOVEGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F783290)
+#define RPG_GAMECORE_FLAPPYMOVEGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F783250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FlappyMoveGameConfig_TypeDefinitionIndex = 16895;
+	inline static constexpr unsigned int FlappyMoveGameConfig_TypeDefinitionIndex = 17510;
 
 	class FlappyMoveGameConfig : public ::RPG::GameCore::LittleGameConstConfig
 	{

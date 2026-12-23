@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LHHEGNEBMLN_ERegisterMode_TypeDefinitionIndex = 57223;
+inline static constexpr unsigned int LHHEGNEBMLN_ERegisterMode_TypeDefinitionIndex = 58354;
 
 	enum class LHHEGNEBMLN_ERegisterMode : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/CharacterSomatoType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CAMERASOMATODYNAMICOFFSETSCALE_CTOR_OFFSET UNITYSDK_OFFSET(0xD29E590)
+#define RPG_CLIENT_CAMERASOMATODYNAMICOFFSETSCALE_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD4CD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraSomatoDynamicOffsetScale_TypeDefinitionIndex = 71684;
+	inline static constexpr unsigned int CameraSomatoDynamicOffsetScale_TypeDefinitionIndex = 72895;
 
 	class CameraSomatoDynamicOffsetScale : public ::System::Object
 	{

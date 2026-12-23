@@ -11,41 +11,41 @@ namespace System { template <typename T1, typename T2, typename T3, typename T4>
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define IAJGGEMFOMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16DBD1A0)
-#define IAJGGEMFOMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16DBD1E0)
-#define IAJGGEMFOMB___C___CTOR_B__57_11_OFFSET UNITYSDK_OFFSET(0x16DBD210)
-#define IAJGGEMFOMB___C___CTOR_B__57_3_OFFSET UNITYSDK_OFFSET(0x16DBD1F0)
-#define IAJGGEMFOMB___C___GETBUFFAFFECTINGCELLS_B__63_0_OFFSET UNITYSDK_OFFSET(0x16DBD240)
-#define IAJGGEMFOMB___C___GETBUFFAFFECTINGCELLS_B__63_1_OFFSET UNITYSDK_OFFSET(0x16DBD2B0)
+#define IAJGGEMFOMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x179001B0)
+#define IAJGGEMFOMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x179001F0)
+#define IAJGGEMFOMB___C___CTOR_B__57_11_OFFSET UNITYSDK_OFFSET(0x17900220)
+#define IAJGGEMFOMB___C___CTOR_B__57_3_OFFSET UNITYSDK_OFFSET(0x17900200)
+#define IAJGGEMFOMB___C___GETBUFFAFFECTINGCELLS_B__63_0_OFFSET UNITYSDK_OFFSET(0x17900250)
+#define IAJGGEMFOMB___C___GETBUFFAFFECTINGCELLS_B__63_1_OFFSET UNITYSDK_OFFSET(0x179002C0)
 
-inline static constexpr unsigned int IAJGGEMFOMB___c_TypeDefinitionIndex = 82258;
+inline static constexpr unsigned int IAJGGEMFOMB___c_TypeDefinitionIndex = 84169;
 
 	class IAJGGEMFOMB___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::DIGCDGKOBMK*, ::FBKKFMONGAA*>** StaticGet___9__63_0()
+		static ::System::Func_4<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean, ::System::ValueTuple_3<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean>>** StaticGet___9__57_11()
 		{
-			return (::System::Func_2<::DIGCDGKOBMK*, ::FBKKFMONGAA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BBB0);
-		}
-
-		static ::System::Func_3<::PLHLAIJKMOD, ::System::Boolean, ::System::ValueTuple_2<::PLHLAIJKMOD, ::System::Boolean>>** StaticGet___9__57_3()
-		{
-			return (::System::Func_3<::PLHLAIJKMOD, ::System::Boolean, ::System::ValueTuple_2<::PLHLAIJKMOD, ::System::Boolean>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BBB8);
+			return (::System::Func_4<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean, ::System::ValueTuple_3<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11C50);
 		}
 
 		static ::System::Func_2<::FBKKFMONGAA*, ::System::Boolean>** StaticGet___9__63_1()
 		{
-			return (::System::Func_2<::FBKKFMONGAA*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BBC0);
+			return (::System::Func_2<::FBKKFMONGAA*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11C58);
 		}
 
-		static ::System::Func_4<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean, ::System::ValueTuple_3<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean>>** StaticGet___9__57_11()
+		static ::System::Func_3<::PLHLAIJKMOD, ::System::Boolean, ::System::ValueTuple_2<::PLHLAIJKMOD, ::System::Boolean>>** StaticGet___9__57_3()
 		{
-			return (::System::Func_4<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean, ::System::ValueTuple_3<::PLHLAIJKMOD, ::System::Boolean, ::System::Boolean>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BBC8);
+			return (::System::Func_3<::PLHLAIJKMOD, ::System::Boolean, ::System::ValueTuple_2<::PLHLAIJKMOD, ::System::Boolean>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11C60);
+		}
+
+		static ::System::Func_2<::DIGCDGKOBMK*, ::FBKKFMONGAA*>** StaticGet___9__63_0()
+		{
+			return (::System::Func_2<::DIGCDGKOBMK*, ::FBKKFMONGAA*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11C68);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BBD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11C70);
 		}
 
 		static ::System::Void _cctor()

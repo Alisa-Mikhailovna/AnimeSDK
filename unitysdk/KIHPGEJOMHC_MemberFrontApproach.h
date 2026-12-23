@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KIHPGEJOMHC_MemberFrontApproach_TypeDefinitionIndex = 54246;
+inline static constexpr unsigned int KIHPGEJOMHC_MemberFrontApproach_TypeDefinitionIndex = 55375;
 
 	enum class KIHPGEJOMHC_MemberFrontApproach : ::System::Int32
 	{

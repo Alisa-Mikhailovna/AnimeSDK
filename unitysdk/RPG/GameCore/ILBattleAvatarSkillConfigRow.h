@@ -9,26 +9,26 @@ class NNLPMCPJJIM;
 namespace RPG::GameCore { class ILBattleAvatarSkillConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ILBATTLEAVATARSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9890B0)
-#define RPG_GAMECORE_ILBATTLEAVATARSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E988B60)
+#define RPG_GAMECORE_ILBATTLEAVATARSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F862A70)
+#define RPG_GAMECORE_ILBATTLEAVATARSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F862520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ILBattleAvatarSkillConfigRow_TypeDefinitionIndex = 13941;
+	inline static constexpr unsigned int ILBattleAvatarSkillConfigRow_TypeDefinitionIndex = 14307;
 
 	class ILBattleAvatarSkillConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::NNLPMCPJJIM*>* ParamList; // 0x10
-		::System::String* SkillTriggerKey; // 0x18
-		::System::String* SkillNameKey; // 0x20
+		::System::String* SkillNameKey; // 0x10
+		::Il2CppArray<::NNLPMCPJJIM*>* ParamList; // 0x18
+		::System::String* SkillTriggerKey; // 0x20
 		::RPG::Client::TextID SimpleSkillDesc; // 0x28
 		::System::UInt32 RatedPromotionID; // 0x38
 		::System::UInt32 ID; // 0x3C
-		::RPG::Client::TextID SkillName; // 0x40
-		::RPG::Client::TextID SkillDesc; // 0x50
-		::RPG::GameCore::AttackType AttackType; // 0x60
-		::System::UInt32 MaxLevel; // 0x64
+		::RPG::Client::TextID SkillDesc; // 0x40
+		::RPG::Client::TextID SkillName; // 0x50
+		::System::UInt32 MaxLevel; // 0x60
+		::RPG::GameCore::AttackType AttackType; // 0x64
 		::RPG::GameCore::FixPoint InitialCD; // 0x68
 		::RPG::GameCore::FixPoint CoolDown; // 0x70
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnvWindReceiverMonoPlugin_ReceiverWindType_TypeDefinitionIndex = 73048;
+	inline static constexpr unsigned int EnvWindReceiverMonoPlugin_ReceiverWindType_TypeDefinitionIndex = 74259;
 
 	enum class EnvWindReceiverMonoPlugin_ReceiverWindType : ::System::Int32
 	{

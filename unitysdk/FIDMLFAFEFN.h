@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define FIDMLFAFEFN_CTOR_OFFSET UNITYSDK_OFFSET(0x166C4BA0)
+#define FIDMLFAFEFN_CTOR_OFFSET UNITYSDK_OFFSET(0x171F6170)
 
-inline static constexpr unsigned int FIDMLFAFEFN_TypeDefinitionIndex = 75784;
+inline static constexpr unsigned int FIDMLFAFEFN_TypeDefinitionIndex = 77015;
 
 	class FIDMLFAFEFN : public ::System::Attribute
 	{

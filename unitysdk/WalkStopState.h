@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int WalkStopState_TypeDefinitionIndex = 38395;
+inline static constexpr unsigned int WalkStopState_TypeDefinitionIndex = 39055;
 
 	enum class WalkStopState : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int IMouseProvider_TypeDefinitionIndex = 41838;
+	inline static constexpr unsigned int IMouseProvider_TypeDefinitionIndex = 42496;
 
 	class IMouseProvider
 	{

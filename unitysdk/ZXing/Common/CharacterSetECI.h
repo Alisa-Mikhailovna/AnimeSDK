@@ -5,28 +5,28 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace ZXing::Common { class CharacterSetECI; }
 
-#define ZXING_COMMON_CHARACTERSETECI_ADDCHARACTERSET_1_OFFSET UNITYSDK_OFFSET(0x209551A0)
-#define ZXING_COMMON_CHARACTERSETECI_ADDCHARACTERSET_OFFSET UNITYSDK_OFFSET(0x20954F10)
-#define ZXING_COMMON_CHARACTERSETECI_CCTOR_OFFSET UNITYSDK_OFFSET(0x209544E0)
-#define ZXING_COMMON_CHARACTERSETECI_CTOR_OFFSET UNITYSDK_OFFSET(0x209554F0)
-#define ZXING_COMMON_CHARACTERSETECI_GETCHARACTERSETECIBYNAME_OFFSET UNITYSDK_OFFSET(0x20955510)
+#define ZXING_COMMON_CHARACTERSETECI_ADDCHARACTERSET_1_OFFSET UNITYSDK_OFFSET(0x2184C260)
+#define ZXING_COMMON_CHARACTERSETECI_ADDCHARACTERSET_OFFSET UNITYSDK_OFFSET(0x2184BFD0)
+#define ZXING_COMMON_CHARACTERSETECI_CCTOR_OFFSET UNITYSDK_OFFSET(0x2184B5A0)
+#define ZXING_COMMON_CHARACTERSETECI_CTOR_OFFSET UNITYSDK_OFFSET(0x2184C5B0)
+#define ZXING_COMMON_CHARACTERSETECI_GETCHARACTERSETECIBYNAME_OFFSET UNITYSDK_OFFSET(0x2184C5D0)
 
 namespace ZXing::Common
 {
-	inline static constexpr unsigned int CharacterSetECI_TypeDefinitionIndex = 6980;
+	inline static constexpr unsigned int CharacterSetECI_TypeDefinitionIndex = 6993;
 
 	class CharacterSetECI : public ::ZXing::Common::ECI
 	{
 	public:
 		::System::String* encodingName; // 0x18
-		static ::System::Collections::Generic::IDictionary_2<::System::String*, ::ZXing::Common::CharacterSetECI*>** StaticGet_NAME_TO_ECI()
-		{
-			return (::System::Collections::Generic::IDictionary_2<::System::String*, ::ZXing::Common::CharacterSetECI*>**)UnitySDK::FromName("ZXing.Common", "CharacterSetECI")->GetStaticField(0x41650);
-		}
-
 		static ::System::Collections::Generic::IDictionary_2<::System::Int32, ::ZXing::Common::CharacterSetECI*>** StaticGet_VALUE_TO_ECI()
 		{
-			return (::System::Collections::Generic::IDictionary_2<::System::Int32, ::ZXing::Common::CharacterSetECI*>**)UnitySDK::FromName("ZXing.Common", "CharacterSetECI")->GetStaticField(0x41658);
+			return (::System::Collections::Generic::IDictionary_2<::System::Int32, ::ZXing::Common::CharacterSetECI*>**)UnitySDK::FromName("ZXing.Common", "CharacterSetECI")->GetStaticField(0x315E0);
+		}
+
+		static ::System::Collections::Generic::IDictionary_2<::System::String*, ::ZXing::Common::CharacterSetECI*>** StaticGet_NAME_TO_ECI()
+		{
+			return (::System::Collections::Generic::IDictionary_2<::System::String*, ::ZXing::Common::CharacterSetECI*>**)UnitySDK::FromName("ZXing.Common", "CharacterSetECI")->GetStaticField(0x315E8);
 		}
 
 		static ::System::Void _cctor()

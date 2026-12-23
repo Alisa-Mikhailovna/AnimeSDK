@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int V470CurveAliasSpeed_TypeDefinitionIndex = 81684;
+	inline static constexpr unsigned int V470CurveAliasSpeed_TypeDefinitionIndex = 83589;
 
 	struct alignas(8) V470CurveAliasSpeed
 	{

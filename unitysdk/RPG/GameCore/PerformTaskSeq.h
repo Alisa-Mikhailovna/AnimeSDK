@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformTaskSeq; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PERFORMTASKSEQ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0ED70)
-#define RPG_GAMECORE_PERFORMTASKSEQ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB0ECB0)
+#define RPG_GAMECORE_PERFORMTASKSEQ_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B9320)
+#define RPG_GAMECORE_PERFORMTASKSEQ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B9260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformTaskSeq_TypeDefinitionIndex = 17807;
+	inline static constexpr unsigned int PerformTaskSeq_TypeDefinitionIndex = 18427;
 
 	class PerformTaskSeq : public ::RPG::GameCore::JsonConfig
 	{

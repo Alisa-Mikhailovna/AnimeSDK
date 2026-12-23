@@ -5,16 +5,16 @@
 class FCOEMCEDLNL;
 class KPHMLOHPAAD;
 
-#define KPHMLOHPAAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2BEA50)
-#define KPHMLOHPAAD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2BE920)
+#define KPHMLOHPAAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F14ECE0)
+#define KPHMLOHPAAD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F14EBB0)
 
-inline static constexpr unsigned int KPHMLOHPAAD_TypeDefinitionIndex = 11679;
+inline static constexpr unsigned int KPHMLOHPAAD_TypeDefinitionIndex = 12042;
 
 	class KPHMLOHPAAD : public ::System::Object
 	{
 	public:
-		::System::UInt32 NNACKOBKFGE; // 0x10
-		::RPG::GameCore::HipplenStatGradeType GMPGDEINODK; // 0x14
+		::RPG::GameCore::HipplenStatGradeType GMPGDEINODK; // 0x10
+		::System::UInt32 NNACKOBKFGE; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KPHMLOHPAAD_CTOR_OFFSET))(this);

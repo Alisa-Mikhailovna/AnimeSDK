@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BCPIFLJHOFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA385F0)
+#define BCPIFLJHOFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E885FD0)
 
-inline static constexpr unsigned int BCPIFLJHOFF_TypeDefinitionIndex = 44766;
+inline static constexpr unsigned int BCPIFLJHOFF_TypeDefinitionIndex = 45463;
 
 	class BCPIFLJHOFF : public ::System::Object
 	{

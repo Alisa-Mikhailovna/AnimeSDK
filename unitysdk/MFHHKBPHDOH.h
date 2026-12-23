@@ -5,17 +5,17 @@ class FGAAFLAALBF;
 class IGEGNAJFAJE;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MFHHKBPHDOH_CTOR_OFFSET UNITYSDK_OFFSET(0xC1B0DD0)
-#define MFHHKBPHDOH_GET_DISPLAYS_OFFSET UNITYSDK_OFFSET(0xC1B0DC0)
-#define MFHHKBPHDOH_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xC1B0E70)
+#define MFHHKBPHDOH_CTOR_OFFSET UNITYSDK_OFFSET(0xC9338F0)
+#define MFHHKBPHDOH_GET_DISPLAYS_OFFSET UNITYSDK_OFFSET(0xC9338E0)
+#define MFHHKBPHDOH_GKKDODPDBLA_OFFSET UNITYSDK_OFFSET(0xC933990)
 
-inline static constexpr unsigned int MFHHKBPHDOH_TypeDefinitionIndex = 65365;
+inline static constexpr unsigned int MFHHKBPHDOH_TypeDefinitionIndex = 66549;
 
 	class MFHHKBPHDOH : public ::System::Object
 	{
 	public:
-		::IGEGNAJFAJE* OEPBFOINIOO; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::FGAAFLAALBF*>* _Displays_k__BackingField; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::FGAAFLAALBF*>* _Displays_k__BackingField; // 0x10
+		::IGEGNAJFAJE* OEPBFOINIOO; // 0x18
 		::System::Void _ctor(::IGEGNAJFAJE* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::IGEGNAJFAJE*))((::PBYTE)hIl2Cpp + MFHHKBPHDOH_CTOR_OFFSET))(this, a1);

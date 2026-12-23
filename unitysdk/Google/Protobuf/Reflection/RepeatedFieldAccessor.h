@@ -6,13 +6,13 @@ namespace Google::Protobuf::Reflection { class FieldDescriptor; }
 namespace System { class Object; }
 namespace System::Reflection { class PropertyInfo; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_REPEATEDFIELDACCESSOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA21DD0)
-#define GOOGLE_PROTOBUF_REFLECTION_REPEATEDFIELDACCESSOR_HASVALUE_OFFSET UNITYSDK_OFFSET(0x1CA21DE0)
-#define GOOGLE_PROTOBUF_REFLECTION_REPEATEDFIELDACCESSOR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1CA21E30)
+#define GOOGLE_PROTOBUF_REFLECTION_REPEATEDFIELDACCESSOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1D83D6C0)
+#define GOOGLE_PROTOBUF_REFLECTION_REPEATEDFIELDACCESSOR_HASVALUE_OFFSET UNITYSDK_OFFSET(0x1D83D6D0)
+#define GOOGLE_PROTOBUF_REFLECTION_REPEATEDFIELDACCESSOR_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1D83D720)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int RepeatedFieldAccessor_TypeDefinitionIndex = 5576;
+	inline static constexpr unsigned int RepeatedFieldAccessor_TypeDefinitionIndex = 5588;
 
 	class RepeatedFieldAccessor : public ::Google::Protobuf::Reflection::FieldAccessorBase
 	{

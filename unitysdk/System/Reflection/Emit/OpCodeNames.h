@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define SYSTEM_REFLECTION_EMIT_OPCODENAMES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D4256E0)
+#define SYSTEM_REFLECTION_EMIT_OPCODENAMES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E264DD0)
 
 namespace System::Reflection::Emit
 {
@@ -14,7 +14,7 @@ namespace System::Reflection::Emit
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_names()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("System.Reflection.Emit", "OpCodeNames")->GetStaticField(0x1CB30);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("System.Reflection.Emit", "OpCodeNames")->GetStaticField(0x1A1C0);
 		}
 
 		static ::System::Void _cctor()

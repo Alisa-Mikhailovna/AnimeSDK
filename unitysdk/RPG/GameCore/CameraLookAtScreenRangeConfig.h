@@ -6,12 +6,12 @@ namespace RPG::GameCore { class CameraLookAtScreenRange; }
 namespace RPG::GameCore { class CameraLookAtScreenRangeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAMERALOOKATSCREENRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E768510)
-#define RPG_GAMECORE_CAMERALOOKATSCREENRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7683A0)
+#define RPG_GAMECORE_CAMERALOOKATSCREENRANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F617170)
+#define RPG_GAMECORE_CAMERALOOKATSCREENRANGECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F617000)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CameraLookAtScreenRangeConfig_TypeDefinitionIndex = 20843;
+	inline static constexpr unsigned int CameraLookAtScreenRangeConfig_TypeDefinitionIndex = 21490;
 
 	class CameraLookAtScreenRangeConfig : public ::RPG::GameCore::JsonConfig
 	{

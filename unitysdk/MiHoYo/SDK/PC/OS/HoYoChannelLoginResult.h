@@ -1,19 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MiHoYo/SDK/PC/OS/HoYoChannelBaseResult.h"
+namespace MiHoYo::SDK::PC::OS { class DiscordLoginExtension; }
 namespace MiHoYo::SDK::PC::OS { class EpicLoginExtension; }
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelLoginResult; }
 namespace MiHoYo::SDK::PC::OS { class SteamLoginExtension; }
 namespace MiHoYo::SDK::PC::OS { class XboxLoginExtension; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGINRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B7900)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGINRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1D0B78C0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGINRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B78B0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGINRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE91E0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGINRESULT_FROMJSON_OFFSET UNITYSDK_OFFSET(0x1DEFBDE0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELLOGINRESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFBDD0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelLoginResult_TypeDefinitionIndex = 8604;
+	inline static constexpr unsigned int HoYoChannelLoginResult_TypeDefinitionIndex = 8677;
 
 	class HoYoChannelLoginResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{
@@ -23,6 +24,7 @@ namespace MiHoYo::SDK::PC::OS
 		::MiHoYo::SDK::PC::OS::SteamLoginExtension* steam; // 0x38
 		::MiHoYo::SDK::PC::OS::XboxLoginExtension* xbox; // 0x40
 		::MiHoYo::SDK::PC::OS::EpicLoginExtension* epic; // 0x48
+		::MiHoYo::SDK::PC::OS::DiscordLoginExtension* discord; // 0x50
 		// static const ::System::Object CHANNEL_USER_NOT_SIGNED_IN; // 0x0
 		// static const ::System::Object CHANNEL_USER_ACTION_REQUIRED; // 0x0
 		::System::Void _ctor()

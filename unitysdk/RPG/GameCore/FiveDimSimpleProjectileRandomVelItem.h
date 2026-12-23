@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimSimpleProjectileRandomVelItem; }
 
-#define RPG_GAMECORE_FIVEDIMSIMPLEPROJECTILERANDOMVELITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E6AA0)
-#define RPG_GAMECORE_FIVEDIMSIMPLEPROJECTILERANDOMVELITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8E6990)
+#define RPG_GAMECORE_FIVEDIMSIMPLEPROJECTILERANDOMVELITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F77BF40)
+#define RPG_GAMECORE_FIVEDIMSIMPLEPROJECTILERANDOMVELITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77BE10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimSimpleProjectileRandomVelItem_TypeDefinitionIndex = 18748;
+	inline static constexpr unsigned int FiveDimSimpleProjectileRandomVelItem_TypeDefinitionIndex = 19368;
 
 	class FiveDimSimpleProjectileRandomVelItem : public ::RPG::GameCore::JsonConfig
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EKDHMALJKND_CTOR_OFFSET UNITYSDK_OFFSET(0x164493E0)
-#define EKDHMALJKND_HHNOCHCDKPP_OFFSET UNITYSDK_OFFSET(0x16449300)
+#define EKDHMALJKND_CTOR_OFFSET UNITYSDK_OFFSET(0x16F08CE0)
+#define EKDHMALJKND_HHNOCHCDKPP_OFFSET UNITYSDK_OFFSET(0x16F08C00)
 
-inline static constexpr unsigned int EKDHMALJKND_TypeDefinitionIndex = 82951;
+inline static constexpr unsigned int EKDHMALJKND_TypeDefinitionIndex = 84859;
 
 	class EKDHMALJKND : public ::System::Object
 	{

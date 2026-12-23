@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginShape_MonoEffectPluginShapeType_TypeDefinitionIndex = 72074;
+	inline static constexpr unsigned int MonoEffectPluginShape_MonoEffectPluginShapeType_TypeDefinitionIndex = 73287;
 
 	enum class MonoEffectPluginShape_MonoEffectPluginShapeType : ::System::Int32
 	{

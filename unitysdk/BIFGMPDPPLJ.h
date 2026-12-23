@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RegisterLittleGameSequences; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BIFGMPDPPLJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE38300)
-#define BIFGMPDPPLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE38330)
+#define BIFGMPDPPLJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC54F3A0)
+#define BIFGMPDPPLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC54F3D0)
 
-inline static constexpr unsigned int BIFGMPDPPLJ_TypeDefinitionIndex = 54137;
+inline static constexpr unsigned int BIFGMPDPPLJ_TypeDefinitionIndex = 55266;
 
 	class BIFGMPDPPLJ
 	{

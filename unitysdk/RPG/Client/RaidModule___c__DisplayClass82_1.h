@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE8B51E0)
-#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_1__GETDEFAULTRAIDTEAMWITHTRIAL_B__1_OFFSET UNITYSDK_OFFSET(0xE8B51F0)
+#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF2690E0)
+#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS82_1__GETDEFAULTRAIDTEAMWITHTRIAL_B__1_OFFSET UNITYSDK_OFFSET(0xF26B630)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RaidModule___c__DisplayClass82_1_TypeDefinitionIndex = 68713;
+	inline static constexpr unsigned int RaidModule___c__DisplayClass82_1_TypeDefinitionIndex = 69914;
 
-	template <typename T>
 	class RaidModule___c__DisplayClass82_1 : public ::System::Object
 	{
 	public:

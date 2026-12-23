@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirLockActionName_TypeDefinitionIndex = 12230;
+	inline static constexpr unsigned int PixAirLockActionName_TypeDefinitionIndex = 12593;
 
 	enum class PixAirLockActionName : ::System::Int32
 	{

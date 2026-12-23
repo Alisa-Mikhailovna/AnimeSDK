@@ -5,24 +5,24 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT_TRAITQUALITYSUMMARIZER_CTOR_OFFSET UNITYSDK_OFFSET(0xDB5D540)
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT_TRAITQUALITYSUMMARIZER_UPDATEDONE_OFFSET UNITYSDK_OFFSET(0xDB5C370)
-#define RPG_CLIENT_GRIDFIGHTGAMETRAIT_TRAITQUALITYSUMMARIZER_UPDATESTART_OFFSET UNITYSDK_OFFSET(0xDB5B320)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT_TRAITQUALITYSUMMARIZER_CTOR_OFFSET UNITYSDK_OFFSET(0xE4E79D0)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT_TRAITQUALITYSUMMARIZER_UPDATEDONE_OFFSET UNITYSDK_OFFSET(0xE4E6800)
+#define RPG_CLIENT_GRIDFIGHTGAMETRAIT_TRAITQUALITYSUMMARIZER_UPDATESTART_OFFSET UNITYSDK_OFFSET(0xE4E57B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameTrait_TraitQualitySummarizer_TypeDefinitionIndex = 67298;
+	inline static constexpr unsigned int GridFightGameTrait_TraitQualitySummarizer_TypeDefinitionIndex = 68490;
 
 	class GridFightGameTrait_TraitQualitySummarizer : public ::RPG::Client::GridFightUpdateSummarizer
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* _UpgradedTraitIDs; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* _ActivedTraitEffectIDs; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>* _LegacyTraitEffectActive; // 0x20
-		::System::Collections::Generic::List_1<::System::UInt32>* _AstropolisTierUpgradedIDs; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::GridFightTrailLayerQuality>* _LegacyTraitQuality; // 0x30
-		::System::Collections::Generic::List_1<::System::UInt32>* _AstropolisMaxTierUpgradedIDs; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* _LegacyThreeStarCount; // 0x40
+		::System::Collections::Generic::List_1<::System::UInt32>* _AstropolisTierUpgradedIDs; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::GridFightTrailLayerQuality>* _LegacyTraitQuality; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* _AstropolisMaxTierUpgradedIDs; // 0x20
+		::System::Collections::Generic::List_1<::System::UInt32>* _ActivedTraitEffectIDs; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* _LegacyThreeStarCount; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Boolean>* _LegacyTraitEffectActive; // 0x38
+		::System::Collections::Generic::List_1<::System::UInt32>* _UpgradedTraitIDs; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMETRAIT_TRAITQUALITYSUMMARIZER_CTOR_OFFSET))(this);

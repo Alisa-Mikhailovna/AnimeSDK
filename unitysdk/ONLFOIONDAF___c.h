@@ -4,18 +4,18 @@
 class ONLFOIONDAF;
 namespace System { class Object; }
 
-#define ONLFOIONDAF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1969E0)
-#define ONLFOIONDAF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F196A20)
-#define ONLFOIONDAF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F196A30)
+#define ONLFOIONDAF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2005EA40)
+#define ONLFOIONDAF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2005EA80)
+#define ONLFOIONDAF___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x2005EA90)
 
-inline static constexpr unsigned int ONLFOIONDAF___c_TypeDefinitionIndex = 29916;
+inline static constexpr unsigned int ONLFOIONDAF___c_TypeDefinitionIndex = 30676;
 
 	class ONLFOIONDAF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26860);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA750);
 		}
 
 		static ::System::Void _cctor()

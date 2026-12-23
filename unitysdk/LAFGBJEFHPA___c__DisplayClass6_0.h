@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { class Promise; }
 
-#define LAFGBJEFHPA___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE707D0)
-#define LAFGBJEFHPA___C__DISPLAYCLASS6_0___TRYSHOWDIVISIONCHANGEUI_B__1_OFFSET UNITYSDK_OFFSET(0xBE71790)
+#define LAFGBJEFHPA___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5A6BB0)
+#define LAFGBJEFHPA___C__DISPLAYCLASS6_0___TRYSHOWDIVISIONCHANGEUI_B__1_OFFSET UNITYSDK_OFFSET(0xC5A7B70)
 
-inline static constexpr unsigned int LAFGBJEFHPA___c__DisplayClass6_0_TypeDefinitionIndex = 69775;
+inline static constexpr unsigned int LAFGBJEFHPA___c__DisplayClass6_0_TypeDefinitionIndex = 70976;
 
 	class LAFGBJEFHPA___c__DisplayClass6_0 : public ::System::Object
 	{

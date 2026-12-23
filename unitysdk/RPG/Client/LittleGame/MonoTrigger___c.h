@@ -6,25 +6,25 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace UnityEngine { class Collider; }
 
-#define RPG_CLIENT_LITTLEGAME_MONOTRIGGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDEE2CA0)
-#define RPG_CLIENT_LITTLEGAME_MONOTRIGGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE2CD0)
-#define RPG_CLIENT_LITTLEGAME_MONOTRIGGER___C___SETLISTENGUESTCOLLIDERENABLE_B__13_0_OFFSET UNITYSDK_OFFSET(0xDEE2CE0)
+#define RPG_CLIENT_LITTLEGAME_MONOTRIGGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE8A3CA0)
+#define RPG_CLIENT_LITTLEGAME_MONOTRIGGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A3CD0)
+#define RPG_CLIENT_LITTLEGAME_MONOTRIGGER___C___SETLISTENGUESTCOLLIDERENABLE_B__13_0_OFFSET UNITYSDK_OFFSET(0xE8A3CE0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int MonoTrigger___c_TypeDefinitionIndex = 78844;
+	inline static constexpr unsigned int MonoTrigger___c_TypeDefinitionIndex = 80089;
 
 	class MonoTrigger___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_3<::RPG::Client::LittleGame::MonoTrigger*, ::UnityEngine::Collider*, ::System::Boolean>** StaticGet___9__13_0()
 		{
-			return (::System::Action_3<::RPG::Client::LittleGame::MonoTrigger*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.LittleGame", "<>c")->GetStaticField(0x415F0);
+			return (::System::Action_3<::RPG::Client::LittleGame::MonoTrigger*, ::UnityEngine::Collider*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.LittleGame", "<>c")->GetStaticField(0x44960);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.LittleGame", "<>c")->GetStaticField(0x415F8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.LittleGame", "<>c")->GetStaticField(0x44968);
 		}
 
 		static ::System::Void _cctor()

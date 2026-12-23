@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ScaleMode_TypeDefinitionIndex = 5176;
+	inline static constexpr unsigned int ScaleMode_TypeDefinitionIndex = 5188;
 
 	enum class ScaleMode : ::System::Int32
 	{

@@ -5,17 +5,17 @@ namespace RPG::Client { class MonoUIColorSwitcher; }
 namespace RPG::GameCore { class BattleGridFightTeamTraitData; }
 namespace UnityEngine::UI { class Image; }
 
-#define OIHLKADLOGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC78AF00)
-#define OIHLKADLOGH_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC78AD70)
-#define OIHLKADLOGH__ONBIND_OFFSET UNITYSDK_OFFSET(0xC78AC10)
+#define OIHLKADLOGH_CTOR_OFFSET UNITYSDK_OFFSET(0xCF7F8F0)
+#define OIHLKADLOGH_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCF7F760)
+#define OIHLKADLOGH__ONBIND_OFFSET UNITYSDK_OFFSET(0xCF7F600)
 
-inline static constexpr unsigned int OIHLKADLOGH_TypeDefinitionIndex = 74308;
+inline static constexpr unsigned int OIHLKADLOGH_TypeDefinitionIndex = 75518;
 
 	class OIHLKADLOGH : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x60
-		::RPG::Client::MonoUIColorSwitcher* MIALHNKKOED; // 0x68
+		::UnityEngine::UI::Image* LPMHMLOGPPN; // 0x68
+		::RPG::Client::MonoUIColorSwitcher* MIALHNKKOED; // 0x70
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

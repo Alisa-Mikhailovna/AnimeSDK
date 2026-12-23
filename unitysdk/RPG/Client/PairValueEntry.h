@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PAIRVALUEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C1F30)
+#define RPG_CLIENT_PAIRVALUEENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xEE78D10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PairValueEntry_TypeDefinitionIndex = 72992;
+	inline static constexpr unsigned int PairValueEntry_TypeDefinitionIndex = 74203;
 
 	class PairValueEntry : public ::System::Object
 	{

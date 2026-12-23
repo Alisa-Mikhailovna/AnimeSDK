@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::PC::OS { class XboxBlockListEntry; }
 
-#define MIHOYO_SDK_PC_OS_XBOXBLOCKLISTEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C94A0)
+#define MIHOYO_SDK_PC_OS_XBOXBLOCKLISTEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF113E0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxBlockListExtension_TypeDefinitionIndex = 8677;
+	inline static constexpr unsigned int XboxBlockListExtension_TypeDefinitionIndex = 8756;
 
 	class XboxBlockListExtension : public ::System::Object
 	{

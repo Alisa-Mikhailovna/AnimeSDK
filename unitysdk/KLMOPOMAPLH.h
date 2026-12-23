@@ -4,10 +4,10 @@
 class FOAKMDKBOJJ;
 namespace RPG::GameCore { class RtDamageConstConfig; }
 
-#define KLMOPOMAPLH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBD7A760)
-#define KLMOPOMAPLH_KJBDNPJAHOP_OFFSET UNITYSDK_OFFSET(0xBD7A4B0)
+#define KLMOPOMAPLH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC47DC50)
+#define KLMOPOMAPLH_KJBDNPJAHOP_OFFSET UNITYSDK_OFFSET(0xC47D9A0)
 
-inline static constexpr unsigned int KLMOPOMAPLH_TypeDefinitionIndex = 55365;
+inline static constexpr unsigned int KLMOPOMAPLH_TypeDefinitionIndex = 56494;
 
 	class KLMOPOMAPLH : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RhythmType_TypeDefinitionIndex = 12889;
+	inline static constexpr unsigned int RhythmType_TypeDefinitionIndex = 13255;
 
 	enum class RhythmType : ::System::Int32
 	{

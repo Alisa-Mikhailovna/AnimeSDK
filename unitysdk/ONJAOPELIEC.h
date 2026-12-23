@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InfiniteWaveAddCurWaveMaxCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ONJAOPELIEC_CTOR_OFFSET UNITYSDK_OFFSET(0xC855F40)
-#define ONJAOPELIEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC855F70)
+#define ONJAOPELIEC_CTOR_OFFSET UNITYSDK_OFFSET(0xD0598F0)
+#define ONJAOPELIEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD059920)
 
-inline static constexpr unsigned int ONJAOPELIEC_TypeDefinitionIndex = 56297;
+inline static constexpr unsigned int ONJAOPELIEC_TypeDefinitionIndex = 57426;
 
 	class ONJAOPELIEC
 	{

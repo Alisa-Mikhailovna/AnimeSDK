@@ -5,7 +5,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int SerializedDictionary_2_TypeDefinitionIndex = 36439;
+	inline static constexpr unsigned int SerializedDictionary_2_TypeDefinitionIndex = 37197;
 
 	template <typename T1, typename T2>
 	class SerializedDictionary_2

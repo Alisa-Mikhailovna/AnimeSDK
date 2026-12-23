@@ -5,12 +5,12 @@
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define SIMPLEJSON_JSONCLASS___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF07CE0)
-#define SIMPLEJSON_JSONCLASS___C__DISPLAYCLASS13_0__REMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x1FF09360)
+#define SIMPLEJSON_JSONCLASS___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20DD6FA0)
+#define SIMPLEJSON_JSONCLASS___C__DISPLAYCLASS13_0__REMOVE_B__0_OFFSET UNITYSDK_OFFSET(0x20DD8620)
 
 namespace SimpleJSON
 {
-	inline static constexpr unsigned int JSONClass___c__DisplayClass13_0_TypeDefinitionIndex = 9969;
+	inline static constexpr unsigned int JSONClass___c__DisplayClass13_0_TypeDefinitionIndex = 10096;
 
 	class JSONClass___c__DisplayClass13_0 : public ::System::Object
 	{

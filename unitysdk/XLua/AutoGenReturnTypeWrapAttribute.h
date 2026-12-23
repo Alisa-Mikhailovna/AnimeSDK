@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_AUTOGENRETURNTYPEWRAPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D664FD0)
+#define XLUA_AUTOGENRETURNTYPEWRAPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A80E0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int AutoGenReturnTypeWrapAttribute_TypeDefinitionIndex = 5608;
+	inline static constexpr unsigned int AutoGenReturnTypeWrapAttribute_TypeDefinitionIndex = 5620;
 
 	class AutoGenReturnTypeWrapAttribute : public ::System::Attribute
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft
 {
-	inline static constexpr unsigned int MechCraftConstraintConditionStatType_TypeDefinitionIndex = 42628;
+	inline static constexpr unsigned int MechCraftConstraintConditionStatType_TypeDefinitionIndex = 43273;
 
 	enum class MechCraftConstraintConditionStatType : ::System::Int32
 	{

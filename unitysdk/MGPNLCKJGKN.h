@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapBetweenEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MGPNLCKJGKN_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E0B30)
-#define MGPNLCKJGKN_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC1E0B50)
+#define MGPNLCKJGKN_CTOR_OFFSET UNITYSDK_OFFSET(0xC968EA0)
+#define MGPNLCKJGKN_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC968EC0)
 
-inline static constexpr unsigned int MGPNLCKJGKN_TypeDefinitionIndex = 60398;
+inline static constexpr unsigned int MGPNLCKJGKN_TypeDefinitionIndex = 61534;
 
 	class MGPNLCKJGKN
 	{

@@ -7,21 +7,21 @@ class GNFKIEAGDHL;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OHKGNIAAAAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC72C3E0)
-#define OHKGNIAAAAM_GET_FUNRECORDS_OFFSET UNITYSDK_OFFSET(0xC72B890)
-#define OHKGNIAAAAM_GET_LEVELTURN_OFFSET UNITYSDK_OFFSET(0xC72B860)
-#define OHKGNIAAAAM_GET_ROUTEENDMAP_OFFSET UNITYSDK_OFFSET(0xC72B880)
-#define OHKGNIAAAAM_KIGGBMBABJD_OFFSET UNITYSDK_OFFSET(0xC72B8A0)
-#define OHKGNIAAAAM_PLGEBDDNCKC_OFFSET UNITYSDK_OFFSET(0xC72B950)
-#define OHKGNIAAAAM_SET_LEVELTURN_OFFSET UNITYSDK_OFFSET(0xC72B870)
+#define OHKGNIAAAAM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF56C50)
+#define OHKGNIAAAAM_GET_FUNRECORDS_OFFSET UNITYSDK_OFFSET(0xCF56100)
+#define OHKGNIAAAAM_GET_LEVELTURN_OFFSET UNITYSDK_OFFSET(0xCF560D0)
+#define OHKGNIAAAAM_GET_ROUTEENDMAP_OFFSET UNITYSDK_OFFSET(0xCF560F0)
+#define OHKGNIAAAAM_KIGGBMBABJD_OFFSET UNITYSDK_OFFSET(0xCF56110)
+#define OHKGNIAAAAM_PLGEBDDNCKC_OFFSET UNITYSDK_OFFSET(0xCF561C0)
+#define OHKGNIAAAAM_SET_LEVELTURN_OFFSET UNITYSDK_OFFSET(0xCF560E0)
 
-inline static constexpr unsigned int OHKGNIAAAAM_TypeDefinitionIndex = 65323;
+inline static constexpr unsigned int OHKGNIAAAAM_TypeDefinitionIndex = 66507;
 
 	class OHKGNIAAAAM : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::GNFKIEAGDHL*>* _RouteEndMap_k__BackingField; // 0x10
-		::System::Collections::Generic::List_1<::FAPMPKICHBB*>* _FunRecords_k__BackingField; // 0x18
+		::System::Collections::Generic::List_1<::FAPMPKICHBB*>* _FunRecords_k__BackingField; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::GNFKIEAGDHL*>* _RouteEndMap_k__BackingField; // 0x18
 		::System::UInt32 _LevelTurn_k__BackingField; // 0x20
 		::System::Void _ctor()
 		{

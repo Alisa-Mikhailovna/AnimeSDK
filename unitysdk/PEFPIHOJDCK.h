@@ -4,122 +4,122 @@
 #include "unitysdk/IMFCNAEANKD.h"
 class NAMKDCMENML;
 
-#define PEFPIHOJDCK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC945BB0)
-#define PEFPIHOJDCK_EGPHAFNAIGA_OFFSET UNITYSDK_OFFSET(0xC9447B0)
+#define PEFPIHOJDCK_CCTOR_OFFSET UNITYSDK_OFFSET(0xD195190)
+#define PEFPIHOJDCK_EGPHAFNAIGA_OFFSET UNITYSDK_OFFSET(0xD193D90)
 
-inline static constexpr unsigned int PEFPIHOJDCK_TypeDefinitionIndex = 79243;
+inline static constexpr unsigned int PEFPIHOJDCK_TypeDefinitionIndex = 80488;
 
 	class PEFPIHOJDCK : public ::System::Object
 	{
 	public:
-		static ::System::Int32* StaticGet_EMKMNNLADIO()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C80);
-		}
-
-		static ::System::Int32* StaticGet_GIMECNOEGNN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C84);
-		}
-
-		static ::System::Int32* StaticGet_GKNFCFHAJEF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C88);
-		}
-
-		static ::System::Int32* StaticGet_DEAGOPHHGFH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C8C);
-		}
-
-		static ::System::Int32* StaticGet_LOHHONBAGND()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C90);
-		}
-
-		static ::System::Int32* StaticGet_OIANHIPMDMF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C94);
-		}
-
-		static ::System::Int32* StaticGet_BAOECHNFEJL()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C98);
-		}
-
-		static ::System::Int32* StaticGet_LIDOKCMAAFB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14C9C);
-		}
-
-		static ::System::Int32* StaticGet_FLCLDMIMDLH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CA0);
-		}
-
-		static ::System::Int32* StaticGet_PCGKLOAIBHP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CA4);
-		}
-
-		static ::System::Int32* StaticGet_IIJELOJFLNB()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CA8);
-		}
-
-		static ::System::Int32* StaticGet_DLFCAAKFAGK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CAC);
-		}
-
 		static ::System::Int32* StaticGet_JMFBCFLKPJM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CB0);
-		}
-
-		static ::System::Int32* StaticGet_PNLNKKNLDPK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CB4);
-		}
-
-		static ::System::Int32* StaticGet_FNKMPHIKNKJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CB8);
-		}
-
-		static ::System::Int32* StaticGet_JDJFEGFJCPJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CBC);
-		}
-
-		static ::System::Int32* StaticGet_AMNIAFOMBNI()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CC0);
-		}
-
-		static ::System::Int32* StaticGet_IDNGNICBMGF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CC4);
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x16280);
 		}
 
 		static ::System::Int32* StaticGet_MLCGHPEFKFD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CC8);
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x16284);
 		}
 
-		static ::System::Int32* StaticGet_NKPHHOHNBAP()
+		static ::System::Int32* StaticGet_LIDOKCMAAFB()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CCC);
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x16288);
 		}
 
 		static ::System::Int32* StaticGet_KLMNNNBJNKC()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CD0);
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x1628C);
 		}
 
 		static ::System::Int32* StaticGet_JHCHFKBFGEH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x14CD4);
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x16290);
+		}
+
+		static ::System::Int32* StaticGet_IIJELOJFLNB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x16294);
+		}
+
+		static ::System::Int32* StaticGet_AMNIAFOMBNI()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x16298);
+		}
+
+		static ::System::Int32* StaticGet_JDJFEGFJCPJ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x1629C);
+		}
+
+		static ::System::Int32* StaticGet_OIANHIPMDMF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162A0);
+		}
+
+		static ::System::Int32* StaticGet_NKPHHOHNBAP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162A4);
+		}
+
+		static ::System::Int32* StaticGet_GIMECNOEGNN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162A8);
+		}
+
+		static ::System::Int32* StaticGet_PNLNKKNLDPK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162AC);
+		}
+
+		static ::System::Int32* StaticGet_BAOECHNFEJL()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162B0);
+		}
+
+		static ::System::Int32* StaticGet_LOHHONBAGND()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162B4);
+		}
+
+		static ::System::Int32* StaticGet_DLFCAAKFAGK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162B8);
+		}
+
+		static ::System::Int32* StaticGet_DEAGOPHHGFH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162BC);
+		}
+
+		static ::System::Int32* StaticGet_GKNFCFHAJEF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162C0);
+		}
+
+		static ::System::Int32* StaticGet_PCGKLOAIBHP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162C4);
+		}
+
+		static ::System::Int32* StaticGet_FNKMPHIKNKJ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162C8);
+		}
+
+		static ::System::Int32* StaticGet_IDNGNICBMGF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162CC);
+		}
+
+		static ::System::Int32* StaticGet_EMKMNNLADIO()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162D0);
+		}
+
+		static ::System::Int32* StaticGet_FLCLDMIMDLH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PEFPIHOJDCK")->GetStaticField(0x162D4);
 		}
 
 		static ::System::Void _cctor()

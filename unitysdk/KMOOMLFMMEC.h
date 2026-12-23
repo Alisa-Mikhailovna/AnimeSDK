@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class KMOOMLFMMEC;
 namespace System { class String; }
 
-#define KMOOMLFMMEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2A8AB0)
-#define KMOOMLFMMEC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2A89C0)
+#define KMOOMLFMMEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F138CE0)
+#define KMOOMLFMMEC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F138BF0)
 
-inline static constexpr unsigned int KMOOMLFMMEC_TypeDefinitionIndex = 21945;
+inline static constexpr unsigned int KMOOMLFMMEC_TypeDefinitionIndex = 22592;
 
 	class KMOOMLFMMEC : public ::RPG::GameCore::JsonConfig
 	{

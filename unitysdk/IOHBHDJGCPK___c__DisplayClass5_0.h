@@ -5,10 +5,10 @@ class CIDKLLMAIGP;
 class IOHBHDJGCPK;
 namespace RPG::GameCore { class LittleGameLevelConfig; }
 
-#define IOHBHDJGCPK___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8372B0)
-#define IOHBHDJGCPK___C__DISPLAYCLASS5_0__STARTLEVELFORTASK_B__0_OFFSET UNITYSDK_OFFSET(0xB8372C0)
+#define IOHBHDJGCPK___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC7030)
+#define IOHBHDJGCPK___C__DISPLAYCLASS5_0__STARTLEVELFORTASK_B__0_OFFSET UNITYSDK_OFFSET(0xBEC7AB0)
 
-inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass5_0_TypeDefinitionIndex = 77130;
+inline static constexpr unsigned int IOHBHDJGCPK___c__DisplayClass5_0_TypeDefinitionIndex = 78374;
 
 	class IOHBHDJGCPK___c__DisplayClass5_0 : public ::System::Object
 	{

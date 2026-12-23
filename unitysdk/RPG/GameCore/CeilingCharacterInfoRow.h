@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CeilingCharacterInfoRow; }
 
-#define RPG_GAMECORE_CEILINGCHARACTERINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E76AD70)
-#define RPG_GAMECORE_CEILINGCHARACTERINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E76A730)
+#define RPG_GAMECORE_CEILINGCHARACTERINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6199D0)
+#define RPG_GAMECORE_CEILINGCHARACTERINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F619390)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CeilingCharacterInfoRow_TypeDefinitionIndex = 13428;
+	inline static constexpr unsigned int CeilingCharacterInfoRow_TypeDefinitionIndex = 13794;
 
 	class CeilingCharacterInfoRow : public ::System::Object
 	{

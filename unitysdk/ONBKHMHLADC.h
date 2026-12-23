@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ONBKHMHLADC_TypeDefinitionIndex = 31142;
+inline static constexpr unsigned int ONBKHMHLADC_TypeDefinitionIndex = 31900;
 
 	enum class ONBKHMHLADC : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		OJDLNPGPCJN = 3105,
-		JDOHJBCOMKN = 3159,
-		PFFBINHIPPN = 3119,
-		AEOGKBPOCEF = 3131,
-		CAJLLEGDCJM = 3187,
-		JHFCHFCMBPE = 3174,
-		CKILMDLNFAP = 3118,
-		DGDJPGMNDCD = 3171,
+		JDOHJBCOMKN = 3107,
+		CKILMDLNFAP = 3191,
+		CAJLLEGDCJM = 3142,
+		OJDLNPGPCJN = 3173,
+		JHFCHFCMBPE = 3183,
+		DGDJPGMNDCD = 3133,
+		PFFBINHIPPN = 3154,
+		AEOGKBPOCEF = 3196,
 	};

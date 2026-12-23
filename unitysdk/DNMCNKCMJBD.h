@@ -7,19 +7,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define DNMCNKCMJBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF1BBF0)
-#define DNMCNKCMJBD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF1BC00)
-#define DNMCNKCMJBD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF1BBC0)
+#define DNMCNKCMJBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED95610)
+#define DNMCNKCMJBD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED95620)
+#define DNMCNKCMJBD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED955E0)
 
-inline static constexpr unsigned int DNMCNKCMJBD_TypeDefinitionIndex = 24178;
+inline static constexpr unsigned int DNMCNKCMJBD_TypeDefinitionIndex = 24828;
 
 	class DNMCNKCMJBD : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::System::String* KFEANGGPLGP; // 0x18
 		::System::String* NHMCBAJHOLP; // 0x20
-		::System::String* DPJIJDKJFJL; // 0x28
-		::System::String* FHLJGDGMMHK; // 0x30
+		::System::String* FHLJGDGMMHK; // 0x28
+		::System::String* DPJIJDKJFJL; // 0x30
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x38
 		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x40
 		::System::Void _ctor()

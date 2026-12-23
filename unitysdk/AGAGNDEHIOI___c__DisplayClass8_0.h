@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class AGAGNDEHIOI;
 
-#define AGAGNDEHIOI___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD5DA250)
-#define AGAGNDEHIOI___C__DISPLAYCLASS8_0__SETUPINITANIM_B__0_OFFSET UNITYSDK_OFFSET(0xD5DB070)
+#define AGAGNDEHIOI___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAC4690)
+#define AGAGNDEHIOI___C__DISPLAYCLASS8_0__SETUPINITANIM_B__0_OFFSET UNITYSDK_OFFSET(0xDAC54B0)
 
-inline static constexpr unsigned int AGAGNDEHIOI___c__DisplayClass8_0_TypeDefinitionIndex = 73419;
+inline static constexpr unsigned int AGAGNDEHIOI___c__DisplayClass8_0_TypeDefinitionIndex = 74630;
 
 	class AGAGNDEHIOI___c__DisplayClass8_0 : public ::System::Object
 	{

@@ -4,20 +4,20 @@
 namespace Google::Protobuf::Reflection { class DescriptorProto; }
 namespace System { class Object; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_DESCRIPTORPROTO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1C9F0F00)
-#define GOOGLE_PROTOBUF_REFLECTION_DESCRIPTORPROTO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1C9F0F40)
-#define GOOGLE_PROTOBUF_REFLECTION_DESCRIPTORPROTO___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x1C9F0F50)
+#define GOOGLE_PROTOBUF_REFLECTION_DESCRIPTORPROTO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D80CAF0)
+#define GOOGLE_PROTOBUF_REFLECTION_DESCRIPTORPROTO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D80CB30)
+#define GOOGLE_PROTOBUF_REFLECTION_DESCRIPTORPROTO___C___CCTOR_B__78_0_OFFSET UNITYSDK_OFFSET(0x1D80CB40)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int DescriptorProto___c_TypeDefinitionIndex = 5472;
+	inline static constexpr unsigned int DescriptorProto___c_TypeDefinitionIndex = 5484;
 
 	class DescriptorProto___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.Reflection", "<>c")->GetStaticField(0x1B6E0);
+			return (::System::Object**)UnitySDK::FromName("Google.Protobuf.Reflection", "<>c")->GetStaticField(0x13E70);
 		}
 
 		static ::System::Void _cctor()

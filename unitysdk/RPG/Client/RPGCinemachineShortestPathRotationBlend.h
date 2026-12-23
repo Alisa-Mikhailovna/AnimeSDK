@@ -5,12 +5,12 @@
 #include "unitysdk/Cinemachine/CameraState.h"
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 
-#define RPG_CLIENT_RPGCINEMACHINESHORTESTPATHROTATIONBLEND_CTOR_OFFSET UNITYSDK_OFFSET(0xE87E4F0)
-#define RPG_CLIENT_RPGCINEMACHINESHORTESTPATHROTATIONBLEND_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0xE87E480)
+#define RPG_CLIENT_RPGCINEMACHINESHORTESTPATHROTATIONBLEND_CTOR_OFFSET UNITYSDK_OFFSET(0xF234290)
+#define RPG_CLIENT_RPGCINEMACHINESHORTESTPATHROTATIONBLEND_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0xF234220)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGCinemachineShortestPathRotationBlend_TypeDefinitionIndex = 71662;
+	inline static constexpr unsigned int RPGCinemachineShortestPathRotationBlend_TypeDefinitionIndex = 72873;
 
 	class RPGCinemachineShortestPathRotationBlend : public ::Cinemachine::CinemachineExtension
 	{

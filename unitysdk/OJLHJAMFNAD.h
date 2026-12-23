@@ -6,18 +6,18 @@ class LBJLBMOOJGM;
 class OJLHJAMFNAD;
 namespace System { class Object; }
 
-#define OJLHJAMFNAD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF3BA00)
-#define OJLHJAMFNAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF3B760)
-#define OJLHJAMFNAD_KEBEIGGJIPA_OFFSET UNITYSDK_OFFSET(0x1FF3B770)
+#define OJLHJAMFNAD_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E2FE20)
+#define OJLHJAMFNAD_CTOR_OFFSET UNITYSDK_OFFSET(0x20E2FB80)
+#define OJLHJAMFNAD_KEBEIGGJIPA_OFFSET UNITYSDK_OFFSET(0x20E2FB90)
 
-inline static constexpr unsigned int OJLHJAMFNAD_TypeDefinitionIndex = 45388;
+inline static constexpr unsigned int OJLHJAMFNAD_TypeDefinitionIndex = 46212;
 
 	class OJLHJAMFNAD : public ::System::Object
 	{
 	public:
 		static ::OJLHJAMFNAD** StaticGet_FMJPMFEDIJL()
 		{
-			return (::OJLHJAMFNAD**)UnitySDK::FromName("", "OJLHJAMFNAD")->GetStaticField(0x62660);
+			return (::OJLHJAMFNAD**)UnitySDK::FromName("", "OJLHJAMFNAD")->GetStaticField(0x3C350);
 		}
 
 		::System::Void _ctor()

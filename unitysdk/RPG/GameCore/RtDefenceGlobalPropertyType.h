@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDefenceGlobalPropertyType_TypeDefinitionIndex = 25286;
+	inline static constexpr unsigned int RtDefenceGlobalPropertyType_TypeDefinitionIndex = 25943;
 
 	enum class RtDefenceGlobalPropertyType : ::System::Int32
 	{

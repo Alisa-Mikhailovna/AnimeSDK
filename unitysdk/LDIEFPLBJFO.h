@@ -3,10 +3,10 @@
 class IOHAJALDJAD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDIEFPLBJFO_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB8DD0)
-#define LDIEFPLBJFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEB8E00)
+#define LDIEFPLBJFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC605180)
+#define LDIEFPLBJFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6051B0)
 
-inline static constexpr unsigned int LDIEFPLBJFO_TypeDefinitionIndex = 55999;
+inline static constexpr unsigned int LDIEFPLBJFO_TypeDefinitionIndex = 57128;
 
 	class LDIEFPLBJFO
 	{

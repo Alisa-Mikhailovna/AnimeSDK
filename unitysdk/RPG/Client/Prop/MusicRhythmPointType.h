@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int MusicRhythmPointType_TypeDefinitionIndex = 80914;
+	inline static constexpr unsigned int MusicRhythmPointType_TypeDefinitionIndex = 82819;
 
 	enum class MusicRhythmPointType : ::System::Int32
 	{

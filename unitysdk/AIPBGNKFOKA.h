@@ -3,10 +3,10 @@
 class HEIMKDBGIOM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AIPBGNKFOKA_CTOR_OFFSET UNITYSDK_OFFSET(0x12D8D540)
-#define AIPBGNKFOKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12D8D570)
+#define AIPBGNKFOKA_CTOR_OFFSET UNITYSDK_OFFSET(0x12A43E80)
+#define AIPBGNKFOKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12A43EB0)
 
-inline static constexpr unsigned int AIPBGNKFOKA_TypeDefinitionIndex = 54163;
+inline static constexpr unsigned int AIPBGNKFOKA_TypeDefinitionIndex = 55292;
 
 	class AIPBGNKFOKA
 	{

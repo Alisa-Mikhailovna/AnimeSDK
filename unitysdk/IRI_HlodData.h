@@ -5,10 +5,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IRI_HLODDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xB86C380)
-#define IRI_HLODDATA_GETCURRENTSTAGEMATLUTPATH_OFFSET UNITYSDK_OFFSET(0xB86C210)
+#define IRI_HLODDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF40890)
+#define IRI_HLODDATA_GETCURRENTSTAGEMATLUTPATH_OFFSET UNITYSDK_OFFSET(0xBF40720)
 
-inline static constexpr unsigned int IRI_HlodData_TypeDefinitionIndex = 48204;
+inline static constexpr unsigned int IRI_HlodData_TypeDefinitionIndex = 49050;
 
 	class IRI_HlodData : public ::UnityEngine::MonoBehaviour
 	{

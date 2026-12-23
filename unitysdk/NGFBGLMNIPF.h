@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchPuzzleEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NGFBGLMNIPF_CTOR_OFFSET UNITYSDK_OFFSET(0xC480800)
-#define NGFBGLMNIPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC480870)
+#define NGFBGLMNIPF_CTOR_OFFSET UNITYSDK_OFFSET(0xCC27E80)
+#define NGFBGLMNIPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC27EF0)
 
-inline static constexpr unsigned int NGFBGLMNIPF_TypeDefinitionIndex = 60383;
+inline static constexpr unsigned int NGFBGLMNIPF_TypeDefinitionIndex = 61519;
 
 	class NGFBGLMNIPF
 	{

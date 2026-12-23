@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AnimatorUROShiftBucket_TypeDefinitionIndex = 5709;
+	inline static constexpr unsigned int AnimatorUROShiftBucket_TypeDefinitionIndex = 5722;
 
 	enum class AnimatorUROShiftBucket : ::System::Int32
 	{

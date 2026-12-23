@@ -5,12 +5,12 @@ namespace EnviromentSystem { class EnviromentClip_OnEnvironmentClipLoadDelegate;
 namespace RPG::Client { class EnvironmentSystemV1; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_ENVIRONMENTSYSTEMV1___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7CD4A0)
-#define RPG_CLIENT_ENVIRONMENTSYSTEMV1___C__DISPLAYCLASS18_0___REFRESHACTIVEPROFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xD7D83B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEMV1___C__DISPLAYCLASS18_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1644B0)
+#define RPG_CLIENT_ENVIRONMENTSYSTEMV1___C__DISPLAYCLASS18_0___REFRESHACTIVEPROFILEASYNC_B__0_OFFSET UNITYSDK_OFFSET(0xE16F380)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnvironmentSystemV1___c__DisplayClass18_0_TypeDefinitionIndex = 71745;
+	inline static constexpr unsigned int EnvironmentSystemV1___c__DisplayClass18_0_TypeDefinitionIndex = 72956;
 
 	class EnvironmentSystemV1___c__DisplayClass18_0 : public ::System::Object
 	{

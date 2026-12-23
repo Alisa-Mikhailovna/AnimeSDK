@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define OHLGGCHBGJK_CTOR_OFFSET UNITYSDK_OFFSET(0x29F00)
-#define OHLGGCHBGJK_HJFFHBPCBNC_OFFSET UNITYSDK_OFFSET(0x29F20)
+#define OHLGGCHBGJK_CTOR_OFFSET UNITYSDK_OFFSET(0x2EF10)
+#define OHLGGCHBGJK_HJFFHBPCBNC_OFFSET UNITYSDK_OFFSET(0x2EF30)
 
-inline static constexpr unsigned int OHLGGCHBGJK_TypeDefinitionIndex = 58233;
+inline static constexpr unsigned int OHLGGCHBGJK_TypeDefinitionIndex = 59365;
 
 	struct alignas(4) OHLGGCHBGJK
 	{

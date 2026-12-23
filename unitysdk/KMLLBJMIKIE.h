@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class UnlockReShaCamera; }
 
-#define KMLLBJMIKIE_CTOR_OFFSET UNITYSDK_OFFSET(0xBDB1F10)
-#define KMLLBJMIKIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDB1F40)
+#define KMLLBJMIKIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC4B81F0)
+#define KMLLBJMIKIE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4B8220)
 
-inline static constexpr unsigned int KMLLBJMIKIE_TypeDefinitionIndex = 54624;
+inline static constexpr unsigned int KMLLBJMIKIE_TypeDefinitionIndex = 55753;
 
 	class KMLLBJMIKIE
 	{

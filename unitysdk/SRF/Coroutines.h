@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections { class IEnumerator; }
 
-#define SRF_COROUTINES_WAITFORSECONDSREALTIME_OFFSET UNITYSDK_OFFSET(0x2001FC40)
+#define SRF_COROUTINES_WAITFORSECONDSREALTIME_OFFSET UNITYSDK_OFFSET(0x20F1B300)
 
 namespace SRF
 {
-	inline static constexpr unsigned int Coroutines_TypeDefinitionIndex = 36294;
+	inline static constexpr unsigned int Coroutines_TypeDefinitionIndex = 37052;
 
 	class Coroutines : public ::System::Object
 	{

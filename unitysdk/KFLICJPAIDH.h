@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define KFLICJPAIDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEFE9C0)
-#define KFLICJPAIDH_GET_REASON_OFFSET UNITYSDK_OFFSET(0x1FEFE9D0)
-#define KFLICJPAIDH_SET_REASON_OFFSET UNITYSDK_OFFSET(0x1FEFE9E0)
+#define KFLICJPAIDH_CTOR_OFFSET UNITYSDK_OFFSET(0x20DCDD10)
+#define KFLICJPAIDH_GET_REASON_OFFSET UNITYSDK_OFFSET(0x20DCDD20)
+#define KFLICJPAIDH_SET_REASON_OFFSET UNITYSDK_OFFSET(0x20DCDD30)
 
-inline static constexpr unsigned int KFLICJPAIDH_TypeDefinitionIndex = 45116;
+inline static constexpr unsigned int KFLICJPAIDH_TypeDefinitionIndex = 45839;
 
 	class KFLICJPAIDH : public ::System::Object
 	{

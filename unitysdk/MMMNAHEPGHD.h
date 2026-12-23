@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/OBMAPDEEEBC.h"
 class MDHABEDMBPM;
-class MJCABDDEGOE_ECLGEDENJDJ;
+class MJCABDDEGOE_JHGCBELDLKB;
 
-#define MMMNAHEPGHD_CTOR_OFFSET UNITYSDK_OFFSET(0xC296C40)
-#define MMMNAHEPGHD_FEDODODLKHI_OFFSET UNITYSDK_OFFSET(0xC296AD0)
+#define MMMNAHEPGHD_CTOR_OFFSET UNITYSDK_OFFSET(0xCA2BFC0)
+#define MMMNAHEPGHD_FEDODODLKHI_OFFSET UNITYSDK_OFFSET(0xCA2BE50)
 
-inline static constexpr unsigned int MMMNAHEPGHD_TypeDefinitionIndex = 63796;
+inline static constexpr unsigned int MMMNAHEPGHD_TypeDefinitionIndex = 64973;
 
 	class MMMNAHEPGHD : public ::OBMAPDEEEBC
 	{
@@ -17,9 +17,9 @@ inline static constexpr unsigned int MMMNAHEPGHD_TypeDefinitionIndex = 63796;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MMMNAHEPGHD_CTOR_OFFSET))(this);
 		}
 
-		::System::Void FEDODODLKHI(::MDHABEDMBPM* a1, ::MJCABDDEGOE_ECLGEDENJDJ* a2)
+		::System::Void FEDODODLKHI(::MDHABEDMBPM* a1, ::MJCABDDEGOE_JHGCBELDLKB* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::MDHABEDMBPM*, ::MJCABDDEGOE_ECLGEDENJDJ*))((::PBYTE)hIl2Cpp + MMMNAHEPGHD_FEDODODLKHI_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::MDHABEDMBPM*, ::MJCABDDEGOE_JHGCBELDLKB*))((::PBYTE)hIl2Cpp + MMMNAHEPGHD_FEDODODLKHI_OFFSET))(this, a1, a2);
 		}
 
 	};

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::PC::OS { class HoYoChannelPermissionEntry; }
 
-#define MIHOYO_SDK_PC_OS_XBOXCHECKPERMISSIONEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C94B0)
+#define MIHOYO_SDK_PC_OS_XBOXCHECKPERMISSIONEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF113F0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int XboxCheckPermissionExtension_TypeDefinitionIndex = 8701;
+	inline static constexpr unsigned int XboxCheckPermissionExtension_TypeDefinitionIndex = 8780;
 
 	class XboxCheckPermissionExtension : public ::System::Object
 	{

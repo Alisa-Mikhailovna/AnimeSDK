@@ -3,10 +3,10 @@
 class BDPMKFANNDM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ODELIAEMAOD_CTOR_OFFSET UNITYSDK_OFFSET(0xC697D70)
-#define ODELIAEMAOD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC697E50)
+#define ODELIAEMAOD_CTOR_OFFSET UNITYSDK_OFFSET(0xCEB5210)
+#define ODELIAEMAOD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCEB52F0)
 
-inline static constexpr unsigned int ODELIAEMAOD_TypeDefinitionIndex = 55317;
+inline static constexpr unsigned int ODELIAEMAOD_TypeDefinitionIndex = 56446;
 
 	class ODELIAEMAOD
 	{

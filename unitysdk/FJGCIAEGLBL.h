@@ -3,16 +3,16 @@
 #include "unitysdk/RPG/GameCore/OnHitAnimType.h"
 #include "unitysdk/System/Object.h"
 
-#define FJGCIAEGLBL_CTOR_OFFSET UNITYSDK_OFFSET(0x166EA430)
+#define FJGCIAEGLBL_CTOR_OFFSET UNITYSDK_OFFSET(0x1721C160)
 
-inline static constexpr unsigned int FJGCIAEGLBL_TypeDefinitionIndex = 57136;
+inline static constexpr unsigned int FJGCIAEGLBL_TypeDefinitionIndex = 58267;
 
 	class FJGCIAEGLBL : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::OnHitAnimType GMPGDEINODK; // 0x10
-		::System::Int32 JDILJDFJBMM; // 0x14
-		::System::Single AHHLEOHHJLB; // 0x18
+		::System::Single AHHLEOHHJLB; // 0x14
+		::System::Int32 JDILJDFJBMM; // 0x18
 		::System::Int32 CJCCLNEDGKB; // 0x1C
 		::System::Void _ctor()
 		{

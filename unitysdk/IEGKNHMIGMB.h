@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define IEGKNHMIGMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCD070)
+#define IEGKNHMIGMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB406A0)
 
-inline static constexpr unsigned int IEGKNHMIGMB_TypeDefinitionIndex = 43511;
+inline static constexpr unsigned int IEGKNHMIGMB_TypeDefinitionIndex = 44159;
 
 	class IEGKNHMIGMB : public ::System::Object
 	{

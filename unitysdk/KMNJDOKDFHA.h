@@ -3,10 +3,10 @@
 class CMAEOIMLFLK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KMNJDOKDFHA_CTOR_OFFSET UNITYSDK_OFFSET(0xBDB3B30)
-#define KMNJDOKDFHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDB3B60)
+#define KMNJDOKDFHA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4BB5D0)
+#define KMNJDOKDFHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4BB600)
 
-inline static constexpr unsigned int KMNJDOKDFHA_TypeDefinitionIndex = 56702;
+inline static constexpr unsigned int KMNJDOKDFHA_TypeDefinitionIndex = 57831;
 
 	class KMNJDOKDFHA
 	{

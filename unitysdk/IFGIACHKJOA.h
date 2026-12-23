@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/PixAir/PixAirPlaneType.h"
 #include "unitysdk/System/Object.h"
 
-#define IFGIACHKJOA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCD1730)
+#define IFGIACHKJOA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB44D50)
 
-inline static constexpr unsigned int IFGIACHKJOA_TypeDefinitionIndex = 44671;
+inline static constexpr unsigned int IFGIACHKJOA_TypeDefinitionIndex = 45368;
 
 	class IFGIACHKJOA : public ::System::Object
 	{

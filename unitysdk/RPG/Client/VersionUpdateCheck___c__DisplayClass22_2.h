@@ -4,14 +4,13 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_2_CTOR_OFFSET UNITYSDK_OFFSET(0xEF00400)
-#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_2__STARTLOCALASSETVERIFY_B__4_OFFSET UNITYSDK_OFFSET(0xEF00470)
+#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_2_CTOR_OFFSET UNITYSDK_OFFSET(0xF8F4220)
+#define RPG_CLIENT_VERSIONUPDATECHECK___C__DISPLAYCLASS22_2__STARTLOCALASSETVERIFY_B__4_OFFSET UNITYSDK_OFFSET(0xF8F4290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VersionUpdateCheck___c__DisplayClass22_2_TypeDefinitionIndex = 62646;
+	inline static constexpr unsigned int VersionUpdateCheck___c__DisplayClass22_2_TypeDefinitionIndex = 63807;
 
-	template <typename T1, typename T2>
 	class VersionUpdateCheck___c__DisplayClass22_2 : public ::System::Object
 	{
 	public:

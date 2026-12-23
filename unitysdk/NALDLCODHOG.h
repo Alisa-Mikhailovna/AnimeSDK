@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEntityEvent; }
 
-#define NALDLCODHOG_CTOR_OFFSET UNITYSDK_OFFSET(0xC328730)
-#define NALDLCODHOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC328760)
+#define NALDLCODHOG_CTOR_OFFSET UNITYSDK_OFFSET(0xCB08F20)
+#define NALDLCODHOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB08F50)
 
-inline static constexpr unsigned int NALDLCODHOG_TypeDefinitionIndex = 53629;
+inline static constexpr unsigned int NALDLCODHOG_TypeDefinitionIndex = 54742;
 
 	class NALDLCODHOG
 	{

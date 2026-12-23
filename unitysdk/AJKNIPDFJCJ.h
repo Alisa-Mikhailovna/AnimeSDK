@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PreloadBattlePerform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AJKNIPDFJCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x12DA2BD0)
-#define AJKNIPDFJCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DA2C00)
+#define AJKNIPDFJCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0FB60)
+#define AJKNIPDFJCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D0FB90)
 
-inline static constexpr unsigned int AJKNIPDFJCJ_TypeDefinitionIndex = 59554;
+inline static constexpr unsigned int AJKNIPDFJCJ_TypeDefinitionIndex = 60688;
 
 	class AJKNIPDFJCJ
 	{

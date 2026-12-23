@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class PlayChallengeTargetAnimation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOFKBFKHCEC_CTOR_OFFSET UNITYSDK_OFFSET(0xC87CE70)
-#define OOFKBFKHCEC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC87CE80)
-#define OOFKBFKHCEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC87CEC0)
-#define OOFKBFKHCEC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC87CF20)
-#define OOFKBFKHCEC_TICK_OFFSET UNITYSDK_OFFSET(0xC87CF70)
+#define OOFKBFKHCEC_CTOR_OFFSET UNITYSDK_OFFSET(0xD080BD0)
+#define OOFKBFKHCEC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD080BE0)
+#define OOFKBFKHCEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD080C20)
+#define OOFKBFKHCEC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD080C80)
+#define OOFKBFKHCEC_TICK_OFFSET UNITYSDK_OFFSET(0xD080CD0)
 
-inline static constexpr unsigned int OOFKBFKHCEC_TypeDefinitionIndex = 54257;
+inline static constexpr unsigned int OOFKBFKHCEC_TypeDefinitionIndex = 55386;
 
 	class OOFKBFKHCEC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::PlayChallengeTargetAnimation* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::PlayChallengeTargetAnimation* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PlayChallengeTargetAnimation* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PlayChallengeTargetAnimation*))((::PBYTE)hIl2Cpp + OOFKBFKHCEC_CTOR_OFFSET))(this, a1, a2);

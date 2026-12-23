@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class RenderTexture; }
 
-#define UNITYENGINE_RENDERING_RENDERTEXTUREPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2057B140)
+#define UNITYENGINE_RENDERING_RENDERTEXTUREPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x21472680)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int RenderTextureParameter_TypeDefinitionIndex = 36581;
+	inline static constexpr unsigned int RenderTextureParameter_TypeDefinitionIndex = 37339;
 
 	class RenderTextureParameter
 	{

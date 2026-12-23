@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerAfterImageEffect; }
 
-#define PJGGHLMLIJP_CTOR_OFFSET UNITYSDK_OFFSET(0xCBADED0)
-#define PJGGHLMLIJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBADF00)
+#define PJGGHLMLIJP_CTOR_OFFSET UNITYSDK_OFFSET(0xD3CB420)
+#define PJGGHLMLIJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3CB450)
 
-inline static constexpr unsigned int PJGGHLMLIJP_TypeDefinitionIndex = 57685;
+inline static constexpr unsigned int PJGGHLMLIJP_TypeDefinitionIndex = 58816;
 
 	class PJGGHLMLIJP
 	{

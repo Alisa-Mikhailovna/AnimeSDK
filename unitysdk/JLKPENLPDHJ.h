@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvNotifyAiSpecialEvent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JLKPENLPDHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7A720)
-#define JLKPENLPDHJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA7A750)
+#define JLKPENLPDHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC169C10)
+#define JLKPENLPDHJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC169C40)
 
-inline static constexpr unsigned int JLKPENLPDHJ_TypeDefinitionIndex = 53553;
+inline static constexpr unsigned int JLKPENLPDHJ_TypeDefinitionIndex = 54666;
 
 	class JLKPENLPDHJ
 	{

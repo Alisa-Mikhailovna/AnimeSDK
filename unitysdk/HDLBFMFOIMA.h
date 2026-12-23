@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define HDLBFMFOIMA_CTOR_OFFSET UNITYSDK_OFFSET(0x16B80090)
-#define HDLBFMFOIMA_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x16B80080)
+#define HDLBFMFOIMA_CTOR_OFFSET UNITYSDK_OFFSET(0x176ED070)
+#define HDLBFMFOIMA_GET_TYPE_OFFSET UNITYSDK_OFFSET(0x176ED060)
 
-inline static constexpr unsigned int HDLBFMFOIMA_TypeDefinitionIndex = 50733;
+inline static constexpr unsigned int HDLBFMFOIMA_TypeDefinitionIndex = 51590;
 
 	class HDLBFMFOIMA : public ::System::Attribute
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Prop { class ChimeraDuelBubbleEvent; }
 
-#define MDEFBLHGNHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC14FB50)
-#define MDEFBLHGNHE_KJHBJNJEHHN_OFFSET UNITYSDK_OFFSET(0xC14FA50)
+#define MDEFBLHGNHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC8D0610)
+#define MDEFBLHGNHE_KJHBJNJEHHN_OFFSET UNITYSDK_OFFSET(0xC8D0510)
 
-inline static constexpr unsigned int MDEFBLHGNHE_TypeDefinitionIndex = 81018;
+inline static constexpr unsigned int MDEFBLHGNHE_TypeDefinitionIndex = 82923;
 
 	class MDEFBLHGNHE : public ::System::Object
 	{

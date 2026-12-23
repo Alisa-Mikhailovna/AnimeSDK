@@ -4,18 +4,18 @@
 class NOFJDPGJCNI;
 namespace System { class String; }
 
-#define NOFJDPGJCNI_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5D7AF0)
-#define NOFJDPGJCNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D7A90)
-#define NOFJDPGJCNI_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xC5D7AA0)
+#define NOFJDPGJCNI_CCTOR_OFFSET UNITYSDK_OFFSET(0xCD93B40)
+#define NOFJDPGJCNI_CTOR_OFFSET UNITYSDK_OFFSET(0xCD93AE0)
+#define NOFJDPGJCNI_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0xCD93AF0)
 
-inline static constexpr unsigned int NOFJDPGJCNI_TypeDefinitionIndex = 69222;
+inline static constexpr unsigned int NOFJDPGJCNI_TypeDefinitionIndex = 70423;
 
 	class NOFJDPGJCNI : public ::GOGCDNMNIKF
 	{
 	public:
 		static ::NOFJDPGJCNI** StaticGet_FMJPMFEDIJL()
 		{
-			return (::NOFJDPGJCNI**)UnitySDK::FromName("", "NOFJDPGJCNI")->GetStaticField(0x58D60);
+			return (::NOFJDPGJCNI**)UnitySDK::FromName("", "NOFJDPGJCNI")->GetStaticField(0x48890);
 		}
 
 		::System::Void _ctor()

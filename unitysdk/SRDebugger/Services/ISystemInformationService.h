@@ -3,7 +3,7 @@
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int ISystemInformationService_TypeDefinitionIndex = 39000;
+	inline static constexpr unsigned int ISystemInformationService_TypeDefinitionIndex = 39659;
 
 	class ISystemInformationService
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SettingEntry_TypeDefinitionIndex = 69891;
+	inline static constexpr unsigned int SettingEntry_TypeDefinitionIndex = 71093;
 
 	enum class SettingEntry : ::System::Int32
 	{

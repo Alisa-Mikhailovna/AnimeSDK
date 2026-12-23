@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DrinkMakerDayRow; }
 
-#define RPG_GAMECORE_DRINKMAKERDAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E85BB30)
-#define RPG_GAMECORE_DRINKMAKERDAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E85B510)
+#define RPG_GAMECORE_DRINKMAKERDAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6F0AD0)
+#define RPG_GAMECORE_DRINKMAKERDAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6F04B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DrinkMakerDayRow_TypeDefinitionIndex = 13252;
+	inline static constexpr unsigned int DrinkMakerDayRow_TypeDefinitionIndex = 13618;
 
 	class DrinkMakerDayRow : public ::System::Object
 	{

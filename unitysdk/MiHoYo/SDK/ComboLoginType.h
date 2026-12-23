@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ComboLoginType_TypeDefinitionIndex = 8106;
+	inline static constexpr unsigned int ComboLoginType_TypeDefinitionIndex = 8150;
 
 	enum class ComboLoginType : ::System::Int32
 	{

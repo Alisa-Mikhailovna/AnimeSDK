@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int IContext_1_TypeDefinitionIndex = 10007;
+	inline static constexpr unsigned int IContext_1_TypeDefinitionIndex = 10136;
 
 	template <typename T>
 	class IContext_1

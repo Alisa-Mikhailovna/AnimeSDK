@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MoveOffsetCoordType_TypeDefinitionIndex = 25089;
+	inline static constexpr unsigned int MoveOffsetCoordType_TypeDefinitionIndex = 25745;
 
 	enum class MoveOffsetCoordType : ::System::Int32
 	{

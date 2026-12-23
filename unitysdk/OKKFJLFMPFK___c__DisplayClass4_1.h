@@ -7,12 +7,11 @@ namespace UnityEngine::Playables { class PlayableAsset; }
 namespace UnityEngine::Playables { class PlayableDirector; }
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define OKKFJLFMPFK___C__DISPLAYCLASS4_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D9C70)
-#define OKKFJLFMPFK___C__DISPLAYCLASS4_1__ONTASKBEGIN_B__1_OFFSET UNITYSDK_OFFSET(0xC7E22C0)
+#define OKKFJLFMPFK___C__DISPLAYCLASS4_1_CTOR_OFFSET UNITYSDK_OFFSET(0xCFD37A0)
+#define OKKFJLFMPFK___C__DISPLAYCLASS4_1__ONTASKBEGIN_B__1_OFFSET UNITYSDK_OFFSET(0xCFDBE30)
 
-inline static constexpr unsigned int OKKFJLFMPFK___c__DisplayClass4_1_TypeDefinitionIndex = 57586;
+inline static constexpr unsigned int OKKFJLFMPFK___c__DisplayClass4_1_TypeDefinitionIndex = 58717;
 
-	template <typename T>
 	class OKKFJLFMPFK___c__DisplayClass4_1 : public ::System::Object
 	{
 	public:

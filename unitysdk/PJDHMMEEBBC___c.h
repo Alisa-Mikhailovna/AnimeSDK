@@ -5,23 +5,23 @@ namespace RPG::Client::B51Racing { class B51RacingDevelopValueIconItemViewModel;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PJDHMMEEBBC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBAB250)
-#define PJDHMMEEBBC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCBAB290)
-#define PJDHMMEEBBC___C___SETICONLISTTARGETSTATEBYPARTCONFIG_B__40_0_OFFSET UNITYSDK_OFFSET(0xCBAB2A0)
+#define PJDHMMEEBBC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3C86E0)
+#define PJDHMMEEBBC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3C8720)
+#define PJDHMMEEBBC___C___SETICONLISTTARGETSTATEBYPARTCONFIG_B__40_0_OFFSET UNITYSDK_OFFSET(0xD3C8730)
 
-inline static constexpr unsigned int PJDHMMEEBBC___c_TypeDefinitionIndex = 84768;
+inline static constexpr unsigned int PJDHMMEEBBC___c_TypeDefinitionIndex = 87440;
 
 	class PJDHMMEEBBC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72260);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78CE0);
 		}
 
 		static ::System::Func_2<::RPG::Client::B51Racing::B51RacingDevelopValueIconItemViewModel*, ::System::Boolean>** StaticGet___9__40_0()
 		{
-			return (::System::Func_2<::RPG::Client::B51Racing::B51RacingDevelopValueIconItemViewModel*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72268);
+			return (::System::Func_2<::RPG::Client::B51Racing::B51RacingDevelopValueIconItemViewModel*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78CE8);
 		}
 
 		static ::System::Void _cctor()

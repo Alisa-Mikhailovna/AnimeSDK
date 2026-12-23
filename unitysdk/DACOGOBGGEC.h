@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopDitherClose; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DACOGOBGGEC_CTOR_OFFSET UNITYSDK_OFFSET(0xE921860)
-#define DACOGOBGGEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE921890)
+#define DACOGOBGGEC_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A8B40)
+#define DACOGOBGGEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5A8B70)
 
-inline static constexpr unsigned int DACOGOBGGEC_TypeDefinitionIndex = 54457;
+inline static constexpr unsigned int DACOGOBGGEC_TypeDefinitionIndex = 55586;
 
 	class DACOGOBGGEC
 	{

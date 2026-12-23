@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/CompareType.h"
 #include "unitysdk/System/Object.h"
 
-#define COBJMJPBMPF_MEBPCCPOMHK_OFFSET UNITYSDK_OFFSET(0xE5FE080)
+#define COBJMJPBMPF_MEBPCCPOMHK_OFFSET UNITYSDK_OFFSET(0xF008770)
 
-inline static constexpr unsigned int COBJMJPBMPF_TypeDefinitionIndex = 54805;
+inline static constexpr unsigned int COBJMJPBMPF_TypeDefinitionIndex = 55934;
 
 	class COBJMJPBMPF : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RecordAutoLayoutSnapShot; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BCPLNBHIENH_CTOR_OFFSET UNITYSDK_OFFSET(0x170B1890)
-#define BCPLNBHIENH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170B18C0)
+#define BCPLNBHIENH_CTOR_OFFSET UNITYSDK_OFFSET(0xBB1BA80)
+#define BCPLNBHIENH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB1BAB0)
 
-inline static constexpr unsigned int BCPLNBHIENH_TypeDefinitionIndex = 56461;
+inline static constexpr unsigned int BCPLNBHIENH_TypeDefinitionIndex = 57590;
 
 	class BCPLNBHIENH
 	{

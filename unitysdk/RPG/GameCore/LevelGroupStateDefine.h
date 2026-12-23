@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelGroupStateDefine; }
 
-#define RPG_GAMECORE_LEVELGROUPSTATEDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F4C70)
-#define RPG_GAMECORE_LEVELGROUPSTATEDEFINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F4C30)
+#define RPG_GAMECORE_LEVELGROUPSTATEDEFINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89ED60)
+#define RPG_GAMECORE_LEVELGROUPSTATEDEFINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F89ED20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupStateDefine_TypeDefinitionIndex = 17499;
+	inline static constexpr unsigned int LevelGroupStateDefine_TypeDefinitionIndex = 18118;
 
 	class LevelGroupStateDefine : public ::RPG::GameCore::JsonConfig
 	{

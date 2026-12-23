@@ -9,13 +9,13 @@ namespace RPG::GameCore { class LevelPedestrianMemberInfo; }
 namespace RPG::GameCore { class LevelPedestrianNodeInfo; }
 namespace RPG::GameCore { class NpcWalkStyleWeightInfo; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA022A0)
-#define RPG_GAMECORE_LEVELPEDESTRIANINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA022B0)
-#define RPG_GAMECORE_LEVELPEDESTRIANINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA02EE0)
+#define RPG_GAMECORE_LEVELPEDESTRIANINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8AC7A0)
+#define RPG_GAMECORE_LEVELPEDESTRIANINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8AC7B0)
+#define RPG_GAMECORE_LEVELPEDESTRIANINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8AF7C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianInfo_TypeDefinitionIndex = 17455;
+	inline static constexpr unsigned int LevelPedestrianInfo_TypeDefinitionIndex = 18074;
 
 	class LevelPedestrianInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

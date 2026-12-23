@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/FiveDim/EntityTag.h"
 #include "unitysdk/System/Object.h"
 
-#define JABBOPGBHNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD51030)
+#define JABBOPGBHNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCA040)
 
-inline static constexpr unsigned int JABBOPGBHNH_TypeDefinitionIndex = 44256;
+inline static constexpr unsigned int JABBOPGBHNH_TypeDefinitionIndex = 44914;
 
 	class JABBOPGBHNH : public ::System::Object
 	{

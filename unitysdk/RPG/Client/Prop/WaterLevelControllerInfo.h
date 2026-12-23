@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int WaterLevelControllerInfo_TypeDefinitionIndex = 81693;
+	inline static constexpr unsigned int WaterLevelControllerInfo_TypeDefinitionIndex = 83598;
 
 	struct alignas(4) WaterLevelControllerInfo
 	{

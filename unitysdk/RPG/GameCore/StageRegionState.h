@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HoyoTagContainer; }
 namespace RPG::GameCore { class StageRegionState; }
 
-#define RPG_GAMECORE_STAGEREGIONSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED26130)
-#define RPG_GAMECORE_STAGEREGIONSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED26050)
+#define RPG_GAMECORE_STAGEREGIONSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6DF20)
+#define RPG_GAMECORE_STAGEREGIONSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6DE40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageRegionState_TypeDefinitionIndex = 19381;
+	inline static constexpr unsigned int StageRegionState_TypeDefinitionIndex = 20008;
 
 	class StageRegionState : public ::RPG::GameCore::JsonConfig
 	{

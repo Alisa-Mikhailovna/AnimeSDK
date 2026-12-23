@@ -3,10 +3,10 @@
 class GCBOEGEPENO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OLEOIDIBAKC_CTOR_OFFSET UNITYSDK_OFFSET(0xC7FE7E0)
-#define OLEOIDIBAKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7FE810)
+#define OLEOIDIBAKC_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF88A0)
+#define OLEOIDIBAKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCFF88D0)
 
-inline static constexpr unsigned int OLEOIDIBAKC_TypeDefinitionIndex = 59418;
+inline static constexpr unsigned int OLEOIDIBAKC_TypeDefinitionIndex = 60552;
 
 	class OLEOIDIBAKC
 	{

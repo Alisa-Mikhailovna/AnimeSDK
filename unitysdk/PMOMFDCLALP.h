@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PMOMFDCLALP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6F4240)
-#define PMOMFDCLALP_GET_INCREASEPERCENT_OFFSET UNITYSDK_OFFSET(0x1D6FF970)
-#define PMOMFDCLALP_GET_PARTNERACTORID_OFFSET UNITYSDK_OFFSET(0x1D6FF950)
-#define PMOMFDCLALP_SET_INCREASEPERCENT_OFFSET UNITYSDK_OFFSET(0x1D6FF980)
-#define PMOMFDCLALP_SET_PARTNERACTORID_OFFSET UNITYSDK_OFFSET(0x1D6FF960)
+#define PMOMFDCLALP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5371B0)
+#define PMOMFDCLALP_GET_INCREASEPERCENT_OFFSET UNITYSDK_OFFSET(0x1E542890)
+#define PMOMFDCLALP_GET_PARTNERACTORID_OFFSET UNITYSDK_OFFSET(0x1E542870)
+#define PMOMFDCLALP_SET_INCREASEPERCENT_OFFSET UNITYSDK_OFFSET(0x1E5428A0)
+#define PMOMFDCLALP_SET_PARTNERACTORID_OFFSET UNITYSDK_OFFSET(0x1E542880)
 
-inline static constexpr unsigned int PMOMFDCLALP_TypeDefinitionIndex = 42849;
+inline static constexpr unsigned int PMOMFDCLALP_TypeDefinitionIndex = 43494;
 
 	class PMOMFDCLALP : public ::System::Object
 	{
 	public:
-		::System::UInt32 _PartnerActorID_k__BackingField; // 0x10
-		::System::Int32 _IncreasePercent_k__BackingField; // 0x14
+		::System::Int32 _IncreasePercent_k__BackingField; // 0x10
+		::System::UInt32 _PartnerActorID_k__BackingField; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PMOMFDCLALP_CTOR_OFFSET))(this);

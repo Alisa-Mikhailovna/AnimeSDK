@@ -6,7 +6,7 @@ namespace System::Collections::ObjectModel { template <typename T> class ReadOnl
 
 namespace SRF
 {
-	inline static constexpr unsigned int SRList_1_TypeDefinitionIndex = 36287;
+	inline static constexpr unsigned int SRList_1_TypeDefinitionIndex = 37045;
 
 	template <typename T>
 	class SRList_1 : public ::System::Object

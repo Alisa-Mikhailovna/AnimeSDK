@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputRangeType.h"
 
-#define INCONTROL_INPUTRANGE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB872B0)
-#define INCONTROL_INPUTRANGE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3E5B080)
-#define INCONTROL_INPUTRANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x3E5B070)
-#define INCONTROL_INPUTRANGE_EXCLUDES_1_OFFSET UNITYSDK_OFFSET(0x1CB77710)
-#define INCONTROL_INPUTRANGE_EXCLUDES_OFFSET UNITYSDK_OFFSET(0x3E5B150)
-#define INCONTROL_INPUTRANGE_INCLUDES_OFFSET UNITYSDK_OFFSET(0x3E5B120)
-#define INCONTROL_INPUTRANGE_REMAP_1_OFFSET UNITYSDK_OFFSET(0x1CB777E0)
-#define INCONTROL_INPUTRANGE_REMAP_OFFSET UNITYSDK_OFFSET(0x1CB87230)
+#define INCONTROL_INPUTRANGE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D9A2AD0)
+#define INCONTROL_INPUTRANGE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x3EA8600)
+#define INCONTROL_INPUTRANGE_CTOR_OFFSET UNITYSDK_OFFSET(0x3EA85F0)
+#define INCONTROL_INPUTRANGE_EXCLUDES_1_OFFSET UNITYSDK_OFFSET(0x1D992FF0)
+#define INCONTROL_INPUTRANGE_EXCLUDES_OFFSET UNITYSDK_OFFSET(0x3EA86D0)
+#define INCONTROL_INPUTRANGE_INCLUDES_OFFSET UNITYSDK_OFFSET(0x3EA86A0)
+#define INCONTROL_INPUTRANGE_REMAP_1_OFFSET UNITYSDK_OFFSET(0x1D9930C0)
+#define INCONTROL_INPUTRANGE_REMAP_OFFSET UNITYSDK_OFFSET(0x1D9A2A50)
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputRange_TypeDefinitionIndex = 41801;
+	inline static constexpr unsigned int InputRange_TypeDefinitionIndex = 42459;
 
 	struct alignas(4) InputRange
 	{
@@ -22,42 +22,42 @@ namespace InControl
 		::InControl::InputRangeType Type; // 0x18
 		static ::Il2CppArray<::InControl::InputRange>** StaticGet_typeToRange()
 		{
-			return (::Il2CppArray<::InControl::InputRange>**)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x695B0);
+			return (::Il2CppArray<::InControl::InputRange>**)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x3B130);
 		}
 
 		static ::InControl::InputRange* StaticGet_OneToMinusOne()
 		{
-			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x151F0);
-		}
-
-		static ::InControl::InputRange* StaticGet_None()
-		{
-			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x151FC);
+			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0xDED0);
 		}
 
 		static ::InControl::InputRange* StaticGet_MinusOneToZero()
 		{
-			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x15208);
-		}
-
-		static ::InControl::InputRange* StaticGet_ZeroToOne()
-		{
-			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x15214);
+			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0xDEDC);
 		}
 
 		static ::InControl::InputRange* StaticGet_MinusOneToOne()
 		{
-			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x15220);
+			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0xDEE8);
+		}
+
+		static ::InControl::InputRange* StaticGet_None()
+		{
+			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0xDEF4);
 		}
 
 		static ::InControl::InputRange* StaticGet_ZeroToMinusOne()
 		{
-			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x1522C);
+			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0xDF00);
 		}
 
 		static ::InControl::InputRange* StaticGet_OneToZero()
 		{
-			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0x15238);
+			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0xDF0C);
+		}
+
+		static ::InControl::InputRange* StaticGet_ZeroToOne()
+		{
+			return (::InControl::InputRange*)UnitySDK::FromName("InControl", "InputRange")->GetStaticField(0xDF18);
 		}
 
 		::System::Void _ctor(::System::Single a1, ::System::Single a2, ::InControl::InputRangeType a3)

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int FFTWindow_TypeDefinitionIndex = 5146;
+	inline static constexpr unsigned int FFTWindow_TypeDefinitionIndex = 5158;
 
 	enum class FFTWindow : ::System::Int32
 	{

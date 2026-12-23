@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/PingPong/ProjectileOwnerType.h"
 #include "unitysdk/System/Object.h"
 
-#define APLNICFBMGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA2DB50)
+#define APLNICFBMGA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E879980)
 
-inline static constexpr unsigned int APLNICFBMGA_TypeDefinitionIndex = 43960;
+inline static constexpr unsigned int APLNICFBMGA_TypeDefinitionIndex = 44618;
 
 	class APLNICFBMGA : public ::System::Object
 	{

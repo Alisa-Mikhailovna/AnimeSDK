@@ -8,12 +8,12 @@ namespace RPG::GameCore::Booklet { class ChapterConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_BOOKLET_BOOKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E682410)
-#define RPG_GAMECORE_BOOKLET_BOOKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E682250)
+#define RPG_GAMECORE_BOOKLET_BOOKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F530EA0)
+#define RPG_GAMECORE_BOOKLET_BOOKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F530CE0)
 
 namespace RPG::GameCore::Booklet
 {
-	inline static constexpr unsigned int BookConfig_TypeDefinitionIndex = 25438;
+	inline static constexpr unsigned int BookConfig_TypeDefinitionIndex = 26096;
 
 	class BookConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RtTargetMapGridOwner; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DEPDDLDNIPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF1817D0)
-#define DEPDDLDNIPJ_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xF1817F0)
+#define DEPDDLDNIPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFE0CF50)
+#define DEPDDLDNIPJ_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xFE0CF70)
 
-inline static constexpr unsigned int DEPDDLDNIPJ_TypeDefinitionIndex = 54977;
+inline static constexpr unsigned int DEPDDLDNIPJ_TypeDefinitionIndex = 56106;
 
 	class DEPDDLDNIPJ
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class LocationConfig; }
 namespace RPG::GameCore { class SetCustomLocationConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETCUSTOMLOCATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAFFA0)
-#define RPG_GAMECORE_SETCUSTOMLOCATIONCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECAFFB0)
-#define RPG_GAMECORE_SETCUSTOMLOCATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAFF60)
+#define RPG_GAMECORE_SETCUSTOMLOCATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB57620)
+#define RPG_GAMECORE_SETCUSTOMLOCATIONCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB57630)
+#define RPG_GAMECORE_SETCUSTOMLOCATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB575E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetCustomLocationConfig_TypeDefinitionIndex = 22900;
+	inline static constexpr unsigned int SetCustomLocationConfig_TypeDefinitionIndex = 23548;
 
 	class SetCustomLocationConfig : public ::RPG::GameCore::TaskConfig
 	{

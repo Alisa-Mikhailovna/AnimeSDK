@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyQuestRow; }
 
-#define RPG_GAMECORE_MONOPOLYQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAC0950)
-#define RPG_GAMECORE_MONOPOLYQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAC0270)
+#define RPG_GAMECORE_MONOPOLYQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F96AE40)
+#define RPG_GAMECORE_MONOPOLYQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F96A7A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyQuestRow_TypeDefinitionIndex = 12124;
+	inline static constexpr unsigned int MonopolyQuestRow_TypeDefinitionIndex = 12487;
 
 	class MonopolyQuestRow : public ::System::Object
 	{

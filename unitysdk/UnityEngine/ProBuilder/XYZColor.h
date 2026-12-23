@@ -5,21 +5,21 @@
 namespace System { class String; }
 namespace UnityEngine::ProBuilder { class XYZColor; }
 
-#define UNITYENGINE_PROBUILDER_XYZCOLOR_CTOR_OFFSET UNITYSDK_OFFSET(0x2054C4D0)
-#define UNITYENGINE_PROBUILDER_XYZCOLOR_FROMRGB_1_OFFSET UNITYSDK_OFFSET(0x2054C540)
-#define UNITYENGINE_PROBUILDER_XYZCOLOR_FROMRGB_OFFSET UNITYSDK_OFFSET(0x2054C4E0)
-#define UNITYENGINE_PROBUILDER_XYZCOLOR_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2054C740)
+#define UNITYENGINE_PROBUILDER_XYZCOLOR_CTOR_OFFSET UNITYSDK_OFFSET(0x21443A80)
+#define UNITYENGINE_PROBUILDER_XYZCOLOR_FROMRGB_1_OFFSET UNITYSDK_OFFSET(0x21443AF0)
+#define UNITYENGINE_PROBUILDER_XYZCOLOR_FROMRGB_OFFSET UNITYSDK_OFFSET(0x21443A90)
+#define UNITYENGINE_PROBUILDER_XYZCOLOR_TOSTRING_OFFSET UNITYSDK_OFFSET(0x21443D10)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int XYZColor_TypeDefinitionIndex = 45423;
+	inline static constexpr unsigned int XYZColor_TypeDefinitionIndex = 46251;
 
 	class XYZColor : public ::System::Object
 	{
 	public:
-		::System::Single y; // 0x10
-		::System::Single z; // 0x14
-		::System::Single x; // 0x18
+		::System::Single x; // 0x10
+		::System::Single y; // 0x14
+		::System::Single z; // 0x18
 		::System::Void _ctor(::System::Single a1, ::System::Single a2, ::System::Single a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + UNITYENGINE_PROBUILDER_XYZCOLOR_CTOR_OFFSET))(this, a1, a2, a3);

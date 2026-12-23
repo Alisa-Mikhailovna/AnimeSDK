@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class CharacterModelComponent; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF0E8E10)
-#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS31_0__CLIENTCREATEUI3DSERVANTMODELENTITY_B__0_OFFSET UNITYSDK_OFFSET(0xF0E8E20)
+#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS31_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFAC60D0)
+#define RPG_GAMECORE_ENTITYMANAGEREXTENSION___C__DISPLAYCLASS31_0__CLIENTCREATEUI3DSERVANTMODELENTITY_B__0_OFFSET UNITYSDK_OFFSET(0xFAE2B00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityManagerExtension___c__DisplayClass31_0_TypeDefinitionIndex = 59014;
+	inline static constexpr unsigned int EntityManagerExtension___c__DisplayClass31_0_TypeDefinitionIndex = 60146;
 
 	class EntityManagerExtension___c__DisplayClass31_0 : public ::System::Object
 	{

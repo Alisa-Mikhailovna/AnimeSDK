@@ -7,12 +7,12 @@ namespace System { class IAsyncResult; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define FKPOEEENELD_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x167958E0)
-#define FKPOEEENELD_CTOR_OFFSET UNITYSDK_OFFSET(0x167957E0)
-#define FKPOEEENELD_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x16795910)
-#define FKPOEEENELD_INVOKE_OFFSET UNITYSDK_OFFSET(0x167958D0)
+#define FKPOEEENELD_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x172859C0)
+#define FKPOEEENELD_CTOR_OFFSET UNITYSDK_OFFSET(0x172858C0)
+#define FKPOEEENELD_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x172859F0)
+#define FKPOEEENELD_INVOKE_OFFSET UNITYSDK_OFFSET(0x172859B0)
 
-inline static constexpr unsigned int FKPOEEENELD_TypeDefinitionIndex = 77267;
+inline static constexpr unsigned int FKPOEEENELD_TypeDefinitionIndex = 78511;
 
 	class FKPOEEENELD : public ::System::MulticastDelegate
 	{

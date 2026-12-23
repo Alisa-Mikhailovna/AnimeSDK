@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MappingInfoEntranceConfigRow; }
 
-#define RPG_GAMECORE_MAPPINGINFOENTRANCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4F880)
-#define RPG_GAMECORE_MAPPINGINFOENTRANCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA4F320)
+#define RPG_GAMECORE_MAPPINGINFOENTRANCECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F9CE0)
+#define RPG_GAMECORE_MAPPINGINFOENTRANCECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8F9780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MappingInfoEntranceConfigRow_TypeDefinitionIndex = 12649;
+	inline static constexpr unsigned int MappingInfoEntranceConfigRow_TypeDefinitionIndex = 13014;
 
 	class MappingInfoEntranceConfigRow : public ::System::Object
 	{

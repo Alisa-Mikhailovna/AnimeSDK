@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_SWORDTRAININGMARCHSEVEN_CTOR_OFFSET UNITYSDK_OFFSET(0xEC20620)
+#define RPG_CLIENT_SWORDTRAININGMARCHSEVEN_CTOR_OFFSET UNITYSDK_OFFSET(0xF618390)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SwordTrainingMarchSeven_TypeDefinitionIndex = 75042;
+	inline static constexpr unsigned int SwordTrainingMarchSeven_TypeDefinitionIndex = 76268;
 
 	class SwordTrainingMarchSeven : public ::UnityEngine::MonoBehaviour
 	{

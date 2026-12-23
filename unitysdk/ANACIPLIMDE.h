@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define ANACIPLIMDE_ALJJDGONFDD_OFFSET UNITYSDK_OFFSET(0x166FA260)
+#define ANACIPLIMDE_ALJJDGONFDD_OFFSET UNITYSDK_OFFSET(0x170AE550)
 
-inline static constexpr unsigned int ANACIPLIMDE_TypeDefinitionIndex = 57623;
+inline static constexpr unsigned int ANACIPLIMDE_TypeDefinitionIndex = 58754;
 
 	struct alignas(8) ANACIPLIMDE
 	{

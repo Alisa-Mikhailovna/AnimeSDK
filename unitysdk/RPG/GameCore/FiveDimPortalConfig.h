@@ -9,13 +9,13 @@ namespace RPG::GameCore { class LittleGameDynamicVar; }
 namespace RPG::GameCore { class LittleGameEvent; }
 namespace RPG::GameCore { class PropButtonConfig; }
 
-#define RPG_GAMECORE_FIVEDIMPORTALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DD480)
-#define RPG_GAMECORE_FIVEDIMPORTALCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8DD490)
-#define RPG_GAMECORE_FIVEDIMPORTALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DD450)
+#define RPG_GAMECORE_FIVEDIMPORTALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F772BD0)
+#define RPG_GAMECORE_FIVEDIMPORTALCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F772BE0)
+#define RPG_GAMECORE_FIVEDIMPORTALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F772BA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPortalConfig_TypeDefinitionIndex = 18720;
+	inline static constexpr unsigned int FiveDimPortalConfig_TypeDefinitionIndex = 19340;
 
 	class FiveDimPortalConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

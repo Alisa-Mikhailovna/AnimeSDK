@@ -3,7 +3,7 @@
 
 namespace RPG::Client::RelicSmartSuit
 {
-	inline static constexpr unsigned int RelicScoreCalculatorConfig_TypeDefinitionIndex = 76578;
+	inline static constexpr unsigned int RelicScoreCalculatorConfig_TypeDefinitionIndex = 77822;
 
 	enum class RelicScoreCalculatorConfig : ::System::Int32
 	{

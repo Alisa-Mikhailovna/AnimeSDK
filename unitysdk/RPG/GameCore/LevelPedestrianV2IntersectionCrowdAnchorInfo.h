@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelPedestrianV2IntersectionCrowdAnchorInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONCROWDANCHORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA059C0)
-#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONCROWDANCHORINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA05820)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONCROWDANCHORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B26E0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2INTERSECTIONCROWDANCHORINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B2540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianV2IntersectionCrowdAnchorInfo_TypeDefinitionIndex = 17478;
+	inline static constexpr unsigned int LevelPedestrianV2IntersectionCrowdAnchorInfo_TypeDefinitionIndex = 18097;
 
 	class LevelPedestrianV2IntersectionCrowdAnchorInfo : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_NATIVECOOKIE_CTOR_OFFSET UNITYSDK_OFFSET(0x20903F70)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERNATIVE_NATIVECOOKIE_CTOR_OFFSET UNITYSDK_OFFSET(0x217FA930)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserNative_NativeCookie_TypeDefinitionIndex = 40327;
+	inline static constexpr unsigned int BrowserNative_NativeCookie_TypeDefinitionIndex = 40986;
 
 	class BrowserNative_NativeCookie : public ::System::Object
 	{

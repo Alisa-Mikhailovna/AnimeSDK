@@ -4,9 +4,9 @@
 class GMIFBFGDGJK;
 class PBGNKMMDBGD;
 
-#define OGJIHAPHFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D94FFC0)
+#define OGJIHAPHFGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7939E0)
 
-inline static constexpr unsigned int OGJIHAPHFGL_TypeDefinitionIndex = 38369;
+inline static constexpr unsigned int OGJIHAPHFGL_TypeDefinitionIndex = 39029;
 
 	class OGJIHAPHFGL : public ::Entitas::Systems
 	{

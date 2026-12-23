@@ -6,20 +6,20 @@ namespace RPG::Client::Prop { class DuelChimeraProxy; }
 namespace Sofa::Core { class SimpleCommand; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEVIEWMODEL_CREATE_OFFSET UNITYSDK_OFFSET(0xD478560)
-#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD4785F0)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEVIEWMODEL_CREATE_OFFSET UNITYSDK_OFFSET(0xDDB2F50)
+#define RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDDB2FE0)
 
 namespace RPG::Client::ChimeraDuel
 {
-	inline static constexpr unsigned int ChimeraDuelBattleViewModel_TypeDefinitionIndex = 84033;
+	inline static constexpr unsigned int ChimeraDuelBattleViewModel_TypeDefinitionIndex = 86693;
 
 	class ChimeraDuelBattleViewModel : public ::Sofa::Core::ObservableObject
 	{
 	public:
-		::Sofa::Core::SimpleCommand* SwitchAutoModeCommand; // 0x18
-		::Sofa::Core::SimpleCommand* TryExitBattleCommand; // 0x20
-		::Sofa::Core::SimpleCommand* ApplyAccelerateCommand; // 0x28
-		::System::Collections::Generic::List_1<::RPG::Client::Prop::DuelChimeraProxy*>* ChimeraProxies; // 0x30
+		::System::Collections::Generic::List_1<::RPG::Client::Prop::DuelChimeraProxy*>* ChimeraProxies; // 0x18
+		::Sofa::Core::SimpleCommand* ApplyAccelerateCommand; // 0x20
+		::Sofa::Core::SimpleCommand* SwitchAutoModeCommand; // 0x28
+		::Sofa::Core::SimpleCommand* TryExitBattleCommand; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHIMERADUEL_CHIMERADUELBATTLEVIEWMODEL_CTOR_OFFSET))(this);

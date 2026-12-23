@@ -6,13 +6,13 @@
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_STATETRANSFORMMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xEBE0C50)
-#define RPG_CLIENT_STATETRANSFORMMODIFIER_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xEBE09D0)
-#define RPG_CLIENT_STATETRANSFORMMODIFIER_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xEBE0B10)
+#define RPG_CLIENT_STATETRANSFORMMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D8800)
+#define RPG_CLIENT_STATETRANSFORMMODIFIER_ONSTATEENTER_OFFSET UNITYSDK_OFFSET(0xF5D8580)
+#define RPG_CLIENT_STATETRANSFORMMODIFIER_ONSTATEUPDATE_OFFSET UNITYSDK_OFFSET(0xF5D86C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StateTransformModifier_TypeDefinitionIndex = 70800;
+	inline static constexpr unsigned int StateTransformModifier_TypeDefinitionIndex = 72003;
 
 	class StateTransformModifier : public ::UnityEngine::StateMachineBehaviour
 	{

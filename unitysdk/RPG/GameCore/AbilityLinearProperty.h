@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define RPG_GAMECORE_ABILITYLINEARPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x102270)
-#define RPG_GAMECORE_ABILITYLINEARPROPERTY_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x1022A0)
+#define RPG_GAMECORE_ABILITYLINEARPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x108540)
+#define RPG_GAMECORE_ABILITYLINEARPROPERTY_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x108570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityLinearProperty_TypeDefinitionIndex = 55580;
+	inline static constexpr unsigned int AbilityLinearProperty_TypeDefinitionIndex = 56709;
 
 	struct alignas(4) AbilityLinearProperty
 	{

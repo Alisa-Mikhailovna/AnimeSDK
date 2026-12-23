@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HDKPLEMOHBN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC827A0)
+#define HDKPLEMOHBN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF37B0)
 
-inline static constexpr unsigned int HDKPLEMOHBN_TypeDefinitionIndex = 43971;
+inline static constexpr unsigned int HDKPLEMOHBN_TypeDefinitionIndex = 44629;
 
 	class HDKPLEMOHBN : public ::System::Object
 	{

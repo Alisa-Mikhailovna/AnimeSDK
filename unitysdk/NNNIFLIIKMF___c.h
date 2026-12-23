@@ -5,35 +5,35 @@ class DCKGNOHECDC;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define NNNIFLIIKMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5C1D20)
-#define NNNIFLIIKMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C1D60)
-#define NNNIFLIIKMF___C___CREATEFORBOSS_B__3_0_OFFSET UNITYSDK_OFFSET(0xC5C1F70)
-#define NNNIFLIIKMF___C___CREATEFORMEMORY_B__1_0_OFFSET UNITYSDK_OFFSET(0xC5C1D70)
-#define NNNIFLIIKMF___C___CREATEFORSTORY_B__2_0_OFFSET UNITYSDK_OFFSET(0xC5C1E70)
+#define NNNIFLIIKMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCD7D9C0)
+#define NNNIFLIIKMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCD7DC70)
+#define NNNIFLIIKMF___C___CREATEFORBOSS_B__3_0_OFFSET UNITYSDK_OFFSET(0xCD7DE80)
+#define NNNIFLIIKMF___C___CREATEFORMEMORY_B__1_0_OFFSET UNITYSDK_OFFSET(0xCD7DC80)
+#define NNNIFLIIKMF___C___CREATEFORSTORY_B__2_0_OFFSET UNITYSDK_OFFSET(0xCD7DD80)
 
-inline static constexpr unsigned int NNNIFLIIKMF___c_TypeDefinitionIndex = 84248;
+inline static constexpr unsigned int NNNIFLIIKMF___c_TypeDefinitionIndex = 86921;
 
 	class NNNIFLIIKMF___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::DCKGNOHECDC*, ::System::Int32>** StaticGet___9__2_0()
+		static ::System::Func_2<::DCKGNOHECDC*, ::System::Int32>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54960);
+			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46930);
 		}
 
 		static ::System::Func_2<::DCKGNOHECDC*, ::System::Int32>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54968);
+			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46938);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54970);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46940);
 		}
 
-		static ::System::Func_2<::DCKGNOHECDC*, ::System::Int32>** StaticGet___9__3_0()
+		static ::System::Func_2<::DCKGNOHECDC*, ::System::Int32>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54978);
+			return (::System::Func_2<::DCKGNOHECDC*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46948);
 		}
 
 		static ::System::Void _cctor()

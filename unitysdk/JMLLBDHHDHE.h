@@ -3,16 +3,15 @@
 #include "unitysdk/RPG/Client/LittleGame/Marble/MarbleEventType.h"
 #include "unitysdk/System/Object.h"
 
-#define JMLLBDHHDHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD74B30)
+#define JMLLBDHHDHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A50D0)
 
-inline static constexpr unsigned int JMLLBDHHDHE_TypeDefinitionIndex = 44039;
+inline static constexpr unsigned int JMLLBDHHDHE_TypeDefinitionIndex = 44697;
 
 	class JMLLBDHHDHE : public ::System::Object
 	{
 	public:
-		::System::Boolean CLIIGEPCNDE; // 0x10
-		::System::Byte _padding0[0x3];
-		::RPG::Client::LittleGame::Marble::MarbleEventType LAOACNPDOLD; // 0x14
+		::RPG::Client::LittleGame::Marble::MarbleEventType LAOACNPDOLD; // 0x10
+		::System::Boolean CLIIGEPCNDE; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JMLLBDHHDHE_CTOR_OFFSET))(this);

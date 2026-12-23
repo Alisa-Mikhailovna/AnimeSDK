@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueModifyBlackboardConfig; }
 
-#define RPG_GAMECORE_ROGUEMODIFYBLACKBOARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2CEC0)
-#define RPG_GAMECORE_ROGUEMODIFYBLACKBOARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC2CE80)
+#define RPG_GAMECORE_ROGUEMODIFYBLACKBOARDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD40A0)
+#define RPG_GAMECORE_ROGUEMODIFYBLACKBOARDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAD4060)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueModifyBlackboardConfig_TypeDefinitionIndex = 20121;
+	inline static constexpr unsigned int RogueModifyBlackboardConfig_TypeDefinitionIndex = 20749;
 
 	class RogueModifyBlackboardConfig : public ::RPG::GameCore::JsonConfig
 	{

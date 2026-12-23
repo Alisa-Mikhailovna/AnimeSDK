@@ -4,18 +4,18 @@
 class ALJJNBKGEOC;
 namespace System { class Object; }
 
-#define ALJJNBKGEOC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7CBA90)
-#define ALJJNBKGEOC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CBAD0)
-#define ALJJNBKGEOC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7CBAE0)
+#define ALJJNBKGEOC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20692070)
+#define ALJJNBKGEOC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206920B0)
+#define ALJJNBKGEOC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206920C0)
 
-inline static constexpr unsigned int ALJJNBKGEOC___c_TypeDefinitionIndex = 34270;
+inline static constexpr unsigned int ALJJNBKGEOC___c_TypeDefinitionIndex = 35028;
 
 	class ALJJNBKGEOC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E300);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2EE30);
 		}
 
 		static ::System::Void _cctor()

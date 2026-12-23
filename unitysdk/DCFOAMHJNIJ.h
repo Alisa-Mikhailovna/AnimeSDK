@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/LJKHPOHKIIF.h"
 
-#define DCFOAMHJNIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA3990)
-#define DCFOAMHJNIJ_GNLKPJHAKHM_OFFSET UNITYSDK_OFFSET(0xEBA2A90)
+#define DCFOAMHJNIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF861B20)
+#define DCFOAMHJNIJ_GNLKPJHAKHM_OFFSET UNITYSDK_OFFSET(0xF860C20)
 
-inline static constexpr unsigned int DCFOAMHJNIJ_TypeDefinitionIndex = 60996;
+inline static constexpr unsigned int DCFOAMHJNIJ_TypeDefinitionIndex = 62133;
 
 	class DCFOAMHJNIJ : public ::LJKHPOHKIIF
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/DanmuType.h"
 #include "unitysdk/System/Object.h"
 
-#define MFLJIEBFMOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC1B8060)
-#define MFLJIEBFMOF_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC1B8040)
-#define MFLJIEBFMOF_SET_TYPE_OFFSET UNITYSDK_OFFSET(0xC1B8050)
+#define MFLJIEBFMOF_CTOR_OFFSET UNITYSDK_OFFSET(0xC93B580)
+#define MFLJIEBFMOF_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC93B560)
+#define MFLJIEBFMOF_SET_TYPE_OFFSET UNITYSDK_OFFSET(0xC93B570)
 
-inline static constexpr unsigned int MFLJIEBFMOF_TypeDefinitionIndex = 70880;
+inline static constexpr unsigned int MFLJIEBFMOF_TypeDefinitionIndex = 72083;
 
 	class MFLJIEBFMOF : public ::System::Object
 	{

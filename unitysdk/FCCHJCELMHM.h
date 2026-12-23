@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class LittleGameProxyEntityConfig; }
 
-#define FCCHJCELMHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC29CA0)
+#define FCCHJCELMHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9A4D0)
 
-inline static constexpr unsigned int FCCHJCELMHM_TypeDefinitionIndex = 43008;
+inline static constexpr unsigned int FCCHJCELMHM_TypeDefinitionIndex = 43654;
 
 	class FCCHJCELMHM : public ::System::Object
 	{

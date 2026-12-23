@@ -3,10 +3,10 @@
 class LAIOFACKOGL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMPHCPNKBKL_CTOR_OFFSET UNITYSDK_OFFSET(0xC02FD50)
-#define LMPHCPNKBKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC02FD80)
+#define LMPHCPNKBKL_CTOR_OFFSET UNITYSDK_OFFSET(0xC79CB10)
+#define LMPHCPNKBKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC79CB40)
 
-inline static constexpr unsigned int LMPHCPNKBKL_TypeDefinitionIndex = 56211;
+inline static constexpr unsigned int LMPHCPNKBKL_TypeDefinitionIndex = 57340;
 
 	class LMPHCPNKBKL
 	{

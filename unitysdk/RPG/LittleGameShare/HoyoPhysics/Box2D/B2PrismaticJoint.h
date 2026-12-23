@@ -6,7 +6,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2PrismaticJoint_TypeDefinitionIndex = 37656;
+	inline static constexpr unsigned int B2PrismaticJoint_TypeDefinitionIndex = 38316;
 
 	struct alignas(4) B2PrismaticJoint
 	{

@@ -4,18 +4,18 @@
 class ANNMAOPFDAL;
 namespace System { class Object; }
 
-#define ANNMAOPFDAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F922BF0)
-#define ANNMAOPFDAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F922C30)
-#define ANNMAOPFDAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F922C40)
+#define ANNMAOPFDAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207ECE10)
+#define ANNMAOPFDAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207ECE50)
+#define ANNMAOPFDAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x207ECE60)
 
-inline static constexpr unsigned int ANNMAOPFDAL___c_TypeDefinitionIndex = 32155;
+inline static constexpr unsigned int ANNMAOPFDAL___c_TypeDefinitionIndex = 32913;
 
 	class ANNMAOPFDAL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43E60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32680);
 		}
 
 		static ::System::Void _cctor()

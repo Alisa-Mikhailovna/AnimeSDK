@@ -5,12 +5,12 @@ namespace RPG::Client { class AudiencePrefabSpecialTag; }
 namespace System { class String; }
 namespace UnityEngine { class ScriptableObject; }
 
-#define RPG_CLIENT_AUDIENCEPREFABCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD00E540)
-#define RPG_CLIENT_AUDIENCEPREFABCONFIG_GET_HASSPECIALNPCTAGS_OFFSET UNITYSDK_OFFSET(0xD009780)
+#define RPG_CLIENT_AUDIENCEPREFABCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FF250)
+#define RPG_CLIENT_AUDIENCEPREFABCONFIG_GET_HASSPECIALNPCTAGS_OFFSET UNITYSDK_OFFSET(0xD8FF1F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudiencePrefabConfig_TypeDefinitionIndex = 71078;
+	inline static constexpr unsigned int AudiencePrefabConfig_TypeDefinitionIndex = 72284;
 
 	class AudiencePrefabConfig : public ::System::Object
 	{

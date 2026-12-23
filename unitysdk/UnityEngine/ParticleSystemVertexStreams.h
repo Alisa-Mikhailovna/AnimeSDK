@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemVertexStreams_TypeDefinitionIndex = 5293;
+	inline static constexpr unsigned int ParticleSystemVertexStreams_TypeDefinitionIndex = 5305;
 
 	enum class ParticleSystemVertexStreams : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TAMonoBase.h"
 
-#define RPG_CLIENT_TEMPLATEMONOBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xECB5150)
+#define RPG_CLIENT_TEMPLATEMONOBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xF6ACD70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TemplateMonoBase_TypeDefinitionIndex = 72757;
+	inline static constexpr unsigned int TemplateMonoBase_TypeDefinitionIndex = 73972;
 
 	class TemplateMonoBase : public ::RPG::Client::TAMonoBase
 	{

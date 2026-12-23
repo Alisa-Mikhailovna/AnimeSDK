@@ -5,31 +5,31 @@ namespace RPG::Client { class ActivityLocalLegendData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCE74E30)
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCE74E70)
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C__GETALLEASYANDHARDCHALLENGED_B__12_0_OFFSET UNITYSDK_OFFSET(0xCE74EA0)
-#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C__SHOWNEWCONTENTREDDOT_B__11_0_OFFSET UNITYSDK_OFFSET(0xCE74E80)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD70F1C0)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD70F200)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C__GETALLEASYANDHARDCHALLENGED_B__12_0_OFFSET UNITYSDK_OFFSET(0xD70F230)
+#define RPG_CLIENT_ACTIVITYLOCALLEGENDMODULE___C__SHOWNEWCONTENTREDDOT_B__11_0_OFFSET UNITYSDK_OFFSET(0xD70F210)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityLocalLegendModule___c_TypeDefinitionIndex = 62958;
+	inline static constexpr unsigned int ActivityLocalLegendModule___c_TypeDefinitionIndex = 64134;
 
 	class ActivityLocalLegendModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::RPG::Client::ActivityLocalLegendData*, ::System::Boolean>** StaticGet___9__11_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2A420);
+			return (::System::Func_2<::RPG::Client::ActivityLocalLegendData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39530);
 		}
 
 		static ::System::Func_2<::RPG::Client::ActivityLocalLegendData*, ::System::Boolean>** StaticGet___9__12_0()
 		{
-			return (::System::Func_2<::RPG::Client::ActivityLocalLegendData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2A428);
+			return (::System::Func_2<::RPG::Client::ActivityLocalLegendData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39538);
 		}
 
-		static ::System::Func_2<::RPG::Client::ActivityLocalLegendData*, ::System::Boolean>** StaticGet___9__11_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::RPG::Client::ActivityLocalLegendData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2A430);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x39540);
 		}
 
 		static ::System::Void _cctor()

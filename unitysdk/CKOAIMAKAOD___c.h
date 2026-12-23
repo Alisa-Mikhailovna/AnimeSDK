@@ -5,29 +5,29 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define CKOAIMAKAOD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE0A6C20)
-#define CKOAIMAKAOD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE0A6C60)
-#define CKOAIMAKAOD___C__ONTASKSUCCESS_B__7_0_OFFSET UNITYSDK_OFFSET(0xE0A6C70)
-#define CKOAIMAKAOD___C__ONTASKSUCCESS_B__7_1_OFFSET UNITYSDK_OFFSET(0xE0A6D50)
+#define CKOAIMAKAOD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xED3AEF0)
+#define CKOAIMAKAOD___C_CTOR_OFFSET UNITYSDK_OFFSET(0xED3AF20)
+#define CKOAIMAKAOD___C__ONTASKSUCCESS_B__7_0_OFFSET UNITYSDK_OFFSET(0xED3AF30)
+#define CKOAIMAKAOD___C__ONTASKSUCCESS_B__7_1_OFFSET UNITYSDK_OFFSET(0xED3B010)
 
-inline static constexpr unsigned int CKOAIMAKAOD___c_TypeDefinitionIndex = 53510;
+inline static constexpr unsigned int CKOAIMAKAOD___c_TypeDefinitionIndex = 54623;
 
 	class CKOAIMAKAOD___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2ED50);
-		}
-
 		static ::System::Predicate_1<::RPG::GameCore::GameEntity*>** StaticGet___9__7_1()
 		{
-			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2ED58);
+			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8730);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8738);
 		}
 
 		static ::System::Predicate_1<::RPG::GameCore::GameEntity*>** StaticGet___9__7_0()
 		{
-			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2ED60);
+			return (::System::Predicate_1<::RPG::GameCore::GameEntity*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8740);
 		}
 
 		static ::System::Void _cctor()

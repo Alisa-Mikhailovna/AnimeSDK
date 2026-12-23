@@ -5,20 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightCoreRoleInfoRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTCOREROLEINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E934640)
-#define RPG_GAMECORE_GRIDFIGHTCOREROLEINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E934440)
+#define RPG_GAMECORE_GRIDFIGHTCOREROLEINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C4850)
+#define RPG_GAMECORE_GRIDFIGHTCOREROLEINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C4650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightCoreRoleInfoRow_TypeDefinitionIndex = 13813;
+	inline static constexpr unsigned int GridFightCoreRoleInfoRow_TypeDefinitionIndex = 14179;
 
 	class GridFightCoreRoleInfoRow : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID ChooseDesc; // 0x10
 		::System::UInt32 RoleID; // 0x20
-		::System::UInt32 TraitID; // 0x24
-		::System::UInt32 SubTraitID; // 0x28
+		::System::UInt32 SubTraitID; // 0x24
+		::System::UInt32 TraitID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTCOREROLEINFOROW_CTOR_OFFSET))(this);

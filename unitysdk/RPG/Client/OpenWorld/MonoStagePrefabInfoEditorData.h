@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_OPENWORLD_MONOSTAGEPREFABINFOEDITORDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE493FB0)
+#define RPG_CLIENT_OPENWORLD_MONOSTAGEPREFABINFOEDITORDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEE4A520)
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int MonoStagePrefabInfoEditorData_TypeDefinitionIndex = 75867;
+	inline static constexpr unsigned int MonoStagePrefabInfoEditorData_TypeDefinitionIndex = 77098;
 
 	class MonoStagePrefabInfoEditorData : public ::UnityEngine::MonoBehaviour
 	{

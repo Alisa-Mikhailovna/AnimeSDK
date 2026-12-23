@@ -3,9 +3,9 @@
 #include "unitysdk/OEEKHELGHKF.h"
 #include "unitysdk/System/Object.h"
 
-#define LHOFLNPEAFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABB1C0)
+#define LHOFLNPEAFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90B3D0)
 
-inline static constexpr unsigned int LHOFLNPEAFD_TypeDefinitionIndex = 42999;
+inline static constexpr unsigned int LHOFLNPEAFD_TypeDefinitionIndex = 43645;
 
 	class LHOFLNPEAFD : public ::System::Object
 	{

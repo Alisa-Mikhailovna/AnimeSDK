@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueKeywordInfoProvider_TypeDefinitionIndex = 69249;
+	inline static constexpr unsigned int IRogueKeywordInfoProvider_TypeDefinitionIndex = 70450;
 
 	class IRogueKeywordInfoProvider
 	{

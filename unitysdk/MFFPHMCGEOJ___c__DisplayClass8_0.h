@@ -7,16 +7,16 @@ class CGEOCOPMJGI;
 class MFFPHMCGEOJ;
 namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 
-#define MFFPHMCGEOJ___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A71B0)
-#define MFFPHMCGEOJ___C__DISPLAYCLASS8_0__SUBMITEXAM_B__0_OFFSET UNITYSDK_OFFSET(0xC1A7C40)
+#define MFFPHMCGEOJ___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC929D60)
+#define MFFPHMCGEOJ___C__DISPLAYCLASS8_0__SUBMITEXAM_B__0_OFFSET UNITYSDK_OFFSET(0xC92A7F0)
 
-inline static constexpr unsigned int MFFPHMCGEOJ___c__DisplayClass8_0_TypeDefinitionIndex = 83024;
+inline static constexpr unsigned int MFFPHMCGEOJ___c__DisplayClass8_0_TypeDefinitionIndex = 84932;
 
 	class MFFPHMCGEOJ___c__DisplayClass8_0 : public ::System::Object
 	{
 	public:
-		::AKMFECNJFBG* productStats; // 0x10
-		::MFFPHMCGEOJ* __4__this; // 0x18
+		::MFFPHMCGEOJ* __4__this; // 0x10
+		::AKMFECNJFBG* productStats; // 0x18
 		::System::UInt32 examID; // 0x20
 		::System::Void _ctor()
 		{

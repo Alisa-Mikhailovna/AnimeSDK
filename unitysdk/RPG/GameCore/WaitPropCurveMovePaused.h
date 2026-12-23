@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitPropCurveMovePaused; }
 
-#define RPG_GAMECORE_WAITPROPCURVEMOVEPAUSED_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB1470)
-#define RPG_GAMECORE_WAITPROPCURVEMOVEPAUSED_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB14B0)
-#define RPG_GAMECORE_WAITPROPCURVEMOVEPAUSED_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB1410)
+#define RPG_GAMECORE_WAITPROPCURVEMOVEPAUSED_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5B3E0)
+#define RPG_GAMECORE_WAITPROPCURVEMOVEPAUSED_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD5B420)
+#define RPG_GAMECORE_WAITPROPCURVEMOVEPAUSED_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD5B380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitPropCurveMovePaused_TypeDefinitionIndex = 21348;
+	inline static constexpr unsigned int WaitPropCurveMovePaused_TypeDefinitionIndex = 21995;
 
 	class WaitPropCurveMovePaused : public ::RPG::GameCore::TaskConfig
 	{

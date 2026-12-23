@@ -4,13 +4,13 @@
 namespace Spine { class SkeletonData; }
 namespace UnityEngine { class Material; }
 
-#define SPINE_UNITY_BLENDMODEMATERIALSASSET_APPLYMATERIALS_OFFSET UNITYSDK_OFFSET(0x1FFB0100)
-#define SPINE_UNITY_BLENDMODEMATERIALSASSET_APPLY_OFFSET UNITYSDK_OFFSET(0x1FFB00D0)
-#define SPINE_UNITY_BLENDMODEMATERIALSASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB0B90)
+#define SPINE_UNITY_BLENDMODEMATERIALSASSET_APPLYMATERIALS_OFFSET UNITYSDK_OFFSET(0x20EAB5A0)
+#define SPINE_UNITY_BLENDMODEMATERIALSASSET_APPLY_OFFSET UNITYSDK_OFFSET(0x20EAB570)
+#define SPINE_UNITY_BLENDMODEMATERIALSASSET_CTOR_OFFSET UNITYSDK_OFFSET(0x20EAC030)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int BlendModeMaterialsAsset_TypeDefinitionIndex = 46163;
+	inline static constexpr unsigned int BlendModeMaterialsAsset_TypeDefinitionIndex = 46991;
 
 	class BlendModeMaterialsAsset : public ::Spine::Unity::SkeletonDataModifierAsset
 	{

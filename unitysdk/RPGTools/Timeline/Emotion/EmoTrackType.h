@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline::Emotion
 {
-	inline static constexpr unsigned int EmoTrackType_TypeDefinitionIndex = 49789;
+	inline static constexpr unsigned int EmoTrackType_TypeDefinitionIndex = 50651;
 
 	enum class EmoTrackType : ::System::Int32
 	{

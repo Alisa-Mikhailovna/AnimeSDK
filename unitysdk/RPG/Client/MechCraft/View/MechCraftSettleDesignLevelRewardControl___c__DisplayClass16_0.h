@@ -4,18 +4,18 @@
 class GLNDAKAGDKA;
 namespace RPG::Client::MechCraft::View { class MechCraftSettleDesignLevelRewardControl; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEDESIGNLEVELREWARDCONTROL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0F15D0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEDESIGNLEVELREWARDCONTROL___C__DISPLAYCLASS16_0___PLAYNEXTPROGRESSSEGMENT_B__0_OFFSET UNITYSDK_OFFSET(0xE0F15F0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEDESIGNLEVELREWARDCONTROL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA75C00)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEDESIGNLEVELREWARDCONTROL___C__DISPLAYCLASS16_0___PLAYNEXTPROGRESSSEGMENT_B__0_OFFSET UNITYSDK_OFFSET(0xEA75C20)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftSettleDesignLevelRewardControl___c__DisplayClass16_0_TypeDefinitionIndex = 82806;
+	inline static constexpr unsigned int MechCraftSettleDesignLevelRewardControl___c__DisplayClass16_0_TypeDefinitionIndex = 84714;
 
 	class MechCraftSettleDesignLevelRewardControl___c__DisplayClass16_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::MechCraft::View::MechCraftSettleDesignLevelRewardControl* __4__this; // 0x10
-		::GLNDAKAGDKA* vm; // 0x18
+		::GLNDAKAGDKA* vm; // 0x10
+		::RPG::Client::MechCraft::View::MechCraftSettleDesignLevelRewardControl* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEDESIGNLEVELREWARDCONTROL___C__DISPLAYCLASS16_0_CTOR_OFFSET))(this);

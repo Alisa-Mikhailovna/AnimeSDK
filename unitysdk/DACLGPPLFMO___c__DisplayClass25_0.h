@@ -5,10 +5,10 @@ class DACLGPPLFMO;
 namespace RPG::Client { class CakeRaceStartGameData; }
 namespace RPG::Client::Promises { class IPromise; }
 
-#define DACLGPPLFMO___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE9207F0)
-#define DACLGPPLFMO___C__DISPLAYCLASS25_0__TRYSTARTGAME_B__0_OFFSET UNITYSDK_OFFSET(0xE921830)
+#define DACLGPPLFMO___C__DISPLAYCLASS25_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A7AD0)
+#define DACLGPPLFMO___C__DISPLAYCLASS25_0__TRYSTARTGAME_B__0_OFFSET UNITYSDK_OFFSET(0xF5A8B10)
 
-inline static constexpr unsigned int DACLGPPLFMO___c__DisplayClass25_0_TypeDefinitionIndex = 78784;
+inline static constexpr unsigned int DACLGPPLFMO___c__DisplayClass25_0_TypeDefinitionIndex = 80029;
 
 	class DACLGPPLFMO___c__DisplayClass25_0 : public ::System::Object
 	{

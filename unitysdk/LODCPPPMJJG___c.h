@@ -5,23 +5,23 @@ class DEKDEPEBHNC;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define LODCPPPMJJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC056400)
-#define LODCPPPMJJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC056430)
-#define LODCPPPMJJG___C___GETFIRSTULTRASKILLITEM_B__25_0_OFFSET UNITYSDK_OFFSET(0xC056440)
+#define LODCPPPMJJG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7C3F20)
+#define LODCPPPMJJG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC7C3F50)
+#define LODCPPPMJJG___C___GETFIRSTULTRASKILLITEM_B__25_0_OFFSET UNITYSDK_OFFSET(0xC7C3F60)
 
-inline static constexpr unsigned int LODCPPPMJJG___c_TypeDefinitionIndex = 73287;
+inline static constexpr unsigned int LODCPPPMJJG___c_TypeDefinitionIndex = 74498;
 
 	class LODCPPPMJJG___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AA60);
-		}
-
 		static ::System::Func_2<::DEKDEPEBHNC*, ::System::Boolean>** StaticGet___9__25_0()
 		{
-			return (::System::Func_2<::DEKDEPEBHNC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AA68);
+			return (::System::Func_2<::DEKDEPEBHNC*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76BA0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76BA8);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class BNFHFJMLEMO_BAFPLLAFFGH;
+class BNFHFJMLEMO_FGKBNFFFLAE;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
@@ -9,30 +9,30 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Object; }
 
-#define BNFHFJMLEMO_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xC749DE0)
-#define BNFHFJMLEMO_CCLOABELDPG_OFFSET UNITYSDK_OFFSET(0xC7499D0)
-#define BNFHFJMLEMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC74ABC0)
-#define BNFHFJMLEMO_FINOLDPFEOO_OFFSET UNITYSDK_OFFSET(0xC749C70)
-#define BNFHFJMLEMO_IDPFIMKAMDN_OFFSET UNITYSDK_OFFSET(0xC74A560)
-#define BNFHFJMLEMO_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC74A710)
-#define BNFHFJMLEMO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC74A180)
+#define BNFHFJMLEMO_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xCE3ADE0)
+#define BNFHFJMLEMO_CCLOABELDPG_OFFSET UNITYSDK_OFFSET(0xCE3A9D0)
+#define BNFHFJMLEMO_CTOR_OFFSET UNITYSDK_OFFSET(0xCE3BBA0)
+#define BNFHFJMLEMO_FINOLDPFEOO_OFFSET UNITYSDK_OFFSET(0xCE3AC70)
+#define BNFHFJMLEMO_IDPFIMKAMDN_OFFSET UNITYSDK_OFFSET(0xCE3B560)
+#define BNFHFJMLEMO_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xCE3B710)
+#define BNFHFJMLEMO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xCE3B180)
 
-inline static constexpr unsigned int BNFHFJMLEMO_TypeDefinitionIndex = 50341;
+inline static constexpr unsigned int BNFHFJMLEMO_TypeDefinitionIndex = 51198;
 
 	class BNFHFJMLEMO : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* JHCNCBIIPGF; // 0x10
-		::System::Collections::Generic::List_1<::System::String*>* LCILLAHPLGC; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* HMKHIAFJIOM; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>* HMKHIAFJIOM; // 0x18
+		::System::Collections::Generic::List_1<::System::String*>* LCILLAHPLGC; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BNFHFJMLEMO_CTOR_OFFSET))(this);
 		}
 
-		::BNFHFJMLEMO_BAFPLLAFFGH* CCLOABELDPG(::System::String* a1, ::System::Action_1<::UnityEngine::Object*>* a2)
+		::BNFHFJMLEMO_FGKBNFFFLAE* CCLOABELDPG(::System::String* a1, ::System::Action_1<::UnityEngine::Object*>* a2)
 		{
-			return ((::BNFHFJMLEMO_BAFPLLAFFGH*(*)(::PVOID, ::System::String*, ::System::Action_1<::UnityEngine::Object*>*))((::PBYTE)hIl2Cpp + BNFHFJMLEMO_CCLOABELDPG_OFFSET))(this, a1, a2);
+			return ((::BNFHFJMLEMO_FGKBNFFFLAE*(*)(::PVOID, ::System::String*, ::System::Action_1<::UnityEngine::Object*>*))((::PBYTE)hIl2Cpp + BNFHFJMLEMO_CCLOABELDPG_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void FINOLDPFEOO(::System::String* a1, ::UnityEngine::Object* a2)

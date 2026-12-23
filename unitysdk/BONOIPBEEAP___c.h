@@ -4,18 +4,18 @@
 class BONOIPBEEAP;
 namespace System { class Object; }
 
-#define BONOIPBEEAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2FFFB0)
-#define BONOIPBEEAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FFFF0)
-#define BONOIPBEEAP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F300000)
+#define BONOIPBEEAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201CB850)
+#define BONOIPBEEAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201CB890)
+#define BONOIPBEEAP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x201CB8A0)
 
-inline static constexpr unsigned int BONOIPBEEAP___c_TypeDefinitionIndex = 31021;
+inline static constexpr unsigned int BONOIPBEEAP___c_TypeDefinitionIndex = 31779;
 
 	class BONOIPBEEAP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54A90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49CE0);
 		}
 
 		static ::System::Void _cctor()

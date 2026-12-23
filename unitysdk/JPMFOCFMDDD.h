@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define JPMFOCFMDDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E24B930)
+#define JPMFOCFMDDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0D7590)
 
-inline static constexpr unsigned int JPMFOCFMDDD_TypeDefinitionIndex = 10841;
+inline static constexpr unsigned int JPMFOCFMDDD_TypeDefinitionIndex = 11131;
 
 	class JPMFOCFMDDD : public ::System::Exception
 	{

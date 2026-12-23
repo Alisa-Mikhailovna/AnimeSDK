@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareCharacterSpeed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DGMHJCBLPKA_CTOR_OFFSET UNITYSDK_OFFSET(0xF426CE0)
-#define DGMHJCBLPKA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF426D10)
+#define DGMHJCBLPKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1036CDF0)
+#define DGMHJCBLPKA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1036CE20)
 
-inline static constexpr unsigned int DGMHJCBLPKA_TypeDefinitionIndex = 55688;
+inline static constexpr unsigned int DGMHJCBLPKA_TypeDefinitionIndex = 56817;
 
 	class DGMHJCBLPKA
 	{

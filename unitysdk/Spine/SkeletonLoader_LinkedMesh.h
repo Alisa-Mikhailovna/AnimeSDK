@@ -4,18 +4,18 @@
 namespace Spine { class MeshAttachment; }
 namespace System { class String; }
 
-#define SPINE_SKELETONLOADER_LINKEDMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF77560)
+#define SPINE_SKELETONLOADER_LINKEDMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x20E72060)
 
 namespace Spine
 {
-	inline static constexpr unsigned int SkeletonLoader_LinkedMesh_TypeDefinitionIndex = 40624;
+	inline static constexpr unsigned int SkeletonLoader_LinkedMesh_TypeDefinitionIndex = 41283;
 
 	class SkeletonLoader_LinkedMesh : public ::System::Object
 	{
 	public:
-		::System::String* skin; // 0x10
+		::Spine::MeshAttachment* mesh; // 0x10
 		::System::String* parent; // 0x18
-		::Spine::MeshAttachment* mesh; // 0x20
+		::System::String* skin; // 0x20
 		::System::Boolean inheritTimelines; // 0x28
 		::System::Byte _padding0[0x3];
 		::System::Int32 slotIndex; // 0x2C

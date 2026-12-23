@@ -7,89 +7,89 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 
-#define CJGNCPIDGNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDB85B10)
-#define CJGNCPIDGNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDB85B50)
-#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_4_OFFSET UNITYSDK_OFFSET(0xDB85DC0)
-#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_6_OFFSET UNITYSDK_OFFSET(0xDB85EB0)
-#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_8_OFFSET UNITYSDK_OFFSET(0xDB85FA0)
-#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_9_OFFSET UNITYSDK_OFFSET(0xDB86090)
-#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_1_OFFSET UNITYSDK_OFFSET(0xDB85C30)
-#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_3_OFFSET UNITYSDK_OFFSET(0xDB85B60)
-#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_4_OFFSET UNITYSDK_OFFSET(0xDB85BD0)
-#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_6_OFFSET UNITYSDK_OFFSET(0xDB85C20)
-#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_0_OFFSET UNITYSDK_OFFSET(0xDB85C40)
-#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_1_OFFSET UNITYSDK_OFFSET(0xDB85CB0)
-#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_2_OFFSET UNITYSDK_OFFSET(0xDB85D00)
-#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_4_OFFSET UNITYSDK_OFFSET(0xDB85D70)
+#define CJGNCPIDGNH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE583B70)
+#define CJGNCPIDGNH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE583BB0)
+#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_4_OFFSET UNITYSDK_OFFSET(0xE583E20)
+#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_6_OFFSET UNITYSDK_OFFSET(0xE583F10)
+#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_8_OFFSET UNITYSDK_OFFSET(0xE584000)
+#define CJGNCPIDGNH___C__CHECKRECONNECTTOFIGHT_B__13_9_OFFSET UNITYSDK_OFFSET(0xE5840F0)
+#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_1_OFFSET UNITYSDK_OFFSET(0xE583C90)
+#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_3_OFFSET UNITYSDK_OFFSET(0xE583BC0)
+#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_4_OFFSET UNITYSDK_OFFSET(0xE583C30)
+#define CJGNCPIDGNH___C__TRYGIVEUPANDQUITCURLOBBY_B__6_6_OFFSET UNITYSDK_OFFSET(0xE583C80)
+#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_0_OFFSET UNITYSDK_OFFSET(0xE583CA0)
+#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_1_OFFSET UNITYSDK_OFFSET(0xE583D10)
+#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_2_OFFSET UNITYSDK_OFFSET(0xE583D60)
+#define CJGNCPIDGNH___C__TRYGIVEUP_B__11_4_OFFSET UNITYSDK_OFFSET(0xE583DD0)
 
-inline static constexpr unsigned int CJGNCPIDGNH___c_TypeDefinitionIndex = 83043;
+inline static constexpr unsigned int CJGNCPIDGNH___c_TypeDefinitionIndex = 84951;
 
 	class CJGNCPIDGNH___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__6_4()
-		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9C0);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9C8);
-		}
-
 		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__13_6()
 		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9D0);
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782B0);
 		}
 
 		static ::System::Action_1<::System::Exception*>** StaticGet___9__6_3()
 		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9D8);
-		}
-
-		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__11_4()
-		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9E0);
-		}
-
-		static ::System::Action_1<::System::Exception*>** StaticGet___9__6_1()
-		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9E8);
-		}
-
-		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__13_9()
-		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9F0);
-		}
-
-		static ::System::Action_1<::System::Exception*>** StaticGet___9__6_6()
-		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B9F8);
-		}
-
-		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__13_4()
-		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BA00);
-		}
-
-		static ::System::Action_1<::System::Exception*>** StaticGet___9__11_0()
-		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BA08);
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782B8);
 		}
 
 		static ::System::Action_1<::System::Exception*>** StaticGet___9__11_2()
 		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BA10);
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782C0);
 		}
 
-		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__13_8()
+		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__13_4()
 		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BA18);
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782C8);
 		}
 
 		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__11_1()
 		{
-			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BA20);
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782D0);
+		}
+
+		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__13_8()
+		{
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782D8);
+		}
+
+		static ::System::Action_1<::System::Exception*>** StaticGet___9__11_0()
+		{
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782E0);
+		}
+
+		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__13_9()
+		{
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782E8);
+		}
+
+		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__6_4()
+		{
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782F0);
+		}
+
+		static ::System::Action_1<::System::Exception*>** StaticGet___9__6_6()
+		{
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x782F8);
+		}
+
+		static ::System::Action_1<::System::Exception*>** StaticGet___9__6_1()
+		{
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78300);
+		}
+
+		static ::System::Func_1<::RPG::Client::Promises::IPromise*>** StaticGet___9__11_4()
+		{
+			return (::System::Func_1<::RPG::Client::Promises::IPromise*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78308);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78310);
 		}
 
 		static ::System::Void _cctor()

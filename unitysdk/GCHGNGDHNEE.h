@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MoveUINodeToMask; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GCHGNGDHNEE_CTOR_OFFSET UNITYSDK_OFFSET(0x168A2210)
-#define GCHGNGDHNEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168A2240)
+#define GCHGNGDHNEE_CTOR_OFFSET UNITYSDK_OFFSET(0x173E85B0)
+#define GCHGNGDHNEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173E85E0)
 
-inline static constexpr unsigned int GCHGNGDHNEE_TypeDefinitionIndex = 59488;
+inline static constexpr unsigned int GCHGNGDHNEE_TypeDefinitionIndex = 60622;
 
 	class GCHGNGDHNEE
 	{

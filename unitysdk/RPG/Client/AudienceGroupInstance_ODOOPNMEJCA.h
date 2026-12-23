@@ -4,12 +4,12 @@
 namespace RPG::Client { class AudienceLayoutConfig; }
 namespace RPG::GameCore { class LevelCurveInstance; }
 
-#define RPG_CLIENT_AUDIENCEGROUPINSTANCE_ODOOPNMEJCA_CTOR_OFFSET UNITYSDK_OFFSET(0xD00D7D0)
-#define RPG_CLIENT_AUDIENCEGROUPINSTANCE_ODOOPNMEJCA_EEOOMIBEMNH_OFFSET UNITYSDK_OFFSET(0xD00D7F0)
+#define RPG_CLIENT_AUDIENCEGROUPINSTANCE_ODOOPNMEJCA_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FE3F0)
+#define RPG_CLIENT_AUDIENCEGROUPINSTANCE_ODOOPNMEJCA_EEOOMIBEMNH_OFFSET UNITYSDK_OFFSET(0xD8FE410)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceGroupInstance_ODOOPNMEJCA_TypeDefinitionIndex = 71098;
+	inline static constexpr unsigned int AudienceGroupInstance_ODOOPNMEJCA_TypeDefinitionIndex = 72304;
 
 	class AudienceGroupInstance_ODOOPNMEJCA : public ::RPG::Client::AudienceGroupInstance_FJBBJCJGFNF
 	{

@@ -4,7 +4,7 @@
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int ImmutableSortedSet_TypeDefinitionIndex = 6663;
+	inline static constexpr unsigned int ImmutableSortedSet_TypeDefinitionIndex = 6676;
 
 	class ImmutableSortedSet : public ::System::Object
 	{

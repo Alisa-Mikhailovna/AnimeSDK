@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTopActionDelayTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GFPLNNCOGOH_CTOR_OFFSET UNITYSDK_OFFSET(0x1693A690)
-#define GFPLNNCOGOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1693A6C0)
+#define GFPLNNCOGOH_CTOR_OFFSET UNITYSDK_OFFSET(0x1748BFA0)
+#define GFPLNNCOGOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1748BFD0)
 
-inline static constexpr unsigned int GFPLNNCOGOH_TypeDefinitionIndex = 55861;
+inline static constexpr unsigned int GFPLNNCOGOH_TypeDefinitionIndex = 56990;
 
 	class GFPLNNCOGOH
 	{

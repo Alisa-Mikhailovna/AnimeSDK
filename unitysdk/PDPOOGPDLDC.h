@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowPropSceneObjClickHint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDPOOGPDLDC_CTOR_OFFSET UNITYSDK_OFFSET(0xC929E40)
-#define PDPOOGPDLDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC929E70)
+#define PDPOOGPDLDC_CTOR_OFFSET UNITYSDK_OFFSET(0xD1787F0)
+#define PDPOOGPDLDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD178820)
 
-inline static constexpr unsigned int PDPOOGPDLDC_TypeDefinitionIndex = 54446;
+inline static constexpr unsigned int PDPOOGPDLDC_TypeDefinitionIndex = 55575;
 
 	class PDPOOGPDLDC
 	{

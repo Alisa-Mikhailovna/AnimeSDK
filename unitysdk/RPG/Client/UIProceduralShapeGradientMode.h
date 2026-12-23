@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIProceduralShapeGradientMode_TypeDefinitionIndex = 74778;
+	inline static constexpr unsigned int UIProceduralShapeGradientMode_TypeDefinitionIndex = 75999;
 
 	enum class UIProceduralShapeGradientMode : ::System::Int32
 	{

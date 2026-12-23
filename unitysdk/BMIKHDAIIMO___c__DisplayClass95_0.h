@@ -5,16 +5,16 @@ class BMIKHDAIIMO;
 class GDKHHPPIFBC;
 namespace UnityEngine { class Object; }
 
-#define BMIKHDAIIMO___C__DISPLAYCLASS95_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC73B860)
-#define BMIKHDAIIMO___C__DISPLAYCLASS95_0___LOADERRENDERSTUBINTERNAL_B__0_OFFSET UNITYSDK_OFFSET(0xC73B870)
+#define BMIKHDAIIMO___C__DISPLAYCLASS95_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE234D0)
+#define BMIKHDAIIMO___C__DISPLAYCLASS95_0___LOADERRENDERSTUBINTERNAL_B__0_OFFSET UNITYSDK_OFFSET(0xCE24E70)
 
-inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass95_0_TypeDefinitionIndex = 76008;
+inline static constexpr unsigned int BMIKHDAIIMO___c__DisplayClass95_0_TypeDefinitionIndex = 77240;
 
 	class BMIKHDAIIMO___c__DisplayClass95_0 : public ::System::Object
 	{
 	public:
-		::BMIKHDAIIMO* __4__this; // 0x10
-		::GDKHHPPIFBC* data; // 0x18
+		::GDKHHPPIFBC* data; // 0x10
+		::BMIKHDAIIMO* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BMIKHDAIIMO___C__DISPLAYCLASS95_0_CTOR_OFFSET))(this);

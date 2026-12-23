@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class MJAPFAECMBN;
 
-#define NOKCGCNICDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DF2D0)
-#define NOKCGCNICDJ_GET_CAMERACONTROLLER_OFFSET UNITYSDK_OFFSET(0xC5DF2C0)
+#define NOKCGCNICDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9BD30)
+#define NOKCGCNICDJ_GET_CAMERACONTROLLER_OFFSET UNITYSDK_OFFSET(0xCD9BD20)
 
-inline static constexpr unsigned int NOKCGCNICDJ_TypeDefinitionIndex = 81213;
+inline static constexpr unsigned int NOKCGCNICDJ_TypeDefinitionIndex = 83118;
 
 	class NOKCGCNICDJ : public ::System::Object
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define HOUDINIENGINEUNITY_REVERSECOMPARE_COMPARE_OFFSET UNITYSDK_OFFSET(0x1CB37EB0)
-#define HOUDINIENGINEUNITY_REVERSECOMPARE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB37F10)
+#define HOUDINIENGINEUNITY_REVERSECOMPARE_COMPARE_OFFSET UNITYSDK_OFFSET(0x1D9534E0)
+#define HOUDINIENGINEUNITY_REVERSECOMPARE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D953540)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int ReverseCompare_TypeDefinitionIndex = 41608;
+	inline static constexpr unsigned int ReverseCompare_TypeDefinitionIndex = 42266;
 
 	class ReverseCompare : public ::System::Object
 	{

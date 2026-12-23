@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphFindNpc; }
 namespace RPG::GameCore { class PhotoGraphFindNpcConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHFINDNPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2A000)
-#define RPG_GAMECORE_PHOTOGRAPHFINDNPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB29F10)
+#define RPG_GAMECORE_PHOTOGRAPHFINDNPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D4460)
+#define RPG_GAMECORE_PHOTOGRAPHFINDNPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D4370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphFindNpcConfig_TypeDefinitionIndex = 22013;
+	inline static constexpr unsigned int PhotoGraphFindNpcConfig_TypeDefinitionIndex = 22660;
 
 	class PhotoGraphFindNpcConfig : public ::RPG::GameCore::JsonConfig
 	{

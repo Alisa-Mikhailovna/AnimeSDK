@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OpticalIllusionExitPerformance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GNLPIHFPNKG_CTOR_OFFSET UNITYSDK_OFFSET(0x16A9BE20)
-#define GNLPIHFPNKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A9BE50)
+#define GNLPIHFPNKG_CTOR_OFFSET UNITYSDK_OFFSET(0x175BB960)
+#define GNLPIHFPNKG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175BB990)
 
-inline static constexpr unsigned int GNLPIHFPNKG_TypeDefinitionIndex = 54201;
+inline static constexpr unsigned int GNLPIHFPNKG_TypeDefinitionIndex = 55330;
 
 	class GNLPIHFPNKG
 	{

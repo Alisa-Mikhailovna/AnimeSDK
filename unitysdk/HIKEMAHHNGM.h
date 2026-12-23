@@ -4,17 +4,17 @@ class KFELGAIGHAP;
 namespace RPG::GameCore { class InterruptSkillExecution; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIKEMAHHNGM_CTOR_OFFSET UNITYSDK_OFFSET(0x16C3ED80)
-#define HIKEMAHHNGM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16C3EE90)
-#define HIKEMAHHNGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C3EFF0)
+#define HIKEMAHHNGM_CTOR_OFFSET UNITYSDK_OFFSET(0x177B92A0)
+#define HIKEMAHHNGM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x177B93B0)
+#define HIKEMAHHNGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177B9510)
 
-inline static constexpr unsigned int HIKEMAHHNGM_TypeDefinitionIndex = 56315;
+inline static constexpr unsigned int HIKEMAHHNGM_TypeDefinitionIndex = 57444;
 
 	class HIKEMAHHNGM
 	{
 	public:
-		::KFELGAIGHAP* LELCEGGODOP; // 0x28
-		::KFELGAIGHAP* CABNDBHDMBL; // 0x30
+		::KFELGAIGHAP* CABNDBHDMBL; // 0x28
+		::KFELGAIGHAP* LELCEGGODOP; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::InterruptSkillExecution* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::InterruptSkillExecution*))((::PBYTE)hIl2Cpp + HIKEMAHHNGM_CTOR_OFFSET))(this, a1, a2);

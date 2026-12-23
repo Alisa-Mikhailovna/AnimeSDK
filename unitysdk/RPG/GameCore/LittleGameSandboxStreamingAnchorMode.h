@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxStreamingAnchorMode_TypeDefinitionIndex = 19090;
+	inline static constexpr unsigned int LittleGameSandboxStreamingAnchorMode_TypeDefinitionIndex = 19710;
 
 	enum class LittleGameSandboxStreamingAnchorMode : ::System::Int32
 	{

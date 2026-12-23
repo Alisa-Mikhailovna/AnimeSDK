@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/EventType.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define FLGANBHPGDL_CTOR_OFFSET UNITYSDK_OFFSET(0x1679FC40)
-#define FLGANBHPGDL_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0x1679FC50)
+#define FLGANBHPGDL_CTOR_OFFSET UNITYSDK_OFFSET(0x1728FFF0)
+#define FLGANBHPGDL_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0x17290000)
 
-inline static constexpr unsigned int FLGANBHPGDL_TypeDefinitionIndex = 57859;
+inline static constexpr unsigned int FLGANBHPGDL_TypeDefinitionIndex = 58990;
 
 	class FLGANBHPGDL : public ::HMFOPIJNNDI
 	{

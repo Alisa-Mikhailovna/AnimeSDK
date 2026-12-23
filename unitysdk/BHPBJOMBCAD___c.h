@@ -4,18 +4,18 @@
 class BHPBJOMBCAD;
 namespace System { class Object; }
 
-#define BHPBJOMBCAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F00C970)
-#define BHPBJOMBCAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F00C9A0)
-#define BHPBJOMBCAD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F00C9B0)
+#define BHPBJOMBCAD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEB5BA0)
+#define BHPBJOMBCAD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB5BD0)
+#define BHPBJOMBCAD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FEB5BE0)
 
-inline static constexpr unsigned int BHPBJOMBCAD___c_TypeDefinitionIndex = 34359;
+inline static constexpr unsigned int BHPBJOMBCAD___c_TypeDefinitionIndex = 35117;
 
 	class BHPBJOMBCAD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x497A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x418A0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class GLILLENEIJK;
 namespace System { class Object; }
 
-#define GLILLENEIJK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7B45D0)
-#define GLILLENEIJK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B4610)
-#define GLILLENEIJK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7B4620)
+#define GLILLENEIJK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20685230)
+#define GLILLENEIJK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20685270)
+#define GLILLENEIJK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20685280)
 
-inline static constexpr unsigned int GLILLENEIJK___c_TypeDefinitionIndex = 29499;
+inline static constexpr unsigned int GLILLENEIJK___c_TypeDefinitionIndex = 30259;
 
 	class GLILLENEIJK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x166F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DF80);
 		}
 
 		static ::System::Void _cctor()

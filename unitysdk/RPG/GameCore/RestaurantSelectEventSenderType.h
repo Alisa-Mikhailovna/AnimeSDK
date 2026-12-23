@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantSelectEventSenderType_TypeDefinitionIndex = 11432;
+	inline static constexpr unsigned int RestaurantSelectEventSenderType_TypeDefinitionIndex = 11795;
 
 	enum class RestaurantSelectEventSenderType : ::System::Int32
 	{

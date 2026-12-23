@@ -5,11 +5,11 @@
 namespace RPG::GameCore { class DamageTypeRow; }
 namespace System { class String; }
 
-#define NGLDKIHKGKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC489840)
-#define NGLDKIHKGKJ_JLKHLIGLGMN_OFFSET UNITYSDK_OFFSET(0xC489760)
-#define NGLDKIHKGKJ_PHJMDGLMDCG_OFFSET UNITYSDK_OFFSET(0xC4896F0)
+#define NGLDKIHKGKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCC326F0)
+#define NGLDKIHKGKJ_JLKHLIGLGMN_OFFSET UNITYSDK_OFFSET(0xCC32610)
+#define NGLDKIHKGKJ_PHJMDGLMDCG_OFFSET UNITYSDK_OFFSET(0xCC325A0)
 
-inline static constexpr unsigned int NGLDKIHKGKJ_TypeDefinitionIndex = 83823;
+inline static constexpr unsigned int NGLDKIHKGKJ_TypeDefinitionIndex = 85750;
 
 	class NGLDKIHKGKJ : public ::System::Object
 	{

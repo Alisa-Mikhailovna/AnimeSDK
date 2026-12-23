@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_FMCHANNELCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xD826D40)
-#define RPG_CLIENT_FMCHANNELCURVE_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xD826C90)
+#define RPG_CLIENT_FMCHANNELCURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BDD50)
+#define RPG_CLIENT_FMCHANNELCURVE_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xE1BDCA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FMChannelCurve_TypeDefinitionIndex = 72255;
+	inline static constexpr unsigned int FMChannelCurve_TypeDefinitionIndex = 73468;
 
 	class FMChannelCurve : public ::System::Object
 	{

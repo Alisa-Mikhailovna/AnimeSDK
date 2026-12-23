@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_UI_TOGGLE_TOGGLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x2080EAA0)
+#define UNITYENGINE_UI_TOGGLE_TOGGLEEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x21705640)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Toggle_ToggleEvent_TypeDefinitionIndex = 6878;
+	inline static constexpr unsigned int Toggle_ToggleEvent_TypeDefinitionIndex = 6891;
 
 	class Toggle_ToggleEvent
 	{

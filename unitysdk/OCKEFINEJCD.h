@@ -6,21 +6,21 @@ namespace RPG::Client { class LocalizedText; }
 namespace RPG::Client { class UIValueChangeAnimation; }
 namespace UnityEngine::UI { class Image; }
 
-#define OCKEFINEJCD_CTOR_OFFSET UNITYSDK_OFFSET(0xC6743D0)
-#define OCKEFINEJCD_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0xC674000)
-#define OCKEFINEJCD_MDOFPEBJCKA_OFFSET UNITYSDK_OFFSET(0xC6742E0)
-#define OCKEFINEJCD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC6740F0)
-#define OCKEFINEJCD__ONBIND_OFFSET UNITYSDK_OFFSET(0xC673E10)
+#define OCKEFINEJCD_CTOR_OFFSET UNITYSDK_OFFSET(0xCE8D880)
+#define OCKEFINEJCD_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0xCE8D4A0)
+#define OCKEFINEJCD_MDOFPEBJCKA_OFFSET UNITYSDK_OFFSET(0xCE8D790)
+#define OCKEFINEJCD_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xCE8D590)
+#define OCKEFINEJCD__ONBIND_OFFSET UNITYSDK_OFFSET(0xCE8D2B0)
 
-inline static constexpr unsigned int OCKEFINEJCD_TypeDefinitionIndex = 73588;
+inline static constexpr unsigned int OCKEFINEJCD_TypeDefinitionIndex = 74799;
 
 	class OCKEFINEJCD : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::LocalizedText* PKANBKHJHNP; // 0x60
 		::RPG::Client::UIValueChangeAnimation* CGJKPIEFBKB; // 0x68
-		::UnityEngine::UI::Image* JLHDCKNHDJH; // 0x70
-		::System::Boolean IDBEBIDMHME; // 0x78
+		::RPG::Client::LocalizedText* PKANBKHJHNP; // 0x70
+		::UnityEngine::UI::Image* JLHDCKNHDJH; // 0x78
+		::System::Boolean IDBEBIDMHME; // 0x80
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OCKEFINEJCD_CTOR_OFFSET))(this);

@@ -5,9 +5,9 @@
 class JNECDENNOOB;
 class OFKKIMABHJD;
 
-#define DMADJEDDOLM_IPGNDDNDKLI_OFFSET UNITYSDK_OFFSET(0x1062EB80)
+#define DMADJEDDOLM_IPGNDDNDKLI_OFFSET UNITYSDK_OFFSET(0x11695E50)
 
-inline static constexpr unsigned int DMADJEDDOLM_TypeDefinitionIndex = 65486;
+inline static constexpr unsigned int DMADJEDDOLM_TypeDefinitionIndex = 66674;
 
 	class DMADJEDDOLM : public ::System::Object
 	{

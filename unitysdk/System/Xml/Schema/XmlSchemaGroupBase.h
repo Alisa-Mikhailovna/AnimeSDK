@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Xml/Schema/XmlSchemaParticle.h"
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUPBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x201985C0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMAGROUPBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x21093A80)
 
 namespace System::Xml::Schema
 {

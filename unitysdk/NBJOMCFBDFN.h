@@ -6,11 +6,11 @@ class DGEPFHILKPM;
 class GGHEGHCAIEH;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define NBJOMCFBDFN_CTOR_OFFSET UNITYSDK_OFFSET(0xC35F5B0)
-#define NBJOMCFBDFN_JMBMOCBBBEM_OFFSET UNITYSDK_OFFSET(0xC35F5C0)
-#define NBJOMCFBDFN_MEAGKJGPAOO_OFFSET UNITYSDK_OFFSET(0xC35F670)
+#define NBJOMCFBDFN_CTOR_OFFSET UNITYSDK_OFFSET(0xCB428A0)
+#define NBJOMCFBDFN_JMBMOCBBBEM_OFFSET UNITYSDK_OFFSET(0xCB428B0)
+#define NBJOMCFBDFN_MEAGKJGPAOO_OFFSET UNITYSDK_OFFSET(0xCB42960)
 
-inline static constexpr unsigned int NBJOMCFBDFN_TypeDefinitionIndex = 82889;
+inline static constexpr unsigned int NBJOMCFBDFN_TypeDefinitionIndex = 84797;
 
 	class NBJOMCFBDFN : public ::System::Object
 	{

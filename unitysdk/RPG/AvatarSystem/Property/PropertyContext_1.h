@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class IReadOnlyLi
 
 namespace RPG::AvatarSystem::Property
 {
-	inline static constexpr unsigned int PropertyContext_1_TypeDefinitionIndex = 53111;
+	inline static constexpr unsigned int PropertyContext_1_TypeDefinitionIndex = 54223;
 
 	template <typename T>
 	class PropertyContext_1 : public ::System::Object

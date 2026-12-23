@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace ScenenLightManager { class BlockEnvExportDataHeader; }
 
-#define OFBJPNPBGLL_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F5B10)
-#define OFBJPNPBGLL_HKGGINIOJOG_OFFSET UNITYSDK_OFFSET(0xC6F58F0)
+#define OFBJPNPBGLL_CTOR_OFFSET UNITYSDK_OFFSET(0xCF17690)
+#define OFBJPNPBGLL_HKGGINIOJOG_OFFSET UNITYSDK_OFFSET(0xCF17470)
 
-inline static constexpr unsigned int OFBJPNPBGLL_TypeDefinitionIndex = 50243;
+inline static constexpr unsigned int OFBJPNPBGLL_TypeDefinitionIndex = 51100;
 
 	class OFBJPNPBGLL : public ::System::Object
 	{

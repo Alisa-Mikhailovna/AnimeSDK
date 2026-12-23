@@ -3,7 +3,7 @@
 
 namespace XLua::LuaDLL
 {
-	inline static constexpr unsigned int RelationshipType_TypeDefinitionIndex = 52791;
+	inline static constexpr unsigned int RelationshipType_TypeDefinitionIndex = 53874;
 
 	enum class RelationshipType : ::System::Int32
 	{

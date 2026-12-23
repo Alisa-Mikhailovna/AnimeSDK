@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK::Win { class NoticeManager_WebEventDataModel; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_NOTICEMANAGER_WEBEVENTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF2D590)
+#define MIHOYO_SDK_WIN_NOTICEMANAGER_WEBEVENTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD4C920)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int NoticeManager_WebEventModel_TypeDefinitionIndex = 9402;
+	inline static constexpr unsigned int NoticeManager_WebEventModel_TypeDefinitionIndex = 9513;
 
 	class NoticeManager_WebEventModel : public ::System::Object
 	{

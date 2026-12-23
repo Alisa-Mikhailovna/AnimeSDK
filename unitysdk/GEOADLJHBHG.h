@@ -4,9 +4,9 @@
 #include "unitysdk/KLNKLOMDIIC.h"
 namespace RPG::GameCore { class FiveDimSurfacePoint; }
 
-#define GEOADLJHBHG_KIFAGHIPEDN_OFFSET UNITYSDK_OFFSET(0x1DC4D060)
+#define GEOADLJHBHG_KIFAGHIPEDN_OFFSET UNITYSDK_OFFSET(0x1EABB530)
 
-inline static constexpr unsigned int GEOADLJHBHG_TypeDefinitionIndex = 44574;
+inline static constexpr unsigned int GEOADLJHBHG_TypeDefinitionIndex = 45232;
 
 	class GEOADLJHBHG : public ::System::Object
 	{

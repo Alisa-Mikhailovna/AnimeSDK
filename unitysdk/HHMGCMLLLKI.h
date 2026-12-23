@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InfiniteWaveModifySummonProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHMGCMLLLKI_CTOR_OFFSET UNITYSDK_OFFSET(0x16C20C90)
-#define HHMGCMLLLKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C20CC0)
+#define HHMGCMLLLKI_CTOR_OFFSET UNITYSDK_OFFSET(0x17794CA0)
+#define HHMGCMLLLKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17794CD0)
 
-inline static constexpr unsigned int HHMGCMLLLKI_TypeDefinitionIndex = 56301;
+inline static constexpr unsigned int HHMGCMLLLKI_TypeDefinitionIndex = 57430;
 
 	class HHMGCMLLLKI
 	{

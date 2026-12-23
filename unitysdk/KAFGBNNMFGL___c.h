@@ -4,29 +4,29 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define KAFGBNNMFGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBB599C0)
-#define KAFGBNNMFGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBB59A00)
-#define KAFGBNNMFGL___C__ONTASKBEGIN_B__1_0_OFFSET UNITYSDK_OFFSET(0xBB59A10)
-#define KAFGBNNMFGL___C__ONTASKBEGIN_B__1_1_OFFSET UNITYSDK_OFFSET(0xBB59A20)
+#define KAFGBNNMFGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1F6080)
+#define KAFGBNNMFGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F60C0)
+#define KAFGBNNMFGL___C__ONTASKBEGIN_B__1_0_OFFSET UNITYSDK_OFFSET(0xC1F60D0)
+#define KAFGBNNMFGL___C__ONTASKBEGIN_B__1_1_OFFSET UNITYSDK_OFFSET(0xC1F60E0)
 
-inline static constexpr unsigned int KAFGBNNMFGL___c_TypeDefinitionIndex = 53757;
+inline static constexpr unsigned int KAFGBNNMFGL___c_TypeDefinitionIndex = 54885;
 
 	class KAFGBNNMFGL___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x250D0);
-		}
-
 		static ::System::Func_2<::System::Int32, ::System::Single>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x250D8);
+			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A7B0);
 		}
 
 		static ::System::Func_2<::System::Int32, ::System::Single>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x250E0);
+			return (::System::Func_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A7B8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A7C0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MNHFLMDPMMP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3EA510)
+#define MNHFLMDPMMP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F27F250)
 
-inline static constexpr unsigned int MNHFLMDPMMP_TypeDefinitionIndex = 10864;
+inline static constexpr unsigned int MNHFLMDPMMP_TypeDefinitionIndex = 11154;
 
 	class MNHFLMDPMMP : public ::System::Object
 	{

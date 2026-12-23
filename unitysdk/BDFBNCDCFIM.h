@@ -7,16 +7,16 @@ class IHOAIJMMOEF;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class UpgradeAvatarProxy; }
 
-#define BDFBNCDCFIM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x170BDE10)
-#define BDFBNCDCFIM_CTOR_OFFSET UNITYSDK_OFFSET(0x170BDD80)
+#define BDFBNCDCFIM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBB28370)
+#define BDFBNCDCFIM_CTOR_OFFSET UNITYSDK_OFFSET(0xBB282E0)
 
-inline static constexpr unsigned int BDFBNCDCFIM_TypeDefinitionIndex = 64302;
+inline static constexpr unsigned int BDFBNCDCFIM_TypeDefinitionIndex = 65480;
 
 	class BDFBNCDCFIM : public ::System::Object
 	{
 	public:
-		::CBMGEIGCPHG* AMKEOCMECDM; // 0x10
-		::IHOAIJMMOEF* MLOBHABHCGB; // 0x18
+		::IHOAIJMMOEF* MLOBHABHCGB; // 0x10
+		::CBMGEIGCPHG* AMKEOCMECDM; // 0x18
 		::System::Void _ctor(::IHOAIJMMOEF* a1, ::CBMGEIGCPHG* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::IHOAIJMMOEF*, ::CBMGEIGCPHG*))((::PBYTE)hIl2Cpp + BDFBNCDCFIM_CTOR_OFFSET))(this, a1, a2);

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int APHBPMBMLOM_TypeDefinitionIndex = 31829;
+inline static constexpr unsigned int APHBPMBMLOM_TypeDefinitionIndex = 32587;
 
 	enum class APHBPMBMLOM : ::System::Int32
 	{

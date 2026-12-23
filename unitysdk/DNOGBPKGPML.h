@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int DNOGBPKGPML_TypeDefinitionIndex = 79257;
+inline static constexpr unsigned int DNOGBPKGPML_TypeDefinitionIndex = 80502;
 
 	class DNOGBPKGPML : public ::System::Object
 	{

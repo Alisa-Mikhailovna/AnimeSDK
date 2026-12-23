@@ -7,13 +7,13 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class SetAbilityTagMapping; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETABILITYTAGMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA44D0)
-#define RPG_GAMECORE_SETABILITYTAGMAPPING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECA44E0)
-#define RPG_GAMECORE_SETABILITYTAGMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECA44A0)
+#define RPG_GAMECORE_SETABILITYTAGMAPPING_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB4B9F0)
+#define RPG_GAMECORE_SETABILITYTAGMAPPING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB4BA00)
+#define RPG_GAMECORE_SETABILITYTAGMAPPING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB4B9C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetAbilityTagMapping_TypeDefinitionIndex = 23136;
+	inline static constexpr unsigned int SetAbilityTagMapping_TypeDefinitionIndex = 23784;
 
 	class SetAbilityTagMapping : public ::RPG::GameCore::TaskConfig
 	{

@@ -5,11 +5,11 @@ namespace HoudiniEngineUnity { class HEU_HoudiniAsset; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define HOUDINIENGINEUNITY_HEU_RELOADEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB04C50)
+#define HOUDINIENGINEUNITY_HEU_RELOADEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D920570)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ReloadEventData_TypeDefinitionIndex = 41332;
+	inline static constexpr unsigned int HEU_ReloadEventData_TypeDefinitionIndex = 41990;
 
 	class HEU_ReloadEventData : public ::HoudiniEngineUnity::HEU_AssetEventData
 	{

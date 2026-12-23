@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int LocalLightLod_TypeDefinitionIndex = 38635;
+	inline static constexpr unsigned int LocalLightLod_TypeDefinitionIndex = 39295;
 
 	enum class LocalLightLod : ::System::Int32
 	{

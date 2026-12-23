@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareStageType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FFPFIEJKEKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1666D5A0)
-#define FFPFIEJKEKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1666D5D0)
+#define FFPFIEJKEKB_CTOR_OFFSET UNITYSDK_OFFSET(0x17197F60)
+#define FFPFIEJKEKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17197F90)
 
-inline static constexpr unsigned int FFPFIEJKEKB_TypeDefinitionIndex = 55738;
+inline static constexpr unsigned int FFPFIEJKEKB_TypeDefinitionIndex = 56867;
 
 	class FFPFIEJKEKB
 	{

@@ -7,31 +7,31 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::IO { class Stream; }
 namespace System::Text::RegularExpressions { class Regex; }
 
-#define IFIX_MANIFESTCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB6E930)
-#define IFIX_MANIFESTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB6E770)
-#define IFIX_MANIFESTCONFIG_GET_ANONYMOUSTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E910)
-#define IFIX_MANIFESTCONFIG_GET_CODECOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E850)
-#define IFIX_MANIFESTCONFIG_GET_EXTERNMETHODCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E830)
-#define IFIX_MANIFESTCONFIG_GET_EXTERNTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E810)
-#define IFIX_MANIFESTCONFIG_GET_FIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E890)
-#define IFIX_MANIFESTCONFIG_GET_INTERNSTRINGCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E870)
-#define IFIX_MANIFESTCONFIG_GET_INTERPRETMETHODSCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E8D0)
-#define IFIX_MANIFESTCONFIG_GET_NEWCLASSESCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E8F0)
-#define IFIX_MANIFESTCONFIG_GET_STATICFIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E8B0)
-#define IFIX_MANIFESTCONFIG_PARSEMANIFEST_OFFSET UNITYSDK_OFFSET(0x1CB50B50)
-#define IFIX_MANIFESTCONFIG_SET_ANONYMOUSTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E920)
-#define IFIX_MANIFESTCONFIG_SET_CODECOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E860)
-#define IFIX_MANIFESTCONFIG_SET_EXTERNMETHODCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E840)
-#define IFIX_MANIFESTCONFIG_SET_EXTERNTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E820)
-#define IFIX_MANIFESTCONFIG_SET_FIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E8A0)
-#define IFIX_MANIFESTCONFIG_SET_INTERNSTRINGCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E880)
-#define IFIX_MANIFESTCONFIG_SET_INTERPRETMETHODSCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E8E0)
-#define IFIX_MANIFESTCONFIG_SET_NEWCLASSESCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E900)
-#define IFIX_MANIFESTCONFIG_SET_STATICFIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1CB6E8C0)
+#define IFIX_MANIFESTCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D98A050)
+#define IFIX_MANIFESTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D989E90)
+#define IFIX_MANIFESTCONFIG_GET_ANONYMOUSTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1D98A030)
+#define IFIX_MANIFESTCONFIG_GET_CODECOUNT_OFFSET UNITYSDK_OFFSET(0x1D989F70)
+#define IFIX_MANIFESTCONFIG_GET_EXTERNMETHODCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989F50)
+#define IFIX_MANIFESTCONFIG_GET_EXTERNTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1D989F30)
+#define IFIX_MANIFESTCONFIG_GET_FIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989FB0)
+#define IFIX_MANIFESTCONFIG_GET_INTERNSTRINGCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989F90)
+#define IFIX_MANIFESTCONFIG_GET_INTERPRETMETHODSCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989FF0)
+#define IFIX_MANIFESTCONFIG_GET_NEWCLASSESCOUNT_OFFSET UNITYSDK_OFFSET(0x1D98A010)
+#define IFIX_MANIFESTCONFIG_GET_STATICFIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989FD0)
+#define IFIX_MANIFESTCONFIG_PARSEMANIFEST_OFFSET UNITYSDK_OFFSET(0x1D96C020)
+#define IFIX_MANIFESTCONFIG_SET_ANONYMOUSTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1D98A040)
+#define IFIX_MANIFESTCONFIG_SET_CODECOUNT_OFFSET UNITYSDK_OFFSET(0x1D989F80)
+#define IFIX_MANIFESTCONFIG_SET_EXTERNMETHODCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989F60)
+#define IFIX_MANIFESTCONFIG_SET_EXTERNTYPECOUNT_OFFSET UNITYSDK_OFFSET(0x1D989F40)
+#define IFIX_MANIFESTCONFIG_SET_FIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989FC0)
+#define IFIX_MANIFESTCONFIG_SET_INTERNSTRINGCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989FA0)
+#define IFIX_MANIFESTCONFIG_SET_INTERPRETMETHODSCOUNT_OFFSET UNITYSDK_OFFSET(0x1D98A000)
+#define IFIX_MANIFESTCONFIG_SET_NEWCLASSESCOUNT_OFFSET UNITYSDK_OFFSET(0x1D98A020)
+#define IFIX_MANIFESTCONFIG_SET_STATICFIELDCOUNT_OFFSET UNITYSDK_OFFSET(0x1D989FE0)
 
 namespace IFix
 {
-	inline static constexpr unsigned int ManifestConfig_TypeDefinitionIndex = 7120;
+	inline static constexpr unsigned int ManifestConfig_TypeDefinitionIndex = 7133;
 
 	class ManifestConfig : public ::System::Object
 	{
@@ -40,70 +40,70 @@ namespace IFix
 		::System::Collections::Generic::List_1<::System::String*>* Patches; // 0x18
 		::System::Collections::Generic::List_1<::System::Int32>* IgnoreMethods; // 0x20
 		::System::Int32 _StaticFieldCount_k__BackingField; // 0x28
-		::System::Int32 _AnonymousTypeCount_k__BackingField; // 0x2C
-		::System::Int32 _InterpretMethodsCount_k__BackingField; // 0x30
+		::System::Int32 _ExternMethodCount_k__BackingField; // 0x2C
+		::System::Int32 _NewClassesCount_k__BackingField; // 0x30
 		::System::Int32 _ExternTypeCount_k__BackingField; // 0x34
-		::System::Int32 _NewClassesCount_k__BackingField; // 0x38
-		::System::Int32 _FieldCount_k__BackingField; // 0x3C
-		::System::Int32 _InternStringCount_k__BackingField; // 0x40
-		::System::Int32 _ExternMethodCount_k__BackingField; // 0x44
-		::System::Int32 _CodeCount_k__BackingField; // 0x48
-		static ::System::Text::RegularExpressions::Regex** StaticGet_InterpretMethodsCountRegexp()
+		::System::Int32 _InterpretMethodsCount_k__BackingField; // 0x38
+		::System::Int32 _InternStringCount_k__BackingField; // 0x3C
+		::System::Int32 _AnonymousTypeCount_k__BackingField; // 0x40
+		::System::Int32 _CodeCount_k__BackingField; // 0x44
+		::System::Int32 _FieldCount_k__BackingField; // 0x48
+		static ::System::Text::RegularExpressions::Regex** StaticGet_StaticFieldCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x580);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_InternStringCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_IgnroeListExp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x588);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_FieldCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_InternStringCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x590);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_ExternMethodCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_ExternTypeCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x598);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_AnonymousTypeCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_FieldCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5A0);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_NewClassesCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_PatchRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5A8);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_IgnroeListExp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_NewClassesCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5B0);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_ExternTypeCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_CodeCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5B8);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_StaticFieldCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_ExternMethodCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5C0);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_PatchRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_IgnroeCellExp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5C8);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_IgnroeCellExp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_AnonymousTypeCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5D0);
 		}
 
-		static ::System::Text::RegularExpressions::Regex** StaticGet_CodeCountRegexp()
+		static ::System::Text::RegularExpressions::Regex** StaticGet_InterpretMethodsCountRegexp()
 		{
 			return (::System::Text::RegularExpressions::Regex**)UnitySDK::FromName("IFix", "ManifestConfig")->GetStaticField(0x5D8);
 		}

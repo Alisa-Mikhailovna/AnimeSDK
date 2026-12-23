@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::CaseBoard
 {
-	inline static constexpr unsigned int TeamSizeType_TypeDefinitionIndex = 83595;
+	inline static constexpr unsigned int TeamSizeType_TypeDefinitionIndex = 85522;
 
 	enum class TeamSizeType : ::System::Int32
 	{

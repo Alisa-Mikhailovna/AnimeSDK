@@ -5,7 +5,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ContactHitEvent_TypeDefinitionIndex = 37555;
+	inline static constexpr unsigned int B2ContactHitEvent_TypeDefinitionIndex = 38215;
 
 	struct alignas(4) B2ContactHitEvent
 	{

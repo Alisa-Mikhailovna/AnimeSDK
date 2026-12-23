@@ -3,7 +3,7 @@
 
 namespace RPG::Client::RedDot
 {
-	inline static constexpr unsigned int LogLevel_TypeDefinitionIndex = 81947;
+	inline static constexpr unsigned int LogLevel_TypeDefinitionIndex = 83856;
 
 	enum class LogLevel : ::System::Int32
 	{

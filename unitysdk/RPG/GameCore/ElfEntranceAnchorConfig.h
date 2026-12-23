@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfEntranceAnchorConfig; }
 
-#define RPG_GAMECORE_ELFENTRANCEANCHORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E873200)
-#define RPG_GAMECORE_ELFENTRANCEANCHORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8730E0)
+#define RPG_GAMECORE_ELFENTRANCEANCHORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F708390)
+#define RPG_GAMECORE_ELFENTRANCEANCHORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F708270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfEntranceAnchorConfig_TypeDefinitionIndex = 16349;
+	inline static constexpr unsigned int ElfEntranceAnchorConfig_TypeDefinitionIndex = 16780;
 
 	class ElfEntranceAnchorConfig : public ::RPG::GameCore::JsonConfig
 	{

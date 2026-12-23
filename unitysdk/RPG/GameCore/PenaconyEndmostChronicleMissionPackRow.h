@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PenaconyEndmostChronicleMissionPackRow; }
 
-#define RPG_GAMECORE_PENACONYENDMOSTCHRONICLEMISSIONPACKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0E5E0)
-#define RPG_GAMECORE_PENACONYENDMOSTCHRONICLEMISSIONPACKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB0E4D0)
+#define RPG_GAMECORE_PENACONYENDMOSTCHRONICLEMISSIONPACKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B8B90)
+#define RPG_GAMECORE_PENACONYENDMOSTCHRONICLEMISSIONPACKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9B8A80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PenaconyEndmostChronicleMissionPackRow_TypeDefinitionIndex = 14286;
+	inline static constexpr unsigned int PenaconyEndmostChronicleMissionPackRow_TypeDefinitionIndex = 14652;
 
 	class PenaconyEndmostChronicleMissionPackRow : public ::System::Object
 	{

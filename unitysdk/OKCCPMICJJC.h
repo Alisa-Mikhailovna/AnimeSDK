@@ -4,16 +4,16 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatTaskConfig_ClearCustomValue; }
 
-#define OKCCPMICJJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9518A0)
-#define OKCCPMICJJC_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D9518B0)
+#define OKCCPMICJJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7952F0)
+#define OKCCPMICJJC_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E795300)
 
-inline static constexpr unsigned int OKCCPMICJJC_TypeDefinitionIndex = 37293;
+inline static constexpr unsigned int OKCCPMICJJC_TypeDefinitionIndex = 37953;
 
 	class OKCCPMICJJC : public ::AJBKGPOEBFG
 	{
 	public:
-		::EGDGOMKKEJI* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::DiceCombatTaskConfig_ClearCustomValue* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::DiceCombatTaskConfig_ClearCustomValue* IGHAHBNLIJA; // 0x18
+		::EGDGOMKKEJI* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_ClearCustomValue* a1, ::EGDGOMKKEJI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_ClearCustomValue*, ::EGDGOMKKEJI*))((::PBYTE)hIl2Cpp + OKCCPMICJJC_CTOR_OFFSET))(this, a1, a2);

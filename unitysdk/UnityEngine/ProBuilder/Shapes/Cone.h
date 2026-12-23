@@ -7,21 +7,22 @@
 namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 namespace UnityEngine::ProBuilder::Shapes { class Shape; }
 
-#define UNITYENGINE_PROBUILDER_SHAPES_CONE_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x2052A700)
-#define UNITYENGINE_PROBUILDER_SHAPES_CONE_CTOR_OFFSET UNITYSDK_OFFSET(0x2052B9B0)
-#define UNITYENGINE_PROBUILDER_SHAPES_CONE_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x2052AA20)
-#define UNITYENGINE_PROBUILDER_SHAPES_CONE_UPDATEBOUNDS_OFFSET UNITYSDK_OFFSET(0x2052A780)
+#define UNITYENGINE_PROBUILDER_SHAPES_CONE_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x21421CB0)
+#define UNITYENGINE_PROBUILDER_SHAPES_CONE_CTOR_OFFSET UNITYSDK_OFFSET(0x21422F60)
+#define UNITYENGINE_PROBUILDER_SHAPES_CONE_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x21421FD0)
+#define UNITYENGINE_PROBUILDER_SHAPES_CONE_UPDATEBOUNDS_OFFSET UNITYSDK_OFFSET(0x21421D30)
 
 namespace UnityEngine::ProBuilder::Shapes
 {
-	inline static constexpr unsigned int Cone_TypeDefinitionIndex = 45534;
+	inline static constexpr unsigned int Cone_TypeDefinitionIndex = 46362;
 
 	class Cone : public ::UnityEngine::ProBuilder::Shapes::Shape
 	{
 	public:
-		::System::Single m_Radius; // 0x10
-		::System::Int32 m_NumberOfSides; // 0x14
-		::System::Boolean m_Smooth; // 0x18
+		::System::Boolean m_Smooth; // 0x10
+		::System::Byte _padding0[0x3];
+		::System::Single m_Radius; // 0x14
+		::System::Int32 m_NumberOfSides; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_PROBUILDER_SHAPES_CONE_CTOR_OFFSET))(this);

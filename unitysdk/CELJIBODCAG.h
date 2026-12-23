@@ -7,10 +7,10 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CELJIBODCAG_CTOR_OFFSET UNITYSDK_OFFSET(0xD34A650)
-#define CELJIBODCAG_DNLHBKDMIHI_OFFSET UNITYSDK_OFFSET(0xD34A420)
+#define CELJIBODCAG_CTOR_OFFSET UNITYSDK_OFFSET(0xDD50EC0)
+#define CELJIBODCAG_DNLHBKDMIHI_OFFSET UNITYSDK_OFFSET(0xDD50C90)
 
-inline static constexpr unsigned int CELJIBODCAG_TypeDefinitionIndex = 61139;
+inline static constexpr unsigned int CELJIBODCAG_TypeDefinitionIndex = 62276;
 
 	class CELJIBODCAG : public ::System::Object
 	{

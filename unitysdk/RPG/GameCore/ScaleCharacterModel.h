@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ScaleCharacterModel; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_SCALECHARACTERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9ACE0)
-#define RPG_GAMECORE_SCALECHARACTERMODEL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC9AD20)
-#define RPG_GAMECORE_SCALECHARACTERMODEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9AC80)
+#define RPG_GAMECORE_SCALECHARACTERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB41F90)
+#define RPG_GAMECORE_SCALECHARACTERMODEL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB41FD0)
+#define RPG_GAMECORE_SCALECHARACTERMODEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB41F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ScaleCharacterModel_TypeDefinitionIndex = 23150;
+	inline static constexpr unsigned int ScaleCharacterModel_TypeDefinitionIndex = 23798;
 
 	class ScaleCharacterModel : public ::RPG::GameCore::TaskConfig
 	{

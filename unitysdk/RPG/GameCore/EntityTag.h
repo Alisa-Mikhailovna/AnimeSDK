@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityTag_TypeDefinitionIndex = 17598;
+	inline static constexpr unsigned int EntityTag_TypeDefinitionIndex = 18217;
 
 	enum class EntityTag : ::System::Int32
 	{

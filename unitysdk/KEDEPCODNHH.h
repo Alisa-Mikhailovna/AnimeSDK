@@ -3,10 +3,10 @@
 class NBOALILMEML;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KEDEPCODNHH_CTOR_OFFSET UNITYSDK_OFFSET(0xBBFF500)
-#define KEDEPCODNHH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBFF530)
+#define KEDEPCODNHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EA520)
+#define KEDEPCODNHH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2EA550)
 
-inline static constexpr unsigned int KEDEPCODNHH_TypeDefinitionIndex = 54210;
+inline static constexpr unsigned int KEDEPCODNHH_TypeDefinitionIndex = 55339;
 
 	class KEDEPCODNHH
 	{

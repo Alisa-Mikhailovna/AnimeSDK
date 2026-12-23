@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasInsertAbilityPending; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OOPCIAGPJJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC896470)
-#define OOPCIAGPJJF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8964A0)
+#define OOPCIAGPJJF_CTOR_OFFSET UNITYSDK_OFFSET(0xD09E5C0)
+#define OOPCIAGPJJF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD09E5F0)
 
-inline static constexpr unsigned int OOPCIAGPJJF_TypeDefinitionIndex = 55780;
+inline static constexpr unsigned int OOPCIAGPJJF_TypeDefinitionIndex = 56909;
 
 	class OOPCIAGPJJF
 	{

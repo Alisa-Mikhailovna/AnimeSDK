@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSPRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GJAGCIPLBOE_CTOR_OFFSET UNITYSDK_OFFSET(0x16990B80)
-#define GJAGCIPLBOE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16990BB0)
+#define GJAGCIPLBOE_CTOR_OFFSET UNITYSDK_OFFSET(0x174EA810)
+#define GJAGCIPLBOE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x174EA840)
 
-inline static constexpr unsigned int GJAGCIPLBOE_TypeDefinitionIndex = 55727;
+inline static constexpr unsigned int GJAGCIPLBOE_TypeDefinitionIndex = 56856;
 
 	class GJAGCIPLBOE
 	{

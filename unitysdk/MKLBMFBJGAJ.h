@@ -5,10 +5,10 @@
 class OONGDLIDJJJ;
 namespace RPG::GameCore { class CheckVisionAxis; }
 
-#define MKLBMFBJGAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC257AE0)
-#define MKLBMFBJGAJ_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xC257AF0)
+#define MKLBMFBJGAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC9E9030)
+#define MKLBMFBJGAJ_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0xC9E9040)
 
-inline static constexpr unsigned int MKLBMFBJGAJ_TypeDefinitionIndex = 55541;
+inline static constexpr unsigned int MKLBMFBJGAJ_TypeDefinitionIndex = 56670;
 
 	class MKLBMFBJGAJ : public ::BEMKNPIFMBI
 	{

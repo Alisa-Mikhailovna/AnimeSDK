@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BNBONMHGNND_TypeDefinitionIndex = 28353;
+inline static constexpr unsigned int BNBONMHGNND_TypeDefinitionIndex = 29071;
 
 	enum class BNBONMHGNND : ::System::Int32
 	{

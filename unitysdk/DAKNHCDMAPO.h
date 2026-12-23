@@ -7,16 +7,16 @@
 class DAKNHCDMAPO;
 class FCOEMCEDLNL;
 
-#define DAKNHCDMAPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEEEE00)
-#define DAKNHCDMAPO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEEEBC0)
+#define DAKNHCDMAPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED1B430)
+#define DAKNHCDMAPO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1B1F0)
 
-inline static constexpr unsigned int DAKNHCDMAPO_TypeDefinitionIndex = 15104;
+inline static constexpr unsigned int DAKNHCDMAPO_TypeDefinitionIndex = 15472;
 
 	class DAKNHCDMAPO : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID OENAMINOLLF; // 0x10
-		::RPG::Client::TextID ANBDGFJDBPF; // 0x20
+		::RPG::Client::TextID ANBDGFJDBPF; // 0x10
+		::RPG::Client::TextID OENAMINOLLF; // 0x20
 		::RPG::GameCore::RogueTournMode HILINOJPLGA; // 0x30
 		::RPG::GameCore::RogueTournAreaGroupID JFMBIOOCPIL; // 0x34
 		::System::Void _ctor()

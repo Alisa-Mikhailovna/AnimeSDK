@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemData_ProductPlatformType_TypeDefinitionIndex = 67635;
+	inline static constexpr unsigned int ItemData_ProductPlatformType_TypeDefinitionIndex = 68827;
 
 	enum class ItemData_ProductPlatformType : ::System::Int32
 	{

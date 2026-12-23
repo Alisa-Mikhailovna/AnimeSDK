@@ -10,9 +10,9 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define CHMCAGBDPJH_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8C7DE0)
+#define CHMCAGBDPJH_CCTOR_OFFSET UNITYSDK_OFFSET(0xE2B67D0)
 
-inline static constexpr unsigned int CHMCAGBDPJH_TypeDefinitionIndex = 58961;
+inline static constexpr unsigned int CHMCAGBDPJH_TypeDefinitionIndex = 60092;
 
 	struct alignas(8) CHMCAGBDPJH
 	{
@@ -50,7 +50,7 @@ inline static constexpr unsigned int CHMCAGBDPJH_TypeDefinitionIndex = 58961;
 		::JDMNPLMAKGE BDAFAHKLKAC; // 0x70
 		static ::CHMCAGBDPJH* StaticGet_HGLIFJGHADE()
 		{
-			return (::CHMCAGBDPJH*)UnitySDK::FromName("", "CHMCAGBDPJH")->GetStaticField(0x418A0);
+			return (::CHMCAGBDPJH*)UnitySDK::FromName("", "CHMCAGBDPJH")->GetStaticField(0x23F60);
 		}
 
 		static ::System::Void _cctor()

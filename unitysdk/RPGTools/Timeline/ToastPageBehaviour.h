@@ -3,12 +3,12 @@
 #include "unitysdk/RPGTools/Timeline/CustomEventBehaviour.h"
 namespace RPG::GameCore { class ToastPage; }
 
-#define RPGTOOLS_TIMELINE_TOASTPAGEBEHAVIOUR_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xF46B210)
-#define RPGTOOLS_TIMELINE_TOASTPAGEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF46B280)
+#define RPGTOOLS_TIMELINE_TOASTPAGEBEHAVIOUR_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xFE3F9C0)
+#define RPGTOOLS_TIMELINE_TOASTPAGEBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFE3FA30)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ToastPageBehaviour_TypeDefinitionIndex = 49453;
+	inline static constexpr unsigned int ToastPageBehaviour_TypeDefinitionIndex = 50314;
 
 	class ToastPageBehaviour : public ::RPGTools::Timeline::CustomEventBehaviour
 	{

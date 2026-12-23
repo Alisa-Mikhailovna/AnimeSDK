@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HLMMGFKEMIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCB18D0)
+#define HLMMGFKEMIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB23CE0)
 
-inline static constexpr unsigned int HLMMGFKEMIN_TypeDefinitionIndex = 43126;
+inline static constexpr unsigned int HLMMGFKEMIN_TypeDefinitionIndex = 43774;
 
 	class HLMMGFKEMIN : public ::System::Object
 	{

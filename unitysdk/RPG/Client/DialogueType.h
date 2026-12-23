@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DialogueType_TypeDefinitionIndex = 64993;
+	inline static constexpr unsigned int DialogueType_TypeDefinitionIndex = 66177;
 
 	enum class DialogueType : ::System::Int32
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class CJFGDKCJIJL;
 
-#define IEEGLLJNIFE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCCCB0)
+#define IEEGLLJNIFE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB402E0)
 
-inline static constexpr unsigned int IEEGLLJNIFE_TypeDefinitionIndex = 43513;
+inline static constexpr unsigned int IEEGLLJNIFE_TypeDefinitionIndex = 44161;
 
 	class IEEGLLJNIFE : public ::System::Object
 	{

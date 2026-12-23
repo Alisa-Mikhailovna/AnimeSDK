@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GravityBallPuzzleStart; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPDDFFONCPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC07BFF0)
-#define LPDDFFONCPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC07C020)
+#define LPDDFFONCPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC7EB290)
+#define LPDDFFONCPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7EB2C0)
 
-inline static constexpr unsigned int LPDDFFONCPC_TypeDefinitionIndex = 54070;
+inline static constexpr unsigned int LPDDFFONCPC_TypeDefinitionIndex = 55199;
 
 	class LPDDFFONCPC
 	{

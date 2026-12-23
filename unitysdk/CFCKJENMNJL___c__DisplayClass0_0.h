@@ -5,10 +5,10 @@
 #include "unitysdk/RPG/Client/TriggerEffectCallbackParams.h"
 namespace RPG::Client { class MonoEffect; }
 
-#define CFCKJENMNJL___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD36F5C0)
-#define CFCKJENMNJL___C__DISPLAYCLASS0_0__ONACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0xD36F5F0)
+#define CFCKJENMNJL___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD76920)
+#define CFCKJENMNJL___C__DISPLAYCLASS0_0__ONACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0xDD76950)
 
-inline static constexpr unsigned int CFCKJENMNJL___c__DisplayClass0_0_TypeDefinitionIndex = 70651;
+inline static constexpr unsigned int CFCKJENMNJL___c__DisplayClass0_0_TypeDefinitionIndex = 71853;
 
 	class CFCKJENMNJL___c__DisplayClass0_0 : public ::System::Object
 	{

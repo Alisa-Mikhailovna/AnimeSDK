@@ -4,10 +4,10 @@
 class EHMBINMCDGN;
 namespace RPG::GameCore { class DiceCombatTaskConfig_TacticsEffect_AlignAttack; }
 
-#define KBEOPMIGCAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D88C2B0)
-#define KBEOPMIGCAD_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D88C2C0)
+#define KBEOPMIGCAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6CF6B0)
+#define KBEOPMIGCAD_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E6CF6C0)
 
-inline static constexpr unsigned int KBEOPMIGCAD_TypeDefinitionIndex = 37262;
+inline static constexpr unsigned int KBEOPMIGCAD_TypeDefinitionIndex = 37922;
 
 	class KBEOPMIGCAD : public ::AJBKGPOEBFG
 	{

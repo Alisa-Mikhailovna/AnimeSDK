@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PamChatQuestionEmojiRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PAMCHATQUESTIONEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB04AA0)
-#define RPG_GAMECORE_PAMCHATQUESTIONEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB04970)
+#define RPG_GAMECORE_PAMCHATQUESTIONEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AF070)
+#define RPG_GAMECORE_PAMCHATQUESTIONEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9AEF40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PamChatQuestionEmojiRow_TypeDefinitionIndex = 14474;
+	inline static constexpr unsigned int PamChatQuestionEmojiRow_TypeDefinitionIndex = 14840;
 
 	class PamChatQuestionEmojiRow : public ::System::Object
 	{

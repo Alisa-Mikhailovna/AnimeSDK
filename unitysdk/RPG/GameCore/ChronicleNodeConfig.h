@@ -9,12 +9,12 @@ namespace RPG::GameCore { class ChronicleCustomUnlockConditionConfig; }
 namespace RPG::GameCore { class ChronicleNodeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHRONICLENODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C2EC0)
-#define RPG_GAMECORE_CHRONICLENODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7C2860)
+#define RPG_GAMECORE_CHRONICLENODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6718A0)
+#define RPG_GAMECORE_CHRONICLENODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F671240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChronicleNodeConfig_TypeDefinitionIndex = 19164;
+	inline static constexpr unsigned int ChronicleNodeConfig_TypeDefinitionIndex = 19785;
 
 	class ChronicleNodeConfig : public ::RPG::GameCore::JsonConfig
 	{

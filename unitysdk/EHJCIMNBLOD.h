@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EHJCIMNBLOD_CTOR_OFFSET UNITYSDK_OFFSET(0x163ABBD0)
+#define EHJCIMNBLOD_CTOR_OFFSET UNITYSDK_OFFSET(0x16E9EEE0)
 
-inline static constexpr unsigned int EHJCIMNBLOD_TypeDefinitionIndex = 58820;
+inline static constexpr unsigned int EHJCIMNBLOD_TypeDefinitionIndex = 59951;
 
 	class EHJCIMNBLOD : public ::System::Object
 	{

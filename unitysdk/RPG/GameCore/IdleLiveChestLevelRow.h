@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveChestLevelRow; }
 
-#define RPG_GAMECORE_IDLELIVECHESTLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98CC20)
-#define RPG_GAMECORE_IDLELIVECHESTLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98CB00)
+#define RPG_GAMECORE_IDLELIVECHESTLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8665E0)
+#define RPG_GAMECORE_IDLELIVECHESTLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8664C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveChestLevelRow_TypeDefinitionIndex = 11803;
+	inline static constexpr unsigned int IdleLiveChestLevelRow_TypeDefinitionIndex = 12166;
 
 	class IdleLiveChestLevelRow : public ::System::Object
 	{

@@ -7,14 +7,13 @@ namespace MessagePack { class MessagePackSerializerOptions; }
 namespace System { class Object; }
 namespace System::Reflection { class MethodInfo; }
 
-#define MESSAGEPACK_MESSAGEPACKSERIALIZER_COMPILEDMETHODS___C__DISPLAYCLASS14_6_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD520B0)
-#define MESSAGEPACK_MESSAGEPACKSERIALIZER_COMPILEDMETHODS___C__DISPLAYCLASS14_6___CTOR_B__8_OFFSET UNITYSDK_OFFSET(0x1CD52F90)
+#define MESSAGEPACK_MESSAGEPACKSERIALIZER_COMPILEDMETHODS___C__DISPLAYCLASS14_6_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB6DC30)
+#define MESSAGEPACK_MESSAGEPACKSERIALIZER_COMPILEDMETHODS___C__DISPLAYCLASS14_6___CTOR_B__8_OFFSET UNITYSDK_OFFSET(0x1DB6EB10)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackSerializer_CompiledMethods___c__DisplayClass14_6_TypeDefinitionIndex = 7237;
+	inline static constexpr unsigned int MessagePackSerializer_CompiledMethods___c__DisplayClass14_6_TypeDefinitionIndex = 7250;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
 	class MessagePackSerializer_CompiledMethods___c__DisplayClass14_6 : public ::System::Object
 	{
 	public:

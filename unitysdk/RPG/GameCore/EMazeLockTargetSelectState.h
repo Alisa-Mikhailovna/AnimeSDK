@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EMazeLockTargetSelectState_TypeDefinitionIndex = 58882;
+	inline static constexpr unsigned int EMazeLockTargetSelectState_TypeDefinitionIndex = 60013;
 
 	enum class EMazeLockTargetSelectState : ::System::Int32
 	{

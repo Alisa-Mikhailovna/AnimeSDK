@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LPCANKBCPBD_LuaDataInvokeType_TypeDefinitionIndex = 67719;
+inline static constexpr unsigned int LPCANKBCPBD_LuaDataInvokeType_TypeDefinitionIndex = 68911;
 
 	enum class LPCANKBCPBD_LuaDataInvokeType : ::System::Int32
 	{

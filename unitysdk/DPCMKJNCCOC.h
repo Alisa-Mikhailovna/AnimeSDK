@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/DataPoolType.h"
 #include "unitysdk/RPG/GameCore/HashTableKeyType.h"
 
-inline static constexpr unsigned int DPCMKJNCCOC_TypeDefinitionIndex = 10753;
+inline static constexpr unsigned int DPCMKJNCCOC_TypeDefinitionIndex = 11044;
 
 	struct alignas(4) DPCMKJNCCOC
 	{

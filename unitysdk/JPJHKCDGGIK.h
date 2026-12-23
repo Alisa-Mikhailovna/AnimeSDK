@@ -4,9 +4,9 @@ class BFBIICACCMB;
 class MNBNFBAMKKI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JPJHKCDGGIK_EQUALS_OFFSET UNITYSDK_OFFSET(0x16890)
+#define JPJHKCDGGIK_EQUALS_OFFSET UNITYSDK_OFFSET(0x19230)
 
-inline static constexpr unsigned int JPJHKCDGGIK_TypeDefinitionIndex = 54890;
+inline static constexpr unsigned int JPJHKCDGGIK_TypeDefinitionIndex = 56019;
 
 	struct alignas(8) JPJHKCDGGIK
 	{

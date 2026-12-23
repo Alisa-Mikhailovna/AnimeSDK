@@ -7,16 +7,16 @@ namespace RPG::GameCore { class FrameTimeBudgetInfo; }
 namespace RPG::GameCore { class GameObjectPoolSetting; }
 namespace RPG::GameCore { class MonsterAssetPreloadConfig; }
 
-#define KBDDNMNIHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB7A040)
-#define KBDDNMNIHIG_DKMDDHAKNLH_OFFSET UNITYSDK_OFFSET(0xBB79E50)
+#define KBDDNMNIHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC25A750)
+#define KBDDNMNIHIG_DKMDDHAKNLH_OFFSET UNITYSDK_OFFSET(0xC25A560)
 
-inline static constexpr unsigned int KBDDNMNIHIG_TypeDefinitionIndex = 70232;
+inline static constexpr unsigned int KBDDNMNIHIG_TypeDefinitionIndex = 71434;
 
 	class KBDDNMNIHIG : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FrameTimeBudgetInfo* JCFFHGMHDIP; // 0x10
-		::RPG::GameCore::MonsterAssetPreloadConfig* BPFEBGOBMMM; // 0x18
+		::RPG::GameCore::MonsterAssetPreloadConfig* BPFEBGOBMMM; // 0x10
+		::RPG::GameCore::FrameTimeBudgetInfo* JCFFHGMHDIP; // 0x18
 		::RPG::GameCore::GameObjectPoolSetting* FEOOPFGGIJO; // 0x20
 		::RPG::GameCore::AvatarAssetPreloadConfig* BCNOOKFGFMH; // 0x28
 		::System::Void _ctor()

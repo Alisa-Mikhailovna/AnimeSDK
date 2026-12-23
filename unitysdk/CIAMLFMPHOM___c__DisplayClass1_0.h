@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FarmGuide; }
 
-#define CIAMLFMPHOM___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8CEBE0)
-#define CIAMLFMPHOM___C__DISPLAYCLASS1_0___CREATEGUIDE_B__0_OFFSET UNITYSDK_OFFSET(0xD8CF0C0)
+#define CIAMLFMPHOM___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE2C0850)
+#define CIAMLFMPHOM___C__DISPLAYCLASS1_0___CREATEGUIDE_B__0_OFFSET UNITYSDK_OFFSET(0xE2C0D30)
 
-inline static constexpr unsigned int CIAMLFMPHOM___c__DisplayClass1_0_TypeDefinitionIndex = 67525;
+inline static constexpr unsigned int CIAMLFMPHOM___c__DisplayClass1_0_TypeDefinitionIndex = 68717;
 
 	class CIAMLFMPHOM___c__DisplayClass1_0 : public ::System::Object
 	{

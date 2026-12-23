@@ -4,18 +4,18 @@
 class PNOENKFAKEK;
 namespace System { class Object; }
 
-#define PNOENKFAKEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F271D30)
-#define PNOENKFAKEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F271D70)
-#define PNOENKFAKEK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F271D80)
+#define PNOENKFAKEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2013AC50)
+#define PNOENKFAKEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2013AC90)
+#define PNOENKFAKEK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2013ACA0)
 
-inline static constexpr unsigned int PNOENKFAKEK___c_TypeDefinitionIndex = 28623;
+inline static constexpr unsigned int PNOENKFAKEK___c_TypeDefinitionIndex = 29383;
 
 	class PNOENKFAKEK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x446F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x278A0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/DJJKNHPLHDI.h"
 class FDPALAEIHPB;
 
-#define ELCFEAACNPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC24C40)
+#define ELCFEAACNPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA95510)
 
-inline static constexpr unsigned int ELCFEAACNPA_TypeDefinitionIndex = 43862;
+inline static constexpr unsigned int ELCFEAACNPA_TypeDefinitionIndex = 44520;
 
 	class ELCFEAACNPA : public ::DJJKNHPLHDI
 	{

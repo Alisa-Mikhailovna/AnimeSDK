@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMiracleConfig; }
 
-#define RPG_GAMECORE_ROGUEMIRACLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC24690)
-#define RPG_GAMECORE_ROGUEMIRACLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC24650)
+#define RPG_GAMECORE_ROGUEMIRACLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FACB870)
+#define RPG_GAMECORE_ROGUEMIRACLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FACB830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMiracleConfig_TypeDefinitionIndex = 18099;
+	inline static constexpr unsigned int RogueMiracleConfig_TypeDefinitionIndex = 18719;
 
 	class RogueMiracleConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -9,21 +9,21 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA3C70)
-#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS7_0__ASYNCLOADVIEWPREFAB_B__0_OFFSET UNITYSDK_OFFSET(0xEEA5410)
-#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS7_0__ASYNCLOADVIEWPREFAB_B__1_OFFSET UNITYSDK_OFFSET(0xEEA5450)
+#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF893730)
+#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS7_0__ASYNCLOADVIEWPREFAB_B__0_OFFSET UNITYSDK_OFFSET(0xF895110)
+#define RPG_CLIENT_UIPREFABLOADER___C__DISPLAYCLASS7_0__ASYNCLOADVIEWPREFAB_B__1_OFFSET UNITYSDK_OFFSET(0xF895150)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIPrefabLoader___c__DisplayClass7_0_TypeDefinitionIndex = 75215;
+	inline static constexpr unsigned int UIPrefabLoader___c__DisplayClass7_0_TypeDefinitionIndex = 76447;
 
 	class UIPrefabLoader___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::IKMOKCKMNMC* cacheEntry; // 0x10
-		::System::Action_1<::UnityEngine::GameObject*>* callback; // 0x18
+		::System::String* path; // 0x10
+		::IKMOKCKMNMC* cacheEntry; // 0x18
 		::AJEKOLJDHAK* viewCache; // 0x20
-		::System::String* path; // 0x28
+		::System::Action_1<::UnityEngine::GameObject*>* callback; // 0x28
 		::RPG::Client::ViewCacheType cacheType; // 0x30
 		::System::Void _ctor()
 		{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPamOnlineFirst; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ENJBJBJLDKD_CTOR_OFFSET UNITYSDK_OFFSET(0x164C1240)
-#define ENJBJBJLDKD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164C1270)
+#define ENJBJBJLDKD_CTOR_OFFSET UNITYSDK_OFFSET(0x16F87BB0)
+#define ENJBJBJLDKD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F87BE0)
 
-inline static constexpr unsigned int ENJBJBJLDKD_TypeDefinitionIndex = 54323;
+inline static constexpr unsigned int ENJBJBJLDKD_TypeDefinitionIndex = 55452;
 
 	class ENJBJBJLDKD
 	{

@@ -6,21 +6,21 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroPuzzleFuncBtnListener; }
 namespace System { class Object; }
 
-#define JKMNACEOGKC_CTOR_OFFSET UNITYSDK_OFFSET(0xBA4C340)
-#define JKMNACEOGKC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBA4C590)
-#define JKMNACEOGKC_HJLAFDBBJIB_OFFSET UNITYSDK_OFFSET(0xBA4C790)
-#define JKMNACEOGKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA4C3C0)
-#define JKMNACEOGKC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBA4C470)
-#define JKMNACEOGKC_TICK_OFFSET UNITYSDK_OFFSET(0xBA4C6F0)
+#define JKMNACEOGKC_CTOR_OFFSET UNITYSDK_OFFSET(0xC1395A0)
+#define JKMNACEOGKC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1397F0)
+#define JKMNACEOGKC_HJLAFDBBJIB_OFFSET UNITYSDK_OFFSET(0xC1399F0)
+#define JKMNACEOGKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC139620)
+#define JKMNACEOGKC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1396D0)
+#define JKMNACEOGKC_TICK_OFFSET UNITYSDK_OFFSET(0xC139950)
 
-inline static constexpr unsigned int JKMNACEOGKC_TypeDefinitionIndex = 60234;
+inline static constexpr unsigned int JKMNACEOGKC_TypeDefinitionIndex = 61370;
 
 	class JKMNACEOGKC : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
-		::RPG::GameCore::WolfBroPuzzleFuncBtnListener* IGHAHBNLIJA; // 0x20
-		::KFELGAIGHAP* HFOFIODMFGB; // 0x28
+		::KFELGAIGHAP* HFOFIODMFGB; // 0x20
+		::RPG::GameCore::WolfBroPuzzleFuncBtnListener* IGHAHBNLIJA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WolfBroPuzzleFuncBtnListener* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::WolfBroPuzzleFuncBtnListener*))((::PBYTE)hIl2Cpp + JKMNACEOGKC_CTOR_OFFSET))(this, a1, a2);

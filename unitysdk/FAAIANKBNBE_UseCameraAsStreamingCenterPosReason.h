@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FAAIANKBNBE_UseCameraAsStreamingCenterPosReason_TypeDefinitionIndex = 71158;
+inline static constexpr unsigned int FAAIANKBNBE_UseCameraAsStreamingCenterPosReason_TypeDefinitionIndex = 72364;
 
 	enum class FAAIANKBNBE_UseCameraAsStreamingCenterPosReason : ::System::Int32
 	{

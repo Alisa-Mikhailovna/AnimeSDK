@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FFAHCMHJDAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1664A5E0)
+#define FFAHCMHJDAA_CTOR_OFFSET UNITYSDK_OFFSET(0x17172F20)
 
-inline static constexpr unsigned int FFAHCMHJDAA_TypeDefinitionIndex = 74479;
+inline static constexpr unsigned int FFAHCMHJDAA_TypeDefinitionIndex = 75690;
 
 	class FFAHCMHJDAA : public ::System::Object
 	{

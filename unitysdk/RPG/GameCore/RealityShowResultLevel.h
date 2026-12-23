@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RealityShowResultLevel_TypeDefinitionIndex = 12390;
+	inline static constexpr unsigned int RealityShowResultLevel_TypeDefinitionIndex = 12755;
 
 	enum class RealityShowResultLevel : ::System::Int32
 	{

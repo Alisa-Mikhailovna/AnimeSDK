@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/MLKDDLHNNHH.h"
 
-#define FFEFEHPIFDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1664F1F0)
-#define FFEFEHPIFDJ_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x1664F200)
+#define FFEFEHPIFDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x171784D0)
+#define FFEFEHPIFDJ_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x171784E0)
 
-inline static constexpr unsigned int FFEFEHPIFDJ_TypeDefinitionIndex = 77687;
+inline static constexpr unsigned int FFEFEHPIFDJ_TypeDefinitionIndex = 78931;
 
 	class FFEFEHPIFDJ : public ::MLKDDLHNNHH
 	{

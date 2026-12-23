@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkSpeakerPanningType_TypeDefinitionIndex = 45865;
+inline static constexpr unsigned int AkSpeakerPanningType_TypeDefinitionIndex = 46693;
 
 	enum class AkSpeakerPanningType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CharacterHeadResetLookAtSpeed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBOPHHEKDJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC8FB5A0)
-#define PBOPHHEKDJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8FB5D0)
+#define PBOPHHEKDJJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD10A920)
+#define PBOPHHEKDJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD10A950)
 
-inline static constexpr unsigned int PBOPHHEKDJJ_TypeDefinitionIndex = 59243;
+inline static constexpr unsigned int PBOPHHEKDJJ_TypeDefinitionIndex = 60375;
 
 	class PBOPHHEKDJJ
 	{

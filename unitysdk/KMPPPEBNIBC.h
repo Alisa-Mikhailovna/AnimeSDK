@@ -3,10 +3,10 @@
 #include "unitysdk/NCHDFGJBFPN.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define KMPPPEBNIBC_CTOR_OFFSET UNITYSDK_OFFSET(0xBDC2F40)
-#define KMPPPEBNIBC_ISPOINTINSIDELOCAL_OFFSET UNITYSDK_OFFSET(0xBDC2E90)
+#define KMPPPEBNIBC_CTOR_OFFSET UNITYSDK_OFFSET(0xC4CAE90)
+#define KMPPPEBNIBC_ISPOINTINSIDELOCAL_OFFSET UNITYSDK_OFFSET(0xC4CADE0)
 
-inline static constexpr unsigned int KMPPPEBNIBC_TypeDefinitionIndex = 76101;
+inline static constexpr unsigned int KMPPPEBNIBC_TypeDefinitionIndex = 77333;
 
 	class KMPPPEBNIBC
 	{

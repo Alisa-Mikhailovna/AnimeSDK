@@ -1,13 +1,13 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class APDMIIEDMLI_CFHOMFLPNNO;
+class APDMIIEDMLI_CBCAJHAHHNI;
 namespace RPG::GameCore { class MiConditionConfigBase; }
 
-#define FBKEGBAMKEI_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x165B9340)
-#define FBKEGBAMKEI_CTOR_OFFSET UNITYSDK_OFFSET(0x165B9430)
+#define FBKEGBAMKEI_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0x170D6630)
+#define FBKEGBAMKEI_CTOR_OFFSET UNITYSDK_OFFSET(0x170D6720)
 
-inline static constexpr unsigned int FBKEGBAMKEI_TypeDefinitionIndex = 61234;
+inline static constexpr unsigned int FBKEGBAMKEI_TypeDefinitionIndex = 62371;
 
 	class FBKEGBAMKEI : public ::System::Object
 	{
@@ -17,9 +17,9 @@ inline static constexpr unsigned int FBKEGBAMKEI_TypeDefinitionIndex = 61234;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FBKEGBAMKEI_CTOR_OFFSET))(this);
 		}
 
-		::APDMIIEDMLI_CFHOMFLPNNO* BEJAJNEFHIB(::RPG::GameCore::MiConditionConfigBase* a1)
+		::APDMIIEDMLI_CBCAJHAHHNI* BEJAJNEFHIB(::RPG::GameCore::MiConditionConfigBase* a1)
 		{
-			return ((::APDMIIEDMLI_CFHOMFLPNNO*(*)(::PVOID, ::RPG::GameCore::MiConditionConfigBase*))((::PBYTE)hIl2Cpp + FBKEGBAMKEI_BEJAJNEFHIB_OFFSET))(this, a1);
+			return ((::APDMIIEDMLI_CBCAJHAHHNI*(*)(::PVOID, ::RPG::GameCore::MiConditionConfigBase*))((::PBYTE)hIl2Cpp + FBKEGBAMKEI_BEJAJNEFHIB_OFFSET))(this, a1);
 		}
 
 	};

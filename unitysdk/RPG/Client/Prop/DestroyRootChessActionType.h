@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int DestroyRootChessActionType_TypeDefinitionIndex = 81273;
+	inline static constexpr unsigned int DestroyRootChessActionType_TypeDefinitionIndex = 83178;
 
 	enum class DestroyRootChessActionType : ::System::Int32
 	{

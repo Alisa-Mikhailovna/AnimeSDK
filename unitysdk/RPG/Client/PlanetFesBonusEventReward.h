@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PlanetFesReward; }
 
-#define RPG_CLIENT_PLANETFESBONUSEVENTREWARD_CTOR_OFFSET UNITYSDK_OFFSET(0xE5DD840)
+#define RPG_CLIENT_PLANETFESBONUSEVENTREWARD_CTOR_OFFSET UNITYSDK_OFFSET(0xEF94BF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesBonusEventReward_TypeDefinitionIndex = 68556;
+	inline static constexpr unsigned int PlanetFesBonusEventReward_TypeDefinitionIndex = 69748;
 
 	class PlanetFesBonusEventReward : public ::System::Object
 	{

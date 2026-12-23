@@ -8,15 +8,15 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_BAFDPPAFIKE_1_OFFSET UNITYSDK_OFFSET(0x1E801D80)
-#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_BAFDPPAFIKE_OFFSET UNITYSDK_OFFSET(0x1E801CA0)
-#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E801DF0)
-#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E801C90)
-#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E801BB0)
+#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_BAFDPPAFIKE_1_OFFSET UNITYSDK_OFFSET(0x1F6C1A00)
+#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_BAFDPPAFIKE_OFFSET UNITYSDK_OFFSET(0x1F6C1920)
+#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6C1A70)
+#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C1910)
+#define RPG_GAMECORE_DAMAGEBEHAVIORTEMPLATELISTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6C1830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DamageBehaviorTemplateListConfig_TypeDefinitionIndex = 15805;
+	inline static constexpr unsigned int DamageBehaviorTemplateListConfig_TypeDefinitionIndex = 16175;
 
 	class DamageBehaviorTemplateListConfig : public ::RPG::GameCore::JsonConfig
 	{
@@ -24,7 +24,7 @@ namespace RPG::GameCore
 		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::DamageBehaviorTemplate*>* ConfigList; // 0x10
 		static ::RPG::GameCore::DamageBehaviorTemplate** StaticGet_S_Default()
 		{
-			return (::RPG::GameCore::DamageBehaviorTemplate**)UnitySDK::FromName("RPG.GameCore", "DamageBehaviorTemplateListConfig")->GetStaticField(0x14E70);
+			return (::RPG::GameCore::DamageBehaviorTemplate**)UnitySDK::FromName("RPG.GameCore", "DamageBehaviorTemplateListConfig")->GetStaticField(0x4110);
 		}
 
 		::System::Void _ctor()

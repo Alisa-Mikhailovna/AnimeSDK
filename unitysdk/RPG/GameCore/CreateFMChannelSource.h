@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CreateFMChannelSource; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 
-#define RPG_GAMECORE_CREATEFMCHANNELSOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F5C30)
-#define RPG_GAMECORE_CREATEFMCHANNELSOURCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F5C40)
-#define RPG_GAMECORE_CREATEFMCHANNELSOURCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F5C00)
+#define RPG_GAMECORE_CREATEFMCHANNELSOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B5890)
+#define RPG_GAMECORE_CREATEFMCHANNELSOURCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B58A0)
+#define RPG_GAMECORE_CREATEFMCHANNELSOURCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B5860)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateFMChannelSource_TypeDefinitionIndex = 20911;
+	inline static constexpr unsigned int CreateFMChannelSource_TypeDefinitionIndex = 21558;
 
 	class CreateFMChannelSource : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntranceShowType_TypeDefinitionIndex = 13376;
+	inline static constexpr unsigned int EntranceShowType_TypeDefinitionIndex = 13742;
 
 	enum class EntranceShowType : ::System::Int32
 	{

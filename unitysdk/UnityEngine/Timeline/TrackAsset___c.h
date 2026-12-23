@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define UNITYENGINE_TIMELINE_TRACKASSET___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20658340)
-#define UNITYENGINE_TIMELINE_TRACKASSET___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20658370)
-#define UNITYENGINE_TIMELINE_TRACKASSET___C__SORTCLIPS_B__164_0_OFFSET UNITYSDK_OFFSET(0x20658380)
+#define UNITYENGINE_TIMELINE_TRACKASSET___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2154FC50)
+#define UNITYENGINE_TIMELINE_TRACKASSET___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2154FC80)
+#define UNITYENGINE_TIMELINE_TRACKASSET___C__SORTCLIPS_B__164_0_OFFSET UNITYSDK_OFFSET(0x2154FC90)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackAsset___c_TypeDefinitionIndex = 39729;
+	inline static constexpr unsigned int TrackAsset___c_TypeDefinitionIndex = 40388;
 
 	class TrackAsset___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>** StaticGet___9__164_0()
 		{
-			return (::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x43830);
+			return (::System::Comparison_1<::UnityEngine::Timeline::TimelineClip*>**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x13770);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x43838);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Timeline", "<>c")->GetStaticField(0x13778);
 		}
 
 		static ::System::Void _cctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WATERMARK_WATERMARKRESPONSEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1A4800)
+#define MIHOYO_SDK_WATERMARK_WATERMARKRESPONSEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC81CF0)
 
 namespace MiHoYo::SDK::Watermark
 {
-	inline static constexpr unsigned int WatermarkResponseData_TypeDefinitionIndex = 8886;
+	inline static constexpr unsigned int WatermarkResponseData_TypeDefinitionIndex = 8993;
 
 	class WatermarkResponseData : public ::System::Object
 	{

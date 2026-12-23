@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarAbilityStatisticsRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AVATARABILITYSTATISTICSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62B0F0)
-#define RPG_GAMECORE_AVATARABILITYSTATISTICSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E62AFD0)
+#define RPG_GAMECORE_AVATARABILITYSTATISTICSROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C5AE0)
+#define RPG_GAMECORE_AVATARABILITYSTATISTICSROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4C59C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarAbilityStatisticsRow_TypeDefinitionIndex = 12922;
+	inline static constexpr unsigned int AvatarAbilityStatisticsRow_TypeDefinitionIndex = 13288;
 
 	class AvatarAbilityStatisticsRow : public ::System::Object
 	{

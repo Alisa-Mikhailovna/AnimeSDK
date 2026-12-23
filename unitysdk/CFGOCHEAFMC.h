@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvOnTargetLost; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CFGOCHEAFMC_CTOR_OFFSET UNITYSDK_OFFSET(0xD5F8980)
-#define CFGOCHEAFMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5F89B0)
+#define CFGOCHEAFMC_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE57D0)
+#define CFGOCHEAFMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDFE5800)
 
-inline static constexpr unsigned int CFGOCHEAFMC_TypeDefinitionIndex = 53565;
+inline static constexpr unsigned int CFGOCHEAFMC_TypeDefinitionIndex = 54678;
 
 	class CFGOCHEAFMC
 	{

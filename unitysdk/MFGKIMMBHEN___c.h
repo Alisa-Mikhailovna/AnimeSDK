@@ -4,18 +4,18 @@
 class MFGKIMMBHEN;
 namespace System { class Object; }
 
-#define MFGKIMMBHEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD64FA0)
-#define MFGKIMMBHEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD64FE0)
-#define MFGKIMMBHEN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD64FF0)
+#define MFGKIMMBHEN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C45FD0)
+#define MFGKIMMBHEN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C46010)
+#define MFGKIMMBHEN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C46020)
 
-inline static constexpr unsigned int MFGKIMMBHEN___c_TypeDefinitionIndex = 30605;
+inline static constexpr unsigned int MFGKIMMBHEN___c_TypeDefinitionIndex = 31363;
 
 	class MFGKIMMBHEN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53350);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31EF0);
 		}
 
 		static ::System::Void _cctor()

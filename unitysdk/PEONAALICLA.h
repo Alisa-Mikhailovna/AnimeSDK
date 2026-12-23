@@ -3,9 +3,9 @@
 #include "unitysdk/PEONAALICLA_FilterUsage.h"
 #include "unitysdk/System/Attribute.h"
 
-#define PEONAALICLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E4480)
+#define PEONAALICLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37CCE0)
 
-inline static constexpr unsigned int PEONAALICLA_TypeDefinitionIndex = 25466;
+inline static constexpr unsigned int PEONAALICLA_TypeDefinitionIndex = 26124;
 
 	class PEONAALICLA : public ::System::Attribute
 	{

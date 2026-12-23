@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageLightData; }
 
-#define RPG_GAMECORE_STAGELIGHTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED229C0)
-#define RPG_GAMECORE_STAGELIGHTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED228F0)
+#define RPG_GAMECORE_STAGELIGHTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6A7B0)
+#define RPG_GAMECORE_STAGELIGHTDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6A6E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageLightData_TypeDefinitionIndex = 19363;
+	inline static constexpr unsigned int StageLightData_TypeDefinitionIndex = 19990;
 
 	class StageLightData : public ::RPG::GameCore::JsonConfig
 	{

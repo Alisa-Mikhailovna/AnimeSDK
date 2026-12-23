@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class GOCOEDLLDFP;
 namespace RPG::GameCore { class TaskConfig; }
 
-#define GOCOEDLLDFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E04CA80)
-#define GOCOEDLLDFP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E04C960)
+#define GOCOEDLLDFP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EECECC0)
+#define GOCOEDLLDFP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EECEBA0)
 
-inline static constexpr unsigned int GOCOEDLLDFP_TypeDefinitionIndex = 22817;
+inline static constexpr unsigned int GOCOEDLLDFP_TypeDefinitionIndex = 23464;
 
 	class GOCOEDLLDFP : public ::RPG::GameCore::JsonConfig
 	{

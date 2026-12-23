@@ -4,18 +4,18 @@
 class IILCDMAHMDN;
 namespace System { class Object; }
 
-#define IILCDMAHMDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F990BB0)
-#define IILCDMAHMDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F990BF0)
-#define IILCDMAHMDN___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F990C00)
+#define IILCDMAHMDN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20868280)
+#define IILCDMAHMDN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208682C0)
+#define IILCDMAHMDN___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x208682D0)
 
-inline static constexpr unsigned int IILCDMAHMDN___c_TypeDefinitionIndex = 29630;
+inline static constexpr unsigned int IILCDMAHMDN___c_TypeDefinitionIndex = 30390;
 
 	class IILCDMAHMDN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4EA00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36120);
 		}
 
 		static ::System::Void _cctor()

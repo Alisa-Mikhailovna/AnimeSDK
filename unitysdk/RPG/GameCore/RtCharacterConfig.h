@@ -21,13 +21,13 @@ namespace RPG::GameCore { class SkillTransitAnimConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_RTCHARACTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5F880)
-#define RPG_GAMECORE_RTCHARACTERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC69540)
-#define RPG_GAMECORE_RTCHARACTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC69230)
+#define RPG_GAMECORE_RTCHARACTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB06A70)
+#define RPG_GAMECORE_RTCHARACTERCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB10730)
+#define RPG_GAMECORE_RTCHARACTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB10420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtCharacterConfig_TypeDefinitionIndex = 17819;
+	inline static constexpr unsigned int RtCharacterConfig_TypeDefinitionIndex = 18439;
 
 	class RtCharacterConfig : public ::RPG::GameCore::JsonConfig
 	{

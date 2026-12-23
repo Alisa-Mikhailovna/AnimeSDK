@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define SETTRANSFORMONSTART_CTOR_OFFSET UNITYSDK_OFFSET(0xF487300)
-#define SETTRANSFORMONSTART_START_OFFSET UNITYSDK_OFFSET(0xF487280)
+#define SETTRANSFORMONSTART_CTOR_OFFSET UNITYSDK_OFFSET(0xFE5BB40)
+#define SETTRANSFORMONSTART_START_OFFSET UNITYSDK_OFFSET(0xFE5BAC0)
 
-inline static constexpr unsigned int SetTransformOnStart_TypeDefinitionIndex = 48622;
+inline static constexpr unsigned int SetTransformOnStart_TypeDefinitionIndex = 49468;
 
 	class SetTransformOnStart : public ::UnityEngine::MonoBehaviour
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LevelDialogPackInfo; }
 namespace RPG::GameCore { class LevelGroupMissionConditionSet; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELDIALOGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9EB9C0)
-#define RPG_GAMECORE_LEVELDIALOGINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9EB800)
+#define RPG_GAMECORE_LEVELDIALOGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F895670)
+#define RPG_GAMECORE_LEVELDIALOGINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8954B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelDialogInfo_TypeDefinitionIndex = 17405;
+	inline static constexpr unsigned int LevelDialogInfo_TypeDefinitionIndex = 18022;
 
 	class LevelDialogInfo : public ::RPG::GameCore::JsonConfig
 	{

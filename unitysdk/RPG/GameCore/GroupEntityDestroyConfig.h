@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GroupEntityDestroyConfig; }
 
-#define RPG_GAMECORE_GROUPENTITYDESTROYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95E470)
-#define RPG_GAMECORE_GROUPENTITYDESTROYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E95E2D0)
+#define RPG_GAMECORE_GROUPENTITYDESTROYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8380B0)
+#define RPG_GAMECORE_GROUPENTITYDESTROYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F837F10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupEntityDestroyConfig_TypeDefinitionIndex = 21570;
+	inline static constexpr unsigned int GroupEntityDestroyConfig_TypeDefinitionIndex = 22217;
 
 	class GroupEntityDestroyConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,19 +5,20 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define OGILIJCMCKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4EDB0)
+#define OGILIJCMCKB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1EA0)
 
-inline static constexpr unsigned int OGILIJCMCKB_TypeDefinitionIndex = 43427;
+inline static constexpr unsigned int OGILIJCMCKB_TypeDefinitionIndex = 44075;
 
 	class OGILIJCMCKB : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::HashSet_1<::System::UInt32>* GJLHEEOPDLK; // 0x10
-		::RPG::Client::LittleGame::TRFOccupyType BIMECHCKKFA; // 0x18
-		::RPG::GameCore::TRFCubeType DOELLHMOEED; // 0x1C
-		::System::Int32 ENGJKOLALOB; // 0x20
-		::System::Int32 OMADOHLFMHP; // 0x24
-		::System::Boolean HMAIEJIODHO; // 0x28
+		::System::Int32 OMADOHLFMHP; // 0x18
+		::System::Int32 ENGJKOLALOB; // 0x1C
+		::System::Boolean HMAIEJIODHO; // 0x20
+		::System::Byte _padding0[0x3];
+		::RPG::GameCore::TRFCubeType DOELLHMOEED; // 0x24
+		::RPG::Client::LittleGame::TRFOccupyType BIMECHCKKFA; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OGILIJCMCKB_CTOR_OFFSET))(this);

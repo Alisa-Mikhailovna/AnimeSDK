@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int DontHidePanelType_TypeDefinitionIndex = 49269;
+	inline static constexpr unsigned int DontHidePanelType_TypeDefinitionIndex = 50129;
 
 	enum class DontHidePanelType : ::System::Int32
 	{

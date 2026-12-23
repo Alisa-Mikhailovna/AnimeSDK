@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define TMPRO_TMP_INPUTFIELD_TEXTSELECTIONEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x205B3FA0)
+#define TMPRO_TMP_INPUTFIELD_TEXTSELECTIONEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x214AB7D0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_InputField_TextSelectionEvent_TypeDefinitionIndex = 45677;
+	inline static constexpr unsigned int TMP_InputField_TextSelectionEvent_TypeDefinitionIndex = 46505;
 
 	class TMP_InputField_TextSelectionEvent
 	{

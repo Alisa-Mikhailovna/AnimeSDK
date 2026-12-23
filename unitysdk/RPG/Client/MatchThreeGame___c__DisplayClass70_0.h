@@ -4,12 +4,12 @@
 class JBILGCPCJOD;
 class LMLNNHKJEIP;
 
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS70_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFEACE0)
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS70_0__INITPLAYERS_B__1_OFFSET UNITYSDK_OFFSET(0xDFF0110)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS70_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE9AC610)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS70_0__INITPLAYERS_B__1_OFFSET UNITYSDK_OFFSET(0xE9B1A10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass70_0_TypeDefinitionIndex = 67879;
+	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass70_0_TypeDefinitionIndex = 69071;
 
 	class MatchThreeGame___c__DisplayClass70_0 : public ::System::Object
 	{

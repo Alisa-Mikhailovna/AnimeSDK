@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazePuzzleGravityBallRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAZEPUZZLEGRAVITYBALLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA858F0)
-#define RPG_GAMECORE_MAZEPUZZLEGRAVITYBALLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA85720)
+#define RPG_GAMECORE_MAZEPUZZLEGRAVITYBALLROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F92FEE0)
+#define RPG_GAMECORE_MAZEPUZZLEGRAVITYBALLROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F92FD10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazePuzzleGravityBallRow_TypeDefinitionIndex = 14253;
+	inline static constexpr unsigned int MazePuzzleGravityBallRow_TypeDefinitionIndex = 14619;
 
 	class MazePuzzleGravityBallRow : public ::System::Object
 	{

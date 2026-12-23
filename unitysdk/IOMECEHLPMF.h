@@ -9,12 +9,12 @@ namespace RPG::Client::RelicSmartSuit { class RelicSmartSuitCalculationResultDat
 namespace RPG::Client::RelicSmartSuit { class RelicSmartSuitResultRelicInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IOMECEHLPMF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xB846920)
-#define IOMECEHLPMF_CTOR_OFFSET UNITYSDK_OFFSET(0xB846990)
-#define IOMECEHLPMF_EPJAEILEOGN_OFFSET UNITYSDK_OFFSET(0xB846AC0)
-#define IOMECEHLPMF_GCKBLOBMHMG_OFFSET UNITYSDK_OFFSET(0xB8469A0)
+#define IOMECEHLPMF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBED72D0)
+#define IOMECEHLPMF_CTOR_OFFSET UNITYSDK_OFFSET(0xBED7340)
+#define IOMECEHLPMF_EPJAEILEOGN_OFFSET UNITYSDK_OFFSET(0xBED7470)
+#define IOMECEHLPMF_GCKBLOBMHMG_OFFSET UNITYSDK_OFFSET(0xBED7350)
 
-inline static constexpr unsigned int IOMECEHLPMF_TypeDefinitionIndex = 76583;
+inline static constexpr unsigned int IOMECEHLPMF_TypeDefinitionIndex = 77827;
 
 	class IOMECEHLPMF : public ::System::Object
 	{

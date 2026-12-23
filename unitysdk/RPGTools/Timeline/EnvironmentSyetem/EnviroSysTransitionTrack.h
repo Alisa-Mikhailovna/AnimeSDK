@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define RPGTOOLS_TIMELINE_ENVIRONMENTSYETEM_ENVIROSYSTRANSITIONTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3D55C0)
+#define RPGTOOLS_TIMELINE_ENVIRONMENTSYETEM_ENVIROSYSTRANSITIONTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDAAA30)
 
 namespace RPGTools::Timeline::EnvironmentSyetem
 {
-	inline static constexpr unsigned int EnviroSysTransitionTrack_TypeDefinitionIndex = 49688;
+	inline static constexpr unsigned int EnviroSysTransitionTrack_TypeDefinitionIndex = 50550;
 
 	class EnviroSysTransitionTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

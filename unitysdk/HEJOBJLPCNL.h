@@ -5,22 +5,22 @@ namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 namespace RPG::GameCore { class ST_Main_ElfTakeOutTakeOrder; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HEJOBJLPCNL_CTOR_OFFSET UNITYSDK_OFFSET(0x16B9BD70)
-#define HEJOBJLPCNL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16B9C4A0)
-#define HEJOBJLPCNL_KPBODLMCDMI_OFFSET UNITYSDK_OFFSET(0x16B9C330)
-#define HEJOBJLPCNL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B9BDA0)
-#define HEJOBJLPCNL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16B9BFF0)
-#define HEJOBJLPCNL_TICK_OFFSET UNITYSDK_OFFSET(0x16B9C040)
+#define HEJOBJLPCNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1770A090)
+#define HEJOBJLPCNL_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1770A7C0)
+#define HEJOBJLPCNL_KPBODLMCDMI_OFFSET UNITYSDK_OFFSET(0x1770A650)
+#define HEJOBJLPCNL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1770A0C0)
+#define HEJOBJLPCNL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1770A310)
+#define HEJOBJLPCNL_TICK_OFFSET UNITYSDK_OFFSET(0x1770A360)
 
-inline static constexpr unsigned int HEJOBJLPCNL_TypeDefinitionIndex = 53270;
+inline static constexpr unsigned int HEJOBJLPCNL_TypeDefinitionIndex = 54383;
 
 	class HEJOBJLPCNL
 	{
 	public:
-		::RPG::Client::ElfRestaurantGameInstance* MIJMIIENKAK; // 0x28
-		::RPG::Client::LittleGame::ElfRestaurantGameEntity* HOPJIONMGFC; // 0x30
-		::System::Single FKHKAMDOPBE; // 0x38
-		::System::Single PGMIOKKLHIE; // 0x3C
+		::RPG::Client::LittleGame::ElfRestaurantGameEntity* HOPJIONMGFC; // 0x28
+		::RPG::Client::ElfRestaurantGameInstance* MIJMIIENKAK; // 0x30
+		::System::Single PGMIOKKLHIE; // 0x38
+		::System::Single FKHKAMDOPBE; // 0x3C
 		::System::Boolean HJBDGPIFELM; // 0x40
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Main_ElfTakeOutTakeOrder* a2)
 		{

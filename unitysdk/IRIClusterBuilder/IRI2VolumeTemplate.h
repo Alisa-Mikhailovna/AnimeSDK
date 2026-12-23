@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace UnityEngine { class GameObject; }
 
-#define IRICLUSTERBUILDER_IRI2VOLUMETEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0xB860D70)
+#define IRICLUSTERBUILDER_IRI2VOLUMETEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF352B0)
 
 namespace IRIClusterBuilder
 {
-	inline static constexpr unsigned int IRI2VolumeTemplate_TypeDefinitionIndex = 48770;
+	inline static constexpr unsigned int IRI2VolumeTemplate_TypeDefinitionIndex = 49619;
 
 	class IRI2VolumeTemplate : public ::UnityEngine::ScriptableObject
 	{

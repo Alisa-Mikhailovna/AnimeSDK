@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ConcurrentDictionaryFormatter_2_TypeDefinitionIndex = 7437;
+	inline static constexpr unsigned int ConcurrentDictionaryFormatter_2_TypeDefinitionIndex = 7450;
 
 	template <typename T1, typename T2>
 	class ConcurrentDictionaryFormatter_2

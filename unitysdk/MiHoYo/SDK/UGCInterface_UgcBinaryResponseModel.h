@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_UGCINTERFACE_UGCBINARYRESPONSEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB6C16D0)
-#define MIHOYO_SDK_UGCINTERFACE_UGCBINARYRESPONSEMODEL_TOJSON_OFFSET UNITYSDK_OFFSET(0xB6C4660)
+#define MIHOYO_SDK_UGCINTERFACE_UGCBINARYRESPONSEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBA09F20)
+#define MIHOYO_SDK_UGCINTERFACE_UGCBINARYRESPONSEMODEL_TOJSON_OFFSET UNITYSDK_OFFSET(0xBA0D580)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UGCInterface_UgcBinaryResponseModel_TypeDefinitionIndex = 47460;
+	inline static constexpr unsigned int UGCInterface_UgcBinaryResponseModel_TypeDefinitionIndex = 48292;
 
 	class UGCInterface_UgcBinaryResponseModel : public ::System::Object
 	{

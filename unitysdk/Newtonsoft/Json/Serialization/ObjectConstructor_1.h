@@ -4,7 +4,7 @@
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int ObjectConstructor_1_TypeDefinitionIndex = 9757;
+	inline static constexpr unsigned int ObjectConstructor_1_TypeDefinitionIndex = 9886;
 
 	template <typename T>
 	class ObjectConstructor_1 : public ::System::MulticastDelegate

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CONVINCEHPTOSPLITELINECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD53A580)
+#define RPG_CLIENT_CONVINCEHPTOSPLITELINECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDE7BD60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ConvinceHPToSpliteLineConfig_TypeDefinitionIndex = 62055;
+	inline static constexpr unsigned int ConvinceHPToSpliteLineConfig_TypeDefinitionIndex = 63216;
 
 	class ConvinceHPToSpliteLineConfig : public ::System::Object
 	{

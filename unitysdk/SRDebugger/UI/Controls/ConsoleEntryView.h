@@ -8,13 +8,13 @@ namespace UnityEngine { class CanvasGroup; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class Text; }
 
-#define SRDEBUGGER_UI_CONTROLS_CONSOLEENTRYVIEW_AWAKE_OFFSET UNITYSDK_OFFSET(0x20003E50)
-#define SRDEBUGGER_UI_CONTROLS_CONSOLEENTRYVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0x20003F20)
-#define SRDEBUGGER_UI_CONTROLS_CONSOLEENTRYVIEW_SETDATACONTEXT_OFFSET UNITYSDK_OFFSET(0x20003820)
+#define SRDEBUGGER_UI_CONTROLS_CONSOLEENTRYVIEW_AWAKE_OFFSET UNITYSDK_OFFSET(0x20EFF3B0)
+#define SRDEBUGGER_UI_CONTROLS_CONSOLEENTRYVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0x20EFF480)
+#define SRDEBUGGER_UI_CONTROLS_CONSOLEENTRYVIEW_SETDATACONTEXT_OFFSET UNITYSDK_OFFSET(0x20EFED80)
 
 namespace SRDebugger::UI::Controls
 {
-	inline static constexpr unsigned int ConsoleEntryView_TypeDefinitionIndex = 38949;
+	inline static constexpr unsigned int ConsoleEntryView_TypeDefinitionIndex = 39608;
 
 	class ConsoleEntryView : public ::SRF::SRMonoBehaviourEx
 	{

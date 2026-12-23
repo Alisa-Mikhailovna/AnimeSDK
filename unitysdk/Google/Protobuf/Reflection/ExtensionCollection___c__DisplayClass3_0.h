@@ -6,18 +6,18 @@ namespace Google::Protobuf::Reflection { class FieldDescriptor; }
 namespace Google::Protobuf::Reflection { class FieldDescriptorProto; }
 namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1C9FE270)
-#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION___C__DISPLAYCLASS3_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x1C9FFDB0)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D819E60)
+#define GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION___C__DISPLAYCLASS3_0___CTOR_B__0_OFFSET UNITYSDK_OFFSET(0x1D81B9A0)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int ExtensionCollection___c__DisplayClass3_0_TypeDefinitionIndex = 5544;
+	inline static constexpr unsigned int ExtensionCollection___c__DisplayClass3_0_TypeDefinitionIndex = 5556;
 
 	class ExtensionCollection___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::Google::Protobuf::Extension*>* extensions; // 0x10
-		::Google::Protobuf::Reflection::MessageDescriptor* message; // 0x18
+		::Google::Protobuf::Reflection::MessageDescriptor* message; // 0x10
+		::Il2CppArray<::Google::Protobuf::Extension*>* extensions; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_EXTENSIONCOLLECTION___C__DISPLAYCLASS3_0_CTOR_OFFSET))(this);

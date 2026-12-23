@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int BaseMsgCreator_1_TypeDefinitionIndex = 38669;
+	inline static constexpr unsigned int BaseMsgCreator_1_TypeDefinitionIndex = 39329;
 
 	template <typename T>
 	class BaseMsgCreator_1 : public ::System::Object

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PuppySearchPropData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PUPPYSEARCHPROPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB760D0)
-#define RPG_GAMECORE_PUPPYSEARCHPROPDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB75FA0)
+#define RPG_GAMECORE_PUPPYSEARCHPROPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4DEF0)
+#define RPG_GAMECORE_PUPPYSEARCHPROPDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA4DDF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuppySearchPropData_TypeDefinitionIndex = 17758;
+	inline static constexpr unsigned int PuppySearchPropData_TypeDefinitionIndex = 18378;
 
 	class PuppySearchPropData : public ::RPG::GameCore::JsonConfig
 	{

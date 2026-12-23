@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StateTreeTransitionTriggerType_TypeDefinitionIndex = 15747;
+	inline static constexpr unsigned int StateTreeTransitionTriggerType_TypeDefinitionIndex = 16117;
 
 	enum class StateTreeTransitionTriggerType : ::System::Int32
 	{

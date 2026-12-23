@@ -6,12 +6,12 @@
 namespace RPG::Client { class CharacterMonoAvatar; }
 namespace RPGTools::Timeline { class CharacterLookAtTiltData; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERLOOKATTILTBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A44B0)
-#define RPGTOOLS_TIMELINE_CHARACTERLOOKATTILTBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF3A4110)
+#define RPGTOOLS_TIMELINE_CHARACTERLOOKATTILTBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFD78B70)
+#define RPGTOOLS_TIMELINE_CHARACTERLOOKATTILTBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFD787D0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterLookAtTiltBehaviour_TypeDefinitionIndex = 49009;
+	inline static constexpr unsigned int CharacterLookAtTiltBehaviour_TypeDefinitionIndex = 49858;
 
 	class CharacterLookAtTiltBehaviour : public ::RPGTools::Timeline::CustomEventBehaviour
 	{

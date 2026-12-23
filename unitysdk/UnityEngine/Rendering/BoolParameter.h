@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_RENDERING_BOOLPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20559920)
+#define UNITYENGINE_RENDERING_BOOLPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x21450EF0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int BoolParameter_TypeDefinitionIndex = 36551;
+	inline static constexpr unsigned int BoolParameter_TypeDefinitionIndex = 37309;
 
 	class BoolParameter
 	{

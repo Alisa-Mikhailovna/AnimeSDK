@@ -5,14 +5,14 @@ namespace UnityEngine { class Light_OnParticleLightEvent; }
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CPPPipeline___O_TypeDefinitionIndex = 38464;
+	inline static constexpr unsigned int CPPPipeline___O_TypeDefinitionIndex = 39124;
 
 	class CPPPipeline___O : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Light_OnParticleLightEvent** StaticGet__0___ParticleLightOnLoad()
 		{
-			return (::UnityEngine::Light_OnParticleLightEvent**)UnitySDK::FromName("RPG.CustomRP", "<>O")->GetStaticField(0x25660);
+			return (::UnityEngine::Light_OnParticleLightEvent**)UnitySDK::FromName("RPG.CustomRP", "<>O")->GetStaticField(0x6DB50);
 		}
 
 	};

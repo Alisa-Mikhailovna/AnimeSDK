@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MUSICRHYTHMHINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE3A5710)
+#define RPG_CLIENT_MUSICRHYTHMHINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xED194C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MusicRhythmHintInfo_TypeDefinitionIndex = 61454;
+	inline static constexpr unsigned int MusicRhythmHintInfo_TypeDefinitionIndex = 62608;
 
 	class MusicRhythmHintInfo : public ::System::Object
 	{

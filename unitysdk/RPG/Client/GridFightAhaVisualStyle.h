@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightAhaVisualStyle_TypeDefinitionIndex = 66775;
+	inline static constexpr unsigned int GridFightAhaVisualStyle_TypeDefinitionIndex = 67968;
 
 	enum class GridFightAhaVisualStyle : ::System::Int32
 	{

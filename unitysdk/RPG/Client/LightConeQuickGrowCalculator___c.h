@@ -7,31 +7,31 @@ namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDDD01E0)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDDD0220)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C___BUILDEXPSOURCES_B__45_0_OFFSET UNITYSDK_OFFSET(0xDDD0250)
-#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C___TRIMEXPOVERFLOW_B__41_0_OFFSET UNITYSDK_OFFSET(0xDDD0230)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE775400)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE775440)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C___BUILDEXPSOURCES_B__45_0_OFFSET UNITYSDK_OFFSET(0xE775470)
+#define RPG_CLIENT_LIGHTCONEQUICKGROWCALCULATOR___C___TRIMEXPOVERFLOW_B__41_0_OFFSET UNITYSDK_OFFSET(0xE775450)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeQuickGrowCalculator___c_TypeDefinitionIndex = 67649;
+	inline static constexpr unsigned int LightConeQuickGrowCalculator___c_TypeDefinitionIndex = 68841;
 
 	class LightConeQuickGrowCalculator___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x282B0);
-		}
-
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__45_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x282B8);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x31800);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x31808);
 		}
 
 		static ::System::Predicate_1<::RPG::GameCore::ItemConfig*>** StaticGet___9__41_0()
 		{
-			return (::System::Predicate_1<::RPG::GameCore::ItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x282C0);
+			return (::System::Predicate_1<::RPG::GameCore::ItemConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x31810);
 		}
 
 		static ::System::Void _cctor()

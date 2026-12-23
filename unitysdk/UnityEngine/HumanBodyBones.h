@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int HumanBodyBones_TypeDefinitionIndex = 5724;
+	inline static constexpr unsigned int HumanBodyBones_TypeDefinitionIndex = 5737;
 
 	enum class HumanBodyBones : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class HJHOMFFGCPE;
 namespace System { class String; }
 
-#define HJHOMFFGCPE_CCTOR_OFFSET UNITYSDK_OFFSET(0x16C72010)
-#define HJHOMFFGCPE_CTOR_OFFSET UNITYSDK_OFFSET(0x16C71FB0)
-#define HJHOMFFGCPE_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x16C71FC0)
+#define HJHOMFFGCPE_CCTOR_OFFSET UNITYSDK_OFFSET(0x177EF000)
+#define HJHOMFFGCPE_CTOR_OFFSET UNITYSDK_OFFSET(0x177EEFA0)
+#define HJHOMFFGCPE_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x177EEFB0)
 
-inline static constexpr unsigned int HJHOMFFGCPE_TypeDefinitionIndex = 69666;
+inline static constexpr unsigned int HJHOMFFGCPE_TypeDefinitionIndex = 70867;
 
 	class HJHOMFFGCPE : public ::GOGCDNMNIKF
 	{
 	public:
 		static ::HJHOMFFGCPE** StaticGet_FMJPMFEDIJL()
 		{
-			return (::HJHOMFFGCPE**)UnitySDK::FromName("", "HJHOMFFGCPE")->GetStaticField(0x11060);
+			return (::HJHOMFFGCPE**)UnitySDK::FromName("", "HJHOMFFGCPE")->GetStaticField(0x6CDC0);
 		}
 
 		::System::Void _ctor()

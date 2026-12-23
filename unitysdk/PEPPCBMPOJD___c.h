@@ -4,18 +4,18 @@
 class PEPPCBMPOJD;
 namespace System { class Object; }
 
-#define PEPPCBMPOJD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1EDB00)
-#define PEPPCBMPOJD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1EDB30)
-#define PEPPCBMPOJD___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F1EDB40)
+#define PEPPCBMPOJD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200B5BF0)
+#define PEPPCBMPOJD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200B5C20)
+#define PEPPCBMPOJD___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200B5C30)
 
-inline static constexpr unsigned int PEPPCBMPOJD___c_TypeDefinitionIndex = 34525;
+inline static constexpr unsigned int PEPPCBMPOJD___c_TypeDefinitionIndex = 35283;
 
 	class PEPPCBMPOJD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31650);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19000);
 		}
 
 		static ::System::Void _cctor()

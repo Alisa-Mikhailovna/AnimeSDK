@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StartUpReasonType_TypeDefinitionIndex = 71451;
+	inline static constexpr unsigned int StartUpReasonType_TypeDefinitionIndex = 72657;
 
 	enum class StartUpReasonType : ::System::Int32
 	{

@@ -5,18 +5,18 @@
 namespace RPG::GameCore { class ModifyDamageDisplayData; }
 namespace System { class String; }
 
-#define AHPGNJNPGPA_CTOR_OFFSET UNITYSDK_OFFSET(0xF14C270)
-#define AHPGNJNPGPA_JFOFGJCINFA_OFFSET UNITYSDK_OFFSET(0xF14C140)
+#define AHPGNJNPGPA_CTOR_OFFSET UNITYSDK_OFFSET(0xF595A60)
+#define AHPGNJNPGPA_JFOFGJCINFA_OFFSET UNITYSDK_OFFSET(0xF595930)
 
-inline static constexpr unsigned int AHPGNJNPGPA_TypeDefinitionIndex = 55590;
+inline static constexpr unsigned int AHPGNJNPGPA_TypeDefinitionIndex = 56719;
 
 	class AHPGNJNPGPA : public ::System::Object
 	{
 	public:
 		::System::String* MAOMFGBJACJ; // 0x10
-		::System::Single NEMDKBKDFDN; // 0x18
-		::System::Single IEHPFADHJFD; // 0x1C
-		::RPG::Client::TextID ENNKPIBOJLE; // 0x20
+		::RPG::Client::TextID ENNKPIBOJLE; // 0x18
+		::System::Single IEHPFADHJFD; // 0x28
+		::System::Single NEMDKBKDFDN; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AHPGNJNPGPA_CTOR_OFFSET))(this);

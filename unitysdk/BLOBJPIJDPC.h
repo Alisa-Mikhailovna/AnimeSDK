@@ -4,9 +4,9 @@
 namespace Entitas { class IContext; }
 namespace Entitas { class IEntity; }
 
-#define BLOBJPIJDPC_ECCEMBIIJPF_1_OFFSET UNITYSDK_OFFSET(0x1D741CA0)
+#define BLOBJPIJDPC_ECCEMBIIJPF_1_OFFSET UNITYSDK_OFFSET(0x1E584C80)
 
-inline static constexpr unsigned int BLOBJPIJDPC_TypeDefinitionIndex = 37939;
+inline static constexpr unsigned int BLOBJPIJDPC_TypeDefinitionIndex = 38599;
 
 	class BLOBJPIJDPC : public ::System::Object
 	{

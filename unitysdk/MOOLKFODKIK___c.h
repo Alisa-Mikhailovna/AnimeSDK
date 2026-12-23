@@ -4,18 +4,18 @@
 class MOOLKFODKIK;
 namespace System { class Object; }
 
-#define MOOLKFODKIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDEE9D0)
-#define MOOLKFODKIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDEEA10)
-#define MOOLKFODKIK___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FDEEA20)
+#define MOOLKFODKIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CD3340)
+#define MOOLKFODKIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CD3380)
+#define MOOLKFODKIK___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20CD3390)
 
-inline static constexpr unsigned int MOOLKFODKIK___c_TypeDefinitionIndex = 32750;
+inline static constexpr unsigned int MOOLKFODKIK___c_TypeDefinitionIndex = 33508;
 
 	class MOOLKFODKIK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65F70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41B70);
 		}
 
 		static ::System::Void _cctor()

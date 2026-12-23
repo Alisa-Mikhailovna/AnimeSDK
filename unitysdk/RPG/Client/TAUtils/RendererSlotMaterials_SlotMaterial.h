@@ -4,7 +4,7 @@ namespace UnityEngine { class Material; }
 
 namespace RPG::Client::TAUtils
 {
-	inline static constexpr unsigned int RendererSlotMaterials_SlotMaterial_TypeDefinitionIndex = 75773;
+	inline static constexpr unsigned int RendererSlotMaterials_SlotMaterial_TypeDefinitionIndex = 77004;
 
 	struct alignas(8) RendererSlotMaterials_SlotMaterial
 	{

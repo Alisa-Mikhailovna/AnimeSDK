@@ -7,18 +7,18 @@
 class NCJILFFNINI;
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 
-#define FGLKGCAEKKL_CCTOR_OFFSET UNITYSDK_OFFSET(0x16689260)
-#define FGLKGCAEKKL_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0x16688040)
-#define FGLKGCAEKKL_KMOFEGJDFDL_OFFSET UNITYSDK_OFFSET(0x16687F10)
+#define FGLKGCAEKKL_CCTOR_OFFSET UNITYSDK_OFFSET(0x171B72D0)
+#define FGLKGCAEKKL_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0x171B60C0)
+#define FGLKGCAEKKL_KMOFEGJDFDL_OFFSET UNITYSDK_OFFSET(0x171B5F90)
 
-inline static constexpr unsigned int FGLKGCAEKKL_TypeDefinitionIndex = 57177;
+inline static constexpr unsigned int FGLKGCAEKKL_TypeDefinitionIndex = 58308;
 
 	class FGLKGCAEKKL : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::FixPoint* StaticGet_EPBPACPCLPP()
 		{
-			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "FGLKGCAEKKL")->GetStaticField(0x111C0);
+			return (::RPG::GameCore::FixPoint*)UnitySDK::FromName("", "FGLKGCAEKKL")->GetStaticField(0x92C0);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkChannelOrdering_TypeDefinitionIndex = 45804;
+inline static constexpr unsigned int AkChannelOrdering_TypeDefinitionIndex = 46632;
 
 	enum class AkChannelOrdering : ::System::Int32
 	{

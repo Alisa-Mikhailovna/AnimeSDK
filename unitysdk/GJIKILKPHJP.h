@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CDIAEAMFDIB.h"
 
-#define GJIKILKPHJP_CTOR_OFFSET UNITYSDK_OFFSET(0x169A6BF0)
+#define GJIKILKPHJP_CTOR_OFFSET UNITYSDK_OFFSET(0x17500870)
 
-inline static constexpr unsigned int GJIKILKPHJP_TypeDefinitionIndex = 50585;
+inline static constexpr unsigned int GJIKILKPHJP_TypeDefinitionIndex = 51442;
 
 	class GJIKILKPHJP : public ::CDIAEAMFDIB
 	{

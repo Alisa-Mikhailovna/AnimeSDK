@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TextEditor_TextEditOp_TypeDefinitionIndex = 5207;
+	inline static constexpr unsigned int TextEditor_TextEditOp_TypeDefinitionIndex = 5219;
 
 	enum class TextEditor_TextEditOp : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleAverageSampleConfig; }
 
-#define RPG_GAMECORE_MARBLEAVERAGESAMPLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA51E40)
-#define RPG_GAMECORE_MARBLEAVERAGESAMPLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA51CD0)
+#define RPG_GAMECORE_MARBLEAVERAGESAMPLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8FC2A0)
+#define RPG_GAMECORE_MARBLEAVERAGESAMPLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8FC130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleAverageSampleConfig_TypeDefinitionIndex = 17079;
+	inline static constexpr unsigned int MarbleAverageSampleConfig_TypeDefinitionIndex = 17694;
 
 	class MarbleAverageSampleConfig : public ::RPG::GameCore::JsonConfig
 	{

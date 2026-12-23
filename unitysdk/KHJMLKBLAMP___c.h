@@ -4,18 +4,18 @@
 class KHJMLKBLAMP;
 namespace System { class Object; }
 
-#define KHJMLKBLAMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB5EE70)
-#define KHJMLKBLAMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB5EEB0)
-#define KHJMLKBLAMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FB5EEC0)
+#define KHJMLKBLAMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A39B40)
+#define KHJMLKBLAMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A39B80)
+#define KHJMLKBLAMP___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20A39B90)
 
-inline static constexpr unsigned int KHJMLKBLAMP___c_TypeDefinitionIndex = 34764;
+inline static constexpr unsigned int KHJMLKBLAMP___c_TypeDefinitionIndex = 35522;
 
 	class KHJMLKBLAMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10AC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x67980);
 		}
 
 		static ::System::Void _cctor()

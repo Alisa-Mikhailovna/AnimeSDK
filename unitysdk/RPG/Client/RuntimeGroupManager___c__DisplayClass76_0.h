@@ -4,18 +4,18 @@
 namespace RPG::Client { class Map_RefreshEntitiesExtraInfo; }
 namespace RPG::Client { class RuntimeGroupManager; }
 
-#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAE2420)
-#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS76_0___TRIGGERHOYOGROUPENTITIESREFRESHWITHSCREENTRANSFER_B__0_OFFSET UNITYSDK_OFFSET(0xEAEE5F0)
+#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4AA5C0)
+#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS76_0___TRIGGERHOYOGROUPENTITIESREFRESHWITHSCREENTRANSFER_B__0_OFFSET UNITYSDK_OFFSET(0xF4AA5D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RuntimeGroupManager___c__DisplayClass76_0_TypeDefinitionIndex = 63486;
+	inline static constexpr unsigned int RuntimeGroupManager___c__DisplayClass76_0_TypeDefinitionIndex = 64664;
 
 	class RuntimeGroupManager___c__DisplayClass76_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Map_RefreshEntitiesExtraInfo* extraInfo; // 0x10
-		::RPG::Client::RuntimeGroupManager* __4__this; // 0x18
+		::RPG::Client::RuntimeGroupManager* __4__this; // 0x10
+		::RPG::Client::Map_RefreshEntitiesExtraInfo* extraInfo; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS76_0_CTOR_OFFSET))(this);

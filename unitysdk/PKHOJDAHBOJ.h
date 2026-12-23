@@ -5,11 +5,11 @@ namespace RPG::Client { class GridFightRole; }
 namespace System { class Object; }
 namespace System::ComponentModel { class PropertyChangedEventArgs; }
 
-#define PKHOJDAHBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCBE6150)
-#define PKHOJDAHBOJ_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0xCBE6380)
-#define PKHOJDAHBOJ_NGEJHKGHOEK_OFFSET UNITYSDK_OFFSET(0xCBE6220)
+#define PKHOJDAHBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD40B830)
+#define PKHOJDAHBOJ_LNEPAFGAPJH_OFFSET UNITYSDK_OFFSET(0xD40BA90)
+#define PKHOJDAHBOJ_NGEJHKGHOEK_OFFSET UNITYSDK_OFFSET(0xD40B930)
 
-inline static constexpr unsigned int PKHOJDAHBOJ_TypeDefinitionIndex = 66821;
+inline static constexpr unsigned int PKHOJDAHBOJ_TypeDefinitionIndex = 68014;
 
 	class PKHOJDAHBOJ : public ::KKPPDDOFADO
 	{

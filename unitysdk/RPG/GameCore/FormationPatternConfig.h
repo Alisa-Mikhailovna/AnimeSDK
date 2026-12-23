@@ -6,12 +6,12 @@ namespace RPG::GameCore { class FormationPatternConfig; }
 namespace RPG::GameCore { class FormationSlotConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FORMATIONPATTERNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F61E0)
-#define RPG_GAMECORE_FORMATIONPATTERNCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F6090)
+#define RPG_GAMECORE_FORMATIONPATTERNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78B8E0)
+#define RPG_GAMECORE_FORMATIONPATTERNCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78B790)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FormationPatternConfig_TypeDefinitionIndex = 15778;
+	inline static constexpr unsigned int FormationPatternConfig_TypeDefinitionIndex = 16148;
 
 	class FormationPatternConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -8,13 +8,13 @@ namespace RPG::GameCore { class RtAddStageAbilityByName; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_RTADDSTAGEABILITYBYNAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC5B590)
-#define RPG_GAMECORE_RTADDSTAGEABILITYBYNAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC5B5A0)
-#define RPG_GAMECORE_RTADDSTAGEABILITYBYNAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC5B550)
+#define RPG_GAMECORE_RTADDSTAGEABILITYBYNAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB02780)
+#define RPG_GAMECORE_RTADDSTAGEABILITYBYNAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB02790)
+#define RPG_GAMECORE_RTADDSTAGEABILITYBYNAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB02740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtAddStageAbilityByName_TypeDefinitionIndex = 24539;
+	inline static constexpr unsigned int RtAddStageAbilityByName_TypeDefinitionIndex = 25189;
 
 	class RtAddStageAbilityByName : public ::RPG::GameCore::TaskConfig
 	{

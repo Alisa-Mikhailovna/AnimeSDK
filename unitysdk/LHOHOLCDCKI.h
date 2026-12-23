@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideEndTransferColor; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LHOHOLCDCKI_CTOR_OFFSET UNITYSDK_OFFSET(0xBF57B60)
-#define LHOHOLCDCKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF57B90)
+#define LHOHOLCDCKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B6930)
+#define LHOHOLCDCKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6B6960)
 
-inline static constexpr unsigned int LHOHOLCDCKI_TypeDefinitionIndex = 54208;
+inline static constexpr unsigned int LHOHOLCDCKI_TypeDefinitionIndex = 55337;
 
 	class LHOHOLCDCKI
 	{

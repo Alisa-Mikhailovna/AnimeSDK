@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK::HoYoUI { class ColorValueMap; }
 namespace MiHoYo::SDK::HoYoUI { class FontSizeValueMap; }
 
-#define MIHOYO_SDK_HOYOUI_HOYOLOCALSKINASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xB60FCF0)
+#define MIHOYO_SDK_HOYOUI_HOYOLOCALSKINASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xB94B900)
 
 namespace MiHoYo::SDK::HoYoUI
 {
-	inline static constexpr unsigned int HoYoLocalSkinAsset_TypeDefinitionIndex = 47752;
+	inline static constexpr unsigned int HoYoLocalSkinAsset_TypeDefinitionIndex = 48595;
 
 	class HoYoLocalSkinAsset : public ::UnityEngine::ScriptableObject
 	{

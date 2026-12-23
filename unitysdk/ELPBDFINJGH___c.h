@@ -4,18 +4,18 @@
 class ELPBDFINJGH;
 namespace System { class Object; }
 
-#define ELPBDFINJGH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5BFF40)
-#define ELPBDFINJGH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5BFF80)
-#define ELPBDFINJGH___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F5BFF90)
+#define ELPBDFINJGH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2048FE20)
+#define ELPBDFINJGH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2048FE60)
+#define ELPBDFINJGH___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2048FE70)
 
-inline static constexpr unsigned int ELPBDFINJGH___c_TypeDefinitionIndex = 30867;
+inline static constexpr unsigned int ELPBDFINJGH___c_TypeDefinitionIndex = 31625;
 
 	class ELPBDFINJGH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BFA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BC50);
 		}
 
 		static ::System::Void _cctor()

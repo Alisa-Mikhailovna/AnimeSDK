@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ScaleFollowOption_TypeDefinitionIndex = 72028;
+	inline static constexpr unsigned int ScaleFollowOption_TypeDefinitionIndex = 73241;
 
 	enum class ScaleFollowOption : ::System::Int32
 	{

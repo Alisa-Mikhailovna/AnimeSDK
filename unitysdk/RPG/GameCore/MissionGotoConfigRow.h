@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MissionGotoConfigRow; }
 
-#define RPG_GAMECORE_MISSIONGOTOCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA16D0)
-#define RPG_GAMECORE_MISSIONGOTOCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAA1100)
+#define RPG_GAMECORE_MISSIONGOTOCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F94BC20)
+#define RPG_GAMECORE_MISSIONGOTOCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F94B650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionGotoConfigRow_TypeDefinitionIndex = 14319;
+	inline static constexpr unsigned int MissionGotoConfigRow_TypeDefinitionIndex = 14685;
 
 	class MissionGotoConfigRow : public ::System::Object
 	{

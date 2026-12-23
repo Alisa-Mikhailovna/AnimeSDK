@@ -4,18 +4,18 @@
 class ECOAKLBOLDA;
 namespace System { class Object; }
 
-#define ECOAKLBOLDA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F554FE0)
-#define ECOAKLBOLDA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F555010)
-#define ECOAKLBOLDA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F555020)
+#define ECOAKLBOLDA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20424920)
+#define ECOAKLBOLDA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20424950)
+#define ECOAKLBOLDA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20424960)
 
-inline static constexpr unsigned int ECOAKLBOLDA___c_TypeDefinitionIndex = 32192;
+inline static constexpr unsigned int ECOAKLBOLDA___c_TypeDefinitionIndex = 32950;
 
 	class ECOAKLBOLDA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4EF20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D950);
 		}
 
 		static ::System::Void _cctor()

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define ENTITAS_CODEGENERATION_ATTRIBUTES_COMPONENTNAMEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C810)
+#define ENTITAS_CODEGENERATION_ATTRIBUTES_COMPONENTNAMEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x17E962B0)
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int ComponentNameAttribute_TypeDefinitionIndex = 10079;
+	inline static constexpr unsigned int ComponentNameAttribute_TypeDefinitionIndex = 10208;
 
 	class ComponentNameAttribute : public ::System::Attribute
 	{

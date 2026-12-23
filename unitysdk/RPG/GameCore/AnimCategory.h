@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimCategory_TypeDefinitionIndex = 18361;
+	inline static constexpr unsigned int AnimCategory_TypeDefinitionIndex = 18981;
 
 	enum class AnimCategory : ::System::Byte
 	{

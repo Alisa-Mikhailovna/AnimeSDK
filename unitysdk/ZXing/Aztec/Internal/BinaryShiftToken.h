@@ -5,13 +5,13 @@ namespace System { class String; }
 namespace ZXing::Aztec::Internal { class Token; }
 namespace ZXing::Common { class BitArray; }
 
-#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_APPENDTO_OFFSET UNITYSDK_OFFSET(0x2094C580)
-#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x2094C500)
-#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2094C7E0)
+#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_APPENDTO_OFFSET UNITYSDK_OFFSET(0x21843640)
+#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x218435C0)
+#define ZXING_AZTEC_INTERNAL_BINARYSHIFTTOKEN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x218438A0)
 
 namespace ZXing::Aztec::Internal
 {
-	inline static constexpr unsigned int BinaryShiftToken_TypeDefinitionIndex = 7063;
+	inline static constexpr unsigned int BinaryShiftToken_TypeDefinitionIndex = 7076;
 
 	class BinaryShiftToken : public ::ZXing::Aztec::Internal::Token
 	{

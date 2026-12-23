@@ -6,21 +6,21 @@ namespace Google::Protobuf::Reflection { class EnumValueDescriptorProto; }
 namespace Google::Protobuf::Reflection { class FileDescriptor; }
 namespace System { class String; }
 
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1C9F7A10)
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_ENUMDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1C9FB7A0)
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1C9FB6D0)
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NUMBER_OFFSET UNITYSDK_OFFSET(0x1C9EE8F0)
-#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_PROTO_OFFSET UNITYSDK_OFFSET(0x1C9FB6C0)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1D813600)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_ENUMDESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1D817390)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1D8172C0)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_NUMBER_OFFSET UNITYSDK_OFFSET(0x1D80A4E0)
+#define GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_GET_PROTO_OFFSET UNITYSDK_OFFSET(0x1D8172B0)
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int EnumValueDescriptor_TypeDefinitionIndex = 5539;
+	inline static constexpr unsigned int EnumValueDescriptor_TypeDefinitionIndex = 5551;
 
 	class EnumValueDescriptor : public ::Google::Protobuf::Reflection::DescriptorBase
 	{
 	public:
-		::Google::Protobuf::Reflection::EnumValueDescriptorProto* proto; // 0x28
-		::Google::Protobuf::Reflection::EnumDescriptor* enumDescriptor; // 0x30
+		::Google::Protobuf::Reflection::EnumDescriptor* enumDescriptor; // 0x28
+		::Google::Protobuf::Reflection::EnumValueDescriptorProto* proto; // 0x30
 		::System::Void _ctor(::Google::Protobuf::Reflection::EnumValueDescriptorProto* a1, ::Google::Protobuf::Reflection::FileDescriptor* a2, ::Google::Protobuf::Reflection::EnumDescriptor* a3, ::System::Int32 a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::Google::Protobuf::Reflection::EnumValueDescriptorProto*, ::Google::Protobuf::Reflection::FileDescriptor*, ::Google::Protobuf::Reflection::EnumDescriptor*, ::System::Int32))((::PBYTE)hIl2Cpp + GOOGLE_PROTOBUF_REFLECTION_ENUMVALUEDESCRIPTOR_CTOR_OFFSET))(this, a1, a2, a3, a4);

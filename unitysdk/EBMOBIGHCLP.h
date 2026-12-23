@@ -6,18 +6,18 @@ class EBMOBIGHCLP;
 class GLLIPCNMDBO;
 class HGJFHGEPFPP;
 
-#define EBMOBIGHCLP_CCTOR_OFFSET UNITYSDK_OFFSET(0x13AB5000)
-#define EBMOBIGHCLP_CTOR_OFFSET UNITYSDK_OFFSET(0x13AB4FF0)
-#define EBMOBIGHCLP_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x13AB4F70)
+#define EBMOBIGHCLP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1521D350)
+#define EBMOBIGHCLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1521D340)
+#define EBMOBIGHCLP_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x1521D2C0)
 
-inline static constexpr unsigned int EBMOBIGHCLP_TypeDefinitionIndex = 79631;
+inline static constexpr unsigned int EBMOBIGHCLP_TypeDefinitionIndex = 81212;
 
 	class EBMOBIGHCLP : public ::System::Object
 	{
 	public:
 		static ::EBMOBIGHCLP** StaticGet_FMJPMFEDIJL()
 		{
-			return (::EBMOBIGHCLP**)UnitySDK::FromName("", "EBMOBIGHCLP")->GetStaticField(0x65D40);
+			return (::EBMOBIGHCLP**)UnitySDK::FromName("", "EBMOBIGHCLP")->GetStaticField(0x46590);
 		}
 
 		::System::Void _ctor()

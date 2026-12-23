@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RedDotNodeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_REDDOTNODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8DBA0)
-#define RPG_GAMECORE_REDDOTNODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB8D8D0)
+#define RPG_GAMECORE_REDDOTNODECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA65C10)
+#define RPG_GAMECORE_REDDOTNODECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA65960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RedDotNodeConfig_TypeDefinitionIndex = 17260;
+	inline static constexpr unsigned int RedDotNodeConfig_TypeDefinitionIndex = 17875;
 
 	class RedDotNodeConfig : public ::RPG::GameCore::JsonConfig
 	{

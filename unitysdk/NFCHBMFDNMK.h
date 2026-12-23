@@ -3,10 +3,10 @@
 class MHBOBKKNBAP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NFCHBMFDNMK_CTOR_OFFSET UNITYSDK_OFFSET(0xC454080)
-#define NFCHBMFDNMK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4540B0)
+#define NFCHBMFDNMK_CTOR_OFFSET UNITYSDK_OFFSET(0xCBF7A40)
+#define NFCHBMFDNMK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBF7A70)
 
-inline static constexpr unsigned int NFCHBMFDNMK_TypeDefinitionIndex = 59933;
+inline static constexpr unsigned int NFCHBMFDNMK_TypeDefinitionIndex = 61069;
 
 	class NFCHBMFDNMK
 	{

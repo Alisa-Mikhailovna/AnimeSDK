@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TeamTowersMobileInputConfig; }
 
-#define RPG_GAMECORE_TEAMTOWERSMOBILEINPUTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2D210)
-#define RPG_GAMECORE_TEAMTOWERSMOBILEINPUTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE2C3A0)
+#define RPG_GAMECORE_TEAMTOWERSMOBILEINPUTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD6E10)
+#define RPG_GAMECORE_TEAMTOWERSMOBILEINPUTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD6380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamTowersMobileInputConfig_TypeDefinitionIndex = 19132;
+	inline static constexpr unsigned int TeamTowersMobileInputConfig_TypeDefinitionIndex = 19753;
 
 	class TeamTowersMobileInputConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EnableAutoBlink; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ENABLEAUTOBLINK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87B980)
-#define RPG_GAMECORE_ENABLEAUTOBLINK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E87B990)
-#define RPG_GAMECORE_ENABLEAUTOBLINK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E87B950)
+#define RPG_GAMECORE_ENABLEAUTOBLINK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F710B10)
+#define RPG_GAMECORE_ENABLEAUTOBLINK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F710B20)
+#define RPG_GAMECORE_ENABLEAUTOBLINK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F710AE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnableAutoBlink_TypeDefinitionIndex = 22820;
+	inline static constexpr unsigned int EnableAutoBlink_TypeDefinitionIndex = 23468;
 
 	class EnableAutoBlink : public ::RPG::GameCore::TaskConfig
 	{

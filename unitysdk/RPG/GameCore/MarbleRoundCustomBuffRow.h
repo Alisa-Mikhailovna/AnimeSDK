@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MarbleRoundCustomBuffRow; }
 
-#define RPG_GAMECORE_MARBLEROUNDCUSTOMBUFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA60990)
-#define RPG_GAMECORE_MARBLEROUNDCUSTOMBUFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA607D0)
+#define RPG_GAMECORE_MARBLEROUNDCUSTOMBUFFROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F90ADE0)
+#define RPG_GAMECORE_MARBLEROUNDCUSTOMBUFFROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F90AC20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleRoundCustomBuffRow_TypeDefinitionIndex = 11947;
+	inline static constexpr unsigned int MarbleRoundCustomBuffRow_TypeDefinitionIndex = 12310;
 
 	class MarbleRoundCustomBuffRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* BuffList; // 0x10
-		::System::UInt32 EnemySelectBuff; // 0x18
-		::System::UInt32 Round; // 0x1C
+		::System::UInt32 Round; // 0x18
+		::System::UInt32 EnemySelectBuff; // 0x1C
 		::System::UInt32 ID; // 0x20
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FloorOperationType_TypeDefinitionIndex = 14150;
+	inline static constexpr unsigned int FloorOperationType_TypeDefinitionIndex = 14516;
 
 	enum class FloorOperationType : ::System::Int32
 	{

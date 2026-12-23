@@ -5,37 +5,37 @@ namespace RPG::GameCore { class MonsterSkillRowData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD1ABD60)
-#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD1ABDA0)
-#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C___SORTSKILLS_B__2_0_OFFSET UNITYSDK_OFFSET(0xD1ABDB0)
-#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C___SORTSKILLS_B__2_1_OFFSET UNITYSDK_OFFSET(0xD1ABDE0)
-#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C___SORTSKILLS_B__2_2_OFFSET UNITYSDK_OFFSET(0xD1ABE50)
+#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA4DC70)
+#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA4DCB0)
+#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C___SORTSKILLS_B__2_0_OFFSET UNITYSDK_OFFSET(0xDA4DCC0)
+#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C___SORTSKILLS_B__2_1_OFFSET UNITYSDK_OFFSET(0xDA4DCF0)
+#define RPG_CLIENT_BATTLEMONSTERTEAMDETAILSKILLDATA___C___SORTSKILLS_B__2_2_OFFSET UNITYSDK_OFFSET(0xDA4DD60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleMonsterTeamDetailSkillData___c_TypeDefinitionIndex = 74068;
+	inline static constexpr unsigned int BattleMonsterTeamDetailSkillData___c_TypeDefinitionIndex = 75279;
 
 	class BattleMonsterTeamDetailSkillData___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::UInt32>** StaticGet___9__2_1()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5E530);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69B00);
 		}
 
-		static ::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::Boolean>** StaticGet___9__2_0()
+		static ::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::UInt32>** StaticGet___9__2_1()
 		{
-			return (::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5E538);
+			return (::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69B08);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::UInt32>** StaticGet___9__2_2()
 		{
-			return (::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5E540);
+			return (::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69B10);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::Boolean>** StaticGet___9__2_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5E548);
+			return (::System::Func_2<::RPG::GameCore::MonsterSkillRowData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69B18);
 		}
 
 		static ::System::Void _cctor()

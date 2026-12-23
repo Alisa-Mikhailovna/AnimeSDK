@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StimulusPositionType_TypeDefinitionIndex = 24978;
+	inline static constexpr unsigned int StimulusPositionType_TypeDefinitionIndex = 25633;
 
 	enum class StimulusPositionType : ::System::Int32
 	{

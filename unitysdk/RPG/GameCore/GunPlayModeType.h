@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GunPlayModeType_TypeDefinitionIndex = 10540;
+	inline static constexpr unsigned int GunPlayModeType_TypeDefinitionIndex = 10831;
 
 	enum class GunPlayModeType : ::System::Int32
 	{

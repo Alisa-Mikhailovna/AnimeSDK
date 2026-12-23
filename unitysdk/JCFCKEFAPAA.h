@@ -4,9 +4,9 @@
 namespace RPG::Client { class ElfFarmCellData; }
 namespace System { class String; }
 
-#define JCFCKEFAPAA_BMABDKMLHMG_OFFSET UNITYSDK_OFFSET(0xB8CC780)
+#define JCFCKEFAPAA_BMABDKMLHMG_OFFSET UNITYSDK_OFFSET(0xBFA9450)
 
-inline static constexpr unsigned int JCFCKEFAPAA_TypeDefinitionIndex = 70613;
+inline static constexpr unsigned int JCFCKEFAPAA_TypeDefinitionIndex = 71815;
 
 	class JCFCKEFAPAA : public ::System::Object
 	{

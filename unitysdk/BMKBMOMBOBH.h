@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define BMKBMOMBOBH_CTOR_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define BMKBMOMBOBH_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2A090)
+#define BMKBMOMBOBH_CTOR_OFFSET UNITYSDK_OFFSET(0xB540)
+#define BMKBMOMBOBH_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2C750)
 
-inline static constexpr unsigned int BMKBMOMBOBH_TypeDefinitionIndex = 69331;
+inline static constexpr unsigned int BMKBMOMBOBH_TypeDefinitionIndex = 70532;
 
 	struct alignas(4) BMKBMOMBOBH
 	{

@@ -6,25 +6,25 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_RESIDENTHELIOBUSACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9726B0)
-#define RPG_CLIENT_RESIDENTHELIOBUSACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9726E0)
-#define RPG_CLIENT_RESIDENTHELIOBUSACTIVITYDATA___C___GETCONDITION_B__19_0_OFFSET UNITYSDK_OFFSET(0xE9726F0)
+#define RPG_CLIENT_RESIDENTHELIOBUSACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF2E76A0)
+#define RPG_CLIENT_RESIDENTHELIOBUSACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF2E76D0)
+#define RPG_CLIENT_RESIDENTHELIOBUSACTIVITYDATA___C___GETCONDITION_B__19_0_OFFSET UNITYSDK_OFFSET(0xF2E76E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ResidentHeliobusActivityData___c_TypeDefinitionIndex = 63168;
+	inline static constexpr unsigned int ResidentHeliobusActivityData___c_TypeDefinitionIndex = 64346;
 
 	class ResidentHeliobusActivityData___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::MainMissionData*>*>** StaticGet___9__19_0()
 		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::MainMissionData*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AD10);
+			return (::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::MainMissionData*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B670);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6AD18);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B678);
 		}
 
 		static ::System::Void _cctor()

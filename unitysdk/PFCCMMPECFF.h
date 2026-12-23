@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define PFCCMMPECFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E6250)
+#define PFCCMMPECFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37EAB0)
 
-inline static constexpr unsigned int PFCCMMPECFF_TypeDefinitionIndex = 25496;
+inline static constexpr unsigned int PFCCMMPECFF_TypeDefinitionIndex = 26154;
 
 	class PFCCMMPECFF : public ::System::Attribute
 	{

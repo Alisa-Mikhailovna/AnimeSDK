@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ContactSimFlags_TypeDefinitionIndex = 37559;
+	inline static constexpr unsigned int B2ContactSimFlags_TypeDefinitionIndex = 38219;
 
 	enum class B2ContactSimFlags : ::System::Int32
 	{

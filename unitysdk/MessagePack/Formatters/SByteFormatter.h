@@ -6,21 +6,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class SByteFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD08750)
-#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD08690)
-#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD086B0)
-#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD086A0)
+#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB24290)
+#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB241D0)
+#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB241F0)
+#define MESSAGEPACK_FORMATTERS_SBYTEFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB241E0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int SByteFormatter_TypeDefinitionIndex = 7484;
+	inline static constexpr unsigned int SByteFormatter_TypeDefinitionIndex = 7497;
 
 	class SByteFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::SByteFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::SByteFormatter**)UnitySDK::FromName("MessagePack.Formatters", "SByteFormatter")->GetStaticField(0x47AB0);
+			return (::MessagePack::Formatters::SByteFormatter**)UnitySDK::FromName("MessagePack.Formatters", "SByteFormatter")->GetStaticField(0x34D80);
 		}
 
 		::System::Void _ctor()

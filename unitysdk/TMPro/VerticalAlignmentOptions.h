@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int VerticalAlignmentOptions_TypeDefinitionIndex = 45721;
+	inline static constexpr unsigned int VerticalAlignmentOptions_TypeDefinitionIndex = 46549;
 
 	enum class VerticalAlignmentOptions : ::System::Int32
 	{

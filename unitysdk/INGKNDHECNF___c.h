@@ -4,18 +4,18 @@
 class INGKNDHECNF;
 namespace System { class Object; }
 
-#define INGKNDHECNF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9CA080)
-#define INGKNDHECNF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CA0C0)
-#define INGKNDHECNF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F9CA0D0)
+#define INGKNDHECNF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208A29B0)
+#define INGKNDHECNF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208A29F0)
+#define INGKNDHECNF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x208A2A00)
 
-inline static constexpr unsigned int INGKNDHECNF___c_TypeDefinitionIndex = 32091;
+inline static constexpr unsigned int INGKNDHECNF___c_TypeDefinitionIndex = 32849;
 
 	class INGKNDHECNF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56B70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D030);
 		}
 
 		static ::System::Void _cctor()

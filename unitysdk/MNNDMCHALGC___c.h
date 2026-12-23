@@ -4,18 +4,18 @@
 class MNNDMCHALGC;
 namespace System { class Object; }
 
-#define MNNDMCHALGC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDDD0F0)
-#define MNNDMCHALGC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDDD130)
-#define MNNDMCHALGC___C___CCTOR_B__83_0_OFFSET UNITYSDK_OFFSET(0x1FDDD140)
+#define MNNDMCHALGC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CC1A90)
+#define MNNDMCHALGC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CC1AD0)
+#define MNNDMCHALGC___C___CCTOR_B__83_0_OFFSET UNITYSDK_OFFSET(0x20CC1AE0)
 
-inline static constexpr unsigned int MNNDMCHALGC___c_TypeDefinitionIndex = 32649;
+inline static constexpr unsigned int MNNDMCHALGC___c_TypeDefinitionIndex = 33407;
 
 	class MNNDMCHALGC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x62280);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FBD0);
 		}
 
 		static ::System::Void _cctor()

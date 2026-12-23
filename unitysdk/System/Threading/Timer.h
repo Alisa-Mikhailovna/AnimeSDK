@@ -6,16 +6,16 @@ namespace System { class Object; }
 namespace System::Threading { class TimerCallback; }
 namespace System::Threading { class Timer_Scheduler; }
 
-#define SYSTEM_THREADING_TIMER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D2EAB20)
-#define SYSTEM_THREADING_TIMER_CHANGE_1_OFFSET UNITYSDK_OFFSET(0x1D2EA720)
-#define SYSTEM_THREADING_TIMER_CHANGE_2_OFFSET UNITYSDK_OFFSET(0x1D2EA4E0)
-#define SYSTEM_THREADING_TIMER_CHANGE_OFFSET UNITYSDK_OFFSET(0x1D2EA700)
-#define SYSTEM_THREADING_TIMER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D2EA410)
-#define SYSTEM_THREADING_TIMER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2E0EE0)
-#define SYSTEM_THREADING_TIMER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D2E2490)
-#define SYSTEM_THREADING_TIMER_GETTIMEMONOTONIC_OFFSET UNITYSDK_OFFSET(0x1D2EA880)
-#define SYSTEM_THREADING_TIMER_INIT_OFFSET UNITYSDK_OFFSET(0x1D2EA3B0)
-#define SYSTEM_THREADING_TIMER_KEEPROOTEDWHILESCHEDULED_OFFSET UNITYSDK_OFFSET(0x1D2E0F40)
+#define SYSTEM_THREADING_TIMER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E129410)
+#define SYSTEM_THREADING_TIMER_CHANGE_1_OFFSET UNITYSDK_OFFSET(0x1E129010)
+#define SYSTEM_THREADING_TIMER_CHANGE_2_OFFSET UNITYSDK_OFFSET(0x1E128DD0)
+#define SYSTEM_THREADING_TIMER_CHANGE_OFFSET UNITYSDK_OFFSET(0x1E128FF0)
+#define SYSTEM_THREADING_TIMER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E128D00)
+#define SYSTEM_THREADING_TIMER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E11F6E0)
+#define SYSTEM_THREADING_TIMER_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E120C90)
+#define SYSTEM_THREADING_TIMER_GETTIMEMONOTONIC_OFFSET UNITYSDK_OFFSET(0x1E129170)
+#define SYSTEM_THREADING_TIMER_INIT_OFFSET UNITYSDK_OFFSET(0x1E128CA0)
+#define SYSTEM_THREADING_TIMER_KEEPROOTEDWHILESCHEDULED_OFFSET UNITYSDK_OFFSET(0x1E11F740)
 
 namespace System::Threading
 {
@@ -24,15 +24,16 @@ namespace System::Threading
 	class Timer : public ::System::MarshalByRefObject
 	{
 	public:
-		::System::Object* state; // 0x18
-		::System::Threading::TimerCallback* callback; // 0x20
-		::System::Int64 period_ms; // 0x28
-		::System::Int64 due_time_ms; // 0x30
-		::System::Int64 next_run; // 0x38
-		::System::Boolean disposed; // 0x40
+		::System::Threading::TimerCallback* callback; // 0x18
+		::System::Object* state; // 0x20
+		::System::Int64 next_run; // 0x28
+		::System::Boolean disposed; // 0x30
+		::System::Byte _padding0[0x7];
+		::System::Int64 due_time_ms; // 0x38
+		::System::Int64 period_ms; // 0x40
 		static ::System::Threading::Timer_Scheduler** StaticGet_scheduler()
 		{
-			return (::System::Threading::Timer_Scheduler**)UnitySDK::FromName("System.Threading", "Timer")->GetStaticField(0x27BD0);
+			return (::System::Threading::Timer_Scheduler**)UnitySDK::FromName("System.Threading", "Timer")->GetStaticField(0x2A950);
 		}
 
 		::System::Void _ctor(::System::Threading::TimerCallback* a1, ::System::Object* a2, ::System::Int32 a3, ::System::Int32 a4)

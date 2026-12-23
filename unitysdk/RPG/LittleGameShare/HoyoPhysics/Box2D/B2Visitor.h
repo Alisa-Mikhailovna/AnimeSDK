@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Visitor_TypeDefinitionIndex = 37734;
+	inline static constexpr unsigned int B2Visitor_TypeDefinitionIndex = 38394;
 
 	struct alignas(4) B2Visitor
 	{

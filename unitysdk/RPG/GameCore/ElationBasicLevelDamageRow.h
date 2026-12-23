@@ -5,19 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElationBasicLevelDamageRow; }
 
-#define RPG_GAMECORE_ELATIONBASICLEVELDAMAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86F780)
-#define RPG_GAMECORE_ELATIONBASICLEVELDAMAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E86F640)
+#define RPG_GAMECORE_ELATIONBASICLEVELDAMAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F704600)
+#define RPG_GAMECORE_ELATIONBASICLEVELDAMAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7044C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationBasicLevelDamageRow_TypeDefinitionIndex = 13289;
+	inline static constexpr unsigned int ElationBasicLevelDamageRow_TypeDefinitionIndex = 13655;
 
 	class ElationBasicLevelDamageRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Level; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::GameCore::FixPoint ElationBasicLevelDamage; // 0x18
+		::RPG::GameCore::FixPoint ElationBasicLevelDamage; // 0x10
+		::System::UInt32 Level; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ELATIONBASICLEVELDAMAGEROW_CTOR_OFFSET))(this);

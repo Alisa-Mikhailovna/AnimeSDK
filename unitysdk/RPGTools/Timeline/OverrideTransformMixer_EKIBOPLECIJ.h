@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPGTools::Timeline { class OverrideTransform; }
 
-#define RPGTOOLS_TIMELINE_OVERRIDETRANSFORMMIXER_EKIBOPLECIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EE7A0)
+#define RPGTOOLS_TIMELINE_OVERRIDETRANSFORMMIXER_EKIBOPLECIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFDC4400)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int OverrideTransformMixer_EKIBOPLECIJ_TypeDefinitionIndex = 49028;
+	inline static constexpr unsigned int OverrideTransformMixer_EKIBOPLECIJ_TypeDefinitionIndex = 49877;
 
 	class OverrideTransformMixer_EKIBOPLECIJ : public ::System::Object
 	{

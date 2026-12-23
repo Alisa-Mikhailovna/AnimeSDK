@@ -5,20 +5,20 @@ namespace RPG::Client::ActivityIdleLive { class FailGuide; }
 namespace RPG::Client::ActivityIdleLive { class IdleLiveNode; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0xCDC67B0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE_GETACTIVEFAILGUIDE_OFFSET UNITYSDK_OFFSET(0xCDC6DD0)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE_ISCATCHUPGUIDE_OFFSET UNITYSDK_OFFSET(0xCDC7030)
-#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE__INITCHAIN_OFFSET UNITYSDK_OFFSET(0xCDC6820)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0xD6A8B20)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE_GETACTIVEFAILGUIDE_OFFSET UNITYSDK_OFFSET(0xD6A9080)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE_ISCATCHUPGUIDE_OFFSET UNITYSDK_OFFSET(0xD6A92E0)
+#define RPG_CLIENT_ACTIVITYIDLELIVE_IDLELIVEFAILGUIDESERVICE__INITCHAIN_OFFSET UNITYSDK_OFFSET(0xD6A8B90)
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IdleLiveFailGuideService_TypeDefinitionIndex = 77717;
+	inline static constexpr unsigned int IdleLiveFailGuideService_TypeDefinitionIndex = 78961;
 
 	class IdleLiveFailGuideService : public ::System::Object
 	{
 	public:
-		::RPG::Client::ActivityIdleLive::IdleLiveNode* _Node; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::ActivityIdleLive::FailGuide*>* _failGuideChain; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::ActivityIdleLive::FailGuide*>* _failGuideChain; // 0x10
+		::RPG::Client::ActivityIdleLive::IdleLiveNode* _Node; // 0x18
 		::System::UInt64 _TotalGotCrystalNum; // 0x20
 		::System::Void _ctor(::System::UInt64 a1, ::RPG::Client::ActivityIdleLive::IdleLiveNode* a2)
 		{

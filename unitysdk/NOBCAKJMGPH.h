@@ -4,10 +4,10 @@
 #include "unitysdk/LMNEKOLMGEM.h"
 namespace RPG::AvatarSystem { class AvatarPath; }
 
-#define NOBCAKJMGPH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC5D0780)
-#define NOBCAKJMGPH_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D0880)
+#define NOBCAKJMGPH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCD8C5F0)
+#define NOBCAKJMGPH_CTOR_OFFSET UNITYSDK_OFFSET(0xCD8C6E0)
 
-inline static constexpr unsigned int NOBCAKJMGPH_TypeDefinitionIndex = 64028;
+inline static constexpr unsigned int NOBCAKJMGPH_TypeDefinitionIndex = 65205;
 
 	class NOBCAKJMGPH : public ::System::Object
 	{

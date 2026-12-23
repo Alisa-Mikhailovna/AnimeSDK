@@ -5,13 +5,13 @@
 namespace CriWare { class CriAtomExAcb; }
 namespace System { class String; }
 
-#define CRIWARE_CRIATOMCUESHEET_CTOR_OFFSET UNITYSDK_OFFSET(0x1750F750)
-#define CRIWARE_CRIATOMCUESHEET_GET_ISERROR_OFFSET UNITYSDK_OFFSET(0x17511A20)
-#define CRIWARE_CRIATOMCUESHEET_GET_ISLOADING_OFFSET UNITYSDK_OFFSET(0x1750D540)
+#define CRIWARE_CRIATOMCUESHEET_CTOR_OFFSET UNITYSDK_OFFSET(0x17E096C0)
+#define CRIWARE_CRIATOMCUESHEET_GET_ISERROR_OFFSET UNITYSDK_OFFSET(0x17E0B970)
+#define CRIWARE_CRIATOMCUESHEET_GET_ISLOADING_OFFSET UNITYSDK_OFFSET(0x17E074B0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomCueSheet_TypeDefinitionIndex = 40908;
+	inline static constexpr unsigned int CriAtomCueSheet_TypeDefinitionIndex = 41566;
 
 	class CriAtomCueSheet : public ::System::Object
 	{

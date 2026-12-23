@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_StatusVerbosity_TypeDefinitionIndex = 41422;
+	inline static constexpr unsigned int HAPI_StatusVerbosity_TypeDefinitionIndex = 42080;
 
 	enum class HAPI_StatusVerbosity : ::System::Int32
 	{

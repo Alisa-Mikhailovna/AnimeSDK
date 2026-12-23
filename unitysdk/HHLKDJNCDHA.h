@@ -3,10 +3,10 @@
 class CCCOIPHHAPN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHLKDJNCDHA_CTOR_OFFSET UNITYSDK_OFFSET(0x16C1F6B0)
-#define HHLKDJNCDHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C1F6E0)
+#define HHLKDJNCDHA_CTOR_OFFSET UNITYSDK_OFFSET(0x177936A0)
+#define HHLKDJNCDHA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177936D0)
 
-inline static constexpr unsigned int HHLKDJNCDHA_TypeDefinitionIndex = 55023;
+inline static constexpr unsigned int HHLKDJNCDHA_TypeDefinitionIndex = 56152;
 
 	class HHLKDJNCDHA
 	{

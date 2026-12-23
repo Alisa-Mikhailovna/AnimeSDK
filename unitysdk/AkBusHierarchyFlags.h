@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkBusHierarchyFlags_TypeDefinitionIndex = 45797;
+inline static constexpr unsigned int AkBusHierarchyFlags_TypeDefinitionIndex = 46625;
 
 	enum class AkBusHierarchyFlags : ::System::Int32
 	{

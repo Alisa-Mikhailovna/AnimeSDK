@@ -7,12 +7,11 @@ class LKGIMGKIFFI;
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace RPG::Client::LittleGame::FiveDim { class FiveDimMonoCamera; }
 
-#define LKGIMGKIFFI___C__DISPLAYCLASS38_1_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE2630)
-#define LKGIMGKIFFI___C__DISPLAYCLASS38_1__EXECUTE_B__3_OFFSET UNITYSDK_OFFSET(0xBFE4880)
+#define LKGIMGKIFFI___C__DISPLAYCLASS38_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC745B70)
+#define LKGIMGKIFFI___C__DISPLAYCLASS38_1__EXECUTE_B__3_OFFSET UNITYSDK_OFFSET(0xC7484C0)
 
-inline static constexpr unsigned int LKGIMGKIFFI___c__DisplayClass38_1_TypeDefinitionIndex = 79096;
+inline static constexpr unsigned int LKGIMGKIFFI___c__DisplayClass38_1_TypeDefinitionIndex = 80341;
 
-	template <typename T>
 	class LKGIMGKIFFI___c__DisplayClass38_1 : public ::System::Object
 	{
 	public:

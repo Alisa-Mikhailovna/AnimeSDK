@@ -6,19 +6,19 @@
 class FCOEMCEDLNL;
 class JEKBLCLLKMG;
 
-#define JEKBLCLLKMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E20C840)
-#define JEKBLCLLKMG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E20C5F0)
+#define JEKBLCLLKMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F09A8A0)
+#define JEKBLCLLKMG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F09A650)
 
-inline static constexpr unsigned int JEKBLCLLKMG_TypeDefinitionIndex = 14127;
+inline static constexpr unsigned int JEKBLCLLKMG_TypeDefinitionIndex = 14493;
 
 	class JEKBLCLLKMG : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID MMFOONHFAEB; // 0x10
-		::RPG::GameCore::LimaoNewsWorkRecordType MNLAMKJIAOC; // 0x20
-		::System::UInt32 OGLGIADFFML; // 0x24
-		::System::UInt32 GKENNBPKDDA; // 0x28
-		::System::UInt32 OOCPKIGPEHP; // 0x2C
+		::System::UInt32 GKENNBPKDDA; // 0x10
+		::System::UInt32 OOCPKIGPEHP; // 0x14
+		::RPG::Client::TextID MMFOONHFAEB; // 0x18
+		::RPG::GameCore::LimaoNewsWorkRecordType MNLAMKJIAOC; // 0x28
+		::System::UInt32 OGLGIADFFML; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JEKBLCLLKMG_CTOR_OFFSET))(this);

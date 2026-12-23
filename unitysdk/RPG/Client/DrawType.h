@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DrawType_TypeDefinitionIndex = 70849;
+	inline static constexpr unsigned int DrawType_TypeDefinitionIndex = 72052;
 
 	enum class DrawType : ::System::Int32
 	{

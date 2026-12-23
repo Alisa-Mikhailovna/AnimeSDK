@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearDynamicSkillButtonInput; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HDFLMBCLJMD_CTOR_OFFSET UNITYSDK_OFFSET(0x16B76410)
-#define HDFLMBCLJMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16B76440)
+#define HDFLMBCLJMD_CTOR_OFFSET UNITYSDK_OFFSET(0x176E2980)
+#define HDFLMBCLJMD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x176E29B0)
 
-inline static constexpr unsigned int HDFLMBCLJMD_TypeDefinitionIndex = 56133;
+inline static constexpr unsigned int HDFLMBCLJMD_TypeDefinitionIndex = 57262;
 
 	class HDFLMBCLJMD
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingBattleScoreSoldierConfig; }
 
-#define RPG_GAMECORE_CHENLINGBATTLESCORESOLDIERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E798160)
-#define RPG_GAMECORE_CHENLINGBATTLESCORESOLDIERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E796000)
+#define RPG_GAMECORE_CHENLINGBATTLESCORESOLDIERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F646F00)
+#define RPG_GAMECORE_CHENLINGBATTLESCORESOLDIERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F644C50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleScoreSoldierConfig_TypeDefinitionIndex = 15847;
+	inline static constexpr unsigned int ChenLingBattleScoreSoldierConfig_TypeDefinitionIndex = 16217;
 
 	class ChenLingBattleScoreSoldierConfig : public ::RPG::GameCore::JsonConfig
 	{

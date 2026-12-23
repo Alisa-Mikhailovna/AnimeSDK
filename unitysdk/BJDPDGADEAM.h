@@ -3,10 +3,10 @@
 class FFKKLOGIBOA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BJDPDGADEAM_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5C470)
-#define BJDPDGADEAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE5C4A0)
+#define BJDPDGADEAM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F8B60)
+#define BJDPDGADEAM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7F8B90)
 
-inline static constexpr unsigned int BJDPDGADEAM_TypeDefinitionIndex = 54013;
+inline static constexpr unsigned int BJDPDGADEAM_TypeDefinitionIndex = 55142;
 
 	class BJDPDGADEAM
 	{

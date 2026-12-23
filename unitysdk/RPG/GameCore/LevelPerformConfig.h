@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelPerformConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELPERFORMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA094E0)
-#define RPG_GAMECORE_LEVELPERFORMCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA09330)
+#define RPG_GAMECORE_LEVELPERFORMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B4DF0)
+#define RPG_GAMECORE_LEVELPERFORMCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B4C40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPerformConfig_TypeDefinitionIndex = 18482;
+	inline static constexpr unsigned int LevelPerformConfig_TypeDefinitionIndex = 19102;
 
 	class LevelPerformConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,29 +3,29 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-inline static constexpr unsigned int FNLODLDBEPE___O_TypeDefinitionIndex = 69861;
+inline static constexpr unsigned int FNLODLDBEPE___O_TypeDefinitionIndex = 71062;
 
 	class FNLODLDBEPE___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__1___ToBinary()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x69F90);
-		}
-
-		static ::System::Object** StaticGet__3___ToBinary()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x69F98);
+			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x45760);
 		}
 
 		static ::System::Object** StaticGet__0___ToBinary()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x69FA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x45768);
+		}
+
+		static ::System::Object** StaticGet__3___ToBinary()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x45770);
 		}
 
 		static ::System::Object** StaticGet__2___ToBinary()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x69FA8);
+			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x45778);
 		}
 
 	};

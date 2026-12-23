@@ -6,12 +6,12 @@ namespace RPG::GameCore { class ResidentEffectConfigItem; }
 namespace RPG::GameCore { class TriggerEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RESIDENTEFFECTCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD5D90)
-#define RPG_GAMECORE_RESIDENTEFFECTCONFIGITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBD5C60)
+#define RPG_GAMECORE_RESIDENTEFFECTCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7D060)
+#define RPG_GAMECORE_RESIDENTEFFECTCONFIGITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA7CF30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResidentEffectConfigItem_TypeDefinitionIndex = 16701;
+	inline static constexpr unsigned int ResidentEffectConfigItem_TypeDefinitionIndex = 17136;
 
 	class ResidentEffectConfigItem : public ::RPG::GameCore::JsonConfig
 	{

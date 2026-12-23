@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class NpcPossessionEffectConfig; }
 namespace RPG::GameCore { class TriggerEffect; }
 
-#define RPG_GAMECORE_NPCPOSSESSIONEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF6790)
-#define RPG_GAMECORE_NPCPOSSESSIONEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF6640)
+#define RPG_GAMECORE_NPCPOSSESSIONEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A0DA0)
+#define RPG_GAMECORE_NPCPOSSESSIONEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A0C50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NpcPossessionEffectConfig_TypeDefinitionIndex = 22807;
+	inline static constexpr unsigned int NpcPossessionEffectConfig_TypeDefinitionIndex = 23454;
 
 	class NpcPossessionEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

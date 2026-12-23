@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2AtomicInt_TypeDefinitionIndex = 37511;
+	inline static constexpr unsigned int B2AtomicInt_TypeDefinitionIndex = 38171;
 
 	struct alignas(4) B2AtomicInt
 	{

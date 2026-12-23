@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define AKGAMEOBJPOSITIONOFFSETDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x20847D80)
+#define AKGAMEOBJPOSITIONOFFSETDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x2173E9F0)
 
-inline static constexpr unsigned int AkGameObjPositionOffsetData_TypeDefinitionIndex = 46009;
+inline static constexpr unsigned int AkGameObjPositionOffsetData_TypeDefinitionIndex = 46837;
 
 	class AkGameObjPositionOffsetData : public ::System::Object
 	{

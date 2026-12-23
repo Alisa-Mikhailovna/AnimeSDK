@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapGuideRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAPGUIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA47480)
-#define RPG_GAMECORE_MAPGUIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA46D30)
+#define RPG_GAMECORE_MAPGUIDEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F1970)
+#define RPG_GAMECORE_MAPGUIDEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8F1220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapGuideRow_TypeDefinitionIndex = 14219;
+	inline static constexpr unsigned int MapGuideRow_TypeDefinitionIndex = 14585;
 
 	class MapGuideRow : public ::System::Object
 	{
@@ -19,8 +19,8 @@ namespace RPG::GameCore
 		::System::String* MapGuideIconPath; // 0x10
 		::System::UInt32 SheetID; // 0x18
 		::System::UInt32 ID; // 0x1C
-		::System::UInt32 SheetType; // 0x20
-		::System::UInt32 WorldID; // 0x24
+		::System::UInt32 WorldID; // 0x20
+		::System::UInt32 SheetType; // 0x24
 		::RPG::Client::TextID MapGuideName; // 0x28
 		::System::Void _ctor()
 		{

@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int ProfileUtility_LoadReason_TypeDefinitionIndex = 36079;
+	inline static constexpr unsigned int ProfileUtility_LoadReason_TypeDefinitionIndex = 36837;
 
 	enum class ProfileUtility_LoadReason : ::System::UInt32
 	{

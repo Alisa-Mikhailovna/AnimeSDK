@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpaceZooPageType_TypeDefinitionIndex = 25003;
+	inline static constexpr unsigned int SpaceZooPageType_TypeDefinitionIndex = 25658;
 
 	enum class SpaceZooPageType : ::System::Int32
 	{

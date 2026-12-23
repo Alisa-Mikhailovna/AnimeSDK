@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int NavMeshObstacleShape_TypeDefinitionIndex = 5652;
+	inline static constexpr unsigned int NavMeshObstacleShape_TypeDefinitionIndex = 5665;
 
 	enum class NavMeshObstacleShape : ::System::Int32
 	{

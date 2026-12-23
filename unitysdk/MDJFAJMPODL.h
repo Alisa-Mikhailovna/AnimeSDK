@@ -7,23 +7,22 @@ class MDJFAJMPODL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define MDJFAJMPODL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3483A0)
-#define MDJFAJMPODL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E3483B0)
-#define MDJFAJMPODL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E348360)
+#define MDJFAJMPODL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1DB480)
+#define MDJFAJMPODL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F1DB490)
+#define MDJFAJMPODL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1DB440)
 
-inline static constexpr unsigned int MDJFAJMPODL_TypeDefinitionIndex = 20243;
+inline static constexpr unsigned int MDJFAJMPODL_TypeDefinitionIndex = 20890;
 
 	class MDJFAJMPODL : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* ODNBACCMKHM; // 0x18
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* DNCFBGANPCD; // 0x18
 		::RPG::GameCore::DynamicFloat* HCDEOKNIGKG; // 0x20
 		::Il2CppArray<::RPG::GameCore::TaskConfig*>* LADICPOACOE; // 0x28
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* DNCFBGANPCD; // 0x30
-		::System::Boolean HNMFDELHIEK; // 0x38
-		::System::Byte _padding0[0x1];
+		::RPG::GameCore::DynamicFloat* ODNBACCMKHM; // 0x30
+		::RPG::GameCore::FateRinCardPileType JKODDAJDOJO; // 0x38
 		::RPG::GameCore::FateRinCardPileType IANCHJFBKFC; // 0x3A
-		::RPG::GameCore::FateRinCardPileType JKODDAJDOJO; // 0x3C
+		::System::Boolean HNMFDELHIEK; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MDJFAJMPODL_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/SceneManagement/LoadSceneMode.h"
 #include "unitysdk/UnityEngine/SceneManagement/LocalPhysicsMode.h"
 
-#define UNITYENGINE_SCENEMANAGEMENT_LOADSCENEPARAMETERS_CTOR_OFFSET UNITYSDK_OFFSET(0x3ECAB60)
+#define UNITYENGINE_SCENEMANAGEMENT_LOADSCENEPARAMETERS_CTOR_OFFSET UNITYSDK_OFFSET(0x3F18550)
 
 namespace UnityEngine::SceneManagement
 {

@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder::KdTree
 {
-	inline static constexpr unsigned int ITypeMath_1_TypeDefinitionIndex = 39655;
+	inline static constexpr unsigned int ITypeMath_1_TypeDefinitionIndex = 40314;
 
 	template <typename T>
 	class ITypeMath_1

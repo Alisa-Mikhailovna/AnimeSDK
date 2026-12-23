@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IRI_BaseBuildingCustomData.h"
 
-#define IRI_CUSTOMBUILDINGCUSTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xB8680B0)
+#define IRI_CUSTOMBUILDINGCUSTOMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF3C5C0)
 
-inline static constexpr unsigned int IRI_CustomBuildingCustomData_TypeDefinitionIndex = 48197;
+inline static constexpr unsigned int IRI_CustomBuildingCustomData_TypeDefinitionIndex = 49043;
 
 	class IRI_CustomBuildingCustomData : public ::IRI_BaseBuildingCustomData
 	{

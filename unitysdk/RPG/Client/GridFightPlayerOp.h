@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPlayerOp_TypeDefinitionIndex = 65810;
+	inline static constexpr unsigned int GridFightPlayerOp_TypeDefinitionIndex = 66998;
 
 	enum class GridFightPlayerOp : ::System::Int32
 	{

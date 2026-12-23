@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ASSEMNPCRANDOMCOMBINATIONCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF85D0)
+#define RPG_CLIENT_ASSEMNPCRANDOMCOMBINATIONCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E8F20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AssemNPCRandomCombinationCollection_TypeDefinitionIndex = 61292;
+	inline static constexpr unsigned int AssemNPCRandomCombinationCollection_TypeDefinitionIndex = 62429;
 
 	class AssemNPCRandomCombinationCollection : public ::UnityEngine::ScriptableObject
 	{

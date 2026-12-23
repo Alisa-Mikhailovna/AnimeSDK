@@ -4,9 +4,9 @@
 class FDPALAEIHPB;
 class OAFCCICMILM;
 
-#define EODHPDKAAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x164CD900)
+#define EODHPDKAAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x16F96950)
 
-inline static constexpr unsigned int EODHPDKAAGE_TypeDefinitionIndex = 78947;
+inline static constexpr unsigned int EODHPDKAAGE_TypeDefinitionIndex = 80192;
 
 	class EODHPDKAAGE : public ::DJJKNHPLHDI
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RestaurantEmojiConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RESTAURANTEMOJICONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD9790)
-#define RPG_GAMECORE_RESTAURANTEMOJICONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBD9650)
+#define RPG_GAMECORE_RESTAURANTEMOJICONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA80A60)
+#define RPG_GAMECORE_RESTAURANTEMOJICONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA80920)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantEmojiConfigRow_TypeDefinitionIndex = 11430;
+	inline static constexpr unsigned int RestaurantEmojiConfigRow_TypeDefinitionIndex = 11793;
 
 	class RestaurantEmojiConfigRow : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByAdsorption; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DIODOJKGDFH_CTOR_OFFSET UNITYSDK_OFFSET(0xF98B170)
-#define DIODOJKGDFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF98B250)
+#define DIODOJKGDFH_CTOR_OFFSET UNITYSDK_OFFSET(0x10A01AB0)
+#define DIODOJKGDFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10A01B90)
 
-inline static constexpr unsigned int DIODOJKGDFH_TypeDefinitionIndex = 56590;
+inline static constexpr unsigned int DIODOJKGDFH_TypeDefinitionIndex = 57719;
 
 	class DIODOJKGDFH
 	{

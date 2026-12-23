@@ -3,10 +3,10 @@
 class HNGOKEODKMC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGAEOFCOFPA_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFD410)
-#define BGAEOFCOFPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAFD440)
+#define BGAEOFCOFPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC20AE30)
+#define BGAEOFCOFPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC20AE60)
 
-inline static constexpr unsigned int BGAEOFCOFPA_TypeDefinitionIndex = 54036;
+inline static constexpr unsigned int BGAEOFCOFPA_TypeDefinitionIndex = 55165;
 
 	class BGAEOFCOFPA
 	{

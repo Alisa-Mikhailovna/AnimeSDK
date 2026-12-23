@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/AsyncOperation.h"
 namespace UnityEngine { class Object; }
 
-#define UNITYENGINE_ASSETBUNDLEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x20672850)
-#define UNITYENGINE_ASSETBUNDLEREQUEST_GET_ALLASSETS_OFFSET UNITYSDK_OFFSET(0x20672840)
-#define UNITYENGINE_ASSETBUNDLEREQUEST_GET_ASSET_OFFSET UNITYSDK_OFFSET(0x20672830)
+#define UNITYENGINE_ASSETBUNDLEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x2156A620)
+#define UNITYENGINE_ASSETBUNDLEREQUEST_GET_ALLASSETS_OFFSET UNITYSDK_OFFSET(0x2156A610)
+#define UNITYENGINE_ASSETBUNDLEREQUEST_GET_ASSET_OFFSET UNITYSDK_OFFSET(0x2156A600)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int AssetBundleRequest_TypeDefinitionIndex = 5773;
+	inline static constexpr unsigned int AssetBundleRequest_TypeDefinitionIndex = 5786;
 
 	class AssetBundleRequest : public ::UnityEngine::AsyncOperation
 	{

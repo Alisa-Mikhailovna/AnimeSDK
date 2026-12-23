@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MBEPBMJMBNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC0BF510)
+#define MBEPBMJMBNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC882230)
 
-inline static constexpr unsigned int MBEPBMJMBNI_TypeDefinitionIndex = 56703;
+inline static constexpr unsigned int MBEPBMJMBNI_TypeDefinitionIndex = 57832;
 
 	class MBEPBMJMBNI : public ::System::Object
 	{

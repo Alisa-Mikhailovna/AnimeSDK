@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEntityPosition; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGGLHEIALPM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2CBE0)
-#define LGGLHEIALPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF2CC10)
+#define LGGLHEIALPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC68A280)
+#define LGGLHEIALPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC68A2B0)
 
-inline static constexpr unsigned int LGGLHEIALPM_TypeDefinitionIndex = 59807;
+inline static constexpr unsigned int LGGLHEIALPM_TypeDefinitionIndex = 60941;
 
 	class LGGLHEIALPM
 	{

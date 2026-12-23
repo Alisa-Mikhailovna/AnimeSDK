@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LogicStateType_TypeDefinitionIndex = 68617;
+	inline static constexpr unsigned int LogicStateType_TypeDefinitionIndex = 69809;
 
 	enum class LogicStateType : ::System::Int32
 	{

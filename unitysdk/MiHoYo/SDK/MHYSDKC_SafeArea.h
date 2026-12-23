@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_SafeArea_TypeDefinitionIndex = 47266;
+	inline static constexpr unsigned int MHYSDKC_SafeArea_TypeDefinitionIndex = 48098;
 
 	class MHYSDKC_SafeArea : public ::System::Object
 	{

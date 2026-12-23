@@ -4,17 +4,17 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class Object; }
 
-#define BKPMJAMKGFN_CCTOR_OFFSET UNITYSDK_OFFSET(0xC12F440)
-#define BKPMJAMKGFN_PMMNBAJPPKG_OFFSET UNITYSDK_OFFSET(0xC12F450)
+#define BKPMJAMKGFN_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAD1B60)
+#define BKPMJAMKGFN_PMMNBAJPPKG_OFFSET UNITYSDK_OFFSET(0xCAD1B70)
 
-inline static constexpr unsigned int BKPMJAMKGFN_TypeDefinitionIndex = 75617;
+inline static constexpr unsigned int BKPMJAMKGFN_TypeDefinitionIndex = 76848;
 
 	class BKPMJAMKGFN : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Vector3* StaticGet_LKHLJJDOLJC()
 		{
-			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "BKPMJAMKGFN")->GetStaticField(0x15D80);
+			return (::UnityEngine::Vector3*)UnitySDK::FromName("", "BKPMJAMKGFN")->GetStaticField(0x14730);
 		}
 
 		static ::System::Void _cctor()

@@ -4,7 +4,7 @@
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int UninterpretedOption_Types_TypeDefinitionIndex = 5517;
+	inline static constexpr unsigned int UninterpretedOption_Types_TypeDefinitionIndex = 5529;
 
 	class UninterpretedOption_Types : public ::System::Object
 	{

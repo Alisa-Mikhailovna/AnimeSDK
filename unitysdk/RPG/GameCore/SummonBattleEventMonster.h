@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SummonMonsterData; }
 namespace RPG::GameCore { class VCameraConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SUMMONBATTLEEVENTMONSTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE8CD0)
-#define RPG_GAMECORE_SUMMONBATTLEEVENTMONSTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDE8D30)
-#define RPG_GAMECORE_SUMMONBATTLEEVENTMONSTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE8C50)
+#define RPG_GAMECORE_SUMMONBATTLEEVENTMONSTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC92860)
+#define RPG_GAMECORE_SUMMONBATTLEEVENTMONSTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC928C0)
+#define RPG_GAMECORE_SUMMONBATTLEEVENTMONSTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC927E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonBattleEventMonster_TypeDefinitionIndex = 23078;
+	inline static constexpr unsigned int SummonBattleEventMonster_TypeDefinitionIndex = 23726;
 
 	class SummonBattleEventMonster : public ::RPG::GameCore::TaskConfig
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleReportCustomValue; }
 namespace RPG::GameCore { class BattleReportCustomValueList; }
 
-#define RPG_GAMECORE_BATTLEREPORTCUSTOMVALUELIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E676A50)
-#define RPG_GAMECORE_BATTLEREPORTCUSTOMVALUELIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E676990)
+#define RPG_GAMECORE_BATTLEREPORTCUSTOMVALUELIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F525CD0)
+#define RPG_GAMECORE_BATTLEREPORTCUSTOMVALUELIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F525C10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleReportCustomValueList_TypeDefinitionIndex = 17284;
+	inline static constexpr unsigned int BattleReportCustomValueList_TypeDefinitionIndex = 17901;
 
 	class BattleReportCustomValueList : public ::RPG::GameCore::JsonConfig
 	{

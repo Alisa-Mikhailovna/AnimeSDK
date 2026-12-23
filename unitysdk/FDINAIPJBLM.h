@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define FDINAIPJBLM_OBFNCCCLIMH_OFFSET UNITYSDK_OFFSET(0x1DFB5BB0)
+#define FDINAIPJBLM_OBFNCCCLIMH_OFFSET UNITYSDK_OFFSET(0x1EE32890)
 
-inline static constexpr unsigned int FDINAIPJBLM_TypeDefinitionIndex = 25331;
+inline static constexpr unsigned int FDINAIPJBLM_TypeDefinitionIndex = 25988;
 
 	class FDINAIPJBLM : public ::System::Object
 	{

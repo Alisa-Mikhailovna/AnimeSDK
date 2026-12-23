@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EnhancedAvatarRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ENHANCEDAVATARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E881CD0)
-#define RPG_GAMECORE_ENHANCEDAVATARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E881120)
+#define RPG_GAMECORE_ENHANCEDAVATARROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F716E80)
+#define RPG_GAMECORE_ENHANCEDAVATARROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7162D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnhancedAvatarRow_TypeDefinitionIndex = 12778;
+	inline static constexpr unsigned int EnhancedAvatarRow_TypeDefinitionIndex = 13143;
 
 	class EnhancedAvatarRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* SkillList; // 0x10
-		::System::String* AIPath; // 0x18
-		::System::String* JsonPath; // 0x20
-		::Il2CppArray<::System::UInt32>* RankIDList; // 0x28
-		::System::UInt32 EnhancedID; // 0x30
-		::System::UInt32 AvatarID; // 0x34
-		::RPG::GameCore::FixPoint SPNeed; // 0x38
+		::Il2CppArray<::System::UInt32>* RankIDList; // 0x10
+		::System::String* JsonPath; // 0x18
+		::System::String* AIPath; // 0x20
+		::Il2CppArray<::System::UInt32>* SkillList; // 0x28
+		::RPG::GameCore::FixPoint SPNeed; // 0x30
+		::System::UInt32 AvatarID; // 0x38
+		::System::UInt32 EnhancedID; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ENHANCEDAVATARROW_CTOR_OFFSET))(this);

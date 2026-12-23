@@ -5,9 +5,9 @@ namespace RPG::Client { class MonoEffectPluginMiniEmotion; }
 namespace RPG::GameCore { class MiniEmoEffectOverride; }
 namespace UnityEngine { class GameObject; }
 
-#define OOBEBLOLPCK_GDGIGAJPDAD_OFFSET UNITYSDK_OFFSET(0xC861E20)
+#define OOBEBLOLPCK_GDGIGAJPDAD_OFFSET UNITYSDK_OFFSET(0xD065B40)
 
-inline static constexpr unsigned int OOBEBLOLPCK_TypeDefinitionIndex = 56945;
+inline static constexpr unsigned int OOBEBLOLPCK_TypeDefinitionIndex = 58074;
 
 	class OOBEBLOLPCK : public ::System::Object
 	{

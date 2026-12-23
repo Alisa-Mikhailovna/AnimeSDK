@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DPKOJJMJNOK_CTOR_OFFSET UNITYSDK_OFFSET(0x13447EB0)
+#define DPKOJJMJNOK_CTOR_OFFSET UNITYSDK_OFFSET(0x144E9230)
 
-inline static constexpr unsigned int DPKOJJMJNOK_TypeDefinitionIndex = 77099;
+inline static constexpr unsigned int DPKOJJMJNOK_TypeDefinitionIndex = 78343;
 
 	class DPKOJJMJNOK : public ::System::Object
 	{

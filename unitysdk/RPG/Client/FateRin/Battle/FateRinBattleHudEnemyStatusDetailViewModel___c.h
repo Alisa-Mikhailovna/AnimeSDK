@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8950C0)
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD895100)
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C___REFRESHLINKEINFO_B__13_0_OFFSET UNITYSDK_OFFSET(0xD895110)
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C___REFRESHLINKEINFO_B__13_1_OFFSET UNITYSDK_OFFSET(0xD895130)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE22BB40)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE22BB80)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C___REFRESHLINKEINFO_B__13_0_OFFSET UNITYSDK_OFFSET(0xE22BB90)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEHUDENEMYSTATUSDETAILVIEWMODEL___C___REFRESHLINKEINFO_B__13_1_OFFSET UNITYSDK_OFFSET(0xE22BBB0)
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int FateRinBattleHudEnemyStatusDetailViewModel___c_TypeDefinitionIndex = 83690;
+	inline static constexpr unsigned int FateRinBattleHudEnemyStatusDetailViewModel___c_TypeDefinitionIndex = 85617;
 
 	class FateRinBattleHudEnemyStatusDetailViewModel___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::ECNEEKNHIOE*, ::System::String*>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::ECNEEKNHIOE*, ::System::String*>**)UnitySDK::FromName("RPG.Client.FateRin.Battle", "<>c")->GetStaticField(0x5BEB0);
-		}
-
-		static ::System::Func_2<::System::String*, ::System::Boolean>** StaticGet___9__13_1()
-		{
-			return (::System::Func_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.FateRin.Battle", "<>c")->GetStaticField(0x5BEB8);
+			return (::System::Func_2<::ECNEEKNHIOE*, ::System::String*>**)UnitySDK::FromName("RPG.Client.FateRin.Battle", "<>c")->GetStaticField(0x5EC30);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Battle", "<>c")->GetStaticField(0x5BEC0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Battle", "<>c")->GetStaticField(0x5EC38);
+		}
+
+		static ::System::Func_2<::System::String*, ::System::Boolean>** StaticGet___9__13_1()
+		{
+			return (::System::Func_2<::System::String*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.FateRin.Battle", "<>c")->GetStaticField(0x5EC40);
 		}
 
 		static ::System::Void _cctor()

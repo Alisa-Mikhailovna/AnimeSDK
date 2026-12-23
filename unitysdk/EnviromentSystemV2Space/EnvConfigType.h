@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvConfigType_TypeDefinitionIndex = 50404;
+	inline static constexpr unsigned int EnvConfigType_TypeDefinitionIndex = 51261;
 
 	enum class EnvConfigType : ::System::Int32
 	{

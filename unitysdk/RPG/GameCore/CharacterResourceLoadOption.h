@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterResourceLoadOption_TypeDefinitionIndex = 16690;
+	inline static constexpr unsigned int CharacterResourceLoadOption_TypeDefinitionIndex = 17125;
 
 	enum class CharacterResourceLoadOption : ::System::Int32
 	{

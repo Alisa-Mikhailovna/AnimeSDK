@@ -5,22 +5,23 @@ namespace RPG::GameCore { class IdleLiveCLTriggerRow; }
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define KCGJKAMGLHC_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC1040)
-#define KCGJKAMGLHC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBBC12C0)
-#define KCGJKAMGLHC_DLFDEMDCBAH_OFFSET UNITYSDK_OFFSET(0xBBC1200)
-#define KCGJKAMGLHC_IIOIMDJJEDG_OFFSET UNITYSDK_OFFSET(0xBBC1310)
-#define KCGJKAMGLHC_JEBDAFCDCIO_OFFSET UNITYSDK_OFFSET(0xBBC11A0)
-#define KCGJKAMGLHC_KJENODBPBDI_OFFSET UNITYSDK_OFFSET(0xBBC10F0)
+#define KCGJKAMGLHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A5850)
+#define KCGJKAMGLHC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC2A5AD0)
+#define KCGJKAMGLHC_DLFDEMDCBAH_OFFSET UNITYSDK_OFFSET(0xC2A5A10)
+#define KCGJKAMGLHC_IIOIMDJJEDG_OFFSET UNITYSDK_OFFSET(0xC2A5B20)
+#define KCGJKAMGLHC_JEBDAFCDCIO_OFFSET UNITYSDK_OFFSET(0xC2A59B0)
+#define KCGJKAMGLHC_KJENODBPBDI_OFFSET UNITYSDK_OFFSET(0xC2A5900)
 
-inline static constexpr unsigned int KCGJKAMGLHC_TypeDefinitionIndex = 77777;
+inline static constexpr unsigned int KCGJKAMGLHC_TypeDefinitionIndex = 79021;
 
 	class KCGJKAMGLHC : public ::System::Object
 	{
 	public:
 		::System::Action* LIOAPMDFLPL; // 0x10
-		::System::Int32 GMPIKJNNNPG; // 0x18
+		::System::Boolean AFLGDFPEMNP; // 0x18
+		::System::Byte _padding0[0x3];
 		::System::Int32 IFAAHCGCHKK; // 0x1C
-		::System::Boolean AFLGDFPEMNP; // 0x20
+		::System::Int32 GMPIKJNNNPG; // 0x20
 		::System::Void _ctor(::RPG::GameCore::IdleLiveCLTriggerRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::IdleLiveCLTriggerRow*))((::PBYTE)hIl2Cpp + KCGJKAMGLHC_CTOR_OFFSET))(this, a1);

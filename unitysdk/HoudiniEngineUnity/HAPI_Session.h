@@ -4,7 +4,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_Session_TypeDefinitionIndex = 41467;
+	inline static constexpr unsigned int HAPI_Session_TypeDefinitionIndex = 42125;
 
 	struct alignas(4) HAPI_Session
 	{

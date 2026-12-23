@@ -5,10 +5,10 @@ namespace RPG::GameCore { class GroupFetchLocalTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GJLEOMNILIK_CTOR_OFFSET UNITYSDK_OFFSET(0x169A8AF0)
-#define GJLEOMNILIK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x169A8B40)
+#define GJLEOMNILIK_CTOR_OFFSET UNITYSDK_OFFSET(0x17502740)
+#define GJLEOMNILIK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17502790)
 
-inline static constexpr unsigned int GJLEOMNILIK_TypeDefinitionIndex = 60377;
+inline static constexpr unsigned int GJLEOMNILIK_TypeDefinitionIndex = 61513;
 
 	class GJLEOMNILIK
 	{

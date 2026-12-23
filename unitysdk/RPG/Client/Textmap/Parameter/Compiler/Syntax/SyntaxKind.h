@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Textmap::Parameter::Compiler::Syntax
 {
-	inline static constexpr unsigned int SyntaxKind_TypeDefinitionIndex = 75535;
+	inline static constexpr unsigned int SyntaxKind_TypeDefinitionIndex = 76769;
 
 	enum class SyntaxKind : ::System::Int32
 	{

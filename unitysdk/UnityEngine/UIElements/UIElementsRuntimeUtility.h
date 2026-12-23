@@ -7,39 +7,39 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UIElements { class EventDispatcher; }
 namespace UnityEngine::UIElements { class Panel; }
 
-#define UNITYENGINE_UIELEMENTS_UIELEMENTSRUNTIMEUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x207760D0)
-#define UNITYENGINE_UIELEMENTS_UIELEMENTSRUNTIMEUTILITY_REPAINTOVERLAYPANELS_OFFSET UNITYSDK_OFFSET(0x20775C10)
+#define UNITYENGINE_UIELEMENTS_UIELEMENTSRUNTIMEUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x2166CF40)
+#define UNITYENGINE_UIELEMENTS_UIELEMENTSRUNTIMEUTILITY_REPAINTOVERLAYPANELS_OFFSET UNITYSDK_OFFSET(0x2166CA80)
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int UIElementsRuntimeUtility_TypeDefinitionIndex = 5905;
+	inline static constexpr unsigned int UIElementsRuntimeUtility_TypeDefinitionIndex = 5918;
 
 	class UIElementsRuntimeUtility : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::UnityEngine::UIElements::Panel*>** StaticGet_panelsIteration()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::UIElements::Panel*>**)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x28770);
-		}
-
-		static ::System::String** StaticGet_s_RepaintProfilerMarkerName()
-		{
-			return (::System::String**)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x28778);
+			return (::System::Collections::Generic::List_1<::UnityEngine::UIElements::Panel*>**)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x20020);
 		}
 
 		static ::UnityEngine::UIElements::EventDispatcher** StaticGet_s_RuntimeDispatcher()
 		{
-			return (::UnityEngine::UIElements::EventDispatcher**)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x28780);
+			return (::UnityEngine::UIElements::EventDispatcher**)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x20028);
 		}
 
-		static ::System::Boolean* StaticGet_s_RegisteredPlayerloopCallback()
+		static ::System::String** StaticGet_s_RepaintProfilerMarkerName()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x8440);
+			return (::System::String**)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x20030);
 		}
 
 		static ::Unity::Profiling::ProfilerMarker* StaticGet_s_RepaintProfilerMarker()
 		{
-			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x8448);
+			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x7B00);
+		}
+
+		static ::System::Boolean* StaticGet_s_RegisteredPlayerloopCallback()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("UnityEngine.UIElements", "UIElementsRuntimeUtility")->GetStaticField(0x7B08);
 		}
 
 		static ::System::Void _cctor()

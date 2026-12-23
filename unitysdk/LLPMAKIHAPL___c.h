@@ -4,18 +4,18 @@
 class LLPMAKIHAPL;
 namespace System { class Object; }
 
-#define LLPMAKIHAPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCC3A10)
-#define LLPMAKIHAPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCC3A50)
-#define LLPMAKIHAPL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FCC3A60)
+#define LLPMAKIHAPL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BA34D0)
+#define LLPMAKIHAPL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BA3510)
+#define LLPMAKIHAPL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20BA3520)
 
-inline static constexpr unsigned int LLPMAKIHAPL___c_TypeDefinitionIndex = 30416;
+inline static constexpr unsigned int LLPMAKIHAPL___c_TypeDefinitionIndex = 31174;
 
 	class LLPMAKIHAPL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F340);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x252E0);
 		}
 
 		static ::System::Void _cctor()

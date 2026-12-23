@@ -8,13 +8,13 @@ namespace RPG::Client::FateRin::CaseBoard { class TeamViewModel; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PPJFJOGLHGL_BFEBJFGONMF_OFFSET UNITYSDK_OFFSET(0xCCC1A20)
-#define PPJFJOGLHGL_BFLNFMEGCPE_OFFSET UNITYSDK_OFFSET(0xCCC1AC0)
-#define PPJFJOGLHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC1D10)
-#define PPJFJOGLHGL_GET_CURRENTPERFORMFORTASK_OFFSET UNITYSDK_OFFSET(0xCCC1A00)
-#define PPJFJOGLHGL_SET_CURRENTPERFORMFORTASK_OFFSET UNITYSDK_OFFSET(0xCCC1A10)
+#define PPJFJOGLHGL_BFEBJFGONMF_OFFSET UNITYSDK_OFFSET(0xD4F0400)
+#define PPJFJOGLHGL_BFLNFMEGCPE_OFFSET UNITYSDK_OFFSET(0xD4F04A0)
+#define PPJFJOGLHGL_CTOR_OFFSET UNITYSDK_OFFSET(0xD4F06F0)
+#define PPJFJOGLHGL_GET_CURRENTPERFORMFORTASK_OFFSET UNITYSDK_OFFSET(0xD4F03E0)
+#define PPJFJOGLHGL_SET_CURRENTPERFORMFORTASK_OFFSET UNITYSDK_OFFSET(0xD4F03F0)
 
-inline static constexpr unsigned int PPJFJOGLHGL_TypeDefinitionIndex = 83569;
+inline static constexpr unsigned int PPJFJOGLHGL_TypeDefinitionIndex = 85496;
 
 	class PPJFJOGLHGL : public ::System::Object
 	{
@@ -23,7 +23,7 @@ inline static constexpr unsigned int PPJFJOGLHGL_TypeDefinitionIndex = 83569;
 		::PHCOGNHOOJP* DLNIGFGLPLJ; // 0x18
 		static ::RPG::Client::FateRin::CaseBoard::CaseBoardPerformViewModel** StaticGet__CurrentPerformForTask_k__BackingField()
 		{
-			return (::RPG::Client::FateRin::CaseBoard::CaseBoardPerformViewModel**)UnitySDK::FromName("", "PPJFJOGLHGL")->GetStaticField(0xC3A0);
+			return (::RPG::Client::FateRin::CaseBoard::CaseBoardPerformViewModel**)UnitySDK::FromName("", "PPJFJOGLHGL")->GetStaticField(0x19B10);
 		}
 
 		::System::Void _ctor()

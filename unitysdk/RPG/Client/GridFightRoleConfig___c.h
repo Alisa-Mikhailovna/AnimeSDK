@@ -7,37 +7,37 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC51420)
-#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC51460)
-#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C___GETALLRANKBACKEQUIPMENTDESC_B__97_0_OFFSET UNITYSDK_OFFSET(0xDC51470)
-#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C___GETALLRANKBACKEQUIPMENTDESC_B__97_1_OFFSET UNITYSDK_OFFSET(0xDC514D0)
-#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C___INITBACKRANKCONFIGS_B__100_0_OFFSET UNITYSDK_OFFSET(0xDC51540)
+#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE5F19D0)
+#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F1A10)
+#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C___GETALLRANKBACKEQUIPMENTDESC_B__97_0_OFFSET UNITYSDK_OFFSET(0xE5F1A20)
+#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C___GETALLRANKBACKEQUIPMENTDESC_B__97_1_OFFSET UNITYSDK_OFFSET(0xE5F1A80)
+#define RPG_CLIENT_GRIDFIGHTROLECONFIG___C___INITBACKRANKCONFIGS_B__100_0_OFFSET UNITYSDK_OFFSET(0xE5F1AF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRoleConfig___c_TypeDefinitionIndex = 66799;
+	inline static constexpr unsigned int GridFightRoleConfig___c_TypeDefinitionIndex = 67992;
 
 	class GridFightRoleConfig___c : public ::System::Object
 	{
 	public:
+		static ::System::Func_2<::RPG::Client::GridFightBackEquipmentConfig*, ::System::UInt32>** StaticGet___9__97_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightBackEquipmentConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x19F80);
+		}
+
 		static ::System::Func_2<::RPG::Client::GridFightBackEquipmentConfig*, ::System::Int32>** StaticGet___9__97_1()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightBackEquipmentConfig*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xA8E0);
+			return (::System::Func_2<::RPG::Client::GridFightBackEquipmentConfig*, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x19F88);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xA8E8);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightBackEquipmentConfig*, ::System::UInt32>** StaticGet___9__97_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightBackEquipmentConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xA8F0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x19F90);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::GridFightBackRankConfig*>** StaticGet___9__100_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::GridFightBackRankConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xA8F8);
+			return (::System::Comparison_1<::RPG::Client::GridFightBackRankConfig*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x19F98);
 		}
 
 		static ::System::Void _cctor()

@@ -5,25 +5,25 @@ class GPEPGKCPBPB;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ROGUEMAGICSETTLEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9E8C90)
-#define RPG_CLIENT_ROGUEMAGICSETTLEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9E8CD0)
-#define RPG_CLIENT_ROGUEMAGICSETTLEDATA___C__CREATE_B__2_0_OFFSET UNITYSDK_OFFSET(0xE9E8CE0)
+#define RPG_CLIENT_ROGUEMAGICSETTLEDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF3A6C00)
+#define RPG_CLIENT_ROGUEMAGICSETTLEDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A6C40)
+#define RPG_CLIENT_ROGUEMAGICSETTLEDATA___C__CREATE_B__2_0_OFFSET UNITYSDK_OFFSET(0xF3A6C50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueMagicSettleData___c_TypeDefinitionIndex = 69342;
+	inline static constexpr unsigned int RogueMagicSettleData___c_TypeDefinitionIndex = 70543;
 
 	class RogueMagicSettleData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D670);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E2E0);
 		}
 
 		static ::System::Comparison_1<::GPEPGKCPBPB*>** StaticGet___9__2_0()
 		{
-			return (::System::Comparison_1<::GPEPGKCPBPB*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6D678);
+			return (::System::Comparison_1<::GPEPGKCPBPB*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E2E8);
 		}
 
 		static ::System::Void _cctor()

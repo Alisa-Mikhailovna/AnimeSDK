@@ -5,9 +5,9 @@ class FHLBIPIKFEJ;
 namespace RPG::GameCore { class StateTreeStateConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PJOAPIGIBGC_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC8CD0)
+#define PJOAPIGIBGC_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E6440)
 
-inline static constexpr unsigned int PJOAPIGIBGC_TypeDefinitionIndex = 54799;
+inline static constexpr unsigned int PJOAPIGIBGC_TypeDefinitionIndex = 55928;
 
 	class PJOAPIGIBGC : public ::FHLBIPIKFEJ
 	{

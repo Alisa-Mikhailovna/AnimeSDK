@@ -7,18 +7,18 @@
 class CIEHGAHJDFN;
 namespace RPG::GameCore { class GameEntity; }
 
-#define OBALPFEHAAK_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC635D10)
-#define OBALPFEHAAK_CTOR_OFFSET UNITYSDK_OFFSET(0xC635CF0)
+#define OBALPFEHAAK_CTOR_1_OFFSET UNITYSDK_OFFSET(0xCDFBE00)
+#define OBALPFEHAAK_CTOR_OFFSET UNITYSDK_OFFSET(0xCDFBDE0)
 
-inline static constexpr unsigned int OBALPFEHAAK_TypeDefinitionIndex = 62308;
+inline static constexpr unsigned int OBALPFEHAAK_TypeDefinitionIndex = 63469;
 
 	class OBALPFEHAAK : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x10
 		::CIEHGAHJDFN* BJOANNFMNEO; // 0x18
-		::UnityEngine::Vector3 KKLDLLOJEFN; // 0x20
-		::RPG::GameCore::PhotoGraphAimIdentifyType BDHPOJCKPIM; // 0x2C
+		::RPG::GameCore::PhotoGraphAimIdentifyType BDHPOJCKPIM; // 0x20
+		::UnityEngine::Vector3 KKLDLLOJEFN; // 0x24
 		::RPG::Client::AimEntityInfoType HGIABLHMGPB; // 0x30
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::UnityEngine::Vector3 a2, ::RPG::GameCore::PhotoGraphAimIdentifyType a3)
 		{

@@ -7,35 +7,35 @@ namespace RPG::GameCore { class LevelPropInfo; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PJJFDHHLBHC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCBB64A0)
-#define PJJFDHHLBHC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCBB64E0)
-#define PJJFDHHLBHC___C___GETINSTANCESFROMGROUP_B__6_0_OFFSET UNITYSDK_OFFSET(0xCBB64F0)
-#define PJJFDHHLBHC___C___GETINSTANCESFROMGROUP_B__6_1_OFFSET UNITYSDK_OFFSET(0xCBB6510)
-#define PJJFDHHLBHC___C___GETINSTANCESFROMGROUP_B__6_2_OFFSET UNITYSDK_OFFSET(0xCBB6530)
+#define PJJFDHHLBHC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3D3A10)
+#define PJJFDHHLBHC___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3D3A50)
+#define PJJFDHHLBHC___C___GETINSTANCESFROMGROUP_B__6_0_OFFSET UNITYSDK_OFFSET(0xD3D3A60)
+#define PJJFDHHLBHC___C___GETINSTANCESFROMGROUP_B__6_1_OFFSET UNITYSDK_OFFSET(0xD3D3A80)
+#define PJJFDHHLBHC___C___GETINSTANCESFROMGROUP_B__6_2_OFFSET UNITYSDK_OFFSET(0xD3D3AA0)
 
-inline static constexpr unsigned int PJJFDHHLBHC___c_TypeDefinitionIndex = 53453;
+inline static constexpr unsigned int PJJFDHHLBHC___c_TypeDefinitionIndex = 54566;
 
 	class PJJFDHHLBHC___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::GameCore::LevelPropInfo*, ::System::UInt32>** StaticGet___9__6_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::LevelPropInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72590);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::LevelNPCInfo*, ::System::UInt32>** StaticGet___9__6_1()
-		{
-			return (::System::Func_2<::RPG::GameCore::LevelNPCInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72598);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x725A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D10);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::LevelPropInfo*, ::System::UInt32>** StaticGet___9__6_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::LevelPropInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D18);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::LevelMonsterInfo*, ::System::UInt32>** StaticGet___9__6_2()
 		{
-			return (::System::Func_2<::RPG::GameCore::LevelMonsterInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x725A8);
+			return (::System::Func_2<::RPG::GameCore::LevelMonsterInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D20);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::LevelNPCInfo*, ::System::UInt32>** StaticGet___9__6_1()
+		{
+			return (::System::Func_2<::RPG::GameCore::LevelNPCInfo*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78D28);
 		}
 
 		static ::System::Void _cctor()

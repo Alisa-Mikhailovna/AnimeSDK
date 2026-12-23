@@ -9,12 +9,12 @@ namespace RPG::GameCore { class LittleGameLevelVarBinding; }
 namespace RPG::GameCore { class LittleGameLevelVarBindingExtraInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA24960)
-#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA24730)
+#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDING_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8CEE30)
+#define RPG_GAMECORE_LITTLEGAMELEVELVARBINDING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CEC00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameLevelVarBinding_TypeDefinitionIndex = 19056;
+	inline static constexpr unsigned int LittleGameLevelVarBinding_TypeDefinitionIndex = 19676;
 
 	class LittleGameLevelVarBinding : public ::RPG::GameCore::JsonConfig
 	{

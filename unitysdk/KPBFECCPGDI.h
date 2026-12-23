@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchMascotResetSection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KPBFECCPGDI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE033A0)
-#define KPBFECCPGDI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE033D0)
+#define KPBFECCPGDI_CTOR_OFFSET UNITYSDK_OFFSET(0xC518AF0)
+#define KPBFECCPGDI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC518B20)
 
-inline static constexpr unsigned int KPBFECCPGDI_TypeDefinitionIndex = 60016;
+inline static constexpr unsigned int KPBFECCPGDI_TypeDefinitionIndex = 61152;
 
 	class KPBFECCPGDI
 	{

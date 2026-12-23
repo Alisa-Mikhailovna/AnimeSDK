@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareRedStanceCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BOPHHLKMLAD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB3AD90)
-#define BOPHHLKMLAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB3ADC0)
+#define BOPHHLKMLAD_CTOR_OFFSET UNITYSDK_OFFSET(0xD14F590)
+#define BOPHHLKMLAD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD14F5C0)
 
-inline static constexpr unsigned int BOPHHLKMLAD_TypeDefinitionIndex = 55724;
+inline static constexpr unsigned int BOPHHLKMLAD_TypeDefinitionIndex = 56853;
 
 	class BOPHHLKMLAD
 	{

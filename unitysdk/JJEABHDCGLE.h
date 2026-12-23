@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JJEABHDCGLE_TypeDefinitionIndex = 73059;
+inline static constexpr unsigned int JJEABHDCGLE_TypeDefinitionIndex = 74270;
 
 	struct alignas(4) JJEABHDCGLE
 	{

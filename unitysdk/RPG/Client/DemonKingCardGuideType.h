@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DemonKingCardGuideType_TypeDefinitionIndex = 65273;
+	inline static constexpr unsigned int DemonKingCardGuideType_TypeDefinitionIndex = 66457;
 
 	enum class DemonKingCardGuideType : ::System::Int32
 	{

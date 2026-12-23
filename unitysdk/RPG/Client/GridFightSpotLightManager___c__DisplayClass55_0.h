@@ -7,20 +7,20 @@ namespace RPG::Client { class GridFightSpotLightTrackGroup; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC86860)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0__SYNCGUIDETRACKS_B__0_OFFSET UNITYSDK_OFFSET(0xDC8D530)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0__SYNCGUIDETRACKS_B__3_OFFSET UNITYSDK_OFFSET(0xDC8D5D0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0__SYNCGUIDETRACKS_B__4_OFFSET UNITYSDK_OFFSET(0xDC8D5F0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE626CA0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0__SYNCGUIDETRACKS_B__0_OFFSET UNITYSDK_OFFSET(0xE62E580)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0__SYNCGUIDETRACKS_B__3_OFFSET UNITYSDK_OFFSET(0xE62E620)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__DISPLAYCLASS55_0__SYNCGUIDETRACKS_B__4_OFFSET UNITYSDK_OFFSET(0xE62E640)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightManager___c__DisplayClass55_0_TypeDefinitionIndex = 66972;
+	inline static constexpr unsigned int GridFightSpotLightManager___c__DisplayClass55_0_TypeDefinitionIndex = 68164;
 
 	class GridFightSpotLightManager___c__DisplayClass55_0 : public ::System::Object
 	{
 	public:
-		::System::Predicate_1<::RPG::Client::GridFightSpotLightTrackGroup*>* __9__4; // 0x10
-		::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::System::Boolean>* __9__3; // 0x18
+		::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::System::Boolean>* __9__3; // 0x10
+		::System::Predicate_1<::RPG::Client::GridFightSpotLightTrackGroup*>* __9__4; // 0x18
 		::DFNHMOGNJGJ source; // 0x20
 		::System::Void _ctor()
 		{

@@ -4,20 +4,20 @@
 namespace Proto { class GetRaidInfoScRsp; }
 namespace System { class Object; }
 
-#define PROTO_GETRAIDINFOSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2AA2D0)
-#define PROTO_GETRAIDINFOSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2AA300)
-#define PROTO_GETRAIDINFOSCRSP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F2AA310)
+#define PROTO_GETRAIDINFOSCRSP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20191480)
+#define PROTO_GETRAIDINFOSCRSP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201914B0)
+#define PROTO_GETRAIDINFOSCRSP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x201914C0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int GetRaidInfoScRsp___c_TypeDefinitionIndex = 33304;
+	inline static constexpr unsigned int GetRaidInfoScRsp___c_TypeDefinitionIndex = 34062;
 
 	class GetRaidInfoScRsp___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4E220);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2CC40);
 		}
 
 		static ::System::Void _cctor()

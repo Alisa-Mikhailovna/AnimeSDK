@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AutoMappingAttachPointType_TypeDefinitionIndex = 25186;
+	inline static constexpr unsigned int AutoMappingAttachPointType_TypeDefinitionIndex = 25843;
 
 	enum class AutoMappingAttachPointType : ::System::Int32
 	{

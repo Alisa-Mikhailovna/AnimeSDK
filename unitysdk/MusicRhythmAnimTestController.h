@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Animator; }
 
-#define MUSICRHYTHMANIMTESTCONTROLLER_CCTOR_OFFSET UNITYSDK_OFFSET(0xC310180)
-#define MUSICRHYTHMANIMTESTCONTROLLER_CONTROLCAKE_OFFSET UNITYSDK_OFFSET(0xC310010)
-#define MUSICRHYTHMANIMTESTCONTROLLER_CONTROLSOLIDABOTTLE_OFFSET UNITYSDK_OFFSET(0xC3100C0)
-#define MUSICRHYTHMANIMTESTCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xC310170)
-#define MUSICRHYTHMANIMTESTCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xC30FFA0)
+#define MUSICRHYTHMANIMTESTCONTROLLER_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAAE7F0)
+#define MUSICRHYTHMANIMTESTCONTROLLER_CONTROLCAKE_OFFSET UNITYSDK_OFFSET(0xCAAE680)
+#define MUSICRHYTHMANIMTESTCONTROLLER_CONTROLSOLIDABOTTLE_OFFSET UNITYSDK_OFFSET(0xCAAE730)
+#define MUSICRHYTHMANIMTESTCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAE7E0)
+#define MUSICRHYTHMANIMTESTCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0xCAAE610)
 
-inline static constexpr unsigned int MusicRhythmAnimTestController_TypeDefinitionIndex = 48131;
+inline static constexpr unsigned int MusicRhythmAnimTestController_TypeDefinitionIndex = 48977;
 
 	class MusicRhythmAnimTestController : public ::UnityEngine::MonoBehaviour
 	{
@@ -18,12 +18,12 @@ inline static constexpr unsigned int MusicRhythmAnimTestController_TypeDefinitio
 		::UnityEngine::Animator* SolidaBottleController; // 0x20
 		static ::System::Int32* StaticGet_RoarHash()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "MusicRhythmAnimTestController")->GetStaticField(0x3ED0);
+			return (::System::Int32*)UnitySDK::FromName("", "MusicRhythmAnimTestController")->GetStaticField(0x6610);
 		}
 
 		static ::System::Int32* StaticGet_IsShakingHash()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "MusicRhythmAnimTestController")->GetStaticField(0x3ED4);
+			return (::System::Int32*)UnitySDK::FromName("", "MusicRhythmAnimTestController")->GetStaticField(0x6614);
 		}
 
 		::System::Void _ctor()

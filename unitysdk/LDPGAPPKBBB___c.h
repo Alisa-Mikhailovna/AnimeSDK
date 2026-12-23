@@ -4,18 +4,18 @@
 class LDPGAPPKBBB;
 namespace System { class Object; }
 
-#define LDPGAPPKBBB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC414C0)
-#define LDPGAPPKBBB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC414F0)
-#define LDPGAPPKBBB___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1FC41500)
+#define LDPGAPPKBBB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B1FBB0)
+#define LDPGAPPKBBB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B1FBE0)
+#define LDPGAPPKBBB___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x20B1FBF0)
 
-inline static constexpr unsigned int LDPGAPPKBBB___c_TypeDefinitionIndex = 29678;
+inline static constexpr unsigned int LDPGAPPKBBB___c_TypeDefinitionIndex = 30438;
 
 	class LDPGAPPKBBB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BD60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x129E0);
 		}
 
 		static ::System::Void _cctor()

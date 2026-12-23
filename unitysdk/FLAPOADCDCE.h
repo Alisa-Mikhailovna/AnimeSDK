@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IActivityQuestRewardTabInfo; }
 
-#define FLAPOADCDCE_CREATE_OFFSET UNITYSDK_OFFSET(0x16796730)
-#define FLAPOADCDCE_CTOR_OFFSET UNITYSDK_OFFSET(0x167967F0)
+#define FLAPOADCDCE_CREATE_OFFSET UNITYSDK_OFFSET(0x17286960)
+#define FLAPOADCDCE_CTOR_OFFSET UNITYSDK_OFFSET(0x17286A20)
 
-inline static constexpr unsigned int FLAPOADCDCE_TypeDefinitionIndex = 63142;
+inline static constexpr unsigned int FLAPOADCDCE_TypeDefinitionIndex = 64320;
 
 	class FLAPOADCDCE : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int LodTemplateSourceType_TypeDefinitionIndex = 76027;
+	inline static constexpr unsigned int LodTemplateSourceType_TypeDefinitionIndex = 77259;
 
 	enum class LodTemplateSourceType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EPedestrianV2MotionState_TypeDefinitionIndex = 71239;
+	inline static constexpr unsigned int EPedestrianV2MotionState_TypeDefinitionIndex = 72445;
 
 	enum class EPedestrianV2MotionState : ::System::Int32
 	{

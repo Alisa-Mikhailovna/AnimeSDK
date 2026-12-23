@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvEntitySyncFreeStyleWithSound; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CCBHOJDKLKB_CTOR_OFFSET UNITYSDK_OFFSET(0xCE26F70)
-#define CCBHOJDKLKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE26FA0)
+#define CCBHOJDKLKB_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E0220)
+#define CCBHOJDKLKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7E0250)
 
-inline static constexpr unsigned int CCBHOJDKLKB_TypeDefinitionIndex = 53478;
+inline static constexpr unsigned int CCBHOJDKLKB_TypeDefinitionIndex = 54591;
 
 	class CCBHOJDKLKB
 	{

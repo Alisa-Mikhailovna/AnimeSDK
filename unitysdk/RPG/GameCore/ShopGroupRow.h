@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShopGroupRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOPGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECE7AC0)
-#define RPG_GAMECORE_SHOPGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECE7060)
+#define RPG_GAMECORE_SHOPGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB8EFF0)
+#define RPG_GAMECORE_SHOPGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB8E590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShopGroupRow_TypeDefinitionIndex = 15257;
+	inline static constexpr unsigned int ShopGroupRow_TypeDefinitionIndex = 15627;
 
 	class ShopGroupRow : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByPerceiveValueReachMax; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CGLFJLFIIIK_CTOR_OFFSET UNITYSDK_OFFSET(0xD638F10)
-#define CGLFJLFIIIK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD638F40)
+#define CGLFJLFIIIK_CTOR_OFFSET UNITYSDK_OFFSET(0xE02BEA0)
+#define CGLFJLFIIIK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE02BED0)
 
-inline static constexpr unsigned int CGLFJLFIIIK_TypeDefinitionIndex = 54280;
+inline static constexpr unsigned int CGLFJLFIIIK_TypeDefinitionIndex = 55409;
 
 	class CGLFJLFIIIK
 	{

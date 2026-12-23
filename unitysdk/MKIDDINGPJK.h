@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/CustomerState.h"
 #include "unitysdk/System/Object.h"
 
-#define MKIDDINGPJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEDE60)
+#define MKIDDINGPJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93EAE0)
 
-inline static constexpr unsigned int MKIDDINGPJK_TypeDefinitionIndex = 44715;
+inline static constexpr unsigned int MKIDDINGPJK_TypeDefinitionIndex = 45412;
 
 	class MKIDDINGPJK : public ::System::Object
 	{

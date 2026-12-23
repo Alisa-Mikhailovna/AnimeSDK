@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define XLUA_CAST_CHAR_CTOR_OFFSET UNITYSDK_OFFSET(0x15B75D30)
+#define XLUA_CAST_CHAR_CTOR_OFFSET UNITYSDK_OFFSET(0x16570DF0)
 
 namespace XLua::Cast
 {
-	inline static constexpr unsigned int Char_TypeDefinitionIndex = 51345;
+	inline static constexpr unsigned int Char_TypeDefinitionIndex = 52424;
 
 	class Char
 	{

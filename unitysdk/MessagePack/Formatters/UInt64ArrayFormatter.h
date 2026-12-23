@@ -6,21 +6,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class UInt64ArrayFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD09C50)
-#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD09890)
-#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD09A60)
-#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD098A0)
+#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB25790)
+#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB253D0)
+#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB255A0)
+#define MESSAGEPACK_FORMATTERS_UINT64ARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB253E0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int UInt64ArrayFormatter_TypeDefinitionIndex = 7472;
+	inline static constexpr unsigned int UInt64ArrayFormatter_TypeDefinitionIndex = 7485;
 
 	class UInt64ArrayFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::UInt64ArrayFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::UInt64ArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "UInt64ArrayFormatter")->GetStaticField(0x47C90);
+			return (::MessagePack::Formatters::UInt64ArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "UInt64ArrayFormatter")->GetStaticField(0x34EF0);
 		}
 
 		::System::Void _ctor()

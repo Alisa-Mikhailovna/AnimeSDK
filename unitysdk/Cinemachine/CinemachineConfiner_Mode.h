@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineConfiner_Mode_TypeDefinitionIndex = 40660;
+	inline static constexpr unsigned int CinemachineConfiner_Mode_TypeDefinitionIndex = 41319;
 
 	enum class CinemachineConfiner_Mode : ::System::Int32
 	{

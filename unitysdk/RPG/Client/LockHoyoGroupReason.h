@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LockHoyoGroupReason_TypeDefinitionIndex = 63487;
+	inline static constexpr unsigned int LockHoyoGroupReason_TypeDefinitionIndex = 64665;
 
 	enum class LockHoyoGroupReason : ::System::UInt32
 	{

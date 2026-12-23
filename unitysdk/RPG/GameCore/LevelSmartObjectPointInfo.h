@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelSmartObjectPointInfo; }
 namespace RPG::GameCore { class SOTaskConfig; }
 
-#define RPG_GAMECORE_LEVELSMARTOBJECTPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0F7B0)
-#define RPG_GAMECORE_LEVELSMARTOBJECTPOINTINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0F5A0)
+#define RPG_GAMECORE_LEVELSMARTOBJECTPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B91D0)
+#define RPG_GAMECORE_LEVELSMARTOBJECTPOINTINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B8FC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelSmartObjectPointInfo_TypeDefinitionIndex = 17536;
+	inline static constexpr unsigned int LevelSmartObjectPointInfo_TypeDefinitionIndex = 18155;
 
 	class LevelSmartObjectPointInfo : public ::RPG::GameCore::JsonConfig
 	{

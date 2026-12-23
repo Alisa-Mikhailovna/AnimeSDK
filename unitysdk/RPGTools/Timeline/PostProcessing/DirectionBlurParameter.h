@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_DIRECTIONBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x105C80)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_DIRECTIONBLURPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10BBC0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int DirectionBlurParameter_TypeDefinitionIndex = 49640;
+	inline static constexpr unsigned int DirectionBlurParameter_TypeDefinitionIndex = 50502;
 
 	struct alignas(4) DirectionBlurParameter
 	{

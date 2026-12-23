@@ -8,11 +8,11 @@ namespace RPG::GameCore { class ChimeraAbilityProgressBase; }
 namespace System { class Action; }
 namespace System { class String; }
 
-#define ANLGFGNKPHL_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0x1670F370)
-#define ANLGFGNKPHL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1670F2C0)
-#define ANLGFGNKPHL_KCKLKNEDPBG_OFFSET UNITYSDK_OFFSET(0x1670F930)
+#define ANLGFGNKPHL_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0x170C3C30)
+#define ANLGFGNKPHL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x170C3B80)
+#define ANLGFGNKPHL_KCKLKNEDPBG_OFFSET UNITYSDK_OFFSET(0x170C41F0)
 
-inline static constexpr unsigned int ANLGFGNKPHL_TypeDefinitionIndex = 81130;
+inline static constexpr unsigned int ANLGFGNKPHL_TypeDefinitionIndex = 83035;
 
 	class ANLGFGNKPHL : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class EEODAFPJLFE;
 namespace System { class Object; }
 
-#define EEODAFPJLFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F56AE20)
-#define EEODAFPJLFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F56AE60)
-#define EEODAFPJLFE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F56AE70)
+#define EEODAFPJLFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2043AEC0)
+#define EEODAFPJLFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2043AF00)
+#define EEODAFPJLFE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2043AF10)
 
-inline static constexpr unsigned int EEODAFPJLFE___c_TypeDefinitionIndex = 30231;
+inline static constexpr unsigned int EEODAFPJLFE___c_TypeDefinitionIndex = 30989;
 
 	class EEODAFPJLFE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51D00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31260);
 		}
 
 		static ::System::Void _cctor()

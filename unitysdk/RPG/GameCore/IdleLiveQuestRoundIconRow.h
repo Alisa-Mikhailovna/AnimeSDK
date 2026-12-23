@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveQuestRoundIconRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVEQUESTROUNDICONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E991650)
-#define RPG_GAMECORE_IDLELIVEQUESTROUNDICONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E991520)
+#define RPG_GAMECORE_IDLELIVEQUESTROUNDICONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86B010)
+#define RPG_GAMECORE_IDLELIVEQUESTROUNDICONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86AEE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveQuestRoundIconRow_TypeDefinitionIndex = 11801;
+	inline static constexpr unsigned int IdleLiveQuestRoundIconRow_TypeDefinitionIndex = 12164;
 
 	class IdleLiveQuestRoundIconRow : public ::System::Object
 	{

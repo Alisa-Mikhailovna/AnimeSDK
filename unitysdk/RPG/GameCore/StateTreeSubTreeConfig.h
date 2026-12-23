@@ -10,13 +10,13 @@ namespace RPG::GameCore { class StateTreeSubTreeConfig; }
 namespace RPG::GameCore { class StateTreeTransitionConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STATETREESUBTREECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED31400)
-#define RPG_GAMECORE_STATETREESUBTREECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED31410)
-#define RPG_GAMECORE_STATETREESUBTREECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED31730)
+#define RPG_GAMECORE_STATETREESUBTREECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC79F50)
+#define RPG_GAMECORE_STATETREESUBTREECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC79F60)
+#define RPG_GAMECORE_STATETREESUBTREECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC7A280)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StateTreeSubTreeConfig_TypeDefinitionIndex = 15657;
+	inline static constexpr unsigned int StateTreeSubTreeConfig_TypeDefinitionIndex = 16027;
 
 	class StateTreeSubTreeConfig : public ::RPG::GameCore::StateTreeStateBaseConfig
 	{

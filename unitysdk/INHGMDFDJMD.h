@@ -6,11 +6,11 @@ class INHGMDFDJMD;
 namespace RPG::GameCore { class LightningStrikeAreaConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define INHGMDFDJMD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E10CA80)
-#define INHGMDFDJMD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E10CA90)
-#define INHGMDFDJMD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E10CA50)
+#define INHGMDFDJMD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF962C0)
+#define INHGMDFDJMD_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF962D0)
+#define INHGMDFDJMD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF96290)
 
-inline static constexpr unsigned int INHGMDFDJMD_TypeDefinitionIndex = 21414;
+inline static constexpr unsigned int INHGMDFDJMD_TypeDefinitionIndex = 22061;
 
 	class INHGMDFDJMD : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Exception; }
 
-#define RPG_CLIENT_COMICDESSERT_COMICDESSERTUPGRADEVIEWMODEL___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD50D9F0)
-#define RPG_CLIENT_COMICDESSERT_COMICDESSERTUPGRADEVIEWMODEL___C__DISPLAYCLASS50_0__REQUESTUPGRADE_B__0_OFFSET UNITYSDK_OFFSET(0xD50F710)
+#define RPG_CLIENT_COMICDESSERT_COMICDESSERTUPGRADEVIEWMODEL___C__DISPLAYCLASS50_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDE48EE0)
+#define RPG_CLIENT_COMICDESSERT_COMICDESSERTUPGRADEVIEWMODEL___C__DISPLAYCLASS50_0__REQUESTUPGRADE_B__0_OFFSET UNITYSDK_OFFSET(0xDE4AC00)
 
 namespace RPG::Client::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertUpgradeViewModel___c__DisplayClass50_0_TypeDefinitionIndex = 77147;
+	inline static constexpr unsigned int ComicDessertUpgradeViewModel___c__DisplayClass50_0_TypeDefinitionIndex = 78391;
 
 	class ComicDessertUpgradeViewModel___c__DisplayClass50_0 : public ::System::Object
 	{

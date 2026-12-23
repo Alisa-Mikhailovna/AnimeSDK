@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HTTPStatusCode_TypeDefinitionIndex = 47334;
+	inline static constexpr unsigned int HTTPStatusCode_TypeDefinitionIndex = 48166;
 
 	enum class HTTPStatusCode : ::System::Int32
 	{

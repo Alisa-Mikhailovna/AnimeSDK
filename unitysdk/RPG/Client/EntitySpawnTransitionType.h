@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EntitySpawnTransitionType_TypeDefinitionIndex = 63620;
+	inline static constexpr unsigned int EntitySpawnTransitionType_TypeDefinitionIndex = 64797;
 
 	enum class EntitySpawnTransitionType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int FadingConsequenceClass_TypeDefinitionIndex = 76086;
+	inline static constexpr unsigned int FadingConsequenceClass_TypeDefinitionIndex = 77318;
 
 	enum class FadingConsequenceClass : ::System::Int32
 	{

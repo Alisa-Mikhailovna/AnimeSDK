@@ -4,11 +4,11 @@
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define SIMPLEJSON_JSON_PARSE_OFFSET UNITYSDK_OFFSET(0x1FF04400)
+#define SIMPLEJSON_JSON_PARSE_OFFSET UNITYSDK_OFFSET(0x20DD36C0)
 
 namespace SimpleJSON
 {
-	inline static constexpr unsigned int JSON_TypeDefinitionIndex = 9975;
+	inline static constexpr unsigned int JSON_TypeDefinitionIndex = 10102;
 
 	class JSON : public ::System::Object
 	{

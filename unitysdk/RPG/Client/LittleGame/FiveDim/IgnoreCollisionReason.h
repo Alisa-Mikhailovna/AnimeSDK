@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int IgnoreCollisionReason_TypeDefinitionIndex = 44243;
+	inline static constexpr unsigned int IgnoreCollisionReason_TypeDefinitionIndex = 44901;
 
 	enum class IgnoreCollisionReason : ::System::Int16
 	{

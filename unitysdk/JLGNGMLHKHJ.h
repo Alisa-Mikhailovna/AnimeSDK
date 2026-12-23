@@ -5,21 +5,20 @@
 class FCOEMCEDLNL;
 class JLGNGMLHKHJ;
 
-#define JLGNGMLHKHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E235050)
-#define JLGNGMLHKHJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E235060)
-#define JLGNGMLHKHJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E235020)
+#define JLGNGMLHKHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0C0AA0)
+#define JLGNGMLHKHJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F0C0AB0)
+#define JLGNGMLHKHJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F0C0A70)
 
-inline static constexpr unsigned int JLGNGMLHKHJ_TypeDefinitionIndex = 10261;
+inline static constexpr unsigned int JLGNGMLHKHJ_TypeDefinitionIndex = 10552;
 
 	class JLGNGMLHKHJ : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* JBDKDPNPCDI; // 0x18
-		::Il2CppArray<::System::UInt32>* EIAFAKDMGBO; // 0x20
-		::Il2CppArray<::System::UInt32>* AFKFBFDBJCM; // 0x28
-		::System::Boolean JCJDLNJONMO; // 0x30
-		::System::Byte _padding0[0x3];
-		::RPG::Client::LimaoNewsSwitchUI3DLimaoType DKCCEPAGPDB; // 0x34
+		::Il2CppArray<::System::UInt32>* AFKFBFDBJCM; // 0x20
+		::Il2CppArray<::System::UInt32>* EIAFAKDMGBO; // 0x28
+		::RPG::Client::LimaoNewsSwitchUI3DLimaoType DKCCEPAGPDB; // 0x30
+		::System::Boolean JCJDLNJONMO; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JLGNGMLHKHJ_CTOR_OFFSET))(this);

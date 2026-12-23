@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DIHJGOJEDOA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEE2F0)
+#define DIHJGOJEDOA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5E100)
 
-inline static constexpr unsigned int DIHJGOJEDOA_TypeDefinitionIndex = 44852;
+inline static constexpr unsigned int DIHJGOJEDOA_TypeDefinitionIndex = 45549;
 
 	class DIHJGOJEDOA : public ::System::Object
 	{
 	public:
-		::System::UInt32 DFEJABODPGM; // 0x10
-		::System::UInt32 NJGKCPOOHDM; // 0x14
+		::System::UInt32 NJGKCPOOHDM; // 0x10
+		::System::UInt32 DFEJABODPGM; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DIHJGOJEDOA_CTOR_OFFSET))(this);

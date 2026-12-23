@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FeverTimeStatisticsType_TypeDefinitionIndex = 58833;
+	inline static constexpr unsigned int FeverTimeStatisticsType_TypeDefinitionIndex = 59964;
 
 	enum class FeverTimeStatisticsType : ::System::Int32
 	{

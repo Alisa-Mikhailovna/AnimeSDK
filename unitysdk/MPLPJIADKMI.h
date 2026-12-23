@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MPLPJIADKMI_TypeDefinitionIndex = 58424;
+inline static constexpr unsigned int MPLPJIADKMI_TypeDefinitionIndex = 59555;
 
 	class MPLPJIADKMI
 	{

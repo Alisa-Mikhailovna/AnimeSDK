@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByInTurnBasedGameModeState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMPHOPJFNEH_CTOR_OFFSET UNITYSDK_OFFSET(0xB813B70)
-#define IMPHOPJFNEH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB813BA0)
+#define IMPHOPJFNEH_CTOR_OFFSET UNITYSDK_OFFSET(0xBE9B0A0)
+#define IMPHOPJFNEH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE9B0D0)
 
-inline static constexpr unsigned int IMPHOPJFNEH_TypeDefinitionIndex = 55798;
+inline static constexpr unsigned int IMPHOPJFNEH_TypeDefinitionIndex = 56927;
 
 	class IMPHOPJFNEH
 	{

@@ -4,14 +4,14 @@
 class SceneLightVolume;
 namespace System { template <typename T> class Comparison_1; }
 
-inline static constexpr unsigned int JOJLNBODACH___O_TypeDefinitionIndex = 50417;
+inline static constexpr unsigned int JOJLNBODACH___O_TypeDefinitionIndex = 51274;
 
 	class JOJLNBODACH___O : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::SceneLightVolume*>** StaticGet__0___CompareForSelection()
 		{
-			return (::System::Comparison_1<::SceneLightVolume*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x1B6D0);
+			return (::System::Comparison_1<::SceneLightVolume*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x12D30);
 		}
 
 	};

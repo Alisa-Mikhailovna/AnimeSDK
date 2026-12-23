@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CylinderCaptureMode_TypeDefinitionIndex = 72158;
+	inline static constexpr unsigned int CylinderCaptureMode_TypeDefinitionIndex = 73371;
 
 	enum class CylinderCaptureMode : ::System::Int32
 	{

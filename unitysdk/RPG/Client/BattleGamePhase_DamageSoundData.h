@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleGamePhase_DamageSoundData_TypeDefinitionIndex = 62338;
+	inline static constexpr unsigned int BattleGamePhase_DamageSoundData_TypeDefinitionIndex = 63499;
 
 	struct alignas(8) BattleGamePhase_DamageSoundData
 	{

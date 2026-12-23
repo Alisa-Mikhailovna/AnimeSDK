@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationClip; }
 
-#define RPGTOOLS_TIMELINE_VIRTUALCAMERASAMPLEANIMATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF47AA00)
+#define RPGTOOLS_TIMELINE_VIRTUALCAMERASAMPLEANIMATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4F190)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int VirtualCameraSampleAnimationConfig_TypeDefinitionIndex = 48862;
+	inline static constexpr unsigned int VirtualCameraSampleAnimationConfig_TypeDefinitionIndex = 49711;
 
 	class VirtualCameraSampleAnimationConfig : public ::System::Object
 	{

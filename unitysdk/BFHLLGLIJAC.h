@@ -7,11 +7,11 @@ namespace RPG::Client { class IChooseDeliveryEntry; }
 namespace RPG::GameCore { class ChooseDeliveryRow; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BFHLLGLIJAC_FLFMJGDNBOG_OFFSET UNITYSDK_OFFSET(0xB7EE0D0)
-#define BFHLLGLIJAC_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0xB7EDF00)
-#define BFHLLGLIJAC_OCHBPHJEPAM_OFFSET UNITYSDK_OFFSET(0xB7EE310)
+#define BFHLLGLIJAC_FLFMJGDNBOG_OFFSET UNITYSDK_OFFSET(0xBF0EDA0)
+#define BFHLLGLIJAC_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0xBF0EBD0)
+#define BFHLLGLIJAC_OCHBPHJEPAM_OFFSET UNITYSDK_OFFSET(0xBF0EFE0)
 
-inline static constexpr unsigned int BFHLLGLIJAC_TypeDefinitionIndex = 64957;
+inline static constexpr unsigned int BFHLLGLIJAC_TypeDefinitionIndex = 66141;
 
 	class BFHLLGLIJAC : public ::System::Object
 	{

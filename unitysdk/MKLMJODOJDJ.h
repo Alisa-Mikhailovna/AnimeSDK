@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroUseBullet; }
 
-#define MKLMJODOJDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC257B40)
-#define MKLMJODOJDJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC257B70)
+#define MKLMJODOJDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC9E9090)
+#define MKLMJODOJDJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9E90C0)
 
-inline static constexpr unsigned int MKLMJODOJDJ_TypeDefinitionIndex = 60241;
+inline static constexpr unsigned int MKLMJODOJDJ_TypeDefinitionIndex = 61377;
 
 	class MKLMJODOJDJ
 	{

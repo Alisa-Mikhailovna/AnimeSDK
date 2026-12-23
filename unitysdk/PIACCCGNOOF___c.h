@@ -4,18 +4,18 @@
 class PIACCCGNOOF;
 namespace System { class Object; }
 
-#define PIACCCGNOOF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F210FD0)
-#define PIACCCGNOOF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F211000)
-#define PIACCCGNOOF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F211010)
+#define PIACCCGNOOF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200D9230)
+#define PIACCCGNOOF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200D9260)
+#define PIACCCGNOOF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200D9270)
 
-inline static constexpr unsigned int PIACCCGNOOF___c_TypeDefinitionIndex = 34185;
+inline static constexpr unsigned int PIACCCGNOOF___c_TypeDefinitionIndex = 34943;
 
 	class PIACCCGNOOF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x36D60);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D160);
 		}
 
 		static ::System::Void _cctor()

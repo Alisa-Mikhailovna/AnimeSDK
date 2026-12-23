@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class HFALLFOEHKN;
 
-#define LLPEHDFMLNJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC015AA0)
+#define LLPEHDFMLNJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC77F880)
 
-inline static constexpr unsigned int LLPEHDFMLNJ_TypeDefinitionIndex = 58855;
+inline static constexpr unsigned int LLPEHDFMLNJ_TypeDefinitionIndex = 59986;
 
 	class LLPEHDFMLNJ : public ::BIMHOGHOCKP
 	{

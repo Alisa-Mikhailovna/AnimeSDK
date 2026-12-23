@@ -6,18 +6,18 @@ namespace System { class Action; }
 namespace System { template <typename T1, typename T2, typename T3> class Func_3; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DHOKPKHPKCH_CTOR_OFFSET UNITYSDK_OFFSET(0xF95E150)
-#define DHOKPKHPKCH_EPNEGKHHBJO_OFFSET UNITYSDK_OFFSET(0xF95DF50)
-#define DHOKPKHPKCH_PDAAPIILFOP_OFFSET UNITYSDK_OFFSET(0xF95E0C0)
+#define DHOKPKHPKCH_CTOR_OFFSET UNITYSDK_OFFSET(0x109D3180)
+#define DHOKPKHPKCH_EPNEGKHHBJO_OFFSET UNITYSDK_OFFSET(0x109D2F80)
+#define DHOKPKHPKCH_PDAAPIILFOP_OFFSET UNITYSDK_OFFSET(0x109D30F0)
 
-inline static constexpr unsigned int DHOKPKHPKCH_TypeDefinitionIndex = 78902;
+inline static constexpr unsigned int DHOKPKHPKCH_TypeDefinitionIndex = 80147;
 
 	class DHOKPKHPKCH : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::IFEABBJBIGK*>* GKCIFCIHJBK; // 0x10
-		::System::Action* EDHFCGNFFBF; // 0x18
-		::System::Func_3<::System::UInt32, ::System::Boolean, ::IFEABBJBIGK*>* BKEGFOPHOKL; // 0x20
+		::System::Func_3<::System::UInt32, ::System::Boolean, ::IFEABBJBIGK*>* BKEGFOPHOKL; // 0x18
+		::System::Action* EDHFCGNFFBF; // 0x20
 		::System::Collections::Generic::List_1<::IFEABBJBIGK*>* IHAPLODILIG; // 0x28
 		::System::Void _ctor()
 		{

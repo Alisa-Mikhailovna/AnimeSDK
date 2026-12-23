@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int OccluderDimensions_TypeDefinitionIndex = 50062;
+	inline static constexpr unsigned int OccluderDimensions_TypeDefinitionIndex = 50926;
 
 	enum class OccluderDimensions : ::System::Int32
 	{

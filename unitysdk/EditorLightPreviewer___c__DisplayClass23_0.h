@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace ScenenLightManager { class LightSetQualityExportData; }
 
-#define EDITORLIGHTPREVIEWER___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x164F0E00)
-#define EDITORLIGHTPREVIEWER___C__DISPLAYCLASS23_0__CHANGEQUALITY_B__0_OFFSET UNITYSDK_OFFSET(0x164F2A30)
+#define EDITORLIGHTPREVIEWER___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16FCACD0)
+#define EDITORLIGHTPREVIEWER___C__DISPLAYCLASS23_0__CHANGEQUALITY_B__0_OFFSET UNITYSDK_OFFSET(0x16FCC900)
 
-inline static constexpr unsigned int EditorLightPreviewer___c__DisplayClass23_0_TypeDefinitionIndex = 48374;
+inline static constexpr unsigned int EditorLightPreviewer___c__DisplayClass23_0_TypeDefinitionIndex = 49220;
 
 	class EditorLightPreviewer___c__DisplayClass23_0 : public ::System::Object
 	{

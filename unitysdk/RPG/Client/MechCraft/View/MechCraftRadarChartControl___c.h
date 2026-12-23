@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTRADARCHARTCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE0E8420)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTRADARCHARTCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE0E8460)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTRADARCHARTCONTROL___C__GET__PROPERTYVALUES_B__4_0_OFFSET UNITYSDK_OFFSET(0xE0E8470)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTRADARCHARTCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA6CA70)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTRADARCHARTCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA6CAB0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTRADARCHARTCONTROL___C__GET__PROPERTYVALUES_B__4_0_OFFSET UNITYSDK_OFFSET(0xEA6CAC0)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftRadarChartControl___c_TypeDefinitionIndex = 82602;
+	inline static constexpr unsigned int MechCraftRadarChartControl___c_TypeDefinitionIndex = 84512;
 
 	class MechCraftRadarChartControl___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Int32, ::System::Int32>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Int32>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x65930);
+			return (::System::Func_2<::System::Int32, ::System::Int32>**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x60EA0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x65938);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.MechCraft.View", "<>c")->GetStaticField(0x60EA8);
 		}
 
 		static ::System::Void _cctor()

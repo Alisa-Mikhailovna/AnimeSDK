@@ -5,24 +5,24 @@ namespace RPG::Client::MechCraft::ViewModel { class MechCraftOrderItemViewModel;
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define FJIJGGEANOH_ADD_ONORDERNAVIGATEREQUESTED_OFFSET UNITYSDK_OFFSET(0x16739A20)
-#define FJIJGGEANOH_ADD_ONORDERSELECTREQUESTED_OFFSET UNITYSDK_OFFSET(0x16739920)
-#define FJIJGGEANOH_BGKFAKCBKBJ_OFFSET UNITYSDK_OFFSET(0x16739B20)
-#define FJIJGGEANOH_CTOR_OFFSET UNITYSDK_OFFSET(0x16739C00)
-#define FJIJGGEANOH_GET_ORDERS_OFFSET UNITYSDK_OFFSET(0x16739900)
-#define FJIJGGEANOH_HMAKPHPEBFJ_OFFSET UNITYSDK_OFFSET(0x16739B90)
-#define FJIJGGEANOH_REMOVE_ONORDERNAVIGATEREQUESTED_OFFSET UNITYSDK_OFFSET(0x16739AA0)
-#define FJIJGGEANOH_REMOVE_ONORDERSELECTREQUESTED_OFFSET UNITYSDK_OFFSET(0x167399A0)
-#define FJIJGGEANOH_SET_ORDERS_OFFSET UNITYSDK_OFFSET(0x16739910)
+#define FJIJGGEANOH_ADD_ONORDERNAVIGATEREQUESTED_OFFSET UNITYSDK_OFFSET(0x17227AC0)
+#define FJIJGGEANOH_ADD_ONORDERSELECTREQUESTED_OFFSET UNITYSDK_OFFSET(0x172279C0)
+#define FJIJGGEANOH_BGKFAKCBKBJ_OFFSET UNITYSDK_OFFSET(0x17227BC0)
+#define FJIJGGEANOH_CTOR_OFFSET UNITYSDK_OFFSET(0x17227CA0)
+#define FJIJGGEANOH_GET_ORDERS_OFFSET UNITYSDK_OFFSET(0x172279A0)
+#define FJIJGGEANOH_HMAKPHPEBFJ_OFFSET UNITYSDK_OFFSET(0x17227C30)
+#define FJIJGGEANOH_REMOVE_ONORDERNAVIGATEREQUESTED_OFFSET UNITYSDK_OFFSET(0x17227B40)
+#define FJIJGGEANOH_REMOVE_ONORDERSELECTREQUESTED_OFFSET UNITYSDK_OFFSET(0x17227A40)
+#define FJIJGGEANOH_SET_ORDERS_OFFSET UNITYSDK_OFFSET(0x172279B0)
 
-inline static constexpr unsigned int FJIJGGEANOH_TypeDefinitionIndex = 82453;
+inline static constexpr unsigned int FJIJGGEANOH_TypeDefinitionIndex = 84363;
 
 	class FJIJGGEANOH : public ::System::Object
 	{
 	public:
-		::System::Action_1<::RPG::Client::MechCraft::ViewModel::MechCraftOrderItemViewModel*>* OnOrderNavigateRequested; // 0x10
+		::System::Action_1<::RPG::Client::MechCraft::ViewModel::MechCraftOrderItemViewModel*>* OnOrderSelectRequested; // 0x10
 		::System::Collections::Generic::IReadOnlyList_1<::RPG::Client::MechCraft::ViewModel::MechCraftOrderItemViewModel*>* _Orders_k__BackingField; // 0x18
-		::System::Action_1<::RPG::Client::MechCraft::ViewModel::MechCraftOrderItemViewModel*>* OnOrderSelectRequested; // 0x20
+		::System::Action_1<::RPG::Client::MechCraft::ViewModel::MechCraftOrderItemViewModel*>* OnOrderNavigateRequested; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FJIJGGEANOH_CTOR_OFFSET))(this);

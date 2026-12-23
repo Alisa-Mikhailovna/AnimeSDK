@@ -4,18 +4,18 @@
 class PLOFKJDKEPN;
 namespace System { class Object; }
 
-#define PLOFKJDKEPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F256C10)
-#define PLOFKJDKEPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F256C50)
-#define PLOFKJDKEPN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F256C60)
+#define PLOFKJDKEPN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2011F9A0)
+#define PLOFKJDKEPN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2011F9E0)
+#define PLOFKJDKEPN___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2011F9F0)
 
-inline static constexpr unsigned int PLOFKJDKEPN___c_TypeDefinitionIndex = 32683;
+inline static constexpr unsigned int PLOFKJDKEPN___c_TypeDefinitionIndex = 33441;
 
 	class PLOFKJDKEPN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3EB70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24FA0);
 		}
 
 		static ::System::Void _cctor()

@@ -11,91 +11,91 @@ class MNCOPNHONHO;
 namespace RPG::Client { class RPGProfilerMarker; }
 namespace RPG::Client { class RPGProfilerMarkerWithIntData; }
 
-#define DDKPJAGBNCK_AJAMJDIIFDO_OFFSET UNITYSDK_OFFSET(0xEE2ABB0)
-#define DDKPJAGBNCK_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE2BAF0)
-#define DDKPJAGBNCK_CLEAR_OFFSET UNITYSDK_OFFSET(0xEE2A830)
-#define DDKPJAGBNCK_CTOR_OFFSET UNITYSDK_OFFSET(0xEE2BA70)
-#define DDKPJAGBNCK_EMHDHINLCOP_OFFSET UNITYSDK_OFFSET(0xEE2A890)
-#define DDKPJAGBNCK_GEFDKBCCEJC_OFFSET UNITYSDK_OFFSET(0xEE2B400)
-#define DDKPJAGBNCK_GET_CURRENTSTATE_OFFSET UNITYSDK_OFFSET(0xEE2AAE0)
-#define DDKPJAGBNCK_GET_OWNERSYSTEM_OFFSET UNITYSDK_OFFSET(0xEE2B9C0)
-#define DDKPJAGBNCK_GET_PREVSTATE_OFFSET UNITYSDK_OFFSET(0xEE2BA10)
-#define DDKPJAGBNCK_HAMPOKCIBEC_OFFSET UNITYSDK_OFFSET(0xEE2AB40)
-#define DDKPJAGBNCK_HKMPJGMGHEG_OFFSET UNITYSDK_OFFSET(0xEE2B830)
-#define DDKPJAGBNCK_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xEE2A630)
-#define DDKPJAGBNCK_LHMKCOHPLMN_OFFSET UNITYSDK_OFFSET(0xEE2B9E0)
-#define DDKPJAGBNCK_OABJIFMOLIH_OFFSET UNITYSDK_OFFSET(0xEE2B4B0)
-#define DDKPJAGBNCK_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xEE2B5C0)
-#define DDKPJAGBNCK_SET_CURRENTSTATE_OFFSET UNITYSDK_OFFSET(0xEE2A770)
-#define DDKPJAGBNCK_SET_OWNERSYSTEM_OFFSET UNITYSDK_OFFSET(0xEE2B9D0)
-#define DDKPJAGBNCK_SET_PREVSTATE_OFFSET UNITYSDK_OFFSET(0xEE2A7D0)
+#define DDKPJAGBNCK_AJAMJDIIFDO_OFFSET UNITYSDK_OFFSET(0xFB70950)
+#define DDKPJAGBNCK_CCTOR_OFFSET UNITYSDK_OFFSET(0xFB71B90)
+#define DDKPJAGBNCK_CLEAR_OFFSET UNITYSDK_OFFSET(0xFB705E0)
+#define DDKPJAGBNCK_CTOR_OFFSET UNITYSDK_OFFSET(0xFB71B10)
+#define DDKPJAGBNCK_EMHDHINLCOP_OFFSET UNITYSDK_OFFSET(0xFB70630)
+#define DDKPJAGBNCK_GEFDKBCCEJC_OFFSET UNITYSDK_OFFSET(0xFB713D0)
+#define DDKPJAGBNCK_GET_CURRENTSTATE_OFFSET UNITYSDK_OFFSET(0xFB70890)
+#define DDKPJAGBNCK_GET_OWNERSYSTEM_OFFSET UNITYSDK_OFFSET(0xFB71A40)
+#define DDKPJAGBNCK_GET_PREVSTATE_OFFSET UNITYSDK_OFFSET(0xFB71A90)
+#define DDKPJAGBNCK_HAMPOKCIBEC_OFFSET UNITYSDK_OFFSET(0xFB70910)
+#define DDKPJAGBNCK_HKMPJGMGHEG_OFFSET UNITYSDK_OFFSET(0xFB718B0)
+#define DDKPJAGBNCK_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xFB70410)
+#define DDKPJAGBNCK_LHMKCOHPLMN_OFFSET UNITYSDK_OFFSET(0xFB71A60)
+#define DDKPJAGBNCK_OABJIFMOLIH_OFFSET UNITYSDK_OFFSET(0xFB71480)
+#define DDKPJAGBNCK_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xFB715C0)
+#define DDKPJAGBNCK_SET_CURRENTSTATE_OFFSET UNITYSDK_OFFSET(0xFB704C0)
+#define DDKPJAGBNCK_SET_OWNERSYSTEM_OFFSET UNITYSDK_OFFSET(0xFB71A50)
+#define DDKPJAGBNCK_SET_PREVSTATE_OFFSET UNITYSDK_OFFSET(0xFB70550)
 
-inline static constexpr unsigned int DDKPJAGBNCK_TypeDefinitionIndex = 79117;
+inline static constexpr unsigned int DDKPJAGBNCK_TypeDefinitionIndex = 80362;
 
 	class DDKPJAGBNCK : public ::HFCPGANBGMI
 	{
 	public:
 		::MNCOPNHONHO* PDENFEFCAGN; // 0x40
-		::BABNOKHOBCF* FKINCGODJEP; // 0x48
-		::AMDDFBFKPPK* _OwnerSystem_k__BackingField; // 0x50
+		::AMDDFBFKPPK* _OwnerSystem_k__BackingField; // 0x48
+		::BABNOKHOBCF* FKINCGODJEP; // 0x50
+		static ::RPG::Client::RPGProfilerMarkerWithIntData** StaticGet_BHANKJBINMJ()
+		{
+			return (::RPG::Client::RPGProfilerMarkerWithIntData**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28550);
+		}
+
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_GEINNMNCAJO()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55310);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_EEAJFDAIBBN()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55318);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_LDBPLFDPPBC()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55320);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_MOFPCGMIJHK()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55328);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28558);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_DNJIDIGLAFN()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55330);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_BAEDMJDKMOA()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55338);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28560);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_JGKEEJCCBCO()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55340);
-		}
-
-		static ::RPG::Client::RPGProfilerMarkerWithIntData** StaticGet_BHANKJBINMJ()
-		{
-			return (::RPG::Client::RPGProfilerMarkerWithIntData**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55348);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28568);
 		}
 
 		static ::RPG::Client::RPGProfilerMarkerWithIntData** StaticGet_NKGJLELHIOP()
 		{
-			return (::RPG::Client::RPGProfilerMarkerWithIntData**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55350);
+			return (::RPG::Client::RPGProfilerMarkerWithIntData**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28570);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_LAAGPIPAJIP()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55358);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28578);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_MOFPCGMIJHK()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28580);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_EEAJFDAIBBN()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28588);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_LDBPLFDPPBC()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28590);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_GNPEKAIBIHJ()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55360);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x28598);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_BAEDMJDKMOA()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x285A0);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_NJLGFOLCOBE()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x55368);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "DDKPJAGBNCK")->GetStaticField(0x285A8);
 		}
 
 		::System::Void _ctor()

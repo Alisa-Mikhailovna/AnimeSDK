@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL_THREADUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB6AF120)
-#define MIHOYO_SDK_SECURITYTUNNEL_THREADUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB6AF160)
-#define MIHOYO_SDK_SECURITYTUNNEL_THREADUTIL___C__RANDOMSTRING_B__8_0_OFFSET UNITYSDK_OFFSET(0xB6AF170)
+#define MIHOYO_SDK_SECURITYTUNNEL_THREADUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB9EBD10)
+#define MIHOYO_SDK_SECURITYTUNNEL_THREADUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB9EBD50)
+#define MIHOYO_SDK_SECURITYTUNNEL_THREADUTIL___C__RANDOMSTRING_B__8_0_OFFSET UNITYSDK_OFFSET(0xB9EBD60)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel_ThreadUtil___c_TypeDefinitionIndex = 47440;
+	inline static constexpr unsigned int SecurityTunnel_ThreadUtil___c_TypeDefinitionIndex = 48272;
 
 	class SecurityTunnel_ThreadUtil___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x2BB00);
-		}
-
 		static ::System::Func_2<::System::String*, ::System::Char>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::System::String*, ::System::Char>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x2BB08);
+			return (::System::Func_2<::System::String*, ::System::Char>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xBB80);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xBB88);
 		}
 
 		static ::System::Void _cctor()

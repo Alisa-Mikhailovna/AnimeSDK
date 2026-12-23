@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int ERoadRashFOVChannel_TypeDefinitionIndex = 43874;
+	inline static constexpr unsigned int ERoadRashFOVChannel_TypeDefinitionIndex = 44532;
 
 	enum class ERoadRashFOVChannel : ::System::Int32
 	{

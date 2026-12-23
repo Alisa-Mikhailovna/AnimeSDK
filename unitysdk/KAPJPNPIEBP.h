@@ -5,17 +5,17 @@ class FCOEMCEDLNL;
 class KAPJPNPIEBP;
 namespace System { class String; }
 
-#define KAPJPNPIEBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E24F540)
-#define KAPJPNPIEBP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E24F3D0)
+#define KAPJPNPIEBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0DB1C0)
+#define KAPJPNPIEBP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F0DB050)
 
-inline static constexpr unsigned int KAPJPNPIEBP_TypeDefinitionIndex = 15468;
+inline static constexpr unsigned int KAPJPNPIEBP_TypeDefinitionIndex = 15838;
 
 	class KAPJPNPIEBP : public ::System::Object
 	{
 	public:
 		::System::String* BHGKDNAPGOC; // 0x10
-		::System::UInt32 ALNDEGPBMLI; // 0x18
-		::System::UInt32 NMMKHFIFPEJ; // 0x1C
+		::System::UInt32 NMMKHFIFPEJ; // 0x18
+		::System::UInt32 ALNDEGPBMLI; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KAPJPNPIEBP_CTOR_OFFSET))(this);

@@ -1,5 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/EffectDelayType.h"
 #include "unitysdk/RPG/GameCore/ModifierHitEffectStacking.h"
 #include "unitysdk/RPG/GameCore/TaskConfig.h"
 #include "unitysdk/RPG/MVector3.h"
@@ -7,13 +8,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ModifierOverrideOnHitEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODIFIEROVERRIDEONHITEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA8B00)
-#define RPG_GAMECORE_MODIFIEROVERRIDEONHITEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAA8B20)
-#define RPG_GAMECORE_MODIFIEROVERRIDEONHITEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA8AB0)
+#define RPG_GAMECORE_MODIFIEROVERRIDEONHITEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F953070)
+#define RPG_GAMECORE_MODIFIEROVERRIDEONHITEFFECT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F953090)
+#define RPG_GAMECORE_MODIFIEROVERRIDEONHITEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F953020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierOverrideOnHitEffect_TypeDefinitionIndex = 23914;
+	inline static constexpr unsigned int ModifierOverrideOnHitEffect_TypeDefinitionIndex = 24564;
 
 	class ModifierOverrideOnHitEffect : public ::RPG::GameCore::TaskConfig
 	{
@@ -27,6 +28,8 @@ namespace RPG::GameCore
 		::RPG::MVector3 Offset; // 0x38
 		::System::Boolean KeepHitEffect; // 0x44
 		::System::Boolean ReplayWhenMutex; // 0x45
+		::System::Byte _padding1[0x2];
+		::RPG::GameCore::EffectDelayType DelayType; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MODIFIEROVERRIDEONHITEFFECT_CTOR_OFFSET))(this);

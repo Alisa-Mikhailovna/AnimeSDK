@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EKFGEFDGHNO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC18740)
+#define EKFGEFDGHNO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA88FC0)
 
-inline static constexpr unsigned int EKFGEFDGHNO_TypeDefinitionIndex = 43224;
+inline static constexpr unsigned int EKFGEFDGHNO_TypeDefinitionIndex = 43872;
 
 	class EKFGEFDGHNO : public ::System::Object
 	{

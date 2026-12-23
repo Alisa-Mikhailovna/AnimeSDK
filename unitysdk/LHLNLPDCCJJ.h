@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OKJBIPGNAAG;
 
-#define LHLNLPDCCJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABB1B0)
+#define LHLNLPDCCJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90B3C0)
 
-inline static constexpr unsigned int LHLNLPDCCJJ_TypeDefinitionIndex = 42997;
+inline static constexpr unsigned int LHLNLPDCCJJ_TypeDefinitionIndex = 43643;
 
 	class LHLNLPDCCJJ : public ::System::Object
 	{

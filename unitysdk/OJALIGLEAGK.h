@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define OJALIGLEAGK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DB57010)
-#define OJALIGLEAGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB57060)
+#define OJALIGLEAGK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E9AA110)
+#define OJALIGLEAGK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9AA160)
 
-inline static constexpr unsigned int OJALIGLEAGK_TypeDefinitionIndex = 44264;
+inline static constexpr unsigned int OJALIGLEAGK_TypeDefinitionIndex = 44922;
 
 	class OJALIGLEAGK : public ::System::Object
 	{

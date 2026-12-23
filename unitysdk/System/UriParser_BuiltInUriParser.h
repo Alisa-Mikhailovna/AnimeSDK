@@ -4,7 +4,7 @@
 #include "unitysdk/System/UriSyntaxFlags.h"
 namespace System { class String; }
 
-#define SYSTEM_URIPARSER_BUILTINURIPARSER_CTOR_OFFSET UNITYSDK_OFFSET(0x203A2390)
+#define SYSTEM_URIPARSER_BUILTINURIPARSER_CTOR_OFFSET UNITYSDK_OFFSET(0x2129BF30)
 
 namespace System
 {

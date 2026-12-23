@@ -6,17 +6,17 @@ class CMLICLCEIOK;
 namespace RPG::AvatarSystem { class AvatarExEidolon; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define AMKFCICPGNH_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x163F3DE0)
-#define AMKFCICPGNH_CTOR_OFFSET UNITYSDK_OFFSET(0x163F3D10)
-#define AMKFCICPGNH_FOBELLNLIDL_OFFSET UNITYSDK_OFFSET(0x163F3F30)
+#define AMKFCICPGNH_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0x1709F480)
+#define AMKFCICPGNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1709F3B0)
+#define AMKFCICPGNH_FOBELLNLIDL_OFFSET UNITYSDK_OFFSET(0x1709F5D0)
 
-inline static constexpr unsigned int AMKFCICPGNH_TypeDefinitionIndex = 63986;
+inline static constexpr unsigned int AMKFCICPGNH_TypeDefinitionIndex = 65163;
 
 	class AMKFCICPGNH : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::DGMNKINFKFH, ::RPG::AvatarSystem::AvatarExEidolon*>* LFCDDNKKIIK; // 0x10
-		::CMLICLCEIOK* CEFLLELKFOP; // 0x18
+		::CMLICLCEIOK* CEFLLELKFOP; // 0x10
+		::System::Collections::Generic::Dictionary_2<::DGMNKINFKFH, ::RPG::AvatarSystem::AvatarExEidolon*>* LFCDDNKKIIK; // 0x18
 		::System::Void _ctor(::CMLICLCEIOK* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::CMLICLCEIOK*))((::PBYTE)hIl2Cpp + AMKFCICPGNH_CTOR_OFFSET))(this, a1);

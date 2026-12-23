@@ -6,12 +6,12 @@ namespace SRF::UI { class StyleSheet; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SRF_UI_STYLESHEET_CTOR_OFFSET UNITYSDK_OFFSET(0x200327E0)
-#define SRF_UI_STYLESHEET_GETSTYLE_OFFSET UNITYSDK_OFFSET(0x20032580)
+#define SRF_UI_STYLESHEET_CTOR_OFFSET UNITYSDK_OFFSET(0x20F2DDF0)
+#define SRF_UI_STYLESHEET_GETSTYLE_OFFSET UNITYSDK_OFFSET(0x20F2DB90)
 
 namespace SRF::UI
 {
-	inline static constexpr unsigned int StyleSheet_TypeDefinitionIndex = 36328;
+	inline static constexpr unsigned int StyleSheet_TypeDefinitionIndex = 37086;
 
 	class StyleSheet : public ::UnityEngine::ScriptableObject
 	{

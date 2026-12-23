@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RandomSelectMonsterIDFromPool; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HKIJNBKHOGM_CTOR_OFFSET UNITYSDK_OFFSET(0x16C9C260)
-#define HKIJNBKHOGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C9C390)
+#define HKIJNBKHOGM_CTOR_OFFSET UNITYSDK_OFFSET(0x17819470)
+#define HKIJNBKHOGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178195A0)
 
-inline static constexpr unsigned int HKIJNBKHOGM_TypeDefinitionIndex = 56458;
+inline static constexpr unsigned int HKIJNBKHOGM_TypeDefinitionIndex = 57587;
 
 	class HKIJNBKHOGM
 	{

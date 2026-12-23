@@ -4,9 +4,9 @@
 class LMFOOOLDECA;
 class OMNJCDDMLHI;
 
-#define KCFBBDGOBEN_CTOR_OFFSET UNITYSDK_OFFSET(0xBBBEDB0)
+#define KCFBBDGOBEN_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A3540)
 
-inline static constexpr unsigned int KCFBBDGOBEN_TypeDefinitionIndex = 80535;
+inline static constexpr unsigned int KCFBBDGOBEN_TypeDefinitionIndex = 82116;
 
 	class KCFBBDGOBEN : public ::DJJKNHPLHDI
 	{

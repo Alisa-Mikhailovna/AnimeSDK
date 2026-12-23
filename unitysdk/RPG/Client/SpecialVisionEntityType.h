@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SpecialVisionEntityType_TypeDefinitionIndex = 72529;
+	inline static constexpr unsigned int SpecialVisionEntityType_TypeDefinitionIndex = 73744;
 
 	enum class SpecialVisionEntityType : ::System::Int32
 	{

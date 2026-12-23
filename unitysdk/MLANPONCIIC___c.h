@@ -4,18 +4,18 @@
 class MLANPONCIIC;
 namespace System { class Object; }
 
-#define MLANPONCIIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDB3160)
-#define MLANPONCIIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB31A0)
-#define MLANPONCIIC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FDB31B0)
+#define MLANPONCIIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C96810)
+#define MLANPONCIIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C96850)
+#define MLANPONCIIC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20C96860)
 
-inline static constexpr unsigned int MLANPONCIIC___c_TypeDefinitionIndex = 33475;
+inline static constexpr unsigned int MLANPONCIIC___c_TypeDefinitionIndex = 34233;
 
 	class MLANPONCIIC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5C770);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BA30);
 		}
 
 		static ::System::Void _cctor()

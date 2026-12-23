@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowGridFightEnergyFetterEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFDAHOMCIGE_CTOR_OFFSET UNITYSDK_OFFSET(0x16E78520)
-#define IFDAHOMCIGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E78550)
+#define IFDAHOMCIGE_CTOR_OFFSET UNITYSDK_OFFSET(0x17A05AF0)
+#define IFDAHOMCIGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A05B20)
 
-inline static constexpr unsigned int IFDAHOMCIGE_TypeDefinitionIndex = 56811;
+inline static constexpr unsigned int IFDAHOMCIGE_TypeDefinitionIndex = 57940;
 
 	class IFDAHOMCIGE
 	{

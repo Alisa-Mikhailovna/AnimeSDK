@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StopTimeline; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MLAPLADNCKE_CTOR_OFFSET UNITYSDK_OFFSET(0xC260140)
-#define MLAPLADNCKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC260170)
+#define MLAPLADNCKE_CTOR_OFFSET UNITYSDK_OFFSET(0xC9F1CB0)
+#define MLAPLADNCKE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9F1CE0)
 
-inline static constexpr unsigned int MLAPLADNCKE_TypeDefinitionIndex = 57590;
+inline static constexpr unsigned int MLAPLADNCKE_TypeDefinitionIndex = 58721;
 
 	class MLAPLADNCKE
 	{

@@ -6,19 +6,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RelicSubAffixBaseValueRow; }
 
-#define RPG_GAMECORE_RELICSUBAFFIXBASEVALUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB9A990)
-#define RPG_GAMECORE_RELICSUBAFFIXBASEVALUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB9A800)
+#define RPG_GAMECORE_RELICSUBAFFIXBASEVALUEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA72A00)
+#define RPG_GAMECORE_RELICSUBAFFIXBASEVALUEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA72870)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicSubAffixBaseValueRow_TypeDefinitionIndex = 10897;
+	inline static constexpr unsigned int RelicSubAffixBaseValueRow_TypeDefinitionIndex = 11187;
 
 	class RelicSubAffixBaseValueRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::RelicAffixType Type; // 0x10
+		::System::Single BaseValue; // 0x10
 		::RPG::GameCore::AvatarPropertyType RelicSubAffix; // 0x14
-		::System::Single BaseValue; // 0x18
+		::RPG::GameCore::RelicAffixType Type; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_RELICSUBAFFIXBASEVALUEROW_CTOR_OFFSET))(this);

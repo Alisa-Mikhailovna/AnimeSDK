@@ -4,18 +4,18 @@
 class MGAMADCNPAG;
 namespace System { class Object; }
 
-#define MGAMADCNPAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD68110)
-#define MGAMADCNPAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD68150)
-#define MGAMADCNPAG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FD68160)
+#define MGAMADCNPAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C490E0)
+#define MGAMADCNPAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C49120)
+#define MGAMADCNPAG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20C49130)
 
-inline static constexpr unsigned int MGAMADCNPAG___c_TypeDefinitionIndex = 33258;
+inline static constexpr unsigned int MGAMADCNPAG___c_TypeDefinitionIndex = 34016;
 
 	class MGAMADCNPAG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53770);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32670);
 		}
 
 		static ::System::Void _cctor()

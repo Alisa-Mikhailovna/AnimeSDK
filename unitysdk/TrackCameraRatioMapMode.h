@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int TrackCameraRatioMapMode_TypeDefinitionIndex = 48308;
+inline static constexpr unsigned int TrackCameraRatioMapMode_TypeDefinitionIndex = 49154;
 
 	enum class TrackCameraRatioMapMode : ::System::Int32
 	{

@@ -6,16 +6,16 @@
 class FCOEMCEDLNL;
 class GHFDKAAGDJJ;
 
-#define GHFDKAAGDJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E021A30)
-#define GHFDKAAGDJJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0218E0)
+#define GHFDKAAGDJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA3130)
+#define GHFDKAAGDJJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA2FE0)
 
-inline static constexpr unsigned int GHFDKAAGDJJ_TypeDefinitionIndex = 14042;
+inline static constexpr unsigned int GHFDKAAGDJJ_TypeDefinitionIndex = 14408;
 
 	class GHFDKAAGDJJ : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ItemSubType FIPANNNNKLH; // 0x10
-		::System::UInt32 NNFLNBDIBOM; // 0x14
+		::System::UInt32 NNFLNBDIBOM; // 0x10
+		::RPG::GameCore::ItemSubType FIPANNNNKLH; // 0x14
 		::RPG::GameCore::ItemRarity LBOADDIBILJ; // 0x18
 		::System::Void _ctor()
 		{

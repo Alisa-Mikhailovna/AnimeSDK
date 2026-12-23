@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FloatCurve; }
 namespace RPG::GameCore { class FloatCurveWithMultiplier; }
 
-#define RPG_GAMECORE_FLOATCURVEWITHMULTIPLIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8EF1C0)
-#define RPG_GAMECORE_FLOATCURVEWITHMULTIPLIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8E24B0)
+#define RPG_GAMECORE_FLOATCURVEWITHMULTIPLIER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7847C0)
+#define RPG_GAMECORE_FLOATCURVEWITHMULTIPLIER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7846E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FloatCurveWithMultiplier_TypeDefinitionIndex = 16816;
+	inline static constexpr unsigned int FloatCurveWithMultiplier_TypeDefinitionIndex = 17431;
 
 	class FloatCurveWithMultiplier : public ::RPG::GameCore::JsonConfig
 	{

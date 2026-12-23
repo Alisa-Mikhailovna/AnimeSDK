@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IRogueTournPersonaRoomCard; }
 
-#define RPG_CLIENT_ROGUETOURNUTILS_ROOMCARDCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0xEAC58F0)
-#define RPG_CLIENT_ROGUETOURNUTILS_ROOMCARDCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xEAC5D30)
+#define RPG_CLIENT_ROGUETOURNUTILS_ROOMCARDCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0xF482760)
+#define RPG_CLIENT_ROGUETOURNUTILS_ROOMCARDCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0xF482BA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournUtils_RoomCardComparer_TypeDefinitionIndex = 69759;
+	inline static constexpr unsigned int RogueTournUtils_RoomCardComparer_TypeDefinitionIndex = 70960;
 
 	class RogueTournUtils_RoomCardComparer : public ::System::Object
 	{

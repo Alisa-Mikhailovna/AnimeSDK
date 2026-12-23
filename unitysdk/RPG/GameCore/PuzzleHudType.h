@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PuzzleHudType_TypeDefinitionIndex = 14201;
+	inline static constexpr unsigned int PuzzleHudType_TypeDefinitionIndex = 14567;
 
 	enum class PuzzleHudType : ::System::Int32
 	{

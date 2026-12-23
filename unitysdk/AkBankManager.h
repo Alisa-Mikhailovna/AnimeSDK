@@ -7,30 +7,30 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AKBANKMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2082B890)
-#define AKBANKMANAGER_DOUNLOADBANKS_OFFSET UNITYSDK_OFFSET(0x2082A400)
-#define AKBANKMANAGER_ISBANKLOADED_OFFSET UNITYSDK_OFFSET(0x2082B6B0)
-#define AKBANKMANAGER_LOADBANKASYNC_OFFSET UNITYSDK_OFFSET(0x2081D100)
-#define AKBANKMANAGER_LOADBANK_OFFSET UNITYSDK_OFFSET(0x2081CCB0)
-#define AKBANKMANAGER_LOADINITBANK_OFFSET UNITYSDK_OFFSET(0x2082ADD0)
-#define AKBANKMANAGER_RELOADALLBANKS_OFFSET UNITYSDK_OFFSET(0x2082A740)
-#define AKBANKMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x2082A630)
-#define AKBANKMANAGER_UNLOADBANK_OFFSET UNITYSDK_OFFSET(0x2081D510)
-#define AKBANKMANAGER_UNLOADINITBANK_OFFSET UNITYSDK_OFFSET(0x2082AC80)
+#define AKBANKMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x21722550)
+#define AKBANKMANAGER_DOUNLOADBANKS_OFFSET UNITYSDK_OFFSET(0x217210C0)
+#define AKBANKMANAGER_ISBANKLOADED_OFFSET UNITYSDK_OFFSET(0x21722370)
+#define AKBANKMANAGER_LOADBANKASYNC_OFFSET UNITYSDK_OFFSET(0x21713CE0)
+#define AKBANKMANAGER_LOADBANK_OFFSET UNITYSDK_OFFSET(0x21713890)
+#define AKBANKMANAGER_LOADINITBANK_OFFSET UNITYSDK_OFFSET(0x21721A90)
+#define AKBANKMANAGER_RELOADALLBANKS_OFFSET UNITYSDK_OFFSET(0x21721400)
+#define AKBANKMANAGER_RESET_OFFSET UNITYSDK_OFFSET(0x217212F0)
+#define AKBANKMANAGER_UNLOADBANK_OFFSET UNITYSDK_OFFSET(0x217140F0)
+#define AKBANKMANAGER_UNLOADINITBANK_OFFSET UNITYSDK_OFFSET(0x21721940)
 
-inline static constexpr unsigned int AkBankManager_TypeDefinitionIndex = 45891;
+inline static constexpr unsigned int AkBankManager_TypeDefinitionIndex = 46719;
 
 	class AkBankManager : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_BanksToUnload()
-		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "AkBankManager")->GetStaticField(0x6D510);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>** StaticGet_m_BankHandles()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("", "AkBankManager")->GetStaticField(0x6D518);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>**)UnitySDK::FromName("", "AkBankManager")->GetStaticField(0x50810);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet_BanksToUnload()
+		{
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("", "AkBankManager")->GetStaticField(0x50818);
 		}
 
 		static ::System::Void _cctor()

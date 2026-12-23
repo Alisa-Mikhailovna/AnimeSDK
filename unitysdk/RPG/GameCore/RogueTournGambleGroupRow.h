@@ -8,22 +8,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournGambleGroupRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUETOURNGAMBLEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4DC30)
-#define RPG_GAMECORE_ROGUETOURNGAMBLEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC4D9D0)
+#define RPG_GAMECORE_ROGUETOURNGAMBLEGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF4D90)
+#define RPG_GAMECORE_ROGUETOURNGAMBLEGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF4B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournGambleGroupRow_TypeDefinitionIndex = 15197;
+	inline static constexpr unsigned int RogueTournGambleGroupRow_TypeDefinitionIndex = 15565;
 
 	class RogueTournGambleGroupRow : public ::System::Object
 	{
 	public:
 		::System::String* GambleGroupIcon; // 0x10
 		::RPG::GameCore::RogueGambleMachineType GambleGroupType; // 0x18
-		::RPG::GameCore::RogueGambleGroupLevelType GambleGroupLevel; // 0x1C
-		::System::UInt32 GambleGroupID; // 0x20
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID GroupName; // 0x28
+		::RPG::Client::TextID GroupName; // 0x20
+		::RPG::GameCore::RogueGambleGroupLevelType GambleGroupLevel; // 0x30
+		::System::UInt32 GambleGroupID; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUETOURNGAMBLEGROUPROW_CTOR_OFFSET))(this);

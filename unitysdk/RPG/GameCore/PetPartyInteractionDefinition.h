@@ -8,12 +8,12 @@ namespace RPG::GameCore { class PetPartyParticipantSlot; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PETPARTYINTERACTIONDEFINITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB235C0)
-#define RPG_GAMECORE_PETPARTYINTERACTIONDEFINITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB23260)
+#define RPG_GAMECORE_PETPARTYINTERACTIONDEFINITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9CDC30)
+#define RPG_GAMECORE_PETPARTYINTERACTIONDEFINITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9CD8D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetPartyInteractionDefinition_TypeDefinitionIndex = 17720;
+	inline static constexpr unsigned int PetPartyInteractionDefinition_TypeDefinitionIndex = 18340;
 
 	class PetPartyInteractionDefinition : public ::RPG::GameCore::JsonConfig
 	{

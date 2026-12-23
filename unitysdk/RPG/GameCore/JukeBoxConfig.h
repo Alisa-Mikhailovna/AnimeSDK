@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class JukeBoxConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_JUKEBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E6480)
-#define RPG_GAMECORE_JUKEBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9E6330)
+#define RPG_GAMECORE_JUKEBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F88FF80)
+#define RPG_GAMECORE_JUKEBOXCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F88FE30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int JukeBoxConfig_TypeDefinitionIndex = 16561;
+	inline static constexpr unsigned int JukeBoxConfig_TypeDefinitionIndex = 16992;
 
 	class JukeBoxConfig : public ::RPG::GameCore::JsonConfig
 	{

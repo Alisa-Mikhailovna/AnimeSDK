@@ -4,14 +4,13 @@
 namespace MiHoYo::SDK { class JSONNode; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS17_2_CTOR_OFFSET UNITYSDK_OFFSET(0x1CEB0060)
-#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS17_2__LOGIN_B__4_OFFSET UNITYSDK_OFFSET(0x1CEB0FC0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS17_2_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCD91A0)
+#define MIHOYO_SDK_WIN_COMBOMANAGER___C__DISPLAYCLASS17_2__LOGIN_B__4_OFFSET UNITYSDK_OFFSET(0x1DCDA4D0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int ComboManager___c__DisplayClass17_2_TypeDefinitionIndex = 9419;
+	inline static constexpr unsigned int ComboManager___c__DisplayClass17_2_TypeDefinitionIndex = 9530;
 
-	template <typename T1, typename T2>
 	class ComboManager___c__DisplayClass17_2 : public ::System::Object
 	{
 	public:

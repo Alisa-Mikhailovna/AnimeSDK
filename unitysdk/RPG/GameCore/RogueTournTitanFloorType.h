@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournTitanFloorType_TypeDefinitionIndex = 10636;
+	inline static constexpr unsigned int RogueTournTitanFloorType_TypeDefinitionIndex = 10927;
 
 	enum class RogueTournTitanFloorType : ::System::Int32
 	{

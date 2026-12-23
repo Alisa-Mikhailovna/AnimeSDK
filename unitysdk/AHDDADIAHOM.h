@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvTriggerSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AHDDADIAHOM_CTOR_OFFSET UNITYSDK_OFFSET(0xF13B480)
-#define AHDDADIAHOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF13B4B0)
+#define AHDDADIAHOM_CTOR_OFFSET UNITYSDK_OFFSET(0xF582A00)
+#define AHDDADIAHOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF582A30)
 
-inline static constexpr unsigned int AHDDADIAHOM_TypeDefinitionIndex = 59131;
+inline static constexpr unsigned int AHDDADIAHOM_TypeDefinitionIndex = 60263;
 
 	class AHDDADIAHOM
 	{

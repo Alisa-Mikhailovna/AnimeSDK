@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int LightTargetType_TypeDefinitionIndex = 49737;
+	inline static constexpr unsigned int LightTargetType_TypeDefinitionIndex = 50599;
 
 	enum class LightTargetType : ::System::Int32
 	{

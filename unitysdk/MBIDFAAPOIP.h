@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareMissionCustomValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MBIDFAAPOIP_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C1790)
-#define MBIDFAAPOIP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0C17C0)
+#define MBIDFAAPOIP_CTOR_OFFSET UNITYSDK_OFFSET(0xC8844C0)
+#define MBIDFAAPOIP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8844F0)
 
-inline static constexpr unsigned int MBIDFAAPOIP_TypeDefinitionIndex = 53685;
+inline static constexpr unsigned int MBIDFAAPOIP_TypeDefinitionIndex = 54813;
 
 	class MBIDFAAPOIP
 	{

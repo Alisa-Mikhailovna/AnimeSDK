@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueWorkbenchReforgeGenFormulaConfig; }
 
-#define RPG_GAMECORE_ROGUEWORKBENCHREFORGEGENFORMULACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC58980)
-#define RPG_GAMECORE_ROGUEWORKBENCHREFORGEGENFORMULACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC58940)
+#define RPG_GAMECORE_ROGUEWORKBENCHREFORGEGENFORMULACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFFAE0)
+#define RPG_GAMECORE_ROGUEWORKBENCHREFORGEGENFORMULACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAFFAA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueWorkbenchReforgeGenFormulaConfig_TypeDefinitionIndex = 18189;
+	inline static constexpr unsigned int RogueWorkbenchReforgeGenFormulaConfig_TypeDefinitionIndex = 18809;
 
 	class RogueWorkbenchReforgeGenFormulaConfig : public ::RPG::GameCore::JsonConfig
 	{

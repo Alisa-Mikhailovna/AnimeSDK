@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BEABFKCFPNC_CCTOR_OFFSET UNITYSDK_OFFSET(0xB7BE5E0)
-#define BEABFKCFPNC_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0xF550)
+#define BEABFKCFPNC_CCTOR_OFFSET UNITYSDK_OFFSET(0xBEDA0C0)
+#define BEABFKCFPNC_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x12D70)
 
-inline static constexpr unsigned int BEABFKCFPNC_TypeDefinitionIndex = 58945;
+inline static constexpr unsigned int BEABFKCFPNC_TypeDefinitionIndex = 60076;
 
 	struct alignas(4) BEABFKCFPNC
 	{
@@ -12,7 +12,7 @@ inline static constexpr unsigned int BEABFKCFPNC_TypeDefinitionIndex = 58945;
 		::System::Int32 BOPJHFLNBKL; // 0x14
 		static ::BEABFKCFPNC* StaticGet_OJPLDOMGBHI()
 		{
-			return (::BEABFKCFPNC*)UnitySDK::FromName("", "BEABFKCFPNC")->GetStaticField(0x4A50);
+			return (::BEABFKCFPNC*)UnitySDK::FromName("", "BEABFKCFPNC")->GetStaticField(0xEA30);
 		}
 
 		static ::System::Void _cctor()

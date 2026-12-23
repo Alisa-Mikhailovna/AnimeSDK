@@ -4,9 +4,9 @@
 class HLJNBBHKKMI;
 class LPHINGPIEAJ;
 
-#define GLBCEELKHGM_EEHHLLEFEPI_OFFSET UNITYSDK_OFFSET(0x16A2C180)
+#define GLBCEELKHGM_EEHHLLEFEPI_OFFSET UNITYSDK_OFFSET(0x17548040)
 
-inline static constexpr unsigned int GLBCEELKHGM_TypeDefinitionIndex = 79984;
+inline static constexpr unsigned int GLBCEELKHGM_TypeDefinitionIndex = 81565;
 
 	class GLBCEELKHGM : public ::System::Object
 	{

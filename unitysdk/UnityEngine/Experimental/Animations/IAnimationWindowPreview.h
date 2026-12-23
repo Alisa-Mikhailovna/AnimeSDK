@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Experimental::Animations
 {
-	inline static constexpr unsigned int IAnimationWindowPreview_TypeDefinitionIndex = 5750;
+	inline static constexpr unsigned int IAnimationWindowPreview_TypeDefinitionIndex = 5763;
 
 	class IAnimationWindowPreview
 	{

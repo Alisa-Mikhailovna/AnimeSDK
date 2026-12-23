@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define FEOHEGOIEJC_CTOR_OFFSET UNITYSDK_OFFSET(0x16647B00)
-#define FEOHEGOIEJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16647A10)
+#define FEOHEGOIEJC_CTOR_OFFSET UNITYSDK_OFFSET(0x171703E0)
+#define FEOHEGOIEJC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x171702F0)
 
-inline static constexpr unsigned int FEOHEGOIEJC_TypeDefinitionIndex = 70545;
+inline static constexpr unsigned int FEOHEGOIEJC_TypeDefinitionIndex = 71747;
 
 	class FEOHEGOIEJC
 	{

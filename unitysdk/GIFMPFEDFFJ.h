@@ -3,16 +3,16 @@
 #include "unitysdk/FBAJLKHNLHH.h"
 namespace UnityEngine { class Animation; }
 
-#define GIFMPFEDFFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1696F7A0)
-#define GIFMPFEDFFJ_MPGLJNHHKDF_OFFSET UNITYSDK_OFFSET(0x1696F720)
-#define GIFMPFEDFFJ__ONBIND_OFFSET UNITYSDK_OFFSET(0x1696F670)
+#define GIFMPFEDFFJ_CTOR_OFFSET UNITYSDK_OFFSET(0x174C8260)
+#define GIFMPFEDFFJ_MPGLJNHHKDF_OFFSET UNITYSDK_OFFSET(0x174C81E0)
+#define GIFMPFEDFFJ__ONBIND_OFFSET UNITYSDK_OFFSET(0x174C8130)
 
-inline static constexpr unsigned int GIFMPFEDFFJ_TypeDefinitionIndex = 73838;
+inline static constexpr unsigned int GIFMPFEDFFJ_TypeDefinitionIndex = 75049;
 
 	class GIFMPFEDFFJ : public ::FBAJLKHNLHH
 	{
 	public:
-		::UnityEngine::Animation* KCOAILOHDND; // 0x70
+		::UnityEngine::Animation* KCOAILOHDND; // 0x78
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		// static const ::System::String* IIFENECAOBG; // 0x0
 		// static const ::System::String* CGNGHKIIGCM; // 0x0

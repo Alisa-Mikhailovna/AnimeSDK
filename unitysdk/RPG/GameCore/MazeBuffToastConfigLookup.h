@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MazeBuffToastConfigLookup; }
 namespace RPG::GameCore { class SingleMazeBuffToastConfig; }
 
-#define RPG_GAMECORE_MAZEBUFFTOASTCONFIGLOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA7D5B0)
-#define RPG_GAMECORE_MAZEBUFFTOASTCONFIGLOOKUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA7D4F0)
+#define RPG_GAMECORE_MAZEBUFFTOASTCONFIGLOOKUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F927A20)
+#define RPG_GAMECORE_MAZEBUFFTOASTCONFIGLOOKUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F927960)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MazeBuffToastConfigLookup_TypeDefinitionIndex = 17804;
+	inline static constexpr unsigned int MazeBuffToastConfigLookup_TypeDefinitionIndex = 18424;
 
 	class MazeBuffToastConfigLookup : public ::RPG::GameCore::JsonConfig
 	{

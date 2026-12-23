@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define DMNOGGFBJKH_CTOR_OFFSET UNITYSDK_OFFSET(0x10640BE0)
+#define DMNOGGFBJKH_CTOR_OFFSET UNITYSDK_OFFSET(0x11CCA930)
 
-inline static constexpr unsigned int DMNOGGFBJKH_TypeDefinitionIndex = 62656;
+inline static constexpr unsigned int DMNOGGFBJKH_TypeDefinitionIndex = 63817;
 
 	class DMNOGGFBJKH : public ::System::Exception
 	{

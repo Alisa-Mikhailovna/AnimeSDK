@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkMeteringFlags_TypeDefinitionIndex = 45837;
+inline static constexpr unsigned int AkMeteringFlags_TypeDefinitionIndex = 46665;
 
 	enum class AkMeteringFlags : ::System::Int32
 	{

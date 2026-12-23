@@ -6,24 +6,24 @@ class HJAGKKKFLBK;
 namespace RPG::Client::FateRin::Battle { class FateRinBattleHudHandCardViewModel; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HJAGKKKFLBK_CCTOR_OFFSET UNITYSDK_OFFSET(0x16C51360)
-#define HJAGKKKFLBK_COMPARE_OFFSET UNITYSDK_OFFSET(0x16C50AD0)
-#define HJAGKKKFLBK_CTOR_OFFSET UNITYSDK_OFFSET(0x16C51350)
-#define HJAGKKKFLBK_EMDGCFHHFGB_OFFSET UNITYSDK_OFFSET(0x16C51150)
+#define HJAGKKKFLBK_CCTOR_OFFSET UNITYSDK_OFFSET(0x177CD140)
+#define HJAGKKKFLBK_COMPARE_OFFSET UNITYSDK_OFFSET(0x177CC8B0)
+#define HJAGKKKFLBK_CTOR_OFFSET UNITYSDK_OFFSET(0x177CD130)
+#define HJAGKKKFLBK_EMDGCFHHFGB_OFFSET UNITYSDK_OFFSET(0x177CCF30)
 
-inline static constexpr unsigned int HJAGKKKFLBK_TypeDefinitionIndex = 83769;
+inline static constexpr unsigned int HJAGKKKFLBK_TypeDefinitionIndex = 85696;
 
 	class HJAGKKKFLBK : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinCardCasterSource, ::System::Int32>** StaticGet_HCIBEFAHKCO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinCardCasterSource, ::System::Int32>**)UnitySDK::FromName("", "HJAGKKKFLBK")->GetStaticField(0xF8D0);
-		}
-
 		static ::HJAGKKKFLBK** StaticGet_FMJPMFEDIJL()
 		{
-			return (::HJAGKKKFLBK**)UnitySDK::FromName("", "HJAGKKKFLBK")->GetStaticField(0xF8D8);
+			return (::HJAGKKKFLBK**)UnitySDK::FromName("", "HJAGKKKFLBK")->GetStaticField(0x5BA60);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinCardCasterSource, ::System::Int32>** StaticGet_HCIBEFAHKCO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FateRinCardCasterSource, ::System::Int32>**)UnitySDK::FromName("", "HJAGKKKFLBK")->GetStaticField(0x5BA68);
 		}
 
 		// static const ::System::Object CJOPNPHOMMM; // 0x0

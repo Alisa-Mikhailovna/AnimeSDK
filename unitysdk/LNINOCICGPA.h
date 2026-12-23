@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTeammate; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LNINOCICGPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC042ED0)
-#define LNINOCICGPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC042F00)
+#define LNINOCICGPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B0460)
+#define LNINOCICGPA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7B0490)
 
-inline static constexpr unsigned int LNINOCICGPA_TypeDefinitionIndex = 55860;
+inline static constexpr unsigned int LNINOCICGPA_TypeDefinitionIndex = 56989;
 
 	class LNINOCICGPA
 	{

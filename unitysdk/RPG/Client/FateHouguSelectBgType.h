@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FateHouguSelectBgType_TypeDefinitionIndex = 65527;
+	inline static constexpr unsigned int FateHouguSelectBgType_TypeDefinitionIndex = 66715;
 
 	enum class FateHouguSelectBgType : ::System::Int32
 	{

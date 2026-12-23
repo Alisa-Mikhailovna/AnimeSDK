@@ -5,10 +5,10 @@
 #include "unitysdk/System/ValueTuple_2.h"
 namespace RPG { template <typename T> class PoolList_1; }
 
-#define FIDPPKKDBJC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC31F50)
-#define FIDPPKKDBJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC31FB0)
+#define FIDPPKKDBJC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EAA2190)
+#define FIDPPKKDBJC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA21F0)
 
-inline static constexpr unsigned int FIDPPKKDBJC_TypeDefinitionIndex = 43256;
+inline static constexpr unsigned int FIDPPKKDBJC_TypeDefinitionIndex = 43904;
 
 	class FIDPPKKDBJC : public ::System::Object
 	{

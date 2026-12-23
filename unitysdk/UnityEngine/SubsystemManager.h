@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class String; }
 
-#define UNITYENGINE_SUBSYSTEMMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2074E280)
-#define UNITYENGINE_SUBSYSTEMMANAGER_INTERNAL_RELOADSUBSYSTEMSCOMPLETED_OFFSET UNITYSDK_OFFSET(0x2074E350)
-#define UNITYENGINE_SUBSYSTEMMANAGER_INTERNAL_RELOADSUBSYSTEMSSTARTED_OFFSET UNITYSDK_OFFSET(0x2074E2A0)
-#define UNITYENGINE_SUBSYSTEMMANAGER_REPORTSINGLESUBSYSTEMANALYTICS_OFFSET UNITYSDK_OFFSET(0x2074D720)
-#define UNITYENGINE_SUBSYSTEMMANAGER_STATICCONSTRUCTSCRIPTINGCLASSMAP_OFFSET UNITYSDK_OFFSET(0x2074E290)
+#define UNITYENGINE_SUBSYSTEMMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x21645040)
+#define UNITYENGINE_SUBSYSTEMMANAGER_INTERNAL_RELOADSUBSYSTEMSCOMPLETED_OFFSET UNITYSDK_OFFSET(0x21645110)
+#define UNITYENGINE_SUBSYSTEMMANAGER_INTERNAL_RELOADSUBSYSTEMSSTARTED_OFFSET UNITYSDK_OFFSET(0x21645060)
+#define UNITYENGINE_SUBSYSTEMMANAGER_REPORTSINGLESUBSYSTEMANALYTICS_OFFSET UNITYSDK_OFFSET(0x216444E0)
+#define UNITYENGINE_SUBSYSTEMMANAGER_STATICCONSTRUCTSCRIPTINGCLASSMAP_OFFSET UNITYSDK_OFFSET(0x21645050)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int SubsystemManager_TypeDefinitionIndex = 5838;
+	inline static constexpr unsigned int SubsystemManager_TypeDefinitionIndex = 5851;
 
 	class SubsystemManager : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet_reloadSubsytemsCompleted()
+		static ::System::Action** StaticGet_reloadSubsytemsStarted()
 		{
 			return (::System::Action**)UnitySDK::FromName("UnityEngine", "SubsystemManager")->GetStaticField(0x3D0);
 		}
 
-		static ::System::Action** StaticGet_reloadSubsytemsStarted()
+		static ::System::Action** StaticGet_reloadSubsytemsCompleted()
 		{
 			return (::System::Action**)UnitySDK::FromName("UnityEngine", "SubsystemManager")->GetStaticField(0x3D8);
 		}

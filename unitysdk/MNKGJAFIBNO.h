@@ -3,10 +3,10 @@
 class GIKHELDPFIA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNKGJAFIBNO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2CE530)
-#define MNKGJAFIBNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2CE560)
+#define MNKGJAFIBNO_CTOR_OFFSET UNITYSDK_OFFSET(0xCA65930)
+#define MNKGJAFIBNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA65960)
 
-inline static constexpr unsigned int MNKGJAFIBNO_TypeDefinitionIndex = 53980;
+inline static constexpr unsigned int MNKGJAFIBNO_TypeDefinitionIndex = 55109;
 
 	class MNKGJAFIBNO
 	{

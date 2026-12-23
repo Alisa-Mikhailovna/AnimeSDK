@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByChangeValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLEGFJKLMBF_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB64C0)
-#define HLEGFJKLMBF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CB65A0)
+#define HLEGFJKLMBF_CTOR_OFFSET UNITYSDK_OFFSET(0x17833710)
+#define HLEGFJKLMBF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178337F0)
 
-inline static constexpr unsigned int HLEGFJKLMBF_TypeDefinitionIndex = 56604;
+inline static constexpr unsigned int HLEGFJKLMBF_TypeDefinitionIndex = 57733;
 
 	class HLEGFJKLMBF
 	{

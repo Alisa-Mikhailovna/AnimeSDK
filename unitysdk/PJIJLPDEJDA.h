@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowBattleAvatarPanel; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PJIJLPDEJDA_CTOR_OFFSET UNITYSDK_OFFSET(0xCBB3F40)
-#define PJIJLPDEJDA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBB3F70)
+#define PJIJLPDEJDA_CTOR_OFFSET UNITYSDK_OFFSET(0xD3D14C0)
+#define PJIJLPDEJDA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3D14F0)
 
-inline static constexpr unsigned int PJIJLPDEJDA_TypeDefinitionIndex = 59870;
+inline static constexpr unsigned int PJIJLPDEJDA_TypeDefinitionIndex = 61004;
 
 	class PJIJLPDEJDA
 	{

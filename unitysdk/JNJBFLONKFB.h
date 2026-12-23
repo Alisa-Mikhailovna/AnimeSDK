@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetNpcExists; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JNJBFLONKFB_CTOR_OFFSET UNITYSDK_OFFSET(0xBAB0410)
-#define JNJBFLONKFB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAB0440)
+#define JNJBFLONKFB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A1940)
+#define JNJBFLONKFB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1A1970)
 
-inline static constexpr unsigned int JNJBFLONKFB_TypeDefinitionIndex = 55893;
+inline static constexpr unsigned int JNJBFLONKFB_TypeDefinitionIndex = 57022;
 
 	class JNJBFLONKFB
 	{

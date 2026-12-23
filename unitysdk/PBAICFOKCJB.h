@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RemoveFateHougu; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PBAICFOKCJB_CTOR_OFFSET UNITYSDK_OFFSET(0xC8E3310)
-#define PBAICFOKCJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8E3340)
+#define PBAICFOKCJB_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F06C0)
+#define PBAICFOKCJB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0F06F0)
 
-inline static constexpr unsigned int PBAICFOKCJB_TypeDefinitionIndex = 56488;
+inline static constexpr unsigned int PBAICFOKCJB_TypeDefinitionIndex = 57617;
 
 	class PBAICFOKCJB
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int ChenLingBattleMessage_TypeDefinitionIndex = 78564;
+	inline static constexpr unsigned int ChenLingBattleMessage_TypeDefinitionIndex = 79809;
 
 	enum class ChenLingBattleMessage : ::System::Int32
 	{

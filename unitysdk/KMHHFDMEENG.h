@@ -5,11 +5,11 @@ namespace RPG::Client { class CommonActivityLightConeRewardData; }
 namespace RPG::Client { class CommonActivityLightConeRewardGroup; }
 namespace RPG::GameCore { class MusicRhythmOpticalRow; }
 
-#define KMHHFDMEENG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBDA28B0)
-#define KMHHFDMEENG_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA2DF0)
-#define KMHHFDMEENG_NBBMINIOAIP_OFFSET UNITYSDK_OFFSET(0xBDA2CC0)
+#define KMHHFDMEENG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC4A8B30)
+#define KMHHFDMEENG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A9070)
+#define KMHHFDMEENG_NBBMINIOAIP_OFFSET UNITYSDK_OFFSET(0xC4A8F40)
 
-inline static constexpr unsigned int KMHHFDMEENG_TypeDefinitionIndex = 63218;
+inline static constexpr unsigned int KMHHFDMEENG_TypeDefinitionIndex = 64396;
 
 	class KMHHFDMEENG : public ::System::Object
 	{

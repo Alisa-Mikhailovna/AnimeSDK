@@ -8,20 +8,20 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDBAB50)
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDBA160)
-#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT_REQUESTABTESTCONFIG_OFFSET UNITYSDK_OFFSET(0x1CDBA170)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6A80)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6090)
+#define MIHOYO_SDK_BASE_ABTESTPLATFORM_ABTESTCLIENT_REQUESTABTESTCONFIG_OFFSET UNITYSDK_OFFSET(0x1DBD60A0)
 
 namespace MiHoYo::SDK::Base::ABTestPlatform
 {
-	inline static constexpr unsigned int ABTestClient_TypeDefinitionIndex = 8864;
+	inline static constexpr unsigned int ABTestClient_TypeDefinitionIndex = 8971;
 
 	class ABTestClient : public ::System::Object
 	{
 	public:
 		static ::MiHoYo::SDK::Base::ABTestPlatform::ABTestClient** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::Base::ABTestPlatform::ABTestClient**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "ABTestClient")->GetStaticField(0xC310);
+			return (::MiHoYo::SDK::Base::ABTestPlatform::ABTestClient**)UnitySDK::FromName("MiHoYo.SDK.Base.ABTestPlatform", "ABTestClient")->GetStaticField(0x206B0);
 		}
 
 		::System::Void _ctor()

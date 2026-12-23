@@ -4,9 +4,9 @@
 namespace System { class Object; }
 namespace System::Collections { class LowLevelComparer; }
 
-#define SYSTEM_COLLECTIONS_LOWLEVELCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D252400)
-#define SYSTEM_COLLECTIONS_LOWLEVELCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0x1D252140)
-#define SYSTEM_COLLECTIONS_LOWLEVELCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D252130)
+#define SYSTEM_COLLECTIONS_LOWLEVELCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E0903C0)
+#define SYSTEM_COLLECTIONS_LOWLEVELCOMPARER_COMPARE_OFFSET UNITYSDK_OFFSET(0x1E090100)
+#define SYSTEM_COLLECTIONS_LOWLEVELCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0900F0)
 
 namespace System::Collections
 {
@@ -17,7 +17,7 @@ namespace System::Collections
 	public:
 		static ::System::Collections::LowLevelComparer** StaticGet_Default()
 		{
-			return (::System::Collections::LowLevelComparer**)UnitySDK::FromName("System.Collections", "LowLevelComparer")->GetStaticField(0xD560);
+			return (::System::Collections::LowLevelComparer**)UnitySDK::FromName("System.Collections", "LowLevelComparer")->GetStaticField(0x6D90);
 		}
 
 		::System::Void _ctor()

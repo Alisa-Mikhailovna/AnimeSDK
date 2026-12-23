@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertGamepadRevealMode_TypeDefinitionIndex = 77149;
+	inline static constexpr unsigned int ComicDessertGamepadRevealMode_TypeDefinitionIndex = 78393;
 
 	enum class ComicDessertGamepadRevealMode : ::System::Int32
 	{

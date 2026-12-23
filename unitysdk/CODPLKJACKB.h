@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define CODPLKJACKB_CTOR_OFFSET UNITYSDK_OFFSET(0xE5FFC60)
+#define CODPLKJACKB_CTOR_OFFSET UNITYSDK_OFFSET(0xF00A590)
 
-inline static constexpr unsigned int CODPLKJACKB_TypeDefinitionIndex = 66307;
+inline static constexpr unsigned int CODPLKJACKB_TypeDefinitionIndex = 67495;
 
 	class CODPLKJACKB : public ::System::Object
 	{

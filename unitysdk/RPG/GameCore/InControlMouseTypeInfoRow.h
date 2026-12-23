@@ -5,18 +5,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class InControlMouseTypeInfoRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_INCONTROLMOUSETYPEINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E999200)
-#define RPG_GAMECORE_INCONTROLMOUSETYPEINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E998C20)
+#define RPG_GAMECORE_INCONTROLMOUSETYPEINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F872B80)
+#define RPG_GAMECORE_INCONTROLMOUSETYPEINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8725A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InControlMouseTypeInfoRow_TypeDefinitionIndex = 13976;
+	inline static constexpr unsigned int InControlMouseTypeInfoRow_TypeDefinitionIndex = 14342;
 
 	class InControlMouseTypeInfoRow : public ::System::Object
 	{
 	public:
-		::System::String* iconForMouse; // 0x10
-		::System::String* controlType; // 0x18
+		::System::String* controlType; // 0x10
+		::System::String* iconForMouse; // 0x18
 		::System::Boolean isSettingMouseType; // 0x20
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int MinimumQueue_1_TypeDefinitionIndex = 39589;
+	inline static constexpr unsigned int MinimumQueue_1_TypeDefinitionIndex = 40248;
 
 	template <typename T>
 	class MinimumQueue_1 : public ::System::Object

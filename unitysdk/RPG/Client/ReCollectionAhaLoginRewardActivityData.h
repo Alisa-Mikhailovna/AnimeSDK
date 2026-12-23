@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/DailyLoginRewardActivityData.h"
 
-#define RPG_CLIENT_RECOLLECTIONAHALOGINREWARDACTIVITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE8BB820)
-#define RPG_CLIENT_RECOLLECTIONAHALOGINREWARDACTIVITYDATA_GET_ISDISPLAY_OFFSET UNITYSDK_OFFSET(0xE8BB830)
+#define RPG_CLIENT_RECOLLECTIONAHALOGINREWARDACTIVITYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF271D30)
+#define RPG_CLIENT_RECOLLECTIONAHALOGINREWARDACTIVITYDATA_GET_ISDISPLAY_OFFSET UNITYSDK_OFFSET(0xF271D40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ReCollectionAhaLoginRewardActivityData_TypeDefinitionIndex = 63056;
+	inline static constexpr unsigned int ReCollectionAhaLoginRewardActivityData_TypeDefinitionIndex = 64234;
 
 	class ReCollectionAhaLoginRewardActivityData : public ::RPG::Client::DailyLoginRewardActivityData
 	{

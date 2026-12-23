@@ -4,12 +4,12 @@
 class LPHCHEJEMPD;
 namespace RPG::Client { class MatchThreeGameOpponent; }
 
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE7D30)
-#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS41_0___UPDATEROYALEPLAYERREALTIMEDATA_B__0_OFFSET UNITYSDK_OFFSET(0xDFEFBA0)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS41_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE9A9680)
+#define RPG_CLIENT_MATCHTHREEGAME___C__DISPLAYCLASS41_0___UPDATEROYALEPLAYERREALTIMEDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE9B14A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass41_0_TypeDefinitionIndex = 67871;
+	inline static constexpr unsigned int MatchThreeGame___c__DisplayClass41_0_TypeDefinitionIndex = 69063;
 
 	class MatchThreeGame___c__DisplayClass41_0 : public ::System::Object
 	{

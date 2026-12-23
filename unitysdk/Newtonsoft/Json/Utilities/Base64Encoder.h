@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 namespace System::IO { class TextWriter; }
 
-#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D58C5B0)
-#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_ENCODE_OFFSET UNITYSDK_OFFSET(0x1D58C620)
-#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_FLUSH_OFFSET UNITYSDK_OFFSET(0x1D58CB30)
-#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_WRITECHARS_OFFSET UNITYSDK_OFFSET(0x1D58CA80)
+#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3CB860)
+#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_ENCODE_OFFSET UNITYSDK_OFFSET(0x1E3CB8D0)
+#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_FLUSH_OFFSET UNITYSDK_OFFSET(0x1E3CBDE0)
+#define NEWTONSOFT_JSON_UTILITIES_BASE64ENCODER_WRITECHARS_OFFSET UNITYSDK_OFFSET(0x1E3CBD30)
 
 namespace Newtonsoft::Json::Utilities
 {
-	inline static constexpr unsigned int Base64Encoder_TypeDefinitionIndex = 9639;
+	inline static constexpr unsigned int Base64Encoder_TypeDefinitionIndex = 9768;
 
 	class Base64Encoder : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Char>* _charsLine; // 0x10
-		::Il2CppArray<::System::Byte>* _leftOverBytes; // 0x18
+		::Il2CppArray<::System::Byte>* _leftOverBytes; // 0x10
+		::Il2CppArray<::System::Char>* _charsLine; // 0x18
 		::System::IO::TextWriter* _writer; // 0x20
 		::System::Int32 _leftOverBytesCount; // 0x28
 		::System::Void _ctor(::System::IO::TextWriter* a1)

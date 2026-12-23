@@ -5,11 +5,11 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine::UI { class SmoothMask; }
 
-#define UNITYENGINE_UI_SMOOTHMASKMATERIAL_MATENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x208041B0)
+#define UNITYENGINE_UI_SMOOTHMASKMATERIAL_MATENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x216FAF10)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int SmoothMaskMaterial_MatEntry_TypeDefinitionIndex = 6869;
+	inline static constexpr unsigned int SmoothMaskMaterial_MatEntry_TypeDefinitionIndex = 6882;
 
 	class SmoothMaskMaterial_MatEntry : public ::System::Object
 	{

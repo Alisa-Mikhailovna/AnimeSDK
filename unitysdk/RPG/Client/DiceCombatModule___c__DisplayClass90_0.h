@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS90_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD6842F0)
-#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS90_0__BUYMULTISHOPGOODS_B__0_OFFSET UNITYSDK_OFFSET(0xD687460)
+#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS90_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDF2BC10)
+#define RPG_CLIENT_DICECOMBATMODULE___C__DISPLAYCLASS90_0__BUYMULTISHOPGOODS_B__0_OFFSET UNITYSDK_OFFSET(0xDF2E960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DiceCombatModule___c__DisplayClass90_0_TypeDefinitionIndex = 65002;
+	inline static constexpr unsigned int DiceCombatModule___c__DisplayClass90_0_TypeDefinitionIndex = 66186;
 
 	class DiceCombatModule___c__DisplayClass90_0 : public ::System::Object
 	{

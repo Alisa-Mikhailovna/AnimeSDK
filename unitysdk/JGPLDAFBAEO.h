@@ -4,10 +4,10 @@
 class HKOJMGEMDNN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JGPLDAFBAEO_CTOR_OFFSET UNITYSDK_OFFSET(0xB9C7590)
-#define JGPLDAFBAEO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB9C7500)
+#define JGPLDAFBAEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AD1B0)
+#define JGPLDAFBAEO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0AD120)
 
-inline static constexpr unsigned int JGPLDAFBAEO_TypeDefinitionIndex = 59908;
+inline static constexpr unsigned int JGPLDAFBAEO_TypeDefinitionIndex = 61044;
 
 	class JGPLDAFBAEO : public ::System::Object
 	{

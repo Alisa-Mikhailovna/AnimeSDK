@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TryAsyncLoadUI; }
 
-#define DDEACCFDMFH_CTOR_OFFSET UNITYSDK_OFFSET(0xEE1BC60)
-#define DDEACCFDMFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEE1BC90)
+#define DDEACCFDMFH_CTOR_OFFSET UNITYSDK_OFFSET(0xFB60930)
+#define DDEACCFDMFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFB60960)
 
-inline static constexpr unsigned int DDEACCFDMFH_TypeDefinitionIndex = 54618;
+inline static constexpr unsigned int DDEACCFDMFH_TypeDefinitionIndex = 55747;
 
 	class DDEACCFDMFH
 	{

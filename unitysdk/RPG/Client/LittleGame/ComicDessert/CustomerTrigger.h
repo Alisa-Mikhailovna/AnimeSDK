@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int CustomerTrigger_TypeDefinitionIndex = 79844;
+	inline static constexpr unsigned int CustomerTrigger_TypeDefinitionIndex = 81425;
 
 	enum class CustomerTrigger : ::System::Int32
 	{

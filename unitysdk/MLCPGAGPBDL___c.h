@@ -4,18 +4,18 @@
 class MLCPGAGPBDL;
 namespace System { class Object; }
 
-#define MLCPGAGPBDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDB6DC0)
-#define MLCPGAGPBDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDB6DF0)
-#define MLCPGAGPBDL___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FDB6E00)
+#define MLCPGAGPBDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C9A490)
+#define MLCPGAGPBDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C9A4C0)
+#define MLCPGAGPBDL___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20C9A4D0)
 
-inline static constexpr unsigned int MLCPGAGPBDL___c_TypeDefinitionIndex = 29472;
+inline static constexpr unsigned int MLCPGAGPBDL___c_TypeDefinitionIndex = 30232;
 
 	class MLCPGAGPBDL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5D690);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BF80);
 		}
 
 		static ::System::Void _cctor()

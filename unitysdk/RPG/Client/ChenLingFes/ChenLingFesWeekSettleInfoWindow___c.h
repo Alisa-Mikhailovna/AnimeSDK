@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESWEEKSETTLEINFOWINDOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD42FDD0)
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESWEEKSETTLEINFOWINDOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD42FE10)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESWEEKSETTLEINFOWINDOW___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD1CFC0)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESWEEKSETTLEINFOWINDOW___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDD1D000)
 
 namespace RPG::Client::ChenLingFes
 {
-	inline static constexpr unsigned int ChenLingFesWeekSettleInfoWindow___c_TypeDefinitionIndex = 84130;
+	inline static constexpr unsigned int ChenLingFesWeekSettleInfoWindow___c_TypeDefinitionIndex = 86790;
 
 	class ChenLingFesWeekSettleInfoWindow___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ChenLingFes", "<>c")->GetStaticField(0x6AA10);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ChenLingFes", "<>c")->GetStaticField(0xEFE0);
 		}
 
 		static ::System::Void _cctor()

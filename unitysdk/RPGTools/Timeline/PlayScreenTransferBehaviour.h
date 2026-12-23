@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/ScreenTransferType.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define RPGTOOLS_TIMELINE_PLAYSCREENTRANSFERBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EFFF0)
+#define RPGTOOLS_TIMELINE_PLAYSCREENTRANSFERBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFDC5C50)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PlayScreenTransferBehaviour_TypeDefinitionIndex = 49253;
+	inline static constexpr unsigned int PlayScreenTransferBehaviour_TypeDefinitionIndex = 50113;
 
 	class PlayScreenTransferBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

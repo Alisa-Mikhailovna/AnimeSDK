@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ServerEffectSourceType_TypeDefinitionIndex = 17678;
+	inline static constexpr unsigned int ServerEffectSourceType_TypeDefinitionIndex = 18298;
 
 	enum class ServerEffectSourceType : ::System::Int32
 	{

@@ -4,15 +4,15 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define KHDHPOKJFDP_CTOR_OFFSET UNITYSDK_OFFSET(0xBC93230)
+#define KHDHPOKJFDP_CTOR_OFFSET UNITYSDK_OFFSET(0xC384F40)
 
-inline static constexpr unsigned int KHDHPOKJFDP_TypeDefinitionIndex = 56804;
+inline static constexpr unsigned int KHDHPOKJFDP_TypeDefinitionIndex = 57933;
 
 	class KHDHPOKJFDP : public ::System::Object
 	{
 	public:
-		::System::String* CDEEHGCEOKN; // 0x10
-		::System::String* GFNAPNFFGPJ; // 0x18
+		::System::String* GFNAPNFFGPJ; // 0x10
+		::System::String* CDEEHGCEOKN; // 0x18
 		::RPG::GameCore::BattleScreenEffectType DLMINHHKKMK; // 0x20
 		::System::Boolean GNDCCBNILML; // 0x24
 		::System::Byte _padding0[0x3];

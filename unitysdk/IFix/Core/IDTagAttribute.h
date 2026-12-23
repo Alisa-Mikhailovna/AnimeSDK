@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define IFIX_CORE_IDTAGATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB473B0)
+#define IFIX_CORE_IDTAGATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9629E0)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int IDTagAttribute_TypeDefinitionIndex = 7111;
+	inline static constexpr unsigned int IDTagAttribute_TypeDefinitionIndex = 7124;
 
 	class IDTagAttribute : public ::System::Attribute
 	{

@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_GAMECORE_PROJECTILECURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xF220C90)
+#define RPG_GAMECORE_PROJECTILECURVE_CTOR_OFFSET UNITYSDK_OFFSET(0xFBE8540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProjectileCurve_TypeDefinitionIndex = 55917;
+	inline static constexpr unsigned int ProjectileCurve_TypeDefinitionIndex = 57046;
 
 	class ProjectileCurve : public ::System::Object
 	{

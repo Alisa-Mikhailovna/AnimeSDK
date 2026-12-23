@@ -6,29 +6,29 @@ class NOEOAMBCKHB;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define EJJDGONFDOC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x164286F0)
-#define EJJDGONFDOC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16428730)
-#define EJJDGONFDOC___C___INITDEVICEABILITIES_B__30_0_OFFSET UNITYSDK_OFFSET(0x16428780)
-#define EJJDGONFDOC___C___LOADRECIPES_B__27_0_OFFSET UNITYSDK_OFFSET(0x16428740)
+#define EJJDGONFDOC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16EE7200)
+#define EJJDGONFDOC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16EE7240)
+#define EJJDGONFDOC___C___INITDEVICEABILITIES_B__30_0_OFFSET UNITYSDK_OFFSET(0x16EE7290)
+#define EJJDGONFDOC___C___LOADRECIPES_B__27_0_OFFSET UNITYSDK_OFFSET(0x16EE7250)
 
-inline static constexpr unsigned int EJJDGONFDOC___c_TypeDefinitionIndex = 79875;
+inline static constexpr unsigned int EJJDGONFDOC___c_TypeDefinitionIndex = 81456;
 
 	class EJJDGONFDOC___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::FNFNBEENNKI*>** StaticGet___9__30_0()
 		{
-			return (::System::Comparison_1<::FNFNBEENNKI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D450);
+			return (::System::Comparison_1<::FNFNBEENNKI*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78930);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D458);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78938);
 		}
 
 		static ::System::Comparison_1<::NOEOAMBCKHB*>** StaticGet___9__27_0()
 		{
-			return (::System::Comparison_1<::NOEOAMBCKHB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D460);
+			return (::System::Comparison_1<::NOEOAMBCKHB*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78940);
 		}
 
 		static ::System::Void _cctor()

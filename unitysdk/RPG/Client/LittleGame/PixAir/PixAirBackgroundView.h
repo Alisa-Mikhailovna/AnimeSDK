@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/PixAir/BasePixAirView.h"
 
-#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRBACKGROUNDVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE8140)
+#define RPG_CLIENT_LITTLEGAME_PIXAIR_PIXAIRBACKGROUNDVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A9160)
 
 namespace RPG::Client::LittleGame::PixAir
 {
-	inline static constexpr unsigned int PixAirBackgroundView_TypeDefinitionIndex = 79652;
+	inline static constexpr unsigned int PixAirBackgroundView_TypeDefinitionIndex = 81233;
 
 	class PixAirBackgroundView : public ::RPG::Client::LittleGame::PixAir::BasePixAirView
 	{

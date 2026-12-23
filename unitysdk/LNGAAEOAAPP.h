@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LNGAAEOAAPP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E31A2B0)
-#define LNGAAEOAAPP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E31A880)
-#define LNGAAEOAAPP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E31A420)
-#define LNGAAEOAAPP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E319D20)
-#define LNGAAEOAAPP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E319FB0)
-#define LNGAAEOAAPP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E31A4C0)
-#define LNGAAEOAAPP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E31A510)
-#define LNGAAEOAAPP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E31A2F0)
-#define LNGAAEOAAPP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E319F50)
-#define LNGAAEOAAPP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E31A120)
-#define LNGAAEOAAPP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E31A380)
-#define LNGAAEOAAPP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E319CA0)
+#define LNGAAEOAAPP_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1AB830)
+#define LNGAAEOAAPP_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1ABE00)
+#define LNGAAEOAAPP_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1AB9A0)
+#define LNGAAEOAAPP_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1AB2A0)
+#define LNGAAEOAAPP_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1AB530)
+#define LNGAAEOAAPP_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1ABA40)
+#define LNGAAEOAAPP_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1ABA90)
+#define LNGAAEOAAPP_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1AB870)
+#define LNGAAEOAAPP_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1AB4D0)
+#define LNGAAEOAAPP_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1AB6A0)
+#define LNGAAEOAAPP_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1AB900)
+#define LNGAAEOAAPP_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1AB220)
 
-inline static constexpr unsigned int LNGAAEOAAPP_TypeDefinitionIndex = 14852;
+inline static constexpr unsigned int LNGAAEOAAPP_TypeDefinitionIndex = 15220;
 
 	class LNGAAEOAAPP : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueCommonDialogueRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueCommonDialogueRow*>**)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0x36750);
-		}
-
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0x36758);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0x40990);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueCommonDialogueRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueCommonDialogueRow*>**)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0x40998);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0x36760);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0xBA70);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0x409A0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0xBA71);
+			return (::System::Byte*)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0xEF30);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "LNGAAEOAAPP")->GetStaticField(0xEF31);
 		}
 
 		static ::System::Void _cctor()

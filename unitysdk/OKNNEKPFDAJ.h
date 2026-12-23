@@ -4,15 +4,15 @@
 class DKFLMHICIJG;
 namespace System { class String; }
 
-#define OKNNEKPFDAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC7EBF70)
+#define OKNNEKPFDAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCFE5F80)
 
-inline static constexpr unsigned int OKNNEKPFDAJ_TypeDefinitionIndex = 78275;
+inline static constexpr unsigned int OKNNEKPFDAJ_TypeDefinitionIndex = 79520;
 
 	class OKNNEKPFDAJ : public ::ILEDHBPJGFC
 	{
 	public:
-		::DKFLMHICIJG* FOFKAOELGPN; // 0x30
-		::System::String* BDNCADKJKAO; // 0x38
+		::System::String* BDNCADKJKAO; // 0x30
+		::DKFLMHICIJG* FOFKAOELGPN; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OKNNEKPFDAJ_CTOR_OFFSET))(this);

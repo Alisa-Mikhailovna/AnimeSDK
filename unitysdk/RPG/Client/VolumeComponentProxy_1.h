@@ -9,7 +9,7 @@ namespace UnityEngine::Rendering { class VolumeProxy; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VolumeComponentProxy_1_TypeDefinitionIndex = 75132;
+	inline static constexpr unsigned int VolumeComponentProxy_1_TypeDefinitionIndex = 76359;
 
 	template <typename T>
 	class VolumeComponentProxy_1 : public ::UnityEngine::MonoBehaviour

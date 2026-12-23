@@ -5,21 +5,21 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xE2B3890)
-#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_GETITEM_OFFSET UNITYSDK_OFFSET(0xE2B38F0)
-#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_HIDEUNUSEDITEMS_OFFSET UNITYSDK_OFFSET(0xE2B3B90)
-#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_RESETUSEDCOUNT_OFFSET UNITYSDK_OFFSET(0xE2B38A0)
-#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL__SETITEMACTIVE_OFFSET UNITYSDK_OFFSET(0xE2B3ED0)
+#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xEC686F0)
+#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_GETITEM_OFFSET UNITYSDK_OFFSET(0xEC68750)
+#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_HIDEUNUSEDITEMS_OFFSET UNITYSDK_OFFSET(0xEC689F0)
+#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL_RESETUSEDCOUNT_OFFSET UNITYSDK_OFFSET(0xEC68700)
+#define RPG_CLIENT_MONOROGUEHEXCHESSBOARD_ITEMPOOL__SETITEMACTIVE_OFFSET UNITYSDK_OFFSET(0xEC68D30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoRogueHexChessBoard_ItemPool_TypeDefinitionIndex = 70875;
+	inline static constexpr unsigned int MonoRogueHexChessBoard_ItemPool_TypeDefinitionIndex = 72078;
 
 	class MonoRogueHexChessBoard_ItemPool : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* _Prefab; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* _ItemList; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* _ItemList; // 0x10
+		::UnityEngine::GameObject* _Prefab; // 0x18
 		::System::Int32 _UsedCount; // 0x20
 		::System::Void _ctor(::UnityEngine::GameObject* a1)
 		{

@@ -7,22 +7,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournHexRow; }
 
-#define RPG_GAMECORE_ROGUETOURNHEXROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4F750)
-#define RPG_GAMECORE_ROGUETOURNHEXROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC4F4B0)
+#define RPG_GAMECORE_ROGUETOURNHEXROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF68B0)
+#define RPG_GAMECORE_ROGUETOURNHEXROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF6610)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournHexRow_TypeDefinitionIndex = 15181;
+	inline static constexpr unsigned int RogueTournHexRow_TypeDefinitionIndex = 15549;
 
 	class RogueTournHexRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::AvatarBaseType>* AvatarType; // 0x10
-		::Il2CppArray<::System::UInt32>* ExtraEffect; // 0x18
+		::Il2CppArray<::System::UInt32>* ExtraEffect; // 0x10
+		::Il2CppArray<::RPG::GameCore::AvatarBaseType>* AvatarType; // 0x18
 		::Il2CppArray<::RPG::GameCore::AttackDamageType>* AvatarDamageType; // 0x20
 		::System::UInt32 MazeBuffID; // 0x28
-		::System::UInt32 DisplayID; // 0x2C
-		::RPG::GameCore::RogueTournMode TournMode; // 0x30
+		::RPG::GameCore::RogueTournMode TournMode; // 0x2C
+		::System::UInt32 DisplayID; // 0x30
 		::System::UInt32 HexID; // 0x34
 		::System::Void _ctor()
 		{

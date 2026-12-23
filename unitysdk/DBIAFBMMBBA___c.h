@@ -6,23 +6,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define DBIAFBMMBBA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB867F0)
-#define DBIAFBMMBBA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEB86830)
-#define DBIAFBMMBBA___C___CREATESNAPSHOT_B__31_1_OFFSET UNITYSDK_OFFSET(0xEB86840)
+#define DBIAFBMMBBA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF5D70F0)
+#define DBIAFBMMBBA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D7130)
+#define DBIAFBMMBBA___C___CREATESNAPSHOT_B__31_1_OFFSET UNITYSDK_OFFSET(0xF5D7140)
 
-inline static constexpr unsigned int DBIAFBMMBBA___c_TypeDefinitionIndex = 82332;
+inline static constexpr unsigned int DBIAFBMMBBA___c_TypeDefinitionIndex = 84243;
 
 	class DBIAFBMMBBA___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::RPG::Client::MechCraft::MechCraftAttributeType, ::System::Int32>, ::RPG::Client::MechCraft::MechCraftAttributeType>** StaticGet___9__31_1()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::RPG::Client::MechCraft::MechCraftAttributeType, ::System::Int32>, ::RPG::Client::MechCraft::MechCraftAttributeType>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D2C0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D2C8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20090);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::RPG::Client::MechCraft::MechCraftAttributeType, ::System::Int32>, ::RPG::Client::MechCraft::MechCraftAttributeType>** StaticGet___9__31_1()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::RPG::Client::MechCraft::MechCraftAttributeType, ::System::Int32>, ::RPG::Client::MechCraft::MechCraftAttributeType>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20098);
 		}
 
 		static ::System::Void _cctor()

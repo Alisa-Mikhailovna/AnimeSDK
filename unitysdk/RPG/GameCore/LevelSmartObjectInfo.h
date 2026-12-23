@@ -6,13 +6,13 @@ namespace RPG::GameCore { class LevelSmartObjectCommonPointInfo; }
 namespace RPG::GameCore { class LevelSmartObjectInfo; }
 namespace RPG::GameCore { class LevelSmartObjectSlotInfo; }
 
-#define RPG_GAMECORE_LEVELSMARTOBJECTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA0F280)
-#define RPG_GAMECORE_LEVELSMARTOBJECTINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1EA0F290)
-#define RPG_GAMECORE_LEVELSMARTOBJECTINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA0F250)
+#define RPG_GAMECORE_LEVELSMARTOBJECTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8AEEE0)
+#define RPG_GAMECORE_LEVELSMARTOBJECTINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F8AEEF0)
+#define RPG_GAMECORE_LEVELSMARTOBJECTINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8B8F90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelSmartObjectInfo_TypeDefinitionIndex = 17540;
+	inline static constexpr unsigned int LevelSmartObjectInfo_TypeDefinitionIndex = 18159;
 
 	class LevelSmartObjectInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

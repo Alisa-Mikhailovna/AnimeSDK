@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_GAMECORE_GRIDFIGHTGUIDETALKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF1CA4A0)
+#define RPG_GAMECORE_GRIDFIGHTGUIDETALKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFB488B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightGuideTalkConfig_TypeDefinitionIndex = 54752;
+	inline static constexpr unsigned int GridFightGuideTalkConfig_TypeDefinitionIndex = 55881;
 
 	class GridFightGuideTalkConfig : public ::System::Object
 	{

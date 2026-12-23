@@ -7,31 +7,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDBE4130)
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDBE4170)
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__GETRICHTEXTMODIFIERS_B__23_0_OFFSET UNITYSDK_OFFSET(0xDBE4180)
-#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__GETRICHTEXTMODIFIERS_B__23_1_OFFSET UNITYSDK_OFFSET(0xDBE4220)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE504BD0)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE504C10)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__GETRICHTEXTMODIFIERS_B__23_0_OFFSET UNITYSDK_OFFSET(0xE504C20)
+#define RPG_CLIENT_GRIDFIGHTMODIFIERINFO___C__GETRICHTEXTMODIFIERS_B__23_1_OFFSET UNITYSDK_OFFSET(0xE504CC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightModifierInfo___c_TypeDefinitionIndex = 66663;
+	inline static constexpr unsigned int GridFightModifierInfo___c_TypeDefinitionIndex = 67855;
 
 	class GridFightModifierInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Predicate_1<::RPG::Client::GridFightGameModifier*>** StaticGet___9__23_0()
-		{
-			return (::System::Predicate_1<::RPG::Client::GridFightGameModifier*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x725D0);
-		}
-
 		static ::System::Func_2<::RPG::Client::GridFightGameModifier*, ::BLCOAJAODFE*>** StaticGet___9__23_1()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightGameModifier*, ::BLCOAJAODFE*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x725D8);
+			return (::System::Func_2<::RPG::Client::GridFightGameModifier*, ::BLCOAJAODFE*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE530);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x725E0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE538);
+		}
+
+		static ::System::Predicate_1<::RPG::Client::GridFightGameModifier*>** StaticGet___9__23_0()
+		{
+			return (::System::Predicate_1<::RPG::Client::GridFightGameModifier*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE540);
 		}
 
 		static ::System::Void _cctor()

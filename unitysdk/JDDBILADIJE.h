@@ -7,17 +7,17 @@ class LPHINGPIEAJ;
 class MJAOHLLPLGK;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define JDDBILADIJE_CTOR_OFFSET UNITYSDK_OFFSET(0xB904FF0)
-#define JDDBILADIJE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xB9050C0)
+#define JDDBILADIJE_CTOR_OFFSET UNITYSDK_OFFSET(0xBFE4CA0)
+#define JDDBILADIJE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBFE4D70)
 
-inline static constexpr unsigned int JDDBILADIJE_TypeDefinitionIndex = 80008;
+inline static constexpr unsigned int JDDBILADIJE_TypeDefinitionIndex = 81589;
 
 	class JDDBILADIJE : public ::System::Object
 	{
 	public:
-		::HLJNBBHKKMI* PDENFEFCAGN; // 0x10
-		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x18
-		::Entitas::IGroup_1<::LPHINGPIEAJ*>* OOPNDGNIJNL; // 0x20
+		::Entitas::IGroup_1<::LPHINGPIEAJ*>* OOPNDGNIJNL; // 0x10
+		::HLJNBBHKKMI* PDENFEFCAGN; // 0x18
+		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x20
 		::System::Void _ctor(::MJAOHLLPLGK* a1, ::HLJNBBHKKMI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::MJAOHLLPLGK*, ::HLJNBBHKKMI*))((::PBYTE)hIl2Cpp + JDDBILADIJE_CTOR_OFFSET))(this, a1, a2);

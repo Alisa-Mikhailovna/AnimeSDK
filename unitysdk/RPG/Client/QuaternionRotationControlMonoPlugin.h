@@ -4,12 +4,12 @@
 namespace RPG::Client { class QuaternionRotationControlBehavior_SingleRotation; }
 namespace System { class String; }
 
-#define RPG_CLIENT_QUATERNIONROTATIONCONTROLMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE874110)
-#define RPG_CLIENT_QUATERNIONROTATIONCONTROLMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE8740C0)
+#define RPG_CLIENT_QUATERNIONROTATIONCONTROLMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xF229F70)
+#define RPG_CLIENT_QUATERNIONROTATIONCONTROLMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xF229F20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int QuaternionRotationControlMonoPlugin_TypeDefinitionIndex = 72736;
+	inline static constexpr unsigned int QuaternionRotationControlMonoPlugin_TypeDefinitionIndex = 73951;
 
 	class QuaternionRotationControlMonoPlugin
 	{

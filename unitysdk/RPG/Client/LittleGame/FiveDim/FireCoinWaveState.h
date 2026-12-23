@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FireCoinWaveState_TypeDefinitionIndex = 79269;
+	inline static constexpr unsigned int FireCoinWaveState_TypeDefinitionIndex = 80514;
 
 	enum class FireCoinWaveState : ::System::Int32
 	{

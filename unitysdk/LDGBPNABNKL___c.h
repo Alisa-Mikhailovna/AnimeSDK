@@ -4,18 +4,18 @@
 class LDGBPNABNKL;
 namespace System { class Object; }
 
-#define LDGBPNABNKL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC36C50)
-#define LDGBPNABNKL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC36C90)
-#define LDGBPNABNKL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC36CA0)
+#define LDGBPNABNKL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B15340)
+#define LDGBPNABNKL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B15380)
+#define LDGBPNABNKL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B15390)
 
-inline static constexpr unsigned int LDGBPNABNKL___c_TypeDefinitionIndex = 32356;
+inline static constexpr unsigned int LDGBPNABNKL___c_TypeDefinitionIndex = 33114;
 
 	class LDGBPNABNKL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2AA80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11680);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirContentRarity_TypeDefinitionIndex = 12182;
+	inline static constexpr unsigned int PixAirContentRarity_TypeDefinitionIndex = 12545;
 
 	enum class PixAirContentRarity : ::System::Int32
 	{

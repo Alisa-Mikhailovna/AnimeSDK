@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/IELMGLNMLFN.h"
-class AIDNGNILOAF;
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
+namespace RPG::Client { class TextCompileMetadata; }
 namespace System { class String; }
 
-#define CINFANPAMGG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FF090)
-#define CINFANPAMGG_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xD8FEFD0)
-#define CINFANPAMGG_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xD8FEF60)
+#define CINFANPAMGG_CTOR_OFFSET UNITYSDK_OFFSET(0xE561400)
+#define CINFANPAMGG_JBGIFBGMLMF_OFFSET UNITYSDK_OFFSET(0xE561340)
+#define CINFANPAMGG_MLMGEFIOION_OFFSET UNITYSDK_OFFSET(0xE5612D0)
 
-inline static constexpr unsigned int CINFANPAMGG_TypeDefinitionIndex = 75481;
+inline static constexpr unsigned int CINFANPAMGG_TypeDefinitionIndex = 76715;
 
 	class CINFANPAMGG : public ::System::Object
 	{
@@ -27,9 +27,9 @@ inline static constexpr unsigned int CINFANPAMGG_TypeDefinitionIndex = 75481;
 			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + CINFANPAMGG_MLMGEFIOION_OFFSET))(this);
 		}
 
-		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::DMGLFMNEJGL* a3, ::AIDNGNILOAF* a4)
+		::System::String* JBGIFBGMLMF(::System::String* a1, ::IELMGLNMLFN a2, ::RPG::Client::ITextProcessorContextProvider* a3, ::RPG::Client::TextCompileMetadata* a4)
 		{
-			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::DMGLFMNEJGL*, ::AIDNGNILOAF*))((::PBYTE)hIl2Cpp + CINFANPAMGG_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
+			return ((::System::String*(*)(::PVOID, ::System::String*, ::IELMGLNMLFN, ::RPG::Client::ITextProcessorContextProvider*, ::RPG::Client::TextCompileMetadata*))((::PBYTE)hIl2Cpp + CINFANPAMGG_JBGIFBGMLMF_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 	};

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PhotoGraphLogoConfig; }
 namespace RPG::GameCore { class PhotoGraphWaterMarkConfig; }
 
-#define RPG_GAMECORE_PHOTOGRAPHWATERMARKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2D860)
-#define RPG_GAMECORE_PHOTOGRAPHWATERMARKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB2BD50)
+#define RPG_GAMECORE_PHOTOGRAPHWATERMARKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9D7E40)
+#define RPG_GAMECORE_PHOTOGRAPHWATERMARKCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9D6330)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphWaterMarkConfig_TypeDefinitionIndex = 19247;
+	inline static constexpr unsigned int PhotoGraphWaterMarkConfig_TypeDefinitionIndex = 19868;
 
 	class PhotoGraphWaterMarkConfig : public ::RPG::GameCore::JsonConfig
 	{

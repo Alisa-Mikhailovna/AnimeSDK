@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define RPGTOOLS_TIMELINE_CHARACTERDIRECTDISSOLVETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A0730)
+#define RPGTOOLS_TIMELINE_CHARACTERDIRECTDISSOLVETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD74B80)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterDirectDissolveTrack_TypeDefinitionIndex = 48981;
+	inline static constexpr unsigned int CharacterDirectDissolveTrack_TypeDefinitionIndex = 49830;
 
 	class CharacterDirectDissolveTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

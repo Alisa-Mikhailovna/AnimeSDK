@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DeviceSettingGroup; }
 namespace RPG::GameCore { class DeviceSettingInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DEVICESETTINGGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E813A10)
-#define RPG_GAMECORE_DEVICESETTINGGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8137D0)
+#define RPG_GAMECORE_DEVICESETTINGGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D36E0)
+#define RPG_GAMECORE_DEVICESETTINGGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D34A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DeviceSettingGroup_TypeDefinitionIndex = 16630;
+	inline static constexpr unsigned int DeviceSettingGroup_TypeDefinitionIndex = 17065;
 
 	class DeviceSettingGroup : public ::RPG::GameCore::JsonConfig
 	{

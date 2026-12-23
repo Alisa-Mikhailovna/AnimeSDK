@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DestroyCharacter; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DESTROYCHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E80FC10)
-#define RPG_GAMECORE_DESTROYCHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E80FC20)
-#define RPG_GAMECORE_DESTROYCHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E80FBE0)
+#define RPG_GAMECORE_DESTROYCHARACTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CF8B0)
+#define RPG_GAMECORE_DESTROYCHARACTER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6CF8C0)
+#define RPG_GAMECORE_DESTROYCHARACTER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6CF880)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DestroyCharacter_TypeDefinitionIndex = 22082;
+	inline static constexpr unsigned int DestroyCharacter_TypeDefinitionIndex = 22729;
 
 	class DestroyCharacter : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 class FEBFJNFNBAP;
 
-#define RPG_CLIENT_MISSIONMODULE_MISSIONCUSTOMVALUECLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE170890)
+#define RPG_CLIENT_MISSIONMODULE_MISSIONCUSTOMVALUECLIENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEB4B6F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionModule_MissionCustomValueClient_TypeDefinitionIndex = 68076;
+	inline static constexpr unsigned int MissionModule_MissionCustomValueClient_TypeDefinitionIndex = 69268;
 
 	class MissionModule_MissionCustomValueClient : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasInsertAbilityExecutingDuringGameModePause; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BNJACMNMCHE_CTOR_OFFSET UNITYSDK_OFFSET(0xC75A4A0)
-#define BNJACMNMCHE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC75A4D0)
+#define BNJACMNMCHE_CTOR_OFFSET UNITYSDK_OFFSET(0xCE4BDE0)
+#define BNJACMNMCHE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCE4BE10)
 
-inline static constexpr unsigned int BNJACMNMCHE_TypeDefinitionIndex = 55779;
+inline static constexpr unsigned int BNJACMNMCHE_TypeDefinitionIndex = 56908;
 
 	class BNJACMNMCHE
 	{

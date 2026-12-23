@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class CurvePropGroupPuzzleFinishListener; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GJEHENDOHPD_CTOR_OFFSET UNITYSDK_OFFSET(0x1699D430)
-#define GJEHENDOHPD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1699D440)
-#define GJEHENDOHPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1699D480)
-#define GJEHENDOHPD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1699D530)
-#define GJEHENDOHPD_TICK_OFFSET UNITYSDK_OFFSET(0x1699D580)
+#define GJEHENDOHPD_CTOR_OFFSET UNITYSDK_OFFSET(0x174F6F80)
+#define GJEHENDOHPD_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174F6F90)
+#define GJEHENDOHPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174F6FD0)
+#define GJEHENDOHPD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174F7080)
+#define GJEHENDOHPD_TICK_OFFSET UNITYSDK_OFFSET(0x174F70D0)
 
-inline static constexpr unsigned int GJEHENDOHPD_TypeDefinitionIndex = 59301;
+inline static constexpr unsigned int GJEHENDOHPD_TypeDefinitionIndex = 60433;
 
 	class GJEHENDOHPD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::CurvePropGroupPuzzleFinishListener* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::CurvePropGroupPuzzleFinishListener* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CurvePropGroupPuzzleFinishListener* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::CurvePropGroupPuzzleFinishListener*))((::PBYTE)hIl2Cpp + GJEHENDOHPD_CTOR_OFFSET))(this, a1, a2);

@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace MessagePack::Resolvers { class StaticEnumResolver; }
 
-#define MESSAGEPACK_RESOLVERS_STATICENUMRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD5E680)
-#define MESSAGEPACK_RESOLVERS_STATICENUMRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD5E670)
+#define MESSAGEPACK_RESOLVERS_STATICENUMRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB7A140)
+#define MESSAGEPACK_RESOLVERS_STATICENUMRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7A130)
 
 namespace MessagePack::Resolvers
 {
-	inline static constexpr unsigned int StaticEnumResolver_TypeDefinitionIndex = 7288;
+	inline static constexpr unsigned int StaticEnumResolver_TypeDefinitionIndex = 7301;
 
 	class StaticEnumResolver : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Resolvers::StaticEnumResolver** StaticGet_Instance()
 		{
-			return (::MessagePack::Resolvers::StaticEnumResolver**)UnitySDK::FromName("MessagePack.Resolvers", "StaticEnumResolver")->GetStaticField(0x4AED0);
+			return (::MessagePack::Resolvers::StaticEnumResolver**)UnitySDK::FromName("MessagePack.Resolvers", "StaticEnumResolver")->GetStaticField(0x36DE0);
 		}
 
 		::System::Void _ctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define ENTITAS_CODEGENERATION_ATTRIBUTES_DONTGENERATEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1759C850)
+#define ENTITAS_CODEGENERATION_ATTRIBUTES_DONTGENERATEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x17E962F0)
 
 namespace Entitas::CodeGeneration::Attributes
 {
-	inline static constexpr unsigned int DontGenerateAttribute_TypeDefinitionIndex = 10083;
+	inline static constexpr unsigned int DontGenerateAttribute_TypeDefinitionIndex = 10212;
 
 	class DontGenerateAttribute : public ::System::Attribute
 	{

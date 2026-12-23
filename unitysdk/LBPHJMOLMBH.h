@@ -6,25 +6,26 @@ namespace RPG::Client { class RoadRashGameModifier_NoBoundaryImpactAddUltimateEn
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LBPHJMOLMBH_AFFPFFMPBLG_1_OFFSET UNITYSDK_OFFSET(0xBEA1650)
-#define LBPHJMOLMBH_AFFPFFMPBLG_OFFSET UNITYSDK_OFFSET(0xBEA11F0)
-#define LBPHJMOLMBH_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA1140)
-#define LBPHJMOLMBH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBEA1150)
-#define LBPHJMOLMBH_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xBEA1700)
-#define LBPHJMOLMBH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEA1190)
-#define LBPHJMOLMBH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBEA12B0)
-#define LBPHJMOLMBH_TICK_OFFSET UNITYSDK_OFFSET(0xBEA1300)
+#define LBPHJMOLMBH_AFFPFFMPBLG_1_OFFSET UNITYSDK_OFFSET(0xC5E0F70)
+#define LBPHJMOLMBH_AFFPFFMPBLG_OFFSET UNITYSDK_OFFSET(0xC5E0B00)
+#define LBPHJMOLMBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC5E0A50)
+#define LBPHJMOLMBH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC5E0A60)
+#define LBPHJMOLMBH_GETCONFIG_OFFSET UNITYSDK_OFFSET(0xC5E1020)
+#define LBPHJMOLMBH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5E0AA0)
+#define LBPHJMOLMBH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC5E0BC0)
+#define LBPHJMOLMBH_TICK_OFFSET UNITYSDK_OFFSET(0xC5E0C20)
 
-inline static constexpr unsigned int LBPHJMOLMBH_TypeDefinitionIndex = 59681;
+inline static constexpr unsigned int LBPHJMOLMBH_TypeDefinitionIndex = 60815;
 
 	class LBPHJMOLMBH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::Client::RoadRashGameModifier_NoBoundaryImpactAddUltimateEnergy* OFKGLJOAMLD; // 0x20
+		::RPG::Client::RoadRashGameModifier_NoBoundaryImpactAddUltimateEnergy* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Single PBMPHMBHIJN; // 0x28
-		::System::Int32 OKKIOIBIFIP; // 0x2C
-		::System::Boolean HNALEMBOBFE; // 0x30
+		::System::Boolean HNALEMBOBFE; // 0x2C
+		::System::Byte _padding0[0x3];
+		::System::Int32 OKKIOIBIFIP; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::Client::RoadRashGameModifier_NoBoundaryImpactAddUltimateEnergy* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::Client::RoadRashGameModifier_NoBoundaryImpactAddUltimateEnergy*))((::PBYTE)hIl2Cpp + LBPHJMOLMBH_CTOR_OFFSET))(this, a1, a2);

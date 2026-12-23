@@ -8,18 +8,18 @@ class DamageTextStyle;
 namespace RPG::Client { class SimpleTextStyleController; }
 namespace UnityEngine { class Transform; }
 
-#define JFOJBNDEJFB_BLKAAEJPNBE_OFFSET UNITYSDK_OFFSET(0xB9A4B70)
-#define JFOJBNDEJFB_CTOR_OFFSET UNITYSDK_OFFSET(0xB9A4BE0)
-#define JFOJBNDEJFB_DPGGDECJENG_OFFSET UNITYSDK_OFFSET(0xB9A4AC0)
-#define JFOJBNDEJFB__ONBIND_OFFSET UNITYSDK_OFFSET(0xB9A4980)
+#define JFOJBNDEJFB_BLKAAEJPNBE_OFFSET UNITYSDK_OFFSET(0xC0889D0)
+#define JFOJBNDEJFB_CTOR_OFFSET UNITYSDK_OFFSET(0xC088A40)
+#define JFOJBNDEJFB_DPGGDECJENG_OFFSET UNITYSDK_OFFSET(0xC088920)
+#define JFOJBNDEJFB__ONBIND_OFFSET UNITYSDK_OFFSET(0xC0887E0)
 
-inline static constexpr unsigned int JFOJBNDEJFB_TypeDefinitionIndex = 73371;
+inline static constexpr unsigned int JFOJBNDEJFB_TypeDefinitionIndex = 74582;
 
 	class JFOJBNDEJFB : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::SimpleTextStyleController* AJAKCFLMCFO; // 0x60
 		::UnityEngine::Transform* DCEBIFLMAAF; // 0x68
+		::RPG::Client::SimpleTextStyleController* AJAKCFLMCFO; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JFOJBNDEJFB_CTOR_OFFSET))(this);

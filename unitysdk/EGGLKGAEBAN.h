@@ -6,12 +6,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EGGLKGAEBAN_CTOR_OFFSET UNITYSDK_OFFSET(0x152EEE50)
-#define EGGLKGAEBAN_EXECUTE_OFFSET UNITYSDK_OFFSET(0x152EF0C0)
-#define EGGLKGAEBAN_FILTER_OFFSET UNITYSDK_OFFSET(0x152EEF80)
-#define EGGLKGAEBAN_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x152EEEB0)
+#define EGGLKGAEBAN_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE6730)
+#define EGGLKGAEBAN_EXECUTE_OFFSET UNITYSDK_OFFSET(0x16BE6990)
+#define EGGLKGAEBAN_FILTER_OFFSET UNITYSDK_OFFSET(0x16BE6850)
+#define EGGLKGAEBAN_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x16BE6780)
 
-inline static constexpr unsigned int EGGLKGAEBAN_TypeDefinitionIndex = 78106;
+inline static constexpr unsigned int EGGLKGAEBAN_TypeDefinitionIndex = 79351;
 
 	class EGGLKGAEBAN
 	{

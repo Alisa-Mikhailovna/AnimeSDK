@@ -5,17 +5,17 @@
 class CIIKBJFOKHL;
 namespace RPG::GameCore { class BaseChenLingBattleAbilityNodeConfig; }
 
-#define JNALBIEDNLH_BGDKFHEBDFJ_OFFSET UNITYSDK_OFFSET(0xBA9FCF0)
-#define JNALBIEDNLH_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9FD00)
-#define JNALBIEDNLH_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xBA9FD10)
+#define JNALBIEDNLH_BGDKFHEBDFJ_OFFSET UNITYSDK_OFFSET(0xC190880)
+#define JNALBIEDNLH_CTOR_OFFSET UNITYSDK_OFFSET(0xC190890)
+#define JNALBIEDNLH_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xC1908A0)
 
-inline static constexpr unsigned int JNALBIEDNLH_TypeDefinitionIndex = 80599;
+inline static constexpr unsigned int JNALBIEDNLH_TypeDefinitionIndex = 82180;
 
 	class JNALBIEDNLH : public ::System::Object
 	{
 	public:
-		::CIIKBJFOKHL* EEFMDEHLLFI; // 0x10
-		::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig* IGHAHBNLIJA; // 0x10
+		::CIIKBJFOKHL* EEFMDEHLLFI; // 0x18
 		::RPG::Client::LittleGame::ChenLing::ChenLingBattleAbilityNodeState DLNIGFGLPLJ; // 0x20
 		::System::Void _ctor(::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig* a1, ::CIIKBJFOKHL* a2)
 		{

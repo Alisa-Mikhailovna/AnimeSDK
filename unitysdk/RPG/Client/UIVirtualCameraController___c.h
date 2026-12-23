@@ -4,25 +4,25 @@
 namespace Cinemachine { class CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_UIVIRTUALCAMERACONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEEC7FB0)
-#define RPG_CLIENT_UIVIRTUALCAMERACONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEEC7FF0)
-#define RPG_CLIENT_UIVIRTUALCAMERACONTROLLER___C__ACTIVEVIRTUALCAMERA_B__0_0_OFFSET UNITYSDK_OFFSET(0xEEC8000)
+#define RPG_CLIENT_UIVIRTUALCAMERACONTROLLER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF8BC290)
+#define RPG_CLIENT_UIVIRTUALCAMERACONTROLLER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF8BC2D0)
+#define RPG_CLIENT_UIVIRTUALCAMERACONTROLLER___C__ACTIVEVIRTUALCAMERA_B__0_0_OFFSET UNITYSDK_OFFSET(0xF8BC2E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIVirtualCameraController___c_TypeDefinitionIndex = 71073;
+	inline static constexpr unsigned int UIVirtualCameraController___c_TypeDefinitionIndex = 72279;
 
 	class UIVirtualCameraController___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4CEE0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x44790);
 		}
 
 		static ::Cinemachine::CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate** StaticGet___9__0_0()
 		{
-			return (::Cinemachine::CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4CEE8);
+			return (::Cinemachine::CinemachineVirtualCamera_OnUpdateVirtualCameraDelegate**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x44798);
 		}
 
 		static ::System::Void _cctor()

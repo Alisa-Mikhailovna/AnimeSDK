@@ -5,25 +5,25 @@ namespace RPG::Client { class ActivityHotExtraCoreRewardData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ACTIVITYHOTMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCD8AE90)
-#define RPG_CLIENT_ACTIVITYHOTMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCD8AED0)
-#define RPG_CLIENT_ACTIVITYHOTMODULE___C___COLLECTEXTRACOREREWARDS_B__18_0_OFFSET UNITYSDK_OFFSET(0xCD8AEE0)
+#define RPG_CLIENT_ACTIVITYHOTMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD66D050)
+#define RPG_CLIENT_ACTIVITYHOTMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD66D090)
+#define RPG_CLIENT_ACTIVITYHOTMODULE___C___COLLECTEXTRACOREREWARDS_B__18_0_OFFSET UNITYSDK_OFFSET(0xD66D0A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityHotModule___c_TypeDefinitionIndex = 62924;
+	inline static constexpr unsigned int ActivityHotModule___c_TypeDefinitionIndex = 64100;
 
 	class ActivityHotModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x191C0);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::ActivityHotExtraCoreRewardData*>** StaticGet___9__18_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ActivityHotExtraCoreRewardData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x191C8);
+			return (::System::Comparison_1<::RPG::Client::ActivityHotExtraCoreRewardData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2DD60);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2DD68);
 		}
 
 		static ::System::Void _cctor()

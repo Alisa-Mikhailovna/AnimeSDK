@@ -4,12 +4,12 @@
 namespace RPG::Client { class ComposeItemMaterial; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_COMPOSEITEMCOST_CLEAR_OFFSET UNITYSDK_OFFSET(0xD529020)
-#define RPG_CLIENT_COMPOSEITEMCOST_CTOR_OFFSET UNITYSDK_OFFSET(0xD5290C0)
+#define RPG_CLIENT_COMPOSEITEMCOST_CLEAR_OFFSET UNITYSDK_OFFSET(0xDE6A060)
+#define RPG_CLIENT_COMPOSEITEMCOST_CTOR_OFFSET UNITYSDK_OFFSET(0xDE6A100)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ComposeItemCost_TypeDefinitionIndex = 67688;
+	inline static constexpr unsigned int ComposeItemCost_TypeDefinitionIndex = 68880;
 
 	class ComposeItemCost : public ::System::Object
 	{

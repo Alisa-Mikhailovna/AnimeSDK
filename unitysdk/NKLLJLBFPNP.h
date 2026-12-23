@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NKLLJLBFPNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB2F990)
+#define NKLLJLBFPNP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E982350)
 
-inline static constexpr unsigned int NKLLJLBFPNP_TypeDefinitionIndex = 43207;
+inline static constexpr unsigned int NKLLJLBFPNP_TypeDefinitionIndex = 43855;
 
 	class NKLLJLBFPNP : public ::System::Object
 	{

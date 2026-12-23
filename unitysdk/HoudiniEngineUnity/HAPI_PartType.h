@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_PartType_TypeDefinitionIndex = 41447;
+	inline static constexpr unsigned int HAPI_PartType_TypeDefinitionIndex = 42105;
 
 	enum class HAPI_PartType : ::System::Int32
 	{

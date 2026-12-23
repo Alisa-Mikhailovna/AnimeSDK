@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KBBCJKNCOAC_TypeDefinitionIndex = 29403;
+inline static constexpr unsigned int KBBCJKNCOAC_TypeDefinitionIndex = 30163;
 
 	enum class KBBCJKNCOAC : ::System::Int32
 	{

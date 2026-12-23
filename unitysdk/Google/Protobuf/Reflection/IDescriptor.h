@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf::Reflection
 {
-	inline static constexpr unsigned int IDescriptor_TypeDefinitionIndex = 5552;
+	inline static constexpr unsigned int IDescriptor_TypeDefinitionIndex = 5564;
 
 	class IDescriptor
 	{

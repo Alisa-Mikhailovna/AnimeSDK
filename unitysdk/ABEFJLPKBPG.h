@@ -5,11 +5,11 @@ class KPMHFPMPBBD;
 class MCDOIAPPMBF;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define ABEFJLPKBPG_CTOR_OFFSET UNITYSDK_OFFSET(0xB7548D0)
-#define ABEFJLPKBPG_GIGJMNCIFMJ_OFFSET UNITYSDK_OFFSET(0xB754BF0)
-#define ABEFJLPKBPG_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xB7548E0)
+#define ABEFJLPKBPG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA9ED10)
+#define ABEFJLPKBPG_GIGJMNCIFMJ_OFFSET UNITYSDK_OFFSET(0xBA9F000)
+#define ABEFJLPKBPG_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xBA9ED20)
 
-inline static constexpr unsigned int ABEFJLPKBPG_TypeDefinitionIndex = 65588;
+inline static constexpr unsigned int ABEFJLPKBPG_TypeDefinitionIndex = 66776;
 
 	class ABEFJLPKBPG : public ::System::Object
 	{

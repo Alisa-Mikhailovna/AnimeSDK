@@ -8,12 +8,12 @@ namespace RPG::Client { class PlanetFesMiniGameBetUp; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GHNPMFCIIGA_BIMPIILOION_OFFSET UNITYSDK_OFFSET(0x16967070)
-#define GHNPMFCIIGA_CTOR_OFFSET UNITYSDK_OFFSET(0x16967100)
-#define GHNPMFCIIGA_FIJHAOKHGDJ_OFFSET UNITYSDK_OFFSET(0x169669B0)
-#define GHNPMFCIIGA_OGJEADJKMNF_OFFSET UNITYSDK_OFFSET(0x16966C90)
+#define GHNPMFCIIGA_BIMPIILOION_OFFSET UNITYSDK_OFFSET(0x174BBC80)
+#define GHNPMFCIIGA_CTOR_OFFSET UNITYSDK_OFFSET(0x174BBD10)
+#define GHNPMFCIIGA_FIJHAOKHGDJ_OFFSET UNITYSDK_OFFSET(0x174BB5C0)
+#define GHNPMFCIIGA_OGJEADJKMNF_OFFSET UNITYSDK_OFFSET(0x174BB8A0)
 
-inline static constexpr unsigned int GHNPMFCIIGA_TypeDefinitionIndex = 68547;
+inline static constexpr unsigned int GHNPMFCIIGA_TypeDefinitionIndex = 69739;
 
 	class GHNPMFCIIGA : public ::System::Object
 	{

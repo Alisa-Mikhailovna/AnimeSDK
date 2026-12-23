@@ -6,35 +6,35 @@ namespace CloudGame::MailBox { class Mailbox_ReceiveCallbackHandler; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define CLOUDGAME_MAILBOX_IME_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDA8FD0)
-#define CLOUDGAME_MAILBOX_IME_CONNECT_OFFSET UNITYSDK_OFFSET(0x1CDA86B0)
-#define CLOUDGAME_MAILBOX_IME_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDA8FC0)
-#define CLOUDGAME_MAILBOX_IME_IMERECEIVECALLBACK_OFFSET UNITYSDK_OFFSET(0x1CDA80E0)
-#define CLOUDGAME_MAILBOX_IME_SENDEVENT_OFFSET UNITYSDK_OFFSET(0x1CDA8CA0)
-#define CLOUDGAME_MAILBOX_IME_SENDIMECLOSE_OFFSET UNITYSDK_OFFSET(0x1CDA8F60)
-#define CLOUDGAME_MAILBOX_IME_SENDIMESHOW_OFFSET UNITYSDK_OFFSET(0x1CDA8F00)
-#define CLOUDGAME_MAILBOX_IME_SEND_OFFSET UNITYSDK_OFFSET(0x1CDA8980)
+#define CLOUDGAME_MAILBOX_IME_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBC4FE0)
+#define CLOUDGAME_MAILBOX_IME_CONNECT_OFFSET UNITYSDK_OFFSET(0x1DBC46C0)
+#define CLOUDGAME_MAILBOX_IME_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC4FD0)
+#define CLOUDGAME_MAILBOX_IME_IMERECEIVECALLBACK_OFFSET UNITYSDK_OFFSET(0x1DBC40F0)
+#define CLOUDGAME_MAILBOX_IME_SENDEVENT_OFFSET UNITYSDK_OFFSET(0x1DBC4CB0)
+#define CLOUDGAME_MAILBOX_IME_SENDIMECLOSE_OFFSET UNITYSDK_OFFSET(0x1DBC4F70)
+#define CLOUDGAME_MAILBOX_IME_SENDIMESHOW_OFFSET UNITYSDK_OFFSET(0x1DBC4F10)
+#define CLOUDGAME_MAILBOX_IME_SEND_OFFSET UNITYSDK_OFFSET(0x1DBC4990)
 
 namespace CloudGame::MailBox
 {
-	inline static constexpr unsigned int Ime_TypeDefinitionIndex = 7551;
+	inline static constexpr unsigned int Ime_TypeDefinitionIndex = 7564;
 
 	class Ime : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::String*>** StaticGet_OnInput()
 		{
-			return (::System::Action_1<::System::String*>**)UnitySDK::FromName("CloudGame.MailBox", "Ime")->GetStaticField(0x50C50);
+			return (::System::Action_1<::System::String*>**)UnitySDK::FromName("CloudGame.MailBox", "Ime")->GetStaticField(0x39FC0);
 		}
 
 		static ::CloudGame::MailBox::Mailbox_ReceiveCallbackHandler** StaticGet_receiveCallback()
 		{
-			return (::CloudGame::MailBox::Mailbox_ReceiveCallbackHandler**)UnitySDK::FromName("CloudGame.MailBox", "Ime")->GetStaticField(0x50C58);
+			return (::CloudGame::MailBox::Mailbox_ReceiveCallbackHandler**)UnitySDK::FromName("CloudGame.MailBox", "Ime")->GetStaticField(0x39FC8);
 		}
 
 		static ::CloudGame::MailBox::Mailbox** StaticGet_mailbox()
 		{
-			return (::CloudGame::MailBox::Mailbox**)UnitySDK::FromName("CloudGame.MailBox", "Ime")->GetStaticField(0x50C60);
+			return (::CloudGame::MailBox::Mailbox**)UnitySDK::FromName("CloudGame.MailBox", "Ime")->GetStaticField(0x39FD0);
 		}
 
 		::System::Void _ctor()

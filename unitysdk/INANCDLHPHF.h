@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define INANCDLHPHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3EEF0)
+#define INANCDLHPHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB4820)
 
-inline static constexpr unsigned int INANCDLHPHF_TypeDefinitionIndex = 43259;
+inline static constexpr unsigned int INANCDLHPHF_TypeDefinitionIndex = 43907;
 
 	class INANCDLHPHF : public ::System::Object
 	{

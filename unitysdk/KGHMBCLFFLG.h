@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KGHMBCLFFLG_TypeDefinitionIndex = 53094;
+inline static constexpr unsigned int KGHMBCLFFLG_TypeDefinitionIndex = 54206;
 
 	class KGHMBCLFFLG
 	{

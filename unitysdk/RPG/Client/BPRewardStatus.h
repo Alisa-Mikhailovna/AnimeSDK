@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BPRewardStatus_TypeDefinitionIndex = 64333;
+	inline static constexpr unsigned int BPRewardStatus_TypeDefinitionIndex = 65511;
 
 	enum class BPRewardStatus : ::System::Int32
 	{

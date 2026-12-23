@@ -8,19 +8,19 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FKFINAPAIDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1675BE30)
-#define FKFINAPAIDK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1675BEB0)
-#define FKFINAPAIDK_KGIIEOBJHLF_OFFSET UNITYSDK_OFFSET(0x1675C4C0)
-#define FKFINAPAIDK_MGIILEHMCJK_OFFSET UNITYSDK_OFFSET(0x1675BF60)
-#define FKFINAPAIDK_NDIDKJKOEJB_OFFSET UNITYSDK_OFFSET(0x1675C270)
+#define FKFINAPAIDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1724A700)
+#define FKFINAPAIDK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1724A780)
+#define FKFINAPAIDK_KGIIEOBJHLF_OFFSET UNITYSDK_OFFSET(0x1724AD90)
+#define FKFINAPAIDK_MGIILEHMCJK_OFFSET UNITYSDK_OFFSET(0x1724A830)
+#define FKFINAPAIDK_NDIDKJKOEJB_OFFSET UNITYSDK_OFFSET(0x1724AB40)
 
-inline static constexpr unsigned int FKFINAPAIDK_TypeDefinitionIndex = 57157;
+inline static constexpr unsigned int FKFINAPAIDK_TypeDefinitionIndex = 58288;
 
 	class FKFINAPAIDK : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::RPG::PoolList_1<::RPG::GameCore::GameEntity*>*>* MFEJOOBOJBF; // 0x10
-		::RPG::GameCore::TurnBasedGameMode* JADHLODNADK; // 0x18
+		::RPG::GameCore::TurnBasedGameMode* JADHLODNADK; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::RPG::PoolList_1<::RPG::GameCore::GameEntity*>*>* MFEJOOBOJBF; // 0x18
 		::System::Void _ctor(::RPG::GameCore::TurnBasedGameMode* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TurnBasedGameMode*))((::PBYTE)hIl2Cpp + FKFINAPAIDK_CTOR_OFFSET))(this, a1);

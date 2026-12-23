@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvAsyncState_TypeDefinitionIndex = 50271;
+	inline static constexpr unsigned int EnvAsyncState_TypeDefinitionIndex = 51128;
 
 	enum class EnvAsyncState : ::System::Int32
 	{

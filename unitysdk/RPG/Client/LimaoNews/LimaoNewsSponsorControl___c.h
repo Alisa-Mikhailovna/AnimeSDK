@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE366B0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDE366F0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE7C1090)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSSPONSORCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE7C10D0)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsSponsorControl___c_TypeDefinitionIndex = 83180;
+	inline static constexpr unsigned int LimaoNewsSponsorControl___c_TypeDefinitionIndex = 85088;
 
 	class LimaoNewsSponsorControl___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.LimaoNews", "<>c")->GetStaticField(0x31780);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.LimaoNews", "<>c")->GetStaticField(0x37880);
 		}
 
 		static ::System::Void _cctor()

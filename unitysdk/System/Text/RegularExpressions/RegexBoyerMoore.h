@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System::Globalization { class CultureInfo; }
 
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_CTOR_OFFSET UNITYSDK_OFFSET(0x2036F0A0)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_ISMATCH_OFFSET UNITYSDK_OFFSET(0x2036FB90)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_MATCHPATTERN_OFFSET UNITYSDK_OFFSET(0x2036F900)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_SCAN_OFFSET UNITYSDK_OFFSET(0x2036FC00)
-#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2036FFA0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_CTOR_OFFSET UNITYSDK_OFFSET(0x21268B90)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_ISMATCH_OFFSET UNITYSDK_OFFSET(0x21269680)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_MATCHPATTERN_OFFSET UNITYSDK_OFFSET(0x212693F0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_SCAN_OFFSET UNITYSDK_OFFSET(0x212696F0)
+#define SYSTEM_TEXT_REGULAREXPRESSIONS_REGEXBOYERMOORE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x21269A90)
 
 namespace System::Text::RegularExpressions
 {
@@ -17,13 +17,13 @@ namespace System::Text::RegularExpressions
 	class RegexBoyerMoore : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Int32>* _positive; // 0x10
-		::Il2CppArray<::System::Int32>* _negativeASCII; // 0x18
-		::Il2CppArray<::Il2CppArray<::System::Int32>*>* _negativeUnicode; // 0x20
-		::System::String* _pattern; // 0x28
-		::System::Globalization::CultureInfo* _culture; // 0x30
-		::System::Boolean _caseInsensitive; // 0x38
-		::System::Boolean _rightToLeft; // 0x39
+		::System::String* _pattern; // 0x10
+		::Il2CppArray<::Il2CppArray<::System::Int32>*>* _negativeUnicode; // 0x18
+		::Il2CppArray<::System::Int32>* _positive; // 0x20
+		::System::Globalization::CultureInfo* _culture; // 0x28
+		::Il2CppArray<::System::Int32>* _negativeASCII; // 0x30
+		::System::Boolean _rightToLeft; // 0x38
+		::System::Boolean _caseInsensitive; // 0x39
 		::System::Byte _padding0[0x2];
 		::System::Int32 _lowASCII; // 0x3C
 		::System::Int32 _highASCII; // 0x40

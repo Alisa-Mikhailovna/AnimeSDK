@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CAHBHBIJDBM_WorldFourSpeState_TypeDefinitionIndex = 78124;
+inline static constexpr unsigned int CAHBHBIJDBM_WorldFourSpeState_TypeDefinitionIndex = 79369;
 
 	enum class CAHBHBIJDBM_WorldFourSpeState : ::System::Int32
 	{

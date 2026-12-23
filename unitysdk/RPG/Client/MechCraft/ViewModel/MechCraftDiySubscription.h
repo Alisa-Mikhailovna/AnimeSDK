@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYSUBSCRIPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE10CE20)
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYSUBSCRIPTION_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE10CE80)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYSUBSCRIPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xEABF5D0)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYSUBSCRIPTION_DISPOSE_OFFSET UNITYSDK_OFFSET(0xEABF630)
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftDiySubscription_TypeDefinitionIndex = 82400;
+	inline static constexpr unsigned int MechCraftDiySubscription_TypeDefinitionIndex = 84310;
 
 	class MechCraftDiySubscription : public ::System::Object
 	{

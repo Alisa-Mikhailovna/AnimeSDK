@@ -4,12 +4,12 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_FMSYSTEMDEBUGINFO_CLEAR_OFFSET UNITYSDK_OFFSET(0xD82ABC0)
-#define RPG_CLIENT_FMSYSTEMDEBUGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD82AC90)
+#define RPG_CLIENT_FMSYSTEMDEBUGINFO_CLEAR_OFFSET UNITYSDK_OFFSET(0xE1C1D90)
+#define RPG_CLIENT_FMSYSTEMDEBUGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE1C1E60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FMSystemDebugInfo_TypeDefinitionIndex = 70298;
+	inline static constexpr unsigned int FMSystemDebugInfo_TypeDefinitionIndex = 71500;
 
 	class FMSystemDebugInfo : public ::UnityEngine::MonoBehaviour
 	{

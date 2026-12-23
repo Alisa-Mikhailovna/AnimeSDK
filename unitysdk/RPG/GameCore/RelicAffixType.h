@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicAffixType_TypeDefinitionIndex = 10892;
+	inline static constexpr unsigned int RelicAffixType_TypeDefinitionIndex = 11182;
 
 	enum class RelicAffixType : ::System::Int32
 	{

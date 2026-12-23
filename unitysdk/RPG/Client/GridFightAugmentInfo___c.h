@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA66CD0)
-#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA66D10)
-#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__GET_PLAYERAUGMENTSWITHOUTEXTRA_B__4_0_OFFSET UNITYSDK_OFFSET(0xDA66D20)
-#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__REMOVEALLAUGMENT_B__14_0_OFFSET UNITYSDK_OFFSET(0xDA66D40)
+#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE3F1E50)
+#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE3F1E90)
+#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__GET_PLAYERAUGMENTSWITHOUTEXTRA_B__4_0_OFFSET UNITYSDK_OFFSET(0xE3F1EA0)
+#define RPG_CLIENT_GRIDFIGHTAUGMENTINFO___C__REMOVEALLAUGMENT_B__14_0_OFFSET UNITYSDK_OFFSET(0xE3F1EC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightAugmentInfo___c_TypeDefinitionIndex = 65826;
+	inline static constexpr unsigned int GridFightAugmentInfo___c_TypeDefinitionIndex = 67014;
 
 	class GridFightAugmentInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::RPG::Client::GridFightAugment*>** StaticGet___9__14_0()
-		{
-			return (::System::Action_1<::RPG::Client::GridFightAugment*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B130);
-		}
-
 		static ::System::Func_2<::RPG::Client::GridFightAugment*, ::System::Boolean>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightAugment*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B138);
+			return (::System::Func_2<::RPG::Client::GridFightAugment*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E3A0);
+		}
+
+		static ::System::Action_1<::RPG::Client::GridFightAugment*>** StaticGet___9__14_0()
+		{
+			return (::System::Action_1<::RPG::Client::GridFightAugment*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E3A8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B140);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E3B0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameValueCalculateType_TypeDefinitionIndex = 25025;
+	inline static constexpr unsigned int LittleGameValueCalculateType_TypeDefinitionIndex = 25680;
 
 	enum class LittleGameValueCalculateType : ::System::Int32
 	{

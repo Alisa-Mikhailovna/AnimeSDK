@@ -6,20 +6,20 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine::UI { class Image; }
 
-#define MIHOYO_SDK_WIN_ACCOUNTUTIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE66B00)
-#define MIHOYO_SDK_WIN_ACCOUNTUTIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE66AF0)
-#define MIHOYO_SDK_WIN_ACCOUNTUTIL_UPDATETHIRDPARTYICON_OFFSET UNITYSDK_OFFSET(0x1CE66790)
+#define MIHOYO_SDK_WIN_ACCOUNTUTIL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC8DF80)
+#define MIHOYO_SDK_WIN_ACCOUNTUTIL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8DF70)
+#define MIHOYO_SDK_WIN_ACCOUNTUTIL_UPDATETHIRDPARTYICON_OFFSET UNITYSDK_OFFSET(0x1DC8DC10)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int AccountUtil_TypeDefinitionIndex = 9306;
+	inline static constexpr unsigned int AccountUtil_TypeDefinitionIndex = 9425;
 
 	class AccountUtil : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::MiHoYo::SDK::AuthTicketThirdParty, ::System::String*>** StaticGet_ThirdPartyIconPaths()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::MiHoYo::SDK::AuthTicketThirdParty, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "AccountUtil")->GetStaticField(0x260E0);
+			return (::System::Collections::Generic::Dictionary_2<::MiHoYo::SDK::AuthTicketThirdParty, ::System::String*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "AccountUtil")->GetStaticField(0x19260);
 		}
 
 		::System::Void _ctor()

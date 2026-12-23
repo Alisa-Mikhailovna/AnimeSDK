@@ -7,11 +7,11 @@ namespace Entitas { class IEntity; }
 namespace RPG::GameCore { class BaseLittleGameAbilityValueGetterConfig; }
 namespace RPG::GameCore { class LittleGameAbilityValueGetterConstantConfig; }
 
-#define GNCADNFEHAC_CTOR_OFFSET UNITYSDK_OFFSET(0x16A7FFC0)
-#define GNCADNFEHAC_FIJOLNFHKAL_OFFSET UNITYSDK_OFFSET(0x16A7FF00)
-#define GNCADNFEHAC_GETVALUE_OFFSET UNITYSDK_OFFSET(0x16A7FE70)
+#define GNCADNFEHAC_CTOR_OFFSET UNITYSDK_OFFSET(0x1759D6B0)
+#define GNCADNFEHAC_FIJOLNFHKAL_OFFSET UNITYSDK_OFFSET(0x1759D5F0)
+#define GNCADNFEHAC_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1759D560)
 
-inline static constexpr unsigned int GNCADNFEHAC_TypeDefinitionIndex = 79729;
+inline static constexpr unsigned int GNCADNFEHAC_TypeDefinitionIndex = 81310;
 
 	class GNCADNFEHAC : public ::System::Object
 	{

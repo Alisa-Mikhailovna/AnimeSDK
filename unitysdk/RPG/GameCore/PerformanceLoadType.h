@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceLoadType_TypeDefinitionIndex = 10496;
+	inline static constexpr unsigned int PerformanceLoadType_TypeDefinitionIndex = 10787;
 
 	enum class PerformanceLoadType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int Collision2DShapeType_TypeDefinitionIndex = 54855;
+	inline static constexpr unsigned int Collision2DShapeType_TypeDefinitionIndex = 55984;
 
 	enum class Collision2DShapeType : ::System::Int32
 	{

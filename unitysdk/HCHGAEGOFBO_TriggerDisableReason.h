@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HCHGAEGOFBO_TriggerDisableReason_TypeDefinitionIndex = 58689;
+inline static constexpr unsigned int HCHGAEGOFBO_TriggerDisableReason_TypeDefinitionIndex = 59820;
 
 	enum class HCHGAEGOFBO_TriggerDisableReason : ::System::Int32
 	{

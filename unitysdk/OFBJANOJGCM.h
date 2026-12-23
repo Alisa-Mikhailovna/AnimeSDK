@@ -8,23 +8,23 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OFBJANOJGCM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F4B10)
-#define OFBJANOJGCM_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xC6F4F60)
-#define OFBJANOJGCM_JIJEOJIJEBA_OFFSET UNITYSDK_OFFSET(0xC6F51C0)
+#define OFBJANOJGCM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF16690)
+#define OFBJANOJGCM_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xCF16AE0)
+#define OFBJANOJGCM_JIJEOJIJEBA_OFFSET UNITYSDK_OFFSET(0xCF16D40)
 
-inline static constexpr unsigned int OFBJANOJGCM_TypeDefinitionIndex = 85144;
+inline static constexpr unsigned int OFBJANOJGCM_TypeDefinitionIndex = 88503;
 
 	class OFBJANOJGCM : public ::KAANKGHDHCB
 	{
 	public:
-		::System::String* GKHIHPGCLIK; // 0x20
-		::System::Collections::Generic::List_1<::KAANKGHDHCB*>* HIMBONECCJK; // 0x28
+		::System::Collections::Generic::List_1<::KAANKGHDHCB*>* HIMBONECCJK; // 0x20
+		::System::String* JIBMHCAGPNC; // 0x28
 		::System::Type* EPGPJMHNBON; // 0x30
-		::System::String* JIBMHCAGPNC; // 0x38
+		::System::String* GKHIHPGCLIK; // 0x38
 		::RPG::Client::CachedAssetLogicType HEOJLHCIINP; // 0x40
 		static ::System::Int32* StaticGet_GMDBHJKEAEI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "OFBJANOJGCM")->GetStaticField(0x14FC0);
+			return (::System::Int32*)UnitySDK::FromName("", "OFBJANOJGCM")->GetStaticField(0x14410);
 		}
 
 		::System::Void _ctor(::System::Int32 a1, ::System::Int32 a2, ::System::String* a3, ::System::Collections::Generic::IDictionary_2<::System::String*, ::System::String*>* a4)

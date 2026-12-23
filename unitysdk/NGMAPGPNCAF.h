@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetTriggerSkipFakeAvatar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGMAPGPNCAF_CTOR_OFFSET UNITYSDK_OFFSET(0xC48B490)
-#define NGMAPGPNCAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC48B4C0)
+#define NGMAPGPNCAF_CTOR_OFFSET UNITYSDK_OFFSET(0xCC342E0)
+#define NGMAPGPNCAF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC34310)
 
-inline static constexpr unsigned int NGMAPGPNCAF_TypeDefinitionIndex = 53609;
+inline static constexpr unsigned int NGMAPGPNCAF_TypeDefinitionIndex = 54722;
 
 	class NGMAPGPNCAF
 	{

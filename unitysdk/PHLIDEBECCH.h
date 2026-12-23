@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PHLIDEBECCH_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E4F7F80)
-#define PHLIDEBECCH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4F8550)
-#define PHLIDEBECCH_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E4F80F0)
-#define PHLIDEBECCH_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E4F79F0)
-#define PHLIDEBECCH_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E4F7C80)
-#define PHLIDEBECCH_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E4F8190)
-#define PHLIDEBECCH_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E4F81E0)
-#define PHLIDEBECCH_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E4F7FC0)
-#define PHLIDEBECCH_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E4F7C20)
-#define PHLIDEBECCH_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E4F7DF0)
-#define PHLIDEBECCH_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E4F8050)
-#define PHLIDEBECCH_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E4F7970)
+#define PHLIDEBECCH_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F3908E0)
+#define PHLIDEBECCH_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F390EB0)
+#define PHLIDEBECCH_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F390A50)
+#define PHLIDEBECCH_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F390350)
+#define PHLIDEBECCH_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F3905E0)
+#define PHLIDEBECCH_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F390AF0)
+#define PHLIDEBECCH_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F390B40)
+#define PHLIDEBECCH_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F390920)
+#define PHLIDEBECCH_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F390580)
+#define PHLIDEBECCH_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F390750)
+#define PHLIDEBECCH_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F3909B0)
+#define PHLIDEBECCH_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F3902D0)
 
-inline static constexpr unsigned int PHLIDEBECCH_TypeDefinitionIndex = 12072;
+inline static constexpr unsigned int PHLIDEBECCH_TypeDefinitionIndex = 12435;
 
 	class PHLIDEBECCH : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x38F50);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::MCMBBGLGNIK*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::MCMBBGLGNIK*>**)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x38F58);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x58E10);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x38F60);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x58E18);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::MCMBBGLGNIK*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::MCMBBGLGNIK*>**)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x58E20);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0xC610);
+			return (::System::Byte*)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x131C0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0xC611);
+			return (::System::Boolean*)UnitySDK::FromName("", "PHLIDEBECCH")->GetStaticField(0x131C1);
 		}
 
 		static ::System::Void _cctor()

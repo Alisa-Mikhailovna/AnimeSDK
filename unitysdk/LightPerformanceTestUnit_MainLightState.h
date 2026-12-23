@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LightPerformanceTestUnit_MainLightState_TypeDefinitionIndex = 48348;
+inline static constexpr unsigned int LightPerformanceTestUnit_MainLightState_TypeDefinitionIndex = 49194;
 
 	enum class LightPerformanceTestUnit_MainLightState : ::System::Int32
 	{

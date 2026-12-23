@@ -8,14 +8,14 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_CCTOR_OFFSET UNITYSDK_OFFSET(0xF457720)
-#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF4574A0)
-#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF4576B0)
-#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF457490)
+#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_CCTOR_OFFSET UNITYSDK_OFFSET(0xFDEB8D0)
+#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDEB650)
+#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEB860)
+#define RPGTOOLS_TIMELINE_SHOWROLLINGSUBTITLESDIALOGCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDEB640)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ShowRollingSubtitlesDialogClip_TypeDefinitionIndex = 49341;
+	inline static constexpr unsigned int ShowRollingSubtitlesDialogClip_TypeDefinitionIndex = 50201;
 
 	class ShowRollingSubtitlesDialogClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -24,17 +24,17 @@ namespace RPGTools::Timeline
 		::System::String* ConfigPath; // 0x20
 		static ::System::String** StaticGet_UI_NAME()
 		{
-			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowRollingSubtitlesDialogClip")->GetStaticField(0x9380);
+			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowRollingSubtitlesDialogClip")->GetStaticField(0xBD90);
 		}
 
 		static ::System::String** StaticGet_UI_LUA_PATH()
 		{
-			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowRollingSubtitlesDialogClip")->GetStaticField(0x9388);
+			return (::System::String**)UnitySDK::FromName("RPGTools.Timeline", "ShowRollingSubtitlesDialogClip")->GetStaticField(0xBD98);
 		}
 
 		static ::RPG::Client::NotifyType* StaticGet_CLOSE_NOTIFY_TYPE()
 		{
-			return (::RPG::Client::NotifyType*)UnitySDK::FromName("RPGTools.Timeline", "ShowRollingSubtitlesDialogClip")->GetStaticField(0x8D0);
+			return (::RPG::Client::NotifyType*)UnitySDK::FromName("RPGTools.Timeline", "ShowRollingSubtitlesDialogClip")->GetStaticField(0x49D0);
 		}
 
 		::System::Void _ctor()

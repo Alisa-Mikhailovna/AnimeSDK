@@ -5,14 +5,14 @@ namespace InControl { class DeadZoneFunc; }
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputDevice___O_TypeDefinitionIndex = 41812;
+	inline static constexpr unsigned int InputDevice___O_TypeDefinitionIndex = 42470;
 
 	class InputDevice___O : public ::System::Object
 	{
 	public:
 		static ::InControl::DeadZoneFunc** StaticGet__0___Separate()
 		{
-			return (::InControl::DeadZoneFunc**)UnitySDK::FromName("InControl", "<>O")->GetStaticField(0x69270);
+			return (::InControl::DeadZoneFunc**)UnitySDK::FromName("InControl", "<>O")->GetStaticField(0x3A770);
 		}
 
 	};

@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightTraitAstropolisTier; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAITASTROPOLISINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCC7600)
-#define RPG_CLIENT_GRIDFIGHTTRAITASTROPOLISINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCC7640)
-#define RPG_CLIENT_GRIDFIGHTTRAITASTROPOLISINFO___C__GETALLTIERS_B__19_0_OFFSET UNITYSDK_OFFSET(0xDCC7650)
+#define RPG_CLIENT_GRIDFIGHTTRAITASTROPOLISINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE668150)
+#define RPG_CLIENT_GRIDFIGHTTRAITASTROPOLISINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE668190)
+#define RPG_CLIENT_GRIDFIGHTTRAITASTROPOLISINFO___C__GETALLTIERS_B__19_0_OFFSET UNITYSDK_OFFSET(0xE6681A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitAstropolisInfo___c_TypeDefinitionIndex = 67227;
+	inline static constexpr unsigned int GridFightTraitAstropolisInfo___c_TypeDefinitionIndex = 68419;
 
 	class GridFightTraitAstropolisInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x127B0);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::GridFightTraitAstropolisTier*>** StaticGet___9__19_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::GridFightTraitAstropolisTier*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x127B8);
+			return (::System::Comparison_1<::RPG::Client::GridFightTraitAstropolisTier*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21500);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21508);
 		}
 
 		static ::System::Void _cctor()

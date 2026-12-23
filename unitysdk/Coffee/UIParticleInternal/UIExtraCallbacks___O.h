@@ -5,14 +5,14 @@ namespace UnityEngine { class Canvas_WillRenderCanvases; }
 
 namespace Coffee::UIParticleInternal
 {
-	inline static constexpr unsigned int UIExtraCallbacks___O_TypeDefinitionIndex = 40858;
+	inline static constexpr unsigned int UIExtraCallbacks___O_TypeDefinitionIndex = 41516;
 
 	class UIExtraCallbacks___O : public ::System::Object
 	{
 	public:
 		static ::UnityEngine::Canvas_WillRenderCanvases** StaticGet__0___OnAfterCanvasRebuild()
 		{
-			return (::UnityEngine::Canvas_WillRenderCanvases**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>O")->GetStaticField(0xC50);
+			return (::UnityEngine::Canvas_WillRenderCanvases**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>O")->GetStaticField(0xCD0);
 		}
 
 	};

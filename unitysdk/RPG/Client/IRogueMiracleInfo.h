@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueMiracleInfo_TypeDefinitionIndex = 69216;
+	inline static constexpr unsigned int IRogueMiracleInfo_TypeDefinitionIndex = 70417;
 
 	class IRogueMiracleInfo
 	{

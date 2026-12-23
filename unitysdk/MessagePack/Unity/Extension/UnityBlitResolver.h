@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace MessagePack::Unity::Extension { class UnityBlitResolver; }
 
-#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCEC5A0)
-#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCEC590)
+#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB080E0)
+#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB080D0)
 
 namespace MessagePack::Unity::Extension
 {
-	inline static constexpr unsigned int UnityBlitResolver_TypeDefinitionIndex = 10155;
+	inline static constexpr unsigned int UnityBlitResolver_TypeDefinitionIndex = 10284;
 
 	class UnityBlitResolver : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Unity::Extension::UnityBlitResolver** StaticGet_Instance()
 		{
-			return (::MessagePack::Unity::Extension::UnityBlitResolver**)UnitySDK::FromName("MessagePack.Unity.Extension", "UnityBlitResolver")->GetStaticField(0x710);
+			return (::MessagePack::Unity::Extension::UnityBlitResolver**)UnitySDK::FromName("MessagePack.Unity.Extension", "UnityBlitResolver")->GetStaticField(0x740);
 		}
 
 		::System::Void _ctor()

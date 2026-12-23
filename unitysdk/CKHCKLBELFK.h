@@ -4,10 +4,10 @@
 namespace RPG::Client { class VoracityInvasionProgressBuffData; }
 namespace RPG::GameCore { class ActivityVoracityInvasionProgressBuffRow; }
 
-#define CKHCKLBELFK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xE0951D0)
-#define CKHCKLBELFK_CTOR_OFFSET UNITYSDK_OFFSET(0xE095280)
+#define CKHCKLBELFK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xEAA3B60)
+#define CKHCKLBELFK_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA3C10)
 
-inline static constexpr unsigned int CKHCKLBELFK_TypeDefinitionIndex = 70213;
+inline static constexpr unsigned int CKHCKLBELFK_TypeDefinitionIndex = 71415;
 
 	class CKHCKLBELFK : public ::System::Object
 	{

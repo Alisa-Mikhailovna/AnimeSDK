@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvReleaseTrigger; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVRELEASETRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BBA60)
-#define RPG_GAMECORE_ADVRELEASETRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BBA90)
-#define RPG_GAMECORE_ADVRELEASETRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BBA10)
+#define RPG_GAMECORE_ADVRELEASETRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F467540)
+#define RPG_GAMECORE_ADVRELEASETRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F467570)
+#define RPG_GAMECORE_ADVRELEASETRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4674F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvReleaseTrigger_TypeDefinitionIndex = 20878;
+	inline static constexpr unsigned int AdvReleaseTrigger_TypeDefinitionIndex = 21525;
 
 	class AdvReleaseTrigger : public ::RPG::GameCore::TaskConfig
 	{

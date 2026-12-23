@@ -7,10 +7,10 @@
 #include "unitysdk/System/Nullable_1.h"
 class LEABOMCMOPJ;
 
-#define LEABOMCMOPJ___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBEDF8D0)
-#define LEABOMCMOPJ___C__DISPLAYCLASS6_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xBEDFB00)
+#define LEABOMCMOPJ___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC62EC00)
+#define LEABOMCMOPJ___C__DISPLAYCLASS6_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xC62EE00)
 
-inline static constexpr unsigned int LEABOMCMOPJ___c__DisplayClass6_0_TypeDefinitionIndex = 64047;
+inline static constexpr unsigned int LEABOMCMOPJ___c__DisplayClass6_0_TypeDefinitionIndex = 65224;
 
 	class LEABOMCMOPJ___c__DisplayClass6_0 : public ::System::Object
 	{

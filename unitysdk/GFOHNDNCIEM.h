@@ -9,23 +9,23 @@ namespace RPG::Client { class FollowPointMapping; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define GFOHNDNCIEM_CLEAR_OFFSET UNITYSDK_OFFSET(0x169395E0)
-#define GFOHNDNCIEM_COKMDIMBLHN_OFFSET UNITYSDK_OFFSET(0x16939680)
-#define GFOHNDNCIEM_CTOR_OFFSET UNITYSDK_OFFSET(0x169399A0)
-#define GFOHNDNCIEM_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x16939850)
+#define GFOHNDNCIEM_CLEAR_OFFSET UNITYSDK_OFFSET(0x1748AF00)
+#define GFOHNDNCIEM_COKMDIMBLHN_OFFSET UNITYSDK_OFFSET(0x1748AF90)
+#define GFOHNDNCIEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1748B2B0)
+#define GFOHNDNCIEM_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1748B160)
 
-inline static constexpr unsigned int GFOHNDNCIEM_TypeDefinitionIndex = 70813;
+inline static constexpr unsigned int GFOHNDNCIEM_TypeDefinitionIndex = 72016;
 
 	class GFOHNDNCIEM : public ::System::Object
 	{
 	public:
-		::RPG::Client::FollowPointMapping* CFIOFNEOCMI; // 0x10
-		::System::String* IPKCFNKIDMB; // 0x18
-		::RPG::Client::CameraBlendCurve* NLIFDJHPHLP; // 0x20
-		::UnityEngine::Transform* MCLLALGABAB; // 0x28
-		::UnityEngine::Quaternion ANGPCKDKKIJ; // 0x30
-		::System::Single IEHPFADHJFD; // 0x40
-		::UnityEngine::Quaternion FICPPFFOIFB; // 0x44
+		::RPG::Client::CameraBlendCurve* NLIFDJHPHLP; // 0x10
+		::RPG::Client::FollowPointMapping* CFIOFNEOCMI; // 0x18
+		::UnityEngine::Transform* MCLLALGABAB; // 0x20
+		::System::String* IPKCFNKIDMB; // 0x28
+		::System::Single IEHPFADHJFD; // 0x30
+		::UnityEngine::Quaternion FICPPFFOIFB; // 0x34
+		::UnityEngine::Quaternion ANGPCKDKKIJ; // 0x44
 		::System::Single PMHMEGEJDGP; // 0x54
 		::System::Void _ctor()
 		{

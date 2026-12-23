@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillTargetAliveState_TypeDefinitionIndex = 10472;
+	inline static constexpr unsigned int SkillTargetAliveState_TypeDefinitionIndex = 10763;
 
 	enum class SkillTargetAliveState : ::System::Int32
 	{

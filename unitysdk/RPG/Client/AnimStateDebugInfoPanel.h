@@ -5,11 +5,11 @@ namespace RPG::Client { class AnimStateDebugItem; }
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ANIMSTATEDEBUGINFOPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCFD98B0)
+#define RPG_CLIENT_ANIMSTATEDEBUGINFOPANEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD8C9F40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AnimStateDebugInfoPanel_TypeDefinitionIndex = 74810;
+	inline static constexpr unsigned int AnimStateDebugInfoPanel_TypeDefinitionIndex = 76036;
 
 	class AnimStateDebugInfoPanel : public ::UnityEngine::MonoBehaviour
 	{

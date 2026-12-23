@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_PAPER_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C7B50)
+#define RPG_CLIENT_PAPER_CTOR_OFFSET UNITYSDK_OFFSET(0xEE7E930)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Paper_TypeDefinitionIndex = 73039;
+	inline static constexpr unsigned int Paper_TypeDefinitionIndex = 74250;
 
 	class Paper : public ::System::Object
 	{

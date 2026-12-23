@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTeamLeaderPath; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EMGDBAEPBNC_CTOR_OFFSET UNITYSDK_OFFSET(0x16483690)
-#define EMGDBAEPBNC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x164836C0)
+#define EMGDBAEPBNC_CTOR_OFFSET UNITYSDK_OFFSET(0x16F48110)
+#define EMGDBAEPBNC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16F48140)
 
-inline static constexpr unsigned int EMGDBAEPBNC_TypeDefinitionIndex = 53700;
+inline static constexpr unsigned int EMGDBAEPBNC_TypeDefinitionIndex = 54828;
 
 	class EMGDBAEPBNC
 	{

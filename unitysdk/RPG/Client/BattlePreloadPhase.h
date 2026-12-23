@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattlePreloadPhase_TypeDefinitionIndex = 60945;
+	inline static constexpr unsigned int BattlePreloadPhase_TypeDefinitionIndex = 62082;
 
 	enum class BattlePreloadPhase : ::System::Int32
 	{

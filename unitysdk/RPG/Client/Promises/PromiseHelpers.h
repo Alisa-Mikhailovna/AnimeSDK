@@ -4,7 +4,7 @@
 
 namespace RPG::Client::Promises
 {
-	inline static constexpr unsigned int PromiseHelpers_TypeDefinitionIndex = 9904;
+	inline static constexpr unsigned int PromiseHelpers_TypeDefinitionIndex = 10033;
 
 	class PromiseHelpers : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WolfBroGunPlayResult_TypeDefinitionIndex = 70693;
+	inline static constexpr unsigned int WolfBroGunPlayResult_TypeDefinitionIndex = 71895;
 
 	struct alignas(4) WolfBroGunPlayResult
 	{

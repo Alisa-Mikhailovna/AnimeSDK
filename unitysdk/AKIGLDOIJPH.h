@@ -5,15 +5,15 @@
 namespace RPG::GameCore { class FiveDimChestConfig; }
 namespace System { class String; }
 
-#define AKIGLDOIJPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA11890)
+#define AKIGLDOIJPH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E856830)
 
-inline static constexpr unsigned int AKIGLDOIJPH_TypeDefinitionIndex = 44462;
+inline static constexpr unsigned int AKIGLDOIJPH_TypeDefinitionIndex = 45120;
 
 	class AKIGLDOIJPH : public ::System::Object
 	{
 	public:
-		::System::String* PJNDKCMPMAO; // 0x10
-		::RPG::GameCore::FiveDimChestConfig* EABKOHGCHFP; // 0x18
+		::RPG::GameCore::FiveDimChestConfig* EABKOHGCHFP; // 0x10
+		::System::String* PJNDKCMPMAO; // 0x18
 		::RPG::GameCore::FiveDimChestState MEPFOEEGBEA; // 0x20
 		::System::Boolean EDCNKGHPHFC; // 0x24
 		::System::Byte _padding0[0x3];

@@ -6,8 +6,8 @@ namespace System::Collections { class Hashtable; }
 namespace System::Collections { class IList; }
 namespace System::Runtime::Remoting { class ProviderData; }
 
-#define SYSTEM_RUNTIME_REMOTING_PROVIDERDATA_COPYFROM_OFFSET UNITYSDK_OFFSET(0x1D482640)
-#define SYSTEM_RUNTIME_REMOTING_PROVIDERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D483330)
+#define SYSTEM_RUNTIME_REMOTING_PROVIDERDATA_COPYFROM_OFFSET UNITYSDK_OFFSET(0x1E2C1D20)
+#define SYSTEM_RUNTIME_REMOTING_PROVIDERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2C2A10)
 
 namespace System::Runtime::Remoting
 {
@@ -16,11 +16,11 @@ namespace System::Runtime::Remoting
 	class ProviderData : public ::System::Object
 	{
 	public:
-		::System::Collections::Hashtable* CustomProperties; // 0x10
+		::System::String* Id; // 0x10
 		::System::String* Ref; // 0x18
-		::System::String* Type; // 0x20
+		::System::Collections::Hashtable* CustomProperties; // 0x20
 		::System::Collections::IList* CustomData; // 0x28
-		::System::String* Id; // 0x30
+		::System::String* Type; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_REMOTING_PROVIDERDATA_CTOR_OFFSET))(this);

@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_CAKERACEACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD26AEE0)
-#define RPG_CLIENT_CAKERACEACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD26AF20)
-#define RPG_CLIENT_CAKERACEACTIVITYDATA___C___GOTOENTRANCEPAGE_B__5_1_OFFSET UNITYSDK_OFFSET(0xD26AF30)
+#define RPG_CLIENT_CAKERACEACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDBA2C50)
+#define RPG_CLIENT_CAKERACEACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDBA2C90)
+#define RPG_CLIENT_CAKERACEACTIVITYDATA___C___GOTOENTRANCEPAGE_B__5_1_OFFSET UNITYSDK_OFFSET(0xDBA2CA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceActivityData___c_TypeDefinitionIndex = 62997;
+	inline static constexpr unsigned int CakeRaceActivityData___c_TypeDefinitionIndex = 64174;
 
 	class CakeRaceActivityData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5C950);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E400);
 		}
 
 		static ::System::Action** StaticGet___9__5_1()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x5C958);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E408);
 		}
 
 		static ::System::Void _cctor()

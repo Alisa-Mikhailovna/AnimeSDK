@@ -4,10 +4,10 @@
 class IHGKHEGKBKE;
 namespace RPG::Client { class UIController; }
 
-#define IHGKHEGKBKE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x173D49B0)
-#define IHGKHEGKBKE___C__DISPLAYCLASS12_0__TRYAUTOSHOW_B__0_OFFSET UNITYSDK_OFFSET(0x173D5420)
+#define IHGKHEGKBKE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBD8BF70)
+#define IHGKHEGKBKE___C__DISPLAYCLASS12_0__TRYAUTOSHOW_B__0_OFFSET UNITYSDK_OFFSET(0xBD8C9E0)
 
-inline static constexpr unsigned int IHGKHEGKBKE___c__DisplayClass12_0_TypeDefinitionIndex = 84882;
+inline static constexpr unsigned int IHGKHEGKBKE___c__DisplayClass12_0_TypeDefinitionIndex = 87554;
 
 	class IHGKHEGKBKE___c__DisplayClass12_0 : public ::System::Object
 	{

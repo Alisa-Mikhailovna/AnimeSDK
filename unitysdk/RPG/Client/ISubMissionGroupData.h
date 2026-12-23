@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ISubMissionGroupData_TypeDefinitionIndex = 68095;
+	inline static constexpr unsigned int ISubMissionGroupData_TypeDefinitionIndex = 69287;
 
 	class ISubMissionGroupData
 	{

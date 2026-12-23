@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertGamepadZone_TypeDefinitionIndex = 79819;
+	inline static constexpr unsigned int ComicDessertGamepadZone_TypeDefinitionIndex = 81400;
 
 	enum class ComicDessertGamepadZone : ::System::Int32
 	{

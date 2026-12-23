@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CMIMHAHPAOC.h"
 
-inline static constexpr unsigned int ODAGKNPDBMH_TypeDefinitionIndex = 57539;
+inline static constexpr unsigned int ODAGKNPDBMH_TypeDefinitionIndex = 58670;
 
 	struct alignas(8) ODAGKNPDBMH
 	{

@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_IsChallenger; }
 
-#define ICNMFJOCJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D814200)
-#define ICNMFJOCJIO_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D814220)
+#define ICNMFJOCJIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6573E0)
+#define ICNMFJOCJIO_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E657400)
 
-inline static constexpr unsigned int ICNMFJOCJIO_TypeDefinitionIndex = 37278;
+inline static constexpr unsigned int ICNMFJOCJIO_TypeDefinitionIndex = 37938;
 
 	class ICNMFJOCJIO : public ::HHOHBHGLHHF
 	{

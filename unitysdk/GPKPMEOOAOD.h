@@ -3,10 +3,10 @@
 class JCDELEMIIME;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GPKPMEOOAOD_CTOR_OFFSET UNITYSDK_OFFSET(0x16AE2FD0)
-#define GPKPMEOOAOD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16AE3000)
+#define GPKPMEOOAOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1760C0E0)
+#define GPKPMEOOAOD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1760C110)
 
-inline static constexpr unsigned int GPKPMEOOAOD_TypeDefinitionIndex = 53924;
+inline static constexpr unsigned int GPKPMEOOAOD_TypeDefinitionIndex = 55053;
 
 	class GPKPMEOOAOD
 	{

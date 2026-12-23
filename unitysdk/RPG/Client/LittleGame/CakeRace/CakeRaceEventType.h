@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::CakeRace
 {
-	inline static constexpr unsigned int CakeRaceEventType_TypeDefinitionIndex = 80776;
+	inline static constexpr unsigned int CakeRaceEventType_TypeDefinitionIndex = 82357;
 
 	enum class CakeRaceEventType : ::System::Int32
 	{

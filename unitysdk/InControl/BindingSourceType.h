@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int BindingSourceType_TypeDefinitionIndex = 41771;
+	inline static constexpr unsigned int BindingSourceType_TypeDefinitionIndex = 42429;
 
 	enum class BindingSourceType : ::System::Int32
 	{

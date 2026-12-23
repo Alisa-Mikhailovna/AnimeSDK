@@ -3,16 +3,16 @@
 #include "unitysdk/FMPCODLIOLG.h"
 namespace UnityEngine { class Animation; }
 
-#define FDIJOIBLFPA_CTOR_OFFSET UNITYSDK_OFFSET(0x165F5500)
-#define FDIJOIBLFPA_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0x165F5460)
-#define FDIJOIBLFPA__ONBIND_OFFSET UNITYSDK_OFFSET(0x165F53B0)
+#define FDIJOIBLFPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1711AD80)
+#define FDIJOIBLFPA_DKKJNPPHDPM_OFFSET UNITYSDK_OFFSET(0x1711ACE0)
+#define FDIJOIBLFPA__ONBIND_OFFSET UNITYSDK_OFFSET(0x1711AC30)
 
-inline static constexpr unsigned int FDIJOIBLFPA_TypeDefinitionIndex = 73930;
+inline static constexpr unsigned int FDIJOIBLFPA_TypeDefinitionIndex = 75141;
 
 	class FDIJOIBLFPA : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x60
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x68
 		// static const ::System::String* PJGPDOBIALF; // 0x0
 		// static const ::System::String* FBMLNNHEALE; // 0x0
 		::System::Void _ctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_TIMELINE_NOTKEYABLEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2063E140)
+#define UNITYENGINE_TIMELINE_NOTKEYABLEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21535A00)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int NotKeyableAttribute_TypeDefinitionIndex = 39787;
+	inline static constexpr unsigned int NotKeyableAttribute_TypeDefinitionIndex = 40446;
 
 	class NotKeyableAttribute : public ::System::Attribute
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class MiniEmoEffectNodeVisible; }
 namespace RPG::GameCore { class MiniEmoEffectOverride; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MINIEMOEFFECTOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9A6B0)
-#define RPG_GAMECORE_MINIEMOEFFECTOVERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA9A1E0)
+#define RPG_GAMECORE_MINIEMOEFFECTOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F944870)
+#define RPG_GAMECORE_MINIEMOEFFECTOVERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9443A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MiniEmoEffectOverride_TypeDefinitionIndex = 22253;
+	inline static constexpr unsigned int MiniEmoEffectOverride_TypeDefinitionIndex = 22900;
 
 	class MiniEmoEffectOverride : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,29 +5,29 @@ namespace System { class Exception; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define IOHBHDJGCPK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB836D60)
-#define IOHBHDJGCPK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB836DA0)
-#define IOHBHDJGCPK___C__STARTCURRENTLEVEL_B__4_1_OFFSET UNITYSDK_OFFSET(0xB836E80)
-#define IOHBHDJGCPK___C__STARTLONGTAILLEVEL_B__3_1_OFFSET UNITYSDK_OFFSET(0xB836DB0)
+#define IOHBHDJGCPK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBEC7840)
+#define IOHBHDJGCPK___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC7880)
+#define IOHBHDJGCPK___C__STARTCURRENTLEVEL_B__4_1_OFFSET UNITYSDK_OFFSET(0xBEC7960)
+#define IOHBHDJGCPK___C__STARTLONGTAILLEVEL_B__3_1_OFFSET UNITYSDK_OFFSET(0xBEC7890)
 
-inline static constexpr unsigned int IOHBHDJGCPK___c_TypeDefinitionIndex = 77127;
+inline static constexpr unsigned int IOHBHDJGCPK___c_TypeDefinitionIndex = 78371;
 
 	class IOHBHDJGCPK___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Exception*>** StaticGet___9__3_1()
-		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55DE0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55DE8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77A20);
+		}
+
+		static ::System::Action_1<::System::Exception*>** StaticGet___9__3_1()
+		{
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77A28);
 		}
 
 		static ::System::Action_1<::System::Exception*>** StaticGet___9__4_1()
 		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55DF0);
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77A30);
 		}
 
 		static ::System::Void _cctor()

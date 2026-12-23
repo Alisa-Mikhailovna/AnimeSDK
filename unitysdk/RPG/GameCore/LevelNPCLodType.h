@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNPCLodType_TypeDefinitionIndex = 17342;
+	inline static constexpr unsigned int LevelNPCLodType_TypeDefinitionIndex = 17959;
 
 	enum class LevelNPCLodType : ::System::Int32
 	{

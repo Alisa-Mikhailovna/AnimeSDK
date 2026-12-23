@@ -7,12 +7,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GNPHBDACNLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC78870)
-#define GNPHBDACNLK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DC78B10)
-#define GNPHBDACNLK_FILTER_OFFSET UNITYSDK_OFFSET(0x1DC78A10)
-#define GNPHBDACNLK_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1DC788F0)
+#define GNPHBDACNLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE9820)
+#define GNPHBDACNLK_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1EAE9AD0)
+#define GNPHBDACNLK_FILTER_OFFSET UNITYSDK_OFFSET(0x1EAE99C0)
+#define GNPHBDACNLK_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0x1EAE98A0)
 
-inline static constexpr unsigned int GNPHBDACNLK_TypeDefinitionIndex = 43857;
+inline static constexpr unsigned int GNPHBDACNLK_TypeDefinitionIndex = 44515;
 
 	class GNPHBDACNLK
 	{

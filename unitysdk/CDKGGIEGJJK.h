@@ -4,11 +4,11 @@ namespace RPG::Client { class MemberData; }
 namespace RPG::GameCore { class AdventureRevivePlayer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CDKGGIEGJJK_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D4E80)
-#define CDKGGIEGJJK_NHAKPCPMNFF_OFFSET UNITYSDK_OFFSET(0xD0D5480)
-#define CDKGGIEGJJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0D4EB0)
+#define CDKGGIEGJJK_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF22E0)
+#define CDKGGIEGJJK_NHAKPCPMNFF_OFFSET UNITYSDK_OFFSET(0xDAF28E0)
+#define CDKGGIEGJJK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAF2310)
 
-inline static constexpr unsigned int CDKGGIEGJJK_TypeDefinitionIndex = 59149;
+inline static constexpr unsigned int CDKGGIEGJJK_TypeDefinitionIndex = 60281;
 
 	class CDKGGIEGJJK
 	{

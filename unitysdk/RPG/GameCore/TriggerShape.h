@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerShape_TypeDefinitionIndex = 17339;
+	inline static constexpr unsigned int TriggerShape_TypeDefinitionIndex = 17956;
 
 	enum class TriggerShape : ::System::Int32
 	{

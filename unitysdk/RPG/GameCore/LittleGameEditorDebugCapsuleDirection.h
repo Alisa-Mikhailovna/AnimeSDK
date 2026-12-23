@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameEditorDebugCapsuleDirection_TypeDefinitionIndex = 19020;
+	inline static constexpr unsigned int LittleGameEditorDebugCapsuleDirection_TypeDefinitionIndex = 19640;
 
 	enum class LittleGameEditorDebugCapsuleDirection : ::System::Int32
 	{

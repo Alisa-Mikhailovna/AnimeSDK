@@ -5,12 +5,12 @@
 namespace RPG::Client::TAUtils { class Vector4AnimationCurve; }
 namespace System { class String; }
 
-#define RPG_CLIENT_EFFECT_INSTANCEARRAYBEHAVIOR_ANIMATIONPROPERTYVECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xD702A80)
-#define RPG_CLIENT_EFFECT_INSTANCEARRAYBEHAVIOR_ANIMATIONPROPERTYVECTOR_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xD701B60)
+#define RPG_CLIENT_EFFECT_INSTANCEARRAYBEHAVIOR_ANIMATIONPROPERTYVECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE099160)
+#define RPG_CLIENT_EFFECT_INSTANCEARRAYBEHAVIOR_ANIMATIONPROPERTYVECTOR_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xE098240)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_InstanceArrayBehavior_AnimationPropertyVector_TypeDefinitionIndex = 72594;
+	inline static constexpr unsigned int Effect_InstanceArrayBehavior_AnimationPropertyVector_TypeDefinitionIndex = 73809;
 
 	class Effect_InstanceArrayBehavior_AnimationPropertyVector : public ::System::Object
 	{

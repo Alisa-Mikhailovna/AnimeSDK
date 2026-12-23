@@ -3,7 +3,7 @@
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int HashSetFormatter_1_TypeDefinitionIndex = 7402;
+	inline static constexpr unsigned int HashSetFormatter_1_TypeDefinitionIndex = 7415;
 
 	template <typename T>
 	class HashSetFormatter_1

@@ -7,18 +7,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarUltraSkillConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AVATARULTRASKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6523E0)
-#define RPG_GAMECORE_AVATARULTRASKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E6521A0)
+#define RPG_GAMECORE_AVATARULTRASKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4ECC80)
+#define RPG_GAMECORE_AVATARULTRASKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4ECA40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarUltraSkillConfigRow_TypeDefinitionIndex = 12810;
+	inline static constexpr unsigned int AvatarUltraSkillConfigRow_TypeDefinitionIndex = 13173;
 
 	class AvatarUltraSkillConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* SpecialSPSkills; // 0x10
-		::System::String* UltraSkillResourcePath; // 0x18
+		::System::String* UltraSkillResourcePath; // 0x10
+		::Il2CppArray<::System::String*>* SpecialSPSkills; // 0x18
 		::System::UInt32 AvatarID; // 0x20
 		::RPG::GameCore::AvatarSpecialUltraType UltraSkillType; // 0x24
 		::RPG::Client::TextID UltraSkillUse; // 0x28

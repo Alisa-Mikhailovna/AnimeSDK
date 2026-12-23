@@ -17,303 +17,303 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::ObjectModel { template <typename T> class ReadOnlyCollection_1; }
 
-#define INCONTROL_INPUTMANAGER_ADDDEVICEMANAGER_OFFSET UNITYSDK_OFFSET(0x1CB85020)
-#define INCONTROL_INPUTMANAGER_ADD_ONACTIVEDEVICECHANGED_OFFSET UNITYSDK_OFFSET(0x1CB83380)
-#define INCONTROL_INPUTMANAGER_ADD_ONCOMMITDEVICES_OFFSET UNITYSDK_OFFSET(0x1CB83600)
-#define INCONTROL_INPUTMANAGER_ADD_ONDEVICEATTACHED_OFFSET UNITYSDK_OFFSET(0x1CB83100)
-#define INCONTROL_INPUTMANAGER_ADD_ONDEVICEDETACHED_OFFSET UNITYSDK_OFFSET(0x1CB83240)
-#define INCONTROL_INPUTMANAGER_ADD_ONRESET_OFFSET UNITYSDK_OFFSET(0x1CB82FC0)
-#define INCONTROL_INPUTMANAGER_ADD_ONSETUP_OFFSET UNITYSDK_OFFSET(0x1CB82D40)
-#define INCONTROL_INPUTMANAGER_ADD_ONUPDATEDEVICES_OFFSET UNITYSDK_OFFSET(0x1CB834C0)
-#define INCONTROL_INPUTMANAGER_ADD_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1CB82E80)
-#define INCONTROL_INPUTMANAGER_ASSERTISSETUP_OFFSET UNITYSDK_OFFSET(0x1CB83F60)
-#define INCONTROL_INPUTMANAGER_ATTACHDEVICE_OFFSET UNITYSDK_OFFSET(0x1CB85460)
-#define INCONTROL_INPUTMANAGER_ATTACHPLAYERACTIONSET_OFFSET UNITYSDK_OFFSET(0x1CB85D70)
-#define INCONTROL_INPUTMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB86F10)
-#define INCONTROL_INPUTMANAGER_CLEARINPUTSTATE_OFFSET UNITYSDK_OFFSET(0x1CB84DE0)
-#define INCONTROL_INPUTMANAGER_COMMITDEVICES_OFFSET UNITYSDK_OFFSET(0x1CB84490)
-#define INCONTROL_INPUTMANAGER_DESTROYDEVICEMANAGERS_OFFSET UNITYSDK_OFFSET(0x1CB83AA0)
-#define INCONTROL_INPUTMANAGER_DESTROYDEVICES_OFFSET UNITYSDK_OFFSET(0x1CB83CF0)
-#define INCONTROL_INPUTMANAGER_DETACHDEVICE_OFFSET UNITYSDK_OFFSET(0x1CB858C0)
-#define INCONTROL_INPUTMANAGER_DETACHPLAYERACTIONSET_OFFSET UNITYSDK_OFFSET(0x1CB85E90)
-#define INCONTROL_INPUTMANAGER_GET_ACTIVEDEVICE_OFFSET UNITYSDK_OFFSET(0x1CB74B00)
-#define INCONTROL_INPUTMANAGER_GET_ANYKEYISPRESSED_OFFSET UNITYSDK_OFFSET(0x1CB85EF0)
-#define INCONTROL_INPUTMANAGER_GET_APPLICATIONISFOREGROUNDWINDOW_OFFSET UNITYSDK_OFFSET(0x1CB83970)
-#define INCONTROL_INPUTMANAGER_GET_COMMANDWASPRESSED_OFFSET UNITYSDK_OFFSET(0x1CB83740)
-#define INCONTROL_INPUTMANAGER_GET_CURRENTTICK_OFFSET UNITYSDK_OFFSET(0x1CB86E90)
-#define INCONTROL_INPUTMANAGER_GET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x1CB86ED0)
-#define INCONTROL_INPUTMANAGER_GET_ENABLED_OFFSET UNITYSDK_OFFSET(0x1CB86840)
-#define INCONTROL_INPUTMANAGER_GET_ENABLEICADE_OFFSET UNITYSDK_OFFSET(0x1CB86CE0)
-#define INCONTROL_INPUTMANAGER_GET_ENABLENATIVEINPUT_OFFSET UNITYSDK_OFFSET(0x1CB86990)
-#define INCONTROL_INPUTMANAGER_GET_ENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1CB86A00)
-#define INCONTROL_INPUTMANAGER_GET_INVERTYAXIS_OFFSET UNITYSDK_OFFSET(0x1CB837B0)
-#define INCONTROL_INPUTMANAGER_GET_ISSETUP_OFFSET UNITYSDK_OFFSET(0x1CB83820)
-#define INCONTROL_INPUTMANAGER_GET_KEYBOARDPROVIDER_OFFSET UNITYSDK_OFFSET(0x1CB83900)
-#define INCONTROL_INPUTMANAGER_GET_MENUWASPRESSED_OFFSET UNITYSDK_OFFSET(0x1CB83A50)
-#define INCONTROL_INPUTMANAGER_GET_MOUSEPROVIDER_OFFSET UNITYSDK_OFFSET(0x1CB83890)
-#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTENABLEMFI_OFFSET UNITYSDK_OFFSET(0x1CB86BA0)
-#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1CB86B30)
-#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTPREVENTSLEEP_OFFSET UNITYSDK_OFFSET(0x1CB86C10)
-#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1CB86C80)
-#define INCONTROL_INPUTMANAGER_GET_PLATFORM_OFFSET UNITYSDK_OFFSET(0x1CB839E0)
-#define INCONTROL_INPUTMANAGER_GET_SUSPENDINBACKGROUND_OFFSET UNITYSDK_OFFSET(0x1CB86920)
-#define INCONTROL_INPUTMANAGER_GET_UNITYVERSION_OFFSET UNITYSDK_OFFSET(0x1CB86D50)
-#define INCONTROL_INPUTMANAGER_GET_XINPUTBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x1CB86AD0)
-#define INCONTROL_INPUTMANAGER_GET_XINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1CB86A70)
-#define INCONTROL_INPUTMANAGER_HIDEDEVICESWITHPROFILE_OFFSET UNITYSDK_OFFSET(0x1CB85C30)
-#define INCONTROL_INPUTMANAGER_ONAPPLICATIONFOCUS_OFFSET UNITYSDK_OFFSET(0x1CB76CA0)
-#define INCONTROL_INPUTMANAGER_ONAPPLICATIONPAUSE_OFFSET UNITYSDK_OFFSET(0x1CB76D80)
-#define INCONTROL_INPUTMANAGER_ONAPPLICATIONQUIT_OFFSET UNITYSDK_OFFSET(0x1CB76DF0)
-#define INCONTROL_INPUTMANAGER_ONLEVELWASLOADED_OFFSET UNITYSDK_OFFSET(0x1CB76E90)
-#define INCONTROL_INPUTMANAGER_RELOAD_OFFSET UNITYSDK_OFFSET(0x1CB84AC0)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONACTIVEDEVICECHANGED_OFFSET UNITYSDK_OFFSET(0x1CB83420)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONCOMMITDEVICES_OFFSET UNITYSDK_OFFSET(0x1CB836A0)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONDEVICEATTACHED_OFFSET UNITYSDK_OFFSET(0x1CB831A0)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONDEVICEDETACHED_OFFSET UNITYSDK_OFFSET(0x1CB832E0)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1CB83060)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONSETUP_OFFSET UNITYSDK_OFFSET(0x1CB82DE0)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONUPDATEDEVICES_OFFSET UNITYSDK_OFFSET(0x1CB83560)
-#define INCONTROL_INPUTMANAGER_REMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1CB82F20)
-#define INCONTROL_INPUTMANAGER_RESETINTERNAL_OFFSET UNITYSDK_OFFSET(0x1CB76250)
-#define INCONTROL_INPUTMANAGER_SETUPINTERNAL_OFFSET UNITYSDK_OFFSET(0x1CB75840)
-#define INCONTROL_INPUTMANAGER_SETZEROTICKONALLCONTROLS_OFFSET UNITYSDK_OFFSET(0x1CB84B00)
-#define INCONTROL_INPUTMANAGER_SET_ACTIVEDEVICE_OFFSET UNITYSDK_OFFSET(0x1CB85400)
-#define INCONTROL_INPUTMANAGER_SET_APPLICATIONISFOREGROUNDWINDOW_OFFSET UNITYSDK_OFFSET(0x1CB839B0)
-#define INCONTROL_INPUTMANAGER_SET_COMMANDWASPRESSED_OFFSET UNITYSDK_OFFSET(0x1CB83780)
-#define INCONTROL_INPUTMANAGER_SET_ENABLED_OFFSET UNITYSDK_OFFSET(0x1CB86880)
-#define INCONTROL_INPUTMANAGER_SET_ENABLEICADE_OFFSET UNITYSDK_OFFSET(0x1CB86D20)
-#define INCONTROL_INPUTMANAGER_SET_ENABLENATIVEINPUT_OFFSET UNITYSDK_OFFSET(0x1CB869D0)
-#define INCONTROL_INPUTMANAGER_SET_ENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1CB86A40)
-#define INCONTROL_INPUTMANAGER_SET_INVERTYAXIS_OFFSET UNITYSDK_OFFSET(0x1CB837F0)
-#define INCONTROL_INPUTMANAGER_SET_ISSETUP_OFFSET UNITYSDK_OFFSET(0x1CB83860)
-#define INCONTROL_INPUTMANAGER_SET_KEYBOARDPROVIDER_OFFSET UNITYSDK_OFFSET(0x1CB83930)
-#define INCONTROL_INPUTMANAGER_SET_MOUSEPROVIDER_OFFSET UNITYSDK_OFFSET(0x1CB838C0)
-#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTENABLEMFI_OFFSET UNITYSDK_OFFSET(0x1CB86BE0)
-#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1CB86B70)
-#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTPREVENTSLEEP_OFFSET UNITYSDK_OFFSET(0x1CB86C50)
-#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1CB86CB0)
-#define INCONTROL_INPUTMANAGER_SET_PLATFORM_OFFSET UNITYSDK_OFFSET(0x1CB83A10)
-#define INCONTROL_INPUTMANAGER_SET_SUSPENDINBACKGROUND_OFFSET UNITYSDK_OFFSET(0x1CB86960)
-#define INCONTROL_INPUTMANAGER_SET_XINPUTBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x1CB86B00)
-#define INCONTROL_INPUTMANAGER_SET_XINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1CB86AA0)
-#define INCONTROL_INPUTMANAGER_UPDATEACTIVEDEVICE_OFFSET UNITYSDK_OFFSET(0x1CB846A0)
-#define INCONTROL_INPUTMANAGER_UPDATECURRENTTIME_OFFSET UNITYSDK_OFFSET(0x1CB83FD0)
-#define INCONTROL_INPUTMANAGER_UPDATEDEVICEMANAGERS_OFFSET UNITYSDK_OFFSET(0x1CB84080)
-#define INCONTROL_INPUTMANAGER_UPDATEDEVICES_OFFSET UNITYSDK_OFFSET(0x1CB84230)
-#define INCONTROL_INPUTMANAGER_UPDATEINTERNAL_OFFSET UNITYSDK_OFFSET(0x1CB765B0)
-#define INCONTROL_INPUTMANAGER_UPDATEPLAYERACTIONSETS_OFFSET UNITYSDK_OFFSET(0x1CB849A0)
-#define INCONTROL_INPUTMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1CB83F30)
+#define INCONTROL_INPUTMANAGER_ADDDEVICEMANAGER_OFFSET UNITYSDK_OFFSET(0x1D9A0840)
+#define INCONTROL_INPUTMANAGER_ADD_ONACTIVEDEVICECHANGED_OFFSET UNITYSDK_OFFSET(0x1D99EBA0)
+#define INCONTROL_INPUTMANAGER_ADD_ONCOMMITDEVICES_OFFSET UNITYSDK_OFFSET(0x1D99EE20)
+#define INCONTROL_INPUTMANAGER_ADD_ONDEVICEATTACHED_OFFSET UNITYSDK_OFFSET(0x1D99E920)
+#define INCONTROL_INPUTMANAGER_ADD_ONDEVICEDETACHED_OFFSET UNITYSDK_OFFSET(0x1D99EA60)
+#define INCONTROL_INPUTMANAGER_ADD_ONRESET_OFFSET UNITYSDK_OFFSET(0x1D99E7E0)
+#define INCONTROL_INPUTMANAGER_ADD_ONSETUP_OFFSET UNITYSDK_OFFSET(0x1D99E560)
+#define INCONTROL_INPUTMANAGER_ADD_ONUPDATEDEVICES_OFFSET UNITYSDK_OFFSET(0x1D99ECE0)
+#define INCONTROL_INPUTMANAGER_ADD_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1D99E6A0)
+#define INCONTROL_INPUTMANAGER_ASSERTISSETUP_OFFSET UNITYSDK_OFFSET(0x1D99F780)
+#define INCONTROL_INPUTMANAGER_ATTACHDEVICE_OFFSET UNITYSDK_OFFSET(0x1D9A0C80)
+#define INCONTROL_INPUTMANAGER_ATTACHPLAYERACTIONSET_OFFSET UNITYSDK_OFFSET(0x1D9A1590)
+#define INCONTROL_INPUTMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D9A2730)
+#define INCONTROL_INPUTMANAGER_CLEARINPUTSTATE_OFFSET UNITYSDK_OFFSET(0x1D9A0600)
+#define INCONTROL_INPUTMANAGER_COMMITDEVICES_OFFSET UNITYSDK_OFFSET(0x1D99FCB0)
+#define INCONTROL_INPUTMANAGER_DESTROYDEVICEMANAGERS_OFFSET UNITYSDK_OFFSET(0x1D99F2C0)
+#define INCONTROL_INPUTMANAGER_DESTROYDEVICES_OFFSET UNITYSDK_OFFSET(0x1D99F510)
+#define INCONTROL_INPUTMANAGER_DETACHDEVICE_OFFSET UNITYSDK_OFFSET(0x1D9A10E0)
+#define INCONTROL_INPUTMANAGER_DETACHPLAYERACTIONSET_OFFSET UNITYSDK_OFFSET(0x1D9A16B0)
+#define INCONTROL_INPUTMANAGER_GET_ACTIVEDEVICE_OFFSET UNITYSDK_OFFSET(0x1D9903E0)
+#define INCONTROL_INPUTMANAGER_GET_ANYKEYISPRESSED_OFFSET UNITYSDK_OFFSET(0x1D9A1710)
+#define INCONTROL_INPUTMANAGER_GET_APPLICATIONISFOREGROUNDWINDOW_OFFSET UNITYSDK_OFFSET(0x1D99F190)
+#define INCONTROL_INPUTMANAGER_GET_COMMANDWASPRESSED_OFFSET UNITYSDK_OFFSET(0x1D99EF60)
+#define INCONTROL_INPUTMANAGER_GET_CURRENTTICK_OFFSET UNITYSDK_OFFSET(0x1D9A26B0)
+#define INCONTROL_INPUTMANAGER_GET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x1D9A26F0)
+#define INCONTROL_INPUTMANAGER_GET_ENABLED_OFFSET UNITYSDK_OFFSET(0x1D9A2060)
+#define INCONTROL_INPUTMANAGER_GET_ENABLEICADE_OFFSET UNITYSDK_OFFSET(0x1D9A2500)
+#define INCONTROL_INPUTMANAGER_GET_ENABLENATIVEINPUT_OFFSET UNITYSDK_OFFSET(0x1D9A21B0)
+#define INCONTROL_INPUTMANAGER_GET_ENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1D9A2220)
+#define INCONTROL_INPUTMANAGER_GET_INVERTYAXIS_OFFSET UNITYSDK_OFFSET(0x1D99EFD0)
+#define INCONTROL_INPUTMANAGER_GET_ISSETUP_OFFSET UNITYSDK_OFFSET(0x1D99F040)
+#define INCONTROL_INPUTMANAGER_GET_KEYBOARDPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D99F120)
+#define INCONTROL_INPUTMANAGER_GET_MENUWASPRESSED_OFFSET UNITYSDK_OFFSET(0x1D99F270)
+#define INCONTROL_INPUTMANAGER_GET_MOUSEPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D99F0B0)
+#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTENABLEMFI_OFFSET UNITYSDK_OFFSET(0x1D9A23C0)
+#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1D9A2350)
+#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTPREVENTSLEEP_OFFSET UNITYSDK_OFFSET(0x1D9A2430)
+#define INCONTROL_INPUTMANAGER_GET_NATIVEINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1D9A24A0)
+#define INCONTROL_INPUTMANAGER_GET_PLATFORM_OFFSET UNITYSDK_OFFSET(0x1D99F200)
+#define INCONTROL_INPUTMANAGER_GET_SUSPENDINBACKGROUND_OFFSET UNITYSDK_OFFSET(0x1D9A2140)
+#define INCONTROL_INPUTMANAGER_GET_UNITYVERSION_OFFSET UNITYSDK_OFFSET(0x1D9A2570)
+#define INCONTROL_INPUTMANAGER_GET_XINPUTBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x1D9A22F0)
+#define INCONTROL_INPUTMANAGER_GET_XINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1D9A2290)
+#define INCONTROL_INPUTMANAGER_HIDEDEVICESWITHPROFILE_OFFSET UNITYSDK_OFFSET(0x1D9A1450)
+#define INCONTROL_INPUTMANAGER_ONAPPLICATIONFOCUS_OFFSET UNITYSDK_OFFSET(0x1D992570)
+#define INCONTROL_INPUTMANAGER_ONAPPLICATIONPAUSE_OFFSET UNITYSDK_OFFSET(0x1D992650)
+#define INCONTROL_INPUTMANAGER_ONAPPLICATIONQUIT_OFFSET UNITYSDK_OFFSET(0x1D9926C0)
+#define INCONTROL_INPUTMANAGER_ONLEVELWASLOADED_OFFSET UNITYSDK_OFFSET(0x1D992760)
+#define INCONTROL_INPUTMANAGER_RELOAD_OFFSET UNITYSDK_OFFSET(0x1D9A02E0)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONACTIVEDEVICECHANGED_OFFSET UNITYSDK_OFFSET(0x1D99EC40)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONCOMMITDEVICES_OFFSET UNITYSDK_OFFSET(0x1D99EEC0)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONDEVICEATTACHED_OFFSET UNITYSDK_OFFSET(0x1D99E9C0)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONDEVICEDETACHED_OFFSET UNITYSDK_OFFSET(0x1D99EB00)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONRESET_OFFSET UNITYSDK_OFFSET(0x1D99E880)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONSETUP_OFFSET UNITYSDK_OFFSET(0x1D99E600)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONUPDATEDEVICES_OFFSET UNITYSDK_OFFSET(0x1D99ED80)
+#define INCONTROL_INPUTMANAGER_REMOVE_ONUPDATE_OFFSET UNITYSDK_OFFSET(0x1D99E740)
+#define INCONTROL_INPUTMANAGER_RESETINTERNAL_OFFSET UNITYSDK_OFFSET(0x1D991B20)
+#define INCONTROL_INPUTMANAGER_SETUPINTERNAL_OFFSET UNITYSDK_OFFSET(0x1D991120)
+#define INCONTROL_INPUTMANAGER_SETZEROTICKONALLCONTROLS_OFFSET UNITYSDK_OFFSET(0x1D9A0320)
+#define INCONTROL_INPUTMANAGER_SET_ACTIVEDEVICE_OFFSET UNITYSDK_OFFSET(0x1D9A0C20)
+#define INCONTROL_INPUTMANAGER_SET_APPLICATIONISFOREGROUNDWINDOW_OFFSET UNITYSDK_OFFSET(0x1D99F1D0)
+#define INCONTROL_INPUTMANAGER_SET_COMMANDWASPRESSED_OFFSET UNITYSDK_OFFSET(0x1D99EFA0)
+#define INCONTROL_INPUTMANAGER_SET_ENABLED_OFFSET UNITYSDK_OFFSET(0x1D9A20A0)
+#define INCONTROL_INPUTMANAGER_SET_ENABLEICADE_OFFSET UNITYSDK_OFFSET(0x1D9A2540)
+#define INCONTROL_INPUTMANAGER_SET_ENABLENATIVEINPUT_OFFSET UNITYSDK_OFFSET(0x1D9A21F0)
+#define INCONTROL_INPUTMANAGER_SET_ENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1D9A2260)
+#define INCONTROL_INPUTMANAGER_SET_INVERTYAXIS_OFFSET UNITYSDK_OFFSET(0x1D99F010)
+#define INCONTROL_INPUTMANAGER_SET_ISSETUP_OFFSET UNITYSDK_OFFSET(0x1D99F080)
+#define INCONTROL_INPUTMANAGER_SET_KEYBOARDPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D99F150)
+#define INCONTROL_INPUTMANAGER_SET_MOUSEPROVIDER_OFFSET UNITYSDK_OFFSET(0x1D99F0E0)
+#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTENABLEMFI_OFFSET UNITYSDK_OFFSET(0x1D9A2400)
+#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTENABLEXINPUT_OFFSET UNITYSDK_OFFSET(0x1D9A2390)
+#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTPREVENTSLEEP_OFFSET UNITYSDK_OFFSET(0x1D9A2470)
+#define INCONTROL_INPUTMANAGER_SET_NATIVEINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1D9A24D0)
+#define INCONTROL_INPUTMANAGER_SET_PLATFORM_OFFSET UNITYSDK_OFFSET(0x1D99F230)
+#define INCONTROL_INPUTMANAGER_SET_SUSPENDINBACKGROUND_OFFSET UNITYSDK_OFFSET(0x1D9A2180)
+#define INCONTROL_INPUTMANAGER_SET_XINPUTBUFFERSIZE_OFFSET UNITYSDK_OFFSET(0x1D9A2320)
+#define INCONTROL_INPUTMANAGER_SET_XINPUTUPDATERATE_OFFSET UNITYSDK_OFFSET(0x1D9A22C0)
+#define INCONTROL_INPUTMANAGER_UPDATEACTIVEDEVICE_OFFSET UNITYSDK_OFFSET(0x1D99FEC0)
+#define INCONTROL_INPUTMANAGER_UPDATECURRENTTIME_OFFSET UNITYSDK_OFFSET(0x1D99F7F0)
+#define INCONTROL_INPUTMANAGER_UPDATEDEVICEMANAGERS_OFFSET UNITYSDK_OFFSET(0x1D99F8A0)
+#define INCONTROL_INPUTMANAGER_UPDATEDEVICES_OFFSET UNITYSDK_OFFSET(0x1D99FA50)
+#define INCONTROL_INPUTMANAGER_UPDATEINTERNAL_OFFSET UNITYSDK_OFFSET(0x1D991E80)
+#define INCONTROL_INPUTMANAGER_UPDATEPLAYERACTIONSETS_OFFSET UNITYSDK_OFFSET(0x1D9A01C0)
+#define INCONTROL_INPUTMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D99F750)
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputManager_TypeDefinitionIndex = 41830;
+	inline static constexpr unsigned int InputManager_TypeDefinitionIndex = 42488;
 
 	class InputManager : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet__Platform_k__BackingField()
+		static ::InControl::IMouseProvider** StaticGet__MouseProvider_k__BackingField()
 		{
-			return (::System::String**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C680);
-		}
-
-		static ::System::Collections::Generic::List_1<::InControl::PlayerActionSet*>** StaticGet_playerActionSets()
-		{
-			return (::System::Collections::Generic::List_1<::InControl::PlayerActionSet*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C688);
-		}
-
-		static ::System::Collections::Generic::List_1<::InControl::InputDeviceManager*>** StaticGet_deviceManagers()
-		{
-			return (::System::Collections::Generic::List_1<::InControl::InputDeviceManager*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C690);
-		}
-
-		static ::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>** StaticGet_Devices()
-		{
-			return (::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C698);
-		}
-
-		static ::System::Collections::Generic::List_1<::InControl::InputDevice*>** StaticGet_devices()
-		{
-			return (::System::Collections::Generic::List_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6A0);
-		}
-
-		static ::System::Action_2<::System::UInt64, ::System::Single>** StaticGet_OnUpdate()
-		{
-			return (::System::Action_2<::System::UInt64, ::System::Single>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6A8);
-		}
-
-		static ::InControl::IKeyboardProvider** StaticGet__KeyboardProvider_k__BackingField()
-		{
-			return (::InControl::IKeyboardProvider**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6B0);
-		}
-
-		static ::System::Collections::Generic::List_1<::InControl::InputDevice*>** StaticGet_activeDevices()
-		{
-			return (::System::Collections::Generic::List_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6B8);
-		}
-
-		static ::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>** StaticGet_ActiveDevices()
-		{
-			return (::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6C0);
+			return (::InControl::IMouseProvider**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A530);
 		}
 
 		static ::System::Action_1<::InControl::InputDevice*>** StaticGet_OnDeviceDetached()
 		{
-			return (::System::Action_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6C8);
+			return (::System::Action_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A538);
+		}
+
+		static ::System::Collections::Generic::List_1<::InControl::InputDevice*>** StaticGet_devices()
+		{
+			return (::System::Collections::Generic::List_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A540);
+		}
+
+		static ::System::Collections::Generic::List_1<::InControl::PlayerActionSet*>** StaticGet_playerActionSets()
+		{
+			return (::System::Collections::Generic::List_1<::InControl::PlayerActionSet*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A548);
+		}
+
+		static ::System::Action_2<::System::UInt64, ::System::Single>** StaticGet_OnUpdate()
+		{
+			return (::System::Action_2<::System::UInt64, ::System::Single>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A550);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::InControl::InputDeviceManager*>** StaticGet_deviceManagerTable()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::InControl::InputDeviceManager*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6D0);
-		}
-
-		static ::InControl::IMouseProvider** StaticGet__MouseProvider_k__BackingField()
-		{
-			return (::InControl::IMouseProvider**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6D8);
-		}
-
-		static ::System::Action_2<::System::UInt64, ::System::Single>** StaticGet_OnCommitDevices()
-		{
-			return (::System::Action_2<::System::UInt64, ::System::Single>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6E0);
-		}
-
-		static ::InControl::InputDevice** StaticGet_activeDevice()
-		{
-			return (::InControl::InputDevice**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6E8);
-		}
-
-		static ::System::Action** StaticGet_OnReset()
-		{
-			return (::System::Action**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6F0);
-		}
-
-		static ::System::Action_1<::InControl::InputDevice*>** StaticGet_OnActiveDeviceChanged()
-		{
-			return (::System::Action_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C6F8);
-		}
-
-		static ::System::Action_2<::System::UInt64, ::System::Single>** StaticGet_OnUpdateDevices()
-		{
-			return (::System::Action_2<::System::UInt64, ::System::Single>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C700);
-		}
-
-		static ::System::Action_1<::InControl::InputDevice*>** StaticGet_OnDeviceAttached()
-		{
-			return (::System::Action_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C708);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::InControl::InputDeviceManager*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A558);
 		}
 
 		static ::System::Action** StaticGet_OnSetup()
 		{
-			return (::System::Action**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x4C710);
+			return (::System::Action**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A560);
 		}
 
-		static ::System::Single* StaticGet_initialTime()
+		static ::InControl::InputDevice** StaticGet_activeDevice()
 		{
-			return (::System::Single*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF790);
+			return (::InControl::InputDevice**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A568);
 		}
 
-		static ::System::UInt32* StaticGet__XInputBufferSize_k__BackingField()
+		static ::System::String** StaticGet__Platform_k__BackingField()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF794);
+			return (::System::String**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A570);
 		}
 
-		static ::System::UInt64* StaticGet_currentTick()
+		static ::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>** StaticGet_ActiveDevices()
 		{
-			return (::System::UInt64*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF798);
+			return (::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A578);
 		}
 
-		static ::System::Single* StaticGet_lastUpdateTime()
+		static ::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>** StaticGet_Devices()
 		{
-			return (::System::Single*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7A0);
+			return (::System::Collections::ObjectModel::ReadOnlyCollection_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A580);
 		}
 
-		static ::System::Boolean* StaticGet__EnableICade_k__BackingField()
+		static ::System::Action_2<::System::UInt64, ::System::Single>** StaticGet_OnCommitDevices()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7A4);
+			return (::System::Action_2<::System::UInt64, ::System::Single>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A588);
 		}
 
-		static ::System::Boolean* StaticGet_applicationIsFocused()
+		static ::System::Action_1<::InControl::InputDevice*>** StaticGet_OnDeviceAttached()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7A5);
+			return (::System::Action_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A590);
 		}
 
-		static ::System::Boolean* StaticGet__NativeInputEnableMFi_k__BackingField()
+		static ::System::Action_2<::System::UInt64, ::System::Single>** StaticGet_OnUpdateDevices()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7A6);
+			return (::System::Action_2<::System::UInt64, ::System::Single>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A598);
 		}
 
-		static ::System::Nullable_1<::InControl::VersionInfo>* StaticGet_unityVersion()
+		static ::InControl::IKeyboardProvider** StaticGet__KeyboardProvider_k__BackingField()
 		{
-			return (::System::Nullable_1<::InControl::VersionInfo>*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7A8);
+			return (::InControl::IKeyboardProvider**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A5A0);
 		}
 
-		static ::System::Boolean* StaticGet__InvertYAxis_k__BackingField()
+		static ::System::Collections::Generic::List_1<::InControl::InputDeviceManager*>** StaticGet_deviceManagers()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7BC);
+			return (::System::Collections::Generic::List_1<::InControl::InputDeviceManager*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A5A8);
 		}
 
-		static ::System::Boolean* StaticGet_enabled()
+		static ::System::Action_1<::InControl::InputDevice*>** StaticGet_OnActiveDeviceChanged()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7BD);
+			return (::System::Action_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A5B0);
 		}
 
-		static ::System::Boolean* StaticGet__CommandWasPressed_k__BackingField()
+		static ::System::Action** StaticGet_OnReset()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7BE);
+			return (::System::Action**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A5B8);
 		}
 
-		static ::System::Boolean* StaticGet__SuspendInBackground_k__BackingField()
+		static ::System::Collections::Generic::List_1<::InControl::InputDevice*>** StaticGet_activeDevices()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7BF);
-		}
-
-		static ::System::Boolean* StaticGet__NativeInputPreventSleep_k__BackingField()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7C0);
-		}
-
-		static ::System::Boolean* StaticGet__EnableXInput_k__BackingField()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7C1);
-		}
-
-		static ::System::Boolean* StaticGet__NativeInputEnableXInput_k__BackingField()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7C2);
-		}
-
-		static ::System::Boolean* StaticGet__EnableNativeInput_k__BackingField()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7C3);
-		}
-
-		static ::System::UInt32* StaticGet__NativeInputUpdateRate_k__BackingField()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7C4);
-		}
-
-		static ::InControl::VersionInfo* StaticGet_Version()
-		{
-			return (::InControl::VersionInfo*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7C8);
-		}
-
-		static ::System::Single* StaticGet_currentTime()
-		{
-			return (::System::Single*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7D8);
-		}
-
-		static ::System::UInt32* StaticGet__XInputUpdateRate_k__BackingField()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7DC);
-		}
-
-		static ::System::Boolean* StaticGet__IsSetup_k__BackingField()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7E0);
+			return (::System::Collections::Generic::List_1<::InControl::InputDevice*>**)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0x3A5C0);
 		}
 
 		static ::System::Boolean* StaticGet__ApplicationisForegroundWindow_k__BackingField()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xF7E1);
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC60);
+		}
+
+		static ::System::Boolean* StaticGet_applicationIsFocused()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC61);
+		}
+
+		static ::System::Single* StaticGet_lastUpdateTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC64);
+		}
+
+		static ::System::Single* StaticGet_currentTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC68);
+		}
+
+		static ::System::Boolean* StaticGet__CommandWasPressed_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC6C);
+		}
+
+		static ::System::Boolean* StaticGet__IsSetup_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC6D);
+		}
+
+		static ::System::Boolean* StaticGet__NativeInputPreventSleep_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC6E);
+		}
+
+		static ::System::Boolean* StaticGet_enabled()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC6F);
+		}
+
+		static ::System::Boolean* StaticGet__NativeInputEnableXInput_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC70);
+		}
+
+		static ::System::Boolean* StaticGet__NativeInputEnableMFi_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC71);
+		}
+
+		static ::System::Boolean* StaticGet__SuspendInBackground_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC72);
+		}
+
+		static ::System::UInt32* StaticGet__NativeInputUpdateRate_k__BackingField()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC74);
+		}
+
+		static ::System::UInt64* StaticGet_currentTick()
+		{
+			return (::System::UInt64*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC78);
+		}
+
+		static ::System::Single* StaticGet_initialTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC80);
+		}
+
+		static ::InControl::VersionInfo* StaticGet_Version()
+		{
+			return (::InControl::VersionInfo*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC84);
+		}
+
+		static ::System::Boolean* StaticGet__EnableXInput_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC94);
+		}
+
+		static ::System::Boolean* StaticGet__EnableICade_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC95);
+		}
+
+		static ::System::Boolean* StaticGet__EnableNativeInput_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC96);
+		}
+
+		static ::System::Boolean* StaticGet__InvertYAxis_k__BackingField()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC97);
+		}
+
+		static ::System::UInt32* StaticGet__XInputUpdateRate_k__BackingField()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC98);
+		}
+
+		static ::System::UInt32* StaticGet__XInputBufferSize_k__BackingField()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDC9C);
+		}
+
+		static ::System::Nullable_1<::InControl::VersionInfo>* StaticGet_unityVersion()
+		{
+			return (::System::Nullable_1<::InControl::VersionInfo>*)UnitySDK::FromName("InControl", "InputManager")->GetStaticField(0xDCA0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,7 +4,7 @@
 #include "unitysdk/System/ValueTuple_2.h"
 namespace System { template <typename T> class Action_1; }
 
-inline static constexpr unsigned int AGEJMDMLAKO___c__DisplayClass2_1_2_TypeDefinitionIndex = 51040;
+inline static constexpr unsigned int AGEJMDMLAKO___c__DisplayClass2_1_2_TypeDefinitionIndex = 52113;
 
 	template <typename T1, typename T2>
 	class AGEJMDMLAKO___c__DisplayClass2_1_2 : public ::System::Object

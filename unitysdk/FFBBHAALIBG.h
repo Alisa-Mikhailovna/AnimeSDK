@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int FFBBHAALIBG_TypeDefinitionIndex = 26219;
+inline static constexpr unsigned int FFBBHAALIBG_TypeDefinitionIndex = 26877;
 
 	enum class FFBBHAALIBG : ::System::Int32
 	{

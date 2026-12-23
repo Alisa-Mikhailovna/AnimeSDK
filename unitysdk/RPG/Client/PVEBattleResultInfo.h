@@ -6,11 +6,11 @@ class LIOALDPOLJE;
 namespace RPG::Client { class BattleResulAutoDecomposeInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PVEBATTLERESULTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xE4C0A60)
+#define RPG_CLIENT_PVEBATTLERESULTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEE77840)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PVEBattleResultInfo_TypeDefinitionIndex = 64326;
+	inline static constexpr unsigned int PVEBattleResultInfo_TypeDefinitionIndex = 65504;
 
 	class PVEBattleResultInfo : public ::System::Object
 	{
@@ -20,8 +20,8 @@ namespace RPG::Client
 		::RPG::Client::BattleResulAutoDecomposeInfo* DecomposeInfo; // 0x20
 		::System::Collections::Generic::List_1<::LIOALDPOLJE*>* MazeSkillDropList; // 0x28
 		::System::UInt32 CurFinishChallenge; // 0x30
-		::System::UInt32 AvatarExpReward; // 0x34
-		::System::UInt32 RetCode; // 0x38
+		::System::UInt32 RetCode; // 0x34
+		::System::UInt32 AvatarExpReward; // 0x38
 		::IJGOMNMKCDJ BattleEndStatus; // 0x3C
 		::System::Void _ctor()
 		{

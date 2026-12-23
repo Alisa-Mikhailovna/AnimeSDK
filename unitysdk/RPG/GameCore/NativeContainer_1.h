@@ -5,7 +5,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NativeContainer_1_TypeDefinitionIndex = 10890;
+	inline static constexpr unsigned int NativeContainer_1_TypeDefinitionIndex = 11180;
 
 	template <typename T>
 	class NativeContainer_1 : public ::MBGOLJBHEHA

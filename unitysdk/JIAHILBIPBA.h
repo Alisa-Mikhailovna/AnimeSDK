@@ -7,49 +7,49 @@ class KOCDPFMMHIN;
 namespace RPG::Client { class RPGProfilerMarker; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JIAHILBIPBA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DD865D0)
-#define JIAHILBIPBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD85B10)
-#define JIAHILBIPBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1DD86350)
-#define JIAHILBIPBA_EHFLDBMLBPM_OFFSET UNITYSDK_OFFSET(0x1DD85E90)
-#define JIAHILBIPBA_EMLECBJHPHN_OFFSET UNITYSDK_OFFSET(0x1DD86460)
-#define JIAHILBIPBA_GIMOCJDJNEA_OFFSET UNITYSDK_OFFSET(0x1DD85E70)
-#define JIAHILBIPBA_IGBILCMNKMD_OFFSET UNITYSDK_OFFSET(0x1DD860F0)
-#define JIAHILBIPBA_JLJMIHALBNN_OFFSET UNITYSDK_OFFSET(0x1DD86390)
-#define JIAHILBIPBA_KFFDCBEDNFG_OFFSET UNITYSDK_OFFSET(0x1DD84780)
-#define JIAHILBIPBA_KHNCMBEFIKI_OFFSET UNITYSDK_OFFSET(0x1DD86260)
-#define JIAHILBIPBA_PHFIEDGBECP_OFFSET UNITYSDK_OFFSET(0x1DD84990)
+#define JIAHILBIPBA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EBEC400)
+#define JIAHILBIPBA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBEB940)
+#define JIAHILBIPBA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1EBEC180)
+#define JIAHILBIPBA_EHFLDBMLBPM_OFFSET UNITYSDK_OFFSET(0x1EBEBCC0)
+#define JIAHILBIPBA_EMLECBJHPHN_OFFSET UNITYSDK_OFFSET(0x1EBEC290)
+#define JIAHILBIPBA_GIMOCJDJNEA_OFFSET UNITYSDK_OFFSET(0x1EBEBCA0)
+#define JIAHILBIPBA_IGBILCMNKMD_OFFSET UNITYSDK_OFFSET(0x1EBEBF20)
+#define JIAHILBIPBA_JLJMIHALBNN_OFFSET UNITYSDK_OFFSET(0x1EBEC1C0)
+#define JIAHILBIPBA_KFFDCBEDNFG_OFFSET UNITYSDK_OFFSET(0x1EBEA5B0)
+#define JIAHILBIPBA_KHNCMBEFIKI_OFFSET UNITYSDK_OFFSET(0x1EBEC090)
+#define JIAHILBIPBA_PHFIEDGBECP_OFFSET UNITYSDK_OFFSET(0x1EBEA7C0)
 
-inline static constexpr unsigned int JIAHILBIPBA_TypeDefinitionIndex = 44898;
+inline static constexpr unsigned int JIAHILBIPBA_TypeDefinitionIndex = 45621;
 
 	class JIAHILBIPBA : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::KOCDPFMMHIN*>* FBHMMHICDDG; // 0x10
-		::System::Boolean MOEIOHNLLBF; // 0x18
-		::System::Boolean LINBEGOFFLB; // 0x19
+		::System::Boolean LINBEGOFFLB; // 0x18
+		::System::Boolean MOEIOHNLLBF; // 0x19
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_CADCEEPBCDC()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0xFB0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_EOPGCINLMOA()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0xFB8);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_ACGJKBIKNMN()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0xFC0);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet_BLEGGAFMDAJ()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0xFC8);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0x1030);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet_DHENEGNOJBE()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0xFD0);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0x1038);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_EOPGCINLMOA()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0x1040);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_BLEGGAFMDAJ()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0x1048);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet_ACGJKBIKNMN()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("", "JIAHILBIPBA")->GetStaticField(0x1050);
 		}
 
 		::System::Void _ctor(::System::Boolean a1)

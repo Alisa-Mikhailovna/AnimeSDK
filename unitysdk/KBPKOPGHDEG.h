@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchChallengeBossInfoPanelState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KBPKOPGHDEG_CTOR_OFFSET UNITYSDK_OFFSET(0xBBB0430)
-#define KBPKOPGHDEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBB0460)
+#define KBPKOPGHDEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC294850)
+#define KBPKOPGHDEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC294880)
 
-inline static constexpr unsigned int KBPKOPGHDEG_TypeDefinitionIndex = 56876;
+inline static constexpr unsigned int KBPKOPGHDEG_TypeDefinitionIndex = 58005;
 
 	class KBPKOPGHDEG
 	{

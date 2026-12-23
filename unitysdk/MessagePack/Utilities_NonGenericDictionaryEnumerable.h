@@ -3,12 +3,12 @@
 #include "unitysdk/MessagePack/Utilities_NonGenericDictionaryEnumerator.h"
 namespace System::Collections { class IDictionary; }
 
-#define MESSAGEPACK_UTILITIES_NONGENERICDICTIONARYENUMERABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x94B0)
-#define MESSAGEPACK_UTILITIES_NONGENERICDICTIONARYENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x3E5E510)
+#define MESSAGEPACK_UTILITIES_NONGENERICDICTIONARYENUMERABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x9AB0)
+#define MESSAGEPACK_UTILITIES_NONGENERICDICTIONARYENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0x3EABA90)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int Utilities_NonGenericDictionaryEnumerable_TypeDefinitionIndex = 7259;
+	inline static constexpr unsigned int Utilities_NonGenericDictionaryEnumerable_TypeDefinitionIndex = 7272;
 
 	struct alignas(8) Utilities_NonGenericDictionaryEnumerable
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/MiHoYo/SDK/PC/OS/HoYoChannelBaseResult.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0B77E0)
-#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1D0B77D0)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE9A30)
+#define MIHOYO_SDK_PC_OS_HOYOCHANNELINVITERESULT_TOJSON_OFFSET UNITYSDK_OFFSET(0x1DEFBCC0)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int HoYoChannelInviteResult_TypeDefinitionIndex = 8647;
+	inline static constexpr unsigned int HoYoChannelInviteResult_TypeDefinitionIndex = 8720;
 
 	class HoYoChannelInviteResult : public ::MiHoYo::SDK::PC::OS::HoYoChannelBaseResult
 	{

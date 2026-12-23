@@ -5,12 +5,12 @@ namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Threading { class SynchronizationContext; }
 
-#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS125_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE466E60)
-#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS125_0__PINGBYUDP_B__0_OFFSET UNITYSDK_OFFSET(0xE466E70)
+#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS125_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE1D340)
+#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS125_0__PINGBYUDP_B__0_OFFSET UNITYSDK_OFFSET(0xEE1D350)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NetworkManager___c__DisplayClass125_0_TypeDefinitionIndex = 71326;
+	inline static constexpr unsigned int NetworkManager___c__DisplayClass125_0_TypeDefinitionIndex = 72532;
 
 	class NetworkManager___c__DisplayClass125_0 : public ::System::Object
 	{

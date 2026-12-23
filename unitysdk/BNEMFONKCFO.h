@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DeactiveFarmElement; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BNEMFONKCFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC749220)
-#define BNEMFONKCFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC749250)
+#define BNEMFONKCFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCE394C0)
+#define BNEMFONKCFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE394F0)
 
-inline static constexpr unsigned int BNEMFONKCFO_TypeDefinitionIndex = 57077;
+inline static constexpr unsigned int BNEMFONKCFO_TypeDefinitionIndex = 58207;
 
 	class BNEMFONKCFO
 	{

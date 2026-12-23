@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraMaterialType_TypeDefinitionIndex = 13080;
+	inline static constexpr unsigned int ChimeraMaterialType_TypeDefinitionIndex = 13446;
 
 	enum class ChimeraMaterialType : ::System::Int32
 	{

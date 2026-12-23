@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define UNITYENGINE_TIMELINE_CONTROLTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x2063A6E0)
+#define UNITYENGINE_TIMELINE_CONTROLTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x21531FA0)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int ControlTrack_TypeDefinitionIndex = 39744;
+	inline static constexpr unsigned int ControlTrack_TypeDefinitionIndex = 40403;
 
 	class ControlTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

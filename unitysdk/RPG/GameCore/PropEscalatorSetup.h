@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicStringList; }
 namespace RPG::GameCore { class PropEscalatorSetup; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PROPESCALATORSETUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB63CC0)
-#define RPG_GAMECORE_PROPESCALATORSETUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB63D00)
-#define RPG_GAMECORE_PROPESCALATORSETUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB63C60)
+#define RPG_GAMECORE_PROPESCALATORSETUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3B9A0)
+#define RPG_GAMECORE_PROPESCALATORSETUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3B9E0)
+#define RPG_GAMECORE_PROPESCALATORSETUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3B940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropEscalatorSetup_TypeDefinitionIndex = 21354;
+	inline static constexpr unsigned int PropEscalatorSetup_TypeDefinitionIndex = 22001;
 
 	class PropEscalatorSetup : public ::RPG::GameCore::TaskConfig
 	{

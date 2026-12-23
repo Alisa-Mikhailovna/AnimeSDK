@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IPV6ACCESS_CTOR_OFFSET UNITYSDK_OFFSET(0xB5B0170)
+#define IPV6ACCESS_CTOR_OFFSET UNITYSDK_OFFSET(0xB8E7050)
 
-inline static constexpr unsigned int IPV6Access_TypeDefinitionIndex = 46957;
+inline static constexpr unsigned int IPV6Access_TypeDefinitionIndex = 47786;
 
 	class IPV6Access : public ::System::Object
 	{

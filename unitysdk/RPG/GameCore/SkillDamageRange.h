@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillDamageRange_TypeDefinitionIndex = 10419;
+	inline static constexpr unsigned int SkillDamageRange_TypeDefinitionIndex = 10710;
 
 	enum class SkillDamageRange : ::System::Int32
 	{

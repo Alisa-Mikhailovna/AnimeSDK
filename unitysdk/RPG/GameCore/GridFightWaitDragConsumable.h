@@ -7,13 +7,13 @@ namespace RPG::GameCore { class GridFightDragOpRoleSelector; }
 namespace RPG::GameCore { class GridFightDragOpgConsumableSelector; }
 namespace RPG::GameCore { class GridFightWaitDragConsumable; }
 
-#define RPG_GAMECORE_GRIDFIGHTWAITDRAGCONSUMABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95D2F0)
-#define RPG_GAMECORE_GRIDFIGHTWAITDRAGCONSUMABLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E95D300)
-#define RPG_GAMECORE_GRIDFIGHTWAITDRAGCONSUMABLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E95D2C0)
+#define RPG_GAMECORE_GRIDFIGHTWAITDRAGCONSUMABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F836F30)
+#define RPG_GAMECORE_GRIDFIGHTWAITDRAGCONSUMABLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F836F40)
+#define RPG_GAMECORE_GRIDFIGHTWAITDRAGCONSUMABLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F836F00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightWaitDragConsumable_TypeDefinitionIndex = 20292;
+	inline static constexpr unsigned int GridFightWaitDragConsumable_TypeDefinitionIndex = 20939;
 
 	class GridFightWaitDragConsumable : public ::RPG::GameCore::TaskConfig
 	{

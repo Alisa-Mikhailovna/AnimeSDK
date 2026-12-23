@@ -4,17 +4,17 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define JJDBJNLMCNG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA23ED0)
-#define JJDBJNLMCNG_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xBA23F30)
-#define JJDBJNLMCNG_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xBA23EE0)
+#define JJDBJNLMCNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC10C780)
+#define JJDBJNLMCNG_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC10C7E0)
+#define JJDBJNLMCNG_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xC10C790)
 
-inline static constexpr unsigned int JJDBJNLMCNG_TypeDefinitionIndex = 57901;
+inline static constexpr unsigned int JJDBJNLMCNG_TypeDefinitionIndex = 59032;
 
 	class JJDBJNLMCNG : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x10
-		::RPG::GameCore::GameEntity* BDHFPPIGIAH; // 0x18
+		::RPG::GameCore::GameEntity* BDHFPPIGIAH; // 0x10
+		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x18
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::RPG::GameCore::GameEntity* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::GameEntity*, ::RPG::GameCore::GameEntity*))((::PBYTE)hIl2Cpp + JJDBJNLMCNG_CTOR_OFFSET))(this, a1, a2);

@@ -4,16 +4,16 @@
 class GAHPNAEGACM;
 class IBIIMGJDFOC;
 
-#define IBIIMGJDFOC___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16DE4660)
-#define IBIIMGJDFOC___C__DISPLAYCLASS21_0__ONDETAILCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x16DE51F0)
+#define IBIIMGJDFOC___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0x179284E0)
+#define IBIIMGJDFOC___C__DISPLAYCLASS21_0__ONDETAILCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x17929080)
 
-inline static constexpr unsigned int IBIIMGJDFOC___c__DisplayClass21_0_TypeDefinitionIndex = 73255;
+inline static constexpr unsigned int IBIIMGJDFOC___c__DisplayClass21_0_TypeDefinitionIndex = 74466;
 
 	class IBIIMGJDFOC___c__DisplayClass21_0 : public ::System::Object
 	{
 	public:
-		::IBIIMGJDFOC* __4__this; // 0x10
-		::GAHPNAEGACM* detail; // 0x18
+		::GAHPNAEGACM* detail; // 0x10
+		::IBIIMGJDFOC* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IBIIMGJDFOC___C__DISPLAYCLASS21_0_CTOR_OFFSET))(this);

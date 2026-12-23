@@ -7,31 +7,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD5096A0)
-#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD5096D0)
-#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C___REQUESTACTIVITYDATA_B__114_0_OFFSET UNITYSDK_OFFSET(0xD5096E0)
-#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C___SETUPUPGRADETREE_B__120_0_OFFSET UNITYSDK_OFFSET(0xD509750)
+#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE44BA0)
+#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDE44BD0)
+#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C___REQUESTACTIVITYDATA_B__114_0_OFFSET UNITYSDK_OFFSET(0xDE44BE0)
+#define RPG_CLIENT_COMICDESSERT_COMICDESSERTMODULE___C___SETUPUPGRADETREE_B__120_0_OFFSET UNITYSDK_OFFSET(0xDE44C50)
 
 namespace RPG::Client::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertModule___c_TypeDefinitionIndex = 77052;
+	inline static constexpr unsigned int ComicDessertModule___c_TypeDefinitionIndex = 78296;
 
 	class ComicDessertModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::UInt32, ::AKCLHMNONOD>** StaticGet___9__120_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::System::UInt32, ::AKCLHMNONOD>**)UnitySDK::FromName("RPG.Client.ComicDessert", "<>c")->GetStaticField(0x18BF0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ComicDessert", "<>c")->GetStaticField(0x230A0);
 		}
 
 		static ::System::Action_1<::System::Exception*>** StaticGet___9__114_0()
 		{
-			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("RPG.Client.ComicDessert", "<>c")->GetStaticField(0x18BF8);
+			return (::System::Action_1<::System::Exception*>**)UnitySDK::FromName("RPG.Client.ComicDessert", "<>c")->GetStaticField(0x230A8);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::UInt32, ::AKCLHMNONOD>** StaticGet___9__120_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ComicDessert", "<>c")->GetStaticField(0x18C00);
+			return (::System::Func_2<::System::UInt32, ::AKCLHMNONOD>**)UnitySDK::FromName("RPG.Client.ComicDessert", "<>c")->GetStaticField(0x230B0);
 		}
 
 		static ::System::Void _cctor()

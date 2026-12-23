@@ -6,18 +6,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define DAFKCJCPINC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEEC440)
-#define DAFKCJCPINC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEEC450)
-#define DAFKCJCPINC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEEC410)
+#define DAFKCJCPINC_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED18AB0)
+#define DAFKCJCPINC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED18AC0)
+#define DAFKCJCPINC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED18A80)
 
-inline static constexpr unsigned int DAFKCJCPINC_TypeDefinitionIndex = 21822;
+inline static constexpr unsigned int DAFKCJCPINC_TypeDefinitionIndex = 22469;
 
 	class DAFKCJCPINC : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* GCBNEHBJBPH; // 0x18
+		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x18
 		::Il2CppArray<::System::UInt32>* KCFDJIGEJCF; // 0x20
-		::RPG::GameCore::DynamicString* ODMPMJCAHPN; // 0x28
+		::RPG::GameCore::TargetEvaluator* GCBNEHBJBPH; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DAFKCJCPINC_CTOR_OFFSET))(this);

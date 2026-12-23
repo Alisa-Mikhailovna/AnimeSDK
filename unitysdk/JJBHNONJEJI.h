@@ -7,10 +7,10 @@ class IJFIHJJPHNA;
 namespace RPG::GameCore { class DiceCombatDiceSelectorConfig_SamePointCount; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JJBHNONJEJI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D87DD30)
-#define JJBHNONJEJI_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1D87DD40)
+#define JJBHNONJEJI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6C1120)
+#define JJBHNONJEJI_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1E6C1130)
 
-inline static constexpr unsigned int JJBHNONJEJI_TypeDefinitionIndex = 37305;
+inline static constexpr unsigned int JJBHNONJEJI_TypeDefinitionIndex = 37965;
 
 	class JJBHNONJEJI : public ::IFNMPBPNBIF
 	{

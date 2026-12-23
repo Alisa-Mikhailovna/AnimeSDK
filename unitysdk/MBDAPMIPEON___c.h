@@ -4,18 +4,18 @@
 class MBDAPMIPEON;
 namespace System { class Object; }
 
-#define MBDAPMIPEON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD0A6A0)
-#define MBDAPMIPEON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD0A6D0)
-#define MBDAPMIPEON___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FD0A6E0)
+#define MBDAPMIPEON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C0BBE0)
+#define MBDAPMIPEON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C0BC10)
+#define MBDAPMIPEON___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20C0BC20)
 
-inline static constexpr unsigned int MBDAPMIPEON___c_TypeDefinitionIndex = 35931;
+inline static constexpr unsigned int MBDAPMIPEON___c_TypeDefinitionIndex = 36689;
 
 	class MBDAPMIPEON___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4C520);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B650);
 		}
 
 		static ::System::Void _cctor()

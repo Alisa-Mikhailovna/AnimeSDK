@@ -9,13 +9,13 @@ namespace RPG::GameCore { class SortTargets; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SORTTARGETS_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED03860)
-#define RPG_GAMECORE_SORTTARGETS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED038C0)
-#define RPG_GAMECORE_SORTTARGETS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED037D0)
+#define RPG_GAMECORE_SORTTARGETS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4B2B0)
+#define RPG_GAMECORE_SORTTARGETS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC4B310)
+#define RPG_GAMECORE_SORTTARGETS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC4B220)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SortTargets_TypeDefinitionIndex = 23568;
+	inline static constexpr unsigned int SortTargets_TypeDefinitionIndex = 24216;
 
 	class SortTargets : public ::RPG::GameCore::TaskConfig
 	{

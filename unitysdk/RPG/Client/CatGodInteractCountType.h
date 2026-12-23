@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CatGodInteractCountType_TypeDefinitionIndex = 10331;
+	inline static constexpr unsigned int CatGodInteractCountType_TypeDefinitionIndex = 10622;
 
 	enum class CatGodInteractCountType : ::System::Int32
 	{

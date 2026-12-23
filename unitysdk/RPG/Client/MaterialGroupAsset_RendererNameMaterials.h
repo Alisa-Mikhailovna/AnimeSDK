@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_MATERIALGROUPASSET_RENDERERNAMEMATERIALS_CCTOR_OFFSET UNITYSDK_OFFSET(0xE027810)
-#define RPG_CLIENT_MATERIALGROUPASSET_RENDERERNAMEMATERIALS_CTOR_OFFSET UNITYSDK_OFFSET(0xE0277A0)
+#define RPG_CLIENT_MATERIALGROUPASSET_RENDERERNAMEMATERIALS_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9E8850)
+#define RPG_CLIENT_MATERIALGROUPASSET_RENDERERNAMEMATERIALS_CTOR_OFFSET UNITYSDK_OFFSET(0xE9E87E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialGroupAsset_RendererNameMaterials_TypeDefinitionIndex = 71804;
+	inline static constexpr unsigned int MaterialGroupAsset_RendererNameMaterials_TypeDefinitionIndex = 73015;
 
 	class MaterialGroupAsset_RendererNameMaterials : public ::System::Object
 	{
@@ -18,7 +18,7 @@ namespace RPG::Client
 		::Il2CppArray<::UnityEngine::Material*>* materials; // 0x18
 		static ::Il2CppArray<::UnityEngine::Material*>** StaticGet_EMPTY_MATERIALS()
 		{
-			return (::Il2CppArray<::UnityEngine::Material*>**)UnitySDK::FromName("RPG.Client", "RendererNameMaterials")->GetStaticField(0x5E0A0);
+			return (::Il2CppArray<::UnityEngine::Material*>**)UnitySDK::FromName("RPG.Client", "RendererNameMaterials")->GetStaticField(0x59BD0);
 		}
 
 		::System::Void _ctor()

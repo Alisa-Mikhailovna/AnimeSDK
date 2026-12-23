@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Material; }
 
-#define PARTVARIANTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD91E20)
+#define PARTVARIANTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBF85D0)
 
-inline static constexpr unsigned int PartVariantConfig_TypeDefinitionIndex = 38400;
+inline static constexpr unsigned int PartVariantConfig_TypeDefinitionIndex = 39060;
 
 	class PartVariantConfig : public ::System::Object
 	{

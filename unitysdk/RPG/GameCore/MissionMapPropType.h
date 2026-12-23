@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MissionMapPropType; }
 
-#define RPG_GAMECORE_MISSIONMAPPROPTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA1F60)
-#define RPG_GAMECORE_MISSIONMAPPROPTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA1E40)
+#define RPG_GAMECORE_MISSIONMAPPROPTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F94C490)
+#define RPG_GAMECORE_MISSIONMAPPROPTYPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F94C370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionMapPropType_TypeDefinitionIndex = 19197;
+	inline static constexpr unsigned int MissionMapPropType_TypeDefinitionIndex = 19818;
 
 	class MissionMapPropType : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 class PEFPDGCHBCL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CHBKHGNHANK_CTOR_OFFSET UNITYSDK_OFFSET(0xD63EA70)
-#define CHBKHGNHANK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD63EAA0)
+#define CHBKHGNHANK_CTOR_OFFSET UNITYSDK_OFFSET(0xE292D30)
+#define CHBKHGNHANK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE292D60)
 
-inline static constexpr unsigned int CHBKHGNHANK_TypeDefinitionIndex = 53659;
+inline static constexpr unsigned int CHBKHGNHANK_TypeDefinitionIndex = 54787;
 
 	class CHBKHGNHANK
 	{

@@ -8,22 +8,22 @@ namespace System { class String; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define FLDLEHLKHMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1679C980)
-#define FLDLEHLKHMB_HFMMICLIFNB_OFFSET UNITYSDK_OFFSET(0x1679CA90)
-#define FLDLEHLKHMB_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x1679C930)
-#define FLDLEHLKHMB_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x1679C990)
+#define FLDLEHLKHMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1728CBC0)
+#define FLDLEHLKHMB_HFMMICLIFNB_OFFSET UNITYSDK_OFFSET(0x1728CCD0)
+#define FLDLEHLKHMB_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x1728CB70)
+#define FLDLEHLKHMB_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x1728CBD0)
 
-inline static constexpr unsigned int FLDLEHLKHMB_TypeDefinitionIndex = 74873;
+inline static constexpr unsigned int FLDLEHLKHMB_TypeDefinitionIndex = 76099;
 
 	class FLDLEHLKHMB : public ::LBAMBIMMJKB
 	{
 	public:
-		::UnityEngine::UI::RawImage* NEECNLPLKJG; // 0x18
-		::RPG::Client::UIValueChangeAnimation* CGDBLHEPDNN; // 0x20
-		::RPG::Client::UIMeta* FGACGGHECGO; // 0x28
-		::RPG::Client::UIValueChangeAnimation* MKCIKOAKEBB; // 0x30
-		::UnityEngine::RectTransform* KGIPEFKJMHP; // 0x38
-		::RPG::Client::UIValueChangeAnimation* CODJNCAPDLD; // 0x40
+		::UnityEngine::RectTransform* KGIPEFKJMHP; // 0x18
+		::RPG::Client::UIValueChangeAnimation* CODJNCAPDLD; // 0x20
+		::UnityEngine::UI::RawImage* NEECNLPLKJG; // 0x28
+		::RPG::Client::UIMeta* FGACGGHECGO; // 0x30
+		::RPG::Client::UIValueChangeAnimation* MKCIKOAKEBB; // 0x38
+		::RPG::Client::UIValueChangeAnimation* CGDBLHEPDNN; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FLDLEHLKHMB_CTOR_OFFSET))(this);

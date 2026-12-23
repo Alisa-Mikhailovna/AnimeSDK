@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int LipLineFixParams_TypeDefinitionIndex = 49621;
+	inline static constexpr unsigned int LipLineFixParams_TypeDefinitionIndex = 50483;
 
 	struct alignas(4) LipLineFixParams
 	{

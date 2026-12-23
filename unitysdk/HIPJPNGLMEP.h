@@ -5,16 +5,16 @@
 class GELIALJDFBL;
 namespace RPG::GameCore { class DynamicToastConfig; }
 
-#define HIPJPNGLMEP_CPHHGKLIAKM_OFFSET UNITYSDK_OFFSET(0x16C50660)
-#define HIPJPNGLMEP_CTOR_OFFSET UNITYSDK_OFFSET(0x16C506E0)
+#define HIPJPNGLMEP_CPHHGKLIAKM_OFFSET UNITYSDK_OFFSET(0x177CC440)
+#define HIPJPNGLMEP_CTOR_OFFSET UNITYSDK_OFFSET(0x177CC4C0)
 
-inline static constexpr unsigned int HIPJPNGLMEP_TypeDefinitionIndex = 58918;
+inline static constexpr unsigned int HIPJPNGLMEP_TypeDefinitionIndex = 60049;
 
 	class HIPJPNGLMEP : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::DynamicToastConfig* KKPDPAFFLBA; // 0x10
-		::GELIALJDFBL* PGDOEKBEAJM; // 0x18
+		::GELIALJDFBL* PGDOEKBEAJM; // 0x10
+		::RPG::GameCore::DynamicToastConfig* KKPDPAFFLBA; // 0x18
 		::RPG::GameCore::UseSkillErrorCode LDNBNFEAGMK; // 0x20
 		::System::Void _ctor()
 		{

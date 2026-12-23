@@ -4,18 +4,18 @@
 namespace RPG::GameCore { class PerceiveValueTriggerConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GNPOONCFOPI_CTOR_OFFSET UNITYSDK_OFFSET(0x16AA5460)
-#define GNPOONCFOPI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16AA5470)
-#define GNPOONCFOPI_HEHOEOFNGPG_OFFSET UNITYSDK_OFFSET(0x16AA54C0)
-#define GNPOONCFOPI_KINLCNAJDMC_OFFSET UNITYSDK_OFFSET(0x16AA5560)
+#define GNPOONCFOPI_CTOR_OFFSET UNITYSDK_OFFSET(0x175C6490)
+#define GNPOONCFOPI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x175C64A0)
+#define GNPOONCFOPI_HEHOEOFNGPG_OFFSET UNITYSDK_OFFSET(0x175C64F0)
+#define GNPOONCFOPI_KINLCNAJDMC_OFFSET UNITYSDK_OFFSET(0x175C6590)
 
-inline static constexpr unsigned int GNPOONCFOPI_TypeDefinitionIndex = 53489;
+inline static constexpr unsigned int GNPOONCFOPI_TypeDefinitionIndex = 54602;
 
 	class GNPOONCFOPI : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x10
-		::RPG::GameCore::PerceiveValueTriggerConfig* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::PerceiveValueTriggerConfig* IGHAHBNLIJA; // 0x10
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
 		::System::Single OKDDBCHCNGO; // 0x20
 		::System::Void _ctor(::RPG::GameCore::PerceiveValueTriggerConfig* a1, ::RPG::GameCore::TaskContext* a2)
 		{

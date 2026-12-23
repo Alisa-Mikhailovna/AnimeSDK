@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System::Reflection { class MethodInfo; }
 
-#define IOMJOHNOGCA_KGBKNGDFABK_OFFSET UNITYSDK_OFFSET(0xB847580)
+#define IOMJOHNOGCA_KGBKNGDFABK_OFFSET UNITYSDK_OFFSET(0xBF19300)
 
-inline static constexpr unsigned int IOMJOHNOGCA_TypeDefinitionIndex = 61370;
+inline static constexpr unsigned int IOMJOHNOGCA_TypeDefinitionIndex = 62507;
 
 	class IOMJOHNOGCA : public ::System::Object
 	{

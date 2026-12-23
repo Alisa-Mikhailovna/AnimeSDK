@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore::Match3 { class OneOnOneConfig; }
 
-#define RPG_GAMECORE_MATCH3_ONEONONECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA6A780)
-#define RPG_GAMECORE_MATCH3_ONEONONECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA68B90)
+#define RPG_GAMECORE_MATCH3_ONEONONECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F914BE0)
+#define RPG_GAMECORE_MATCH3_ONEONONECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F912FF0)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int OneOnOneConfig_TypeDefinitionIndex = 25351;
+	inline static constexpr unsigned int OneOnOneConfig_TypeDefinitionIndex = 26009;
 
 	class OneOnOneConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -11,13 +11,13 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 namespace UnityEngine::Timeline { class TrackAsset; }
 
-#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF470CE0)
-#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF4710A0)
-#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF470CD0)
+#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFE45430)
+#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFE457F0)
+#define RPGTOOLS_TIMELINE_VFX_MINIEMOTIONCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFE45420)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int MiniEmotionClip_TypeDefinitionIndex = 49704;
+	inline static constexpr unsigned int MiniEmotionClip_TypeDefinitionIndex = 50566;
 
 	class MiniEmotionClip : public ::UnityEngine::Playables::PlayableAsset
 	{

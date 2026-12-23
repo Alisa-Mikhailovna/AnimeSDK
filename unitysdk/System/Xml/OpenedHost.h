@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_XML_OPENEDHOST_CTOR_OFFSET UNITYSDK_OFFSET(0x20155520)
+#define SYSTEM_XML_OPENEDHOST_CTOR_OFFSET UNITYSDK_OFFSET(0x21050A50)
 
 namespace System::Xml
 {

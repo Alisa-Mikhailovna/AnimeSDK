@@ -2,20 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class HBEFMKBPJMB;
-class KKJMAOMDCAE_OPIGALIJPOP;
+class KKJMAOMDCAE_AEBBHPJDHAJ;
 
-#define RPG_CLIENT_GRIDFIGHTGAMEREFTEAM___C__DISPLAYCLASS59_2_CTOR_OFFSET UNITYSDK_OFFSET(0xDB41880)
-#define RPG_CLIENT_GRIDFIGHTGAMEREFTEAM___C__DISPLAYCLASS59_2___SYNCTEAM_B__3_OFFSET UNITYSDK_OFFSET(0xDB43400)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFTEAM___C__DISPLAYCLASS59_2_CTOR_OFFSET UNITYSDK_OFFSET(0xE4CA080)
+#define RPG_CLIENT_GRIDFIGHTGAMEREFTEAM___C__DISPLAYCLASS59_2___SYNCTEAM_B__3_OFFSET UNITYSDK_OFFSET(0xE4CBCD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameRefTeam___c__DisplayClass59_2_TypeDefinitionIndex = 66355;
+	inline static constexpr unsigned int GridFightGameRefTeam___c__DisplayClass59_2_TypeDefinitionIndex = 67543;
 
-	template <typename T1, typename T2>
 	class GridFightGameRefTeam___c__DisplayClass59_2 : public ::System::Object
 	{
 	public:
-		::KKJMAOMDCAE_OPIGALIJPOP* finalRole; // 0x10
+		::KKJMAOMDCAE_AEBBHPJDHAJ* finalRole; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEREFTEAM___C__DISPLAYCLASS59_2_CTOR_OFFSET))(this);

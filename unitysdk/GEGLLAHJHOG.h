@@ -6,18 +6,18 @@ class GEGLLAHJHOG;
 class LBJLBMOOJGM;
 namespace System { class Object; }
 
-#define GEGLLAHJHOG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1FF1D7D0)
-#define GEGLLAHJHOG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF1E600)
-#define GEGLLAHJHOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF1D7C0)
+#define GEGLLAHJHOG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x20E06D80)
+#define GEGLLAHJHOG_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E07AD0)
+#define GEGLLAHJHOG_CTOR_OFFSET UNITYSDK_OFFSET(0x20E06D70)
 
-inline static constexpr unsigned int GEGLLAHJHOG_TypeDefinitionIndex = 45366;
+inline static constexpr unsigned int GEGLLAHJHOG_TypeDefinitionIndex = 46190;
 
 	class GEGLLAHJHOG : public ::System::Object
 	{
 	public:
 		static ::GEGLLAHJHOG** StaticGet_FMJPMFEDIJL()
 		{
-			return (::GEGLLAHJHOG**)UnitySDK::FromName("", "GEGLLAHJHOG")->GetStaticField(0x620D0);
+			return (::GEGLLAHJHOG**)UnitySDK::FromName("", "GEGLLAHJHOG")->GetStaticField(0x3AD40);
 		}
 
 		::System::Void _ctor()

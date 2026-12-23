@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RotatableRegionLoadingState_TypeDefinitionIndex = 25005;
+	inline static constexpr unsigned int RotatableRegionLoadingState_TypeDefinitionIndex = 25660;
 
 	enum class RotatableRegionLoadingState : ::System::Int32
 	{

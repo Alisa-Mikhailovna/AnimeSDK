@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InventoryType_TypeDefinitionIndex = 14012;
+	inline static constexpr unsigned int InventoryType_TypeDefinitionIndex = 14378;
 
 	enum class InventoryType : ::System::Int32
 	{

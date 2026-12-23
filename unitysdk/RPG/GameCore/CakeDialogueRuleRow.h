@@ -7,19 +7,19 @@ class FCOEMCEDLNL;
 class FDPOCBGDLGA;
 namespace RPG::GameCore { class CakeDialogueRuleRow; }
 
-#define RPG_GAMECORE_CAKEDIALOGUERULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E758EE0)
-#define RPG_GAMECORE_CAKEDIALOGUERULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E758CA0)
+#define RPG_GAMECORE_CAKEDIALOGUERULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F607B40)
+#define RPG_GAMECORE_CAKEDIALOGUERULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F607900)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeDialogueRuleRow_TypeDefinitionIndex = 13009;
+	inline static constexpr unsigned int CakeDialogueRuleRow_TypeDefinitionIndex = 13375;
 
 	class CakeDialogueRuleRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* CakeDialogueList; // 0x10
+		::Il2CppArray<::FDPOCBGDLGA*>* CakeRequirementList; // 0x10
 		::Il2CppArray<::RPG::GameCore::CakeValidAreaType>* TypeList; // 0x18
-		::Il2CppArray<::FDPOCBGDLGA*>* CakeRequirementList; // 0x20
+		::Il2CppArray<::System::UInt32>* CakeDialogueList; // 0x20
 		::System::UInt32 ID; // 0x28
 		::RPG::GameCore::CakeSpeakerPolicy SpeakerPolicy; // 0x2C
 		::System::Void _ctor()

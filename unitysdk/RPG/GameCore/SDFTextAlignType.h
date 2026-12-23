@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SDFTextAlignType_TypeDefinitionIndex = 25004;
+	inline static constexpr unsigned int SDFTextAlignType_TypeDefinitionIndex = 25659;
 
 	enum class SDFTextAlignType : ::System::Int32
 	{

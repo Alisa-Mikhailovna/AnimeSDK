@@ -1,34 +1,27 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class NABFBNBJNKK;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define KMPCBEMPJOH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBDC1AB0)
-#define KMPCBEMPJOH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBDC1AF0)
-#define KMPCBEMPJOH___C__GET_STATUSTEXT_B__10_0_OFFSET UNITYSDK_OFFSET(0xBDC1B00)
-#define KMPCBEMPJOH___C___CTOR_B__17_0_OFFSET UNITYSDK_OFFSET(0xBDC1B40)
+#define KMPCBEMPJOH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC4C9710)
+#define KMPCBEMPJOH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC4C9750)
+#define KMPCBEMPJOH___C__GET_STATUSTEXT_B__10_0_OFFSET UNITYSDK_OFFSET(0xC4C9760)
 
-inline static constexpr unsigned int KMPCBEMPJOH___c_TypeDefinitionIndex = 75599;
+inline static constexpr unsigned int KMPCBEMPJOH___c_TypeDefinitionIndex = 76830;
 
 	class KMPCBEMPJOH___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::NABFBNBJNKK*, ::System::Boolean>** StaticGet___9__17_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::NABFBNBJNKK*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A310);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47220);
 		}
 
 		static ::System::Func_2<::System::Boolean, ::System::String*>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::System::Boolean, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A318);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5A320);
+			return (::System::Func_2<::System::Boolean, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47228);
 		}
 
 		static ::System::Void _cctor()
@@ -44,11 +37,6 @@ inline static constexpr unsigned int KMPCBEMPJOH___c_TypeDefinitionIndex = 75599
 		::System::String* _get_StatusText_b__10_0(::System::Boolean a1)
 		{
 			return ((::System::String*(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + KMPCBEMPJOH___C__GET_STATUSTEXT_B__10_0_OFFSET))(this, a1);
-		}
-
-		::System::Boolean __ctor_b__17_0(::NABFBNBJNKK* a1)
-		{
-			return ((::System::Boolean(*)(::PVOID, ::NABFBNBJNKK*))((::PBYTE)hIl2Cpp + KMPCBEMPJOH___C___CTOR_B__17_0_OFFSET))(this, a1);
 		}
 
 	};

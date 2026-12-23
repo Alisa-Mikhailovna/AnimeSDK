@@ -3,7 +3,7 @@
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int AppMemoryLevel_TypeDefinitionIndex = 47950;
+	inline static constexpr unsigned int AppMemoryLevel_TypeDefinitionIndex = 48796;
 
 	enum class AppMemoryLevel : ::System::Int32
 	{

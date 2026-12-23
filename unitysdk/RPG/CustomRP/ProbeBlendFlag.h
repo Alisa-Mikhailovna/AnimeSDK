@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ProbeBlendFlag_TypeDefinitionIndex = 38609;
+	inline static constexpr unsigned int ProbeBlendFlag_TypeDefinitionIndex = 39269;
 
 	enum class ProbeBlendFlag : ::System::Int32
 	{

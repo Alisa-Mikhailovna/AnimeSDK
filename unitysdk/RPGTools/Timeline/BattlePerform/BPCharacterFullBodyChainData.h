@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERFULLBODYCHAINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF391600)
+#define RPGTOOLS_TIMELINE_BATTLEPERFORM_BPCHARACTERFULLBODYCHAINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD653F0)
 
 namespace RPGTools::Timeline::BattlePerform
 {
-	inline static constexpr unsigned int BPCharacterFullBodyChainData_TypeDefinitionIndex = 49849;
+	inline static constexpr unsigned int BPCharacterFullBodyChainData_TypeDefinitionIndex = 50711;
 
 	class BPCharacterFullBodyChainData : public ::System::Object
 	{

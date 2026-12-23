@@ -4,18 +4,18 @@
 class LCFDPFCHIIC;
 namespace System { class Object; }
 
-#define LCFDPFCHIIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC2A3C0)
-#define LCFDPFCHIIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC2A400)
-#define LCFDPFCHIIC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC2A410)
+#define LCFDPFCHIIC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B07D60)
+#define LCFDPFCHIIC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B07DA0)
+#define LCFDPFCHIIC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B07DB0)
 
-inline static constexpr unsigned int LCFDPFCHIIC___c_TypeDefinitionIndex = 26900;
+inline static constexpr unsigned int LCFDPFCHIIC___c_TypeDefinitionIndex = 27558;
 
 	class LCFDPFCHIIC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28E30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF2D0);
 		}
 
 		static ::System::Void _cctor()

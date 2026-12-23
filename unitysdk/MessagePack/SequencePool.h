@@ -8,15 +8,15 @@ namespace System { class Object; }
 namespace System::Buffers { template <typename T> class ArrayPool_1; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
-#define MESSAGEPACK_SEQUENCEPOOL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD5EC90)
-#define MESSAGEPACK_SEQUENCEPOOL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1CD5E7D0)
-#define MESSAGEPACK_SEQUENCEPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD5E730)
-#define MESSAGEPACK_SEQUENCEPOOL_RENT_OFFSET UNITYSDK_OFFSET(0x1CD5E840)
-#define MESSAGEPACK_SEQUENCEPOOL_RETURN_OFFSET UNITYSDK_OFFSET(0x1CD5EB50)
+#define MESSAGEPACK_SEQUENCEPOOL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB7A740)
+#define MESSAGEPACK_SEQUENCEPOOL_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DB7A290)
+#define MESSAGEPACK_SEQUENCEPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7A1F0)
+#define MESSAGEPACK_SEQUENCEPOOL_RENT_OFFSET UNITYSDK_OFFSET(0x1DB7A300)
+#define MESSAGEPACK_SEQUENCEPOOL_RETURN_OFFSET UNITYSDK_OFFSET(0x1DB7A610)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int SequencePool_TypeDefinitionIndex = 7252;
+	inline static constexpr unsigned int SequencePool_TypeDefinitionIndex = 7265;
 
 	class SequencePool : public ::System::Object
 	{
@@ -26,7 +26,7 @@ namespace MessagePack
 		::System::Int32 maxSize; // 0x20
 		static ::MessagePack::SequencePool** StaticGet_Shared()
 		{
-			return (::MessagePack::SequencePool**)UnitySDK::FromName("MessagePack", "SequencePool")->GetStaticField(0x4EF90);
+			return (::MessagePack::SequencePool**)UnitySDK::FromName("MessagePack", "SequencePool")->GetStaticField(0x38D60);
 		}
 
 		::System::Void _ctor()

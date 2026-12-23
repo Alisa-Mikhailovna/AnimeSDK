@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FollowSideType_TypeDefinitionIndex = 15772;
+	inline static constexpr unsigned int FollowSideType_TypeDefinitionIndex = 16142;
 
 	enum class FollowSideType : ::System::Int32
 	{

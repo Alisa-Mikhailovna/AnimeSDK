@@ -6,16 +6,16 @@ namespace RPG::GameCore { class DamageByAttackProperty; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HPBAKOEHBHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16D65340)
+#define HPBAKOEHBHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x178A86A0)
 
-inline static constexpr unsigned int HPBAKOEHBHJ_TypeDefinitionIndex = 55588;
+inline static constexpr unsigned int HPBAKOEHBHJ_TypeDefinitionIndex = 56717;
 
 	class HPBAKOEHBHJ : public ::System::Object
 	{
 	public:
-		::NCJILFFNINI* GNHAPABLMDF; // 0x10
-		::RPG::GameCore::DamageByAttackProperty* NEACMLNOEIL; // 0x18
-		::RPG::GameCore::GameEntity* DLIDCOJKLNI; // 0x20
+		::RPG::GameCore::GameEntity* DLIDCOJKLNI; // 0x10
+		::NCJILFFNINI* GNHAPABLMDF; // 0x18
+		::RPG::GameCore::DamageByAttackProperty* NEACMLNOEIL; // 0x20
 		::RPG::GameCore::TaskContext* GPKCGOLOJKC; // 0x28
 		::RPG::GameCore::GameEntity* GNOCBLOMLAC; // 0x30
 		::System::Boolean PJKMBCJJGAB; // 0x38

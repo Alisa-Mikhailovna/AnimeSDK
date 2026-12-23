@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattlePerformConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_BATTLEPERFORMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E674840)
-#define RPG_GAMECORE_BATTLEPERFORMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E674710)
+#define RPG_GAMECORE_BATTLEPERFORMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F523220)
+#define RPG_GAMECORE_BATTLEPERFORMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F5230C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePerformConfig_TypeDefinitionIndex = 18306;
+	inline static constexpr unsigned int BattlePerformConfig_TypeDefinitionIndex = 18926;
 
 	class BattlePerformConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TerrainData_BoundaryValueType_TypeDefinitionIndex = 5339;
+	inline static constexpr unsigned int TerrainData_BoundaryValueType_TypeDefinitionIndex = 5351;
 
 	enum class TerrainData_BoundaryValueType : ::System::Int32
 	{

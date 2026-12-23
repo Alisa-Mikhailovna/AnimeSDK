@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShopMainType_TypeDefinitionIndex = 15584;
+	inline static constexpr unsigned int ShopMainType_TypeDefinitionIndex = 15954;
 
 	enum class ShopMainType : ::System::Int32
 	{

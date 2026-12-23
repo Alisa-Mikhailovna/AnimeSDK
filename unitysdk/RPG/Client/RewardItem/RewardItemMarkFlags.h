@@ -3,7 +3,7 @@
 
 namespace RPG::Client::RewardItem
 {
-	inline static constexpr unsigned int RewardItemMarkFlags_TypeDefinitionIndex = 81913;
+	inline static constexpr unsigned int RewardItemMarkFlags_TypeDefinitionIndex = 83818;
 
 	enum class RewardItemMarkFlags : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class NNFPCAPDENH;
 namespace System { class Object; }
 
-#define NNFPCAPDENH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F075AA0)
-#define NNFPCAPDENH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F075AE0)
-#define NNFPCAPDENH___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F075AF0)
+#define NNFPCAPDENH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF397D0)
+#define NNFPCAPDENH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF39810)
+#define NNFPCAPDENH___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FF39820)
 
-inline static constexpr unsigned int NNFPCAPDENH___c_TypeDefinitionIndex = 30300;
+inline static constexpr unsigned int NNFPCAPDENH___c_TypeDefinitionIndex = 31058;
 
 	class NNFPCAPDENH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72180);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B660);
 		}
 
 		static ::System::Void _cctor()

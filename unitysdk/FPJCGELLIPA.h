@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/GameComponentBase.h"
 #include "unitysdk/UnityEngine/AnimatorStateInfo.h"
 #include "unitysdk/UnityEngine/AnimatorTransitionInfo.h"
-class FPJCGELLIPA_BCJEIAAFLGC;
+class FPJCGELLIPA_HIHFKILLFAI;
 namespace RPG::GameCore { class AnimGroupEventConfig; }
 namespace RPG::GameCore { class CharacterAnimEventConfig; }
 namespace RPG::GameCore { class CharacterModelComponent; }
@@ -12,41 +12,42 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FPJCGELLIPA_CAKANKMMMDH_OFFSET UNITYSDK_OFFSET(0x1684C980)
-#define FPJCGELLIPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1684E960)
-#define FPJCGELLIPA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1684CC90)
-#define FPJCGELLIPA_FIOLELGPAJA_OFFSET UNITYSDK_OFFSET(0x1684E710)
-#define FPJCGELLIPA_GAMMGFHFMKP_OFFSET UNITYSDK_OFFSET(0x1684D210)
-#define FPJCGELLIPA_GNOPIDKIEPC_OFFSET UNITYSDK_OFFSET(0x1684DB50)
-#define FPJCGELLIPA_IDOPNJBLFHJ_OFFSET UNITYSDK_OFFSET(0x1684E2E0)
-#define FPJCGELLIPA_IIFCIHIJDNI_OFFSET UNITYSDK_OFFSET(0x1684E1E0)
-#define FPJCGELLIPA_JNLBBHJFPEK_OFFSET UNITYSDK_OFFSET(0x1684CDB0)
-#define FPJCGELLIPA_KDGCICMPDOM_OFFSET UNITYSDK_OFFSET(0x1684E190)
-#define FPJCGELLIPA_KEHENOKMIBP_OFFSET UNITYSDK_OFFSET(0x1684E610)
-#define FPJCGELLIPA_KJBDOCEEDNA_OFFSET UNITYSDK_OFFSET(0x1684E0E0)
-#define FPJCGELLIPA_KOIOPMFIDDG_OFFSET UNITYSDK_OFFSET(0x1684E4F0)
-#define FPJCGELLIPA_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0x1684C7C0)
-#define FPJCGELLIPA_MMFOAFIMMFA_OFFSET UNITYSDK_OFFSET(0x1684DC00)
-#define FPJCGELLIPA_MMMJKPOLOAD_OFFSET UNITYSDK_OFFSET(0x1684DD00)
-#define FPJCGELLIPA_NJMPPBMNKEM_OFFSET UNITYSDK_OFFSET(0x1684E400)
-#define FPJCGELLIPA_NKPDMAELHGP_OFFSET UNITYSDK_OFFSET(0x1684D3B0)
-#define FPJCGELLIPA_ONMODELARTLOADED_OFFSET UNITYSDK_OFFSET(0x1684D360)
-#define FPJCGELLIPA_ONMODELARTUNLOADED_OFFSET UNITYSDK_OFFSET(0x1684D1C0)
-#define FPJCGELLIPA_TICK_OFFSET UNITYSDK_OFFSET(0x1684CF60)
+#define FPJCGELLIPA_CAKANKMMMDH_OFFSET UNITYSDK_OFFSET(0x1734B400)
+#define FPJCGELLIPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1734D420)
+#define FPJCGELLIPA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1734B710)
+#define FPJCGELLIPA_FIOLELGPAJA_OFFSET UNITYSDK_OFFSET(0x1734D1D0)
+#define FPJCGELLIPA_GAMMGFHFMKP_OFFSET UNITYSDK_OFFSET(0x1734BC90)
+#define FPJCGELLIPA_GNOPIDKIEPC_OFFSET UNITYSDK_OFFSET(0x1734C600)
+#define FPJCGELLIPA_IDOPNJBLFHJ_OFFSET UNITYSDK_OFFSET(0x1734CD90)
+#define FPJCGELLIPA_IIFCIHIJDNI_OFFSET UNITYSDK_OFFSET(0x1734CC90)
+#define FPJCGELLIPA_JNLBBHJFPEK_OFFSET UNITYSDK_OFFSET(0x1734B830)
+#define FPJCGELLIPA_KDGCICMPDOM_OFFSET UNITYSDK_OFFSET(0x1734CC40)
+#define FPJCGELLIPA_KEHENOKMIBP_OFFSET UNITYSDK_OFFSET(0x1734D0D0)
+#define FPJCGELLIPA_KJBDOCEEDNA_OFFSET UNITYSDK_OFFSET(0x1734CB90)
+#define FPJCGELLIPA_KOIOPMFIDDG_OFFSET UNITYSDK_OFFSET(0x1734CFB0)
+#define FPJCGELLIPA_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0x1734B240)
+#define FPJCGELLIPA_MMFOAFIMMFA_OFFSET UNITYSDK_OFFSET(0x1734C6B0)
+#define FPJCGELLIPA_MMMJKPOLOAD_OFFSET UNITYSDK_OFFSET(0x1734C7B0)
+#define FPJCGELLIPA_NJMPPBMNKEM_OFFSET UNITYSDK_OFFSET(0x1734CEC0)
+#define FPJCGELLIPA_NKPDMAELHGP_OFFSET UNITYSDK_OFFSET(0x1734BE30)
+#define FPJCGELLIPA_ONMODELARTLOADED_OFFSET UNITYSDK_OFFSET(0x1734BDE0)
+#define FPJCGELLIPA_ONMODELARTUNLOADED_OFFSET UNITYSDK_OFFSET(0x1734BC40)
+#define FPJCGELLIPA_TICK_OFFSET UNITYSDK_OFFSET(0x1734B9E0)
 
-inline static constexpr unsigned int FPJCGELLIPA_TypeDefinitionIndex = 58665;
+inline static constexpr unsigned int FPJCGELLIPA_TypeDefinitionIndex = 59796;
 
 	class FPJCGELLIPA : public ::RPG::GameCore::GameComponentBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::GameCore::AnimGroupEventConfig*>* ECDEMCDBOPP; // 0x18
-		::RPG::GameCore::TaskContext* OBKLPOKMIEA; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* FBLHAPDHBEO; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* HJLLLJKGCFO; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* GFMCAPNLKOK; // 0x20
+		::RPG::GameCore::TaskContext* OBKLPOKMIEA; // 0x28
 		::RPG::GameCore::CharacterModelComponent* HLCINALDOAC; // 0x30
-		::System::Collections::Generic::List_1<::System::Object*>* GFMCAPNLKOK; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Int32>* HJLLLJKGCFO; // 0x40
-		::System::UInt64 PJKHBGMKGBB; // 0x48
-		::System::Int32 LEAECMEADLL; // 0x50
+		::System::Collections::Generic::List_1<::RPG::GameCore::AnimGroupEventConfig*>* ECDEMCDBOPP; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Object*>* FBLHAPDHBEO; // 0x40
+		::System::Int32 LEAECMEADLL; // 0x48
+		::System::Byte _padding0[0x4];
+		::System::UInt64 PJKHBGMKGBB; // 0x50
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FPJCGELLIPA_CTOR_OFFSET))(this);
@@ -112,9 +113,9 @@ inline static constexpr unsigned int FPJCGELLIPA_TypeDefinitionIndex = 58665;
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + FPJCGELLIPA_KOIOPMFIDDG_OFFSET))(this, a1);
 		}
 
-		::System::Boolean FIOLELGPAJA(::FPJCGELLIPA_BCJEIAAFLGC* a1)
+		::System::Boolean FIOLELGPAJA(::FPJCGELLIPA_HIHFKILLFAI* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::FPJCGELLIPA_BCJEIAAFLGC*))((::PBYTE)hIl2Cpp + FPJCGELLIPA_FIOLELGPAJA_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::FPJCGELLIPA_HIHFKILLFAI*))((::PBYTE)hIl2Cpp + FPJCGELLIPA_FIOLELGPAJA_OFFSET))(this, a1);
 		}
 
 		::System::Void CAKANKMMMDH(::Il2CppArray<::RPG::GameCore::AnimGroupEventConfig*>* a1, ::System::Collections::Generic::List_1<::RPG::GameCore::CharacterAnimEventConfig*>* a2)
@@ -127,9 +128,9 @@ inline static constexpr unsigned int FPJCGELLIPA_TypeDefinitionIndex = 58665;
 			return ((::System::Boolean(*)(::PVOID, ::RPG::GameCore::AnimGroupEventConfig*, ::System::Int32))((::PBYTE)hIl2Cpp + FPJCGELLIPA_MMFOAFIMMFA_OFFSET))(this, a1, a2);
 		}
 
-		::FPJCGELLIPA_BCJEIAAFLGC* MMMJKPOLOAD(::System::Int32 a1, ::RPG::GameCore::AnimGroupEventConfig* a2)
+		::FPJCGELLIPA_HIHFKILLFAI* MMMJKPOLOAD(::System::Int32 a1, ::RPG::GameCore::AnimGroupEventConfig* a2)
 		{
-			return ((::FPJCGELLIPA_BCJEIAAFLGC*(*)(::PVOID, ::System::Int32, ::RPG::GameCore::AnimGroupEventConfig*))((::PBYTE)hIl2Cpp + FPJCGELLIPA_MMMJKPOLOAD_OFFSET))(this, a1, a2);
+			return ((::FPJCGELLIPA_HIHFKILLFAI*(*)(::PVOID, ::System::Int32, ::RPG::GameCore::AnimGroupEventConfig*))((::PBYTE)hIl2Cpp + FPJCGELLIPA_MMMJKPOLOAD_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void JNLBBHJFPEK()

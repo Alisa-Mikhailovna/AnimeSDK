@@ -4,20 +4,20 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK { class URLConfig_URL; }
 
-#define MIHOYO_SDK_URLCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D19C940)
-#define MIHOYO_SDK_URLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D19C930)
-#define MIHOYO_SDK_URLCONFIG_GETURL_OFFSET UNITYSDK_OFFSET(0x1D19C610)
+#define MIHOYO_SDK_URLCONFIG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFE7EC0)
+#define MIHOYO_SDK_URLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFE7EB0)
+#define MIHOYO_SDK_URLCONFIG_GETURL_OFFSET UNITYSDK_OFFSET(0x1DFE7B90)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int URLConfig_TypeDefinitionIndex = 8085;
+	inline static constexpr unsigned int URLConfig_TypeDefinitionIndex = 8129;
 
 	class URLConfig : public ::System::Object
 	{
 	public:
 		static ::MiHoYo::SDK::URLConfig_URL** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::URLConfig_URL**)UnitySDK::FromName("MiHoYo.SDK", "URLConfig")->GetStaticField(0x1430);
+			return (::MiHoYo::SDK::URLConfig_URL**)UnitySDK::FromName("MiHoYo.SDK", "URLConfig")->GetStaticField(0x1230);
 		}
 
 		// static const ::System::String* AccountRSAKey; // 0x0
@@ -25,6 +25,7 @@ namespace MiHoYo::SDK
 		// static const ::System::String* AccountRSAKeyOSPre; // 0x0
 		// static const ::System::String* AccountRSAKeyOSSandbox; // 0x0
 		// static const ::System::String* AccountRSAKeyOSProd; // 0x0
+		// static const ::System::String* AccountRSAKeyOSPress; // 0x0
 		// static const ::System::String* NoticeString; // 0x0
 		::System::Void _ctor()
 		{

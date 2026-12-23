@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DamagePerformFinish; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIPAIGMJNOE_CTOR_OFFSET UNITYSDK_OFFSET(0x16C503C0)
-#define HIPAIGMJNOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C503F0)
+#define HIPAIGMJNOE_CTOR_OFFSET UNITYSDK_OFFSET(0x177CC1A0)
+#define HIPAIGMJNOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177CC1D0)
 
-inline static constexpr unsigned int HIPAIGMJNOE_TypeDefinitionIndex = 56160;
+inline static constexpr unsigned int HIPAIGMJNOE_TypeDefinitionIndex = 57289;
 
 	class HIPAIGMJNOE
 	{

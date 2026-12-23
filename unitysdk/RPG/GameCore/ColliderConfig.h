@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ColliderConfig; }
 
-#define RPG_GAMECORE_COLLIDERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DA8C0)
-#define RPG_GAMECORE_COLLIDERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DA750)
+#define RPG_GAMECORE_COLLIDERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69A370)
+#define RPG_GAMECORE_COLLIDERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F69A200)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ColliderConfig_TypeDefinitionIndex = 17654;
+	inline static constexpr unsigned int ColliderConfig_TypeDefinitionIndex = 18274;
 
 	class ColliderConfig : public ::RPG::GameCore::JsonConfig
 	{

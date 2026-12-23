@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HoyoTagContainer; }
 namespace RPG::GameCore { class LittleGameSandboxWorldEntityConfig; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXWORLDENTITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA29010)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXWORLDENTITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA28BD0)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXWORLDENTITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D3720)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXWORLDENTITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D32E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxWorldEntityConfig_TypeDefinitionIndex = 19101;
+	inline static constexpr unsigned int LittleGameSandboxWorldEntityConfig_TypeDefinitionIndex = 19721;
 
 	class LittleGameSandboxWorldEntityConfig : public ::RPG::GameCore::JsonConfig
 	{

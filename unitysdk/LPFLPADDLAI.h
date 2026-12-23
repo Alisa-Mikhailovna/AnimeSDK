@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define LPFLPADDLAI_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC080DF0)
-#define LPFLPADDLAI_CTOR_2_OFFSET UNITYSDK_OFFSET(0xC080E40)
-#define LPFLPADDLAI_CTOR_OFFSET UNITYSDK_OFFSET(0xC080DE0)
+#define LPFLPADDLAI_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC7EFFD0)
+#define LPFLPADDLAI_CTOR_2_OFFSET UNITYSDK_OFFSET(0xC7F0020)
+#define LPFLPADDLAI_CTOR_OFFSET UNITYSDK_OFFSET(0xC7EFFC0)
 
-inline static constexpr unsigned int LPFLPADDLAI_TypeDefinitionIndex = 57729;
+inline static constexpr unsigned int LPFLPADDLAI_TypeDefinitionIndex = 58860;
 
 	class LPFLPADDLAI : public ::System::Object
 	{

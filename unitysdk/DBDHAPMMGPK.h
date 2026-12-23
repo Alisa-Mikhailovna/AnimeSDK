@@ -6,10 +6,10 @@
 class EAGPPDDBBIM;
 class JKOOAIOBGHP;
 
-#define DBDHAPMMGPK_CTOR_OFFSET UNITYSDK_OFFSET(0xEB7EC60)
-#define DBDHAPMMGPK_TRYSELECT_OFFSET UNITYSDK_OFFSET(0xEB7EC70)
+#define DBDHAPMMGPK_CTOR_OFFSET UNITYSDK_OFFSET(0xF5CC7A0)
+#define DBDHAPMMGPK_TRYSELECT_OFFSET UNITYSDK_OFFSET(0xF5CC7B0)
 
-inline static constexpr unsigned int DBDHAPMMGPK_TypeDefinitionIndex = 80075;
+inline static constexpr unsigned int DBDHAPMMGPK_TypeDefinitionIndex = 81656;
 
 	class DBDHAPMMGPK : public ::System::Object
 	{

@@ -5,7 +5,7 @@ namespace Cysharp::Threading::Tasks::Internal { template <typename T> class Thro
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int ThrowObserver_1_TypeDefinitionIndex = 39628;
+	inline static constexpr unsigned int ThrowObserver_1_TypeDefinitionIndex = 40287;
 
 	template <typename T>
 	class ThrowObserver_1 : public ::System::Object

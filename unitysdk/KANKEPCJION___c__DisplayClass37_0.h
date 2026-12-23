@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class FOFEHEIJHFB;
 
-#define KANKEPCJION___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB679D0)
-#define KANKEPCJION___C__DISPLAYCLASS37_0__REFRESHWEAKNESSACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0xBB69F10)
+#define KANKEPCJION___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC247E30)
+#define KANKEPCJION___C__DISPLAYCLASS37_0__REFRESHWEAKNESSACTIVE_B__0_OFFSET UNITYSDK_OFFSET(0xC24A520)
 
-inline static constexpr unsigned int KANKEPCJION___c__DisplayClass37_0_TypeDefinitionIndex = 73920;
+inline static constexpr unsigned int KANKEPCJION___c__DisplayClass37_0_TypeDefinitionIndex = 75131;
 
 	class KANKEPCJION___c__DisplayClass37_0 : public ::System::Object
 	{

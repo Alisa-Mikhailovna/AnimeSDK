@@ -9,7 +9,7 @@ namespace System { class String; }
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2BodyDef_TypeDefinitionIndex = 37520;
+	inline static constexpr unsigned int B2BodyDef_TypeDefinitionIndex = 38180;
 
 	struct alignas(8) B2BodyDef
 	{

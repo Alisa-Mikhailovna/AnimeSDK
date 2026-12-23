@@ -3,10 +3,10 @@
 class JKMBAJLFMIP;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DACJLGKMCAP_CTOR_OFFSET UNITYSDK_OFFSET(0xE91F850)
-#define DACJLGKMCAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE91F880)
+#define DACJLGKMCAP_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A6B30)
+#define DACJLGKMCAP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5A6B60)
 
-inline static constexpr unsigned int DACJLGKMCAP_TypeDefinitionIndex = 53566;
+inline static constexpr unsigned int DACJLGKMCAP_TypeDefinitionIndex = 54679;
 
 	class DACJLGKMCAP
 	{

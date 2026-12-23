@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class GridFightWaitDragEquip; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGJBBOCNJIM_BLBGBLLHDAB_OFFSET UNITYSDK_OFFSET(0x16BEB190)
-#define HGJBBOCNJIM_CTOR_OFFSET UNITYSDK_OFFSET(0x16BEAAF0)
-#define HGJBBOCNJIM_KOHOGMCJHBH_OFFSET UNITYSDK_OFFSET(0x16BEAB00)
-#define HGJBBOCNJIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BEAC20)
-#define HGJBBOCNJIM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16BEB0F0)
+#define HGJBBOCNJIM_BLBGBLLHDAB_OFFSET UNITYSDK_OFFSET(0x1775F3D0)
+#define HGJBBOCNJIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1775ED30)
+#define HGJBBOCNJIM_KOHOGMCJHBH_OFFSET UNITYSDK_OFFSET(0x1775ED40)
+#define HGJBBOCNJIM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1775EE60)
+#define HGJBBOCNJIM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1775F330)
 
-inline static constexpr unsigned int HGJBBOCNJIM_TypeDefinitionIndex = 54755;
+inline static constexpr unsigned int HGJBBOCNJIM_TypeDefinitionIndex = 55884;
 
 	class HGJBBOCNJIM : public ::CMMNJAMJJCN
 	{
 	public:
-		::RPG::GameCore::GridFightWaitDragEquip* IGHAHBNLIJA; // 0x28
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x30
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x28
+		::RPG::GameCore::GridFightWaitDragEquip* IGHAHBNLIJA; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::GridFightWaitDragEquip* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::GridFightWaitDragEquip*))((::PBYTE)hIl2Cpp + HGJBBOCNJIM_CTOR_OFFSET))(this, a1, a2);

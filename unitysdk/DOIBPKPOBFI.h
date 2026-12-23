@@ -3,10 +3,10 @@
 class ONMBDCJIDBJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DOIBPKPOBFI_CTOR_OFFSET UNITYSDK_OFFSET(0x12DE3D50)
-#define DOIBPKPOBFI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DE3D80)
+#define DOIBPKPOBFI_CTOR_OFFSET UNITYSDK_OFFSET(0x13E9AEF0)
+#define DOIBPKPOBFI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E9AF20)
 
-inline static constexpr unsigned int DOIBPKPOBFI_TypeDefinitionIndex = 59380;
+inline static constexpr unsigned int DOIBPKPOBFI_TypeDefinitionIndex = 60514;
 
 	class DOIBPKPOBFI
 	{

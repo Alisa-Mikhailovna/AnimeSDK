@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtLifeBindingType_TypeDefinitionIndex = 25285;
+	inline static constexpr unsigned int RtLifeBindingType_TypeDefinitionIndex = 25942;
 
 	enum class RtLifeBindingType : ::System::Int32
 	{

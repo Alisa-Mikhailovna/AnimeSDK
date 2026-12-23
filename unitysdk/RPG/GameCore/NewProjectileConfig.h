@@ -9,13 +9,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class NewProjectileConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NEWPROJECTILECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF1340)
-#define RPG_GAMECORE_NEWPROJECTILECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAF13E0)
-#define RPG_GAMECORE_NEWPROJECTILECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAEFDF0)
+#define RPG_GAMECORE_NEWPROJECTILECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99B950)
+#define RPG_GAMECORE_NEWPROJECTILECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F99B9F0)
+#define RPG_GAMECORE_NEWPROJECTILECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99A400)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NewProjectileConfig_TypeDefinitionIndex = 15814;
+	inline static constexpr unsigned int NewProjectileConfig_TypeDefinitionIndex = 16184;
 
 	class NewProjectileConfig : public ::RPG::GameCore::JsonConfig
 	{

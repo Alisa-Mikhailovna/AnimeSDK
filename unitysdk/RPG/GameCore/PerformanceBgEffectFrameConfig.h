@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PerformanceBgEffectFrameConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PERFORMANCEBGEFFECTFRAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB106E0)
-#define RPG_GAMECORE_PERFORMANCEBGEFFECTFRAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB105A0)
+#define RPG_GAMECORE_PERFORMANCEBGEFFECTFRAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9BACC0)
+#define RPG_GAMECORE_PERFORMANCEBGEFFECTFRAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9BAB80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformanceBgEffectFrameConfig_TypeDefinitionIndex = 19234;
+	inline static constexpr unsigned int PerformanceBgEffectFrameConfig_TypeDefinitionIndex = 19855;
 
 	class PerformanceBgEffectFrameConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -5,31 +5,31 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_ENTERGAMEPHASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD7B84F0)
-#define RPG_CLIENT_ENTERGAMEPHASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B8520)
-#define RPG_CLIENT_ENTERGAMEPHASE___C___STARTLOGIN_B__27_0_OFFSET UNITYSDK_OFFSET(0xD7B8600)
-#define RPG_CLIENT_ENTERGAMEPHASE___C___SUBPACKAGECHECKED_B__15_1_OFFSET UNITYSDK_OFFSET(0xD7B8530)
+#define RPG_CLIENT_ENTERGAMEPHASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE14F4D0)
+#define RPG_CLIENT_ENTERGAMEPHASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE14F500)
+#define RPG_CLIENT_ENTERGAMEPHASE___C___STARTLOGIN_B__27_0_OFFSET UNITYSDK_OFFSET(0xE14F5E0)
+#define RPG_CLIENT_ENTERGAMEPHASE___C___SUBPACKAGECHECKED_B__15_1_OFFSET UNITYSDK_OFFSET(0xE14F510)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnterGamePhase___c_TypeDefinitionIndex = 62531;
+	inline static constexpr unsigned int EnterGamePhase___c_TypeDefinitionIndex = 63692;
 
 	class EnterGamePhase___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A020);
-		}
-
 		static ::System::Action** StaticGet___9__27_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A028);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4DCC0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4DCC8);
 		}
 
 		static ::System::Action_1<::System::Boolean>** StaticGet___9__15_1()
 		{
-			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A030);
+			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4DCD0);
 		}
 
 		static ::System::Void _cctor()

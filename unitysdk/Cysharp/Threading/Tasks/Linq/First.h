@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int First_TypeDefinitionIndex = 46389;
+	inline static constexpr unsigned int First_TypeDefinitionIndex = 47217;
 
 	class First : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class DDKNIMHHNPA;
 
-#define PBAOMGKJJFH_CTOR_OFFSET UNITYSDK_OFFSET(0xC8E3F30)
-#define PBAOMGKJJFH_GET_NOTIFY_OFFSET UNITYSDK_OFFSET(0xC8E3F20)
+#define PBAOMGKJJFH_CTOR_OFFSET UNITYSDK_OFFSET(0xD0F12E0)
+#define PBAOMGKJJFH_GET_NOTIFY_OFFSET UNITYSDK_OFFSET(0xD0F12D0)
 
-inline static constexpr unsigned int PBAOMGKJJFH_TypeDefinitionIndex = 78386;
+inline static constexpr unsigned int PBAOMGKJJFH_TypeDefinitionIndex = 79631;
 
 	class PBAOMGKJJFH : public ::System::Object
 	{

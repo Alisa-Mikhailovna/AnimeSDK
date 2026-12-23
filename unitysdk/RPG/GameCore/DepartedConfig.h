@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DepartedConfig; }
 
-#define RPG_GAMECORE_DEPARTEDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E80D3F0)
-#define RPG_GAMECORE_DEPARTEDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E80D290)
+#define RPG_GAMECORE_DEPARTEDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6CD090)
+#define RPG_GAMECORE_DEPARTEDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6CCF30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DepartedConfig_TypeDefinitionIndex = 24058;
+	inline static constexpr unsigned int DepartedConfig_TypeDefinitionIndex = 24708;
 
 	class DepartedConfig : public ::RPG::GameCore::JsonConfig
 	{

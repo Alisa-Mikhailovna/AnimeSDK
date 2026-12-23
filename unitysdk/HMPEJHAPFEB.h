@@ -4,16 +4,16 @@
 class LCKBHJBKHNH;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 
-#define HMPEJHAPFEB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D2A6D0)
-#define HMPEJHAPFEB_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x16D2A4A0)
+#define HMPEJHAPFEB_CTOR_OFFSET UNITYSDK_OFFSET(0x178683F0)
+#define HMPEJHAPFEB_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0x178681C0)
 
-inline static constexpr unsigned int HMPEJHAPFEB_TypeDefinitionIndex = 78588;
+inline static constexpr unsigned int HMPEJHAPFEB_TypeDefinitionIndex = 79833;
 
 	class HMPEJHAPFEB : public ::MLKDDLHNNHH
 	{
 	public:
-		::LCKBHJBKHNH* PMAPIEMDKKA; // 0x20
-		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x28
+		::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* FGHLCBFGPEE; // 0x20
+		::LCKBHJBKHNH* PMAPIEMDKKA; // 0x28
 		::System::Void _ctor(::RPG::Client::ChenLingBattle::ChenLingBattleGameContext* a1, ::LCKBHJBKHNH* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::ChenLingBattle::ChenLingBattleGameContext*, ::LCKBHJBKHNH*))((::PBYTE)hIl2Cpp + HMPEJHAPFEB_CTOR_OFFSET))(this, a1, a2);

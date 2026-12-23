@@ -6,9 +6,9 @@ class BPHJOOGJPKD;
 class IJFIHJJPHNA;
 class PLAJONHLDJN;
 
-#define HBHPMCICICF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E5D30)
+#define HBHPMCICICF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E628D40)
 
-inline static constexpr unsigned int HBHPMCICICF_TypeDefinitionIndex = 37462;
+inline static constexpr unsigned int HBHPMCICICF_TypeDefinitionIndex = 38122;
 
 	class HBHPMCICICF : public ::OFJHHGBDJHM
 	{

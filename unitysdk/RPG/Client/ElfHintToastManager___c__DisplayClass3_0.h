@@ -5,19 +5,19 @@ namespace RPG::Client { class ElfRestaurantProgressData; }
 namespace RPG::Client { class UserPrefs; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD76D3D0)
-#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS3_0___CHECKEMPLOYEEMANAGEHINTS_B__0_OFFSET UNITYSDK_OFFSET(0xD76DC30)
-#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS3_0___CHECKEMPLOYEEMANAGEHINTS_B__1_OFFSET UNITYSDK_OFFSET(0xD76DE20)
+#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE103E50)
+#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS3_0___CHECKEMPLOYEEMANAGEHINTS_B__0_OFFSET UNITYSDK_OFFSET(0xE1042D0)
+#define RPG_CLIENT_ELFHINTTOASTMANAGER___C__DISPLAYCLASS3_0___CHECKEMPLOYEEMANAGEHINTS_B__1_OFFSET UNITYSDK_OFFSET(0xE1044C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfHintToastManager___c__DisplayClass3_0_TypeDefinitionIndex = 65142;
+	inline static constexpr unsigned int ElfHintToastManager___c__DisplayClass3_0_TypeDefinitionIndex = 66326;
 
 	class ElfHintToastManager___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::ElfRestaurantProgressData* currentProgressData; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* unlockedUndevelopedEmployeeIDs; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* unlockedUndevelopedEmployeeIDs; // 0x10
+		::RPG::Client::ElfRestaurantProgressData* currentProgressData; // 0x18
 		::RPG::Client::UserPrefs* userPrefs; // 0x20
 		::System::Void _ctor()
 		{

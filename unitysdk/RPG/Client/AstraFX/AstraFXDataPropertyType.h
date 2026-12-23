@@ -3,7 +3,7 @@
 
 namespace RPG::Client::AstraFX
 {
-	inline static constexpr unsigned int AstraFXDataPropertyType_TypeDefinitionIndex = 75805;
+	inline static constexpr unsigned int AstraFXDataPropertyType_TypeDefinitionIndex = 77036;
 
 	enum class AstraFXDataPropertyType : ::System::Int32
 	{

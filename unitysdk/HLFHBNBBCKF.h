@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvDisablePlayerLockTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLFHBNBBCKF_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB7CE0)
-#define HLFHBNBBCKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CB7D10)
+#define HLFHBNBBCKF_CTOR_OFFSET UNITYSDK_OFFSET(0x17834FE0)
+#define HLFHBNBBCKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17835010)
 
-inline static constexpr unsigned int HLFHBNBBCKF_TypeDefinitionIndex = 53454;
+inline static constexpr unsigned int HLFHBNBBCKF_TypeDefinitionIndex = 54567;
 
 	class HLFHBNBBCKF
 	{

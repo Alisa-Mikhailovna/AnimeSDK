@@ -4,18 +4,18 @@
 class HBFODNLIBFI;
 namespace System { class Object; }
 
-#define HBFODNLIBFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F823140)
-#define HBFODNLIBFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F823180)
-#define HBFODNLIBFI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F823190)
+#define HBFODNLIBFI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206F6490)
+#define HBFODNLIBFI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206F64D0)
+#define HBFODNLIBFI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x206F64E0)
 
-inline static constexpr unsigned int HBFODNLIBFI___c_TypeDefinitionIndex = 27117;
+inline static constexpr unsigned int HBFODNLIBFI___c_TypeDefinitionIndex = 27835;
 
 	class HBFODNLIBFI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1FF90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC9A0);
 		}
 
 		static ::System::Void _cctor()

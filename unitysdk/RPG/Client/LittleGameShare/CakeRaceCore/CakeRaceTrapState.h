@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::CakeRaceCore
 {
-	inline static constexpr unsigned int CakeRaceTrapState_TypeDefinitionIndex = 38161;
+	inline static constexpr unsigned int CakeRaceTrapState_TypeDefinitionIndex = 38821;
 
 	enum class CakeRaceTrapState : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CakeRaceLookAtCatByRank; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNPKLAJLBED_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D8630)
-#define MNPKLAJLBED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2D8660)
+#define MNPKLAJLBED_CTOR_OFFSET UNITYSDK_OFFSET(0xCA6FC30)
+#define MNPKLAJLBED_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA6FC60)
 
-inline static constexpr unsigned int MNPKLAJLBED_TypeDefinitionIndex = 53729;
+inline static constexpr unsigned int MNPKLAJLBED_TypeDefinitionIndex = 54857;
 
 	class MNPKLAJLBED
 	{

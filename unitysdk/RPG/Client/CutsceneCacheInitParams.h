@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_CUTSCENECACHEINITPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xD557E00)
+#define RPG_CLIENT_CUTSCENECACHEINITPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xDE99670)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CutsceneCacheInitParams_TypeDefinitionIndex = 60955;
+	inline static constexpr unsigned int CutsceneCacheInitParams_TypeDefinitionIndex = 62092;
 
 	class CutsceneCacheInitParams : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_STORY_CAPTUREANCHORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF382B20)
+#define RPGTOOLS_STORY_CAPTUREANCHORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD567E0)
 
 namespace RPGTools::Story
 {
-	inline static constexpr unsigned int CaptureAnchorConfig_TypeDefinitionIndex = 50027;
+	inline static constexpr unsigned int CaptureAnchorConfig_TypeDefinitionIndex = 50891;
 
 	class CaptureAnchorConfig : public ::System::Object
 	{

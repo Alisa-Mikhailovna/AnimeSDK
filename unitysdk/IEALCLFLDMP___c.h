@@ -4,18 +4,18 @@
 class IEALCLFLDMP;
 namespace System { class Object; }
 
-#define IEALCLFLDMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9523D0)
-#define IEALCLFLDMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F952410)
-#define IEALCLFLDMP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F952420)
+#define IEALCLFLDMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20827E80)
+#define IEALCLFLDMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20827EC0)
+#define IEALCLFLDMP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20827ED0)
 
-inline static constexpr unsigned int IEALCLFLDMP___c_TypeDefinitionIndex = 35314;
+inline static constexpr unsigned int IEALCLFLDMP___c_TypeDefinitionIndex = 36072;
 
 	class IEALCLFLDMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45060);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2D910);
 		}
 
 		static ::System::Void _cctor()

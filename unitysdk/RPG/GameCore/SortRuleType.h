@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SortRuleType_TypeDefinitionIndex = 18419;
+	inline static constexpr unsigned int SortRuleType_TypeDefinitionIndex = 19039;
 
 	enum class SortRuleType : ::System::Int32
 	{

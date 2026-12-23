@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Timeline/CustomGroupTrackDataBase.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_PERFORMERMETA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EFFE0)
+#define RPGTOOLS_TIMELINE_PERFORMERMETA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDC5C40)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PerformerMeta_TypeDefinitionIndex = 49496;
+	inline static constexpr unsigned int PerformerMeta_TypeDefinitionIndex = 50357;
 
 	class PerformerMeta : public ::UnityEngine::Timeline::CustomGroupTrackDataBase
 	{

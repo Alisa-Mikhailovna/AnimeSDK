@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TimeRewindGlobalUnselectable; }
 
-#define CJPIMJMIGDC_CTOR_OFFSET UNITYSDK_OFFSET(0xE08B200)
-#define CJPIMJMIGDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE08B230)
+#define CJPIMJMIGDC_CTOR_OFFSET UNITYSDK_OFFSET(0xEA97550)
+#define CJPIMJMIGDC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEA97580)
 
-inline static constexpr unsigned int CJPIMJMIGDC_TypeDefinitionIndex = 54562;
+inline static constexpr unsigned int CJPIMJMIGDC_TypeDefinitionIndex = 55691;
 
 	class CJPIMJMIGDC
 	{

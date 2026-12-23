@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define CHLFHGDLDAF_CBOJKGGGMBL_OFFSET UNITYSDK_OFFSET(0xD8C18A0)
-#define CHLFHGDLDAF_CTOR_OFFSET UNITYSDK_OFFSET(0xD8C1940)
+#define CHLFHGDLDAF_CBOJKGGGMBL_OFFSET UNITYSDK_OFFSET(0xE2AF4B0)
+#define CHLFHGDLDAF_CTOR_OFFSET UNITYSDK_OFFSET(0xE2AF550)
 
-inline static constexpr unsigned int CHLFHGDLDAF_TypeDefinitionIndex = 83825;
+inline static constexpr unsigned int CHLFHGDLDAF_TypeDefinitionIndex = 85752;
 
 	class CHLFHGDLDAF : public ::System::Object
 	{

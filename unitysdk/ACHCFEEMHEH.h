@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class QuestData; }
 
-#define ACHCFEEMHEH_CTOR_OFFSET UNITYSDK_OFFSET(0xB7862F0)
-#define ACHCFEEMHEH_IAONPECOKLB_OFFSET UNITYSDK_OFFSET(0xB786250)
+#define ACHCFEEMHEH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD0B90)
+#define ACHCFEEMHEH_IAONPECOKLB_OFFSET UNITYSDK_OFFSET(0xBAD0AF0)
 
-inline static constexpr unsigned int ACHCFEEMHEH_TypeDefinitionIndex = 83017;
+inline static constexpr unsigned int ACHCFEEMHEH_TypeDefinitionIndex = 84925;
 
 	class ACHCFEEMHEH : public ::System::Object
 	{

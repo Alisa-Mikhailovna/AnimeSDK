@@ -8,7 +8,7 @@ namespace System { class Object; }
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2WorldMoverContext_TypeDefinitionIndex = 37745;
+	inline static constexpr unsigned int B2WorldMoverContext_TypeDefinitionIndex = 38405;
 
 	struct alignas(8) B2WorldMoverContext
 	{

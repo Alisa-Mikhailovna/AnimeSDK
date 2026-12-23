@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace Entitas { class IEntity; }
 
-#define OPIEELJKGKM_BFGOLGGEKOD_OFFSET UNITYSDK_OFFSET(0x1D967960)
+#define OPIEELJKGKM_BFGOLGGEKOD_OFFSET UNITYSDK_OFFSET(0x1E7AB220)
 
-inline static constexpr unsigned int OPIEELJKGKM_TypeDefinitionIndex = 37940;
+inline static constexpr unsigned int OPIEELJKGKM_TypeDefinitionIndex = 38600;
 
 	class OPIEELJKGKM : public ::System::Object
 	{

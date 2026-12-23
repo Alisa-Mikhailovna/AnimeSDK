@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector2Int.h"
 class FEPMIILHIDF;
 
-#define BILJOFMFHAJ___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6C5550)
-#define BILJOFMFHAJ___C__DISPLAYCLASS13_0___DETERMINEBANCELLSCHEME_B__0_OFFSET UNITYSDK_OFFSET(0x1D6C6880)
+#define BILJOFMFHAJ___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E508600)
+#define BILJOFMFHAJ___C__DISPLAYCLASS13_0___DETERMINEBANCELLSCHEME_B__0_OFFSET UNITYSDK_OFFSET(0x1E5098F0)
 
-inline static constexpr unsigned int BILJOFMFHAJ___c__DisplayClass13_0_TypeDefinitionIndex = 42792;
+inline static constexpr unsigned int BILJOFMFHAJ___c__DisplayClass13_0_TypeDefinitionIndex = 43437;
 
 	class BILJOFMFHAJ___c__DisplayClass13_0 : public ::System::Object
 	{

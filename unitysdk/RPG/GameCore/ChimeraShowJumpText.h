@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraBattleTargetEvaluator; }
 namespace RPG::GameCore { class ChimeraShowJumpText; }
 
-#define RPG_GAMECORE_CHIMERASHOWJUMPTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BE770)
-#define RPG_GAMECORE_CHIMERASHOWJUMPTEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7BE780)
-#define RPG_GAMECORE_CHIMERASHOWJUMPTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7BE720)
+#define RPG_GAMECORE_CHIMERASHOWJUMPTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66D5A0)
+#define RPG_GAMECORE_CHIMERASHOWJUMPTEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F66D5B0)
+#define RPG_GAMECORE_CHIMERASHOWJUMPTEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F66D550)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraShowJumpText_TypeDefinitionIndex = 16028;
+	inline static constexpr unsigned int ChimeraShowJumpText_TypeDefinitionIndex = 16398;
 
 	class ChimeraShowJumpText : public ::RPG::GameCore::ChimeraAbilityProgressBase
 	{

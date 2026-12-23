@@ -6,20 +6,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceMessageRow; }
 
-#define RPG_GAMECORE_CAKERACEMESSAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E763200)
-#define RPG_GAMECORE_CAKERACEMESSAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E762FC0)
+#define RPG_GAMECORE_CAKERACEMESSAGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F611E60)
+#define RPG_GAMECORE_CAKERACEMESSAGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F611C20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceMessageRow_TypeDefinitionIndex = 11019;
+	inline static constexpr unsigned int CakeRaceMessageRow_TypeDefinitionIndex = 11351;
 
 	class CakeRaceMessageRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID MessageText; // 0x10
-		::RPG::GameCore::CakeRaceMessageType MessageType; // 0x20
-		::System::UInt32 MessageID; // 0x24
-		::System::UInt32 CatID; // 0x28
+		::System::UInt32 MessageID; // 0x10
+		::System::UInt32 CatID; // 0x14
+		::RPG::Client::TextID MessageText; // 0x18
+		::RPG::GameCore::CakeRaceMessageType MessageType; // 0x28
 		::System::Boolean CanPlayerUse; // 0x2C
 		::System::Void _ctor()
 		{

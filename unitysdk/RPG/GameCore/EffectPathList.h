@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EffectPathList; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EFFECTPATHLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E86EBE0)
-#define RPG_GAMECORE_EFFECTPATHLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E86EAF0)
+#define RPG_GAMECORE_EFFECTPATHLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F703A60)
+#define RPG_GAMECORE_EFFECTPATHLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F703970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectPathList_TypeDefinitionIndex = 16515;
+	inline static constexpr unsigned int EffectPathList_TypeDefinitionIndex = 16946;
 
 	class EffectPathList : public ::RPG::GameCore::JsonConfig
 	{

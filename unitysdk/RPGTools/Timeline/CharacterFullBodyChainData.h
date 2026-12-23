@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERFULLBODYCHAINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A2120)
+#define RPGTOOLS_TIMELINE_CHARACTERFULLBODYCHAINDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD76710)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterFullBodyChainData_TypeDefinitionIndex = 48993;
+	inline static constexpr unsigned int CharacterFullBodyChainData_TypeDefinitionIndex = 49842;
 
 	class CharacterFullBodyChainData : public ::System::Object
 	{

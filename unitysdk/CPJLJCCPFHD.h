@@ -4,11 +4,11 @@
 namespace RPG::Client { class GridFightAdditionalTraitRoleChooseTraitEffect; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CPJLJCCPFHD_CTOR_OFFSET UNITYSDK_OFFSET(0xE624A00)
-#define CPJLJCCPFHD_UPDATEDONE_OFFSET UNITYSDK_OFFSET(0xE6247C0)
-#define CPJLJCCPFHD_UPDATESTART_OFFSET UNITYSDK_OFFSET(0xE6240E0)
+#define CPJLJCCPFHD_CTOR_OFFSET UNITYSDK_OFFSET(0xF307270)
+#define CPJLJCCPFHD_UPDATEDONE_OFFSET UNITYSDK_OFFSET(0xF307030)
+#define CPJLJCCPFHD_UPDATESTART_OFFSET UNITYSDK_OFFSET(0xF306950)
 
-inline static constexpr unsigned int CPJLJCCPFHD_TypeDefinitionIndex = 67144;
+inline static constexpr unsigned int CPJLJCCPFHD_TypeDefinitionIndex = 68336;
 
 	class CPJLJCCPFHD : public ::RPG::Client::GridFightUpdateSummarizer
 	{

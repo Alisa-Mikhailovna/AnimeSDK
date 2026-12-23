@@ -5,14 +5,14 @@ namespace RPG::CustomRP { class VolumetricCloudLayer; }
 namespace RPG::CustomRP { class VolumetricCloudMgr; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE230E0)
-#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE230F0)
-#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1DE22FF0)
-#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_GET_LAYERS_OFFSET UNITYSDK_OFFSET(0x1DE23140)
+#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC8AA40)
+#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC8AA50)
+#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1EC8A950)
+#define RPG_CUSTOMRP_VOLUMETRICCLOUDMGR_GET_LAYERS_OFFSET UNITYSDK_OFFSET(0x1EC8AAA0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int VolumetricCloudMgr_TypeDefinitionIndex = 38664;
+	inline static constexpr unsigned int VolumetricCloudMgr_TypeDefinitionIndex = 39324;
 
 	class VolumetricCloudMgr : public ::System::Object
 	{
@@ -20,7 +20,7 @@ namespace RPG::CustomRP
 		::System::Collections::Generic::List_1<::RPG::CustomRP::VolumetricCloudLayer*>* _layers; // 0x10
 		static ::RPG::CustomRP::VolumetricCloudMgr** StaticGet_s_instance()
 		{
-			return (::RPG::CustomRP::VolumetricCloudMgr**)UnitySDK::FromName("RPG.CustomRP", "VolumetricCloudMgr")->GetStaticField(0x2F6A0);
+			return (::RPG::CustomRP::VolumetricCloudMgr**)UnitySDK::FromName("RPG.CustomRP", "VolumetricCloudMgr")->GetStaticField(0x7790);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int EKnockUpDirection_TypeDefinitionIndex = 43883;
+	inline static constexpr unsigned int EKnockUpDirection_TypeDefinitionIndex = 44541;
 
 	enum class EKnockUpDirection : ::System::Int32
 	{

@@ -8,39 +8,39 @@ namespace MiHoYo::SDK { class SteamDelegate_RegisterCallbackDelegate; }
 namespace MiHoYo::SDK { class SteamDelegate_SetAppIdDelegate; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_STEAMDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1689E0)
-#define MIHOYO_SDK_STEAMDELEGATE_DEDUCT_OFFSET UNITYSDK_OFFSET(0x1D168980)
+#define MIHOYO_SDK_STEAMDELEGATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFB3260)
+#define MIHOYO_SDK_STEAMDELEGATE_DEDUCT_OFFSET UNITYSDK_OFFSET(0x1DFB3200)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SteamDelegate_TypeDefinitionIndex = 7704;
+	inline static constexpr unsigned int SteamDelegate_TypeDefinitionIndex = 7748;
 
 	class SteamDelegate : public ::System::Object
 	{
 	public:
-		static ::MiHoYo::SDK::SteamDelegate_GetNickNameDelegate** StaticGet_GetNickName()
+		static ::MiHoYo::SDK::SteamDelegate_RegisterCallbackDelegate** StaticGet_RegisterCallback()
 		{
-			return (::MiHoYo::SDK::SteamDelegate_GetNickNameDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x2A120);
+			return (::MiHoYo::SDK::SteamDelegate_RegisterCallbackDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x27770);
 		}
 
 		static ::MiHoYo::SDK::SteamDelegate_GetSteamIdDelegate** StaticGet_GetSteamId()
 		{
-			return (::MiHoYo::SDK::SteamDelegate_GetSteamIdDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x2A128);
-		}
-
-		static ::MiHoYo::SDK::SteamDelegate_RegisterCallbackDelegate** StaticGet_RegisterCallback()
-		{
-			return (::MiHoYo::SDK::SteamDelegate_RegisterCallbackDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x2A130);
+			return (::MiHoYo::SDK::SteamDelegate_GetSteamIdDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x27778);
 		}
 
 		static ::MiHoYo::SDK::SteamDelegate_GetTicketDelegate** StaticGet_GetTicket()
 		{
-			return (::MiHoYo::SDK::SteamDelegate_GetTicketDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x2A138);
+			return (::MiHoYo::SDK::SteamDelegate_GetTicketDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x27780);
 		}
 
 		static ::MiHoYo::SDK::SteamDelegate_SetAppIdDelegate** StaticGet_SetAppId()
 		{
-			return (::MiHoYo::SDK::SteamDelegate_SetAppIdDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x2A140);
+			return (::MiHoYo::SDK::SteamDelegate_SetAppIdDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x27788);
+		}
+
+		static ::MiHoYo::SDK::SteamDelegate_GetNickNameDelegate** StaticGet_GetNickName()
+		{
+			return (::MiHoYo::SDK::SteamDelegate_GetNickNameDelegate**)UnitySDK::FromName("MiHoYo.SDK", "SteamDelegate")->GetStaticField(0x27790);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongDropItemType_TypeDefinitionIndex = 17155;
+	inline static constexpr unsigned int PingPongDropItemType_TypeDefinitionIndex = 17770;
 
 	enum class PingPongDropItemType : ::System::Int32
 	{

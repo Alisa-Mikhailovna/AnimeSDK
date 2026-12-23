@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MFPDAKOIOED_TypeDefinitionIndex = 26365;
+inline static constexpr unsigned int MFPDAKOIOED_TypeDefinitionIndex = 27023;
 
 	enum class MFPDAKOIOED : ::System::Int32
 	{

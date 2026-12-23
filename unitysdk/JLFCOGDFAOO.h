@@ -4,17 +4,17 @@
 namespace RPG::Client { class VoracityInvasionFightEntranceData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JLFCOGDFAOO_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA679E0)
-#define JLFCOGDFAOO_FOCBHOFDOIM_OFFSET UNITYSDK_OFFSET(0xBA67720)
+#define JLFCOGDFAOO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC155D10)
+#define JLFCOGDFAOO_FOCBHOFDOIM_OFFSET UNITYSDK_OFFSET(0xC155A50)
 
-inline static constexpr unsigned int JLFCOGDFAOO_TypeDefinitionIndex = 70208;
+inline static constexpr unsigned int JLFCOGDFAOO_TypeDefinitionIndex = 71410;
 
 	class JLFCOGDFAOO : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::UInt32>** StaticGet_FFLIALCHAIO()
 		{
-			return (::Il2CppArray<::System::UInt32>**)UnitySDK::FromName("", "JLFCOGDFAOO")->GetStaticField(0x131D0);
+			return (::Il2CppArray<::System::UInt32>**)UnitySDK::FromName("", "JLFCOGDFAOO")->GetStaticField(0x9D90);
 		}
 
 		static ::System::Void _cctor()

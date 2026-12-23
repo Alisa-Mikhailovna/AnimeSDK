@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MDJMLEAFJIB_LightParam_TypeDefinitionIndex = 48391;
+inline static constexpr unsigned int MDJMLEAFJIB_LightParam_TypeDefinitionIndex = 49237;
 
 	enum class MDJMLEAFJIB_LightParam : ::System::Int32
 	{

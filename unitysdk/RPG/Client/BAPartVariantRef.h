@@ -7,11 +7,11 @@ namespace RPG::Client { class IAssetOperation; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define RPG_CLIENT_BAPARTVARIANTREF_CTOR_OFFSET UNITYSDK_OFFSET(0xD1324B0)
+#define RPG_CLIENT_BAPARTVARIANTREF_CTOR_OFFSET UNITYSDK_OFFSET(0xD9D2AC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BAPartVariantRef_TypeDefinitionIndex = 71475;
+	inline static constexpr unsigned int BAPartVariantRef_TypeDefinitionIndex = 72681;
 
 	class BAPartVariantRef : public ::System::Object
 	{

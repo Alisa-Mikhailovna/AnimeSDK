@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Logging
 {
-	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 83815;
+	inline static constexpr unsigned int ILogger_TypeDefinitionIndex = 85742;
 
 	class ILogger
 	{

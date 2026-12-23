@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/LLJAOGKDNFD.h"
 
-#define IHNMBEJMDKM_CTOR_OFFSET UNITYSDK_OFFSET(0x173DDCA0)
+#define IHNMBEJMDKM_CTOR_OFFSET UNITYSDK_OFFSET(0xBD9A0E0)
 
-inline static constexpr unsigned int IHNMBEJMDKM_TypeDefinitionIndex = 75676;
+inline static constexpr unsigned int IHNMBEJMDKM_TypeDefinitionIndex = 76907;
 
 	class IHNMBEJMDKM : public ::LLJAOGKDNFD
 	{

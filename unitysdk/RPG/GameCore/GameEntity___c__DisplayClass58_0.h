@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 class HIOAMIPNLIN;
 
-#define RPG_GAMECORE_GAMEENTITY___C__DISPLAYCLASS58_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF1A9470)
-#define RPG_GAMECORE_GAMEENTITY___C__DISPLAYCLASS58_0__DEATHRATTLE_B__0_OFFSET UNITYSDK_OFFSET(0xF1A9480)
+#define RPG_GAMECORE_GAMEENTITY___C__DISPLAYCLASS58_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFB263B0)
+#define RPG_GAMECORE_GAMEENTITY___C__DISPLAYCLASS58_0__DEATHRATTLE_B__0_OFFSET UNITYSDK_OFFSET(0xFB283D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameEntity___c__DisplayClass58_0_TypeDefinitionIndex = 54719;
+	inline static constexpr unsigned int GameEntity___c__DisplayClass58_0_TypeDefinitionIndex = 55848;
 
 	class GameEntity___c__DisplayClass58_0 : public ::System::Object
 	{

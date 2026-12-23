@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_RELICRECOMMENDSUITDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE938B70)
-#define RPG_CLIENT_RELICRECOMMENDSUITDATA_GETMATCHPERCENT_OFFSET UNITYSDK_OFFSET(0xE939D90)
-#define RPG_CLIENT_RELICRECOMMENDSUITDATA_ISMATCH_OFFSET UNITYSDK_OFFSET(0xE939890)
+#define RPG_CLIENT_RELICRECOMMENDSUITDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF2AFED0)
+#define RPG_CLIENT_RELICRECOMMENDSUITDATA_GETMATCHPERCENT_OFFSET UNITYSDK_OFFSET(0xF2B1100)
+#define RPG_CLIENT_RELICRECOMMENDSUITDATA_ISMATCH_OFFSET UNITYSDK_OFFSET(0xF2B0C00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RelicRecommendSuitData_TypeDefinitionIndex = 68752;
+	inline static constexpr unsigned int RelicRecommendSuitData_TypeDefinitionIndex = 69953;
 
 	class RelicRecommendSuitData : public ::System::Object
 	{
 	public:
-		::System::UInt32 Percent; // 0x10
-		::System::UInt32 SetID2; // 0x14
+		::System::UInt32 SetID2; // 0x10
+		::System::UInt32 Percent; // 0x14
 		::System::UInt32 SetID1; // 0x18
 		::System::Void _ctor()
 		{

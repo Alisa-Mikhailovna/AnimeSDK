@@ -5,11 +5,11 @@ class MCDFAFDEPBN;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MCDFAFDEPBN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC0DB4A0)
-#define MCDFAFDEPBN_CTOR_OFFSET UNITYSDK_OFFSET(0xC0DB4E0)
-#define MCDFAFDEPBN_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC0DB4F0)
+#define MCDFAFDEPBN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC89E830)
+#define MCDFAFDEPBN_CTOR_OFFSET UNITYSDK_OFFSET(0xC89E870)
+#define MCDFAFDEPBN_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC89E880)
 
-inline static constexpr unsigned int MCDFAFDEPBN_TypeDefinitionIndex = 63969;
+inline static constexpr unsigned int MCDFAFDEPBN_TypeDefinitionIndex = 65146;
 
 	class MCDFAFDEPBN : public ::System::Object
 	{

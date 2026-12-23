@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define JPNACMMAEDC_CTOR_OFFSET UNITYSDK_OFFSET(0xBB4E490)
+#define JPNACMMAEDC_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EA9E0)
 
-inline static constexpr unsigned int JPNACMMAEDC_TypeDefinitionIndex = 58811;
+inline static constexpr unsigned int JPNACMMAEDC_TypeDefinitionIndex = 59942;
 
 	class JPNACMMAEDC : public ::System::Attribute
 	{

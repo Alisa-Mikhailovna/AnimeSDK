@@ -3,32 +3,32 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MuseumPropertyData; }
 
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_CLEARALLDATA_OFFSET UNITYSDK_OFFSET(0xE397F30)
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_CLEARPREVIEWDATA_OFFSET UNITYSDK_OFFSET(0xE397ED0)
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_COPYTO_OFFSET UNITYSDK_OFFSET(0xE397F90)
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE398010)
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_GET_CANUPDATE_OFFSET UNITYSDK_OFFSET(0xE397E80)
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_GET_PREVIEWCURNUM_OFFSET UNITYSDK_OFFSET(0xE397DC0)
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_GET_PREVIEWMAXNUM_OFFSET UNITYSDK_OFFSET(0xE397E20)
-#define RPG_CLIENT_MUSEUMPROPERTYDATA_ISMAX_OFFSET UNITYSDK_OFFSET(0xE38C930)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_CLEARALLDATA_OFFSET UNITYSDK_OFFSET(0xED0BDD0)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_CLEARPREVIEWDATA_OFFSET UNITYSDK_OFFSET(0xED0BD70)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_COPYTO_OFFSET UNITYSDK_OFFSET(0xED0BE30)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xED0BEB0)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_GET_CANUPDATE_OFFSET UNITYSDK_OFFSET(0xED0BD20)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_GET_PREVIEWCURNUM_OFFSET UNITYSDK_OFFSET(0xED0BC60)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_GET_PREVIEWMAXNUM_OFFSET UNITYSDK_OFFSET(0xED0BCC0)
+#define RPG_CLIENT_MUSEUMPROPERTYDATA_ISMAX_OFFSET UNITYSDK_OFFSET(0xED03500)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MuseumPropertyData_TypeDefinitionIndex = 68267;
+	inline static constexpr unsigned int MuseumPropertyData_TypeDefinitionIndex = 69459;
 
 	class MuseumPropertyData : public ::System::Object
 	{
 	public:
-		::System::Boolean IsAddCurNumMinus; // 0x10
-		::System::Boolean IsJustAdd; // 0x11
-		::System::Boolean IsAddMaxNumMinus; // 0x12
-		::System::Boolean IsJustMax; // 0x13
-		::System::UInt32 UpdateCost; // 0x14
-		::System::UInt32 AddCurNum; // 0x18
-		::System::UInt32 MaxNum; // 0x1C
-		::System::UInt32 MaxLevel; // 0x20
-		::System::UInt32 Level; // 0x24
-		::System::UInt32 AddMaxNum; // 0x28
+		::System::UInt32 AddMaxNum; // 0x10
+		::System::UInt32 Level; // 0x14
+		::System::UInt32 MaxNum; // 0x18
+		::System::UInt32 MaxLevel; // 0x1C
+		::System::Boolean IsAddMaxNumMinus; // 0x20
+		::System::Boolean IsJustMax; // 0x21
+		::System::Boolean IsJustAdd; // 0x22
+		::System::Boolean IsAddCurNumMinus; // 0x23
+		::System::UInt32 AddCurNum; // 0x24
+		::System::UInt32 UpdateCost; // 0x28
 		::System::UInt32 CurNum; // 0x2C
 		::System::Void _ctor()
 		{

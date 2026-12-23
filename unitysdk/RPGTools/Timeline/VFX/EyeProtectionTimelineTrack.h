@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_VFX_EYEPROTECTIONTIMELINETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF46EB80)
-#define RPGTOOLS_TIMELINE_VFX_EYEPROTECTIONTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF46EC30)
+#define RPGTOOLS_TIMELINE_VFX_EYEPROTECTIONTIMELINETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFE432B0)
+#define RPGTOOLS_TIMELINE_VFX_EYEPROTECTIONTIMELINETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFE43360)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int EyeProtectionTimelineTrack_TypeDefinitionIndex = 49747;
+	inline static constexpr unsigned int EyeProtectionTimelineTrack_TypeDefinitionIndex = 50609;
 
 	class EyeProtectionTimelineTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

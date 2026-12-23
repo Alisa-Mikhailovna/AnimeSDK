@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CRIWARE_CRIWAREPS4_CTOR_OFFSET UNITYSDK_OFFSET(0x1757BEA0)
-#define CRIWARE_CRIWAREPS4_ISBGMOVERRIDDEN_OFFSET UNITYSDK_OFFSET(0x1757BE90)
+#define CRIWARE_CRIWAREPS4_CTOR_OFFSET UNITYSDK_OFFSET(0x17E758F0)
+#define CRIWARE_CRIWAREPS4_ISBGMOVERRIDDEN_OFFSET UNITYSDK_OFFSET(0x17E758E0)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriWarePS4_TypeDefinitionIndex = 40896;
+	inline static constexpr unsigned int CriWarePS4_TypeDefinitionIndex = 41554;
 
 	class CriWarePS4 : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByHasSelectSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBLMCAHPGBE_CTOR_OFFSET UNITYSDK_OFFSET(0x165BAF20)
-#define FBLMCAHPGBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165BAF50)
+#define FBLMCAHPGBE_CTOR_OFFSET UNITYSDK_OFFSET(0x170D8210)
+#define FBLMCAHPGBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170D8240)
 
-inline static constexpr unsigned int FBLMCAHPGBE_TypeDefinitionIndex = 55085;
+inline static constexpr unsigned int FBLMCAHPGBE_TypeDefinitionIndex = 56214;
 
 	class FBLMCAHPGBE
 	{

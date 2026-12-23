@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityHipplenWorkRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ACTIVITYHIPPLENWORKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5783C0)
-#define RPG_GAMECORE_ACTIVITYHIPPLENWORKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E578050)
+#define RPG_GAMECORE_ACTIVITYHIPPLENWORKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F412DF0)
+#define RPG_GAMECORE_ACTIVITYHIPPLENWORKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F412A80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityHipplenWorkRow_TypeDefinitionIndex = 11688;
+	inline static constexpr unsigned int ActivityHipplenWorkRow_TypeDefinitionIndex = 12051;
 
 	class ActivityHipplenWorkRow : public ::System::Object
 	{
@@ -21,10 +21,10 @@ namespace RPG::GameCore
 		::System::String* WorkIcon; // 0x18
 		::System::UInt32 ID; // 0x20
 		::System::UInt32 Param; // 0x24
-		::RPG::Client::TextID WorkDesc; // 0x28
-		::RPG::GameCore::HipplenWorkType Type; // 0x38
-		::System::UInt32 Cost; // 0x3C
-		::RPG::Client::TextID WorkTitle; // 0x40
+		::RPG::Client::TextID WorkTitle; // 0x28
+		::System::UInt32 Cost; // 0x38
+		::RPG::GameCore::HipplenWorkType Type; // 0x3C
+		::RPG::Client::TextID WorkDesc; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYHIPPLENWORKROW_CTOR_OFFSET))(this);

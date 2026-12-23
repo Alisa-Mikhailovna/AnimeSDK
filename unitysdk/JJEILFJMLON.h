@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 class CJCHKDLALDN;
 
-#define JJEILFJMLON_CTOR_OFFSET UNITYSDK_OFFSET(0x1D881490)
+#define JJEILFJMLON_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6C4880)
 
-inline static constexpr unsigned int JJEILFJMLON_TypeDefinitionIndex = 37205;
+inline static constexpr unsigned int JJEILFJMLON_TypeDefinitionIndex = 37865;
 
 	class JJEILFJMLON : public ::System::Object
 	{
 	public:
-		::CJCHKDLALDN* GEAHEJAKINC; // 0x10
-		::CJCHKDLALDN* AJELILFPLDE; // 0x18
+		::CJCHKDLALDN* AJELILFPLDE; // 0x10
+		::CJCHKDLALDN* GEAHEJAKINC; // 0x18
 		::System::Boolean CCGHKAFINKC; // 0x20
 		::System::Void _ctor()
 		{

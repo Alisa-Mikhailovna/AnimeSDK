@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/HPKACEPPPCA.h"
 
-#define HAOLAFIBPAK_CLEAR_OFFSET UNITYSDK_OFFSET(0x16B23BA0)
-#define HAOLAFIBPAK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B23CA0)
+#define HAOLAFIBPAK_CLEAR_OFFSET UNITYSDK_OFFSET(0x17643D00)
+#define HAOLAFIBPAK_CTOR_OFFSET UNITYSDK_OFFSET(0x17643E10)
 
-inline static constexpr unsigned int HAOLAFIBPAK_TypeDefinitionIndex = 75927;
+inline static constexpr unsigned int HAOLAFIBPAK_TypeDefinitionIndex = 77159;
 
 	class HAOLAFIBPAK : public ::HPKACEPPPCA
 	{

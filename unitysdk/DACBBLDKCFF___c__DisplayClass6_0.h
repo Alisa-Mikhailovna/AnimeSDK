@@ -5,17 +5,17 @@ class DACBBLDKCFF;
 class FKNABMFHPCN;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define DACBBLDKCFF___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE91F240)
-#define DACBBLDKCFF___C__DISPLAYCLASS6_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xE91F470)
-#define DACBBLDKCFF___C__DISPLAYCLASS6_0__CREATE_B__1_OFFSET UNITYSDK_OFFSET(0xE91F4A0)
+#define DACBBLDKCFF___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A6520)
+#define DACBBLDKCFF___C__DISPLAYCLASS6_0__CREATE_B__0_OFFSET UNITYSDK_OFFSET(0xF5A6750)
+#define DACBBLDKCFF___C__DISPLAYCLASS6_0__CREATE_B__1_OFFSET UNITYSDK_OFFSET(0xF5A6780)
 
-inline static constexpr unsigned int DACBBLDKCFF___c__DisplayClass6_0_TypeDefinitionIndex = 82424;
+inline static constexpr unsigned int DACBBLDKCFF___c__DisplayClass6_0_TypeDefinitionIndex = 84334;
 
 	class DACBBLDKCFF___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* sortedExamIDs; // 0x10
-		::DACBBLDKCFF* __4__this; // 0x18
+		::DACBBLDKCFF* __4__this; // 0x10
+		::System::Collections::Generic::IReadOnlyList_1<::System::UInt32>* sortedExamIDs; // 0x18
 		::System::UInt32 currentExamID; // 0x20
 		::System::Void _ctor()
 		{

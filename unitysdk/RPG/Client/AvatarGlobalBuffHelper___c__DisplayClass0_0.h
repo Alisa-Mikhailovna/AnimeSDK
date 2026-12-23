@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class LineUpCharacter; }
 
-#define RPG_CLIENT_AVATARGLOBALBUFFHELPER___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD04D130)
-#define RPG_CLIENT_AVATARGLOBALBUFFHELPER___C__DISPLAYCLASS0_0__GETGLOBALBUFFPROVIDER_B__0_OFFSET UNITYSDK_OFFSET(0xD04DE90)
+#define RPG_CLIENT_AVATARGLOBALBUFFHELPER___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD93D1E0)
+#define RPG_CLIENT_AVATARGLOBALBUFFHELPER___C__DISPLAYCLASS0_0__GETGLOBALBUFFPROVIDER_B__0_OFFSET UNITYSDK_OFFSET(0xD93DF40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarGlobalBuffHelper___c__DisplayClass0_0_TypeDefinitionIndex = 64189;
+	inline static constexpr unsigned int AvatarGlobalBuffHelper___c__DisplayClass0_0_TypeDefinitionIndex = 65367;
 
 	class AvatarGlobalBuffHelper___c__DisplayClass0_0 : public ::System::Object
 	{

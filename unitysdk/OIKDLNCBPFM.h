@@ -3,16 +3,16 @@
 #include "unitysdk/System/Object.h"
 class KAJJEJMHCGD;
 
-#define OIKDLNCBPFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D951750)
+#define OIKDLNCBPFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7951A0)
 
-inline static constexpr unsigned int OIKDLNCBPFM_TypeDefinitionIndex = 38180;
+inline static constexpr unsigned int OIKDLNCBPFM_TypeDefinitionIndex = 38840;
 
 	class OIKDLNCBPFM : public ::System::Object
 	{
 	public:
 		::KAJJEJMHCGD* MAKKJMNDDDN; // 0x10
-		::KAJJEJMHCGD* EBCLHMBBAEH; // 0x18
-		::KAJJEJMHCGD* FCCDPNOPBCK; // 0x20
+		::KAJJEJMHCGD* FCCDPNOPBCK; // 0x18
+		::KAJJEJMHCGD* EBCLHMBBAEH; // 0x20
 		::System::Boolean LFIIDGHBILI; // 0x28
 		::System::Boolean BPKMEOPKBNA; // 0x29
 		::System::Boolean LNMMCAKBCDJ; // 0x2A

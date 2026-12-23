@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetPartySingleDoubleStartOrder_TypeDefinitionIndex = 17717;
+	inline static constexpr unsigned int PetPartySingleDoubleStartOrder_TypeDefinitionIndex = 18337;
 
 	enum class PetPartySingleDoubleStartOrder : ::System::Int32
 	{

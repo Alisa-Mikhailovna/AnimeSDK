@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Compliance::Ftc::DirectPurchase
 {
-	inline static constexpr unsigned int IFtcDirectPurchaseEntry_TypeDefinitionIndex = 77008;
+	inline static constexpr unsigned int IFtcDirectPurchaseEntry_TypeDefinitionIndex = 78252;
 
 	class IFtcDirectPurchaseEntry
 	{

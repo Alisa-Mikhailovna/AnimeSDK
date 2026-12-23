@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DailyActiveConfigRow; }
 
-#define RPG_GAMECORE_DAILYACTIVECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E800250)
-#define RPG_GAMECORE_DAILYACTIVECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7FFC20)
+#define RPG_GAMECORE_DAILYACTIVECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6BFED0)
+#define RPG_GAMECORE_DAILYACTIVECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6BF8A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DailyActiveConfigRow_TypeDefinitionIndex = 13181;
+	inline static constexpr unsigned int DailyActiveConfigRow_TypeDefinitionIndex = 13547;
 
 	class DailyActiveConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 DailyActiveReward; // 0x10
-		::System::UInt32 DailyActivePoint; // 0x14
-		::System::UInt32 Level; // 0x18
+		::System::UInt32 Level; // 0x10
+		::System::UInt32 DailyActiveReward; // 0x14
+		::System::UInt32 DailyActivePoint; // 0x18
 		::System::UInt32 WorldLevel; // 0x1C
 		::System::Void _ctor()
 		{

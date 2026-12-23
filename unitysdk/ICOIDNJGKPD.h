@@ -3,10 +3,10 @@
 #include "unitysdk/GPFEAEOEGFA.h"
 namespace UnityEngine { class GameObject; }
 
-#define ICOIDNJGKPD_CTOR_OFFSET UNITYSDK_OFFSET(0x16E0FB10)
-#define ICOIDNJGKPD_GETTYPEID_OFFSET UNITYSDK_OFFSET(0x16E0FB20)
+#define ICOIDNJGKPD_CTOR_OFFSET UNITYSDK_OFFSET(0x17996D20)
+#define ICOIDNJGKPD_GETTYPEID_OFFSET UNITYSDK_OFFSET(0x17996D30)
 
-inline static constexpr unsigned int ICOIDNJGKPD_TypeDefinitionIndex = 50120;
+inline static constexpr unsigned int ICOIDNJGKPD_TypeDefinitionIndex = 50977;
 
 	class ICOIDNJGKPD : public ::GPFEAEOEGFA
 	{

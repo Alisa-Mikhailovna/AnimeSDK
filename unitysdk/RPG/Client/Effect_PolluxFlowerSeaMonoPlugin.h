@@ -10,12 +10,12 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_EFFECT_POLLUXFLOWERSEAMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD7276D0)
-#define RPG_CLIENT_EFFECT_POLLUXFLOWERSEAMONOPLUGIN_GET_EDITMODE_OFFSET UNITYSDK_OFFSET(0xD7276C0)
+#define RPG_CLIENT_EFFECT_POLLUXFLOWERSEAMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0BE570)
+#define RPG_CLIENT_EFFECT_POLLUXFLOWERSEAMONOPLUGIN_GET_EDITMODE_OFFSET UNITYSDK_OFFSET(0xE0BE560)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_PolluxFlowerSeaMonoPlugin_TypeDefinitionIndex = 72512;
+	inline static constexpr unsigned int Effect_PolluxFlowerSeaMonoPlugin_TypeDefinitionIndex = 73727;
 
 	class Effect_PolluxFlowerSeaMonoPlugin
 	{

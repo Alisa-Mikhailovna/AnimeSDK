@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace RPG::GameCore { class AdventureAttackDetectShapeConfig; }
 
-#define RPG_CLIENT_MONOWOLFBROBOOMPROP_CTOR_OFFSET UNITYSDK_OFFSET(0xE2D2540)
+#define RPG_CLIENT_MONOWOLFBROBOOMPROP_CTOR_OFFSET UNITYSDK_OFFSET(0xEC87370)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoWolfBroBoomProp_TypeDefinitionIndex = 70670;
+	inline static constexpr unsigned int MonoWolfBroBoomProp_TypeDefinitionIndex = 71872;
 
 	class MonoWolfBroBoomProp : public ::UnityEngine::MonoBehaviour
 	{

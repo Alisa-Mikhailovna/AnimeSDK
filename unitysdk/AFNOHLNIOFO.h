@@ -3,10 +3,10 @@
 class NMGMHOOOPBF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define AFNOHLNIOFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD5CE7B0)
-#define AFNOHLNIOFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5CE7E0)
+#define AFNOHLNIOFO_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB8B50)
+#define AFNOHLNIOFO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAB8B80)
 
-inline static constexpr unsigned int AFNOHLNIOFO_TypeDefinitionIndex = 54460;
+inline static constexpr unsigned int AFNOHLNIOFO_TypeDefinitionIndex = 55589;
 
 	class AFNOHLNIOFO
 	{

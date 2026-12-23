@@ -5,7 +5,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int RimLightParameter_TypeDefinitionIndex = 49481;
+	inline static constexpr unsigned int RimLightParameter_TypeDefinitionIndex = 50342;
 
 	struct alignas(4) RimLightParameter
 	{

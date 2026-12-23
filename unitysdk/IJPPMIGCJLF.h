@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class DFGLKHAAGJB;
 
-#define IJPPMIGCJLF_CTOR_OFFSET UNITYSDK_OFFSET(0x17453FE0)
+#define IJPPMIGCJLF_CTOR_OFFSET UNITYSDK_OFFSET(0xBE228F0)
 
-inline static constexpr unsigned int IJPPMIGCJLF_TypeDefinitionIndex = 81794;
+inline static constexpr unsigned int IJPPMIGCJLF_TypeDefinitionIndex = 83699;
 
 	class IJPPMIGCJLF : public ::System::Object
 	{

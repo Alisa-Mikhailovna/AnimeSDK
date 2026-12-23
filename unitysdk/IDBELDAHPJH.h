@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowRubbingUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IDBELDAHPJH_CTOR_OFFSET UNITYSDK_OFFSET(0x16E16050)
-#define IDBELDAHPJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E16080)
+#define IDBELDAHPJH_CTOR_OFFSET UNITYSDK_OFFSET(0x1799D2C0)
+#define IDBELDAHPJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1799D2F0)
 
-inline static constexpr unsigned int IDBELDAHPJH_TypeDefinitionIndex = 54447;
+inline static constexpr unsigned int IDBELDAHPJH_TypeDefinitionIndex = 55576;
 
 	class IDBELDAHPJH
 	{

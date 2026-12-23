@@ -8,20 +8,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTraitEquipEffectConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPEFFECTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95ABB0)
-#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPEFFECTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95A940)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPEFFECTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8347F0)
+#define RPG_GAMECORE_GRIDFIGHTTRAITEQUIPEFFECTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F834580)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitEquipEffectConfigRow_TypeDefinitionIndex = 13843;
+	inline static constexpr unsigned int GridFightTraitEquipEffectConfigRow_TypeDefinitionIndex = 14209;
 
 	class GridFightTraitEquipEffectConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x10
-		::System::String* JsonPath; // 0x18
-		::RPG::GameCore::GridFightTraitEquipType EquipType; // 0x20
-		::System::UInt32 ID; // 0x24
+		::System::String* JsonPath; // 0x10
+		::Il2CppArray<::RPG::GameCore::FixPoint>* EffectParamList; // 0x18
+		::System::UInt32 ID; // 0x20
+		::RPG::GameCore::GridFightTraitEquipType EquipType; // 0x24
 		::RPG::Client::TextID ExtraDesc; // 0x28
 		::System::Void _ctor()
 		{

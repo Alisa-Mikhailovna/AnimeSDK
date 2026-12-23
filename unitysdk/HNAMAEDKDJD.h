@@ -6,10 +6,10 @@ class EEBDFMJEMBM;
 namespace RPG::Client::PixAir { class PixAirEquipItemChangeInfo; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HNAMAEDKDJD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16D2C760)
-#define HNAMAEDKDJD_CTOR_OFFSET UNITYSDK_OFFSET(0x16D2C840)
+#define HNAMAEDKDJD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1786A4A0)
+#define HNAMAEDKDJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1786A580)
 
-inline static constexpr unsigned int HNAMAEDKDJD_TypeDefinitionIndex = 82053;
+inline static constexpr unsigned int HNAMAEDKDJD_TypeDefinitionIndex = 83964;
 
 	class HNAMAEDKDJD : public ::System::Object
 	{

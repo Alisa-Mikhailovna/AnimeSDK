@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueGableRarity_TypeDefinitionIndex = 69170;
+	inline static constexpr unsigned int RogueGableRarity_TypeDefinitionIndex = 70371;
 
 	enum class RogueGableRarity : ::System::Int32
 	{

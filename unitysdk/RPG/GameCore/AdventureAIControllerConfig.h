@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdventureAIControllerConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENTUREAICONTROLLERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C5080)
-#define RPG_GAMECORE_ADVENTUREAICONTROLLERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C4D00)
+#define RPG_GAMECORE_ADVENTUREAICONTROLLERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F470B70)
+#define RPG_GAMECORE_ADVENTUREAICONTROLLERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4707F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureAIControllerConfig_TypeDefinitionIndex = 17602;
+	inline static constexpr unsigned int AdventureAIControllerConfig_TypeDefinitionIndex = 18221;
 
 	class AdventureAIControllerConfig : public ::RPG::GameCore::JsonConfig
 	{

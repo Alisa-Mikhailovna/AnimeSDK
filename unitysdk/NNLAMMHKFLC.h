@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define NNLAMMHKFLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E441920)
+#define NNLAMMHKFLC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2D8350)
 
-inline static constexpr unsigned int NNLAMMHKFLC_TypeDefinitionIndex = 25468;
+inline static constexpr unsigned int NNLAMMHKFLC_TypeDefinitionIndex = 26126;
 
 	class NNLAMMHKFLC : public ::System::Attribute
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define AGLBBJOEJME_CTOR_OFFSET UNITYSDK_OFFSET(0xF12E930)
+#define AGLBBJOEJME_CTOR_OFFSET UNITYSDK_OFFSET(0xF5759B0)
 
-inline static constexpr unsigned int AGLBBJOEJME_TypeDefinitionIndex = 48322;
+inline static constexpr unsigned int AGLBBJOEJME_TypeDefinitionIndex = 49168;
 
 	class AGLBBJOEJME : public ::System::Object
 	{

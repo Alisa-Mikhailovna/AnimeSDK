@@ -4,18 +4,18 @@
 class CAEFBGAFKHD;
 namespace System { class Object; }
 
-#define CAEFBGAFKHD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F319590)
-#define CAEFBGAFKHD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3195D0)
-#define CAEFBGAFKHD___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F3195E0)
+#define CAEFBGAFKHD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201E4CD0)
+#define CAEFBGAFKHD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201E4D10)
+#define CAEFBGAFKHD___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x201E4D20)
 
-inline static constexpr unsigned int CAEFBGAFKHD___c_TypeDefinitionIndex = 34374;
+inline static constexpr unsigned int CAEFBGAFKHD___c_TypeDefinitionIndex = 35132;
 
 	class CAEFBGAFKHD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57A80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D800);
 		}
 
 		static ::System::Void _cctor()

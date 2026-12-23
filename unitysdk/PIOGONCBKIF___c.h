@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PIOGONCBKIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB9D390)
-#define PIOGONCBKIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCB9D3D0)
-#define PIOGONCBKIF___C__SETUPVIEW_B__5_1_OFFSET UNITYSDK_OFFSET(0xCB9D3E0)
+#define PIOGONCBKIF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3BA700)
+#define PIOGONCBKIF___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3BA740)
+#define PIOGONCBKIF___C__SETUPVIEW_B__5_1_OFFSET UNITYSDK_OFFSET(0xD3BA750)
 
-inline static constexpr unsigned int PIOGONCBKIF___c_TypeDefinitionIndex = 73308;
+inline static constexpr unsigned int PIOGONCBKIF___c_TypeDefinitionIndex = 74519;
 
 	class PIOGONCBKIF___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::GameCore::FixPoint, ::System::Object*>** StaticGet___9__5_1()
 		{
-			return (::System::Func_2<::RPG::GameCore::FixPoint, ::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71EE0);
+			return (::System::Func_2<::RPG::GameCore::FixPoint, ::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78CA0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71EE8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78CA8);
 		}
 
 		static ::System::Void _cctor()

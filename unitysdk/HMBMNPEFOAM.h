@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LDMBNFAMCOI;
 
-#define HMBMNPEFOAM_CTOR_OFFSET UNITYSDK_OFFSET(0x16CD5400)
+#define HMBMNPEFOAM_CTOR_OFFSET UNITYSDK_OFFSET(0x17852930)
 
-inline static constexpr unsigned int HMBMNPEFOAM_TypeDefinitionIndex = 83343;
+inline static constexpr unsigned int HMBMNPEFOAM_TypeDefinitionIndex = 85270;
 
 	class HMBMNPEFOAM : public ::System::Object
 	{

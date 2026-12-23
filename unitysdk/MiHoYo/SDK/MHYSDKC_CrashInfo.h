@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_CrashInfo_TypeDefinitionIndex = 47251;
+	inline static constexpr unsigned int MHYSDKC_CrashInfo_TypeDefinitionIndex = 48080;
 
 	class MHYSDKC_CrashInfo : public ::System::Object
 	{

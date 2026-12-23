@@ -3,10 +3,10 @@
 class CANBAEOKAJD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KGMNCLLJKGB_CTOR_OFFSET UNITYSDK_OFFSET(0xBC891A0)
-#define KGMNCLLJKGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC891D0)
+#define KGMNCLLJKGB_CTOR_OFFSET UNITYSDK_OFFSET(0xC37A030)
+#define KGMNCLLJKGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC37A060)
 
-inline static constexpr unsigned int KGMNCLLJKGB_TypeDefinitionIndex = 56935;
+inline static constexpr unsigned int KGMNCLLJKGB_TypeDefinitionIndex = 58064;
 
 	class KGMNCLLJKGB
 	{

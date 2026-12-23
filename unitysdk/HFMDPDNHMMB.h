@@ -3,9 +3,9 @@
 #include "unitysdk/Entitas/Systems.h"
 class JNHEPGLMAFE;
 
-#define HFMDPDNHMMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E69F0)
+#define HFMDPDNHMMB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E629A10)
 
-inline static constexpr unsigned int HFMDPDNHMMB_TypeDefinitionIndex = 38122;
+inline static constexpr unsigned int HFMDPDNHMMB_TypeDefinitionIndex = 38782;
 
 	class HFMDPDNHMMB : public ::Entitas::Systems
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Playables/PlayableBinding.h"
 class EKAFJOGBCFA;
 
-#define DDHEIHMPJKE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE20870)
-#define DDHEIHMPJKE___C__DISPLAYCLASS12_0___ONTIMELINEBIND_B__0_OFFSET UNITYSDK_OFFSET(0xEE20880)
+#define DDHEIHMPJKE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFB65620)
+#define DDHEIHMPJKE___C__DISPLAYCLASS12_0___ONTIMELINEBIND_B__0_OFFSET UNITYSDK_OFFSET(0xFB65630)
 
-inline static constexpr unsigned int DDHEIHMPJKE___c__DisplayClass12_0_TypeDefinitionIndex = 59191;
+inline static constexpr unsigned int DDHEIHMPJKE___c__DisplayClass12_0_TypeDefinitionIndex = 60323;
 
 	class DDHEIHMPJKE___c__DisplayClass12_0 : public ::System::Object
 	{

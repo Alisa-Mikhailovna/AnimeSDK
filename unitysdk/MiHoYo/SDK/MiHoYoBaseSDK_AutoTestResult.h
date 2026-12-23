@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_MIHOYOBASESDK_AUTOTESTRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xB624E30)
+#define MIHOYO_SDK_MIHOYOBASESDK_AUTOTESTRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xB9609C0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoBaseSDK_AutoTestResult_TypeDefinitionIndex = 47293;
+	inline static constexpr unsigned int MiHoYoBaseSDK_AutoTestResult_TypeDefinitionIndex = 48125;
 
 	class MiHoYoBaseSDK_AutoTestResult : public ::System::Object
 	{

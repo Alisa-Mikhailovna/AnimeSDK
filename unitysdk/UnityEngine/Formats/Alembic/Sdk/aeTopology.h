@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int aeTopology_TypeDefinitionIndex = 46810;
+	inline static constexpr unsigned int aeTopology_TypeDefinitionIndex = 47638;
 
 	enum class aeTopology : ::System::Int32
 	{

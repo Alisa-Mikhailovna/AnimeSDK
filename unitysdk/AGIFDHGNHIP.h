@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class ChenLingFesAbilityConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AGIFDHGNHIP_CTOR_OFFSET UNITYSDK_OFFSET(0xD5E9FB0)
-#define AGIFDHGNHIP_GET_TASKCONTEXT_OFFSET UNITYSDK_OFFSET(0xD5E9FC0)
-#define AGIFDHGNHIP_SET_TASKCONTEXT_OFFSET UNITYSDK_OFFSET(0xD5E9FD0)
+#define AGIFDHGNHIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF568900)
+#define AGIFDHGNHIP_GET_TASKCONTEXT_OFFSET UNITYSDK_OFFSET(0xF568910)
+#define AGIFDHGNHIP_SET_TASKCONTEXT_OFFSET UNITYSDK_OFFSET(0xF568920)
 
-inline static constexpr unsigned int AGIFDHGNHIP_TypeDefinitionIndex = 80445;
+inline static constexpr unsigned int AGIFDHGNHIP_TypeDefinitionIndex = 82026;
 
 	class AGIFDHGNHIP : public ::System::Object
 	{

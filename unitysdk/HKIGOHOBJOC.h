@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightGameRefData; }
 
-#define HKIGOHOBJOC_CTOR_OFFSET UNITYSDK_OFFSET(0x16C9B8E0)
-#define HKIGOHOBJOC_MJDOBHGFEFP_OFFSET UNITYSDK_OFFSET(0x16C9BAF0)
+#define HKIGOHOBJOC_CTOR_OFFSET UNITYSDK_OFFSET(0x17818AE0)
+#define HKIGOHOBJOC_MJDOBHGFEFP_OFFSET UNITYSDK_OFFSET(0x17818CF0)
 
-inline static constexpr unsigned int HKIGOHOBJOC_TypeDefinitionIndex = 66298;
+inline static constexpr unsigned int HKIGOHOBJOC_TypeDefinitionIndex = 67486;
 
 	class HKIGOHOBJOC : public ::System::Object
 	{

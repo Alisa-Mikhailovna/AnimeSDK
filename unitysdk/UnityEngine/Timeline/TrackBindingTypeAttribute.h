@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Timeline/TrackBindingFlags.h"
 namespace System { class Type; }
 
-#define UNITYENGINE_TIMELINE_TRACKBINDINGTYPEATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20658D10)
-#define UNITYENGINE_TIMELINE_TRACKBINDINGTYPEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20658D00)
+#define UNITYENGINE_TIMELINE_TRACKBINDINGTYPEATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21550620)
+#define UNITYENGINE_TIMELINE_TRACKBINDINGTYPEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21550610)
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int TrackBindingTypeAttribute_TypeDefinitionIndex = 39789;
+	inline static constexpr unsigned int TrackBindingTypeAttribute_TypeDefinitionIndex = 40448;
 
 	class TrackBindingTypeAttribute : public ::System::Attribute
 	{

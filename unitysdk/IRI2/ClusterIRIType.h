@@ -7,7 +7,7 @@ namespace UnityEngine { class Texture2D; }
 
 namespace IRI2
 {
-	inline static constexpr unsigned int ClusterIRIType_TypeDefinitionIndex = 50741;
+	inline static constexpr unsigned int ClusterIRIType_TypeDefinitionIndex = 51598;
 
 	struct alignas(8) ClusterIRIType
 	{

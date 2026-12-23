@@ -4,9 +4,9 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Func_1; }
 
-#define GMGGBIBGMLE_CTOR_OFFSET UNITYSDK_OFFSET(0x16A53A30)
+#define GMGGBIBGMLE_CTOR_OFFSET UNITYSDK_OFFSET(0x17570C60)
 
-inline static constexpr unsigned int GMGGBIBGMLE_TypeDefinitionIndex = 70501;
+inline static constexpr unsigned int GMGGBIBGMLE_TypeDefinitionIndex = 71703;
 
 	class GMGGBIBGMLE : public ::System::Object
 	{

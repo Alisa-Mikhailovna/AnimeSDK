@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetIsStanceWeakForCurrentSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KJPGIIBNFOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBCF7760)
-#define KJPGIIBNFOJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBCF7790)
+#define KJPGIIBNFOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F4270)
+#define KJPGIIBNFOJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3F42A0)
 
-inline static constexpr unsigned int KJPGIIBNFOJ_TypeDefinitionIndex = 55889;
+inline static constexpr unsigned int KJPGIIBNFOJ_TypeDefinitionIndex = 57018;
 
 	class KJPGIIBNFOJ
 	{

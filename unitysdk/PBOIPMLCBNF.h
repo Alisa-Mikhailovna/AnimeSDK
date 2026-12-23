@@ -5,20 +5,20 @@ namespace RPG::GameCore { class BattlePlayTalk; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define PBOIPMLCBNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC8FB270)
-#define PBOIPMLCBNF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC8FB280)
-#define PBOIPMLCBNF_GANACOCPDLF_OFFSET UNITYSDK_OFFSET(0xC8FB4D0)
-#define PBOIPMLCBNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8FB340)
-#define PBOIPMLCBNF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC8FB420)
-#define PBOIPMLCBNF_TICK_OFFSET UNITYSDK_OFFSET(0xC8FB470)
+#define PBOIPMLCBNF_CTOR_OFFSET UNITYSDK_OFFSET(0xD10A5F0)
+#define PBOIPMLCBNF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD10A600)
+#define PBOIPMLCBNF_GANACOCPDLF_OFFSET UNITYSDK_OFFSET(0xD10A850)
+#define PBOIPMLCBNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD10A6C0)
+#define PBOIPMLCBNF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD10A7A0)
+#define PBOIPMLCBNF_TICK_OFFSET UNITYSDK_OFFSET(0xD10A7F0)
 
-inline static constexpr unsigned int PBOIPMLCBNF_TypeDefinitionIndex = 59192;
+inline static constexpr unsigned int PBOIPMLCBNF_TypeDefinitionIndex = 60324;
 
 	class PBOIPMLCBNF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::BattlePlayTalk* EJJEEJENLDA; // 0x18
-		::RPG::GameCore::TaskContext* APKCDIIEJLO; // 0x20
+		::RPG::GameCore::TaskContext* APKCDIIEJLO; // 0x18
+		::RPG::GameCore::BattlePlayTalk* EJJEEJENLDA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::BattlePlayTalk* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::BattlePlayTalk*))((::PBYTE)hIl2Cpp + PBOIPMLCBNF_CTOR_OFFSET))(this, a1, a2);

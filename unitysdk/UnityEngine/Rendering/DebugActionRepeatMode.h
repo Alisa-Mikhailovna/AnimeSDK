@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugActionRepeatMode_TypeDefinitionIndex = 36443;
+	inline static constexpr unsigned int DebugActionRepeatMode_TypeDefinitionIndex = 37201;
 
 	enum class DebugActionRepeatMode : ::System::Int32
 	{

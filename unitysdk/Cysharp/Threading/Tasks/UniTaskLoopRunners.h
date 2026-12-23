@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTaskLoopRunners_TypeDefinitionIndex = 39104;
+	inline static constexpr unsigned int UniTaskLoopRunners_TypeDefinitionIndex = 39763;
 
 	class UniTaskLoopRunners : public ::System::Object
 	{

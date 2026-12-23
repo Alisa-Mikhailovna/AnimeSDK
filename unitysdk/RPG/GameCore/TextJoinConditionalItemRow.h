@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TextJoinConditionalItemRow; }
 
-#define RPG_GAMECORE_TEXTJOINCONDITIONALITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE310C0)
-#define RPG_GAMECORE_TEXTJOINCONDITIONALITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE30F00)
+#define RPG_GAMECORE_TEXTJOINCONDITIONALITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCDB0C0)
+#define RPG_GAMECORE_TEXTJOINCONDITIONALITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCDAF00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TextJoinConditionalItemRow_TypeDefinitionIndex = 15441;
+	inline static constexpr unsigned int TextJoinConditionalItemRow_TypeDefinitionIndex = 15811;
 
 	class TextJoinConditionalItemRow : public ::System::Object
 	{

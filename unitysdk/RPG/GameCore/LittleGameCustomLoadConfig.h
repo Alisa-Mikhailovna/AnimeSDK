@@ -10,13 +10,13 @@ namespace RPG::GameCore { class LittleGameDynamicVar; }
 namespace RPG::GameCore { class LittleGameLevelVarCondition; }
 namespace RPG::GameCore { class LittleGameSubMissionCondition; }
 
-#define RPG_GAMECORE_LITTLEGAMECUSTOMLOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA20B00)
-#define RPG_GAMECORE_LITTLEGAMECUSTOMLOADCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA20B40)
-#define RPG_GAMECORE_LITTLEGAMECUSTOMLOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA20960)
+#define RPG_GAMECORE_LITTLEGAMECUSTOMLOADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8CAFB0)
+#define RPG_GAMECORE_LITTLEGAMECUSTOMLOADCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8CAFF0)
+#define RPG_GAMECORE_LITTLEGAMECUSTOMLOADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CAE10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameCustomLoadConfig_TypeDefinitionIndex = 19031;
+	inline static constexpr unsigned int LittleGameCustomLoadConfig_TypeDefinitionIndex = 19651;
 
 	class LittleGameCustomLoadConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

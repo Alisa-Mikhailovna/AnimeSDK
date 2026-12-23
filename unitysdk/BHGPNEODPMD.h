@@ -4,17 +4,17 @@
 #include "unitysdk/System/RuntimeTypeHandle.h"
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BHGPNEODPMD_CCTOR_OFFSET UNITYSDK_OFFSET(0xBB32070)
-#define BHGPNEODPMD_DKLLOMMLDJB_OFFSET UNITYSDK_OFFSET(0xBB43C70)
+#define BHGPNEODPMD_CCTOR_OFFSET UNITYSDK_OFFSET(0xC522E70)
+#define BHGPNEODPMD_DKLLOMMLDJB_OFFSET UNITYSDK_OFFSET(0xC534D40)
 
-inline static constexpr unsigned int BHGPNEODPMD_TypeDefinitionIndex = 60570;
+inline static constexpr unsigned int BHGPNEODPMD_TypeDefinitionIndex = 61706;
 
 	class BHGPNEODPMD : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::System::UInt16>** StaticGet_EPFCOLIMEMM()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::System::UInt16>**)UnitySDK::FromName("", "BHGPNEODPMD")->GetStaticField(0xE3A0);
+			return (::System::Collections::Generic::Dictionary_2<::System::RuntimeTypeHandle, ::System::UInt16>**)UnitySDK::FromName("", "BHGPNEODPMD")->GetStaticField(0x1BAF0);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int POIDGGOOMHO_DisplayIntent_TypeDefinitionIndex = 83012;
+inline static constexpr unsigned int POIDGGOOMHO_DisplayIntent_TypeDefinitionIndex = 84920;
 
 	enum class POIDGGOOMHO_DisplayIntent : ::System::Int32
 	{

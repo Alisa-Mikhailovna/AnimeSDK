@@ -6,16 +6,16 @@ class EDGNLGIJLOJ;
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BABICHJDNNH___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16CDA120)
-#define BABICHJDNNH___C__DISPLAYCLASS23_0___REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x16CDA200)
+#define BABICHJDNNH___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x176B5A70)
+#define BABICHJDNNH___C__DISPLAYCLASS23_0___REFRESHVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x176B5B50)
 
-inline static constexpr unsigned int BABICHJDNNH___c__DisplayClass23_0_TypeDefinitionIndex = 74404;
+inline static constexpr unsigned int BABICHJDNNH___c__DisplayClass23_0_TypeDefinitionIndex = 75615;
 
 	class BABICHJDNNH___c__DisplayClass23_0 : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* displayDataList; // 0x10
-		::BABICHJDNNH* __4__this; // 0x18
+		::BABICHJDNNH* __4__this; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* displayDataList; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BABICHJDNNH___C__DISPLAYCLASS23_0_CTOR_OFFSET))(this);

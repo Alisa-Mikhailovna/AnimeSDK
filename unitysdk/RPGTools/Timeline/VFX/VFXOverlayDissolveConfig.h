@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_VFX_VFXOVERLAYDISSOLVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF474C30)
+#define RPGTOOLS_TIMELINE_VFX_VFXOVERLAYDISSOLVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFE49370)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int VFXOverlayDissolveConfig_TypeDefinitionIndex = 49715;
+	inline static constexpr unsigned int VFXOverlayDissolveConfig_TypeDefinitionIndex = 50577;
 
 	class VFXOverlayDissolveConfig : public ::System::Object
 	{

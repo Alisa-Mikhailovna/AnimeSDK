@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateLevelParamType_TypeDefinitionIndex = 10553;
+	inline static constexpr unsigned int FateLevelParamType_TypeDefinitionIndex = 10844;
 
 	enum class FateLevelParamType : ::System::Int32
 	{

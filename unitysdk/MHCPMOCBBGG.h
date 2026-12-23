@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class ChangeCharacterConfigParamClientOnly; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MHCPMOCBBGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E3A90)
-#define MHCPMOCBBGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1E3AC0)
+#define MHCPMOCBBGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC96BEE0)
+#define MHCPMOCBBGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC96BF10)
 
-inline static constexpr unsigned int MHCPMOCBBGG_TypeDefinitionIndex = 56087;
+inline static constexpr unsigned int MHCPMOCBBGG_TypeDefinitionIndex = 57216;
 
 	class MHCPMOCBBGG : public ::IMFMODIMICL
 	{

@@ -4,11 +4,11 @@ namespace RPG::Client { class RogueTournCollectionInfo; }
 namespace RPG::GameCore { class ByIsRogueTournCollectionDisplayingCollection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ANCNLKINIJG_CTOR_OFFSET UNITYSDK_OFFSET(0x166FAEC0)
-#define ANCNLKINIJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x166FAEF0)
-#define ANCNLKINIJG_OMJDPKMFKOA_OFFSET UNITYSDK_OFFSET(0x166FB310)
+#define ANCNLKINIJG_CTOR_OFFSET UNITYSDK_OFFSET(0x170AF1B0)
+#define ANCNLKINIJG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170AF1E0)
+#define ANCNLKINIJG_OMJDPKMFKOA_OFFSET UNITYSDK_OFFSET(0x170AF600)
 
-inline static constexpr unsigned int ANCNLKINIJG_TypeDefinitionIndex = 59223;
+inline static constexpr unsigned int ANCNLKINIJG_TypeDefinitionIndex = 60355;
 
 	class ANCNLKINIJG
 	{

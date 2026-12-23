@@ -5,11 +5,11 @@
 namespace RPG::GameCore { class ExpeditionBattleFlowStateConfig; }
 namespace System { class String; }
 
-#define EOLPGHDBJNF_CTOR_OFFSET UNITYSDK_OFFSET(0x164D7D80)
-#define EOLPGHDBJNF_EKBGBBACMFL_OFFSET UNITYSDK_OFFSET(0x164D7C20)
-#define EOLPGHDBJNF_KPOBDDBABJG_OFFSET UNITYSDK_OFFSET(0x164D7BB0)
+#define EOLPGHDBJNF_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA82F0)
+#define EOLPGHDBJNF_EKBGBBACMFL_OFFSET UNITYSDK_OFFSET(0x16FA81C0)
+#define EOLPGHDBJNF_KPOBDDBABJG_OFFSET UNITYSDK_OFFSET(0x16FA8150)
 
-inline static constexpr unsigned int EOLPGHDBJNF_TypeDefinitionIndex = 65316;
+inline static constexpr unsigned int EOLPGHDBJNF_TypeDefinitionIndex = 66500;
 
 	class EOLPGHDBJNF : public ::System::Object
 	{

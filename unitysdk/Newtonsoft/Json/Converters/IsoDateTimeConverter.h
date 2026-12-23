@@ -10,20 +10,20 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System::Globalization { class CultureInfo; }
 
-#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D502F90)
-#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_GET_CULTURE_OFFSET UNITYSDK_OFFSET(0x1D5020F0)
-#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_READJSON_OFFSET UNITYSDK_OFFSET(0x1D502570)
-#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_WRITEJSON_OFFSET UNITYSDK_OFFSET(0x1D502180)
+#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E342000)
+#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_GET_CULTURE_OFFSET UNITYSDK_OFFSET(0x1E3410F0)
+#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_READJSON_OFFSET UNITYSDK_OFFSET(0x1E3415E0)
+#define NEWTONSOFT_JSON_CONVERTERS_ISODATETIMECONVERTER_WRITEJSON_OFFSET UNITYSDK_OFFSET(0x1E341180)
 
 namespace Newtonsoft::Json::Converters
 {
-	inline static constexpr unsigned int IsoDateTimeConverter_TypeDefinitionIndex = 9831;
+	inline static constexpr unsigned int IsoDateTimeConverter_TypeDefinitionIndex = 9960;
 
 	class IsoDateTimeConverter : public ::Newtonsoft::Json::Converters::DateTimeConverterBase
 	{
 	public:
-		::System::String* _dateTimeFormat; // 0x10
-		::System::Globalization::CultureInfo* _culture; // 0x18
+		::System::Globalization::CultureInfo* _culture; // 0x10
+		::System::String* _dateTimeFormat; // 0x18
 		::System::Globalization::DateTimeStyles _dateTimeStyles; // 0x20
 		::System::Void _ctor()
 		{

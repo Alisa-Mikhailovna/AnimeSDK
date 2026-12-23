@@ -6,9 +6,9 @@ class DNFFEFPKDPC;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define JLIBDADBIGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD70FC0)
+#define JLIBDADBIGL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE9EA0)
 
-inline static constexpr unsigned int JLIBDADBIGL_TypeDefinitionIndex = 44157;
+inline static constexpr unsigned int JLIBDADBIGL_TypeDefinitionIndex = 44815;
 
 	class JLIBDADBIGL : public ::System::Object
 	{

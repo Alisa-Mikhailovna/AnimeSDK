@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelHoyoTagOverrideMode_TypeDefinitionIndex = 17372;
+	inline static constexpr unsigned int LevelHoyoTagOverrideMode_TypeDefinitionIndex = 17989;
 
 	enum class LevelHoyoTagOverrideMode : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class NOEGOMIJDAH;
 namespace System { class Object; }
 
-#define NOEGOMIJDAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F07D670)
-#define NOEGOMIJDAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F07D6B0)
-#define NOEGOMIJDAH___C___CCTOR_B__37_0_OFFSET UNITYSDK_OFFSET(0x1F07D6C0)
+#define NOEGOMIJDAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF40CA0)
+#define NOEGOMIJDAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF40CE0)
+#define NOEGOMIJDAH___C___CCTOR_B__37_0_OFFSET UNITYSDK_OFFSET(0x1FF40CF0)
 
-inline static constexpr unsigned int NOEGOMIJDAH___c_TypeDefinitionIndex = 26536;
+inline static constexpr unsigned int NOEGOMIJDAH___c_TypeDefinitionIndex = 27194;
 
 	class NOEGOMIJDAH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x725F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5EBB0);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class IHGLPGLPDFF;
 namespace System { class Object; }
 
-#define IHGLPGLPDFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F97E9E0)
-#define IHGLPGLPDFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F97EA20)
-#define IHGLPGLPDFF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F97EA30)
+#define IHGLPGLPDFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20855650)
+#define IHGLPGLPDFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20855690)
+#define IHGLPGLPDFF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x208556A0)
 
-inline static constexpr unsigned int IHGLPGLPDFF___c_TypeDefinitionIndex = 32176;
+inline static constexpr unsigned int IHGLPGLPDFF___c_TypeDefinitionIndex = 32934;
 
 	class IHGLPGLPDFF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4C510);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33160);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class JDBJBNPMLNH;
 
-#define ICDMMENPNCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCBF90)
+#define ICDMMENPNCK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3E5E0)
 
-inline static constexpr unsigned int ICDMMENPNCK_TypeDefinitionIndex = 44168;
+inline static constexpr unsigned int ICDMMENPNCK_TypeDefinitionIndex = 44826;
 
 	class ICDMMENPNCK : public ::System::Object
 	{

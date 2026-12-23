@@ -3,7 +3,7 @@
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatPVPMode_TypeDefinitionIndex = 78470;
+	inline static constexpr unsigned int DiceCombatPVPMode_TypeDefinitionIndex = 79715;
 
 	enum class DiceCombatPVPMode : ::System::Int32
 	{

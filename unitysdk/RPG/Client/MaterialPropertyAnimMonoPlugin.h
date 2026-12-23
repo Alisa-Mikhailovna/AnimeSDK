@@ -4,12 +4,12 @@
 namespace RPG::Client { class MaterialPropertyAnimBehavior_MaterialPropertyContent; }
 namespace System { class String; }
 
-#define RPG_CLIENT_MATERIALPROPERTYANIMMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE028AA0)
-#define RPG_CLIENT_MATERIALPROPERTYANIMMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE028A50)
+#define RPG_CLIENT_MATERIALPROPERTYANIMMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE9E9F20)
+#define RPG_CLIENT_MATERIALPROPERTYANIMMONOPLUGIN_GETTICKLODTEMPLATENAME_OFFSET UNITYSDK_OFFSET(0xE9E9ED0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialPropertyAnimMonoPlugin_TypeDefinitionIndex = 72701;
+	inline static constexpr unsigned int MaterialPropertyAnimMonoPlugin_TypeDefinitionIndex = 73916;
 
 	class MaterialPropertyAnimMonoPlugin
 	{

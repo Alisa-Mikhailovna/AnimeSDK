@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class CEKGGHILKPC;
 
-#define MMIEDEIIAND___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC28C730)
-#define MMIEDEIIAND___C__DISPLAYCLASS5_0___QUERYBYOWNERTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xC28C920)
+#define MMIEDEIIAND___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCA1E950)
+#define MMIEDEIIAND___C__DISPLAYCLASS5_0___QUERYBYOWNERTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xCA1EB40)
 
-inline static constexpr unsigned int MMIEDEIIAND___c__DisplayClass5_0_TypeDefinitionIndex = 84002;
+inline static constexpr unsigned int MMIEDEIIAND___c__DisplayClass5_0_TypeDefinitionIndex = 85929;
 
 	class MMIEDEIIAND___c__DisplayClass5_0 : public ::System::Object
 	{

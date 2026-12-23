@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/TextCore/LowLevel/GlyphValueRecord.h"
 
-#define TMPRO_GLYPHVALUERECORD_LEGACY_CTOR_OFFSET UNITYSDK_OFFSET(0xEAC00)
-#define TMPRO_GLYPHVALUERECORD_LEGACY_OP_ADDITION_OFFSET UNITYSDK_OFFSET(0x205969A0)
+#define TMPRO_GLYPHVALUERECORD_LEGACY_CTOR_OFFSET UNITYSDK_OFFSET(0xEF1F0)
+#define TMPRO_GLYPHVALUERECORD_LEGACY_OP_ADDITION_OFFSET UNITYSDK_OFFSET(0x2148DE10)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int GlyphValueRecord_Legacy_TypeDefinitionIndex = 45652;
+	inline static constexpr unsigned int GlyphValueRecord_Legacy_TypeDefinitionIndex = 46480;
 
 	struct alignas(4) GlyphValueRecord_Legacy
 	{

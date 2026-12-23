@@ -6,10 +6,10 @@ class BJIACBNKCCJ;
 class FEIEBAJPIAE;
 namespace UnityEngine::Pooled { template <typename T> class PooledList_1; }
 
-#define FEIEBAJPIAE___C__DISPLAYCLASS111_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1661C2C0)
-#define FEIEBAJPIAE___C__DISPLAYCLASS111_0__DETECTCHARGINGROTATION_B__0_OFFSET UNITYSDK_OFFSET(0x1663CD60)
+#define FEIEBAJPIAE___C__DISPLAYCLASS111_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17142EA0)
+#define FEIEBAJPIAE___C__DISPLAYCLASS111_0__DETECTCHARGINGROTATION_B__0_OFFSET UNITYSDK_OFFSET(0x17163AA0)
 
-inline static constexpr unsigned int FEIEBAJPIAE___c__DisplayClass111_0_TypeDefinitionIndex = 78270;
+inline static constexpr unsigned int FEIEBAJPIAE___c__DisplayClass111_0_TypeDefinitionIndex = 79515;
 
 	class FEIEBAJPIAE___c__DisplayClass111_0 : public ::System::Object
 	{

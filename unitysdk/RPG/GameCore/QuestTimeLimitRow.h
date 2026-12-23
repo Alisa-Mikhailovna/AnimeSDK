@@ -6,22 +6,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class QuestTimeLimitRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_QUESTTIMELIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB7A470)
-#define RPG_GAMECORE_QUESTTIMELIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB79C60)
+#define RPG_GAMECORE_QUESTTIMELIMITROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA52290)
+#define RPG_GAMECORE_QUESTTIMELIMITROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA51A80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QuestTimeLimitRow_TypeDefinitionIndex = 12371;
+	inline static constexpr unsigned int QuestTimeLimitRow_TypeDefinitionIndex = 12736;
 
 	class QuestTimeLimitRow : public ::System::Object
 	{
 	public:
 		::System::String* GuideImgPath; // 0x10
 		::System::String* FigurePath; // 0x18
-		::System::UInt32 GuideVideoID; // 0x20
-		::System::UInt32 WorldID; // 0x24
-		::RPG::Client::TextID BGDesc; // 0x28
-		::RPG::Client::TextID GuideDesc; // 0x38
+		::System::UInt32 WorldID; // 0x20
+		::System::UInt32 GuideVideoID; // 0x24
+		::RPG::Client::TextID GuideDesc; // 0x28
+		::RPG::Client::TextID BGDesc; // 0x38
 		::System::UInt32 UnlockData; // 0x48
 		::System::UInt32 QuestID; // 0x4C
 		::System::Void _ctor()

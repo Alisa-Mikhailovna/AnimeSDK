@@ -2,18 +2,18 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_NAVMAP_FIVEDIM_SURFACECONNECTICON_SURFACECONNECTTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0xE3E08D0)
+#define RPG_CLIENT_NAVMAP_FIVEDIM_SURFACECONNECTICON_SURFACECONNECTTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0xED96700)
 
 namespace RPG::Client::NavMap::FiveDim
 {
-	inline static constexpr unsigned int SurfaceConnectIcon_SurfaceConnectTarget_TypeDefinitionIndex = 76828;
+	inline static constexpr unsigned int SurfaceConnectIcon_SurfaceConnectTarget_TypeDefinitionIndex = 78072;
 
 	class SurfaceConnectIcon_SurfaceConnectTarget : public ::System::Object
 	{
 	public:
-		::System::UInt32 SurfaceID; // 0x10
+		::System::UInt32 ContainerGroupID; // 0x10
 		::System::UInt32 EntityID; // 0x14
-		::System::UInt32 ContainerGroupID; // 0x18
+		::System::UInt32 SurfaceID; // 0x18
 		::System::UInt32 ContainerInstanceID; // 0x1C
 		::System::Void _ctor(::System::UInt32 a1, ::System::UInt32 a2, ::System::UInt32 a3, ::System::UInt32 a4)
 		{

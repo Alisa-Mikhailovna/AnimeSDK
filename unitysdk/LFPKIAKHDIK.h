@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int LFPKIAKHDIK_TypeDefinitionIndex = 19260;
+inline static constexpr unsigned int LFPKIAKHDIK_TypeDefinitionIndex = 19887;
 
 	class LFPKIAKHDIK : public ::System::Object
 	{

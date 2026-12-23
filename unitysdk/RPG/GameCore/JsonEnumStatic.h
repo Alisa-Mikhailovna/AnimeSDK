@@ -6,129 +6,134 @@ namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class JsonEnumDefineConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_JSONENUMSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E9E5140)
-#define RPG_GAMECORE_JSONENUMSTATIC_CONTAINSALL_OFFSET UNITYSDK_OFFSET(0x1E9E4BC0)
-#define RPG_GAMECORE_JSONENUMSTATIC_CONTAINSANY_OFFSET UNITYSDK_OFFSET(0x1E9E4B10)
-#define RPG_GAMECORE_JSONENUMSTATIC_CONTAINS_OFFSET UNITYSDK_OFFSET(0x1E9E4AB0)
-#define RPG_GAMECORE_JSONENUMSTATIC_GETJSONENUMSTR_OFFSET UNITYSDK_OFFSET(0x1E9E4E10)
-#define RPG_GAMECORE_JSONENUMSTATIC_GETJSONENUMVALUE_OFFSET UNITYSDK_OFFSET(0x1E9E4F60)
-#define RPG_GAMECORE_JSONENUMSTATIC_GET_S_DEFINECONFIG_OFFSET UNITYSDK_OFFSET(0x1E9E3600)
-#define RPG_GAMECORE_JSONENUMSTATIC_ISJSONENUMVALID_OFFSET UNITYSDK_OFFSET(0x1E9E4C60)
-#define RPG_GAMECORE_JSONENUMSTATIC_RELOADCONFIG_OFFSET UNITYSDK_OFFSET(0x1E9E4A20)
-#define RPG_GAMECORE_JSONENUMSTATIC_SET_S_DEFINECONFIG_OFFSET UNITYSDK_OFFSET(0x1E9E49E0)
-#define RPG_GAMECORE_JSONENUMSTATIC_VALUEOREMPTYCUSTOMEVENT_OFFSET UNITYSDK_OFFSET(0x1E9E4990)
-#define RPG_GAMECORE_JSONENUMSTATIC__REGISTERCONST_OFFSET UNITYSDK_OFFSET(0x1E9E49D0)
+#define RPG_GAMECORE_JSONENUMSTATIC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F88EC60)
+#define RPG_GAMECORE_JSONENUMSTATIC_CONTAINSALL_OFFSET UNITYSDK_OFFSET(0x1F88E6D0)
+#define RPG_GAMECORE_JSONENUMSTATIC_CONTAINSANY_OFFSET UNITYSDK_OFFSET(0x1F88E620)
+#define RPG_GAMECORE_JSONENUMSTATIC_CONTAINS_OFFSET UNITYSDK_OFFSET(0x1F88E5C0)
+#define RPG_GAMECORE_JSONENUMSTATIC_GETJSONENUMSTR_OFFSET UNITYSDK_OFFSET(0x1F88E920)
+#define RPG_GAMECORE_JSONENUMSTATIC_GETJSONENUMVALUE_OFFSET UNITYSDK_OFFSET(0x1F88EA80)
+#define RPG_GAMECORE_JSONENUMSTATIC_GET_S_DEFINECONFIG_OFFSET UNITYSDK_OFFSET(0x1F88D190)
+#define RPG_GAMECORE_JSONENUMSTATIC_ISJSONENUMVALID_OFFSET UNITYSDK_OFFSET(0x1F88E770)
+#define RPG_GAMECORE_JSONENUMSTATIC_RELOADCONFIG_OFFSET UNITYSDK_OFFSET(0x1F88E550)
+#define RPG_GAMECORE_JSONENUMSTATIC_SET_S_DEFINECONFIG_OFFSET UNITYSDK_OFFSET(0x1F88E510)
+#define RPG_GAMECORE_JSONENUMSTATIC_VALUEOREMPTYCUSTOMEVENT_OFFSET UNITYSDK_OFFSET(0x1F88E4C0)
+#define RPG_GAMECORE_JSONENUMSTATIC__REGISTERCONST_OFFSET UNITYSDK_OFFSET(0x1F88E500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int JsonEnumStatic_TypeDefinitionIndex = 10886;
+	inline static constexpr unsigned int JsonEnumStatic_TypeDefinitionIndex = 11176;
 
 	class JsonEnumStatic : public ::System::Object
 	{
 	public:
-		static ::RPG::GameCore::JsonEnum** StaticGet_None()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x152F0);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_HeartDialRaid()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x152F8);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatIcon()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15300);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_ModifierCustomEvent_TargetStancePreshow()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15308);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_Default()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15310);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatBackIcon()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15318);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_BattleIcon()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15320);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatOutIcon()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15328);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_InsertAbility_HideEffectMarkAutoHideInSkill()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15330);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatLoopIcon()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15338);
-		}
-
 		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_TriggerProp()
 		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15340);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatContinueIcon()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15348);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_DiceCombatIcon()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15350);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_AdvModifierCustomEvent_Adventure_BeHitByVehicle()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15358);
-		}
-
-		static ::RPG::GameCore::JsonEnumDefineConfig** StaticGet_s_DefineConfig()
-		{
-			return (::RPG::GameCore::JsonEnumDefineConfig**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15360);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_AbilityTagDefault()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15368);
-		}
-
-		static ::RPG::GameCore::JsonEnum** StaticGet_DamageTagEmptyEnum()
-		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15370);
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB750);
 		}
 
 		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_DreamlandIcon()
 		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15378);
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB758);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatOutIcon()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB760);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_HeartDialRaid()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB768);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_ModifierCustomEvent_TargetStancePreshow()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB770);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatContinueIcon()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB778);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_Default()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB780);
 		}
 
 		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatMissionIcon()
 		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15380);
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB788);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatBackIcon()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB790);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_AdvModifierCustomEvent_Adventure_BeHitByVehicle()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB798);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_BattleIcon()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7A0);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatIcon()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7A8);
+		}
+
+		static ::RPG::GameCore::JsonEnumDefineConfig** StaticGet_s_DefineConfig()
+		{
+			return (::RPG::GameCore::JsonEnumDefineConfig**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7B0);
 		}
 
 		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_CorrectIcon()
 		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15388);
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7B8);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_AbilityTagDefault()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7C0);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_ModifierCustomEvent_BattleBGMStateChange()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7C8);
 		}
 
 		static ::RPG::GameCore::JsonEnum** StaticGet_ModifierCustomEventEmptyEnum()
 		{
-			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0x15390);
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7D0);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_None()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7D8);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_DiceCombatIcon()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7E0);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DialogueIconType_ChatLoopIcon()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7E8);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_DamageTagEmptyEnum()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7F0);
+		}
+
+		static ::RPG::GameCore::JsonEnum** StaticGet_InsertAbility_HideEffectMarkAutoHideInSkill()
+		{
+			return (::RPG::GameCore::JsonEnum**)UnitySDK::FromName("RPG.GameCore", "JsonEnumStatic")->GetStaticField(0xB7F8);
 		}
 
 		static ::System::Void _cctor()

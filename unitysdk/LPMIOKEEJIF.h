@@ -3,10 +3,10 @@
 class FBHINCGMBDJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPMIOKEEJIF_CTOR_OFFSET UNITYSDK_OFFSET(0xC085C70)
-#define LPMIOKEEJIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC085CA0)
+#define LPMIOKEEJIF_CTOR_OFFSET UNITYSDK_OFFSET(0xC839920)
+#define LPMIOKEEJIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC839950)
 
-inline static constexpr unsigned int LPMIOKEEJIF_TypeDefinitionIndex = 56772;
+inline static constexpr unsigned int LPMIOKEEJIF_TypeDefinitionIndex = 57901;
 
 	class LPMIOKEEJIF
 	{

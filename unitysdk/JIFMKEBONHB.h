@@ -3,10 +3,10 @@
 class PCAPHLBJNIA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JIFMKEBONHB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA11910)
-#define JIFMKEBONHB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA11940)
+#define JIFMKEBONHB_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F9010)
+#define JIFMKEBONHB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0F9040)
 
-inline static constexpr unsigned int JIFMKEBONHB_TypeDefinitionIndex = 55054;
+inline static constexpr unsigned int JIFMKEBONHB_TypeDefinitionIndex = 56183;
 
 	class JIFMKEBONHB
 	{

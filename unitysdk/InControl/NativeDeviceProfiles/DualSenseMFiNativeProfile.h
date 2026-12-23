@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_DUALSENSEMFINATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB91BB0)
-#define INCONTROL_NATIVEDEVICEPROFILES_DUALSENSEMFINATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CB908D0)
+#define INCONTROL_NATIVEDEVICEPROFILES_DUALSENSEMFINATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9AD3D0)
+#define INCONTROL_NATIVEDEVICEPROFILES_DUALSENSEMFINATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1D9AC0F0)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int DualSenseMFiNativeProfile_TypeDefinitionIndex = 42223;
+	inline static constexpr unsigned int DualSenseMFiNativeProfile_TypeDefinitionIndex = 42881;
 
 	class DualSenseMFiNativeProfile : public ::InControl::InputDeviceProfile
 	{

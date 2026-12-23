@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetAliveState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NIKJJBGIJAN_CTOR_OFFSET UNITYSDK_OFFSET(0xC4DA740)
-#define NIKJJBGIJAN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4DA770)
+#define NIKJJBGIJAN_CTOR_OFFSET UNITYSDK_OFFSET(0xCC87C40)
+#define NIKJJBGIJAN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC87C70)
 
-inline static constexpr unsigned int NIKJJBGIJAN_TypeDefinitionIndex = 56081;
+inline static constexpr unsigned int NIKJJBGIJAN_TypeDefinitionIndex = 57210;
 
 	class NIKJJBGIJAN
 	{

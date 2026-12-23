@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelDimensionFilter; }
 namespace RPG::GameCore { class LevelDimensionFilterExpressionSet; }
 
-#define RPG_GAMECORE_LEVELDIMENSIONFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9ECD20)
-#define RPG_GAMECORE_LEVELDIMENSIONFILTER_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9ECC00)
+#define RPG_GAMECORE_LEVELDIMENSIONFILTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8969D0)
+#define RPG_GAMECORE_LEVELDIMENSIONFILTER_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8968B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelDimensionFilter_TypeDefinitionIndex = 17368;
+	inline static constexpr unsigned int LevelDimensionFilter_TypeDefinitionIndex = 17985;
 
 	class LevelDimensionFilter : public ::RPG::GameCore::JsonConfig
 	{

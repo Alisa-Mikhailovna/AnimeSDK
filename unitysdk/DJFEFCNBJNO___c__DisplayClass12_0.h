@@ -4,10 +4,10 @@
 class BFMENAAGPDN;
 namespace RPG::Client { class ExpeditionBattleRoute; }
 
-#define DJFEFCNBJNO___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFFB3A70)
-#define DJFEFCNBJNO___C__DISPLAYCLASS12_0__SYNCRECORDBYMAPINFO_B__0_OFFSET UNITYSDK_OFFSET(0xFFB5AF0)
+#define DJFEFCNBJNO___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1101CD40)
+#define DJFEFCNBJNO___C__DISPLAYCLASS12_0__SYNCRECORDBYMAPINFO_B__0_OFFSET UNITYSDK_OFFSET(0x1101EDC0)
 
-inline static constexpr unsigned int DJFEFCNBJNO___c__DisplayClass12_0_TypeDefinitionIndex = 65377;
+inline static constexpr unsigned int DJFEFCNBJNO___c__DisplayClass12_0_TypeDefinitionIndex = 66561;
 
 	class DJFEFCNBJNO___c__DisplayClass12_0 : public ::System::Object
 	{

@@ -6,22 +6,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class SysMailRow; }
 
-#define RPG_GAMECORE_SYSMAILROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE020F0)
-#define RPG_GAMECORE_SYSMAILROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE007B0)
+#define RPG_GAMECORE_SYSMAILROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCABE80)
+#define RPG_GAMECORE_SYSMAILROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCAA3D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SysMailRow_TypeDefinitionIndex = 15365;
+	inline static constexpr unsigned int SysMailRow_TypeDefinitionIndex = 15735;
 
 	class SysMailRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 MailLifeTime; // 0x10
-		::System::Byte _padding0[0x4];
+		::RPG::GameCore::MailType Type; // 0x10
+		::System::UInt32 MailID; // 0x14
 		::RPG::Client::TextID MailSender; // 0x18
-		::RPG::Client::TextID MailTitle; // 0x28
-		::RPG::GameCore::MailType Type; // 0x38
-		::System::UInt32 MailID; // 0x3C
+		::System::UInt32 MailLifeTime; // 0x28
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID MailTitle; // 0x30
 		::RPG::Client::TextID MailDetail; // 0x40
 		::System::Void _ctor()
 		{

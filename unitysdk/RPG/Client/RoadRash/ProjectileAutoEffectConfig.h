@@ -6,7 +6,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int ProjectileAutoEffectConfig_TypeDefinitionIndex = 78187;
+	inline static constexpr unsigned int ProjectileAutoEffectConfig_TypeDefinitionIndex = 79432;
 
 	struct alignas(8) ProjectileAutoEffectConfig
 	{

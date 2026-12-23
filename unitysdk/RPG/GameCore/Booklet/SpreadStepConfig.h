@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore::Booklet { class SpreadStepConfig; }
 namespace RPG::GameCore::Booklet { class StepConfig; }
 
-#define RPG_GAMECORE_BOOKLET_SPREADSTEPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E685530)
-#define RPG_GAMECORE_BOOKLET_SPREADSTEPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E684470)
+#define RPG_GAMECORE_BOOKLET_SPREADSTEPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F533FC0)
+#define RPG_GAMECORE_BOOKLET_SPREADSTEPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F532F00)
 
 namespace RPG::GameCore::Booklet
 {
-	inline static constexpr unsigned int SpreadStepConfig_TypeDefinitionIndex = 25454;
+	inline static constexpr unsigned int SpreadStepConfig_TypeDefinitionIndex = 26112;
 
 	class SpreadStepConfig : public ::RPG::GameCore::JsonConfig
 	{

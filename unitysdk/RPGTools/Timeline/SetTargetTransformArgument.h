@@ -3,17 +3,17 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPGTOOLS_TIMELINE_SETTARGETTRANSFORMARGUMENT_CTOR_OFFSET UNITYSDK_OFFSET(0xF4551D0)
+#define RPGTOOLS_TIMELINE_SETTARGETTRANSFORMARGUMENT_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE9350)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int SetTargetTransformArgument_TypeDefinitionIndex = 49467;
+	inline static constexpr unsigned int SetTargetTransformArgument_TypeDefinitionIndex = 50328;
 
 	class SetTargetTransformArgument : public ::System::Object
 	{
 	public:
-		::UnityEngine::Vector3 Position; // 0x10
-		::UnityEngine::Vector3 Roation; // 0x1C
+		::UnityEngine::Vector3 Roation; // 0x10
+		::UnityEngine::Vector3 Position; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPGTOOLS_TIMELINE_SETTARGETTRANSFORMARGUMENT_CTOR_OFFSET))(this);

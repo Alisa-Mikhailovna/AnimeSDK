@@ -6,12 +6,12 @@ namespace RPG::GameCore { class EffectConfig; }
 namespace RPG::GameCore { class NPCAppearancePreset; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NPCAPPEARANCEPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE9AC0)
-#define RPG_GAMECORE_NPCAPPEARANCEPRESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAE9900)
+#define RPG_GAMECORE_NPCAPPEARANCEPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F994020)
+#define RPG_GAMECORE_NPCAPPEARANCEPRESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F993E60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCAppearancePreset_TypeDefinitionIndex = 17627;
+	inline static constexpr unsigned int NPCAppearancePreset_TypeDefinitionIndex = 18247;
 
 	class NPCAppearancePreset : public ::RPG::GameCore::JsonConfig
 	{

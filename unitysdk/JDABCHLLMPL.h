@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define JDABCHLLMPL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD55810)
-#define JDABCHLLMPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD55860)
+#define JDABCHLLMPL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EBCE770)
+#define JDABCHLLMPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCE7C0)
 
-inline static constexpr unsigned int JDABCHLLMPL_TypeDefinitionIndex = 43944;
+inline static constexpr unsigned int JDABCHLLMPL_TypeDefinitionIndex = 44602;
 
 	class JDABCHLLMPL : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 class BPFKBEICDAK;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMOGBLGLMCC_CTOR_OFFSET UNITYSDK_OFFSET(0xC02EB10)
-#define LMOGBLGLMCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC02EB40)
+#define LMOGBLGLMCC_CTOR_OFFSET UNITYSDK_OFFSET(0xC79B580)
+#define LMOGBLGLMCC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC79B5B0)
 
-inline static constexpr unsigned int LMOGBLGLMCC_TypeDefinitionIndex = 56539;
+inline static constexpr unsigned int LMOGBLGLMCC_TypeDefinitionIndex = 57668;
 
 	class LMOGBLGLMCC
 	{

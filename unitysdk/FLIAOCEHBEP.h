@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class GFACMJOEDGH;
 
-#define FLIAOCEHBEP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DC34A80)
-#define FLIAOCEHBEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34AE0)
+#define FLIAOCEHBEP_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EAA4CC0)
+#define FLIAOCEHBEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA4D20)
 
-inline static constexpr unsigned int FLIAOCEHBEP_TypeDefinitionIndex = 44269;
+inline static constexpr unsigned int FLIAOCEHBEP_TypeDefinitionIndex = 44927;
 
 	class FLIAOCEHBEP : public ::System::Object
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MPHFNHGAPLD_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FD130)
-#define MPHFNHGAPLD_GETNODEICON_OFFSET UNITYSDK_OFFSET(0xC2FD0F0)
+#define MPHFNHGAPLD_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9B630)
+#define MPHFNHGAPLD_GETNODEICON_OFFSET UNITYSDK_OFFSET(0xCA9B5F0)
 
-inline static constexpr unsigned int MPHFNHGAPLD_TypeDefinitionIndex = 77484;
+inline static constexpr unsigned int MPHFNHGAPLD_TypeDefinitionIndex = 78728;
 
 	class MPHFNHGAPLD : public ::System::Object
 	{

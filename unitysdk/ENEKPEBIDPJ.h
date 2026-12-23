@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchMascotSetSectionVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ENEKPEBIDPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x164B9370)
-#define ENEKPEBIDPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164B93A0)
+#define ENEKPEBIDPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16F7F0A0)
+#define ENEKPEBIDPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F7F0D0)
 
-inline static constexpr unsigned int ENEKPEBIDPJ_TypeDefinitionIndex = 60019;
+inline static constexpr unsigned int ENEKPEBIDPJ_TypeDefinitionIndex = 61155;
 
 	class ENEKPEBIDPJ
 	{

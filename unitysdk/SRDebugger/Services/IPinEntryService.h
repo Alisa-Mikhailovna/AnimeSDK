@@ -3,7 +3,7 @@
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int IPinEntryService_TypeDefinitionIndex = 38995;
+	inline static constexpr unsigned int IPinEntryService_TypeDefinitionIndex = 39654;
 
 	class IPinEntryService
 	{

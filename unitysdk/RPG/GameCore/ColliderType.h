@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ColliderType_TypeDefinitionIndex = 58420;
+	inline static constexpr unsigned int ColliderType_TypeDefinitionIndex = 59551;
 
 	enum class ColliderType : ::System::Int32
 	{

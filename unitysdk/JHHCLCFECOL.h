@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PresetColliderStateBeforeFlipEraRegion; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JHHCLCFECOL_CTOR_OFFSET UNITYSDK_OFFSET(0xB9D37B0)
-#define JHHCLCFECOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB9D37E0)
+#define JHHCLCFECOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC0BA7C0)
+#define JHHCLCFECOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0BA7F0)
 
-inline static constexpr unsigned int JHHCLCFECOL_TypeDefinitionIndex = 53913;
+inline static constexpr unsigned int JHHCLCFECOL_TypeDefinitionIndex = 55042;
 
 	class JHHCLCFECOL
 	{

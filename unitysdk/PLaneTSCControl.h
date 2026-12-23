@@ -6,15 +6,15 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Renderer; }
 
-#define PLANETSCCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC40520)
-#define PLANETSCCONTROL_CLEARRENDERERS_OFFSET UNITYSDK_OFFSET(0xCC3FF90)
-#define PLANETSCCONTROL_COLLECTRENDERERS_OFFSET UNITYSDK_OFFSET(0xCC3FE90)
-#define PLANETSCCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC404C0)
-#define PLANETSCCONTROL_STARTCLIP_OFFSET UNITYSDK_OFFSET(0xCC40000)
-#define PLANETSCCONTROL_STOPCLIP_OFFSET UNITYSDK_OFFSET(0xCC40270)
-#define PLANETSCCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xCC3F9D0)
+#define PLANETSCCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4690D0)
+#define PLANETSCCONTROL_CLEARRENDERERS_OFFSET UNITYSDK_OFFSET(0xD468B40)
+#define PLANETSCCONTROL_COLLECTRENDERERS_OFFSET UNITYSDK_OFFSET(0xD468A40)
+#define PLANETSCCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD469070)
+#define PLANETSCCONTROL_STARTCLIP_OFFSET UNITYSDK_OFFSET(0xD468BB0)
+#define PLANETSCCONTROL_STOPCLIP_OFFSET UNITYSDK_OFFSET(0xD468E20)
+#define PLANETSCCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xD468580)
 
-inline static constexpr unsigned int PLaneTSCControl_TypeDefinitionIndex = 48307;
+inline static constexpr unsigned int PLaneTSCControl_TypeDefinitionIndex = 49153;
 
 	class PLaneTSCControl : public ::UnityEngine::MonoBehaviour
 	{
@@ -28,24 +28,24 @@ inline static constexpr unsigned int PLaneTSCControl_TypeDefinitionIndex = 48307
 		::System::Collections::Generic::List_1<::UnityEngine::Renderer*>* TargetObjects; // 0x38
 		::UnityEngine::GameObject* ClipBlockRoot; // 0x40
 		::System::Boolean NEBCHEJDPJA; // 0x48
-		static ::System::Int32* StaticGet_JDIOPOAEGGM()
+		static ::System::Int32* StaticGet_ELBNMMKNPFJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x16190);
+			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x4550);
 		}
 
 		static ::System::Int32* StaticGet_NEPFNFJCJFD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x16194);
+			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x4554);
+		}
+
+		static ::System::Int32* StaticGet_JDIOPOAEGGM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x4558);
 		}
 
 		static ::System::Int32* StaticGet_CCEADALFFEM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x16198);
-		}
-
-		static ::System::Int32* StaticGet_ELBNMMKNPFJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x1619C);
+			return (::System::Int32*)UnitySDK::FromName("", "PLaneTSCControl")->GetStaticField(0x455C);
 		}
 
 		::System::Void _ctor()

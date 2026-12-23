@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAcf_DspBusOutputType_TypeDefinitionIndex = 41002;
+	inline static constexpr unsigned int CriAtomExAcf_DspBusOutputType_TypeDefinitionIndex = 41660;
 
 	enum class CriAtomExAcf_DspBusOutputType : ::System::Int32
 	{

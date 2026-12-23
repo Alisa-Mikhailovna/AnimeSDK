@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfNormalEventChanceConfig; }
 
-#define RPG_GAMECORE_ELFNORMALEVENTCHANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E874850)
-#define RPG_GAMECORE_ELFNORMALEVENTCHANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E874680)
+#define RPG_GAMECORE_ELFNORMALEVENTCHANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7099E0)
+#define RPG_GAMECORE_ELFNORMALEVENTCHANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F709810)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfNormalEventChanceConfig_TypeDefinitionIndex = 18635;
+	inline static constexpr unsigned int ElfNormalEventChanceConfig_TypeDefinitionIndex = 19255;
 
 	class ElfNormalEventChanceConfig : public ::RPG::GameCore::JsonConfig
 	{

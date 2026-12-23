@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PFPHIIKEFIB_TypeDefinitionIndex = 26727;
+inline static constexpr unsigned int PFPHIIKEFIB_TypeDefinitionIndex = 27385;
 
 	enum class PFPHIIKEFIB : ::System::Int32
 	{

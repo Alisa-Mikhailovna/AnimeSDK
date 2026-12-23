@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueValueModifyFactor; }
 
-#define RPG_GAMECORE_ROGUEVALUEMODIFYFACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC57C70)
-#define RPG_GAMECORE_ROGUEVALUEMODIFYFACTOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC57C30)
+#define RPG_GAMECORE_ROGUEVALUEMODIFYFACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAFEDD0)
+#define RPG_GAMECORE_ROGUEVALUEMODIFYFACTOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAFED90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueValueModifyFactor_TypeDefinitionIndex = 18182;
+	inline static constexpr unsigned int RogueValueModifyFactor_TypeDefinitionIndex = 18802;
 
 	class RogueValueModifyFactor : public ::RPG::GameCore::JsonConfig
 	{

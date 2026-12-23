@@ -4,25 +4,25 @@
 namespace HoudiniEngineUnity { class HEU_HoudiniAsset; }
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_ASSETPRESETUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CA4F5D0)
-#define HOUDINIENGINEUNITY_HEU_ASSETPRESETUTILITY_LOADPRESETFILEINTOASSETANDCOOK_OFFSET UNITYSDK_OFFSET(0x1CA4EF90)
-#define HOUDINIENGINEUNITY_HEU_ASSETPRESETUTILITY_SAVEASSETPRESETTOFILE_OFFSET UNITYSDK_OFFSET(0x1CA4EAC0)
+#define HOUDINIENGINEUNITY_HEU_ASSETPRESETUTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D86AF20)
+#define HOUDINIENGINEUNITY_HEU_ASSETPRESETUTILITY_LOADPRESETFILEINTOASSETANDCOOK_OFFSET UNITYSDK_OFFSET(0x1D86A8E0)
+#define HOUDINIENGINEUNITY_HEU_ASSETPRESETUTILITY_SAVEASSETPRESETTOFILE_OFFSET UNITYSDK_OFFSET(0x1D86A410)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_AssetPresetUtility_TypeDefinitionIndex = 41347;
+	inline static constexpr unsigned int HEU_AssetPresetUtility_TypeDefinitionIndex = 42005;
 
 	class HEU_AssetPresetUtility : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Char>** StaticGet_PRESET_IDENTIFIER()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_AssetPresetUtility")->GetStaticField(0x5D830);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_AssetPresetUtility")->GetStaticField(0x2C700);
 		}
 
 		static ::System::Int32* StaticGet_PRESET_VERSION()
 		{
-			return (::System::Int32*)UnitySDK::FromName("HoudiniEngineUnity", "HEU_AssetPresetUtility")->GetStaticField(0x13D20);
+			return (::System::Int32*)UnitySDK::FromName("HoudiniEngineUnity", "HEU_AssetPresetUtility")->GetStaticField(0x8FB0);
 		}
 
 		static ::System::Void _cctor()

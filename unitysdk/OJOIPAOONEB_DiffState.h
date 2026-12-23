@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OJOIPAOONEB_DiffState_TypeDefinitionIndex = 73348;
+inline static constexpr unsigned int OJOIPAOONEB_DiffState_TypeDefinitionIndex = 74559;
 
 	enum class OJOIPAOONEB_DiffState : ::System::Int32
 	{

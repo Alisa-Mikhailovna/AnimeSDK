@@ -5,10 +5,10 @@
 class FEPMIILHIDF;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define FDDBKJLILEA_AJECEFNAMHK_OFFSET UNITYSDK_OFFSET(0x1D6C6890)
-#define FDDBKJLILEA_INFCLOEFHMG_OFFSET UNITYSDK_OFFSET(0x1D6C4D70)
+#define FDDBKJLILEA_AJECEFNAMHK_OFFSET UNITYSDK_OFFSET(0x1E509900)
+#define FDDBKJLILEA_INFCLOEFHMG_OFFSET UNITYSDK_OFFSET(0x1E507E20)
 
-inline static constexpr unsigned int FDDBKJLILEA_TypeDefinitionIndex = 42665;
+inline static constexpr unsigned int FDDBKJLILEA_TypeDefinitionIndex = 43310;
 
 	class FDDBKJLILEA : public ::System::Object
 	{

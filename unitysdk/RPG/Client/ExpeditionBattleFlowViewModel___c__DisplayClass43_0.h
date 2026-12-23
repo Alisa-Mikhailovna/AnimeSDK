@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ExpeditionBattleRoute; }
 
-#define RPG_CLIENT_EXPEDITIONBATTLEFLOWVIEWMODEL___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8110F0)
-#define RPG_CLIENT_EXPEDITIONBATTLEFLOWVIEWMODEL___C__DISPLAYCLASS43_0__GETCURRENTLEVELROUTEENDDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD811A30)
+#define RPG_CLIENT_EXPEDITIONBATTLEFLOWVIEWMODEL___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1A8C90)
+#define RPG_CLIENT_EXPEDITIONBATTLEFLOWVIEWMODEL___C__DISPLAYCLASS43_0__GETCURRENTLEVELROUTEENDDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE1A95D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionBattleFlowViewModel___c__DisplayClass43_0_TypeDefinitionIndex = 65361;
+	inline static constexpr unsigned int ExpeditionBattleFlowViewModel___c__DisplayClass43_0_TypeDefinitionIndex = 66545;
 
 	class ExpeditionBattleFlowViewModel___c__DisplayClass43_0 : public ::System::Object
 	{

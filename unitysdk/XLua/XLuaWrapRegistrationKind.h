@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int XLuaWrapRegistrationKind_TypeDefinitionIndex = 51332;
+	inline static constexpr unsigned int XLuaWrapRegistrationKind_TypeDefinitionIndex = 52411;
 
 	enum class XLuaWrapRegistrationKind : ::System::Int32
 	{

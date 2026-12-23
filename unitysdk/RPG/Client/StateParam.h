@@ -7,12 +7,12 @@
 namespace System { class String; }
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_STATEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEBDBF70)
-#define RPG_CLIENT_STATEPARAM_NGCABGCHICG_OFFSET UNITYSDK_OFFSET(0xEBDBD40)
+#define RPG_CLIENT_STATEPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF555710)
+#define RPG_CLIENT_STATEPARAM_NGCABGCHICG_OFFSET UNITYSDK_OFFSET(0xF5554E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StateParam_TypeDefinitionIndex = 70787;
+	inline static constexpr unsigned int StateParam_TypeDefinitionIndex = 71990;
 
 	class StateParam : public ::System::Object
 	{

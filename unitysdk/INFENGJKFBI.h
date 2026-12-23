@@ -9,30 +9,30 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define INFENGJKFBI_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xB81C160)
-#define INFENGJKFBI_BLILDBCEGFH_OFFSET UNITYSDK_OFFSET(0xB81C250)
-#define INFENGJKFBI_BOBIMMBILPB_OFFSET UNITYSDK_OFFSET(0xB81AE50)
-#define INFENGJKFBI_CJHGGEOOAMM_OFFSET UNITYSDK_OFFSET(0xB81BDD0)
-#define INFENGJKFBI_CTOR_OFFSET UNITYSDK_OFFSET(0xB81AA10)
-#define INFENGJKFBI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xB81B3A0)
-#define INFENGJKFBI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xB81AEE0)
-#define INFENGJKFBI_NINDHOGICJD_OFFSET UNITYSDK_OFFSET(0xB81C3E0)
-#define INFENGJKFBI_NPDIHAOHCPI_OFFSET UNITYSDK_OFFSET(0xB81BB50)
+#define INFENGJKFBI_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xBEA4E10)
+#define INFENGJKFBI_BLILDBCEGFH_OFFSET UNITYSDK_OFFSET(0xBEA4F00)
+#define INFENGJKFBI_BOBIMMBILPB_OFFSET UNITYSDK_OFFSET(0xBEA3AC0)
+#define INFENGJKFBI_CJHGGEOOAMM_OFFSET UNITYSDK_OFFSET(0xBEA4A80)
+#define INFENGJKFBI_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA3680)
+#define INFENGJKFBI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBEA4010)
+#define INFENGJKFBI_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xBEA3B50)
+#define INFENGJKFBI_NINDHOGICJD_OFFSET UNITYSDK_OFFSET(0xBEA5090)
+#define INFENGJKFBI_NPDIHAOHCPI_OFFSET UNITYSDK_OFFSET(0xBEA47F0)
 
-inline static constexpr unsigned int INFENGJKFBI_TypeDefinitionIndex = 72915;
+inline static constexpr unsigned int INFENGJKFBI_TypeDefinitionIndex = 74130;
 
 	class INFENGJKFBI : public ::System::Object
 	{
 	public:
-		::RPG::Client::FallingObjectTemplate* OBPFHANLBIG; // 0x10
-		::RPG::Client::StageLiteInstanceItemRendererMonoPlugin* EFJIMACIJAP; // 0x18
-		::System::Collections::Generic::List_1<::IDGOINOHFEE*>* BHJBFKOHLII; // 0x20
-		::UnityEngine::GameObject* PLAJENPLCNM; // 0x28
-		::UnityEngine::Vector3 IEELGIPAPFK; // 0x30
-		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x3C
-		::UnityEngine::Vector3 GCJMFBKLGHI; // 0x48
-		::UnityEngine::Vector3 FLNOBMJMDNG; // 0x54
-		::System::Single FPDLMIIEGEB; // 0x60
+		::UnityEngine::GameObject* PLAJENPLCNM; // 0x10
+		::System::Collections::Generic::List_1<::IDGOINOHFEE*>* BHJBFKOHLII; // 0x18
+		::RPG::Client::FallingObjectTemplate* OBPFHANLBIG; // 0x20
+		::RPG::Client::StageLiteInstanceItemRendererMonoPlugin* EFJIMACIJAP; // 0x28
+		::System::Single FPDLMIIEGEB; // 0x30
+		::UnityEngine::Vector3 IEELGIPAPFK; // 0x34
+		::UnityEngine::Vector3 BBFOLEOPPPL; // 0x40
+		::UnityEngine::Vector3 FLNOBMJMDNG; // 0x4C
+		::UnityEngine::Vector3 GCJMFBKLGHI; // 0x58
 		::UnityEngine::Vector3 LGIMCMOPFFN; // 0x64
 		::System::Void _ctor(::RPG::Client::FallingObjectTemplate* a1, ::UnityEngine::Transform* a2)
 		{

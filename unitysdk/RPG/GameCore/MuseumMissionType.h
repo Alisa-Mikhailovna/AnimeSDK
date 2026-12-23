@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MuseumMissionType_TypeDefinitionIndex = 14399;
+	inline static constexpr unsigned int MuseumMissionType_TypeDefinitionIndex = 14765;
 
 	enum class MuseumMissionType : ::System::Int32
 	{

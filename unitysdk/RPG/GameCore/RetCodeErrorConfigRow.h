@@ -5,20 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RetCodeErrorConfigRow; }
 
-#define RPG_GAMECORE_RETCODEERRORCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBE15A0)
-#define RPG_GAMECORE_RETCODEERRORCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBE0F60)
+#define RPG_GAMECORE_RETCODEERRORCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA88870)
+#define RPG_GAMECORE_RETCODEERRORCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA88230)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RetCodeErrorConfigRow_TypeDefinitionIndex = 14812;
+	inline static constexpr unsigned int RetCodeErrorConfigRow_TypeDefinitionIndex = 15180;
 
 	class RetCodeErrorConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ErrorID; // 0x10
-		::System::Boolean IsPileToastCenter; // 0x14
+		::RPG::Client::TextID Text; // 0x10
+		::System::Boolean IsPileToastCenter; // 0x20
 		::System::Byte _padding0[0x3];
-		::RPG::Client::TextID Text; // 0x18
+		::System::UInt32 ErrorID; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_RETCODEERRORCONFIGROW_CTOR_OFFSET))(this);

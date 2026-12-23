@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RPG_CLIENT_SCENELINEARDEFORMDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xEAFEC70)
+#define RPG_CLIENT_SCENELINEARDEFORMDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xF4B8B10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SceneLinearDeformData_TypeDefinitionIndex = 72829;
+	inline static constexpr unsigned int SceneLinearDeformData_TypeDefinitionIndex = 74044;
 
 	struct alignas(4) SceneLinearDeformData
 	{
@@ -27,7 +27,7 @@ namespace RPG::Client
 		::System::Int32 AtlasID; // 0x48
 		static ::RPG::Client::SceneLinearDeformData* StaticGet_Default()
 		{
-			return (::RPG::Client::SceneLinearDeformData*)UnitySDK::FromName("RPG.Client", "SceneLinearDeformData")->GetStaticField(0x16090);
+			return (::RPG::Client::SceneLinearDeformData*)UnitySDK::FromName("RPG.Client", "SceneLinearDeformData")->GetStaticField(0x3E90);
 		}
 
 		static ::System::Void _cctor()

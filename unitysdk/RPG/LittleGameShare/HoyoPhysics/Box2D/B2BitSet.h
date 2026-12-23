@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2BitSet_TypeDefinitionIndex = 37514;
+	inline static constexpr unsigned int B2BitSet_TypeDefinitionIndex = 38174;
 
 	struct alignas(8) B2BitSet
 	{

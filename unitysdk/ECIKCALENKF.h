@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define ECIKCALENKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF6B00)
+#define ECIKCALENKF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA669D0)
 
-inline static constexpr unsigned int ECIKCALENKF_TypeDefinitionIndex = 43803;
+inline static constexpr unsigned int ECIKCALENKF_TypeDefinitionIndex = 44459;
 
 	class ECIKCALENKF : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PersonalizeCardUseType_TypeDefinitionIndex = 68385;
+	inline static constexpr unsigned int PersonalizeCardUseType_TypeDefinitionIndex = 69577;
 
 	enum class PersonalizeCardUseType : ::System::Int32
 	{

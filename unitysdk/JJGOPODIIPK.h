@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableCharacterAttachmentSolverPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJGOPODIIPK_CTOR_OFFSET UNITYSDK_OFFSET(0xBA280A0)
-#define JJGOPODIIPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA280D0)
+#define JJGOPODIIPK_CTOR_OFFSET UNITYSDK_OFFSET(0xC110B20)
+#define JJGOPODIIPK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC110B50)
 
-inline static constexpr unsigned int JJGOPODIIPK_TypeDefinitionIndex = 53887;
+inline static constexpr unsigned int JJGOPODIIPK_TypeDefinitionIndex = 55016;
 
 	class JJGOPODIIPK
 	{

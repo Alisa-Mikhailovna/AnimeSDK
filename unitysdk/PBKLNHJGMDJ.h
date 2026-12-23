@@ -7,10 +7,10 @@ class IJFIHJJPHNA;
 namespace RPG::GameCore { class DiceCombatDiceSelectorConfig_Color; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PBKLNHJGMDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96C000)
-#define PBKLNHJGMDJ_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1D96C010)
+#define PBKLNHJGMDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AF8E0)
+#define PBKLNHJGMDJ_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1E7AF8F0)
 
-inline static constexpr unsigned int PBKLNHJGMDJ_TypeDefinitionIndex = 37311;
+inline static constexpr unsigned int PBKLNHJGMDJ_TypeDefinitionIndex = 37971;
 
 	class PBKLNHJGMDJ : public ::IFNMPBPNBIF
 	{

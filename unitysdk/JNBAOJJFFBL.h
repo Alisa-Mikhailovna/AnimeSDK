@@ -5,11 +5,11 @@
 class PAFAJPKOLCN;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JNBAOJJFFBL_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA1350)
-#define JNBAOJJFFBL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBAA1450)
-#define JNBAOJJFFBL_OGDMAKFJMKA_OFFSET UNITYSDK_OFFSET(0xBAA14F0)
+#define JNBAOJJFFBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC191EE0)
+#define JNBAOJJFFBL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC191FE0)
+#define JNBAOJJFFBL_OGDMAKFJMKA_OFFSET UNITYSDK_OFFSET(0xC192080)
 
-inline static constexpr unsigned int JNBAOJJFFBL_TypeDefinitionIndex = 80170;
+inline static constexpr unsigned int JNBAOJJFFBL_TypeDefinitionIndex = 81751;
 
 	class JNBAOJJFFBL : public ::System::Object
 	{

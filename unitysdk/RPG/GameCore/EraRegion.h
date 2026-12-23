@@ -9,12 +9,12 @@ namespace RPG::GameCore { class EraFlipperBattleAreaOverrideConfig; }
 namespace RPG::GameCore { class EraRegion; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ERAREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88D960)
-#define RPG_GAMECORE_ERAREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E88D600)
+#define RPG_GAMECORE_ERAREGION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F722A90)
+#define RPG_GAMECORE_ERAREGION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F722730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EraRegion_TypeDefinitionIndex = 16784;
+	inline static constexpr unsigned int EraRegion_TypeDefinitionIndex = 17399;
 
 	class EraRegion : public ::RPG::GameCore::JsonConfig
 	{

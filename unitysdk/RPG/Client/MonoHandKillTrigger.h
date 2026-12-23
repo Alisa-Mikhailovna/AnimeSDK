@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Collider; }
 
-#define RPG_CLIENT_MONOHANDKILLTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE287440)
+#define RPG_CLIENT_MONOHANDKILLTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC3BF10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoHandKillTrigger_TypeDefinitionIndex = 70730;
+	inline static constexpr unsigned int MonoHandKillTrigger_TypeDefinitionIndex = 71932;
 
 	class MonoHandKillTrigger : public ::UnityEngine::MonoBehaviour
 	{

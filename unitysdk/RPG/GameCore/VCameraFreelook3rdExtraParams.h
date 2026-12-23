@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class VCameraFreelook3rdExtraParams; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_VCAMERAFREELOOK3RDEXTRAPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE917D0)
-#define RPG_GAMECORE_VCAMERAFREELOOK3RDEXTRAPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE913C0)
+#define RPG_GAMECORE_VCAMERAFREELOOK3RDEXTRAPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3B800)
+#define RPG_GAMECORE_VCAMERAFREELOOK3RDEXTRAPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD3B3F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraFreelook3rdExtraParams_TypeDefinitionIndex = 16574;
+	inline static constexpr unsigned int VCameraFreelook3rdExtraParams_TypeDefinitionIndex = 17005;
 
 	class VCameraFreelook3rdExtraParams : public ::RPG::GameCore::JsonConfig
 	{

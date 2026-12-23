@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IIHJNOMNIEC_CTOR_OFFSET UNITYSDK_OFFSET(0x173F5B40)
-#define IIHJNOMNIEC_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x173F5B20)
-#define IIHJNOMNIEC_SET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0x173F5B30)
+#define IIHJNOMNIEC_CTOR_OFFSET UNITYSDK_OFFSET(0xBDBD450)
+#define IIHJNOMNIEC_GET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xBDBD430)
+#define IIHJNOMNIEC_SET_ISACTIVE_OFFSET UNITYSDK_OFFSET(0xBDBD440)
 
-inline static constexpr unsigned int IIHJNOMNIEC_TypeDefinitionIndex = 82454;
+inline static constexpr unsigned int IIHJNOMNIEC_TypeDefinitionIndex = 84364;
 
 	class IIHJNOMNIEC : public ::System::Object
 	{

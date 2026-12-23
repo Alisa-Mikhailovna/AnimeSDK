@@ -6,12 +6,12 @@ namespace RPG::GameCore { class LevelPedestrianV2MemberConfig; }
 namespace RPG::GameCore { class LevelPedestrianV2MemberInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANV2MEMBERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA07F10)
-#define RPG_GAMECORE_LEVELPEDESTRIANV2MEMBERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA07DB0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2MEMBERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B4030)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2MEMBERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B3ED0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianV2MemberConfig_TypeDefinitionIndex = 17483;
+	inline static constexpr unsigned int LevelPedestrianV2MemberConfig_TypeDefinitionIndex = 18102;
 
 	class LevelPedestrianV2MemberConfig : public ::RPG::GameCore::JsonConfig
 	{

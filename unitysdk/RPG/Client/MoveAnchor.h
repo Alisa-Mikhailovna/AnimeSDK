@@ -4,7 +4,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MoveAnchor_TypeDefinitionIndex = 70724;
+	inline static constexpr unsigned int MoveAnchor_TypeDefinitionIndex = 71926;
 
 	struct alignas(8) MoveAnchor
 	{

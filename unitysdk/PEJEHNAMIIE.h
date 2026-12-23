@@ -6,10 +6,10 @@ namespace Entitas { class IEntity; }
 namespace RPG::GameCore { class BaseLittleGameAbilityEffectConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PEJEHNAMIIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC948640)
-#define PEJEHNAMIIE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC948240)
+#define PEJEHNAMIIE_CTOR_OFFSET UNITYSDK_OFFSET(0xD197C70)
+#define PEJEHNAMIIE_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD197870)
 
-inline static constexpr unsigned int PEJEHNAMIIE_TypeDefinitionIndex = 79692;
+inline static constexpr unsigned int PEJEHNAMIIE_TypeDefinitionIndex = 81273;
 
 	class PEJEHNAMIIE : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK::PC::OS::CXHandheld { class HandheldUserAgreementDialog; }
 
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDUSERAGREEMENTDIALOG___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D07C670)
-#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDUSERAGREEMENTDIALOG___C__DISPLAYCLASS32_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1D080200)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDUSERAGREEMENTDIALOG___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEBD840)
+#define MIHOYO_SDK_PC_OS_CXHANDHELD_HANDHELDUSERAGREEMENTDIALOG___C__DISPLAYCLASS32_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DEC13D0)
 
 namespace MiHoYo::SDK::PC::OS::CXHandheld
 {
-	inline static constexpr unsigned int HandheldUserAgreementDialog___c__DisplayClass32_0_TypeDefinitionIndex = 8830;
+	inline static constexpr unsigned int HandheldUserAgreementDialog___c__DisplayClass32_0_TypeDefinitionIndex = 8935;
 
 	class HandheldUserAgreementDialog___c__DisplayClass32_0 : public ::System::Object
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PreloadItemScoreRecordChildTask; }
 namespace RPG::GameCore { class PreloadItemScoreRecordTask; }
 
-#define RPG_GAMECORE_PRELOADITEMSCORERECORDTASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB590E0)
-#define RPG_GAMECORE_PRELOADITEMSCORERECORDTASK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB58F70)
+#define RPG_GAMECORE_PRELOADITEMSCORERECORDTASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA30DE0)
+#define RPG_GAMECORE_PRELOADITEMSCORERECORDTASK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA30C70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PreloadItemScoreRecordTask_TypeDefinitionIndex = 16537;
+	inline static constexpr unsigned int PreloadItemScoreRecordTask_TypeDefinitionIndex = 16968;
 
 	class PreloadItemScoreRecordTask : public ::RPG::GameCore::JsonConfig
 	{

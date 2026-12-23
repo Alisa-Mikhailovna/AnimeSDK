@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupStateType_TypeDefinitionIndex = 58304;
+	inline static constexpr unsigned int GroupStateType_TypeDefinitionIndex = 59436;
 
 	enum class GroupStateType : ::System::Int32
 	{

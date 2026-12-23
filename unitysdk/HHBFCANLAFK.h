@@ -3,10 +3,10 @@
 class EJLGLHKDMAI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHBFCANLAFK_CTOR_OFFSET UNITYSDK_OFFSET(0x16C00280)
-#define HHBFCANLAFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C002B0)
+#define HHBFCANLAFK_CTOR_OFFSET UNITYSDK_OFFSET(0x177740C0)
+#define HHBFCANLAFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177740F0)
 
-inline static constexpr unsigned int HHBFCANLAFK_TypeDefinitionIndex = 54459;
+inline static constexpr unsigned int HHBFCANLAFK_TypeDefinitionIndex = 55588;
 
 	class HHBFCANLAFK
 	{

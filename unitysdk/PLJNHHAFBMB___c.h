@@ -5,23 +5,23 @@ namespace RPG::Client { class FightPlayer; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PLJNHHAFBMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC37A00)
-#define PLJNHHAFBMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCC37A40)
-#define PLJNHHAFBMB___C__GETPLAYERUIDS_B__15_0_OFFSET UNITYSDK_OFFSET(0xCC37A50)
+#define PLJNHHAFBMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4605C0)
+#define PLJNHHAFBMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD460600)
+#define PLJNHHAFBMB___C__GETPLAYERUIDS_B__15_0_OFFSET UNITYSDK_OFFSET(0xD460610)
 
-inline static constexpr unsigned int PLJNHHAFBMB___c_TypeDefinitionIndex = 71315;
+inline static constexpr unsigned int PLJNHHAFBMB___c_TypeDefinitionIndex = 72521;
 
 	class PLJNHHAFBMB___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::FightPlayer*, ::System::UInt32>** StaticGet___9__15_0()
 		{
-			return (::System::Func_2<::RPG::Client::FightPlayer*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73480);
+			return (::System::Func_2<::RPG::Client::FightPlayer*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9F50);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73488);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9F58);
 		}
 
 		static ::System::Void _cctor()

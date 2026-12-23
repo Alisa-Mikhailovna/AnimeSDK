@@ -5,23 +5,23 @@ class ODCELNBAEIB;
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define EADBNKPKJLA_CTOR_OFFSET UNITYSDK_OFFSET(0x13461C80)
-#define EADBNKPKJLA_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x13461E90)
-#define EADBNKPKJLA_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x13461D10)
-#define EADBNKPKJLA_KAGICIAJEEA_OFFSET UNITYSDK_OFFSET(0x13461E30)
-#define EADBNKPKJLA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x13461CA0)
+#define EADBNKPKJLA_CTOR_OFFSET UNITYSDK_OFFSET(0x14AFB940)
+#define EADBNKPKJLA_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x14AFBB50)
+#define EADBNKPKJLA_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x14AFB9D0)
+#define EADBNKPKJLA_KAGICIAJEEA_OFFSET UNITYSDK_OFFSET(0x14AFBAF0)
+#define EADBNKPKJLA_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x14AFB960)
 
-inline static constexpr unsigned int EADBNKPKJLA_TypeDefinitionIndex = 81869;
+inline static constexpr unsigned int EADBNKPKJLA_TypeDefinitionIndex = 83774;
 
 	class EADBNKPKJLA : public ::System::Object
 	{
 	public:
-		::UnityEngine::GameObject* OJAHLJGABMJ; // 0x10
-		::UnityEngine::Transform* PDJGEDNLBKJ; // 0x18
-		::System::Single KFNAJCFKJJM; // 0x20
-		::System::Single BPAIDCADMDO; // 0x24
+		::UnityEngine::Transform* PDJGEDNLBKJ; // 0x10
+		::UnityEngine::GameObject* OJAHLJGABMJ; // 0x18
+		::System::Single BOCCPIAECFL; // 0x20
+		::System::Single KFNAJCFKJJM; // 0x24
 		::System::Single HBDJCFFDGDD; // 0x28
-		::System::Single BOCCPIAECFL; // 0x2C
+		::System::Single BPAIDCADMDO; // 0x2C
 		::System::Void _ctor(::UnityEngine::GameObject* a1, ::System::Single a2, ::System::Single a3, ::System::Single a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::System::Single, ::System::Single, ::System::Single))((::PBYTE)hIl2Cpp + EADBNKPKJLA_CTOR_OFFSET))(this, a1, a2, a3, a4);

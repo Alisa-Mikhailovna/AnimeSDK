@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/BOFJHGFAJBN.h"
 
-#define ANNLHJNGJKG_CTOR_OFFSET UNITYSDK_OFFSET(0x16717C00)
-#define ANNLHJNGJKG_LKINLAMMGID_OFFSET UNITYSDK_OFFSET(0x16717C10)
+#define ANNLHJNGJKG_CTOR_OFFSET UNITYSDK_OFFSET(0x17387A40)
+#define ANNLHJNGJKG_LKINLAMMGID_OFFSET UNITYSDK_OFFSET(0x17387A50)
 
-inline static constexpr unsigned int ANNLHJNGJKG_TypeDefinitionIndex = 50726;
+inline static constexpr unsigned int ANNLHJNGJKG_TypeDefinitionIndex = 51583;
 
 	class ANNLHJNGJKG : public ::BOFJHGFAJBN
 	{

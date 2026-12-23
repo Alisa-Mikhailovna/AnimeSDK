@@ -6,25 +6,25 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_AVATAREFFECTRENDERER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD02D540)
-#define RPG_CLIENT_AVATAREFFECTRENDERER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD02D580)
-#define RPG_CLIENT_AVATAREFFECTRENDERER___C__GET_MATERIALS_B__3_0_OFFSET UNITYSDK_OFFSET(0xD02D590)
+#define RPG_CLIENT_AVATAREFFECTRENDERER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD91DC80)
+#define RPG_CLIENT_AVATAREFFECTRENDERER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD91DCC0)
+#define RPG_CLIENT_AVATAREFFECTRENDERER___C__GET_MATERIALS_B__3_0_OFFSET UNITYSDK_OFFSET(0xD91DCD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarEffectRenderer___c_TypeDefinitionIndex = 72212;
+	inline static constexpr unsigned int AvatarEffectRenderer___c_TypeDefinitionIndex = 73425;
 
 	class AvatarEffectRenderer___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x56670);
-		}
-
 		static ::System::Func_2<::System::Object*, ::UnityEngine::Material*>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::System::Object*, ::UnityEngine::Material*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x56678);
+			return (::System::Func_2<::System::Object*, ::UnityEngine::Material*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x55BB0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x55BB8);
 		}
 
 		static ::System::Void _cctor()

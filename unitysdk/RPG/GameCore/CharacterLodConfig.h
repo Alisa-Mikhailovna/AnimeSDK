@@ -9,12 +9,12 @@ namespace RPG::GameCore { class CharacterPrefabLodInfo; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHARACTERLODCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E783700)
-#define RPG_GAMECORE_CHARACTERLODCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7835B0)
+#define RPG_GAMECORE_CHARACTERLODCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F632130)
+#define RPG_GAMECORE_CHARACTERLODCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F631FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterLodConfig_TypeDefinitionIndex = 19289;
+	inline static constexpr unsigned int CharacterLodConfig_TypeDefinitionIndex = 19916;
 
 	class CharacterLodConfig : public ::RPG::GameCore::JsonConfig
 	{

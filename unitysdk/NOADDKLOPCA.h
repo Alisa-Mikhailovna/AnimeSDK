@@ -11,19 +11,19 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NOADDKLOPCA_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xC5CBA70)
-#define NOADDKLOPCA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5CB5B0)
-#define NOADDKLOPCA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC5CB830)
-#define NOADDKLOPCA_TICK_OFFSET UNITYSDK_OFFSET(0xC5CBA00)
+#define NOADDKLOPCA_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xCD87920)
+#define NOADDKLOPCA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD87460)
+#define NOADDKLOPCA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCD876E0)
+#define NOADDKLOPCA_TICK_OFFSET UNITYSDK_OFFSET(0xCD878B0)
 
-inline static constexpr unsigned int NOADDKLOPCA_TypeDefinitionIndex = 80383;
+inline static constexpr unsigned int NOADDKLOPCA_TypeDefinitionIndex = 81964;
 
 	class NOADDKLOPCA : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::HBLDGJCDJPF*>* OJFECHILFHG; // 0x10
-		::AFNDGNFOAKC* HFOFIODMFGB; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChimeraDuelBuffType, ::System::String*>* IMGOJOKFAMK; // 0x20
+		::AFNDGNFOAKC* HFOFIODMFGB; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ChimeraDuelBuffType, ::System::String*>* IMGOJOKFAMK; // 0x18
+		::System::Collections::Generic::List_1<::HBLDGJCDJPF*>* OJFECHILFHG; // 0x20
 		::System::Void _ctor(::KAKADGHNMFK* a1, ::KAKADGHNMFK* a2, ::KAKADGHNMFK* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::KAKADGHNMFK*, ::KAKADGHNMFK*, ::KAKADGHNMFK*))((::PBYTE)hIl2Cpp + NOADDKLOPCA_CTOR_OFFSET))(this, a1, a2, a3);

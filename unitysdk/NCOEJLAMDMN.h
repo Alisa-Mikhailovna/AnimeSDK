@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByFromBattleViewModeChange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCOEJLAMDMN_CTOR_OFFSET UNITYSDK_OFFSET(0xC3A5630)
-#define NCOEJLAMDMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3A5660)
+#define NCOEJLAMDMN_CTOR_OFFSET UNITYSDK_OFFSET(0xCB913B0)
+#define NCOEJLAMDMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB913E0)
 
-inline static constexpr unsigned int NCOEJLAMDMN_TypeDefinitionIndex = 55769;
+inline static constexpr unsigned int NCOEJLAMDMN_TypeDefinitionIndex = 56898;
 
 	class NCOEJLAMDMN
 	{

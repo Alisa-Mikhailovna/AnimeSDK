@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MCACNDOPNEB_RF_PlayerTowerComponent_TypeDefinitionIndex = 38028;
+inline static constexpr unsigned int MCACNDOPNEB_RF_PlayerTowerComponent_TypeDefinitionIndex = 38688;
 
 	enum class MCACNDOPNEB_RF_PlayerTowerComponent : ::System::Byte
 	{

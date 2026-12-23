@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightTraitMazebuffPlusConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTTRAITMAZEBUFFPLUSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95B640)
-#define RPG_GAMECORE_GRIDFIGHTTRAITMAZEBUFFPLUSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E95B490)
+#define RPG_GAMECORE_GRIDFIGHTTRAITMAZEBUFFPLUSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F835280)
+#define RPG_GAMECORE_GRIDFIGHTTRAITMAZEBUFFPLUSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8350D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTraitMazebuffPlusConfigRow_TypeDefinitionIndex = 13799;
+	inline static constexpr unsigned int GridFightTraitMazebuffPlusConfigRow_TypeDefinitionIndex = 14165;
 
 	class GridFightTraitMazebuffPlusConfigRow : public ::System::Object
 	{

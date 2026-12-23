@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimOneWayEntryConfig; }
 namespace RPG::GameCore { class LittleGameTriggerConfig; }
 
-#define RPG_GAMECORE_FIVEDIMONEWAYENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DB260)
-#define RPG_GAMECORE_FIVEDIMONEWAYENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8C8950)
+#define RPG_GAMECORE_FIVEDIMONEWAYENTRYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7700F0)
+#define RPG_GAMECORE_FIVEDIMONEWAYENTRYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F75C600)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimOneWayEntryConfig_TypeDefinitionIndex = 18697;
+	inline static constexpr unsigned int FiveDimOneWayEntryConfig_TypeDefinitionIndex = 19317;
 
 	class FiveDimOneWayEntryConfig : public ::RPG::GameCore::JsonConfig
 	{

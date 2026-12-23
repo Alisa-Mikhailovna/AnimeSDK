@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvHideMazeBtn; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KMHMECDOEDG_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA2E10)
-#define KMHMECDOEDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDA2E40)
+#define KMHMECDOEDG_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A9090)
+#define KMHMECDOEDG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC4A90C0)
 
-inline static constexpr unsigned int KMHMECDOEDG_TypeDefinitionIndex = 59113;
+inline static constexpr unsigned int KMHMECDOEDG_TypeDefinitionIndex = 60245;
 
 	class KMHMECDOEDG
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HEDGEHOGTEAM_EASYTOUCH_QUICKDRAG_ONDRAG_CTOR_OFFSET UNITYSDK_OFFSET(0x17597ED0)
+#define HEDGEHOGTEAM_EASYTOUCH_QUICKDRAG_ONDRAG_CTOR_OFFSET UNITYSDK_OFFSET(0x17E919B0)
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickDrag_OnDrag_TypeDefinitionIndex = 41231;
+	inline static constexpr unsigned int QuickDrag_OnDrag_TypeDefinitionIndex = 41889;
 
 	class QuickDrag_OnDrag
 	{

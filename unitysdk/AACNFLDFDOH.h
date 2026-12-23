@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int AACNFLDFDOH_TypeDefinitionIndex = 48167;
+inline static constexpr unsigned int AACNFLDFDOH_TypeDefinitionIndex = 49013;
 
 	struct alignas(4) AACNFLDFDOH
 	{

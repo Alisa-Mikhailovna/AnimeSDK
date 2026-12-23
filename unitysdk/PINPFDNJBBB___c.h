@@ -5,23 +5,23 @@ class CIPCDNCKCGE;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define PINPFDNJBBB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB9C600)
-#define PINPFDNJBBB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCB9C630)
-#define PINPFDNJBBB___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xCB9C640)
+#define PINPFDNJBBB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3B9960)
+#define PINPFDNJBBB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3B9990)
+#define PINPFDNJBBB___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xD3B99A0)
 
-inline static constexpr unsigned int PINPFDNJBBB___c_TypeDefinitionIndex = 83540;
+inline static constexpr unsigned int PINPFDNJBBB___c_TypeDefinitionIndex = 85467;
 
 	class PINPFDNJBBB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71ED0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78C90);
 		}
 
 		static ::System::Comparison_1<::CIPCDNCKCGE*>** StaticGet___9__0_0()
 		{
-			return (::System::Comparison_1<::CIPCDNCKCGE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71ED8);
+			return (::System::Comparison_1<::CIPCDNCKCGE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78C98);
 		}
 
 		static ::System::Void _cctor()

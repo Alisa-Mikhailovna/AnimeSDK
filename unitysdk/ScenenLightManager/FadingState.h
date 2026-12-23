@@ -3,7 +3,7 @@
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int FadingState_TypeDefinitionIndex = 50188;
+	inline static constexpr unsigned int FadingState_TypeDefinitionIndex = 51045;
 
 	enum class FadingState : ::System::Int32
 	{

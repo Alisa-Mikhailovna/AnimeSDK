@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/SRDebugger/SortAttribute.h"
 
-#define SROPTIONS_SORTATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB71FD80)
+#define SROPTIONS_SORTATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA68CA0)
 
-inline static constexpr unsigned int SROptions_SortAttribute_TypeDefinitionIndex = 46955;
+inline static constexpr unsigned int SROptions_SortAttribute_TypeDefinitionIndex = 47784;
 
 	class SROptions_SortAttribute : public ::SRDebugger::SortAttribute
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define XLUA_CAST_INT16_CTOR_OFFSET UNITYSDK_OFFSET(0x15B75D70)
+#define XLUA_CAST_INT16_CTOR_OFFSET UNITYSDK_OFFSET(0x16570E30)
 
 namespace XLua::Cast
 {
-	inline static constexpr unsigned int Int16_TypeDefinitionIndex = 51346;
+	inline static constexpr unsigned int Int16_TypeDefinitionIndex = 52425;
 
 	class Int16
 	{

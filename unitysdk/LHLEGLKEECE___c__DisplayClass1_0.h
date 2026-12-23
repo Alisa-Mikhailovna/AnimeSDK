@@ -5,10 +5,10 @@ class LHLEGLKEECE;
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define LHLEGLKEECE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF516E0)
-#define LHLEGLKEECE___C__DISPLAYCLASS1_0__LOADART_B__0_OFFSET UNITYSDK_OFFSET(0xBF52500)
+#define LHLEGLKEECE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC6B0350)
+#define LHLEGLKEECE___C__DISPLAYCLASS1_0__LOADART_B__0_OFFSET UNITYSDK_OFFSET(0xC6B1140)
 
-inline static constexpr unsigned int LHLEGLKEECE___c__DisplayClass1_0_TypeDefinitionIndex = 58561;
+inline static constexpr unsigned int LHLEGLKEECE___c__DisplayClass1_0_TypeDefinitionIndex = 59692;
 
 	class LHLEGLKEECE___c__DisplayClass1_0 : public ::System::Object
 	{

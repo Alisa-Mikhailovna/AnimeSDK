@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KMIIPKCBNIE;
 
-#define KMIIPKCBNIE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBDA7010)
-#define KMIIPKCBNIE___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xBDA7470)
+#define KMIIPKCBNIE___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC4AD3F0)
+#define KMIIPKCBNIE___C__DISPLAYCLASS1_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xC4AD850)
 
-inline static constexpr unsigned int KMIIPKCBNIE___c__DisplayClass1_0_TypeDefinitionIndex = 53868;
+inline static constexpr unsigned int KMIIPKCBNIE___c__DisplayClass1_0_TypeDefinitionIndex = 54996;
 
 	class KMIIPKCBNIE___c__DisplayClass1_0 : public ::System::Object
 	{

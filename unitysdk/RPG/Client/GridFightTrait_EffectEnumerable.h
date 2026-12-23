@@ -4,12 +4,12 @@
 namespace RPG::Client { class IGridFightTraitEffect; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAIT_EFFECTENUMERABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x94B0)
-#define RPG_CLIENT_GRIDFIGHTTRAIT_EFFECTENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xF5800)
+#define RPG_CLIENT_GRIDFIGHTTRAIT_EFFECTENUMERABLE_CTOR_OFFSET UNITYSDK_OFFSET(0x9AB0)
+#define RPG_CLIENT_GRIDFIGHTTRAIT_EFFECTENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xFAE40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTrait_EffectEnumerable_TypeDefinitionIndex = 67322;
+	inline static constexpr unsigned int GridFightTrait_EffectEnumerable_TypeDefinitionIndex = 68514;
 
 	struct alignas(8) GridFightTrait_EffectEnumerable
 	{

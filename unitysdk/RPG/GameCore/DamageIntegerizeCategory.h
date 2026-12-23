@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DamageIntegerizeCategory_TypeDefinitionIndex = 25102;
+	inline static constexpr unsigned int DamageIntegerizeCategory_TypeDefinitionIndex = 25759;
 
 	enum class DamageIntegerizeCategory : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2TreeStats_TypeDefinitionIndex = 37729;
+	inline static constexpr unsigned int B2TreeStats_TypeDefinitionIndex = 38389;
 
 	struct alignas(4) B2TreeStats
 	{

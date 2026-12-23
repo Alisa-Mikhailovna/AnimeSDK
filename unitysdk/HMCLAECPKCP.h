@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/SyncCheckItemBase.h"
 namespace System { class Object; }
 
-#define HMCLAECPKCP_CTOR_OFFSET UNITYSDK_OFFSET(0x16D15420)
-#define HMCLAECPKCP__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0x16D15440)
+#define HMCLAECPKCP_CTOR_OFFSET UNITYSDK_OFFSET(0x17852D80)
+#define HMCLAECPKCP__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0x17852DA0)
 
-inline static constexpr unsigned int HMCLAECPKCP_TypeDefinitionIndex = 61154;
+inline static constexpr unsigned int HMCLAECPKCP_TypeDefinitionIndex = 62291;
 
 	class HMCLAECPKCP : public ::RPG::Client::SyncCheckItemBase
 	{

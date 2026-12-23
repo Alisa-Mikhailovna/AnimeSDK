@@ -4,18 +4,18 @@
 class EHMEPOMCGNG;
 namespace System { class Object; }
 
-#define EHMEPOMCGNG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5858A0)
-#define EHMEPOMCGNG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5858E0)
-#define EHMEPOMCGNG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5858F0)
+#define EHMEPOMCGNG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20455870)
+#define EHMEPOMCGNG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204558B0)
+#define EHMEPOMCGNG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x204558C0)
 
-inline static constexpr unsigned int EHMEPOMCGNG___c_TypeDefinitionIndex = 26250;
+inline static constexpr unsigned int EHMEPOMCGNG___c_TypeDefinitionIndex = 26908;
 
 	class EHMEPOMCGNG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41F50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34E60);
 		}
 
 		static ::System::Void _cctor()

@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::Console { class PayManagerBase; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define MIHOYO_SDK_CONSOLE_PAYMANAGERBASE___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFA2BF0)
-#define MIHOYO_SDK_CONSOLE_PAYMANAGERBASE___C__DISPLAYCLASS26_0__GETPRODUCTS_B__0_OFFSET UNITYSDK_OFFSET(0x1CFA49F0)
+#define MIHOYO_SDK_CONSOLE_PAYMANAGERBASE___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDD69C0)
+#define MIHOYO_SDK_CONSOLE_PAYMANAGERBASE___C__DISPLAYCLASS26_0__GETPRODUCTS_B__0_OFFSET UNITYSDK_OFFSET(0x1DDD7920)
 
 namespace MiHoYo::SDK::Console
 {
-	inline static constexpr unsigned int PayManagerBase___c__DisplayClass26_0_TypeDefinitionIndex = 8994;
+	inline static constexpr unsigned int PayManagerBase___c__DisplayClass26_0_TypeDefinitionIndex = 9101;
 
 	class PayManagerBase___c__DisplayClass26_0 : public ::System::Object
 	{

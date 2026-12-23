@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPhotoGraphFovLevelRange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCDMFDPPLIO_CTOR_OFFSET UNITYSDK_OFFSET(0xBBBC400)
-#define KCDMFDPPLIO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBBBC430)
+#define KCDMFDPPLIO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A0BF0)
+#define KCDMFDPPLIO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC2A0C20)
 
-inline static constexpr unsigned int KCDMFDPPLIO_TypeDefinitionIndex = 54325;
+inline static constexpr unsigned int KCDMFDPPLIO_TypeDefinitionIndex = 55454;
 
 	class KCDMFDPPLIO
 	{

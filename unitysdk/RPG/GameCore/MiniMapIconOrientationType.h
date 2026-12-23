@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MiniMapIconOrientationType_TypeDefinitionIndex = 12615;
+	inline static constexpr unsigned int MiniMapIconOrientationType_TypeDefinitionIndex = 12980;
 
 	enum class MiniMapIconOrientationType : ::System::Int32
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::Client { class RoadRashGameModifier_MatchLevelAIGlobalParams; }
 namespace System { class String; }
 
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAIGLOBALPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E541990)
-#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAIGLOBALPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E53FC80)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAIGLOBALPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3DC230)
+#define RPG_CLIENT_ROADRASHGAMEMODIFIER_MATCHLEVELAIGLOBALPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3DA520)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RoadRashGameModifier_MatchLevelAIGlobalParams_TypeDefinitionIndex = 10327;
+	inline static constexpr unsigned int RoadRashGameModifier_MatchLevelAIGlobalParams_TypeDefinitionIndex = 10618;
 
 	class RoadRashGameModifier_MatchLevelAIGlobalParams : public ::RPG::GameCore::JsonConfig
 	{

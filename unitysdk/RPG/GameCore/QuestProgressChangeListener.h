@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class QuestProgressChangeListener; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_QUESTPROGRESSCHANGELISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB79240)
-#define RPG_GAMECORE_QUESTPROGRESSCHANGELISTENER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB79250)
-#define RPG_GAMECORE_QUESTPROGRESSCHANGELISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB79210)
+#define RPG_GAMECORE_QUESTPROGRESSCHANGELISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA51060)
+#define RPG_GAMECORE_QUESTPROGRESSCHANGELISTENER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA51070)
+#define RPG_GAMECORE_QUESTPROGRESSCHANGELISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA51030)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QuestProgressChangeListener_TypeDefinitionIndex = 21556;
+	inline static constexpr unsigned int QuestProgressChangeListener_TypeDefinitionIndex = 22203;
 
 	class QuestProgressChangeListener : public ::RPG::GameCore::TaskConfig
 	{

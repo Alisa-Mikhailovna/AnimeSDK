@@ -6,29 +6,29 @@ class OBFADADBJHB;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define OBFADADBJHB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC640BA0)
-#define OBFADADBJHB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC640BD0)
-#define OBFADADBJHB___C__SETIGNOREEXTERNALCOLLISION_B__6_0_OFFSET UNITYSDK_OFFSET(0xC640BE0)
-#define OBFADADBJHB___C__SETIGNOREEXTERNALCOLLISION_B__6_1_OFFSET UNITYSDK_OFFSET(0xC640C10)
+#define OBFADADBJHB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCE56540)
+#define OBFADADBJHB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCE56570)
+#define OBFADADBJHB___C__SETIGNOREEXTERNALCOLLISION_B__6_0_OFFSET UNITYSDK_OFFSET(0xCE56580)
+#define OBFADADBJHB___C__SETIGNOREEXTERNALCOLLISION_B__6_1_OFFSET UNITYSDK_OFFSET(0xCE565B0)
 
-inline static constexpr unsigned int OBFADADBJHB___c_TypeDefinitionIndex = 79220;
+inline static constexpr unsigned int OBFADADBJHB___c_TypeDefinitionIndex = 80465;
 
 	class OBFADADBJHB___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_2<::OBFADADBJHB*, ::HIOEAKHGILF*>** StaticGet___9__6_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Action_2<::OBFADADBJHB*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F340);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51300);
 		}
 
 		static ::System::Action_2<::OBFADADBJHB*, ::HIOEAKHGILF*>** StaticGet___9__6_1()
 		{
-			return (::System::Action_2<::OBFADADBJHB*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F348);
+			return (::System::Action_2<::OBFADADBJHB*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51308);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Action_2<::OBFADADBJHB*, ::HIOEAKHGILF*>** StaticGet___9__6_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F350);
+			return (::System::Action_2<::OBFADADBJHB*, ::HIOEAKHGILF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51310);
 		}
 
 		static ::System::Void _cctor()

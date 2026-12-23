@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JOFMHMLMPOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D88A370)
+#define JOFMHMLMPOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6CD770)
 
-inline static constexpr unsigned int JOFMHMLMPOP_TypeDefinitionIndex = 37388;
+inline static constexpr unsigned int JOFMHMLMPOP_TypeDefinitionIndex = 38048;
 
 	class JOFMHMLMPOP : public ::System::Object
 	{

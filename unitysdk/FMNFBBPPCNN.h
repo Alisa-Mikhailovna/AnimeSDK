@@ -3,7 +3,7 @@
 #include "unitysdk/MHCOBFJNNJB.h"
 #include "unitysdk/RPG/Client/LittleGame/Match3/Match3PVP1v1GameResult.h"
 
-inline static constexpr unsigned int FMNFBBPPCNN_TypeDefinitionIndex = 43251;
+inline static constexpr unsigned int FMNFBBPPCNN_TypeDefinitionIndex = 43899;
 
 	struct alignas(4) FMNFBBPPCNN
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SkipPopupUIOffset; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KFNGCCJCHCK_CTOR_OFFSET UNITYSDK_OFFSET(0xBC55D10)
-#define KFNGCCJCHCK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC55D40)
+#define KFNGCCJCHCK_CTOR_OFFSET UNITYSDK_OFFSET(0xC3425D0)
+#define KFNGCCJCHCK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC342600)
 
-inline static constexpr unsigned int KFNGCCJCHCK_TypeDefinitionIndex = 56821;
+inline static constexpr unsigned int KFNGCCJCHCK_TypeDefinitionIndex = 57950;
 
 	class KFNGCCJCHCK
 	{

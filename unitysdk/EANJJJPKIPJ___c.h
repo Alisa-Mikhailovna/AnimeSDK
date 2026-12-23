@@ -4,18 +4,18 @@
 class EANJJJPKIPJ;
 namespace System { class Object; }
 
-#define EANJJJPKIPJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F50F500)
-#define EANJJJPKIPJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F50F540)
-#define EANJJJPKIPJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F50F550)
+#define EANJJJPKIPJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203DE280)
+#define EANJJJPKIPJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203DE2C0)
+#define EANJJJPKIPJ___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x203DE2D0)
 
-inline static constexpr unsigned int EANJJJPKIPJ___c_TypeDefinitionIndex = 26074;
+inline static constexpr unsigned int EANJJJPKIPJ___c_TypeDefinitionIndex = 26732;
 
 	class EANJJJPKIPJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47370);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29520);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class DEBAGFJEEIA;
 namespace System { class Object; }
 
-#define DEBAGFJEEIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F468C60)
-#define DEBAGFJEEIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F468C90)
-#define DEBAGFJEEIA___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F468CA0)
+#define DEBAGFJEEIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203367F0)
+#define DEBAGFJEEIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20336820)
+#define DEBAGFJEEIA___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20336830)
 
-inline static constexpr unsigned int DEBAGFJEEIA___c_TypeDefinitionIndex = 31081;
+inline static constexpr unsigned int DEBAGFJEEIA___c_TypeDefinitionIndex = 31839;
 
 	class DEBAGFJEEIA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2A9B0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14080);
 		}
 
 		static ::System::Void _cctor()

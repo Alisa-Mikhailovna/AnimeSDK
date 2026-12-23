@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAttackType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PMNONBEMIGO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC57EF0)
-#define PMNONBEMIGO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC57F20)
+#define PMNONBEMIGO_CTOR_OFFSET UNITYSDK_OFFSET(0xD4829C0)
+#define PMNONBEMIGO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD4829F0)
 
-inline static constexpr unsigned int PMNONBEMIGO_TypeDefinitionIndex = 55649;
+inline static constexpr unsigned int PMNONBEMIGO_TypeDefinitionIndex = 56778;
 
 	class PMNONBEMIGO
 	{

@@ -5,18 +5,18 @@ class COHADEJAPEF;
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarblePredicateConfig; }
 
-#define LHJPMDPJPEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB5AA0)
-#define LHJPMDPJPEC_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DABB130)
-#define LHJPMDPJPEC_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1DABB070)
+#define LHJPMDPJPEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E905C80)
+#define LHJPMDPJPEC_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E90B340)
+#define LHJPMDPJPEC_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E90B280)
 
-inline static constexpr unsigned int LHJPMDPJPEC_TypeDefinitionIndex = 44144;
+inline static constexpr unsigned int LHJPMDPJPEC_TypeDefinitionIndex = 44802;
 
 	class LHJPMDPJPEC : public ::BKABEBEPPJK
 	{
 	public:
-		::COHADEJAPEF* CHOOMNGLJHI; // 0x18
-		::COHADEJAPEF* LNMOCNDILJN; // 0x20
-		::RPG::GameCore::MarblePredicateConfig* CNMEGFAOPIA; // 0x28
+		::COHADEJAPEF* LNMOCNDILJN; // 0x18
+		::RPG::GameCore::MarblePredicateConfig* CNMEGFAOPIA; // 0x20
+		::COHADEJAPEF* CHOOMNGLJHI; // 0x28
 		::System::Void _ctor(::RPG::GameCore::MarblePredicateConfig* a1, ::JMOHKKCNCMA* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::MarblePredicateConfig*, ::JMOHKKCNCMA*))((::PBYTE)hIl2Cpp + LHJPMDPJPEC_CTOR_OFFSET))(this, a1, a2);

@@ -3,21 +3,21 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ChimeraDuelInfoCollectionService; }
 
-#define RPG_CLIENT_CHIMERADUELSTATIC_DISPOSEINFOSERVICE_OFFSET UNITYSDK_OFFSET(0xD4A3720)
-#define RPG_CLIENT_CHIMERADUELSTATIC_GET_INFOSERVICE_OFFSET UNITYSDK_OFFSET(0xD4A6030)
-#define RPG_CLIENT_CHIMERADUELSTATIC_INITINFOSERVICE_OFFSET UNITYSDK_OFFSET(0xD4A2DD0)
-#define RPG_CLIENT_CHIMERADUELSTATIC_SET_INFOSERVICE_OFFSET UNITYSDK_OFFSET(0xD4A6040)
+#define RPG_CLIENT_CHIMERADUELSTATIC_DISPOSEINFOSERVICE_OFFSET UNITYSDK_OFFSET(0xDDDF3F0)
+#define RPG_CLIENT_CHIMERADUELSTATIC_GET_INFOSERVICE_OFFSET UNITYSDK_OFFSET(0xDDE1430)
+#define RPG_CLIENT_CHIMERADUELSTATIC_INITINFOSERVICE_OFFSET UNITYSDK_OFFSET(0xDDDE9F0)
+#define RPG_CLIENT_CHIMERADUELSTATIC_SET_INFOSERVICE_OFFSET UNITYSDK_OFFSET(0xDDE1440)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraDuelStatic_TypeDefinitionIndex = 64746;
+	inline static constexpr unsigned int ChimeraDuelStatic_TypeDefinitionIndex = 65930;
 
 	class ChimeraDuelStatic : public ::System::Object
 	{
 	public:
 		static ::RPG::Client::ChimeraDuelInfoCollectionService** StaticGet__InfoService_k__BackingField()
 		{
-			return (::RPG::Client::ChimeraDuelInfoCollectionService**)UnitySDK::FromName("RPG.Client", "ChimeraDuelStatic")->GetStaticField(0x11090);
+			return (::RPG::Client::ChimeraDuelInfoCollectionService**)UnitySDK::FromName("RPG.Client", "ChimeraDuelStatic")->GetStaticField(0x66E0);
 		}
 
 		static ::RPG::Client::ChimeraDuelInfoCollectionService* get_InfoService()

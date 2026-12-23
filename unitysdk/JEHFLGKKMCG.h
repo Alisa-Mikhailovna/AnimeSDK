@@ -5,16 +5,16 @@
 class FCOEMCEDLNL;
 class JEHFLGKKMCG;
 
-#define JEHFLGKKMCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E20BB40)
-#define JEHFLGKKMCG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E20BA10)
+#define JEHFLGKKMCG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F099BE0)
+#define JEHFLGKKMCG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F099AB0)
 
-inline static constexpr unsigned int JEHFLGKKMCG_TypeDefinitionIndex = 13617;
+inline static constexpr unsigned int JEHFLGKKMCG_TypeDefinitionIndex = 13983;
 
 	class JEHFLGKKMCG : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GridFightRoleSkillTag BFHMAFAGGFM; // 0x10
-		::System::UInt32 NALMBOOCCIN; // 0x14
+		::System::UInt32 NALMBOOCCIN; // 0x10
+		::RPG::GameCore::GridFightRoleSkillTag BFHMAFAGGFM; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JEHFLGKKMCG_CTOR_OFFSET))(this);

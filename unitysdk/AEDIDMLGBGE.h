@@ -7,11 +7,11 @@ class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceOrPredicateConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AEDIDMLGBGE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1D7030B0)
-#define AEDIDMLGBGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7031B0)
-#define AEDIDMLGBGE_ISMATCHIMPL_OFFSET UNITYSDK_OFFSET(0x1D703230)
+#define AEDIDMLGBGE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1E545FB0)
+#define AEDIDMLGBGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5460B0)
+#define AEDIDMLGBGE_ISMATCHIMPL_OFFSET UNITYSDK_OFFSET(0x1E546130)
 
-inline static constexpr unsigned int AEDIDMLGBGE_TypeDefinitionIndex = 38339;
+inline static constexpr unsigned int AEDIDMLGBGE_TypeDefinitionIndex = 38999;
 
 	class AEDIDMLGBGE
 	{

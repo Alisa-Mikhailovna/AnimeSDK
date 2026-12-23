@@ -7,13 +7,13 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MeshFilter; }
 
-#define RPG_CLIENT_ACHERONSPACESLICER_CAJFGOIOKGF_OFFSET UNITYSDK_OFFSET(0xCCE2200)
-#define RPG_CLIENT_ACHERONSPACESLICER_CTOR_OFFSET UNITYSDK_OFFSET(0xCCE2A20)
-#define RPG_CLIENT_ACHERONSPACESLICER_FOOPKKPADGM_OFFSET UNITYSDK_OFFSET(0xCCE26B0)
+#define RPG_CLIENT_ACHERONSPACESLICER_CAJFGOIOKGF_OFFSET UNITYSDK_OFFSET(0xD551860)
+#define RPG_CLIENT_ACHERONSPACESLICER_CTOR_OFFSET UNITYSDK_OFFSET(0xD552070)
+#define RPG_CLIENT_ACHERONSPACESLICER_FOOPKKPADGM_OFFSET UNITYSDK_OFFSET(0xD551D00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AcheronSpaceSlicer_TypeDefinitionIndex = 72318;
+	inline static constexpr unsigned int AcheronSpaceSlicer_TypeDefinitionIndex = 73533;
 
 	class AcheronSpaceSlicer : public ::UnityEngine::MonoBehaviour
 	{

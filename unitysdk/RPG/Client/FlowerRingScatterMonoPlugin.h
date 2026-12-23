@@ -7,11 +7,11 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_FLOWERRINGSCATTERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD9D0B80)
+#define RPG_CLIENT_FLOWERRINGSCATTERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE35B4C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FlowerRingScatterMonoPlugin_TypeDefinitionIndex = 72583;
+	inline static constexpr unsigned int FlowerRingScatterMonoPlugin_TypeDefinitionIndex = 73798;
 
 	class FlowerRingScatterMonoPlugin
 	{

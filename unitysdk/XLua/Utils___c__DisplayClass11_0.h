@@ -4,12 +4,12 @@
 namespace System::Reflection { class MethodInfo; }
 namespace System::Reflection { class PropertyInfo; }
 
-#define XLUA_UTILS___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x162FB530)
-#define XLUA_UTILS___C__DISPLAYCLASS11_0__GETINTEGERUSERDATAPROPERTY_B__0_OFFSET UNITYSDK_OFFSET(0x1630B010)
+#define XLUA_UTILS___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16CFA550)
+#define XLUA_UTILS___C__DISPLAYCLASS11_0__GETINTEGERUSERDATAPROPERTY_B__0_OFFSET UNITYSDK_OFFSET(0x16D0A3A0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int Utils___c__DisplayClass11_0_TypeDefinitionIndex = 51319;
+	inline static constexpr unsigned int Utils___c__DisplayClass11_0_TypeDefinitionIndex = 52398;
 
 	class Utils___c__DisplayClass11_0 : public ::System::Object
 	{

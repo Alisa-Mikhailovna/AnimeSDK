@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtBattleLineupEquipPreset; }
 
-#define RPG_GAMECORE_RTBATTLELINEUPEQUIPPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC60C30)
-#define RPG_GAMECORE_RTBATTLELINEUPEQUIPPRESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC60BF0)
+#define RPG_GAMECORE_RTBATTLELINEUPEQUIPPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB07E10)
+#define RPG_GAMECORE_RTBATTLELINEUPEQUIPPRESET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB07DD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleLineupEquipPreset_TypeDefinitionIndex = 18213;
+	inline static constexpr unsigned int RtBattleLineupEquipPreset_TypeDefinitionIndex = 18833;
 
 	class RtBattleLineupEquipPreset : public ::RPG::GameCore::JsonConfig
 	{

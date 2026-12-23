@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class EasyFog; }
 
-#define STAGEHARMONYEASYFOGBEHAVIORLINKSLOT_KPBJACHOFBF_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A3CE0)
+#define STAGEHARMONYEASYFOGBEHAVIORLINKSLOT_KPBJACHOFBF_CTOR_OFFSET UNITYSDK_OFFSET(0xFE79E40)
 
-inline static constexpr unsigned int StageHarmonyEasyFogBehaviorLinkSlot_KPBJACHOFBF_TypeDefinitionIndex = 48394;
+inline static constexpr unsigned int StageHarmonyEasyFogBehaviorLinkSlot_KPBJACHOFBF_TypeDefinitionIndex = 49240;
 
 	class StageHarmonyEasyFogBehaviorLinkSlot_KPBJACHOFBF : public ::System::Object
 	{

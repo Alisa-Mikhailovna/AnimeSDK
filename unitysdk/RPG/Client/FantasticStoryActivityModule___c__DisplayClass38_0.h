@@ -4,12 +4,12 @@
 namespace RPG::Client { class FantasticStoryActivityModule; }
 namespace RPG::Client { class FantasticStoryBuffData; }
 
-#define RPG_CLIENT_FANTASTICSTORYACTIVITYMODULE___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8310B0)
-#define RPG_CLIENT_FANTASTICSTORYACTIVITYMODULE___C__DISPLAYCLASS38_0__GETSLOTSTAGEBUFFDATA_B__0_OFFSET UNITYSDK_OFFSET(0xD836B90)
+#define RPG_CLIENT_FANTASTICSTORYACTIVITYMODULE___C__DISPLAYCLASS38_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1C8E80)
+#define RPG_CLIENT_FANTASTICSTORYACTIVITYMODULE___C__DISPLAYCLASS38_0__GETSLOTSTAGEBUFFDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE1CE960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FantasticStoryActivityModule___c__DisplayClass38_0_TypeDefinitionIndex = 65416;
+	inline static constexpr unsigned int FantasticStoryActivityModule___c__DisplayClass38_0_TypeDefinitionIndex = 66600;
 
 	class FantasticStoryActivityModule___c__DisplayClass38_0 : public ::System::Object
 	{

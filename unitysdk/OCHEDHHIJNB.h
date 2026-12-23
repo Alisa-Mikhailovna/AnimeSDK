@@ -3,16 +3,16 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 class ALMFLCJCHKP;
-class LDLCIEJKBNH_OFMKBFBJDAO;
+class LDLCIEJKBNH_AALIGKBHAPN;
 namespace RPG::GameCore { class ChenLingBattleEffectConfig; }
 namespace RPG::GameCore { class ChenLingBattleEffectTier; }
 namespace System { class String; }
 
-#define OCHEDHHIJNB_FAPKFFKNCOD_OFFSET UNITYSDK_OFFSET(0xC667C20)
-#define OCHEDHHIJNB_FIFLBLPMGOO_OFFSET UNITYSDK_OFFSET(0xC667ED0)
-#define OCHEDHHIJNB_IHOLEGDCFNO_OFFSET UNITYSDK_OFFSET(0xC667CB0)
+#define OCHEDHHIJNB_FAPKFFKNCOD_OFFSET UNITYSDK_OFFSET(0xCE80EE0)
+#define OCHEDHHIJNB_FIFLBLPMGOO_OFFSET UNITYSDK_OFFSET(0xCE811A0)
+#define OCHEDHHIJNB_IHOLEGDCFNO_OFFSET UNITYSDK_OFFSET(0xCE80F70)
 
-inline static constexpr unsigned int OCHEDHHIJNB_TypeDefinitionIndex = 80570;
+inline static constexpr unsigned int OCHEDHHIJNB_TypeDefinitionIndex = 82151;
 
 	class OCHEDHHIJNB : public ::System::Object
 	{
@@ -22,9 +22,9 @@ inline static constexpr unsigned int OCHEDHHIJNB_TypeDefinitionIndex = 80570;
 			return ((::System::String*(*)(::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*))((::PBYTE)hIl2Cpp + OCHEDHHIJNB_FAPKFFKNCOD_OFFSET))(a1, a2);
 		}
 
-		static ::UnityEngine::Vector3 FIFLBLPMGOO(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_OFMKBFBJDAO* a3)
+		static ::UnityEngine::Vector3 FIFLBLPMGOO(::ALMFLCJCHKP* a1, ::RPG::GameCore::ChenLingBattleEffectConfig* a2, ::LDLCIEJKBNH_AALIGKBHAPN* a3)
 		{
-			return ((::UnityEngine::Vector3(*)(::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_OFMKBFBJDAO*))((::PBYTE)hIl2Cpp + OCHEDHHIJNB_FIFLBLPMGOO_OFFSET))(a1, a2, a3);
+			return ((::UnityEngine::Vector3(*)(::ALMFLCJCHKP*, ::RPG::GameCore::ChenLingBattleEffectConfig*, ::LDLCIEJKBNH_AALIGKBHAPN*))((::PBYTE)hIl2Cpp + OCHEDHHIJNB_FIFLBLPMGOO_OFFSET))(a1, a2, a3);
 		}
 
 		static ::RPG::GameCore::ChenLingBattleEffectTier* IHOLEGDCFNO(::ALMFLCJCHKP* a1, ::Il2CppArray<::RPG::GameCore::ChenLingBattleEffectTier*>* a2)

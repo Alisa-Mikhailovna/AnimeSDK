@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BakeLayoutTypeId_TypeDefinitionIndex = 16610;
+	inline static constexpr unsigned int BakeLayoutTypeId_TypeDefinitionIndex = 17045;
 
 	enum class BakeLayoutTypeId : ::System::UInt16
 	{

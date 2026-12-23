@@ -4,10 +4,10 @@
 class HOCGLMNPAPI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILLHBOHHIOG_CTOR_OFFSET UNITYSDK_OFFSET(0x1749D8A0)
-#define ILLHBOHHIOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1749D980)
+#define ILLHBOHHIOG_CTOR_OFFSET UNITYSDK_OFFSET(0xBE774C0)
+#define ILLHBOHHIOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE775A0)
 
-inline static constexpr unsigned int ILLHBOHHIOG_TypeDefinitionIndex = 56229;
+inline static constexpr unsigned int ILLHBOHHIOG_TypeDefinitionIndex = 57358;
 
 	class ILLHBOHHIOG
 	{

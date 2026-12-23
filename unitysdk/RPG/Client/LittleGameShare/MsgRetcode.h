@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int MsgRetcode_TypeDefinitionIndex = 37881;
+	inline static constexpr unsigned int MsgRetcode_TypeDefinitionIndex = 38541;
 
 	enum class MsgRetcode : ::System::Int32
 	{

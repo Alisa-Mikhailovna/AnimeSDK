@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DisableBillboardReason_TypeDefinitionIndex = 58617;
+	inline static constexpr unsigned int DisableBillboardReason_TypeDefinitionIndex = 59748;
 
 	enum class DisableBillboardReason : ::System::Int32
 	{

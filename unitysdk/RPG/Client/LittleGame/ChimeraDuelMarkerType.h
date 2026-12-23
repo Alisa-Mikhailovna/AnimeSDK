@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ChimeraDuelMarkerType_TypeDefinitionIndex = 42929;
+	inline static constexpr unsigned int ChimeraDuelMarkerType_TypeDefinitionIndex = 43575;
 
 	enum class ChimeraDuelMarkerType : ::System::Int32
 	{

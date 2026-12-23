@@ -4,18 +4,18 @@
 class JALACKKFDEG;
 namespace System { class Object; }
 
-#define JALACKKFDEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9FBA90)
-#define JALACKKFDEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9FBAD0)
-#define JALACKKFDEG___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x1F9FBAE0)
+#define JALACKKFDEG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208D4B40)
+#define JALACKKFDEG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208D4B80)
+#define JALACKKFDEG___C___CCTOR_B__58_0_OFFSET UNITYSDK_OFFSET(0x208D4B90)
 
-inline static constexpr unsigned int JALACKKFDEG___c_TypeDefinitionIndex = 28534;
+inline static constexpr unsigned int JALACKKFDEG___c_TypeDefinitionIndex = 29294;
 
 	class JALACKKFDEG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AFB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x417C0);
 		}
 
 		static ::System::Void _cctor()

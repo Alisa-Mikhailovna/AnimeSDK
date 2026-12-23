@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_MIHOYOSDKSERVER_GAMEPARAMETERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB640990)
+#define MIHOYO_SDK_MIHOYOSDKSERVER_GAMEPARAMETERMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB975F00)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKServer_GameParameterModel_TypeDefinitionIndex = 47346;
+	inline static constexpr unsigned int MiHoYoSDKServer_GameParameterModel_TypeDefinitionIndex = 48178;
 
 	class MiHoYoSDKServer_GameParameterModel : public ::System::Object
 	{

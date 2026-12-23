@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GachaItemType_TypeDefinitionIndex = 13421;
+	inline static constexpr unsigned int GachaItemType_TypeDefinitionIndex = 13787;
 
 	enum class GachaItemType : ::System::Int32
 	{

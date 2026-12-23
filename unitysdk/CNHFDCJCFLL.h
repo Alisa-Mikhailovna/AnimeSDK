@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class NEOCEOCDEAF;
 
-#define CNHFDCJCFLL_CLEAR_OFFSET UNITYSDK_OFFSET(0xE5EAB80)
-#define CNHFDCJCFLL_CTOR_OFFSET UNITYSDK_OFFSET(0xE5EAC30)
+#define CNHFDCJCFLL_CLEAR_OFFSET UNITYSDK_OFFSET(0xEFF50F0)
+#define CNHFDCJCFLL_CTOR_OFFSET UNITYSDK_OFFSET(0xEFF5190)
 
-inline static constexpr unsigned int CNHFDCJCFLL_TypeDefinitionIndex = 58130;
+inline static constexpr unsigned int CNHFDCJCFLL_TypeDefinitionIndex = 59262;
 
 	class CNHFDCJCFLL : public ::System::Object
 	{

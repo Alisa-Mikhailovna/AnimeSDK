@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ResolutionAdaptionConfigList; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD6690)
-#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBD65B0)
+#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7D960)
+#define RPG_GAMECORE_RESOLUTIONADAPTIONCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA7D880)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResolutionAdaptionConfigList_TypeDefinitionIndex = 17306;
+	inline static constexpr unsigned int ResolutionAdaptionConfigList_TypeDefinitionIndex = 17923;
 
 	class ResolutionAdaptionConfigList : public ::RPG::GameCore::JsonConfig
 	{

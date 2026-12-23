@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define KODIMAJKOMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2B1ED0)
+#define KODIMAJKOMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1F142140)
 
-inline static constexpr unsigned int KODIMAJKOMJ_TypeDefinitionIndex = 25484;
+inline static constexpr unsigned int KODIMAJKOMJ_TypeDefinitionIndex = 26142;
 
 	class KODIMAJKOMJ : public ::System::Attribute
 	{

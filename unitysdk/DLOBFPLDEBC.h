@@ -9,26 +9,26 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DLOBFPLDEBC_ALLGGMNBKLE_OFFSET UNITYSDK_OFFSET(0x1062BA60)
-#define DLOBFPLDEBC_BNKEFJGIIHK_OFFSET UNITYSDK_OFFSET(0x1062A710)
-#define DLOBFPLDEBC_CTOR_OFFSET UNITYSDK_OFFSET(0x1062BD50)
-#define DLOBFPLDEBC_DIAFNAONIMA_OFFSET UNITYSDK_OFFSET(0x1062A6B0)
-#define DLOBFPLDEBC_FFALJOJANIF_1_OFFSET UNITYSDK_OFFSET(0x1062B9D0)
-#define DLOBFPLDEBC_FFALJOJANIF_OFFSET UNITYSDK_OFFSET(0x1062B670)
-#define DLOBFPLDEBC_JDKCDJNJAOL_OFFSET UNITYSDK_OFFSET(0x1062A3D0)
-#define DLOBFPLDEBC_KAOLPGACCID_OFFSET UNITYSDK_OFFSET(0x1062A500)
-#define DLOBFPLDEBC_NNJNDKBKGKG_OFFSET UNITYSDK_OFFSET(0x1062A4F0)
+#define DLOBFPLDEBC_ALLGGMNBKLE_OFFSET UNITYSDK_OFFSET(0x11692D40)
+#define DLOBFPLDEBC_BNKEFJGIIHK_OFFSET UNITYSDK_OFFSET(0x11691A40)
+#define DLOBFPLDEBC_CTOR_OFFSET UNITYSDK_OFFSET(0x11693030)
+#define DLOBFPLDEBC_DIAFNAONIMA_OFFSET UNITYSDK_OFFSET(0x116919E0)
+#define DLOBFPLDEBC_FFALJOJANIF_1_OFFSET UNITYSDK_OFFSET(0x11692CB0)
+#define DLOBFPLDEBC_FFALJOJANIF_OFFSET UNITYSDK_OFFSET(0x11692980)
+#define DLOBFPLDEBC_JDKCDJNJAOL_OFFSET UNITYSDK_OFFSET(0x116916F0)
+#define DLOBFPLDEBC_KAOLPGACCID_OFFSET UNITYSDK_OFFSET(0x11691820)
+#define DLOBFPLDEBC_NNJNDKBKGKG_OFFSET UNITYSDK_OFFSET(0x11691810)
 
-inline static constexpr unsigned int DLOBFPLDEBC_TypeDefinitionIndex = 49538;
+inline static constexpr unsigned int DLOBFPLDEBC_TypeDefinitionIndex = 50399;
 
 	class DLOBFPLDEBC : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::String*>* GICMMIMFLIM; // 0x10
-		::RPG::Client::IAssetOperation* BBOFBHCDHBO; // 0x18
-		::System::String* DOEIHCMGBDL; // 0x20
-		::System::Collections::Generic::List_1<::RPG::Client::IAssetOperation*>* GFAOOMGHJDN; // 0x28
-		::System::Collections::Generic::HashSet_1<::System::String*>* GBEECFJEDCO; // 0x30
+		::System::Collections::Generic::HashSet_1<::System::String*>* GBEECFJEDCO; // 0x10
+		::System::String* DOEIHCMGBDL; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::IAssetOperation*>* GFAOOMGHJDN; // 0x20
+		::System::Action_1<::System::String*>* GICMMIMFLIM; // 0x28
+		::RPG::Client::IAssetOperation* BBOFBHCDHBO; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DLOBFPLDEBC_CTOR_OFFSET))(this);

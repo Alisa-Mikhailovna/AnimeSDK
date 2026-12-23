@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarDeadCountChallengeTargetData_IParamsData_TypeDefinitionIndex = 64543;
+	inline static constexpr unsigned int AvatarDeadCountChallengeTargetData_IParamsData_TypeDefinitionIndex = 65725;
 
 	class AvatarDeadCountChallengeTargetData_IParamsData
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define RPGTOOLS_TIMELINE_DANMUTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B1900)
+#define RPGTOOLS_TIMELINE_DANMUTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFD87800)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int DanmuTrack_TypeDefinitionIndex = 49094;
+	inline static constexpr unsigned int DanmuTrack_TypeDefinitionIndex = 49947;
 
 	class DanmuTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

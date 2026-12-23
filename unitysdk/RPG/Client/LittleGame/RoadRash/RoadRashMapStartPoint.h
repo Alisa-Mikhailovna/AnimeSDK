@@ -4,7 +4,7 @@ class BJIACBNKCCJ;
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int RoadRashMapStartPoint_TypeDefinitionIndex = 43903;
+	inline static constexpr unsigned int RoadRashMapStartPoint_TypeDefinitionIndex = 44561;
 
 	struct alignas(8) RoadRashMapStartPoint
 	{

@@ -4,18 +4,18 @@
 class EJIPDMFGOON;
 namespace System { class Object; }
 
-#define EJIPDMFGOON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F59CCD0)
-#define EJIPDMFGOON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F59CD10)
-#define EJIPDMFGOON___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F59CD20)
+#define EJIPDMFGOON___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2046CC80)
+#define EJIPDMFGOON___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2046CCC0)
+#define EJIPDMFGOON___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2046CCD0)
 
-inline static constexpr unsigned int EJIPDMFGOON___c_TypeDefinitionIndex = 26806;
+inline static constexpr unsigned int EJIPDMFGOON___c_TypeDefinitionIndex = 27464;
 
 	class EJIPDMFGOON___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45E20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37F70);
 		}
 
 		static ::System::Void _cctor()

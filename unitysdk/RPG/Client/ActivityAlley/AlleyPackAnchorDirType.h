@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityAlley
 {
-	inline static constexpr unsigned int AlleyPackAnchorDirType_TypeDefinitionIndex = 76229;
+	inline static constexpr unsigned int AlleyPackAnchorDirType_TypeDefinitionIndex = 77473;
 
 	enum class AlleyPackAnchorDirType : ::System::Int32
 	{

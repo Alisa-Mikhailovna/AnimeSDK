@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TimeRewindSetResetPlayerAnchor; }
 
-#define CCPKNIEFEIC_CTOR_OFFSET UNITYSDK_OFFSET(0xD0BD2C0)
-#define CCPKNIEFEIC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0BD2F0)
+#define CCPKNIEFEIC_CTOR_OFFSET UNITYSDK_OFFSET(0xDAD7860)
+#define CCPKNIEFEIC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAD7890)
 
-inline static constexpr unsigned int CCPKNIEFEIC_TypeDefinitionIndex = 54566;
+inline static constexpr unsigned int CCPKNIEFEIC_TypeDefinitionIndex = 55695;
 
 	class CCPKNIEFEIC
 	{

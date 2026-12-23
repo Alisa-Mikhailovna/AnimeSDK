@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyTalkType_TypeDefinitionIndex = 12698;
+	inline static constexpr unsigned int AlleyTalkType_TypeDefinitionIndex = 13063;
 
 	enum class AlleyTalkType : ::System::Int32
 	{

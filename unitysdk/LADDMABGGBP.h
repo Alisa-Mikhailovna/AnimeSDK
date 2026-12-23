@@ -5,18 +5,18 @@
 class CLIECFICBEN;
 namespace UnityEngine { class GameObject; }
 
-#define LADDMABGGBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB8880)
+#define LADDMABGGBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E908A90)
 
-inline static constexpr unsigned int LADDMABGGBP_TypeDefinitionIndex = 44729;
+inline static constexpr unsigned int LADDMABGGBP_TypeDefinitionIndex = 45426;
 
 	class LADDMABGGBP : public ::System::Object
 	{
 	public:
 		::CLIECFICBEN* MMMNJAKEPML; // 0x10
 		::UnityEngine::GameObject* NOAKFGCHOOA; // 0x18
-		::System::Boolean DMBNLMEKBJA; // 0x20
+		::UnityEngine::Vector3 INHFPIMOJEP; // 0x20
+		::System::Boolean DMBNLMEKBJA; // 0x2C
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Vector3 INHFPIMOJEP; // 0x24
 		::System::Int32 CJKCEGKGGCL; // 0x30
 		::System::Int32 EPFGEICIJEB; // 0x34
 		::System::Void _ctor()

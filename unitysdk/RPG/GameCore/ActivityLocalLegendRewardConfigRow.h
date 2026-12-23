@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityLocalLegendRewardConfigRow; }
 
-#define RPG_GAMECORE_ACTIVITYLOCALLEGENDREWARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E579710)
-#define RPG_GAMECORE_ACTIVITYLOCALLEGENDREWARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E579570)
+#define RPG_GAMECORE_ACTIVITYLOCALLEGENDREWARDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F414140)
+#define RPG_GAMECORE_ACTIVITYLOCALLEGENDREWARDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F413FA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityLocalLegendRewardConfigRow_TypeDefinitionIndex = 11902;
+	inline static constexpr unsigned int ActivityLocalLegendRewardConfigRow_TypeDefinitionIndex = 12265;
 
 	class ActivityLocalLegendRewardConfigRow : public ::System::Object
 	{

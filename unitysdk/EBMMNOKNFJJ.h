@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class DynamicValueRoundToInt; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EBMMNOKNFJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x13AB4B70)
-#define EBMMNOKNFJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13AB4C50)
+#define EBMMNOKNFJJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1521CEC0)
+#define EBMMNOKNFJJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1521CFA0)
 
-inline static constexpr unsigned int EBMMNOKNFJJ_TypeDefinitionIndex = 57569;
+inline static constexpr unsigned int EBMMNOKNFJJ_TypeDefinitionIndex = 58700;
 
 	class EBMMNOKNFJJ
 	{

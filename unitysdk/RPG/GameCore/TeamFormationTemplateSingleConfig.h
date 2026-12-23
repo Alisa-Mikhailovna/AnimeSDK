@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LightTeamFightFormationConfig; }
 namespace RPG::GameCore { class TeamFormationTemplateSingleConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TEAMFORMATIONTEMPLATESINGLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE29750)
-#define RPG_GAMECORE_TEAMFORMATIONTEMPLATESINGLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE29640)
+#define RPG_GAMECORE_TEAMFORMATIONTEMPLATESINGLECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD3650)
+#define RPG_GAMECORE_TEAMFORMATIONTEMPLATESINGLECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCD3540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamFormationTemplateSingleConfig_TypeDefinitionIndex = 16747;
+	inline static constexpr unsigned int TeamFormationTemplateSingleConfig_TypeDefinitionIndex = 17182;
 
 	class TeamFormationTemplateSingleConfig : public ::RPG::GameCore::JsonConfig
 	{

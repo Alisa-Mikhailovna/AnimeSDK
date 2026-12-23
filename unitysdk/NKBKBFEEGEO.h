@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/RogueMagicScepterPropertyType.h"
 class HGLDNPONBAM;
 
-inline static constexpr unsigned int NKBKBFEEGEO_TypeDefinitionIndex = 57030;
+inline static constexpr unsigned int NKBKBFEEGEO_TypeDefinitionIndex = 58160;
 
 	struct alignas(8) NKBKBFEEGEO
 	{

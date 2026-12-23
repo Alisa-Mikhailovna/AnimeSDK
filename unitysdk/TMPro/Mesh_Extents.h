@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace System { class String; }
 
-#define TMPRO_MESH_EXTENTS_CTOR_OFFSET UNITYSDK_OFFSET(0x13290)
-#define TMPRO_MESH_EXTENTS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3EB6A50)
+#define TMPRO_MESH_EXTENTS_CTOR_OFFSET UNITYSDK_OFFSET(0x15A90)
+#define TMPRO_MESH_EXTENTS_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3F05730)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int Mesh_Extents_TypeDefinitionIndex = 45762;
+	inline static constexpr unsigned int Mesh_Extents_TypeDefinitionIndex = 46590;
 
 	struct alignas(4) Mesh_Extents
 	{

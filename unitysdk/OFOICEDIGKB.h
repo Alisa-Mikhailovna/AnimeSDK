@@ -17,59 +17,59 @@ namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class SmoothMask; }
 namespace UnityEngine::UI { class Text; }
 
-#define OFOICEDIGKB_AUTOBINDCALLBACK_OFFSET UNITYSDK_OFFSET(0xC706790)
-#define OFOICEDIGKB_AUTOREMOVECALLBACK_OFFSET UNITYSDK_OFFSET(0xC7069D0)
-#define OFOICEDIGKB_CPPEDLEIALN_OFFSET UNITYSDK_OFFSET(0xC705E60)
-#define OFOICEDIGKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC706BD0)
-#define OFOICEDIGKB_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0xC7048D0)
-#define OFOICEDIGKB_EIEGENKODBN_OFFSET UNITYSDK_OFFSET(0xC705A60)
-#define OFOICEDIGKB_EMIHBGIHCMD_OFFSET UNITYSDK_OFFSET(0xC7066A0)
-#define OFOICEDIGKB_GET_INDEX_OFFSET UNITYSDK_OFFSET(0xC704870)
-#define OFOICEDIGKB_GET_TRANS_OFFSET UNITYSDK_OFFSET(0xC704890)
-#define OFOICEDIGKB_HMKFHMKIOPK_OFFSET UNITYSDK_OFFSET(0xC705AE0)
-#define OFOICEDIGKB_IAHKKGHGJFN_OFFSET UNITYSDK_OFFSET(0xC705B60)
-#define OFOICEDIGKB_OMHAOIEPNCB_OFFSET UNITYSDK_OFFSET(0xC705CE0)
-#define OFOICEDIGKB_SET_INDEX_OFFSET UNITYSDK_OFFSET(0xC704880)
-#define OFOICEDIGKB__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xC704BD0)
-#define OFOICEDIGKB__ONBIND_OFFSET UNITYSDK_OFFSET(0xC703170)
-#define OFOICEDIGKB__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xC704D40)
+#define OFOICEDIGKB_AUTOBINDCALLBACK_OFFSET UNITYSDK_OFFSET(0xCF2BB20)
+#define OFOICEDIGKB_AUTOREMOVECALLBACK_OFFSET UNITYSDK_OFFSET(0xCF2BD60)
+#define OFOICEDIGKB_CPPEDLEIALN_OFFSET UNITYSDK_OFFSET(0xCF2B1E0)
+#define OFOICEDIGKB_CTOR_OFFSET UNITYSDK_OFFSET(0xCF2BF60)
+#define OFOICEDIGKB_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0xCF29C30)
+#define OFOICEDIGKB_EIEGENKODBN_OFFSET UNITYSDK_OFFSET(0xCF2ADE0)
+#define OFOICEDIGKB_EMIHBGIHCMD_OFFSET UNITYSDK_OFFSET(0xCF2BA30)
+#define OFOICEDIGKB_GET_INDEX_OFFSET UNITYSDK_OFFSET(0xCF29BD0)
+#define OFOICEDIGKB_GET_TRANS_OFFSET UNITYSDK_OFFSET(0xCF29BF0)
+#define OFOICEDIGKB_HMKFHMKIOPK_OFFSET UNITYSDK_OFFSET(0xCF2AE60)
+#define OFOICEDIGKB_IAHKKGHGJFN_OFFSET UNITYSDK_OFFSET(0xCF2AEE0)
+#define OFOICEDIGKB_OMHAOIEPNCB_OFFSET UNITYSDK_OFFSET(0xCF2B060)
+#define OFOICEDIGKB_SET_INDEX_OFFSET UNITYSDK_OFFSET(0xCF29BE0)
+#define OFOICEDIGKB__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xCF29F30)
+#define OFOICEDIGKB__ONBIND_OFFSET UNITYSDK_OFFSET(0xCF284B0)
+#define OFOICEDIGKB__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xCF2A0A0)
 
-inline static constexpr unsigned int OFOICEDIGKB_TypeDefinitionIndex = 73353;
+inline static constexpr unsigned int OFOICEDIGKB_TypeDefinitionIndex = 74564;
 
 	class OFOICEDIGKB : public ::FMPCODLIOLG
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Animation*>* HCJAHGMOGPH; // 0x60
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::UI::SmoothMask*>* JPNMJNMNJEB; // 0x68
-		::UnityEngine::UI::Text* ACPBNFHIHID; // 0x70
-		::UnityEngine::UI::Text* KHEKAEPGEFJ; // 0x78
-		::UnityEngine::UI::Button* LMBPJMHGLBE; // 0x80
-		::UnityEngine::UI::Button* NNKMCKBIKEI; // 0x88
-		::UnityEngine::Transform* OCFPCNALDKP; // 0x90
-		::UnityEngine::UI::Button* PEBNIHKBICH; // 0x98
-		::UnityEngine::UI::Text* CDDKKEHPBAO; // 0xA0
-		::UnityEngine::Transform* MCNEMMCFEIK; // 0xA8
-		::UnityEngine::Animation* MKGKFMNCCLH; // 0xB0
-		::UnityEngine::Transform* KCBNCGDICGN; // 0xB8
-		::UnityEngine::Animation* JOCOCFOPFBI; // 0xC0
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Transform*>* FBJDADLJKBK; // 0xC8
-		::UnityEngine::UI::Image* LFOCDPEMLOH; // 0xD0
-		::UnityEngine::UI::Button* KHPBNLJHDNN; // 0xD8
-		::System::String* IECFNAFDEGN; // 0xE0
-		::UnityEngine::UI::Image* ODLNIKEKHHB; // 0xE8
-		::RPG::GameCore::LevelUIComponent* GEAHNEAGEBG; // 0xF0
-		::UnityEngine::Animation* LJDAFFMNCBH; // 0xF8
-		::System::String* PABPGCLAAMF; // 0x100
-		::UnityEngine::UI::Image* JHHAHIDEMHG; // 0x108
-		::UnityEngine::Animation* COJLBDCOEIG; // 0x110
-		::RPG::Client::ActivityFeverTimePileToast* LNNOLHNKOJJ; // 0x118
-		::UnityEngine::Animator* KMDJLABGAIL; // 0x120
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::RPG::Client::ProgressBar*>* FGPACFGPMIF; // 0x128
-		::System::UInt32 LKGLNFBMHOG; // 0x130
-		::System::Int32 MBIKNBEBMCH; // 0x134
-		::System::Int32 _Index_k__BackingField; // 0x138
-		::RPG::GameCore::FeverTimePeriodType DAEKEPDOFOG; // 0x13C
-		::System::UInt32 JGBABANKIKL; // 0x140
+		::System::String* IECFNAFDEGN; // 0x68
+		::RPG::GameCore::LevelUIComponent* GEAHNEAGEBG; // 0x70
+		::UnityEngine::UI::Text* CDDKKEHPBAO; // 0x78
+		::UnityEngine::Animation* MKGKFMNCCLH; // 0x80
+		::UnityEngine::UI::Button* PEBNIHKBICH; // 0x88
+		::UnityEngine::Animation* LJDAFFMNCBH; // 0x90
+		::UnityEngine::UI::Button* NNKMCKBIKEI; // 0x98
+		::UnityEngine::Animation* COJLBDCOEIG; // 0xA0
+		::UnityEngine::UI::Button* LMBPJMHGLBE; // 0xA8
+		::UnityEngine::Transform* MCNEMMCFEIK; // 0xB0
+		::UnityEngine::Animation* JOCOCFOPFBI; // 0xB8
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::RPG::Client::ProgressBar*>* FGPACFGPMIF; // 0xC0
+		::UnityEngine::Transform* OCFPCNALDKP; // 0xC8
+		::UnityEngine::UI::Text* ACPBNFHIHID; // 0xD0
+		::UnityEngine::UI::Image* JHHAHIDEMHG; // 0xD8
+		::UnityEngine::UI::Text* KHEKAEPGEFJ; // 0xE0
+		::UnityEngine::Transform* KCBNCGDICGN; // 0xE8
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Animation*>* HCJAHGMOGPH; // 0xF0
+		::System::String* PABPGCLAAMF; // 0xF8
+		::UnityEngine::Animator* KMDJLABGAIL; // 0x100
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::Transform*>* FBJDADLJKBK; // 0x108
+		::UnityEngine::UI::Image* ODLNIKEKHHB; // 0x110
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::FeverTimePeriodType, ::UnityEngine::UI::SmoothMask*>* JPNMJNMNJEB; // 0x118
+		::UnityEngine::UI::Image* LFOCDPEMLOH; // 0x120
+		::UnityEngine::UI::Button* KHPBNLJHDNN; // 0x128
+		::RPG::Client::ActivityFeverTimePileToast* LNNOLHNKOJJ; // 0x130
+		::System::UInt32 JGBABANKIKL; // 0x138
+		::System::UInt32 LKGLNFBMHOG; // 0x13C
+		::RPG::GameCore::FeverTimePeriodType DAEKEPDOFOG; // 0x140
+		::System::Int32 _Index_k__BackingField; // 0x144
+		::System::Int32 MBIKNBEBMCH; // 0x148
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GameLevelHeartDialConfigCollection; }
 namespace RPG::GameCore { class GameLevelHeartDialNPCConfig; }
 
-#define RPG_GAMECORE_GAMELEVELHEARTDIALCONFIGCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E920F20)
-#define RPG_GAMECORE_GAMELEVELHEARTDIALCONFIGCOLLECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E917C20)
+#define RPG_GAMECORE_GAMELEVELHEARTDIALCONFIGCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B1560)
+#define RPG_GAMECORE_GAMELEVELHEARTDIALCONFIGCOLLECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7AA7A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameLevelHeartDialConfigCollection_TypeDefinitionIndex = 17589;
+	inline static constexpr unsigned int GameLevelHeartDialConfigCollection_TypeDefinitionIndex = 18208;
 
 	class GameLevelHeartDialConfigCollection : public ::RPG::GameCore::JsonConfig
 	{

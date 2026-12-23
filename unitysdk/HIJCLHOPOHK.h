@@ -6,9 +6,9 @@
 namespace RPG::Client::LittleGame { class TimelineControlGameWorldLevelGrid; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HIJCLHOPOHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC90C30)
+#define HIJCLHOPOHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB01C10)
 
-inline static constexpr unsigned int HIJCLHOPOHK_TypeDefinitionIndex = 43495;
+inline static constexpr unsigned int HIJCLHOPOHK_TypeDefinitionIndex = 44143;
 
 	class HIJCLHOPOHK : public ::System::Object
 	{

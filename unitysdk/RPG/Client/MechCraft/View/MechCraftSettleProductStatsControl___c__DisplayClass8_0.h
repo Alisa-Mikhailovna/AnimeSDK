@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::MechCraft::View { class MechCraftProductTraitControl; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSTATSCONTROL___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0F3BE0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSTATSCONTROL___C__DISPLAYCLASS8_0___REFRESHTRAITS_B__2_OFFSET UNITYSDK_OFFSET(0xE0F3C60)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSTATSCONTROL___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA782C0)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTSETTLEPRODUCTSTATSCONTROL___C__DISPLAYCLASS8_0___REFRESHTRAITS_B__2_OFFSET UNITYSDK_OFFSET(0xEA78340)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftSettleProductStatsControl___c__DisplayClass8_0_TypeDefinitionIndex = 82820;
+	inline static constexpr unsigned int MechCraftSettleProductStatsControl___c__DisplayClass8_0_TypeDefinitionIndex = 84728;
 
 	class MechCraftSettleProductStatsControl___c__DisplayClass8_0 : public ::System::Object
 	{

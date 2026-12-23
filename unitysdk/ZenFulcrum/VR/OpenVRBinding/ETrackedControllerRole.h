@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int ETrackedControllerRole_TypeDefinitionIndex = 40148;
+	inline static constexpr unsigned int ETrackedControllerRole_TypeDefinitionIndex = 40807;
 
 	enum class ETrackedControllerRole : ::System::Int32
 	{

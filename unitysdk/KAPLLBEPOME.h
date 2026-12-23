@@ -5,34 +5,34 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Text { class StringBuilder; }
 
-#define KAPLLBEPOME_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D62D9B0)
-#define KAPLLBEPOME_JCIICGEDPCI_OFFSET UNITYSDK_OFFSET(0x1D62D100)
-#define KAPLLBEPOME_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1D62D4B0)
-#define KAPLLBEPOME_LEMGFGLHNMN_OFFSET UNITYSDK_OFFSET(0x1D62D5E0)
+#define KAPLLBEPOME_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4709C0)
+#define KAPLLBEPOME_JCIICGEDPCI_OFFSET UNITYSDK_OFFSET(0x1E470110)
+#define KAPLLBEPOME_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1E4704C0)
+#define KAPLLBEPOME_LEMGFGLHNMN_OFFSET UNITYSDK_OFFSET(0x1E4705F0)
 
-inline static constexpr unsigned int KAPLLBEPOME_TypeDefinitionIndex = 42349;
+inline static constexpr unsigned int KAPLLBEPOME_TypeDefinitionIndex = 42994;
 
 	class KAPLLBEPOME : public ::System::Object
 	{
 	public:
-		static ::System::Text::StringBuilder** StaticGet_LIOJKFIGGIJ()
-		{
-			return (::System::Text::StringBuilder**)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0xA5F0);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::String*>** StaticGet_BFDMLAFFNCG()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::String*>**)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0xA5F8);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt64, ::System::String*>**)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0x4DC60);
 		}
 
-		static ::System::Boolean* StaticGet_KLICCELODLB()
+		static ::System::Text::StringBuilder** StaticGet_LIOJKFIGGIJ()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0xFB0);
+			return (::System::Text::StringBuilder**)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0x4DC68);
 		}
 
 		static ::System::Int32* StaticGet_GIBBAFIIBAI()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0xFB4);
+			return (::System::Int32*)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0x117D0);
+		}
+
+		static ::System::Boolean* StaticGet_KLICCELODLB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "KAPLLBEPOME")->GetStaticField(0x117D4);
 		}
 
 		static ::System::Void _cctor()

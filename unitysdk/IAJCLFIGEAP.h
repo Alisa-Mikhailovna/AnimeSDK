@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/AbilityProperty.h"
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 
-inline static constexpr unsigned int IAJCLFIGEAP_TypeDefinitionIndex = 57029;
+inline static constexpr unsigned int IAJCLFIGEAP_TypeDefinitionIndex = 58159;
 
 	struct alignas(8) IAJCLFIGEAP
 	{

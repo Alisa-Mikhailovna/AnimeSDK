@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NFJDGIBAFNE_TypeDefinitionIndex = 58399;
+inline static constexpr unsigned int NFJDGIBAFNE_TypeDefinitionIndex = 59530;
 
 	struct alignas(4) NFJDGIBAFNE
 	{

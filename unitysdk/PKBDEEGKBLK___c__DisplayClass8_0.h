@@ -4,10 +4,10 @@
 class IMFBPGDPEOI;
 class PKBDEEGKBLK;
 
-#define PKBDEEGKBLK___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD5DA0)
-#define PKBDEEGKBLK___C__DISPLAYCLASS8_0__REQUESTDRAW_B__0_OFFSET UNITYSDK_OFFSET(0xCBD6750)
+#define PKBDEEGKBLK___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3F3A10)
+#define PKBDEEGKBLK___C__DISPLAYCLASS8_0__REQUESTDRAW_B__0_OFFSET UNITYSDK_OFFSET(0xD3F43C0)
 
-inline static constexpr unsigned int PKBDEEGKBLK___c__DisplayClass8_0_TypeDefinitionIndex = 62784;
+inline static constexpr unsigned int PKBDEEGKBLK___c__DisplayClass8_0_TypeDefinitionIndex = 63960;
 
 	class PKBDEEGKBLK___c__DisplayClass8_0 : public ::System::Object
 	{

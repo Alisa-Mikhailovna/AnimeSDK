@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class StatusRow; }
 namespace System { class String; }
 
-#define EPIDAPNJCBA_CTOR_OFFSET UNITYSDK_OFFSET(0x164E7EA0)
-#define EPIDAPNJCBA_MMOJAMHCANK_OFFSET UNITYSDK_OFFSET(0x164E7E30)
+#define EPIDAPNJCBA_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBECA0)
+#define EPIDAPNJCBA_MMOJAMHCANK_OFFSET UNITYSDK_OFFSET(0x16FBEC30)
 
-inline static constexpr unsigned int EPIDAPNJCBA_TypeDefinitionIndex = 83834;
+inline static constexpr unsigned int EPIDAPNJCBA_TypeDefinitionIndex = 85761;
 
 	class EPIDAPNJCBA : public ::System::Object
 	{

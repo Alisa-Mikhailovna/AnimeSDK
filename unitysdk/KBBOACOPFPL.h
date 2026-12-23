@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define KBBOACOPFPL_OMLEGBGDEAC_OFFSET UNITYSDK_OFFSET(0xBB75350)
+#define KBBOACOPFPL_OMLEGBGDEAC_OFFSET UNITYSDK_OFFSET(0xC255960)
 
-inline static constexpr unsigned int KBBOACOPFPL_TypeDefinitionIndex = 61396;
+inline static constexpr unsigned int KBBOACOPFPL_TypeDefinitionIndex = 62550;
 
 	class KBBOACOPFPL : public ::System::Object
 	{

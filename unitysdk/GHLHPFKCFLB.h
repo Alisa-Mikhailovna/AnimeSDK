@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareNPCMonsterID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHLHPFKCFLB_CTOR_OFFSET UNITYSDK_OFFSET(0x16962B30)
-#define GHLHPFKCFLB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16962B60)
+#define GHLHPFKCFLB_CTOR_OFFSET UNITYSDK_OFFSET(0x174B76E0)
+#define GHLHPFKCFLB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x174B7710)
 
-inline static constexpr unsigned int GHLHPFKCFLB_TypeDefinitionIndex = 53687;
+inline static constexpr unsigned int GHLHPFKCFLB_TypeDefinitionIndex = 54815;
 
 	class GHLHPFKCFLB
 	{

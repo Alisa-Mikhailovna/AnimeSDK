@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class NPCTriggerSound; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NPCTRIGGERSOUND_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEC810)
-#define RPG_GAMECORE_NPCTRIGGERSOUND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAEC5A0)
+#define RPG_GAMECORE_NPCTRIGGERSOUND_CTOR_OFFSET UNITYSDK_OFFSET(0x1F996DF0)
+#define RPG_GAMECORE_NPCTRIGGERSOUND_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F996B80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCTriggerSound_TypeDefinitionIndex = 17637;
+	inline static constexpr unsigned int NPCTriggerSound_TypeDefinitionIndex = 18257;
 
 	class NPCTriggerSound : public ::RPG::GameCore::JsonConfig
 	{

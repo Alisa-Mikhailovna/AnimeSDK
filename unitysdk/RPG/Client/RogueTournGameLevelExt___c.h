@@ -5,25 +5,25 @@ namespace RPG::Client { class IRogueTournGameLevelLayer; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUETOURNGAMELEVELEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA575E0)
-#define RPG_CLIENT_ROGUETOURNGAMELEVELEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA57610)
-#define RPG_CLIENT_ROGUETOURNGAMELEVELEXT___C__ROOMCOUNT_B__1_0_OFFSET UNITYSDK_OFFSET(0xEA57620)
+#define RPG_CLIENT_ROGUETOURNGAMELEVELEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF414700)
+#define RPG_CLIENT_ROGUETOURNGAMELEVELEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF414730)
+#define RPG_CLIENT_ROGUETOURNGAMELEVELEXT___C__ROOMCOUNT_B__1_0_OFFSET UNITYSDK_OFFSET(0xF414740)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournGameLevelExt___c_TypeDefinitionIndex = 69588;
+	inline static constexpr unsigned int RogueTournGameLevelExt___c_TypeDefinitionIndex = 70789;
 
 	class RogueTournGameLevelExt___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::IRogueTournGameLevelLayer*, ::System::UInt32>** StaticGet___9__1_0()
-		{
-			return (::System::Func_2<::RPG::Client::IRogueTournGameLevelLayer*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71C80);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71C88);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76CE0);
+		}
+
+		static ::System::Func_2<::RPG::Client::IRogueTournGameLevelLayer*, ::System::UInt32>** StaticGet___9__1_0()
+		{
+			return (::System::Func_2<::RPG::Client::IRogueTournGameLevelLayer*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76CE8);
 		}
 
 		static ::System::Void _cctor()

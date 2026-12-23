@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GNOHFPEFGGA_TypeDefinitionIndex = 25201;
+inline static constexpr unsigned int GNOHFPEFGGA_TypeDefinitionIndex = 25858;
 
 	enum class GNOHFPEFGGA : ::System::Int32
 	{

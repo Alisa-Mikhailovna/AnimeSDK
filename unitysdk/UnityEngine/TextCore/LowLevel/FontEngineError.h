@@ -3,7 +3,7 @@
 
 namespace UnityEngine::TextCore::LowLevel
 {
-	inline static constexpr unsigned int FontEngineError_TypeDefinitionIndex = 5855;
+	inline static constexpr unsigned int FontEngineError_TypeDefinitionIndex = 5868;
 
 	enum class FontEngineError : ::System::Int32
 	{

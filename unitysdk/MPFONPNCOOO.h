@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define MPFONPNCOOO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FC570)
+#define MPFONPNCOOO_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9AA70)
 
-inline static constexpr unsigned int MPFONPNCOOO_TypeDefinitionIndex = 48911;
+inline static constexpr unsigned int MPFONPNCOOO_TypeDefinitionIndex = 49760;
 
 	class MPFONPNCOOO : public ::UnityEngine::Playables::PlayableBehaviour
 	{

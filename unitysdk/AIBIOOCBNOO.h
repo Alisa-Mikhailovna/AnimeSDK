@@ -3,9 +3,9 @@
 #include "unitysdk/HNBBDOGAMJG.h"
 class ILPPBGLJABD;
 
-#define AIBIOOCBNOO_CTOR_OFFSET UNITYSDK_OFFSET(0xF153CF0)
+#define AIBIOOCBNOO_CTOR_OFFSET UNITYSDK_OFFSET(0x12A1B080)
 
-inline static constexpr unsigned int AIBIOOCBNOO_TypeDefinitionIndex = 63721;
+inline static constexpr unsigned int AIBIOOCBNOO_TypeDefinitionIndex = 64898;
 
 	class AIBIOOCBNOO : public ::HNBBDOGAMJG
 	{

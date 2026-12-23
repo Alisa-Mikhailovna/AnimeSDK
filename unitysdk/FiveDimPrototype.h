@@ -4,9 +4,9 @@ namespace System { class String; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-#define FIVEDIMPROTOTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x304E3D0)
+#define FIVEDIMPROTOTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x3076670)
 
-inline static constexpr unsigned int FiveDimPrototype_TypeDefinitionIndex = 48138;
+inline static constexpr unsigned int FiveDimPrototype_TypeDefinitionIndex = 48984;
 
 	struct alignas(8) FiveDimPrototype
 	{

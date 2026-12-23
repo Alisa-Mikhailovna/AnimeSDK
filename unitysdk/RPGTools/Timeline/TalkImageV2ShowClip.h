@@ -6,20 +6,21 @@
 #include "unitysdk/Sirenix/OdinInspector/ValueDropdownItem_1.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
+namespace RPGTools::Timeline { class TalkImageV2ShowBehaviour; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_AEJGJGDEDOM_OFFSET UNITYSDK_OFFSET(0xF4693D0)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF4691F0)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF4694D0)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF4691E0)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_KCLOCCFEKHE_OFFSET UNITYSDK_OFFSET(0xF469350)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_NPJFGIILMPG_OFFSET UNITYSDK_OFFSET(0xF469450)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_AEJGJGDEDOM_OFFSET UNITYSDK_OFFSET(0xFE3DB50)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFE3D960)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFE3DC50)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFE3D950)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_KCLOCCFEKHE_OFFSET UNITYSDK_OFFSET(0xFE3DAD0)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_NPJFGIILMPG_OFFSET UNITYSDK_OFFSET(0xFE3DBD0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TalkImageV2ShowClip_TypeDefinitionIndex = 49435;
+	inline static constexpr unsigned int TalkImageV2ShowClip_TypeDefinitionIndex = 50296;
 
 	class TalkImageV2ShowClip : public ::UnityEngine::Playables::PlayableAsset
 	{
@@ -36,6 +37,8 @@ namespace RPGTools::Timeline
 		::System::Boolean IsCustomAspect; // 0x50
 		::System::Byte _padding1[0x3];
 		::UnityEngine::Vector2 CustomAspect; // 0x54
+		::System::Byte _padding2[0x4];
+		::RPGTools::Timeline::TalkImageV2ShowBehaviour* Template; // 0x60
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWCLIP_CTOR_OFFSET))(this);

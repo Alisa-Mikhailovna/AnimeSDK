@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Jobs/TransformAccessArray.h"
 
-#define DEBOGDBACGL_DJEDDIDLHNO_OFFSET UNITYSDK_OFFSET(0xEE46390)
+#define DEBOGDBACGL_DJEDDIDLHNO_OFFSET UNITYSDK_OFFSET(0xFB8E0C0)
 
-inline static constexpr unsigned int DEBOGDBACGL_TypeDefinitionIndex = 75863;
+inline static constexpr unsigned int DEBOGDBACGL_TypeDefinitionIndex = 77094;
 
 	class DEBOGDBACGL : public ::System::Object
 	{

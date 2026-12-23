@@ -4,18 +4,18 @@
 class ENHOPAHGCMA;
 namespace System { class Object; }
 
-#define ENHOPAHGCMA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5D4910)
-#define ENHOPAHGCMA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5D4940)
-#define ENHOPAHGCMA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F5D4950)
+#define ENHOPAHGCMA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204A4700)
+#define ENHOPAHGCMA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204A4730)
+#define ENHOPAHGCMA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x204A4740)
 
-inline static constexpr unsigned int ENHOPAHGCMA___c_TypeDefinitionIndex = 35258;
+inline static constexpr unsigned int ENHOPAHGCMA___c_TypeDefinitionIndex = 36016;
 
 	class ENHOPAHGCMA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x503F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E110);
 		}
 
 		static ::System::Void _cctor()

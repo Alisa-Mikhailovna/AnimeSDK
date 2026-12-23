@@ -5,20 +5,20 @@ namespace RPG::GameCore { class ByCheckMonsterHurt; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 
-#define LKJEOBHCOID_CTOR_OFFSET UNITYSDK_OFFSET(0xBFEF330)
-#define LKJEOBHCOID_DGLKAKEDDHK_OFFSET UNITYSDK_OFFSET(0xBFEFB70)
-#define LKJEOBHCOID_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFEF4B0)
-#define LKJEOBHCOID_FEJKOHFHHNN_OFFSET UNITYSDK_OFFSET(0xBFEF810)
-#define LKJEOBHCOID_OFDDFDGKNPJ_OFFSET UNITYSDK_OFFSET(0xBFEFA10)
+#define LKJEOBHCOID_CTOR_OFFSET UNITYSDK_OFFSET(0xC752E00)
+#define LKJEOBHCOID_DGLKAKEDDHK_OFFSET UNITYSDK_OFFSET(0xC753640)
+#define LKJEOBHCOID_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC752F80)
+#define LKJEOBHCOID_FEJKOHFHHNN_OFFSET UNITYSDK_OFFSET(0xC7532E0)
+#define LKJEOBHCOID_OFDDFDGKNPJ_OFFSET UNITYSDK_OFFSET(0xC7534E0)
 
-inline static constexpr unsigned int LKJEOBHCOID_TypeDefinitionIndex = 59209;
+inline static constexpr unsigned int LKJEOBHCOID_TypeDefinitionIndex = 60341;
 
 	class LKJEOBHCOID
 	{
 	public:
 		::RPG::GameCore::TurnBasedAbilityComponent* GMHDEIBBJBF; // 0x28
-		::System::Boolean DBADIKCKIFL; // 0x30
-		::System::Boolean ABBEBCAMPFF; // 0x31
+		::System::Boolean ABBEBCAMPFF; // 0x30
+		::System::Boolean DBADIKCKIFL; // 0x31
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ByCheckMonsterHurt* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ByCheckMonsterHurt*))((::PBYTE)hIl2Cpp + LKJEOBHCOID_CTOR_OFFSET))(this, a1, a2);

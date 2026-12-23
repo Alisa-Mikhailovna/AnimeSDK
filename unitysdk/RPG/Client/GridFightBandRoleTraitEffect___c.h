@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightGridMember; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTBANDROLETRAITEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDA6A360)
-#define RPG_CLIENT_GRIDFIGHTBANDROLETRAITEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDA6A3A0)
-#define RPG_CLIENT_GRIDFIGHTBANDROLETRAITEFFECT___C__GETSHOWMEMBERUIDS_B__5_0_OFFSET UNITYSDK_OFFSET(0xDA6A3B0)
+#define RPG_CLIENT_GRIDFIGHTBANDROLETRAITEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE3F5570)
+#define RPG_CLIENT_GRIDFIGHTBANDROLETRAITEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE3F55B0)
+#define RPG_CLIENT_GRIDFIGHTBANDROLETRAITEFFECT___C__GETSHOWMEMBERUIDS_B__5_0_OFFSET UNITYSDK_OFFSET(0xE3F55C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBandRoleTraitEffect___c_TypeDefinitionIndex = 67146;
+	inline static constexpr unsigned int GridFightBandRoleTraitEffect___c_TypeDefinitionIndex = 68338;
 
 	class GridFightBandRoleTraitEffect___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::UInt32>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B230);
+			return (::System::Func_2<::RPG::Client::GridFightGridMember*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E450);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6B238);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6E458);
 		}
 
 		static ::System::Void _cctor()

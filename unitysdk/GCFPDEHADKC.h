@@ -8,26 +8,26 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Texture2D; }
 
-#define GCFPDEHADKC_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x168A0600)
-#define GCFPDEHADKC_CTOR_OFFSET UNITYSDK_OFFSET(0x168A06A0)
-#define GCFPDEHADKC_DGCGLNOLDIB_OFFSET UNITYSDK_OFFSET(0x168A0300)
-#define GCFPDEHADKC_JAGJJDEKLIO_OFFSET UNITYSDK_OFFSET(0x168A0430)
-#define GCFPDEHADKC_JMGAPFKJIFG_OFFSET UNITYSDK_OFFSET(0x168A0570)
+#define GCFPDEHADKC_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x173E66F0)
+#define GCFPDEHADKC_CTOR_OFFSET UNITYSDK_OFFSET(0x173E6790)
+#define GCFPDEHADKC_DGCGLNOLDIB_OFFSET UNITYSDK_OFFSET(0x173E63F0)
+#define GCFPDEHADKC_JAGJJDEKLIO_OFFSET UNITYSDK_OFFSET(0x173E6520)
+#define GCFPDEHADKC_JMGAPFKJIFG_OFFSET UNITYSDK_OFFSET(0x173E6660)
 
-inline static constexpr unsigned int GCFPDEHADKC_TypeDefinitionIndex = 75862;
+inline static constexpr unsigned int GCFPDEHADKC_TypeDefinitionIndex = 77093;
 
 	class GCFPDEHADKC : public ::System::Object
 	{
 	public:
-		::UnityEngine::Mesh* APBJFDCLGOC; // 0x10
-		::UnityEngine::Material* DFJEIPBBFMN; // 0x18
-		::UnityEngine::Material* EJGNBFKFHGG; // 0x20
+		::UnityEngine::Material* DFJEIPBBFMN; // 0x10
+		::UnityEngine::Mesh* APBJFDCLGOC; // 0x18
+		::System::Collections::Generic::List_1<::OEIPELDMAAE*>* OGBJANBPJJN; // 0x20
 		::RPG::Client::CrowdAnimator::CrowdPrototype* JHAHABGNPEM; // 0x28
-		::System::Collections::Generic::List_1<::OEIPELDMAAE*>* OGBJANBPJJN; // 0x30
-		::UnityEngine::Texture2D* PKKLHJOCJAB; // 0x38
-		::System::Int32 GAGJLNOBMFK; // 0x40
-		::System::Int32 BJIOBCHFCAA; // 0x44
-		::System::Int32 ILKENAAKKLH; // 0x48
+		::UnityEngine::Texture2D* PKKLHJOCJAB; // 0x30
+		::UnityEngine::Material* EJGNBFKFHGG; // 0x38
+		::System::Int32 BJIOBCHFCAA; // 0x40
+		::System::Int32 ILKENAAKKLH; // 0x44
+		::System::Int32 GAGJLNOBMFK; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCFPDEHADKC_CTOR_OFFSET))(this);

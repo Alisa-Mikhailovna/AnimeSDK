@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OLDFGKCKIJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5FAB0)
+#define OLDFGKCKIJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BB040)
 
-inline static constexpr unsigned int OLDFGKCKIJE_TypeDefinitionIndex = 43088;
+inline static constexpr unsigned int OLDFGKCKIJE_TypeDefinitionIndex = 43736;
 
 	class OLDFGKCKIJE : public ::System::Object
 	{

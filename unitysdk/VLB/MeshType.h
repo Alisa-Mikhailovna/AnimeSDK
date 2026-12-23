@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int MeshType_TypeDefinitionIndex = 50059;
+	inline static constexpr unsigned int MeshType_TypeDefinitionIndex = 50923;
 
 	enum class MeshType : ::System::Int32
 	{

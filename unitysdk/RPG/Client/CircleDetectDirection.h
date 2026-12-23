@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CircleDetectDirection_TypeDefinitionIndex = 73093;
+	inline static constexpr unsigned int CircleDetectDirection_TypeDefinitionIndex = 74304;
 
 	enum class CircleDetectDirection : ::System::Int32
 	{

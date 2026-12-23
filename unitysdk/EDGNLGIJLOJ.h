@@ -10,41 +10,40 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 namespace UnityEngine { class Animator; }
 namespace UnityEngine::UI { class Image; }
 
-#define EDGNLGIJLOJ_BGJELKENAGM_OFFSET UNITYSDK_OFFSET(0x140D22F0)
-#define EDGNLGIJLOJ_BIKKEFDJOEA_OFFSET UNITYSDK_OFFSET(0x140D1F90)
-#define EDGNLGIJLOJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x140D2420)
-#define EDGNLGIJLOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x140D23D0)
-#define EDGNLGIJLOJ_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0x140D17F0)
-#define EDGNLGIJLOJ_FNEMCFLNINI_OFFSET UNITYSDK_OFFSET(0x140D1F30)
-#define EDGNLGIJLOJ_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x140D18B0)
-#define EDGNLGIJLOJ__ONBIND_OFFSET UNITYSDK_OFFSET(0x140D15F0)
+#define EDGNLGIJLOJ_BGJELKENAGM_OFFSET UNITYSDK_OFFSET(0x15CFDB80)
+#define EDGNLGIJLOJ_BIKKEFDJOEA_OFFSET UNITYSDK_OFFSET(0x15CFD810)
+#define EDGNLGIJLOJ_CCTOR_OFFSET UNITYSDK_OFFSET(0x15CFDCB0)
+#define EDGNLGIJLOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x15CFDC60)
+#define EDGNLGIJLOJ_ECOHEIAHIAO_OFFSET UNITYSDK_OFFSET(0x15CFD070)
+#define EDGNLGIJLOJ_FNEMCFLNINI_OFFSET UNITYSDK_OFFSET(0x15CFD7B0)
+#define EDGNLGIJLOJ_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0x15CFD130)
+#define EDGNLGIJLOJ__ONBIND_OFFSET UNITYSDK_OFFSET(0x15CFCE60)
 
-inline static constexpr unsigned int EDGNLGIJLOJ_TypeDefinitionIndex = 74401;
+inline static constexpr unsigned int EDGNLGIJLOJ_TypeDefinitionIndex = 75612;
 
 	class EDGNLGIJLOJ : public ::FMPCODLIOLG
 	{
 	public:
-		::RPG::Client::LocalizedText* DLNBAPDCFLI; // 0x60
 		::UnityEngine::UI::Image* HPCAJDKDMEI; // 0x68
 		::System::Collections::Generic::HashSet_1<::System::UInt32>* MPBEGICPCAI; // 0x70
-		::UnityEngine::Animator* APPGGMLEPLN; // 0x78
-		::RPG::GameCore::RogueTitanType EOPLFIBLPHF; // 0x80
-		::System::Boolean FMNEEONAMNO; // 0x84
-		::System::Byte _padding0[0x3];
+		::RPG::Client::LocalizedText* DLNBAPDCFLI; // 0x78
+		::UnityEngine::Animator* APPGGMLEPLN; // 0x80
 		::System::UInt32 IACHHFMCKMC; // 0x88
+		::RPG::GameCore::RogueTitanType EOPLFIBLPHF; // 0x8C
+		::System::Boolean FMNEEONAMNO; // 0x90
 		static ::System::Int32* StaticGet_NLGNEJMAGIG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "EDGNLGIJLOJ")->GetStaticField(0x16010);
-		}
-
-		static ::System::Int32* StaticGet_HEFPDOBFKGF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "EDGNLGIJLOJ")->GetStaticField(0x16014);
+			return (::System::Int32*)UnitySDK::FromName("", "EDGNLGIJLOJ")->GetStaticField(0x15570);
 		}
 
 		static ::System::Int32* StaticGet_PAFPPCAMLDF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "EDGNLGIJLOJ")->GetStaticField(0x16018);
+			return (::System::Int32*)UnitySDK::FromName("", "EDGNLGIJLOJ")->GetStaticField(0x15574);
+		}
+
+		static ::System::Int32* StaticGet_HEFPDOBFKGF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "EDGNLGIJLOJ")->GetStaticField(0x15578);
 		}
 
 		::System::Void _ctor()

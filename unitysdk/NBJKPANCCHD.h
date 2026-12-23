@@ -6,36 +6,36 @@ namespace RPG::Client { template <typename T> class StringMemoryDictionary_1; }
 namespace RPG::GameCore { class TriggerEffect; }
 namespace System { class String; }
 
-#define NBJKPANCCHD_CCTOR_OFFSET UNITYSDK_OFFSET(0xC350590)
-#define NBJKPANCCHD_CTOR_OFFSET UNITYSDK_OFFSET(0xC350580)
-#define NBJKPANCCHD_FPMOCFJJCBA_OFFSET UNITYSDK_OFFSET(0xC34FF10)
-#define NBJKPANCCHD_HNNPNJJKJIP_OFFSET UNITYSDK_OFFSET(0xC3500C0)
-#define NBJKPANCCHD_LGGBOLEEOLD_OFFSET UNITYSDK_OFFSET(0xC34FCB0)
-#define NBJKPANCCHD_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0xC34F810)
+#define NBJKPANCCHD_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB33460)
+#define NBJKPANCCHD_CTOR_OFFSET UNITYSDK_OFFSET(0xCB33450)
+#define NBJKPANCCHD_FPMOCFJJCBA_OFFSET UNITYSDK_OFFSET(0xCB32DE0)
+#define NBJKPANCCHD_HNNPNJJKJIP_OFFSET UNITYSDK_OFFSET(0xCB32F90)
+#define NBJKPANCCHD_LGGBOLEEOLD_OFFSET UNITYSDK_OFFSET(0xCB32B20)
+#define NBJKPANCCHD_ODPAPLIIDDD_OFFSET UNITYSDK_OFFSET(0xCB326A0)
 
-inline static constexpr unsigned int NBJKPANCCHD_TypeDefinitionIndex = 72113;
+inline static constexpr unsigned int NBJKPANCCHD_TypeDefinitionIndex = 73326;
 
 	class NBJKPANCCHD : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_KLFMBIKGOHO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x19A00);
-		}
-
-		static ::Il2CppArray<::System::String*>** StaticGet_PFCDNDJGGMB()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x19A08);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x1D790);
 		}
 
 		static ::System::String** StaticGet_PNAACJGPAFD()
 		{
-			return (::System::String**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x19A10);
+			return (::System::String**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x1D798);
 		}
 
 		static ::RPG::Client::StringMemoryDictionary_1<::Il2CppArray<::RPG::GameCore::TriggerEffect*>*>** StaticGet_HMGFBENLJGM()
 		{
-			return (::RPG::Client::StringMemoryDictionary_1<::Il2CppArray<::RPG::GameCore::TriggerEffect*>*>**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x19A18);
+			return (::RPG::Client::StringMemoryDictionary_1<::Il2CppArray<::RPG::GameCore::TriggerEffect*>*>**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x1D7A0);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_PFCDNDJGGMB()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NBJKPANCCHD")->GetStaticField(0x1D7A8);
 		}
 
 		::System::Void _ctor()

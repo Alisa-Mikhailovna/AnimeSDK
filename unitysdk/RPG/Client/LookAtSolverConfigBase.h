@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_LOOKATSOLVERCONFIGBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xDF2B3E0)
-#define RPG_CLIENT_LOOKATSOLVERCONFIGBASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xDF2B350)
+#define RPG_CLIENT_LOOKATSOLVERCONFIGBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xE8EC9F0)
+#define RPG_CLIENT_LOOKATSOLVERCONFIGBASE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xE8EC960)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LookAtSolverConfigBase_TypeDefinitionIndex = 70417;
+	inline static constexpr unsigned int LookAtSolverConfigBase_TypeDefinitionIndex = 71619;
 
 	class LookAtSolverConfigBase : public ::UnityEngine::MonoBehaviour
 	{

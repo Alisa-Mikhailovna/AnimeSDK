@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EJOHLHMLFAO_TypeDefinitionIndex = 57146;
+inline static constexpr unsigned int EJOHLHMLFAO_TypeDefinitionIndex = 58277;
 
 	class EJOHLHMLFAO
 	{

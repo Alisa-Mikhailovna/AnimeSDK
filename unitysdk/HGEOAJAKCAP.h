@@ -3,10 +3,10 @@
 class MLJGEGPAAFF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGEOAJAKCAP_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE0240)
-#define HGEOAJAKCAP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16BE0270)
+#define HGEOAJAKCAP_CTOR_OFFSET UNITYSDK_OFFSET(0x17754390)
+#define HGEOAJAKCAP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x177543C0)
 
-inline static constexpr unsigned int HGEOAJAKCAP_TypeDefinitionIndex = 54807;
+inline static constexpr unsigned int HGEOAJAKCAP_TypeDefinitionIndex = 55936;
 
 	class HGEOAJAKCAP
 	{

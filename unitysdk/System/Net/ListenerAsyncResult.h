@@ -10,17 +10,17 @@ namespace System::Threading { class ManualResetEvent; }
 namespace System::Threading { class WaitCallback; }
 namespace System::Threading { class WaitHandle; }
 
-#define SYSTEM_NET_LISTENERASYNCRESULT_CCTOR_OFFSET UNITYSDK_OFFSET(0x20319420)
-#define SYSTEM_NET_LISTENERASYNCRESULT_COMPLETE_1_OFFSET UNITYSDK_OFFSET(0x20305960)
-#define SYSTEM_NET_LISTENERASYNCRESULT_COMPLETE_2_OFFSET UNITYSDK_OFFSET(0x203046B0)
-#define SYSTEM_NET_LISTENERASYNCRESULT_COMPLETE_OFFSET UNITYSDK_OFFSET(0x20303E00)
-#define SYSTEM_NET_LISTENERASYNCRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x20304470)
-#define SYSTEM_NET_LISTENERASYNCRESULT_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0x203055C0)
-#define SYSTEM_NET_LISTENERASYNCRESULT_GET_ASYNCSTATE_OFFSET UNITYSDK_OFFSET(0x203193E0)
-#define SYSTEM_NET_LISTENERASYNCRESULT_GET_ASYNCWAITHANDLE_OFFSET UNITYSDK_OFFSET(0x203054C0)
-#define SYSTEM_NET_LISTENERASYNCRESULT_GET_COMPLETEDSYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x20319400)
-#define SYSTEM_NET_LISTENERASYNCRESULT_GET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0x203053F0)
-#define SYSTEM_NET_LISTENERASYNCRESULT_INVOKECALLBACK_OFFSET UNITYSDK_OFFSET(0x203192F0)
+#define SYSTEM_NET_LISTENERASYNCRESULT_CCTOR_OFFSET UNITYSDK_OFFSET(0x212142C0)
+#define SYSTEM_NET_LISTENERASYNCRESULT_COMPLETE_1_OFFSET UNITYSDK_OFFSET(0x212008B0)
+#define SYSTEM_NET_LISTENERASYNCRESULT_COMPLETE_2_OFFSET UNITYSDK_OFFSET(0x211FF630)
+#define SYSTEM_NET_LISTENERASYNCRESULT_COMPLETE_OFFSET UNITYSDK_OFFSET(0x211FEDC0)
+#define SYSTEM_NET_LISTENERASYNCRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0x211FF430)
+#define SYSTEM_NET_LISTENERASYNCRESULT_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0x21200530)
+#define SYSTEM_NET_LISTENERASYNCRESULT_GET_ASYNCSTATE_OFFSET UNITYSDK_OFFSET(0x21214280)
+#define SYSTEM_NET_LISTENERASYNCRESULT_GET_ASYNCWAITHANDLE_OFFSET UNITYSDK_OFFSET(0x21200430)
+#define SYSTEM_NET_LISTENERASYNCRESULT_GET_COMPLETEDSYNCHRONOUSLY_OFFSET UNITYSDK_OFFSET(0x212142A0)
+#define SYSTEM_NET_LISTENERASYNCRESULT_GET_ISCOMPLETED_OFFSET UNITYSDK_OFFSET(0x21200360)
+#define SYSTEM_NET_LISTENERASYNCRESULT_INVOKECALLBACK_OFFSET UNITYSDK_OFFSET(0x212141B0)
 
 namespace System::Net
 {
@@ -29,20 +29,20 @@ namespace System::Net
 	class ListenerAsyncResult : public ::System::Object
 	{
 	public:
-		::System::Net::HttpListenerContext* context; // 0x10
-		::System::Object* state; // 0x18
+		::System::Object* locker; // 0x10
+		::System::Threading::ManualResetEvent* handle; // 0x18
 		::System::Exception* exception; // 0x20
-		::System::AsyncCallback* cb; // 0x28
-		::System::Threading::ManualResetEvent* handle; // 0x30
-		::System::Net::ListenerAsyncResult* forward; // 0x38
-		::System::Object* locker; // 0x40
-		::System::Boolean synch; // 0x48
-		::System::Boolean EndCalled; // 0x49
+		::System::Net::HttpListenerContext* context; // 0x28
+		::System::Net::ListenerAsyncResult* forward; // 0x30
+		::System::AsyncCallback* cb; // 0x38
+		::System::Object* state; // 0x40
+		::System::Boolean EndCalled; // 0x48
+		::System::Boolean completed; // 0x49
 		::System::Boolean InGet; // 0x4A
-		::System::Boolean completed; // 0x4B
+		::System::Boolean synch; // 0x4B
 		static ::System::Threading::WaitCallback** StaticGet_InvokeCB()
 		{
-			return (::System::Threading::WaitCallback**)UnitySDK::FromName("System.Net", "ListenerAsyncResult")->GetStaticField(0x322C0);
+			return (::System::Threading::WaitCallback**)UnitySDK::FromName("System.Net", "ListenerAsyncResult")->GetStaticField(0x44990);
 		}
 
 		::System::Void _ctor(::System::AsyncCallback* a1, ::System::Object* a2)

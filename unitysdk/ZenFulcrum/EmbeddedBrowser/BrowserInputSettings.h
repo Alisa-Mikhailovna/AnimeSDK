@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERINPUTSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x208FB270)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSERINPUTSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x217F1C60)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int BrowserInputSettings_TypeDefinitionIndex = 40402;
+	inline static constexpr unsigned int BrowserInputSettings_TypeDefinitionIndex = 41061;
 
 	class BrowserInputSettings : public ::System::Object
 	{

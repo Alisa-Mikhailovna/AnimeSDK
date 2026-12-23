@@ -6,12 +6,12 @@ namespace RPG::GameCore { class LodDetail; }
 namespace RPG::GameCore { class TAMonoTickLodTemplate; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TAMONOTICKLODTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE024B0)
-#define RPG_GAMECORE_TAMONOTICKLODTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE02350)
+#define RPG_GAMECORE_TAMONOTICKLODTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCAC240)
+#define RPG_GAMECORE_TAMONOTICKLODTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCAC0E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TAMonoTickLodTemplate_TypeDefinitionIndex = 19390;
+	inline static constexpr unsigned int TAMonoTickLodTemplate_TypeDefinitionIndex = 20017;
 
 	class TAMonoTickLodTemplate : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CumulativeConsumptionTierState_TypeDefinitionIndex = 64982;
+	inline static constexpr unsigned int CumulativeConsumptionTierState_TypeDefinitionIndex = 66166;
 
 	enum class CumulativeConsumptionTierState : ::System::Int32
 	{

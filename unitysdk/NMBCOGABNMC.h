@@ -8,11 +8,11 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define NMBCOGABNMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E43A1F0)
-#define NMBCOGABNMC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E43A200)
-#define NMBCOGABNMC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E43A1C0)
+#define NMBCOGABNMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2D0C30)
+#define NMBCOGABNMC_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2D0C40)
+#define NMBCOGABNMC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2D0C00)
 
-inline static constexpr unsigned int NMBCOGABNMC_TypeDefinitionIndex = 23028;
+inline static constexpr unsigned int NMBCOGABNMC_TypeDefinitionIndex = 23676;
 
 	class NMBCOGABNMC : public ::RPG::GameCore::TaskConfig
 	{

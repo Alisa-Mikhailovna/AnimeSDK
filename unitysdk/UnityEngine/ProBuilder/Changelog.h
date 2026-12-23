@@ -6,13 +6,13 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::ObjectModel { template <typename T> class ReadOnlyCollection_1; }
 namespace UnityEngine::ProBuilder { class ChangelogEntry; }
 
-#define UNITYENGINE_PROBUILDER_CHANGELOG_CREATEENTRY_OFFSET UNITYSDK_OFFSET(0x2044B1B0)
-#define UNITYENGINE_PROBUILDER_CHANGELOG_CTOR_OFFSET UNITYSDK_OFFSET(0x2044ADD0)
-#define UNITYENGINE_PROBUILDER_CHANGELOG_GET_ENTRIES_OFFSET UNITYSDK_OFFSET(0x2044AD70)
+#define UNITYENGINE_PROBUILDER_CHANGELOG_CREATEENTRY_OFFSET UNITYSDK_OFFSET(0x21342710)
+#define UNITYENGINE_PROBUILDER_CHANGELOG_CTOR_OFFSET UNITYSDK_OFFSET(0x21342330)
+#define UNITYENGINE_PROBUILDER_CHANGELOG_GET_ENTRIES_OFFSET UNITYSDK_OFFSET(0x213422D0)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int Changelog_TypeDefinitionIndex = 45417;
+	inline static constexpr unsigned int Changelog_TypeDefinitionIndex = 46245;
 
 	class Changelog : public ::System::Object
 	{

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchUnstageTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NFLMAIFOINP_CTOR_OFFSET UNITYSDK_OFFSET(0xC473D20)
-#define NFLMAIFOINP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC473D70)
+#define NFLMAIFOINP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1A640)
+#define NFLMAIFOINP_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC1A690)
 
-inline static constexpr unsigned int NFLMAIFOINP_TypeDefinitionIndex = 60459;
+inline static constexpr unsigned int NFLMAIFOINP_TypeDefinitionIndex = 61595;
 
 	class NFLMAIFOINP
 	{

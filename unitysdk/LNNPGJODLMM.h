@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareVersionFinalMainMission; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LNNPGJODLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC048F20)
-#define LNNPGJODLMM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC048F50)
+#define LNNPGJODLMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B64A0)
+#define LNNPGJODLMM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7B64D0)
 
-inline static constexpr unsigned int LNNPGJODLMM_TypeDefinitionIndex = 55753;
+inline static constexpr unsigned int LNNPGJODLMM_TypeDefinitionIndex = 56882;
 
 	class LNNPGJODLMM
 	{

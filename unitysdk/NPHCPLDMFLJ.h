@@ -6,18 +6,18 @@ class NPHCPLDMFLJ;
 namespace RPG::GameCore { class EventManager; }
 namespace RPG::GameCore { class OnEventCallBack; }
 
-#define NPHCPLDMFLJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC5ED8F0)
-#define NPHCPLDMFLJ_ECGALHNIEOC_OFFSET UNITYSDK_OFFSET(0xC5ED900)
-#define NPHCPLDMFLJ_FFHNOMIDEDE_OFFSET UNITYSDK_OFFSET(0xC5ED960)
-#define NPHCPLDMFLJ_ONFCJOECHHJ_OFFSET UNITYSDK_OFFSET(0xC5ED800)
+#define NPHCPLDMFLJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCDAEC80)
+#define NPHCPLDMFLJ_ECGALHNIEOC_OFFSET UNITYSDK_OFFSET(0xCDAEC90)
+#define NPHCPLDMFLJ_FFHNOMIDEDE_OFFSET UNITYSDK_OFFSET(0xCDAECF0)
+#define NPHCPLDMFLJ_ONFCJOECHHJ_OFFSET UNITYSDK_OFFSET(0xCDAEB90)
 
-inline static constexpr unsigned int NPHCPLDMFLJ_TypeDefinitionIndex = 70184;
+inline static constexpr unsigned int NPHCPLDMFLJ_TypeDefinitionIndex = 71386;
 
 	class NPHCPLDMFLJ : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::OnEventCallBack* DALPPBMDAMD; // 0x10
-		::RPG::GameCore::EventManager* BIOMICKJCKG; // 0x18
+		::RPG::GameCore::EventManager* BIOMICKJCKG; // 0x10
+		::RPG::GameCore::OnEventCallBack* DALPPBMDAMD; // 0x18
 		::RPG::GameCore::EventType JNPBFPGIMOC; // 0x20
 		::System::UInt32 LEMGPNFEFJD; // 0x24
 		::System::Void _ctor()

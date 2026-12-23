@@ -8,22 +8,22 @@ class FCOEMCEDLNL;
 class IOHJBPFFGMM;
 namespace System { class String; }
 
-#define IOHJBPFFGMM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E10FB90)
-#define IOHJBPFFGMM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E10F770)
+#define IOHJBPFFGMM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF993D0)
+#define IOHJBPFFGMM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF98FB0)
 
-inline static constexpr unsigned int IOHJBPFFGMM_TypeDefinitionIndex = 11586;
+inline static constexpr unsigned int IOHJBPFFGMM_TypeDefinitionIndex = 11949;
 
 	class IOHJBPFFGMM : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::FixPoint>* MDEBFIFOKHH; // 0x10
+		::Il2CppArray<::System::UInt32>* BEOGEKDEPLO; // 0x10
 		::System::String* LBLJLNPBDPB; // 0x18
-		::Il2CppArray<::System::UInt32>* BEOGEKDEPLO; // 0x20
-		::RPG::GameCore::FateAffixRarityType PMIEAEGJNMJ; // 0x28
+		::Il2CppArray<::RPG::GameCore::FixPoint>* MDEBFIFOKHH; // 0x20
+		::RPG::Client::TextID HEDNBIABAKP; // 0x28
+		::RPG::GameCore::FateAffixRarityType PMIEAEGJNMJ; // 0x38
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID HEDNBIABAKP; // 0x30
-		::RPG::Client::TextID KBNHPKIOGLH; // 0x40
-		::RPG::Client::TextID IDABEFMAPFE; // 0x50
+		::RPG::Client::TextID IDABEFMAPFE; // 0x40
+		::RPG::Client::TextID KBNHPKIOGLH; // 0x50
 		::System::UInt32 HNIMELBCBBJ; // 0x60
 		::System::UInt32 EFAIIOHKFGD; // 0x64
 		::System::Void _ctor()

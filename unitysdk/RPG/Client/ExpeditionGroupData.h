@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ExpeditionGroupRow; }
 
-#define RPG_CLIENT_EXPEDITIONGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD81D8F0)
-#define RPG_CLIENT_EXPEDITIONGROUPDATA_GETINPROGRESSHARVESTCOUNT_OFFSET UNITYSDK_OFFSET(0xD81D930)
+#define RPG_CLIENT_EXPEDITIONGROUPDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE1B4970)
+#define RPG_CLIENT_EXPEDITIONGROUPDATA_GETINPROGRESSHARVESTCOUNT_OFFSET UNITYSDK_OFFSET(0xE1B49B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ExpeditionGroupData_TypeDefinitionIndex = 65404;
+	inline static constexpr unsigned int ExpeditionGroupData_TypeDefinitionIndex = 66588;
 
 	class ExpeditionGroupData : public ::System::Object
 	{

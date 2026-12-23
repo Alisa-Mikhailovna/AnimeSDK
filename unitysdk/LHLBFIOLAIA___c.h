@@ -4,18 +4,18 @@
 class LHLBFIOLAIA;
 namespace System { class Object; }
 
-#define LHLBFIOLAIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC86990)
-#define LHLBFIOLAIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC869D0)
-#define LHLBFIOLAIA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC869E0)
+#define LHLBFIOLAIA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B65900)
+#define LHLBFIOLAIA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B65940)
+#define LHLBFIOLAIA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B65950)
 
-inline static constexpr unsigned int LHLBFIOLAIA___c_TypeDefinitionIndex = 27321;
+inline static constexpr unsigned int LHLBFIOLAIA___c_TypeDefinitionIndex = 28039;
 
 	class LHLBFIOLAIA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34E20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DD70);
 		}
 
 		static ::System::Void _cctor()

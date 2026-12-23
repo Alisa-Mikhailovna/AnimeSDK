@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnAnimatorMoveHandler_TypeDefinitionIndex = 39439;
+	inline static constexpr unsigned int IAsyncOnAnimatorMoveHandler_TypeDefinitionIndex = 40098;
 
 	class IAsyncOnAnimatorMoveHandler
 	{

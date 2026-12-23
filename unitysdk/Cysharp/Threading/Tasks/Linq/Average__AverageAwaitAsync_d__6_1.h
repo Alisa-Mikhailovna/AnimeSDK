@@ -11,7 +11,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Average__AverageAwaitAsync_d__6_1_TypeDefinitionIndex = 46287;
+	inline static constexpr unsigned int Average__AverageAwaitAsync_d__6_1_TypeDefinitionIndex = 47115;
 
 	template <typename T>
 	struct alignas(8) Average__AverageAwaitAsync_d__6_1

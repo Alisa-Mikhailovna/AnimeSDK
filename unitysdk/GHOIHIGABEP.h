@@ -4,16 +4,16 @@
 class KAAMFILLIND;
 namespace RPG::GameCore { class DiceCombatAIEffectEvaluatorConfig_DicePointSameWithEnemy; }
 
-#define GHOIHIGABEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7C0B10)
-#define GHOIHIGABEP_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D7C0B20)
+#define GHOIHIGABEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E603D00)
+#define GHOIHIGABEP_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E603D10)
 
-inline static constexpr unsigned int GHOIHIGABEP_TypeDefinitionIndex = 37145;
+inline static constexpr unsigned int GHOIHIGABEP_TypeDefinitionIndex = 37805;
 
 	class GHOIHIGABEP : public ::PNECKGBKMEL
 	{
 	public:
-		::KAAMFILLIND* EEFMDEHLLFI; // 0x10
-		::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DicePointSameWithEnemy* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DicePointSameWithEnemy* IGHAHBNLIJA; // 0x10
+		::KAAMFILLIND* EEFMDEHLLFI; // 0x18
 		::System::Void _ctor(::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DicePointSameWithEnemy* a1, ::KAAMFILLIND* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatAIEffectEvaluatorConfig_DicePointSameWithEnemy*, ::KAAMFILLIND*))((::PBYTE)hIl2Cpp + GHOIHIGABEP_CTOR_OFFSET))(this, a1, a2);

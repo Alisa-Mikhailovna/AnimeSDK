@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK::MTR { class MiHoYoMTRInterface_MiHoYoResolverCallback; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MTR_MIHOYOMTRINTERFACE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB620020)
-#define MIHOYO_SDK_MTR_MIHOYOMTRINTERFACE___C__DISPLAYCLASS12_0__GETHOSTRESOLVEINFO_B__0_OFFSET UNITYSDK_OFFSET(0xB6226A0)
+#define MIHOYO_SDK_MTR_MIHOYOMTRINTERFACE___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB95BBE0)
+#define MIHOYO_SDK_MTR_MIHOYOMTRINTERFACE___C__DISPLAYCLASS12_0__GETHOSTRESOLVEINFO_B__0_OFFSET UNITYSDK_OFFSET(0xB95E250)
 
 namespace MiHoYo::SDK::MTR
 {
-	inline static constexpr unsigned int MiHoYoMTRInterface___c__DisplayClass12_0_TypeDefinitionIndex = 47717;
+	inline static constexpr unsigned int MiHoYoMTRInterface___c__DisplayClass12_0_TypeDefinitionIndex = 48560;
 
 	class MiHoYoMTRInterface___c__DisplayClass12_0 : public ::System::Object
 	{

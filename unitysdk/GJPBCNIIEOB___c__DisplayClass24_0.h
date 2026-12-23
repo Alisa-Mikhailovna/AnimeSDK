@@ -4,16 +4,16 @@
 class GAHPNAEGACM;
 class GJPBCNIIEOB;
 
-#define GJPBCNIIEOB___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x169BDD00)
-#define GJPBCNIIEOB___C__DISPLAYCLASS24_0__ONDETAILCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x169BF180)
+#define GJPBCNIIEOB___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1751B950)
+#define GJPBCNIIEOB___C__DISPLAYCLASS24_0__ONDETAILCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x1751CDD0)
 
-inline static constexpr unsigned int GJPBCNIIEOB___c__DisplayClass24_0_TypeDefinitionIndex = 73242;
+inline static constexpr unsigned int GJPBCNIIEOB___c__DisplayClass24_0_TypeDefinitionIndex = 74453;
 
 	class GJPBCNIIEOB___c__DisplayClass24_0 : public ::System::Object
 	{
 	public:
-		::GJPBCNIIEOB* __4__this; // 0x10
-		::GAHPNAEGACM* detail; // 0x18
+		::GAHPNAEGACM* detail; // 0x10
+		::GJPBCNIIEOB* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GJPBCNIIEOB___C__DISPLAYCLASS24_0_CTOR_OFFSET))(this);

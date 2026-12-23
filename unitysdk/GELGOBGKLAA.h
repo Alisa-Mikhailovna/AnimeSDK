@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GELGOBGKLAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC4D050)
+#define GELGOBGKLAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABB520)
 
-inline static constexpr unsigned int GELGOBGKLAA_TypeDefinitionIndex = 44767;
+inline static constexpr unsigned int GELGOBGKLAA_TypeDefinitionIndex = 45464;
 
 	class GELGOBGKLAA : public ::System::Object
 	{

@@ -4,7 +4,7 @@ namespace UnityEngine::Buffers { template <typename T> class ArrayPool_1; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ArrayPoolWrapper_1_TypeDefinitionIndex = 57548;
+	inline static constexpr unsigned int ArrayPoolWrapper_1_TypeDefinitionIndex = 58679;
 
 	template <typename T>
 	struct alignas(4) ArrayPoolWrapper_1

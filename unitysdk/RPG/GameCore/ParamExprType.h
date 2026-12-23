@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParamExprType_TypeDefinitionIndex = 17247;
+	inline static constexpr unsigned int ParamExprType_TypeDefinitionIndex = 17862;
 
 	enum class ParamExprType : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class ALCDADKLNKO;
 namespace System { class Object; }
 
-#define ALCDADKLNKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7C3020)
-#define ALCDADKLNKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C3060)
-#define ALCDADKLNKO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7C3070)
+#define ALCDADKLNKO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20689590)
+#define ALCDADKLNKO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206895D0)
+#define ALCDADKLNKO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x206895E0)
 
-inline static constexpr unsigned int ALCDADKLNKO___c_TypeDefinitionIndex = 28316;
+inline static constexpr unsigned int ALCDADKLNKO___c_TypeDefinitionIndex = 29034;
 
 	class ALCDADKLNKO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3DDB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2DC50);
 		}
 
 		static ::System::Void _cctor()

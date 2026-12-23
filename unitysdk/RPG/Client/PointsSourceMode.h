@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PointsSourceMode_TypeDefinitionIndex = 72596;
+	inline static constexpr unsigned int PointsSourceMode_TypeDefinitionIndex = 73811;
 
 	enum class PointsSourceMode : ::System::Int32
 	{

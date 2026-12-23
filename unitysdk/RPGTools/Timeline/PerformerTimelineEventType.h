@@ -3,7 +3,7 @@
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int PerformerTimelineEventType_TypeDefinitionIndex = 49493;
+	inline static constexpr unsigned int PerformerTimelineEventType_TypeDefinitionIndex = 50354;
 
 	enum class PerformerTimelineEventType : ::System::Int32
 	{

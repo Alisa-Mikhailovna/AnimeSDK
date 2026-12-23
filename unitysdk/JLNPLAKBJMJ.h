@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/EFCOKCPFADH.h"
 
-#define JLNPLAKBJMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7C970)
-#define JLNPLAKBJMJ_EPACDIFIDGI_OFFSET UNITYSDK_OFFSET(0xBA7C700)
+#define JLNPLAKBJMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC16BED0)
+#define JLNPLAKBJMJ_EPACDIFIDGI_OFFSET UNITYSDK_OFFSET(0xC16BC60)
 
-inline static constexpr unsigned int JLNPLAKBJMJ_TypeDefinitionIndex = 55346;
+inline static constexpr unsigned int JLNPLAKBJMJ_TypeDefinitionIndex = 56475;
 
 	class JLNPLAKBJMJ : public ::EFCOKCPFADH
 	{

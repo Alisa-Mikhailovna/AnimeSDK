@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define AMJFPOKLPFM_CTOR_OFFSET UNITYSDK_OFFSET(0x163F17A0)
+#define AMJFPOKLPFM_CTOR_OFFSET UNITYSDK_OFFSET(0x1709CE40)
 
-inline static constexpr unsigned int AMJFPOKLPFM_TypeDefinitionIndex = 70359;
+inline static constexpr unsigned int AMJFPOKLPFM_TypeDefinitionIndex = 71561;
 
 	class AMJFPOKLPFM : public ::System::Attribute
 	{

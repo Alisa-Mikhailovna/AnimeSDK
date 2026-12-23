@@ -6,14 +6,14 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG::Client::LittleGame::PixAir
 {
-	inline static constexpr unsigned int PixAirProjectileView___O_TypeDefinitionIndex = 79661;
+	inline static constexpr unsigned int PixAirProjectileView___O_TypeDefinitionIndex = 81242;
 
 	class PixAirProjectileView___O : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::RPG::Client::MonoEffect*>** StaticGet__0____OnTrackedHitEffectRemoved()
 		{
-			return (::System::Action_1<::RPG::Client::MonoEffect*>**)UnitySDK::FromName("RPG.Client.LittleGame.PixAir", "<>O")->GetStaticField(0x43390);
+			return (::System::Action_1<::RPG::Client::MonoEffect*>**)UnitySDK::FromName("RPG.Client.LittleGame.PixAir", "<>O")->GetStaticField(0x45A70);
 		}
 
 	};

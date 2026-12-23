@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElectricChain_DisplaceType_TypeDefinitionIndex = 72431;
+	inline static constexpr unsigned int ElectricChain_DisplaceType_TypeDefinitionIndex = 73646;
 
 	enum class ElectricChain_DisplaceType : ::System::Int32
 	{

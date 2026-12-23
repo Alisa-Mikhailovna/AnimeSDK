@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowWaypointByProp; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FMFOBLOJMGO_CTOR_OFFSET UNITYSDK_OFFSET(0x167C3E00)
-#define FMFOBLOJMGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167C3E30)
+#define FMFOBLOJMGO_CTOR_OFFSET UNITYSDK_OFFSET(0x172B9C40)
+#define FMFOBLOJMGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172B9C70)
 
-inline static constexpr unsigned int FMFOBLOJMGO_TypeDefinitionIndex = 59978;
+inline static constexpr unsigned int FMFOBLOJMGO_TypeDefinitionIndex = 61114;
 
 	class FMFOBLOJMGO
 	{

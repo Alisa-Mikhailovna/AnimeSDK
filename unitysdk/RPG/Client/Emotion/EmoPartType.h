@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Emotion
 {
-	inline static constexpr unsigned int EmoPartType_TypeDefinitionIndex = 75687;
+	inline static constexpr unsigned int EmoPartType_TypeDefinitionIndex = 76918;
 
 	enum class EmoPartType : ::System::Int32
 	{

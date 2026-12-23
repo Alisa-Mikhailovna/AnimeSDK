@@ -5,11 +5,11 @@ namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Texture; }
 
-#define GKDGIALCJIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x169CEB10)
-#define GKDGIALCJIJ_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0x169CEA90)
-#define GKDGIALCJIJ_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0x169CEA10)
+#define GKDGIALCJIJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1752E520)
+#define GKDGIALCJIJ_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0x1752E4A0)
+#define GKDGIALCJIJ_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0x1752E420)
 
-inline static constexpr unsigned int GKDGIALCJIJ_TypeDefinitionIndex = 71784;
+inline static constexpr unsigned int GKDGIALCJIJ_TypeDefinitionIndex = 72995;
 
 	class GKDGIALCJIJ : public ::System::Object
 	{

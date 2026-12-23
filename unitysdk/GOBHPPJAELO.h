@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GOBHPPJAELO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC79000)
+#define GOBHPPJAELO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE9FC0)
 
-inline static constexpr unsigned int GOBHPPJAELO_TypeDefinitionIndex = 44758;
+inline static constexpr unsigned int GOBHPPJAELO_TypeDefinitionIndex = 45455;
 
 	class GOBHPPJAELO : public ::System::Object
 	{

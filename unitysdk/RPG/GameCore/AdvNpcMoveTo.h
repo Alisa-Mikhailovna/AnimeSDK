@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvNpcMoveTo; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVNPCMOVETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B7C60)
-#define RPG_GAMECORE_ADVNPCMOVETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5B7C90)
-#define RPG_GAMECORE_ADVNPCMOVETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5B7C10)
+#define RPG_GAMECORE_ADVNPCMOVETO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F463740)
+#define RPG_GAMECORE_ADVNPCMOVETO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F463770)
+#define RPG_GAMECORE_ADVNPCMOVETO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4636F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvNpcMoveTo_TypeDefinitionIndex = 22348;
+	inline static constexpr unsigned int AdvNpcMoveTo_TypeDefinitionIndex = 22995;
 
 	class AdvNpcMoveTo : public ::RPG::GameCore::TaskConfig
 	{

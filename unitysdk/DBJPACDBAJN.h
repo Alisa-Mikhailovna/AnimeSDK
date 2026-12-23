@@ -6,12 +6,12 @@ namespace RPG::Client { class AdventurePhase; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DBJPACDBAJN_CTOR_OFFSET UNITYSDK_OFFSET(0xEB875E0)
-#define DBJPACDBAJN_DNODEONNPEM_OFFSET UNITYSDK_OFFSET(0xEB87660)
-#define DBJPACDBAJN_LOCK_OFFSET UNITYSDK_OFFSET(0xEB875F0)
-#define DBJPACDBAJN_UNLOCK_OFFSET UNITYSDK_OFFSET(0xEB87770)
+#define DBJPACDBAJN_CTOR_OFFSET UNITYSDK_OFFSET(0xF842140)
+#define DBJPACDBAJN_DNODEONNPEM_OFFSET UNITYSDK_OFFSET(0xF8421C0)
+#define DBJPACDBAJN_LOCK_OFFSET UNITYSDK_OFFSET(0xF842150)
+#define DBJPACDBAJN_UNLOCK_OFFSET UNITYSDK_OFFSET(0xF8422D0)
 
-inline static constexpr unsigned int DBJPACDBAJN_TypeDefinitionIndex = 76922;
+inline static constexpr unsigned int DBJPACDBAJN_TypeDefinitionIndex = 78166;
 
 	class DBJPACDBAJN : public ::RPG::Client::GamePlayLockTargetFunc
 	{

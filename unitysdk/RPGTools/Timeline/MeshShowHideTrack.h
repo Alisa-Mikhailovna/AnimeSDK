@@ -6,12 +6,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_MESHSHOWHIDETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF3E9AB0)
-#define RPGTOOLS_TIMELINE_MESHSHOWHIDETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF3E9BF0)
+#define RPGTOOLS_TIMELINE_MESHSHOWHIDETRACK_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDBF580)
+#define RPGTOOLS_TIMELINE_MESHSHOWHIDETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDBF6C0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int MeshShowHideTrack_TypeDefinitionIndex = 49225;
+	inline static constexpr unsigned int MeshShowHideTrack_TypeDefinitionIndex = 50085;
 
 	class MeshShowHideTrack : public ::RPGTools::Timeline::CharacterTrack
 	{

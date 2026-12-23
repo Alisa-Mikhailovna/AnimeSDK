@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CacheUI; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CACHEUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E758500)
-#define RPG_GAMECORE_CACHEUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E758510)
-#define RPG_GAMECORE_CACHEUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7584D0)
+#define RPG_GAMECORE_CACHEUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F607160)
+#define RPG_GAMECORE_CACHEUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F607170)
+#define RPG_GAMECORE_CACHEUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F607130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CacheUI_TypeDefinitionIndex = 22091;
+	inline static constexpr unsigned int CacheUI_TypeDefinitionIndex = 22738;
 
 	class CacheUI : public ::RPG::GameCore::TaskConfig
 	{

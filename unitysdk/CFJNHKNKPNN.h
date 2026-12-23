@@ -6,10 +6,10 @@ class EKOJBGEHGDL;
 namespace RPG::Client::Prop { class BoxmanPuzzleBoard; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CFJNHKNKPNN_CCTOR_OFFSET UNITYSDK_OFFSET(0xD5FCAA0)
-#define CFJNHKNKPNN_CTOR_OFFSET UNITYSDK_OFFSET(0xD5FCA30)
+#define CFJNHKNKPNN_CCTOR_OFFSET UNITYSDK_OFFSET(0xDFEDB70)
+#define CFJNHKNKPNN_CTOR_OFFSET UNITYSDK_OFFSET(0xDFEDB00)
 
-inline static constexpr unsigned int CFJNHKNKPNN_TypeDefinitionIndex = 81715;
+inline static constexpr unsigned int CFJNHKNKPNN_TypeDefinitionIndex = 83620;
 
 	class CFJNHKNKPNN : public ::ENLNFBCDEIO
 	{
@@ -19,7 +19,7 @@ inline static constexpr unsigned int CFJNHKNKPNN_TypeDefinitionIndex = 81715;
 		::System::Int32 IFEPJHGNCOI; // 0x20
 		static ::System::Collections::Generic::List_1<::JOHKNMBNPOD>** StaticGet_PHBNPGOELBP()
 		{
-			return (::System::Collections::Generic::List_1<::JOHKNMBNPOD>**)UnitySDK::FromName("", "CFJNHKNKPNN")->GetStaticField(0xF3B0);
+			return (::System::Collections::Generic::List_1<::JOHKNMBNPOD>**)UnitySDK::FromName("", "CFJNHKNKPNN")->GetStaticField(0x55590);
 		}
 
 		::System::Void _ctor(::RPG::Client::Prop::BoxmanPuzzleBoard* a1)

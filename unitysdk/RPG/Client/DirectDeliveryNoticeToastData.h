@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class DirectDeliveryNoticeData; }
 
-#define RPG_CLIENT_DIRECTDELIVERYNOTICETOASTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD68FCD0)
+#define RPG_CLIENT_DIRECTDELIVERYNOTICETOASTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDFCFBC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DirectDeliveryNoticeToastData_TypeDefinitionIndex = 65025;
+	inline static constexpr unsigned int DirectDeliveryNoticeToastData_TypeDefinitionIndex = 66209;
 
 	class DirectDeliveryNoticeToastData : public ::System::Object
 	{

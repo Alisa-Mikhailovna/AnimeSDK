@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchNormalPam; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HCNBJMODHBI_CTOR_OFFSET UNITYSDK_OFFSET(0x16B6C6F0)
-#define HCNBJMODHBI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16B6C760)
+#define HCNBJMODHBI_CTOR_OFFSET UNITYSDK_OFFSET(0x176D6560)
+#define HCNBJMODHBI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x176D65D0)
 
-inline static constexpr unsigned int HCNBJMODHBI_TypeDefinitionIndex = 60364;
+inline static constexpr unsigned int HCNBJMODHBI_TypeDefinitionIndex = 61500;
 
 	class HCNBJMODHBI
 	{

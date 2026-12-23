@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2RotateType_TypeDefinitionIndex = 37671;
+	inline static constexpr unsigned int B2RotateType_TypeDefinitionIndex = 38331;
 
 	enum class B2RotateType : ::System::Int32
 	{

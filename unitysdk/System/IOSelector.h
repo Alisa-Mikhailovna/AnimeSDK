@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class IOSelectorJob; }
 
-#define SYSTEM_IOSELECTOR_ADD_OFFSET UNITYSDK_OFFSET(0x202C8E70)
+#define SYSTEM_IOSELECTOR_ADD_OFFSET UNITYSDK_OFFSET(0x211C3E20)
 
 namespace System
 {

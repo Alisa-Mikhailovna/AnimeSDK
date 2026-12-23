@@ -9,19 +9,20 @@ class JIFJCBNMOHA;
 namespace RPG::GameCore { class LevelGraphValueSource; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MKNOAOJPALD_CTOR_OFFSET UNITYSDK_OFFSET(0xC25C340)
+#define MKNOAOJPALD_CTOR_OFFSET UNITYSDK_OFFSET(0xC9EDDD0)
 
-inline static constexpr unsigned int MKNOAOJPALD_TypeDefinitionIndex = 63537;
+inline static constexpr unsigned int MKNOAOJPALD_TypeDefinitionIndex = 64715;
 
 	class MKNOAOJPALD : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::JIFJCBNMOHA*>* KJCFCOMEBMD; // 0x10
-		::RPG::GameCore::LevelGraphValueSource* DGKFAHEENCC; // 0x18
+		::RPG::GameCore::LevelGraphValueSource* DGKFAHEENCC; // 0x10
+		::System::Collections::Generic::List_1<::JIFJCBNMOHA*>* KJCFCOMEBMD; // 0x18
 		::System::Nullable_1<::UnityEngine::Quaternion> KHOPAMJJINE; // 0x20
 		::System::Byte _padding0[0xC];
-		::System::Nullable_1<::RPG::GameCore::PropState> IHGHNPCIJKO; // 0x34
-		::System::Nullable_1<::UnityEngine::Vector3> LDDBFJDDNJO; // 0x3C
+		::System::Nullable_1<::UnityEngine::Vector3> LDDBFJDDNJO; // 0x34
+		::System::Byte _padding1[0x8];
+		::System::Nullable_1<::RPG::GameCore::PropState> IHGHNPCIJKO; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MKNOAOJPALD_CTOR_OFFSET))(this);

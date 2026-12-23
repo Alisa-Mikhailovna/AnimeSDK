@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ToneMappingMethod_TypeDefinitionIndex = 38776;
+	inline static constexpr unsigned int ToneMappingMethod_TypeDefinitionIndex = 39436;
 
 	enum class ToneMappingMethod : ::System::Int32
 	{

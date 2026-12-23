@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtSkillReturnToken; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLJANOPGDHH_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB9D30)
-#define HLJANOPGDHH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CB9D60)
+#define HLJANOPGDHH_CTOR_OFFSET UNITYSDK_OFFSET(0x178372E0)
+#define HLJANOPGDHH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17837310)
 
-inline static constexpr unsigned int HLJANOPGDHH_TypeDefinitionIndex = 55099;
+inline static constexpr unsigned int HLJANOPGDHH_TypeDefinitionIndex = 56228;
 
 	class HLJANOPGDHH
 	{

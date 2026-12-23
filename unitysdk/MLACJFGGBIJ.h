@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OOCCBMLAELL;
 
-#define MLACJFGGBIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC25FDB0)
+#define MLACJFGGBIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC9F1920)
 
-inline static constexpr unsigned int MLACJFGGBIJ_TypeDefinitionIndex = 83364;
+inline static constexpr unsigned int MLACJFGGBIJ_TypeDefinitionIndex = 85291;
 
 	class MLACJFGGBIJ : public ::System::Object
 	{

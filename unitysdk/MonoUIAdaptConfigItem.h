@@ -6,10 +6,10 @@ namespace RPG::GameCore { class UIOperation; }
 namespace System { class Object; }
 namespace UnityEngine { class Transform; }
 
-#define MONOUIADAPTCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xC30FE90)
-#define MONOUIADAPTCONFIGITEM_EPGFADIBHKP_OFFSET UNITYSDK_OFFSET(0xC30F980)
+#define MONOUIADAPTCONFIGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAE500)
+#define MONOUIADAPTCONFIGITEM_EPGFADIBHKP_OFFSET UNITYSDK_OFFSET(0xCAADFF0)
 
-inline static constexpr unsigned int MonoUIAdaptConfigItem_TypeDefinitionIndex = 48613;
+inline static constexpr unsigned int MonoUIAdaptConfigItem_TypeDefinitionIndex = 49459;
 
 	class MonoUIAdaptConfigItem : public ::System::Object
 	{

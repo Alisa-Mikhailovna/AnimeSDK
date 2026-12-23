@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define DOGCOHFLPOH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC5530)
+#define DOGCOHFLPOH_CTOR_OFFSET UNITYSDK_OFFSET(0x2182550)
 
-inline static constexpr unsigned int DOGCOHFLPOH_TypeDefinitionIndex = 76104;
+inline static constexpr unsigned int DOGCOHFLPOH_TypeDefinitionIndex = 77336;
 
 	struct alignas(4) DOGCOHFLPOH
 	{

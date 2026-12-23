@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitTutorial; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITTUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB6B80)
-#define RPG_GAMECORE_WAITTUTORIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB6B90)
-#define RPG_GAMECORE_WAITTUTORIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB6B40)
+#define RPG_GAMECORE_WAITTUTORIAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD60AF0)
+#define RPG_GAMECORE_WAITTUTORIAL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD60B00)
+#define RPG_GAMECORE_WAITTUTORIAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD60AB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitTutorial_TypeDefinitionIndex = 24782;
+	inline static constexpr unsigned int WaitTutorial_TypeDefinitionIndex = 25434;
 
 	class WaitTutorial : public ::RPG::GameCore::TaskConfig
 	{

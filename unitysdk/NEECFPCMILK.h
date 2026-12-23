@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSwitchHandGestureType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NEECFPCMILK_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E3670)
-#define NEECFPCMILK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3E36A0)
+#define NEECFPCMILK_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD5B00)
+#define NEECFPCMILK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBD5B30)
 
-inline static constexpr unsigned int NEECFPCMILK_TypeDefinitionIndex = 54300;
+inline static constexpr unsigned int NEECFPCMILK_TypeDefinitionIndex = 55429;
 
 	class NEECFPCMILK
 	{

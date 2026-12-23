@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_BILIBILIMANAGER___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE707D0)
+#define MIHOYO_SDK_WIN_BILIBILIMANAGER___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC97C90)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int BiliBiliManager___c__DisplayClass27_0_TypeDefinitionIndex = 9333;
+	inline static constexpr unsigned int BiliBiliManager___c__DisplayClass27_0_TypeDefinitionIndex = 9449;
 
 	class BiliBiliManager___c__DisplayClass27_0 : public ::System::Object
 	{

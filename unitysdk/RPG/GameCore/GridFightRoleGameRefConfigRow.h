@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightRoleGameRefConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTROLEGAMEREFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94E900)
-#define RPG_GAMECORE_GRIDFIGHTROLEGAMEREFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E94E770)
+#define RPG_GAMECORE_GRIDFIGHTROLEGAMEREFCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DEB70)
+#define RPG_GAMECORE_GRIDFIGHTROLEGAMEREFCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7DE9E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleGameRefConfigRow_TypeDefinitionIndex = 13644;
+	inline static constexpr unsigned int GridFightRoleGameRefConfigRow_TypeDefinitionIndex = 14010;
 
 	class GridFightRoleGameRefConfigRow : public ::System::Object
 	{
 	public:
-		::System::Int32 RoleInGameRefScore; // 0x10
-		::System::UInt32 RoleID; // 0x14
+		::System::UInt32 RoleID; // 0x10
+		::System::Int32 RoleInGameRefScore; // 0x14
 		::System::UInt32 SeasonID; // 0x18
 		::System::Void _ctor()
 		{

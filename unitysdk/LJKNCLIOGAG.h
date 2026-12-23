@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class BKHHFIJCHEP;
 
-#define LJKNCLIOGAG_CTOR_OFFSET UNITYSDK_OFFSET(0xBFB99D0)
-#define LJKNCLIOGAG_GET_GAMEINSTANCE_OFFSET UNITYSDK_OFFSET(0xBFB99C0)
+#define LJKNCLIOGAG_CTOR_OFFSET UNITYSDK_OFFSET(0xC71C7B0)
+#define LJKNCLIOGAG_GET_GAMEINSTANCE_OFFSET UNITYSDK_OFFSET(0xC71C7A0)
 
-inline static constexpr unsigned int LJKNCLIOGAG_TypeDefinitionIndex = 78383;
+inline static constexpr unsigned int LJKNCLIOGAG_TypeDefinitionIndex = 79628;
 
 	class LJKNCLIOGAG : public ::System::Object
 	{

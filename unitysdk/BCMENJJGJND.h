@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetTimeRewindEntityActive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BCMENJJGJND_CTOR_OFFSET UNITYSDK_OFFSET(0x170A9BB0)
-#define BCMENJJGJND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170A9BE0)
+#define BCMENJJGJND_CTOR_OFFSET UNITYSDK_OFFSET(0xBB125C0)
+#define BCMENJJGJND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB125F0)
 
-inline static constexpr unsigned int BCMENJJGJND_TypeDefinitionIndex = 54554;
+inline static constexpr unsigned int BCMENJJGJND_TypeDefinitionIndex = 55683;
 
 	class BCMENJJGJND
 	{

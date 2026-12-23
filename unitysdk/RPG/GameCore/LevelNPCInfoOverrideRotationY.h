@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelNPCInfoOverrideRotationY; }
 
-#define RPG_GAMECORE_LEVELNPCINFOOVERRIDEROTATIONY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9FA1D0)
-#define RPG_GAMECORE_LEVELNPCINFOOVERRIDEROTATIONY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9F9D00)
+#define RPG_GAMECORE_LEVELNPCINFOOVERRIDEROTATIONY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8A43F0)
+#define RPG_GAMECORE_LEVELNPCINFOOVERRIDEROTATIONY_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8A3EC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNPCInfoOverrideRotationY_TypeDefinitionIndex = 17530;
+	inline static constexpr unsigned int LevelNPCInfoOverrideRotationY_TypeDefinitionIndex = 18149;
 
 	class LevelNPCInfoOverrideRotationY : public ::RPG::GameCore::JsonConfig
 	{

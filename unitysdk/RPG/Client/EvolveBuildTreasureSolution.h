@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class EvolveGearConfig; }
 
-#define RPG_CLIENT_EVOLVEBUILDTREASURESOLUTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD808660)
+#define RPG_CLIENT_EVOLVEBUILDTREASURESOLUTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE19E8D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EvolveBuildTreasureSolution_TypeDefinitionIndex = 65234;
+	inline static constexpr unsigned int EvolveBuildTreasureSolution_TypeDefinitionIndex = 66418;
 
 	class EvolveBuildTreasureSolution : public ::System::Object
 	{

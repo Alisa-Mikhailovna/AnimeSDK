@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define BNKJLIPCOMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC75CC70)
+#define BNKJLIPCOMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD12C0E0)
 
-inline static constexpr unsigned int BNKJLIPCOMJ_TypeDefinitionIndex = 49077;
+inline static constexpr unsigned int BNKJLIPCOMJ_TypeDefinitionIndex = 49930;
 
 	class BNKJLIPCOMJ : public ::UnityEngine::Playables::PlayableBehaviour
 	{

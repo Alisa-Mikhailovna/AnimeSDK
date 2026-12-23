@@ -4,18 +4,18 @@
 class BBILDBEOKIK;
 namespace System { class Object; }
 
-#define BBILDBEOKIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBC2E10)
-#define BBILDBEOKIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBC2E40)
-#define BBILDBEOKIK___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FBC2E50)
+#define BBILDBEOKIK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20A8F4A0)
+#define BBILDBEOKIK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20A8F4D0)
+#define BBILDBEOKIK___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20A8F4E0)
 
-inline static constexpr unsigned int BBILDBEOKIK___c_TypeDefinitionIndex = 34196;
+inline static constexpr unsigned int BBILDBEOKIK___c_TypeDefinitionIndex = 34954;
 
 	class BBILDBEOKIK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x427D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39040);
 		}
 
 		static ::System::Void _cctor()

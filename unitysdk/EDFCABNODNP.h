@@ -3,10 +3,10 @@
 class IGDMEOFGJAH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDFCABNODNP_CTOR_OFFSET UNITYSDK_OFFSET(0x140D0940)
-#define EDFCABNODNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140D0970)
+#define EDFCABNODNP_CTOR_OFFSET UNITYSDK_OFFSET(0x15CFC1B0)
+#define EDFCABNODNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x15CFC1E0)
 
-inline static constexpr unsigned int EDFCABNODNP_TypeDefinitionIndex = 59178;
+inline static constexpr unsigned int EDFCABNODNP_TypeDefinitionIndex = 60310;
 
 	class EDFCABNODNP
 	{

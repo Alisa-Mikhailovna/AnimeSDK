@@ -7,25 +7,25 @@ namespace SRDebugger::Services { class IDebugService; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Events { class UnityEvent; }
 
-#define SRDEBUG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFE6020)
-#define SRDEBUG_GETDEFAULTCOPYCONSOLEITEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x1FFE5F50)
-#define SRDEBUG_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1FFE5E80)
-#define SRDEBUG_GET_MIHOYOASSETLOADER_OFFSET UNITYSDK_OFFSET(0x1FFE5EC0)
-#define SRDEBUG_INIT_OFFSET UNITYSDK_OFFSET(0x1FFE5F00)
+#define SRDEBUG_CCTOR_OFFSET UNITYSDK_OFFSET(0x20EE1590)
+#define SRDEBUG_GETDEFAULTCOPYCONSOLEITEMCALLBACK_OFFSET UNITYSDK_OFFSET(0x20EE14C0)
+#define SRDEBUG_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x20EE13F0)
+#define SRDEBUG_GET_MIHOYOASSETLOADER_OFFSET UNITYSDK_OFFSET(0x20EE1430)
+#define SRDEBUG_INIT_OFFSET UNITYSDK_OFFSET(0x20EE1470)
 
-inline static constexpr unsigned int SRDebug_TypeDefinitionIndex = 38875;
+inline static constexpr unsigned int SRDebug_TypeDefinitionIndex = 39534;
 
 	class SRDebug : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::SRDebugger::Services::ConsoleEntry*>** StaticGet_CopyConsoleItemCallback()
-		{
-			return (::System::Action_1<::SRDebugger::Services::ConsoleEntry*>**)UnitySDK::FromName("", "SRDebug")->GetStaticField(0x30F00);
-		}
-
 		static ::UnityEngine::Events::UnityEvent** StaticGet_OnRPGAppRestart()
 		{
-			return (::UnityEngine::Events::UnityEvent**)UnitySDK::FromName("", "SRDebug")->GetStaticField(0x30F08);
+			return (::UnityEngine::Events::UnityEvent**)UnitySDK::FromName("", "SRDebug")->GetStaticField(0x8FF0);
+		}
+
+		static ::System::Action_1<::SRDebugger::Services::ConsoleEntry*>** StaticGet_CopyConsoleItemCallback()
+		{
+			return (::System::Action_1<::SRDebugger::Services::ConsoleEntry*>**)UnitySDK::FromName("", "SRDebug")->GetStaticField(0x8FF8);
 		}
 
 		// static const ::System::String* Version; // 0x0

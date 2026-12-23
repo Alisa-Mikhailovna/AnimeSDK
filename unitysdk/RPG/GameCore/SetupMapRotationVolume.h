@@ -6,13 +6,13 @@ namespace RPG::GameCore { class MapRotationVolumeEffectTransitPoint; }
 namespace RPG::GameCore { class MapRotationVolumeSlotConfigBase; }
 namespace RPG::GameCore { class SetupMapRotationVolume; }
 
-#define RPG_GAMECORE_SETUPMAPROTATIONVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECDF640)
-#define RPG_GAMECORE_SETUPMAPROTATIONVOLUME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECDF650)
-#define RPG_GAMECORE_SETUPMAPROTATIONVOLUME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECDF610)
+#define RPG_GAMECORE_SETUPMAPROTATIONVOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB86BF0)
+#define RPG_GAMECORE_SETUPMAPROTATIONVOLUME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB86C00)
+#define RPG_GAMECORE_SETUPMAPROTATIONVOLUME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB86BC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetupMapRotationVolume_TypeDefinitionIndex = 22711;
+	inline static constexpr unsigned int SetupMapRotationVolume_TypeDefinitionIndex = 23358;
 
 	class SetupMapRotationVolume : public ::RPG::GameCore::TaskConfig
 	{

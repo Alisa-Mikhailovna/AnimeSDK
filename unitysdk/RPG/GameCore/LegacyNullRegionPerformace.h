@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LegacyNullRegionPerformace; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEGACYNULLREGIONPERFORMACE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E6EA0)
-#define RPG_GAMECORE_LEGACYNULLREGIONPERFORMACE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9E6D40)
+#define RPG_GAMECORE_LEGACYNULLREGIONPERFORMACE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F890B50)
+#define RPG_GAMECORE_LEGACYNULLREGIONPERFORMACE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8909F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LegacyNullRegionPerformace_TypeDefinitionIndex = 19411;
+	inline static constexpr unsigned int LegacyNullRegionPerformace_TypeDefinitionIndex = 20038;
 
 	class LegacyNullRegionPerformace : public ::RPG::GameCore::JsonConfig
 	{

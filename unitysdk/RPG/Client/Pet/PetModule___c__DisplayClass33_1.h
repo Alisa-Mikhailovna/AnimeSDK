@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Pet { class IPetInstance; }
 
-#define RPG_CLIENT_PET_PETMODULE___C__DISPLAYCLASS33_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE516070)
-#define RPG_CLIENT_PET_PETMODULE___C__DISPLAYCLASS33_1___ONRECALLPETSCRSP_B__2_OFFSET UNITYSDK_OFFSET(0xE516F90)
+#define RPG_CLIENT_PET_PETMODULE___C__DISPLAYCLASS33_1_CTOR_OFFSET UNITYSDK_OFFSET(0xEECCC60)
+#define RPG_CLIENT_PET_PETMODULE___C__DISPLAYCLASS33_1___ONSUMMONPETSCRSP_B__2_OFFSET UNITYSDK_OFFSET(0xEECE630)
 
 namespace RPG::Client::Pet
 {
-	inline static constexpr unsigned int PetModule___c__DisplayClass33_1_TypeDefinitionIndex = 78027;
+	inline static constexpr unsigned int PetModule___c__DisplayClass33_1_TypeDefinitionIndex = 79269;
 
-	template <typename T>
 	class PetModule___c__DisplayClass33_1 : public ::System::Object
 	{
 	public:
@@ -20,9 +19,9 @@ namespace RPG::Client::Pet
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PET_PETMODULE___C__DISPLAYCLASS33_1_CTOR_OFFSET))(this);
 		}
 
-		::System::Void __OnRecallPetScRsp_b__2()
+		::System::Void __OnSummonPetScRsp_b__2()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PET_PETMODULE___C__DISPLAYCLASS33_1___ONRECALLPETSCRSP_B__2_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PET_PETMODULE___C__DISPLAYCLASS33_1___ONSUMMONPETSCRSP_B__2_OFFSET))(this);
 		}
 
 	};

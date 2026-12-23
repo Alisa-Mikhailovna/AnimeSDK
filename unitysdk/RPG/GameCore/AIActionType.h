@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AIActionType_TypeDefinitionIndex = 53363;
+	inline static constexpr unsigned int AIActionType_TypeDefinitionIndex = 54476;
 
 	enum class AIActionType : ::System::Int32
 	{

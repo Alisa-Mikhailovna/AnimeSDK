@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int TacticsCardFlowReason_TypeDefinitionIndex = 37437;
+	inline static constexpr unsigned int TacticsCardFlowReason_TypeDefinitionIndex = 38097;
 
 	enum class TacticsCardFlowReason : ::System::Byte
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetHitOverrideLayerWeight; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KOPNIJBLJOB_CTOR_OFFSET UNITYSDK_OFFSET(0xBDF7CB0)
-#define KOPNIJBLJOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDF7CE0)
+#define KOPNIJBLJOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC50D420)
+#define KOPNIJBLJOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC50D450)
 
-inline static constexpr unsigned int KOPNIJBLJOB_TypeDefinitionIndex = 56711;
+inline static constexpr unsigned int KOPNIJBLJOB_TypeDefinitionIndex = 57840;
 
 	class KOPNIJBLJOB
 	{

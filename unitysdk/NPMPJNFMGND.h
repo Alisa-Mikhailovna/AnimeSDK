@@ -4,11 +4,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class PropSwitchShowInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NPMPJNFMGND_BOLJDDJDNII_OFFSET UNITYSDK_OFFSET(0xC600500)
-#define NPMPJNFMGND_CTOR_OFFSET UNITYSDK_OFFSET(0xC600160)
-#define NPMPJNFMGND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC600190)
+#define NPMPJNFMGND_BOLJDDJDNII_OFFSET UNITYSDK_OFFSET(0xCDC1E30)
+#define NPMPJNFMGND_CTOR_OFFSET UNITYSDK_OFFSET(0xCDC1A90)
+#define NPMPJNFMGND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDC1AC0)
 
-inline static constexpr unsigned int NPMPJNFMGND_TypeDefinitionIndex = 54347;
+inline static constexpr unsigned int NPMPJNFMGND_TypeDefinitionIndex = 55476;
 
 	class NPMPJNFMGND
 	{

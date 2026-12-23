@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define AKSPATIALAUDIODEBUGDRAW_CTOR_OFFSET UNITYSDK_OFFSET(0x208B7120)
+#define AKSPATIALAUDIODEBUGDRAW_CTOR_OFFSET UNITYSDK_OFFSET(0x217ADDA0)
 
-inline static constexpr unsigned int AkSpatialAudioDebugDraw_TypeDefinitionIndex = 46026;
+inline static constexpr unsigned int AkSpatialAudioDebugDraw_TypeDefinitionIndex = 46854;
 
 	class AkSpatialAudioDebugDraw : public ::UnityEngine::MonoBehaviour
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_BATTLESKILLCUSTOMTOASTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD1C52E0)
+#define RPG_CLIENT_BATTLESKILLCUSTOMTOASTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xDA66E90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleSkillCustomToastParam_TypeDefinitionIndex = 73973;
+	inline static constexpr unsigned int BattleSkillCustomToastParam_TypeDefinitionIndex = 75184;
 
 	class BattleSkillCustomToastParam : public ::System::Object
 	{

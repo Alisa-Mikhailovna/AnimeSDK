@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByTournFloorType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NAIKIDOPHBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC3226A0)
-#define NAIKIDOPHBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC322780)
+#define NAIKIDOPHBL_CTOR_OFFSET UNITYSDK_OFFSET(0xCAC1220)
+#define NAIKIDOPHBL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAC1300)
 
-inline static constexpr unsigned int NAIKIDOPHBL_TypeDefinitionIndex = 56664;
+inline static constexpr unsigned int NAIKIDOPHBL_TypeDefinitionIndex = 57793;
 
 	class NAIKIDOPHBL
 	{

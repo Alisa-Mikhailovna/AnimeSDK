@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/ActivityPanelData.h"
 
-#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCEFA2B0)
-#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGEDATA_ISSHOWNORMALREDDOT_OFFSET UNITYSDK_OFFSET(0xCEFA2C0)
+#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD795AD0)
+#define RPG_CLIENT_ACTIVITYSTRONGCHALLENGEDATA_ISSHOWNORMALREDDOT_OFFSET UNITYSDK_OFFSET(0xD795AE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityStrongChallengeData_TypeDefinitionIndex = 63321;
+	inline static constexpr unsigned int ActivityStrongChallengeData_TypeDefinitionIndex = 64499;
 
 	class ActivityStrongChallengeData : public ::RPG::Client::ActivityPanelData
 	{

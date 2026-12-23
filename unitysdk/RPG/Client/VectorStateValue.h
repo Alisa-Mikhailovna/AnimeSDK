@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/StateValueEntry.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define RPG_CLIENT_VECTORSTATEVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xEEFBBB0)
+#define RPG_CLIENT_VECTORSTATEVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xF8EF9D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VectorStateValue_TypeDefinitionIndex = 72990;
+	inline static constexpr unsigned int VectorStateValue_TypeDefinitionIndex = 74201;
 
 	class VectorStateValue : public ::RPG::Client::StateValueEntry
 	{

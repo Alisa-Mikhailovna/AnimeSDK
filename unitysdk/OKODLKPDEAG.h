@@ -4,15 +4,15 @@
 class JCLBAEHIBLA;
 class JLNOLMNPIGN;
 
-#define OKODLKPDEAG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9584E0)
+#define OKODLKPDEAG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79BF40)
 
-inline static constexpr unsigned int OKODLKPDEAG_TypeDefinitionIndex = 37201;
+inline static constexpr unsigned int OKODLKPDEAG_TypeDefinitionIndex = 37861;
 
 	class OKODLKPDEAG : public ::System::Object
 	{
 	public:
-		::JCLBAEHIBLA* PHLFBFGIKKJ; // 0x10
-		::JLNOLMNPIGN* JBMDOCDAKMH; // 0x18
+		::JLNOLMNPIGN* JBMDOCDAKMH; // 0x10
+		::JCLBAEHIBLA* PHLFBFGIKKJ; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OKODLKPDEAG_CTOR_OFFSET))(this);

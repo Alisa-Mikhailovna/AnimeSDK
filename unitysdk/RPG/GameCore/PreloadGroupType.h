@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PreloadGroupType_TypeDefinitionIndex = 16534;
+	inline static constexpr unsigned int PreloadGroupType_TypeDefinitionIndex = 16965;
 
 	enum class PreloadGroupType : ::System::Int32
 	{

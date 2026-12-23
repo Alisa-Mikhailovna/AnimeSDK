@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightTraitLayerConfig; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTTRAITREMARKLINEEFFECTBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCE82B0)
-#define RPG_CLIENT_GRIDFIGHTTRAITREMARKLINEEFFECTBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCE82F0)
-#define RPG_CLIENT_GRIDFIGHTTRAITREMARKLINEEFFECTBASE___C___GETCURRENTLAYERINDEX_B__25_0_OFFSET UNITYSDK_OFFSET(0xDCE8300)
+#define RPG_CLIENT_GRIDFIGHTTRAITREMARKLINEEFFECTBASE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE689FD0)
+#define RPG_CLIENT_GRIDFIGHTTRAITREMARKLINEEFFECTBASE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE68A010)
+#define RPG_CLIENT_GRIDFIGHTTRAITREMARKLINEEFFECTBASE___C___GETCURRENTLAYERINDEX_B__25_0_OFFSET UNITYSDK_OFFSET(0xE68A020)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTraitRemarkLineEffectBase___c_TypeDefinitionIndex = 67372;
+	inline static constexpr unsigned int GridFightTraitRemarkLineEffectBase___c_TypeDefinitionIndex = 68564;
 
 	class GridFightTraitRemarkLineEffectBase___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x151F0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x22FF0);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightTraitLayerConfig*, ::System::UInt32>** StaticGet___9__25_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightTraitLayerConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x151F8);
+			return (::System::Func_2<::RPG::Client::GridFightTraitLayerConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x22FF8);
 		}
 
 		static ::System::Void _cctor()

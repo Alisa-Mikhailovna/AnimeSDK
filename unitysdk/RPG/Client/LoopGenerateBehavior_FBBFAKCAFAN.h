@@ -5,7 +5,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LoopGenerateBehavior_FBBFAKCAFAN_TypeDefinitionIndex = 72885;
+	inline static constexpr unsigned int LoopGenerateBehavior_FBBFAKCAFAN_TypeDefinitionIndex = 74100;
 
 	struct alignas(4) LoopGenerateBehavior_FBBFAKCAFAN
 	{

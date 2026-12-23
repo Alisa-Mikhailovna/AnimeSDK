@@ -4,10 +4,10 @@
 class ELDKPCBCIIO;
 namespace System { class Action; }
 
-#define ELDKPCBCIIO___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x164662F0)
-#define ELDKPCBCIIO___C__DISPLAYCLASS8_0___CREATEUIMENUBGMENTERCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x16466380)
+#define ELDKPCBCIIO___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16F29850)
+#define ELDKPCBCIIO___C__DISPLAYCLASS8_0___CREATEUIMENUBGMENTERCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0x16F298E0)
 
-inline static constexpr unsigned int ELDKPCBCIIO___c__DisplayClass8_0_TypeDefinitionIndex = 83403;
+inline static constexpr unsigned int ELDKPCBCIIO___c__DisplayClass8_0_TypeDefinitionIndex = 85330;
 
 	class ELDKPCBCIIO___c__DisplayClass8_0 : public ::System::Object
 	{

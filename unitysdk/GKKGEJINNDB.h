@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsActivityInSchedule; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKKGEJINNDB_CTOR_OFFSET UNITYSDK_OFFSET(0x169DAFC0)
-#define GKKGEJINNDB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x169DAFF0)
+#define GKKGEJINNDB_CTOR_OFFSET UNITYSDK_OFFSET(0x1753C7F0)
+#define GKKGEJINNDB_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1753C820)
 
-inline static constexpr unsigned int GKKGEJINNDB_TypeDefinitionIndex = 53707;
+inline static constexpr unsigned int GKKGEJINNDB_TypeDefinitionIndex = 54835;
 
 	class GKKGEJINNDB
 	{

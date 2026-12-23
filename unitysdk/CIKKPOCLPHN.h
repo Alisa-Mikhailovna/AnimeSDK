@@ -5,22 +5,22 @@
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 namespace System { class String; }
 
-#define CIKKPOCLPHN_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FCF50)
-#define CIKKPOCLPHN_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xD8FCD20)
-#define CIKKPOCLPHN_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xD8FCD60)
-#define CIKKPOCLPHN_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xD8FC9F0)
-#define CIKKPOCLPHN_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xD8FCA00)
+#define CIKKPOCLPHN_CTOR_OFFSET UNITYSDK_OFFSET(0xE55F2C0)
+#define CIKKPOCLPHN_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xE55F090)
+#define CIKKPOCLPHN_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xE55F0D0)
+#define CIKKPOCLPHN_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xE55ED60)
+#define CIKKPOCLPHN_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xE55ED70)
 
-inline static constexpr unsigned int CIKKPOCLPHN_TypeDefinitionIndex = 57324;
+inline static constexpr unsigned int CIKKPOCLPHN_TypeDefinitionIndex = 58454;
 
 	class CIKKPOCLPHN : public ::DBGDNLLDPFI
 	{
 	public:
 		::System::String* MCLLALGABAB; // 0x10
 		::RPG::GameCore::FixPoint KHBBNDBJAFK; // 0x18
-		::RPG::GameCore::FixPoint DHPDILNLIPC; // 0x20
-		::System::Int32 ACHILGIPGKL; // 0x28
-		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x2C
+		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x20
+		::System::Int32 ACHILGIPGKL; // 0x24
+		::RPG::GameCore::FixPoint DHPDILNLIPC; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CIKKPOCLPHN_CTOR_OFFSET))(this);

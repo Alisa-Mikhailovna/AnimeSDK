@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterPhaseUIConfig; }
 
-#define RPG_GAMECORE_CHARACTERPHASEUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E787A40)
-#define RPG_GAMECORE_CHARACTERPHASEUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E787830)
+#define RPG_GAMECORE_CHARACTERPHASEUICONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F636460)
+#define RPG_GAMECORE_CHARACTERPHASEUICONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F636250)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterPhaseUIConfig_TypeDefinitionIndex = 16669;
+	inline static constexpr unsigned int CharacterPhaseUIConfig_TypeDefinitionIndex = 17104;
 
 	class CharacterPhaseUIConfig : public ::RPG::GameCore::JsonConfig
 	{

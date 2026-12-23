@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAdvCharacterLogicState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PAODMBCOPAL_CTOR_OFFSET UNITYSDK_OFFSET(0xC8DBD00)
-#define PAODMBCOPAL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8DBD30)
+#define PAODMBCOPAL_CTOR_OFFSET UNITYSDK_OFFSET(0xD0E9090)
+#define PAODMBCOPAL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0E90C0)
 
-inline static constexpr unsigned int PAODMBCOPAL_TypeDefinitionIndex = 54288;
+inline static constexpr unsigned int PAODMBCOPAL_TypeDefinitionIndex = 55417;
 
 	class PAODMBCOPAL
 	{

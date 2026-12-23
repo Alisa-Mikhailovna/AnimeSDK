@@ -8,24 +8,23 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PixAirEquipRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PIXAIREQUIPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB34BE0)
-#define RPG_GAMECORE_PIXAIREQUIPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB33D30)
+#define RPG_GAMECORE_PIXAIREQUIPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DF1C0)
+#define RPG_GAMECORE_PIXAIREQUIPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9DE310)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirEquipRow_TypeDefinitionIndex = 12212;
+	inline static constexpr unsigned int PixAirEquipRow_TypeDefinitionIndex = 12575;
 
 	class PixAirEquipRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::PixAirEquipTag>* AffectedTaglist; // 0x10
-		::Il2CppArray<::RPG::GameCore::PixAirEquipTag>* TagList; // 0x18
-		::System::String* EquipIcon; // 0x20
-		::System::Boolean IsCore; // 0x28
-		::System::Byte _padding0[0x7];
-		::RPG::Client::TextID Name; // 0x30
-		::System::UInt32 EquipID; // 0x40
-		::RPG::GameCore::PixAirSlotType SlotType; // 0x44
+		::Il2CppArray<::RPG::GameCore::PixAirEquipTag>* TagList; // 0x10
+		::System::String* EquipIcon; // 0x18
+		::Il2CppArray<::RPG::GameCore::PixAirEquipTag>* AffectedTaglist; // 0x20
+		::RPG::Client::TextID Name; // 0x28
+		::System::UInt32 EquipID; // 0x38
+		::RPG::GameCore::PixAirSlotType SlotType; // 0x3C
+		::System::Boolean IsCore; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PIXAIREQUIPROW_CTOR_OFFSET))(this);

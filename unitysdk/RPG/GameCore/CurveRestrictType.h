@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CurveRestrictType_TypeDefinitionIndex = 54762;
+	inline static constexpr unsigned int CurveRestrictType_TypeDefinitionIndex = 55891;
 
 	enum class CurveRestrictType : ::System::Int32
 	{

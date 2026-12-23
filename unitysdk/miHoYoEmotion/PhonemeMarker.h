@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/miHoYoEmotion/BaseMarker.h"
 
-#define MIHOYOEMOTION_PHONEMEMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB720500)
+#define MIHOYOEMOTION_PHONEMEMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA69420)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int PhonemeMarker_TypeDefinitionIndex = 46993;
+	inline static constexpr unsigned int PhonemeMarker_TypeDefinitionIndex = 47822;
 
 	class PhonemeMarker : public ::miHoYoEmotion::BaseMarker
 	{

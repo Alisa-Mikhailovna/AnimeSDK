@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int MonoRoadRashCameraShake_RoadRashCameraShake_TypeDefinitionIndex = 78171;
+	inline static constexpr unsigned int MonoRoadRashCameraShake_RoadRashCameraShake_TypeDefinitionIndex = 79416;
 
 	struct alignas(8) MonoRoadRashCameraShake_RoadRashCameraShake
 	{

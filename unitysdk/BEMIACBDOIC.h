@@ -3,10 +3,10 @@
 class FCFHBICBEKD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define BEMIACBDOIC_CTOR_OFFSET UNITYSDK_OFFSET(0xB7E12B0)
-#define BEMIACBDOIC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7E12E0)
+#define BEMIACBDOIC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF01F80)
+#define BEMIACBDOIC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF01FB0)
 
-inline static constexpr unsigned int BEMIACBDOIC_TypeDefinitionIndex = 60078;
+inline static constexpr unsigned int BEMIACBDOIC_TypeDefinitionIndex = 61214;
 
 	class BEMIACBDOIC
 	{

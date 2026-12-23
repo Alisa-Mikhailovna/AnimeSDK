@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyAiVisionExcludeTagRuntime; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KLHONDCNGCF_CTOR_OFFSET UNITYSDK_OFFSET(0xBD72D20)
-#define KLHONDCNGCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD72D50)
+#define KLHONDCNGCF_CTOR_OFFSET UNITYSDK_OFFSET(0xC475C30)
+#define KLHONDCNGCF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC475C60)
 
-inline static constexpr unsigned int KLHONDCNGCF_TypeDefinitionIndex = 54184;
+inline static constexpr unsigned int KLHONDCNGCF_TypeDefinitionIndex = 55313;
 
 	class KLHONDCNGCF
 	{

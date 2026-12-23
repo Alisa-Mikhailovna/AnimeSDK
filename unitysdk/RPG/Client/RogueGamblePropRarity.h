@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueGamblePropRarity_TypeDefinitionIndex = 69171;
+	inline static constexpr unsigned int RogueGamblePropRarity_TypeDefinitionIndex = 70372;
 
 	enum class RogueGamblePropRarity : ::System::Int32
 	{

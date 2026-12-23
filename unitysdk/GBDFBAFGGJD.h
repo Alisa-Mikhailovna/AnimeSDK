@@ -8,32 +8,32 @@ class JHBKDMFDFHF;
 class MKMLDELEKJC;
 class MLNIAHKIEJH;
 
-#define GBDFBAFGGJD_AGNHJBPONJM_OFFSET UNITYSDK_OFFSET(0x1687F820)
-#define GBDFBAFGGJD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1687F990)
+#define GBDFBAFGGJD_AGNHJBPONJM_OFFSET UNITYSDK_OFFSET(0x1737FB50)
+#define GBDFBAFGGJD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1737FCF0)
 
-inline static constexpr unsigned int GBDFBAFGGJD_TypeDefinitionIndex = 70940;
+inline static constexpr unsigned int GBDFBAFGGJD_TypeDefinitionIndex = 72144;
 
 	class GBDFBAFGGJD : public ::System::Object
 	{
 	public:
+		static ::JHBKDMFDFHF** StaticGet_PDHNPBBMKGD()
+		{
+			return (::JHBKDMFDFHF**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x4F650);
+		}
+
 		static ::JAABBDCGHFF** StaticGet_HGLFLENHMBB()
 		{
-			return (::JAABBDCGHFF**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x5AE10);
+			return (::JAABBDCGHFF**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x4F658);
 		}
 
 		static ::MLNIAHKIEJH** StaticGet_JLALCNPLAPK()
 		{
-			return (::MLNIAHKIEJH**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x5AE18);
+			return (::MLNIAHKIEJH**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x4F660);
 		}
 
 		static ::MKMLDELEKJC** StaticGet_NLJKLODIOJF()
 		{
-			return (::MKMLDELEKJC**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x5AE20);
-		}
-
-		static ::JHBKDMFDFHF** StaticGet_PDHNPBBMKGD()
-		{
-			return (::JHBKDMFDFHF**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x5AE28);
+			return (::MKMLDELEKJC**)UnitySDK::FromName("", "GBDFBAFGGJD")->GetStaticField(0x4F668);
 		}
 
 		static ::System::Void _cctor()

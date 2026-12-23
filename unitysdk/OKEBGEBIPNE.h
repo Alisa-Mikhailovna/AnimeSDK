@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class CJCHKDLALDN;
 
-#define OKEBGEBIPNE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D952320)
+#define OKEBGEBIPNE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E795D70)
 
-inline static constexpr unsigned int OKEBGEBIPNE_TypeDefinitionIndex = 37204;
+inline static constexpr unsigned int OKEBGEBIPNE_TypeDefinitionIndex = 37864;
 
 	class OKEBGEBIPNE : public ::System::Object
 	{

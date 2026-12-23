@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PPBMCIFPMAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCCC0)
+#define PPBMCIFPMAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA17010)
 
-inline static constexpr unsigned int PPBMCIFPMAM_TypeDefinitionIndex = 44712;
+inline static constexpr unsigned int PPBMCIFPMAM_TypeDefinitionIndex = 45409;
 
 	class PPBMCIFPMAM : public ::System::Object
 	{

@@ -5,36 +5,36 @@
 namespace System { class Action; }
 namespace System { template <typename T> class Action_1; }
 
-#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x20777B70)
-#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_RAISEENGINEUPDATE_OFFSET UNITYSDK_OFFSET(0x20777A30)
-#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_RAISEFLUSHPENDINGRESOURCES_OFFSET UNITYSDK_OFFSET(0x20777AE0)
-#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_RAISEGRAPHICSRESOURCESRECREATE_OFFSET UNITYSDK_OFFSET(0x207779A0)
+#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_CCTOR_OFFSET UNITYSDK_OFFSET(0x2166E9E0)
+#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_RAISEENGINEUPDATE_OFFSET UNITYSDK_OFFSET(0x2166E8A0)
+#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_RAISEFLUSHPENDINGRESOURCES_OFFSET UNITYSDK_OFFSET(0x2166E950)
+#define UNITYENGINE_UIELEMENTS_UIR_UTILITY_RAISEGRAPHICSRESOURCESRECREATE_OFFSET UNITYSDK_OFFSET(0x2166E810)
 
 namespace UnityEngine::UIElements::UIR
 {
-	inline static constexpr unsigned int Utility_TypeDefinitionIndex = 6016;
+	inline static constexpr unsigned int Utility_TypeDefinitionIndex = 6029;
 
 	class Utility : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Boolean>** StaticGet_GraphicsResourcesRecreate()
-		{
-			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x28820);
-		}
-
 		static ::System::Action** StaticGet_FlushPendingResources()
 		{
-			return (::System::Action**)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x28828);
+			return (::System::Action**)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x20190);
+		}
+
+		static ::System::Action_1<::System::Boolean>** StaticGet_GraphicsResourcesRecreate()
+		{
+			return (::System::Action_1<::System::Boolean>**)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x20198);
 		}
 
 		static ::System::Action** StaticGet_EngineUpdate()
 		{
-			return (::System::Action**)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x28830);
+			return (::System::Action**)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x201A0);
 		}
 
 		static ::Unity::Profiling::ProfilerMarker* StaticGet_s_MarkerRaiseEngineUpdate()
 		{
-			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x8450);
+			return (::Unity::Profiling::ProfilerMarker*)UnitySDK::FromName("UnityEngine.UIElements.UIR", "Utility")->GetStaticField(0x7B30);
 		}
 
 		static ::System::Void _cctor()

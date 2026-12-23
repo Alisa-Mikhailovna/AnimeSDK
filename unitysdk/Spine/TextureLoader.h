@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int TextureLoader_TypeDefinitionIndex = 40577;
+	inline static constexpr unsigned int TextureLoader_TypeDefinitionIndex = 41236;
 
 	class TextureLoader
 	{

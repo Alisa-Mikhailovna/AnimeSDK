@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int BlockAutoRebornReason_TypeDefinitionIndex = 44336;
+	inline static constexpr unsigned int BlockAutoRebornReason_TypeDefinitionIndex = 44994;
 
 	enum class BlockAutoRebornReason : ::System::Int32
 	{

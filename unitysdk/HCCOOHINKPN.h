@@ -6,18 +6,19 @@
 class FCOEMCEDLNL;
 class HCCOOHINKPN;
 
-#define HCCOOHINKPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E068910)
-#define HCCOOHINKPN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E063EC0)
+#define HCCOOHINKPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEEC120)
+#define HCCOOHINKPN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEE7710)
 
-inline static constexpr unsigned int HCCOOHINKPN_TypeDefinitionIndex = 11335;
+inline static constexpr unsigned int HCCOOHINKPN_TypeDefinitionIndex = 11667;
 
 	class HCCOOHINKPN : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID AABNPBGMOFN; // 0x10
-		::System::UInt32 OBLOHIGPEEP; // 0x20
-		::RPG::GameCore::DiceCombatCommunicateType GMPGDEINODK; // 0x24
-		::System::UInt32 PJJLNCANODD; // 0x28
+		::System::UInt32 OBLOHIGPEEP; // 0x10
+		::RPG::GameCore::DiceCombatCommunicateType GMPGDEINODK; // 0x14
+		::System::UInt32 PJJLNCANODD; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID AABNPBGMOFN; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HCCOOHINKPN_CTOR_OFFSET))(this);

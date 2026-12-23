@@ -1,0 +1,58 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+
+#define JPKFKDGPDLJ_NDEPGIAKKMC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A9FA0)
+#define JPKFKDGPDLJ_NDEPGIAKKMC_DCOIMNBGBCI_OFFSET UNITYSDK_OFFSET(0x1E8AA5A0)
+#define JPKFKDGPDLJ_NDEPGIAKKMC_EDDFOHAEEFN_OFFSET UNITYSDK_OFFSET(0x1E8AA620)
+#define JPKFKDGPDLJ_NDEPGIAKKMC_EEHIAKDDIPJ_OFFSET UNITYSDK_OFFSET(0x1E8AA6F0)
+#define JPKFKDGPDLJ_NDEPGIAKKMC_FPLDAOMDHIP_OFFSET UNITYSDK_OFFSET(0x1E8AA680)
+#define JPKFKDGPDLJ_NDEPGIAKKMC_HIFAHCDEOJE_OFFSET UNITYSDK_OFFSET(0x1E8AA4B0)
+#define JPKFKDGPDLJ_NDEPGIAKKMC_IKPJCLHOJKF_OFFSET UNITYSDK_OFFSET(0x1E8AA530)
+
+inline static constexpr unsigned int JPKFKDGPDLJ_NDEPGIAKKMC_TypeDefinitionIndex = 43569;
+
+	class JPKFKDGPDLJ_NDEPGIAKKMC : public ::System::Object
+	{
+	public:
+		::Il2CppArray<::System::UInt32>* GAABKGJKBEG; // 0x10
+		::Il2CppArray<::System::UInt32>* FJPPNBBEPBE; // 0x18
+		::System::Boolean HDCHOJKMOJM; // 0x20
+		::System::Byte _padding0[0x3];
+		::System::Int32 INOOIKDBDBM; // 0x24
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JPKFKDGPDLJ_NDEPGIAKKMC_CTOR_OFFSET))(this);
+		}
+
+		::System::UInt32 HIFAHCDEOJE()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JPKFKDGPDLJ_NDEPGIAKKMC_HIFAHCDEOJE_OFFSET))(this);
+		}
+
+		::System::UInt32 IKPJCLHOJKF()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JPKFKDGPDLJ_NDEPGIAKKMC_IKPJCLHOJKF_OFFSET))(this);
+		}
+
+		::System::UInt32 DCOIMNBGBCI()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JPKFKDGPDLJ_NDEPGIAKKMC_DCOIMNBGBCI_OFFSET))(this);
+		}
+
+		::System::UInt32 EDDFOHAEEFN()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JPKFKDGPDLJ_NDEPGIAKKMC_EDDFOHAEEFN_OFFSET))(this);
+		}
+
+		::System::UInt32 FPLDAOMDHIP()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JPKFKDGPDLJ_NDEPGIAKKMC_FPLDAOMDHIP_OFFSET))(this);
+		}
+
+		::System::UInt32 EEHIAKDDIPJ()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + JPKFKDGPDLJ_NDEPGIAKKMC_EEHIAKDDIPJ_OFFSET))(this);
+		}
+
+	};

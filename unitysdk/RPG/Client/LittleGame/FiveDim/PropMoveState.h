@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PropMoveState_TypeDefinitionIndex = 44507;
+	inline static constexpr unsigned int PropMoveState_TypeDefinitionIndex = 45165;
 
 	enum class PropMoveState : ::System::Int32
 	{

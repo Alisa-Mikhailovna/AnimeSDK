@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PIPDCBLLPDI_TypeDefinitionIndex = 42643;
+inline static constexpr unsigned int PIPDCBLLPDI_TypeDefinitionIndex = 43288;
 
 	class PIPDCBLLPDI
 	{

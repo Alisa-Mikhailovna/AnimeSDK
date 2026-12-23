@@ -8,7 +8,7 @@ namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine { class GameObject; }
 
-inline static constexpr unsigned int DGEGOJNFEAI_TypeDefinitionIndex = 79760;
+inline static constexpr unsigned int DGEGOJNFEAI_TypeDefinitionIndex = 81341;
 
 	struct alignas(8) DGEGOJNFEAI
 	{

@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int EffectConfig_TypeDefinitionIndex = 76285;
+	inline static constexpr unsigned int EffectConfig_TypeDefinitionIndex = 77529;
 
 	struct alignas(8) EffectConfig
 	{

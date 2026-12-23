@@ -4,21 +4,21 @@
 #include "unitysdk/RPG/Client/BattleTargetStatus.h"
 namespace UnityEngine { class Transform; }
 
-#define PDIIHJJNNEF_CTOR_OFFSET UNITYSDK_OFFSET(0xC91AB30)
-#define PDIIHJJNNEF_EDIAINOHBOG_OFFSET UNITYSDK_OFFSET(0xC91AAB0)
-#define PDIIHJJNNEF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC91A970)
-#define PDIIHJJNNEF__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xC91A930)
-#define PDIIHJJNNEF__ONBIND_OFFSET UNITYSDK_OFFSET(0xC91A7D0)
+#define PDIIHJJNNEF_CTOR_OFFSET UNITYSDK_OFFSET(0xD165A20)
+#define PDIIHJJNNEF_EDIAINOHBOG_OFFSET UNITYSDK_OFFSET(0xD1659A0)
+#define PDIIHJJNNEF_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xD165860)
+#define PDIIHJJNNEF__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xD165820)
+#define PDIIHJJNNEF__ONBIND_OFFSET UNITYSDK_OFFSET(0xD1656C0)
 
-inline static constexpr unsigned int PDIIHJJNNEF_TypeDefinitionIndex = 73866;
+inline static constexpr unsigned int PDIIHJJNNEF_TypeDefinitionIndex = 75077;
 
 	class PDIIHJJNNEF : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* PCAEEEKLOJM; // 0x60
-		::UnityEngine::Transform* KPJPDALFIIN; // 0x68
-		::UnityEngine::Transform* HNALEMBOBFE; // 0x70
-		::RPG::Client::BattleTargetStatus LODNGAGNLCB; // 0x78
+		::UnityEngine::Transform* HNALEMBOBFE; // 0x68
+		::UnityEngine::Transform* PCAEEEKLOJM; // 0x70
+		::UnityEngine::Transform* KPJPDALFIIN; // 0x78
+		::RPG::Client::BattleTargetStatus LODNGAGNLCB; // 0x80
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		::System::Void _ctor()
 		{

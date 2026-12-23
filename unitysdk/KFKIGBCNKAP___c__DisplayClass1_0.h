@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KFKIGBCNKAP;
 
-#define KFKIGBCNKAP___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBC48960)
-#define KFKIGBCNKAP___C__DISPLAYCLASS1_0__REGISTERSQUAD_B__0_OFFSET UNITYSDK_OFFSET(0xBC4A0D0)
+#define KFKIGBCNKAP___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC334D80)
+#define KFKIGBCNKAP___C__DISPLAYCLASS1_0__REGISTERSQUAD_B__0_OFFSET UNITYSDK_OFFSET(0xC3364F0)
 
-inline static constexpr unsigned int KFKIGBCNKAP___c__DisplayClass1_0_TypeDefinitionIndex = 79921;
+inline static constexpr unsigned int KFKIGBCNKAP___c__DisplayClass1_0_TypeDefinitionIndex = 81502;
 
 	class KFKIGBCNKAP___c__DisplayClass1_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SuitRecommendDataType_TypeDefinitionIndex = 68837;
+	inline static constexpr unsigned int SuitRecommendDataType_TypeDefinitionIndex = 70038;
 
 	enum class SuitRecommendDataType : ::System::Int32
 	{

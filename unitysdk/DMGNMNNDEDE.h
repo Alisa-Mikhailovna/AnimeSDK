@@ -4,10 +4,10 @@
 class DMGNMNNDEDE;
 namespace System { class String; }
 
-#define DMGNMNNDEDE_CTOR_OFFSET UNITYSDK_OFFSET(0x106390C0)
-#define DMGNMNNDEDE_EQUALS_OFFSET UNITYSDK_OFFSET(0x10639030)
+#define DMGNMNNDEDE_CTOR_OFFSET UNITYSDK_OFFSET(0x116A03F0)
+#define DMGNMNNDEDE_EQUALS_OFFSET UNITYSDK_OFFSET(0x116A0360)
 
-inline static constexpr unsigned int DMGNMNNDEDE_TypeDefinitionIndex = 68062;
+inline static constexpr unsigned int DMGNMNNDEDE_TypeDefinitionIndex = 69254;
 
 	class DMGNMNNDEDE : public ::System::Object
 	{

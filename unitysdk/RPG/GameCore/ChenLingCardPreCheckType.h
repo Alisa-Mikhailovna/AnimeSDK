@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingCardPreCheckType_TypeDefinitionIndex = 11064;
+	inline static constexpr unsigned int ChenLingCardPreCheckType_TypeDefinitionIndex = 11396;
 
 	enum class ChenLingCardPreCheckType : ::System::Int32
 	{

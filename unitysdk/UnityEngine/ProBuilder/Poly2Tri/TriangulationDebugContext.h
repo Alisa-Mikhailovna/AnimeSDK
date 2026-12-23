@@ -5,7 +5,7 @@ namespace UnityEngine::ProBuilder::Poly2Tri { class TriangulationContext; }
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int TriangulationDebugContext_TypeDefinitionIndex = 39682;
+	inline static constexpr unsigned int TriangulationDebugContext_TypeDefinitionIndex = 40341;
 
 	class TriangulationDebugContext : public ::System::Object
 	{

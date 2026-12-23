@@ -5,7 +5,7 @@ namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int VertexPickerEntry_TypeDefinitionIndex = 45502;
+	inline static constexpr unsigned int VertexPickerEntry_TypeDefinitionIndex = 46330;
 
 	struct alignas(8) VertexPickerEntry
 	{

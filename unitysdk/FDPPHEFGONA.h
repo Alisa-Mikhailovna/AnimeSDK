@@ -7,11 +7,11 @@ namespace RPG::GameCore { class PointGeneratorConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FDPPHEFGONA_BEJEGECHBAD_OFFSET UNITYSDK_OFFSET(0x165FD340)
-#define FDPPHEFGONA_BOPMPPBDEKH_OFFSET UNITYSDK_OFFSET(0x165FD620)
-#define FDPPHEFGONA_FHOEGCBAIEJ_OFFSET UNITYSDK_OFFSET(0x165FD4A0)
+#define FDPPHEFGONA_BEJEGECHBAD_OFFSET UNITYSDK_OFFSET(0x17123900)
+#define FDPPHEFGONA_BOPMPPBDEKH_OFFSET UNITYSDK_OFFSET(0x17123BE0)
+#define FDPPHEFGONA_FHOEGCBAIEJ_OFFSET UNITYSDK_OFFSET(0x17123A60)
 
-inline static constexpr unsigned int FDPPHEFGONA_TypeDefinitionIndex = 61400;
+inline static constexpr unsigned int FDPPHEFGONA_TypeDefinitionIndex = 62554;
 
 	class FDPPHEFGONA : public ::System::Object
 	{

@@ -2,12 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HAILIPBNAJL___C__DISPLAYCLASS37_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7DCD10)
-#define HAILIPBNAJL___C__DISPLAYCLASS37_1___CALCDICESCOREBYAILEVEL_B__2_OFFSET UNITYSDK_OFFSET(0x1D7DCD20)
+#define HAILIPBNAJL___C__DISPLAYCLASS37_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1E61FE50)
+#define HAILIPBNAJL___C__DISPLAYCLASS37_1___CALCDICESCOREBYAILEVEL_B__2_OFFSET UNITYSDK_OFFSET(0x1E61FE60)
 
-inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass37_1_TypeDefinitionIndex = 37344;
+inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass37_1_TypeDefinitionIndex = 38004;
 
-	template <typename T>
 	class HAILIPBNAJL___c__DisplayClass37_1 : public ::System::Object
 	{
 	public:

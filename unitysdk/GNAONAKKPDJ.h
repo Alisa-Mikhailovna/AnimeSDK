@@ -7,17 +7,17 @@
 class HPCKCJDCNFM;
 namespace UnityEngine { class Transform; }
 
-#define GNAONAKKPDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC78840)
+#define GNAONAKKPDJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE97F0)
 
-inline static constexpr unsigned int GNAONAKKPDJ_TypeDefinitionIndex = 43471;
+inline static constexpr unsigned int GNAONAKKPDJ_TypeDefinitionIndex = 44119;
 
 	class GNAONAKKPDJ : public ::System::Object
 	{
 	public:
-		::HPCKCJDCNFM* FNPCCACIFBF; // 0x10
-		::System::Nullable_1<::EJLKOFIFOBG> FJGJDPKCKLK; // 0x18
+		::System::Nullable_1<::EJLKOFIFOBG> FJGJDPKCKLK; // 0x10
 		::System::Byte _padding0[0x10];
-		::UnityEngine::Transform* HPKFMJOMHFI; // 0x30
+		::UnityEngine::Transform* HPKFMJOMHFI; // 0x28
+		::HPCKCJDCNFM* FNPCCACIFBF; // 0x30
 		::UnityEngine::Vector3Int IGDPLGAGAHF; // 0x38
 		::System::Void _ctor()
 		{

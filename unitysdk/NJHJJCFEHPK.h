@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::ActivityIdleLive { class SpecialEquip; }
 
-#define NJHJJCFEHPK_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F3540)
-#define NJHJJCFEHPK_GET_AVATARID_OFFSET UNITYSDK_OFFSET(0xC4F3520)
-#define NJHJJCFEHPK_GET_SPEQUIP_OFFSET UNITYSDK_OFFSET(0xC4F3530)
+#define NJHJJCFEHPK_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA1110)
+#define NJHJJCFEHPK_GET_AVATARID_OFFSET UNITYSDK_OFFSET(0xCCA10F0)
+#define NJHJJCFEHPK_GET_SPEQUIP_OFFSET UNITYSDK_OFFSET(0xCCA1100)
 
-inline static constexpr unsigned int NJHJJCFEHPK_TypeDefinitionIndex = 77551;
+inline static constexpr unsigned int NJHJJCFEHPK_TypeDefinitionIndex = 78795;
 
 	class NJHJJCFEHPK : public ::System::Object
 	{

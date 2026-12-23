@@ -4,16 +4,16 @@
 class LPHINGPIEAJ;
 namespace System { class String; }
 
-#define KBCOOJPNGDC___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB789C0)
-#define KBCOOJPNGDC___C__DISPLAYCLASS17_0___SETMAXFLAG_B__0_OFFSET UNITYSDK_OFFSET(0xBB79000)
+#define KBCOOJPNGDC___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC2590C0)
+#define KBCOOJPNGDC___C__DISPLAYCLASS17_0___SETMAXFLAG_B__0_OFFSET UNITYSDK_OFFSET(0xC259710)
 
-inline static constexpr unsigned int KBCOOJPNGDC___c__DisplayClass17_0_TypeDefinitionIndex = 79898;
+inline static constexpr unsigned int KBCOOJPNGDC___c__DisplayClass17_0_TypeDefinitionIndex = 81479;
 
 	class KBCOOJPNGDC___c__DisplayClass17_0 : public ::System::Object
 	{
 	public:
-		::LPHINGPIEAJ* device; // 0x10
-		::System::String* propertyName; // 0x18
+		::System::String* propertyName; // 0x10
+		::LPHINGPIEAJ* device; // 0x18
 		::System::Boolean original; // 0x20
 		::System::Void _ctor()
 		{

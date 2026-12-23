@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Card
 {
-	inline static constexpr unsigned int IFateRinCardOwnerViewModel_TypeDefinitionIndex = 83927;
+	inline static constexpr unsigned int IFateRinCardOwnerViewModel_TypeDefinitionIndex = 85854;
 
 	class IFateRinCardOwnerViewModel
 	{

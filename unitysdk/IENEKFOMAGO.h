@@ -7,23 +7,23 @@ class FCOEMCEDLNL;
 class IENEKFOMAGO;
 namespace System { class String; }
 
-#define IENEKFOMAGO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0DFE80)
-#define IENEKFOMAGO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0DFAB0)
+#define IENEKFOMAGO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF68600)
+#define IENEKFOMAGO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF68230)
 
-inline static constexpr unsigned int IENEKFOMAGO_TypeDefinitionIndex = 14069;
+inline static constexpr unsigned int IENEKFOMAGO_TypeDefinitionIndex = 14435;
 
 	class IENEKFOMAGO : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* LIDHGBEAJMA; // 0x10
 		::System::String* PFKLDBGEGAO; // 0x18
-		::Il2CppArray<::System::UInt32>* EECIBIDGPEI; // 0x20
-		::System::String* LMDEHNMJHDJ; // 0x28
+		::System::String* LMDEHNMJHDJ; // 0x20
+		::Il2CppArray<::System::UInt32>* EECIBIDGPEI; // 0x28
 		::Il2CppArray<::RPG::GameCore::LimaoNewsInterviewDecoType>* GEKGGMKGIPE; // 0x30
-		::System::UInt32 DKPOHCDMHBF; // 0x38
-		::System::UInt32 KMIBDJKKGDE; // 0x3C
-		::RPG::Client::TextID HMFGANHKHIM; // 0x40
-		::RPG::Client::TextID LNHLPKEHJBA; // 0x50
+		::RPG::Client::TextID HMFGANHKHIM; // 0x38
+		::RPG::Client::TextID LNHLPKEHJBA; // 0x48
+		::System::UInt32 KMIBDJKKGDE; // 0x58
+		::System::UInt32 DKPOHCDMHBF; // 0x5C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IENEKFOMAGO_CTOR_OFFSET))(this);

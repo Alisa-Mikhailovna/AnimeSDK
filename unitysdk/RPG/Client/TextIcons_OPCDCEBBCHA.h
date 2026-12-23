@@ -6,7 +6,7 @@ namespace UnityEngine { class Texture; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextIcons_OPCDCEBBCHA_TypeDefinitionIndex = 74761;
+	inline static constexpr unsigned int TextIcons_OPCDCEBBCHA_TypeDefinitionIndex = 75981;
 
 	struct alignas(8) TextIcons_OPCDCEBBCHA
 	{

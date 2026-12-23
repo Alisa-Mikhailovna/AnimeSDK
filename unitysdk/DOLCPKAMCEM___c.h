@@ -4,18 +4,18 @@
 class DOLCPKAMCEM;
 namespace System { class Object; }
 
-#define DOLCPKAMCEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4E2780)
-#define DOLCPKAMCEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4E27C0)
-#define DOLCPKAMCEM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4E27D0)
+#define DOLCPKAMCEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203B1620)
+#define DOLCPKAMCEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203B1660)
+#define DOLCPKAMCEM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203B1670)
 
-inline static constexpr unsigned int DOLCPKAMCEM___c_TypeDefinitionIndex = 30752;
+inline static constexpr unsigned int DOLCPKAMCEM___c_TypeDefinitionIndex = 31510;
 
 	class DOLCPKAMCEM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3ECC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x255E0);
 		}
 
 		static ::System::Void _cctor()

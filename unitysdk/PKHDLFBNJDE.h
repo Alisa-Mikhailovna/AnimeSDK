@@ -4,10 +4,10 @@
 namespace RPG::Client { class Map; }
 namespace RPG::Client { class MapDef; }
 
-#define PKHDLFBNJDE_CTOR_OFFSET UNITYSDK_OFFSET(0xCBE5C70)
-#define PKHDLFBNJDE_NFPADGPLOLE_OFFSET UNITYSDK_OFFSET(0xCBE5C00)
+#define PKHDLFBNJDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD40B350)
+#define PKHDLFBNJDE_NFPADGPLOLE_OFFSET UNITYSDK_OFFSET(0xD40B2E0)
 
-inline static constexpr unsigned int PKHDLFBNJDE_TypeDefinitionIndex = 62257;
+inline static constexpr unsigned int PKHDLFBNJDE_TypeDefinitionIndex = 63418;
 
 	class PKHDLFBNJDE : public ::System::Object
 	{

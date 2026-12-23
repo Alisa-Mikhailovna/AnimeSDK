@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Animations
 {
-	inline static constexpr unsigned int AnimationHumanStream_TypeDefinitionIndex = 5754;
+	inline static constexpr unsigned int AnimationHumanStream_TypeDefinitionIndex = 5767;
 
 	struct alignas(4) AnimationHumanStream
 	{

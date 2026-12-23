@@ -7,12 +7,12 @@ namespace RPG::GameCore { class EntityPosAdaptionConfig; }
 namespace RPG::GameCore { class SummonUnitBlockBasedEffect; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SUMMONUNITBLOCKBASEDEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEA640)
-#define RPG_GAMECORE_SUMMONUNITBLOCKBASEDEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEA2F0)
+#define RPG_GAMECORE_SUMMONUNITBLOCKBASEDEFFECT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC94210)
+#define RPG_GAMECORE_SUMMONUNITBLOCKBASEDEFFECT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC93EC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitBlockBasedEffect_TypeDefinitionIndex = 17779;
+	inline static constexpr unsigned int SummonUnitBlockBasedEffect_TypeDefinitionIndex = 18399;
 
 	class SummonUnitBlockBasedEffect : public ::RPG::GameCore::JsonConfig
 	{

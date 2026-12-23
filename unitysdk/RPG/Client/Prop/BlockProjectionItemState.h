@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int BlockProjectionItemState_TypeDefinitionIndex = 80950;
+	inline static constexpr unsigned int BlockProjectionItemState_TypeDefinitionIndex = 82855;
 
 	enum class BlockProjectionItemState : ::System::Int32
 	{

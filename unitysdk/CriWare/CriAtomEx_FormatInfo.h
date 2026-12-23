@@ -4,7 +4,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_FormatInfo_TypeDefinitionIndex = 40939;
+	inline static constexpr unsigned int CriAtomEx_FormatInfo_TypeDefinitionIndex = 41597;
 
 	struct alignas(4) CriAtomEx_FormatInfo
 	{

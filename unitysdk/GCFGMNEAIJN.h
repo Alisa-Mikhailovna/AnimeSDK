@@ -6,17 +6,17 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::GameCore { class FiveDimConveyorConfig; }
 
-#define GCFGMNEAIJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC44170)
-#define GCFGMNEAIJN_GOBOGHMEFKM_OFFSET UNITYSDK_OFFSET(0x1DC43D80)
-#define GCFGMNEAIJN_HDFEPMNKAPK_OFFSET UNITYSDK_OFFSET(0x1DC43F30)
+#define GCFGMNEAIJN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB2520)
+#define GCFGMNEAIJN_GOBOGHMEFKM_OFFSET UNITYSDK_OFFSET(0x1EAB2130)
+#define GCFGMNEAIJN_HDFEPMNKAPK_OFFSET UNITYSDK_OFFSET(0x1EAB22E0)
 
-inline static constexpr unsigned int GCFGMNEAIJN_TypeDefinitionIndex = 44455;
+inline static constexpr unsigned int GCFGMNEAIJN_TypeDefinitionIndex = 45113;
 
 	class GCFGMNEAIJN : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FiveDimConveyorConfig* EABKOHGCHFP; // 0x10
-		::NKCMOFKJLBE BPAPBAFOMCH; // 0x18
+		::NKCMOFKJLBE BPAPBAFOMCH; // 0x10
+		::RPG::GameCore::FiveDimConveyorConfig* EABKOHGCHFP; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GCFGMNEAIJN_CTOR_OFFSET))(this);

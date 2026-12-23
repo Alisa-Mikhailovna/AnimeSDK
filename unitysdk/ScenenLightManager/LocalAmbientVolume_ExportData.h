@@ -10,11 +10,11 @@ class LocalAmbientVolume_ExtraExportData;
 namespace System { class String; }
 namespace UnityEngine { class Gradient; }
 
-#define SCENENLIGHTMANAGER_LOCALAMBIENTVOLUME_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4846D0)
+#define SCENENLIGHTMANAGER_LOCALAMBIENTVOLUME_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE58F10)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int LocalAmbientVolume_ExportData_TypeDefinitionIndex = 50180;
+	inline static constexpr unsigned int LocalAmbientVolume_ExportData_TypeDefinitionIndex = 51037;
 
 	class LocalAmbientVolume_ExportData : public ::ScenenLightManager::BaseComponentExportData
 	{

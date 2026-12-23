@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BPEKEIDBJFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF15FD0)
+#define BPEKEIDBJFD_CTOR_OFFSET UNITYSDK_OFFSET(0x20DF3D60)
 
-inline static constexpr unsigned int BPEKEIDBJFD_TypeDefinitionIndex = 45349;
+inline static constexpr unsigned int BPEKEIDBJFD_TypeDefinitionIndex = 46173;
 
 	class BPEKEIDBJFD : public ::System::Object
 	{

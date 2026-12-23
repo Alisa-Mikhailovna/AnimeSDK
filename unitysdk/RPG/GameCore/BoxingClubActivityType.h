@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BoxingClubActivityType_TypeDefinitionIndex = 12983;
+	inline static constexpr unsigned int BoxingClubActivityType_TypeDefinitionIndex = 13349;
 
 	enum class BoxingClubActivityType : ::System::Int32
 	{

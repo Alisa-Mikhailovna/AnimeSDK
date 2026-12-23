@@ -3,9 +3,9 @@
 #include "unitysdk/System/ComponentModel/DisplayNameAttribute.h"
 namespace System { class String; }
 
-#define SROPTIONS_DISPLAYNAMEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB71FD30)
+#define SROPTIONS_DISPLAYNAMEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA68C50)
 
-inline static constexpr unsigned int SROptions_DisplayNameAttribute_TypeDefinitionIndex = 46952;
+inline static constexpr unsigned int SROptions_DisplayNameAttribute_TypeDefinitionIndex = 47781;
 
 	class SROptions_DisplayNameAttribute : public ::System::ComponentModel::DisplayNameAttribute
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int GamepadFocusKind_TypeDefinitionIndex = 79820;
+	inline static constexpr unsigned int GamepadFocusKind_TypeDefinitionIndex = 81401;
 
 	enum class GamepadFocusKind : ::System::Int32
 	{

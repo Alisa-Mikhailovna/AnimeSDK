@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GHKNJNCFKLN_TeleportState_TypeDefinitionIndex = 78127;
+inline static constexpr unsigned int GHKNJNCFKLN_TeleportState_TypeDefinitionIndex = 79372;
 
 	enum class GHKNJNCFKLN_TeleportState : ::System::Int32
 	{

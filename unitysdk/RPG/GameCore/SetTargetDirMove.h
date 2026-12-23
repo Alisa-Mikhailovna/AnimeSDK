@@ -8,13 +8,13 @@ namespace RPG::GameCore { class EntityPosAdaptionConfig; }
 namespace RPG::GameCore { class SetTargetDirMove; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETTARGETDIRMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD7660)
-#define RPG_GAMECORE_SETTARGETDIRMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD7700)
-#define RPG_GAMECORE_SETTARGETDIRMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD75A0)
+#define RPG_GAMECORE_SETTARGETDIRMOVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB7EC10)
+#define RPG_GAMECORE_SETTARGETDIRMOVE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB7ECB0)
+#define RPG_GAMECORE_SETTARGETDIRMOVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB7EB50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetTargetDirMove_TypeDefinitionIndex = 20506;
+	inline static constexpr unsigned int SetTargetDirMove_TypeDefinitionIndex = 21153;
 
 	class SetTargetDirMove : public ::RPG::GameCore::TaskConfig
 	{

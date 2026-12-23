@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 namespace RPG::Client { class SimpRTXProxy; }
 
-#define RPG_CLIENT_SIMPRTXPROXYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDF10)
+#define RPG_CLIENT_SIMPRTXPROXYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x103930)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpRTXProxyData_TypeDefinitionIndex = 72154;
+	inline static constexpr unsigned int SimpRTXProxyData_TypeDefinitionIndex = 73367;
 
 	struct alignas(4) SimpRTXProxyData
 	{

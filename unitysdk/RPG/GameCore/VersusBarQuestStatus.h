@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VersusBarQuestStatus_TypeDefinitionIndex = 25176;
+	inline static constexpr unsigned int VersusBarQuestStatus_TypeDefinitionIndex = 25833;
 
 	enum class VersusBarQuestStatus : ::System::Int32
 	{

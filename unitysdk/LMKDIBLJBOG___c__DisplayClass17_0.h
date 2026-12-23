@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LMKDIBLJBOG___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC029FE0)
-#define LMKDIBLJBOG___C__DISPLAYCLASS17_0___CREATESENDMESSAGEACTION_B__0_OFFSET UNITYSDK_OFFSET(0xC02A670)
+#define LMKDIBLJBOG___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC796A70)
+#define LMKDIBLJBOG___C__DISPLAYCLASS17_0___CREATESENDMESSAGEACTION_B__0_OFFSET UNITYSDK_OFFSET(0xC797100)
 
-inline static constexpr unsigned int LMKDIBLJBOG___c__DisplayClass17_0_TypeDefinitionIndex = 78772;
+inline static constexpr unsigned int LMKDIBLJBOG___c__DisplayClass17_0_TypeDefinitionIndex = 80017;
 
 	class LMKDIBLJBOG___c__DisplayClass17_0 : public ::System::Object
 	{

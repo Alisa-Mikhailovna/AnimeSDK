@@ -6,11 +6,11 @@ namespace MiHoYo::SDK { class QRAppIcons; }
 namespace MiHoYo::SDK { class QREnabledApps; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_COMBOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD04F0)
+#define MIHOYO_SDK_COMBOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBECA00)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ComboConfig_TypeDefinitionIndex = 7921;
+	inline static constexpr unsigned int ComboConfig_TypeDefinitionIndex = 7964;
 
 	class ComboConfig : public ::System::Object
 	{

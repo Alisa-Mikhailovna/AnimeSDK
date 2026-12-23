@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_TONEMAPPINGTIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF407690)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_TONEMAPPINGTIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDDD350)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int ToneMappingTimelineClip_TypeDefinitionIndex = 49663;
+	inline static constexpr unsigned int ToneMappingTimelineClip_TypeDefinitionIndex = 50525;
 
 	class ToneMappingTimelineClip
 	{

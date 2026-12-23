@@ -8,37 +8,37 @@ namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCE91F50)
-#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCE91F90)
-#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C__GETSHOPMARBLELIST_B__8_0_OFFSET UNITYSDK_OFFSET(0xCE91FA0)
-#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C__GET_HASNEWTOBUY_B__18_0_OFFSET UNITYSDK_OFFSET(0xCE920F0)
-#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C__RPG_CLIENT_ACTIVITYMARBLE_IMARBLEMANAGER_GETAVAILABLEMARBLELISTINTERFACE_B__11_0_OFFSET UNITYSDK_OFFSET(0xCE920E0)
+#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD72A530)
+#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD72A570)
+#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C__GETSHOPMARBLELIST_B__8_0_OFFSET UNITYSDK_OFFSET(0xD72A580)
+#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C__GET_HASNEWTOBUY_B__18_0_OFFSET UNITYSDK_OFFSET(0xD72A6E0)
+#define RPG_CLIENT_ACTIVITYMARBLE_MARBLESEALMANAGER___C__RPG_CLIENT_ACTIVITYMARBLE_IMARBLEMANAGER_GETAVAILABLEMARBLELISTINTERFACE_B__11_0_OFFSET UNITYSDK_OFFSET(0xD72A6D0)
 
 namespace RPG::Client::ActivityMarble
 {
-	inline static constexpr unsigned int MarbleSealManager___c_TypeDefinitionIndex = 78300;
+	inline static constexpr unsigned int MarbleSealManager___c_TypeDefinitionIndex = 79545;
 
 	class MarbleSealManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x2B470);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::ActivityMarble::MarbleSealData*>** StaticGet___9__8_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::ActivityMarble::MarbleSealData*>**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x2B478);
-		}
-
 		static ::System::Func_2<::RPG::Client::ActivityMarble::MarbleSealData*, ::System::Boolean>** StaticGet___9__18_0()
 		{
-			return (::System::Func_2<::RPG::Client::ActivityMarble::MarbleSealData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x2B480);
+			return (::System::Func_2<::RPG::Client::ActivityMarble::MarbleSealData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x3B6A0);
 		}
 
 		static ::System::Converter_2<::RPG::Client::ActivityMarble::MarbleSealData*, ::RPG::Client::ActivityMarble::IMarbleData*>** StaticGet___9__11_0()
 		{
-			return (::System::Converter_2<::RPG::Client::ActivityMarble::MarbleSealData*, ::RPG::Client::ActivityMarble::IMarbleData*>**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x2B488);
+			return (::System::Converter_2<::RPG::Client::ActivityMarble::MarbleSealData*, ::RPG::Client::ActivityMarble::IMarbleData*>**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x3B6A8);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x3B6B0);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::ActivityMarble::MarbleSealData*>** StaticGet___9__8_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::ActivityMarble::MarbleSealData*>**)UnitySDK::FromName("RPG.Client.ActivityMarble", "<>c")->GetStaticField(0x3B6B8);
 		}
 
 		static ::System::Void _cctor()

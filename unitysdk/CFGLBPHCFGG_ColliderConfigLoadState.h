@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CFGLBPHCFGG_ColliderConfigLoadState_TypeDefinitionIndex = 71231;
+inline static constexpr unsigned int CFGLBPHCFGG_ColliderConfigLoadState_TypeDefinitionIndex = 72437;
 
 	enum class CFGLBPHCFGG_ColliderConfigLoadState : ::System::Int32
 	{

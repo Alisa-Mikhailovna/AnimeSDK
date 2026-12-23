@@ -3,10 +3,10 @@
 #include "unitysdk/EJMCJECLENI.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define NOEKBHGFMBA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D7050)
-#define NOEKBHGFMBA_GET_ICONID_OFFSET UNITYSDK_OFFSET(0xC5D6F20)
+#define NOEKBHGFMBA_CTOR_OFFSET UNITYSDK_OFFSET(0xCD93090)
+#define NOEKBHGFMBA_GET_ICONID_OFFSET UNITYSDK_OFFSET(0xCD92F60)
 
-inline static constexpr unsigned int NOEKBHGFMBA_TypeDefinitionIndex = 62023;
+inline static constexpr unsigned int NOEKBHGFMBA_TypeDefinitionIndex = 63184;
 
 	class NOEKBHGFMBA : public ::EJMCJECLENI
 	{

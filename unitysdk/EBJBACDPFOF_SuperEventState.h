@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EBJBACDPFOF_SuperEventState_TypeDefinitionIndex = 79593;
+inline static constexpr unsigned int EBJBACDPFOF_SuperEventState_TypeDefinitionIndex = 80838;
 
 	enum class EBJBACDPFOF_SuperEventState : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvReleaseTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJHABNAMGKA_CTOR_OFFSET UNITYSDK_OFFSET(0x166EA940)
-#define FJHABNAMGKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166EA970)
+#define FJHABNAMGKA_CTOR_OFFSET UNITYSDK_OFFSET(0x1721C670)
+#define FJHABNAMGKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1721C6A0)
 
-inline static constexpr unsigned int FJHABNAMGKA_TypeDefinitionIndex = 53585;
+inline static constexpr unsigned int FJHABNAMGKA_TypeDefinitionIndex = 54698;
 
 	class FJHABNAMGKA
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerModelShake; }
 
-#define IGOPMGPDILB_CTOR_OFFSET UNITYSDK_OFFSET(0x173C8740)
-#define IGOPMGPDILB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173C8770)
+#define IGOPMGPDILB_CTOR_OFFSET UNITYSDK_OFFSET(0xBD79460)
+#define IGOPMGPDILB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD79490)
 
-inline static constexpr unsigned int IGOPMGPDILB_TypeDefinitionIndex = 56947;
+inline static constexpr unsigned int IGOPMGPDILB_TypeDefinitionIndex = 58076;
 
 	class IGOPMGPDILB
 	{

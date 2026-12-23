@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class PlayScreenDissolve; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DFKJEDFFDBN_CTOR_OFFSET UNITYSDK_OFFSET(0xF191C90)
-#define DFKJEDFFDBN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF191FB0)
-#define DFKJEDFFDBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF191CA0)
-#define DFKJEDFFDBN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF191F60)
-#define DFKJEDFFDBN_TICK_OFFSET UNITYSDK_OFFSET(0xF191FF0)
+#define DFKJEDFFDBN_CTOR_OFFSET UNITYSDK_OFFSET(0xFE1D5E0)
+#define DFKJEDFFDBN_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFE1D900)
+#define DFKJEDFFDBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE1D5F0)
+#define DFKJEDFFDBN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFE1D8B0)
+#define DFKJEDFFDBN_TICK_OFFSET UNITYSDK_OFFSET(0xFE1D940)
 
-inline static constexpr unsigned int DFKJEDFFDBN_TypeDefinitionIndex = 59537;
+inline static constexpr unsigned int DFKJEDFFDBN_TypeDefinitionIndex = 60671;
 
 	class DFKJEDFFDBN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::PlayScreenDissolve* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::PlayScreenDissolve* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		// static const ::System::String* CAGBCAELNEE; // 0x0
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PlayScreenDissolve* a2)
 		{

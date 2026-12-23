@@ -6,12 +6,12 @@ namespace RPG::GameCore { class MainMissionPerformanceConfig; }
 namespace RPG::GameCore { class MainMissionSortedItem; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_MAINMISSIONPERFORMANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA3E240)
-#define RPG_GAMECORE_MAINMISSIONPERFORMANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA3E140)
+#define RPG_GAMECORE_MAINMISSIONPERFORMANCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E8670)
+#define RPG_GAMECORE_MAINMISSIONPERFORMANCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E8570)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MainMissionPerformanceConfig_TypeDefinitionIndex = 19216;
+	inline static constexpr unsigned int MainMissionPerformanceConfig_TypeDefinitionIndex = 19837;
 
 	class MainMissionPerformanceConfig : public ::RPG::GameCore::JsonConfig
 	{

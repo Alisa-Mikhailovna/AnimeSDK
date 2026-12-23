@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTurnOwnerActionPhaseEnd; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PFIKJOHFCEL_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF5940)
-#define PFIKJOHFCEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCAF5970)
+#define PFIKJOHFCEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD346B10)
+#define PFIKJOHFCEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD346B40)
 
-inline static constexpr unsigned int PFIKJOHFCEL_TypeDefinitionIndex = 55895;
+inline static constexpr unsigned int PFIKJOHFCEL_TypeDefinitionIndex = 57024;
 
 	class PFIKJOHFCEL
 	{

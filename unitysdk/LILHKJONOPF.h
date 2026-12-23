@@ -3,10 +3,10 @@
 class LIGMIDILOAE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LILHKJONOPF_CTOR_OFFSET UNITYSDK_OFFSET(0xBF73D70)
-#define LILHKJONOPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF73DA0)
+#define LILHKJONOPF_CTOR_OFFSET UNITYSDK_OFFSET(0xC6D32E0)
+#define LILHKJONOPF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6D3310)
 
-inline static constexpr unsigned int LILHKJONOPF_TypeDefinitionIndex = 56822;
+inline static constexpr unsigned int LILHKJONOPF_TypeDefinitionIndex = 57951;
 
 	class LILHKJONOPF
 	{

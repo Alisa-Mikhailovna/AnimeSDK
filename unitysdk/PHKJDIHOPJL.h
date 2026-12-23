@@ -4,10 +4,10 @@
 #include "unitysdk/NOJEJFMMCEG.h"
 class FPNHGPEICOG;
 
-#define PHKJDIHOPJL_CTOR_OFFSET UNITYSDK_OFFSET(0xCB791F0)
-#define PHKJDIHOPJL_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xCB788C0)
+#define PHKJDIHOPJL_CTOR_OFFSET UNITYSDK_OFFSET(0xD3961B0)
+#define PHKJDIHOPJL_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0xD395880)
 
-inline static constexpr unsigned int PHKJDIHOPJL_TypeDefinitionIndex = 54850;
+inline static constexpr unsigned int PHKJDIHOPJL_TypeDefinitionIndex = 55979;
 
 	class PHKJDIHOPJL : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class PIJHIMNEGPG;
 namespace System { class Object; }
 
-#define PIJHIMNEGPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F21BC60)
-#define PIJHIMNEGPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F21BC90)
-#define PIJHIMNEGPG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F21BCA0)
+#define PIJHIMNEGPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200E4AD0)
+#define PIJHIMNEGPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200E4B00)
+#define PIJHIMNEGPG___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x200E4B10)
 
-inline static constexpr unsigned int PIJHIMNEGPG___c_TypeDefinitionIndex = 25923;
+inline static constexpr unsigned int PIJHIMNEGPG___c_TypeDefinitionIndex = 26581;
 
 	class PIJHIMNEGPG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x38970);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E020);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class NPGNDMDNPEM;
 namespace System { class Object; }
 
-#define NPGNDMDNPEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0908E0)
-#define NPGNDMDNPEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F090920)
-#define NPGNDMDNPEM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F090930)
+#define NPGNDMDNPEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF55740)
+#define NPGNDMDNPEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF55780)
+#define NPGNDMDNPEM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF55790)
 
-inline static constexpr unsigned int NPGNDMDNPEM___c_TypeDefinitionIndex = 33006;
+inline static constexpr unsigned int NPGNDMDNPEM___c_TypeDefinitionIndex = 33764;
 
 	class NPGNDMDNPEM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72F20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60460);
 		}
 
 		static ::System::Void _cctor()

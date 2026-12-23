@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JDGNMIDMACL_TypeDefinitionIndex = 30802;
+inline static constexpr unsigned int JDGNMIDMACL_TypeDefinitionIndex = 31560;
 
 	enum class JDGNMIDMACL : ::System::Int32
 	{

@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TriggerValidGuestConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVSETUPBUTTONLISTTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5C1150)
-#define RPG_GAMECORE_ADVSETUPBUTTONLISTTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5C1170)
-#define RPG_GAMECORE_ADVSETUPBUTTONLISTTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5C1110)
+#define RPG_GAMECORE_ADVSETUPBUTTONLISTTRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F46CC40)
+#define RPG_GAMECORE_ADVSETUPBUTTONLISTTRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F46CC60)
+#define RPG_GAMECORE_ADVSETUPBUTTONLISTTRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F46CC00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSetupButtonListTrigger_TypeDefinitionIndex = 22580;
+	inline static constexpr unsigned int AdvSetupButtonListTrigger_TypeDefinitionIndex = 23227;
 
 	class AdvSetupButtonListTrigger : public ::RPG::GameCore::TaskConfig
 	{

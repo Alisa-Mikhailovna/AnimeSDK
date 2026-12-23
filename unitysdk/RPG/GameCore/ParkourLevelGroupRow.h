@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ParkourLevelGroupRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PARKOURLEVELGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB08C90)
-#define RPG_GAMECORE_PARKOURLEVELGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB08A90)
+#define RPG_GAMECORE_PARKOURLEVELGROUPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B3260)
+#define RPG_GAMECORE_PARKOURLEVELGROUPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9B3060)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParkourLevelGroupRow_TypeDefinitionIndex = 12152;
+	inline static constexpr unsigned int ParkourLevelGroupRow_TypeDefinitionIndex = 12515;
 
 	class ParkourLevelGroupRow : public ::System::Object
 	{

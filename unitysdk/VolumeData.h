@@ -6,10 +6,10 @@
 class VolumeData;
 namespace System { class String; }
 
-#define VOLUMEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF50DE50)
-#define VOLUMEDATA_MJEODHKPKEB_OFFSET UNITYSDK_OFFSET(0xF50DDC0)
+#define VOLUMEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFEE57E0)
+#define VOLUMEDATA_MJEODHKPKEB_OFFSET UNITYSDK_OFFSET(0xFEE5750)
 
-inline static constexpr unsigned int VolumeData_TypeDefinitionIndex = 48425;
+inline static constexpr unsigned int VolumeData_TypeDefinitionIndex = 49271;
 
 	class VolumeData : public ::System::Object
 	{

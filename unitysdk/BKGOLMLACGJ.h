@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class AJCJJOCGIEL;
-class DMGLFMNEJGL;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define BKGOLMLACGJ_FIEJJMHKJCH_OFFSET UNITYSDK_OFFSET(0xC10BC30)
-#define BKGOLMLACGJ_HGAFLLOHNMO_1_OFFSET UNITYSDK_OFFSET(0xC10BF40)
-#define BKGOLMLACGJ_HGAFLLOHNMO_OFFSET UNITYSDK_OFFSET(0xC10B720)
+#define BKGOLMLACGJ_FIEJJMHKJCH_OFFSET UNITYSDK_OFFSET(0xC81CF00)
+#define BKGOLMLACGJ_HGAFLLOHNMO_1_OFFSET UNITYSDK_OFFSET(0xC81D210)
+#define BKGOLMLACGJ_HGAFLLOHNMO_OFFSET UNITYSDK_OFFSET(0xC81C9F0)
 
-inline static constexpr unsigned int BKGOLMLACGJ_TypeDefinitionIndex = 69181;
+inline static constexpr unsigned int BKGOLMLACGJ_TypeDefinitionIndex = 70382;
 
 	class BKGOLMLACGJ : public ::System::Object
 	{
@@ -26,9 +26,9 @@ inline static constexpr unsigned int BKGOLMLACGJ_TypeDefinitionIndex = 69181;
 			return ((::AJCJJOCGIEL*(*)(::System::Object*))((::PBYTE)hIl2Cpp + BKGOLMLACGJ_FIEJJMHKJCH_OFFSET))(a1);
 		}
 
-		static ::System::Object* HGAFLLOHNMO_1(::System::String* a1, ::System::String* a2, ::DMGLFMNEJGL* a3)
+		static ::System::Object* HGAFLLOHNMO_1(::System::String* a1, ::System::String* a2, ::RPG::Client::ITextProcessorContextProvider* a3)
 		{
-			return ((::System::Object*(*)(::System::String*, ::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + BKGOLMLACGJ_HGAFLLOHNMO_1_OFFSET))(a1, a2, a3);
+			return ((::System::Object*(*)(::System::String*, ::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + BKGOLMLACGJ_HGAFLLOHNMO_1_OFFSET))(a1, a2, a3);
 		}
 
 	};

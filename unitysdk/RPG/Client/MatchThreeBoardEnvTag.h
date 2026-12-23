@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MatchThreeBoardEnvTag_TypeDefinitionIndex = 67818;
+	inline static constexpr unsigned int MatchThreeBoardEnvTag_TypeDefinitionIndex = 69010;
 
 	enum class MatchThreeBoardEnvTag : ::System::Int32
 	{

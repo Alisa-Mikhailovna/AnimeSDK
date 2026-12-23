@@ -4,11 +4,11 @@
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FNNIFBHNPDI_CGCCCMOCCHN_OFFSET UNITYSDK_OFFSET(0x167F8FA0)
-#define FNNIFBHNPDI_CTOR_OFFSET UNITYSDK_OFFSET(0x167F8EC0)
-#define FNNIFBHNPDI_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0x167F8F30)
+#define FNNIFBHNPDI_CGCCCMOCCHN_OFFSET UNITYSDK_OFFSET(0x172F1BF0)
+#define FNNIFBHNPDI_CTOR_OFFSET UNITYSDK_OFFSET(0x172F1B10)
+#define FNNIFBHNPDI_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0x172F1B80)
 
-inline static constexpr unsigned int FNNIFBHNPDI_TypeDefinitionIndex = 69002;
+inline static constexpr unsigned int FNNIFBHNPDI_TypeDefinitionIndex = 70203;
 
 	class FNNIFBHNPDI : public ::System::Object
 	{

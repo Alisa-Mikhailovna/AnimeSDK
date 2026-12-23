@@ -3,24 +3,24 @@
 #include "unitysdk/System/Object.h"
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define AFDGEBOPHLG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF0D780)
-#define AFDGEBOPHLG_DDMNGNFIGAK_OFFSET UNITYSDK_OFFSET(0x1EF0CF60)
-#define AFDGEBOPHLG_EKAFDGOAGLJ_OFFSET UNITYSDK_OFFSET(0x1EF0CE60)
-#define AFDGEBOPHLG_JDABGFMCGAH_OFFSET UNITYSDK_OFFSET(0x1EF0D2F0)
+#define AFDGEBOPHLG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDB4AC0)
+#define AFDGEBOPHLG_DDMNGNFIGAK_OFFSET UNITYSDK_OFFSET(0x1FDB42A0)
+#define AFDGEBOPHLG_EKAFDGOAGLJ_OFFSET UNITYSDK_OFFSET(0x1FDB41A0)
+#define AFDGEBOPHLG_JDABGFMCGAH_OFFSET UNITYSDK_OFFSET(0x1FDB4630)
 
-inline static constexpr unsigned int AFDGEBOPHLG_TypeDefinitionIndex = 6277;
+inline static constexpr unsigned int AFDGEBOPHLG_TypeDefinitionIndex = 6290;
 
 	class AFDGEBOPHLG : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Single>** StaticGet_EHJGKDIFINJ()
 		{
-			return (::Il2CppArray<::System::Single>**)UnitySDK::FromName("", "AFDGEBOPHLG")->GetStaticField(0x2AA60);
+			return (::Il2CppArray<::System::Single>**)UnitySDK::FromName("", "AFDGEBOPHLG")->GetStaticField(0x20A80);
 		}
 
 		static ::Il2CppArray<::System::Single>** StaticGet_ACPMKNOOMHF()
 		{
-			return (::Il2CppArray<::System::Single>**)UnitySDK::FromName("", "AFDGEBOPHLG")->GetStaticField(0x2AA68);
+			return (::Il2CppArray<::System::Single>**)UnitySDK::FromName("", "AFDGEBOPHLG")->GetStaticField(0x20A88);
 		}
 
 		// static const ::System::Object IPLDFDAGKGK; // 0x0

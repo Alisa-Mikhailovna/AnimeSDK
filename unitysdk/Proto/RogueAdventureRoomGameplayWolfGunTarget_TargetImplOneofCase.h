@@ -3,14 +3,14 @@
 
 namespace Proto
 {
-	inline static constexpr unsigned int RogueAdventureRoomGameplayWolfGunTarget_TargetImplOneofCase_TypeDefinitionIndex = 33848;
+	inline static constexpr unsigned int RogueAdventureRoomGameplayWolfGunTarget_TargetImplOneofCase_TypeDefinitionIndex = 34606;
 
 	enum class RogueAdventureRoomGameplayWolfGunTarget_TargetImplOneofCase : ::System::Int32
 	{
 		None = 0,
-		TargetNone = 6,
-		TargetCoin = 12,
-		TargetMiracle = 2,
-		TargetRuanmei = 14,
+		TargetNone = 9,
+		TargetCoin = 3,
+		TargetMiracle = 11,
+		TargetRuanmei = 13,
 	};
 }

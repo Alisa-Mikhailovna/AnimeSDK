@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/AdvSkillAfterPacketActionType.h"
 #include "unitysdk/System/Object.h"
 
-#define GDEJLBOEHMG_CLEAR_OFFSET UNITYSDK_OFFSET(0x168D14E0)
-#define GDEJLBOEHMG_CTOR_OFFSET UNITYSDK_OFFSET(0x168D14D0)
-#define GDEJLBOEHMG_NMOCNLLMIDH_OFFSET UNITYSDK_OFFSET(0x168D1530)
+#define GDEJLBOEHMG_CLEAR_OFFSET UNITYSDK_OFFSET(0x1741A190)
+#define GDEJLBOEHMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1741A180)
+#define GDEJLBOEHMG_NMOCNLLMIDH_OFFSET UNITYSDK_OFFSET(0x1741A1E0)
 
-inline static constexpr unsigned int GDEJLBOEHMG_TypeDefinitionIndex = 63432;
+inline static constexpr unsigned int GDEJLBOEHMG_TypeDefinitionIndex = 64610;
 
 	class GDEJLBOEHMG : public ::System::Object
 	{

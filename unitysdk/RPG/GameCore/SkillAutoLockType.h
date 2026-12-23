@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillAutoLockType_TypeDefinitionIndex = 18370;
+	inline static constexpr unsigned int SkillAutoLockType_TypeDefinitionIndex = 18990;
 
 	enum class SkillAutoLockType : ::System::Int32
 	{

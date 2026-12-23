@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ChangeMechanismBarValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FOOEEFJMCDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1682EDC0)
-#define FOOEEFJMCDA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1682EDD0)
-#define FOOEEFJMCDA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1682EE10)
-#define FOOEEFJMCDA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1682EE60)
-#define FOOEEFJMCDA_TICK_OFFSET UNITYSDK_OFFSET(0x1682EEB0)
+#define FOOEEFJMCDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1732ACB0)
+#define FOOEEFJMCDA_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1732ACC0)
+#define FOOEEFJMCDA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1732AD00)
+#define FOOEEFJMCDA_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1732AD50)
+#define FOOEEFJMCDA_TICK_OFFSET UNITYSDK_OFFSET(0x1732ADA0)
 
-inline static constexpr unsigned int FOOEEFJMCDA_TypeDefinitionIndex = 56095;
+inline static constexpr unsigned int FOOEEFJMCDA_TypeDefinitionIndex = 57224;
 
 	class FOOEEFJMCDA : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::ChangeMechanismBarValue* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::ChangeMechanismBarValue* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ChangeMechanismBarValue* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ChangeMechanismBarValue*))((::PBYTE)hIl2Cpp + FOOEEFJMCDA_CTOR_OFFSET))(this, a1, a2);

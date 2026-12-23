@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfSuperEventTypeConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELFSUPEREVENTTYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8772D0)
-#define RPG_GAMECORE_ELFSUPEREVENTTYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E876EE0)
+#define RPG_GAMECORE_ELFSUPEREVENTTYPECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70C460)
+#define RPG_GAMECORE_ELFSUPEREVENTTYPECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F70C070)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfSuperEventTypeConfig_TypeDefinitionIndex = 18627;
+	inline static constexpr unsigned int ElfSuperEventTypeConfig_TypeDefinitionIndex = 19247;
 
 	class ElfSuperEventTypeConfig : public ::RPG::GameCore::JsonConfig
 	{

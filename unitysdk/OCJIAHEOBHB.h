@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OCJIAHEOBHB_CTOR_OFFSET UNITYSDK_OFFSET(0xC672E20)
+#define OCJIAHEOBHB_CTOR_OFFSET UNITYSDK_OFFSET(0xCE8C2E0)
 
-inline static constexpr unsigned int OCJIAHEOBHB_TypeDefinitionIndex = 80529;
+inline static constexpr unsigned int OCJIAHEOBHB_TypeDefinitionIndex = 82110;
 
 	class OCJIAHEOBHB : public ::System::Object
 	{

@@ -5,23 +5,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define BLONADFCKME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC414D90)
-#define BLONADFCKME___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC414DD0)
-#define BLONADFCKME___C__CREATEITEM_B__1_0_OFFSET UNITYSDK_OFFSET(0xC414DE0)
+#define BLONADFCKME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCAF1660)
+#define BLONADFCKME___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCAF16A0)
+#define BLONADFCKME___C__CREATEITEM_B__1_0_OFFSET UNITYSDK_OFFSET(0xCAF16B0)
 
-inline static constexpr unsigned int BLONADFCKME___c_TypeDefinitionIndex = 67502;
+inline static constexpr unsigned int BLONADFCKME___c_TypeDefinitionIndex = 68694;
 
 	class BLONADFCKME___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_1<::System::String*>** StaticGet___9__1_0()
-		{
-			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71700);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71708);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x635E0);
+		}
+
+		static ::System::Func_1<::System::String*>** StaticGet___9__1_0()
+		{
+			return (::System::Func_1<::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x635E8);
 		}
 
 		static ::System::Void _cctor()

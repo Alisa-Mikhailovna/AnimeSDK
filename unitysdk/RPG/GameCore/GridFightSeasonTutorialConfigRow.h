@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightSeasonTutorialConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTSEASONTUTORIALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E952F20)
-#define RPG_GAMECORE_GRIDFIGHTSEASONTUTORIALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E952DA0)
+#define RPG_GAMECORE_GRIDFIGHTSEASONTUTORIALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7E3190)
+#define RPG_GAMECORE_GRIDFIGHTSEASONTUTORIALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7E3010)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSeasonTutorialConfigRow_TypeDefinitionIndex = 13705;
+	inline static constexpr unsigned int GridFightSeasonTutorialConfigRow_TypeDefinitionIndex = 14071;
 
 	class GridFightSeasonTutorialConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 SeasonID; // 0x10
-		::System::UInt32 IsAllowSellAllRole; // 0x14
+		::System::UInt32 ID; // 0x10
+		::System::UInt32 SeasonID; // 0x14
 		::System::UInt32 IsAllowSelectDifficult; // 0x18
-		::System::UInt32 ID; // 0x1C
+		::System::UInt32 IsAllowSellAllRole; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTSEASONTUTORIALCONFIGROW_CTOR_OFFSET))(this);

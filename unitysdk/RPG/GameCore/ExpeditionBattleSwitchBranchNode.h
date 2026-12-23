@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BaseExpeditionBattleNode; }
 namespace RPG::GameCore { class ExpeditionBattleBranchCase; }
 namespace RPG::GameCore { class ExpeditionBattleSwitchBranchNode; }
 
-#define RPG_GAMECORE_EXPEDITIONBATTLESWITCHBRANCHNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E89D300)
-#define RPG_GAMECORE_EXPEDITIONBATTLESWITCHBRANCHNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E89D310)
-#define RPG_GAMECORE_EXPEDITIONBATTLESWITCHBRANCHNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E89D2B0)
+#define RPG_GAMECORE_EXPEDITIONBATTLESWITCHBRANCHNODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F732290)
+#define RPG_GAMECORE_EXPEDITIONBATTLESWITCHBRANCHNODE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F7320F0)
+#define RPG_GAMECORE_EXPEDITIONBATTLESWITCHBRANCHNODE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7320A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ExpeditionBattleSwitchBranchNode_TypeDefinitionIndex = 16358;
+	inline static constexpr unsigned int ExpeditionBattleSwitchBranchNode_TypeDefinitionIndex = 16789;
 
 	class ExpeditionBattleSwitchBranchNode : public ::RPG::GameCore::BaseExpeditionBattleNode
 	{

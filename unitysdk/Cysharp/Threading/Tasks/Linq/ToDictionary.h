@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int ToDictionary_TypeDefinitionIndex = 46704;
+	inline static constexpr unsigned int ToDictionary_TypeDefinitionIndex = 47532;
 
 	class ToDictionary : public ::System::Object
 	{

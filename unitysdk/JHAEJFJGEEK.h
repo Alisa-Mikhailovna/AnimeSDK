@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPreShowStanceBreak; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JHAEJFJGEEK_CTOR_OFFSET UNITYSDK_OFFSET(0xB9C7820)
-#define JHAEJFJGEEK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9C7850)
+#define JHAEJFJGEEK_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AD440)
+#define JHAEJFJGEEK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0AD470)
 
-inline static constexpr unsigned int JHAEJFJGEEK_TypeDefinitionIndex = 55872;
+inline static constexpr unsigned int JHAEJFJGEEK_TypeDefinitionIndex = 57001;
 
 	class JHAEJFJGEEK
 	{

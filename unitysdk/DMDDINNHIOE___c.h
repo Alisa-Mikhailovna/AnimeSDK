@@ -5,20 +5,20 @@
 class DMDDINNHIOE;
 namespace System { class Object; }
 
-#define DMDDINNHIOE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4C71C0)
-#define DMDDINNHIOE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C71F0)
-#define DMDDINNHIOE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F4C7200)
-#define DMDDINNHIOE___C___CCTOR_B__28_1_OFFSET UNITYSDK_OFFSET(0x1F4C7290)
-#define DMDDINNHIOE___C___CCTOR_B__28_2_OFFSET UNITYSDK_OFFSET(0x1F4C72A0)
+#define DMDDINNHIOE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20395FA0)
+#define DMDDINNHIOE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20395FD0)
+#define DMDDINNHIOE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20395FE0)
+#define DMDDINNHIOE___C___CCTOR_B__28_1_OFFSET UNITYSDK_OFFSET(0x20396060)
+#define DMDDINNHIOE___C___CCTOR_B__28_2_OFFSET UNITYSDK_OFFSET(0x20396070)
 
-inline static constexpr unsigned int DMDDINNHIOE___c_TypeDefinitionIndex = 31091;
+inline static constexpr unsigned int DMDDINNHIOE___c_TypeDefinitionIndex = 31849;
 
 	class DMDDINNHIOE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39D30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21EF0);
 		}
 
 		static ::System::Void _cctor()

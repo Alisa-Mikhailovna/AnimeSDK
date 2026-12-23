@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvPlayerCancelRide; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AKDMCAMJNIB_CTOR_OFFSET UNITYSDK_OFFSET(0x12DB35F0)
-#define AKDMCAMJNIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DB3620)
+#define AKDMCAMJNIB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D23400)
+#define AKDMCAMJNIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D23430)
 
-inline static constexpr unsigned int AKDMCAMJNIB_TypeDefinitionIndex = 53572;
+inline static constexpr unsigned int AKDMCAMJNIB_TypeDefinitionIndex = 54685;
 
 	class AKDMCAMJNIB
 	{

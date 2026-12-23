@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int EnvObserverType_TypeDefinitionIndex = 50389;
+	inline static constexpr unsigned int EnvObserverType_TypeDefinitionIndex = 51246;
 
 	enum class EnvObserverType : ::System::Int32
 	{

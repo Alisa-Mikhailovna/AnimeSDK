@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define INTCURVEBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE7ACA0)
+#define INTCURVEBUNDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20D47D50)
 
-inline static constexpr unsigned int IntCurveBundle_TypeDefinitionIndex = 45055;
+inline static constexpr unsigned int IntCurveBundle_TypeDefinitionIndex = 45778;
 
 	class IntCurveBundle : public ::System::Object
 	{

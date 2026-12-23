@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetFaceDirectionLocked; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FAJLAPKAMEC_CTOR_OFFSET UNITYSDK_OFFSET(0x16596900)
-#define FAJLAPKAMEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16596930)
+#define FAJLAPKAMEC_CTOR_OFFSET UNITYSDK_OFFSET(0x17070790)
+#define FAJLAPKAMEC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170707C0)
 
-inline static constexpr unsigned int FAJLAPKAMEC_TypeDefinitionIndex = 56697;
+inline static constexpr unsigned int FAJLAPKAMEC_TypeDefinitionIndex = 57826;
 
 	class FAJLAPKAMEC
 	{

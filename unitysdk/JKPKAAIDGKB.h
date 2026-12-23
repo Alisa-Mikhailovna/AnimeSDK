@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class IIAJFCNCMEB;
 
-#define JKPKAAIDGKB_CTOR_OFFSET UNITYSDK_OFFSET(0xBA56A30)
+#define JKPKAAIDGKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1440F0)
 
-inline static constexpr unsigned int JKPKAAIDGKB_TypeDefinitionIndex = 83327;
+inline static constexpr unsigned int JKPKAAIDGKB_TypeDefinitionIndex = 85254;
 
 	class JKPKAAIDGKB : public ::System::Object
 	{

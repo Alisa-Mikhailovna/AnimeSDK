@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimMiniGameCollectCoinWave; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMMINIGAMECOLLECTCOINWAVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D4E20)
-#define RPG_GAMECORE_FIVEDIMMINIGAMECOLLECTCOINWAVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8D4C30)
+#define RPG_GAMECORE_FIVEDIMMINIGAMECOLLECTCOINWAVE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F769B30)
+#define RPG_GAMECORE_FIVEDIMMINIGAMECOLLECTCOINWAVE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F769940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimMiniGameCollectCoinWave_TypeDefinitionIndex = 18966;
+	inline static constexpr unsigned int FiveDimMiniGameCollectCoinWave_TypeDefinitionIndex = 19586;
 
 	class FiveDimMiniGameCollectCoinWave : public ::RPG::GameCore::JsonConfig
 	{

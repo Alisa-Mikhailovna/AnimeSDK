@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByHitSplitRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OJEJIIDCFMG_CTOR_OFFSET UNITYSDK_OFFSET(0xC7A5530)
-#define OJEJIIDCFMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7A5610)
+#define OJEJIIDCFMG_CTOR_OFFSET UNITYSDK_OFFSET(0xCF9B2A0)
+#define OJEJIIDCFMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF9B380)
 
-inline static constexpr unsigned int OJEJIIDCFMG_TypeDefinitionIndex = 56637;
+inline static constexpr unsigned int OJEJIIDCFMG_TypeDefinitionIndex = 57766;
 
 	class OJEJIIDCFMG
 	{

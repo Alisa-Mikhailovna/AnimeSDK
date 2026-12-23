@@ -8,13 +8,13 @@ namespace RPG::GameCore { class StageIslandHLODConfig; }
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STAGEISLANDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED21F20)
-#define RPG_GAMECORE_STAGEISLANDCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1ED21F30)
-#define RPG_GAMECORE_STAGEISLANDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED21D00)
+#define RPG_GAMECORE_STAGEISLANDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC69D10)
+#define RPG_GAMECORE_STAGEISLANDCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1FC69D20)
+#define RPG_GAMECORE_STAGEISLANDCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC69AF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageIslandConfig_TypeDefinitionIndex = 19319;
+	inline static constexpr unsigned int StageIslandConfig_TypeDefinitionIndex = 19946;
 
 	class StageIslandConfig : public ::RPG::GameCore::JsonConfig
 	{

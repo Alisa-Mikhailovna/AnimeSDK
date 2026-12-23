@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 class MJHAGGNNBIK;
 
-#define MJHAGGNNBIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3B6C10)
-#define MJHAGGNNBIK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E3B6C20)
-#define MJHAGGNNBIK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3B6BD0)
+#define MJHAGGNNBIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F25C720)
+#define MJHAGGNNBIK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F25C730)
+#define MJHAGGNNBIK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F25C6E0)
 
-inline static constexpr unsigned int MJHAGGNNBIK_TypeDefinitionIndex = 23149;
+inline static constexpr unsigned int MJHAGGNNBIK_TypeDefinitionIndex = 23797;
 
 	class MJHAGGNNBIK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::System::Boolean GAFJFMNACDO; // 0x18
-		::System::Boolean PGLPJMGJNMO; // 0x19
+		::System::Boolean IGFNFLBGLEP; // 0x19
 		::System::Boolean EADOPLLMICI; // 0x1A
-		::System::Boolean IGFNFLBGLEP; // 0x1B
+		::System::Boolean PGLPJMGJNMO; // 0x1B
 		::System::Boolean KLCKBECJHFM; // 0x1C
 		::System::Byte _padding0[0x3];
 		::System::Single NEMDKBKDFDN; // 0x20

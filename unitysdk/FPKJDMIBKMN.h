@@ -4,16 +4,16 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define FPKJDMIBKMN_CTOR_OFFSET UNITYSDK_OFFSET(0x16851510)
-#define FPKJDMIBKMN_GMKENGMMLKP_OFFSET UNITYSDK_OFFSET(0x16851500)
+#define FPKJDMIBKMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1734FFC0)
+#define FPKJDMIBKMN_GMKENGMMLKP_OFFSET UNITYSDK_OFFSET(0x1734FFB0)
 
-inline static constexpr unsigned int FPKJDMIBKMN_TypeDefinitionIndex = 56576;
+inline static constexpr unsigned int FPKJDMIBKMN_TypeDefinitionIndex = 57705;
 
 	class FPKJDMIBKMN : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FixPoint ONBHMEBAAKG; // 0x10
-		::RPG::GameCore::FixPoint IGPMMGEFGHC; // 0x18
+		::RPG::GameCore::FixPoint IGPMMGEFGHC; // 0x10
+		::RPG::GameCore::FixPoint ONBHMEBAAKG; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FPKJDMIBKMN_CTOR_OFFSET))(this);

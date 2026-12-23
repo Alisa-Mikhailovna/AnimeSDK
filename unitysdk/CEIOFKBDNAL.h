@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define CEIOFKBDNAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A5290)
+#define CEIOFKBDNAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E45E0)
 
-inline static constexpr unsigned int CEIOFKBDNAL_TypeDefinitionIndex = 5083;
+inline static constexpr unsigned int CEIOFKBDNAL_TypeDefinitionIndex = 5095;
 
 	class CEIOFKBDNAL : public ::System::Attribute
 	{

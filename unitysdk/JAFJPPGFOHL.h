@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPlayerGravityOppositeToCurrentSurface; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JAFJPPGFOHL_CTOR_OFFSET UNITYSDK_OFFSET(0xB87BF50)
-#define JAFJPPGFOHL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB87BF80)
+#define JAFJPPGFOHL_CTOR_OFFSET UNITYSDK_OFFSET(0xBF50F10)
+#define JAFJPPGFOHL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF50F40)
 
-inline static constexpr unsigned int JAFJPPGFOHL_TypeDefinitionIndex = 53967;
+inline static constexpr unsigned int JAFJPPGFOHL_TypeDefinitionIndex = 55096;
 
 	class JAFJPPGFOHL
 	{

@@ -4,23 +4,23 @@
 #include "unitysdk/System/Object.h"
 class FDPALAEIHPB;
 
-#define KCMACPFNHCJ_BHOBHFGCKGP_OFFSET UNITYSDK_OFFSET(0x1DD826A0)
-#define KCMACPFNHCJ_CFBEABFNANP_OFFSET UNITYSDK_OFFSET(0x1DD82860)
-#define KCMACPFNHCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD82690)
-#define KCMACPFNHCJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1DD82A70)
+#define KCMACPFNHCJ_BHOBHFGCKGP_OFFSET UNITYSDK_OFFSET(0x1E8B3280)
+#define KCMACPFNHCJ_CFBEABFNANP_OFFSET UNITYSDK_OFFSET(0x1E8B3430)
+#define KCMACPFNHCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B3270)
+#define KCMACPFNHCJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1E8B3640)
 
-inline static constexpr unsigned int KCMACPFNHCJ_TypeDefinitionIndex = 43156;
+inline static constexpr unsigned int KCMACPFNHCJ_TypeDefinitionIndex = 43804;
 
 	class KCMACPFNHCJ : public ::System::Object
 	{
 	public:
 		::FDPALAEIHPB* FKINCGODJEP; // 0x10
-		::System::Single HABJBFDBCNK; // 0x18
-		::System::Boolean NDAODMFBEJN; // 0x1C
+		::System::Boolean NDAODMFBEJN; // 0x18
 		::System::Byte _padding0[0x3];
+		::System::Int32 ADLMGLDHNOJ; // 0x1C
 		::RPG::Client::LittleGame::MarbleEmojiReason HBOPBCMODIE; // 0x20
-		::System::Single DLEJOLKKIMJ; // 0x24
-		::System::Int32 ADLMGLDHNOJ; // 0x28
+		::System::Single HABJBFDBCNK; // 0x24
+		::System::Single DLEJOLKKIMJ; // 0x28
 		::System::Void _ctor(::FDPALAEIHPB* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::FDPALAEIHPB*))((::PBYTE)hIl2Cpp + KCMACPFNHCJ_CTOR_OFFSET))(this, a1);

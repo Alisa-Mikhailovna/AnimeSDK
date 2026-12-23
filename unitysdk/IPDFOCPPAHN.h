@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class PropComponent; }
 
-#define IPDFOCPPAHN_CTOR_OFFSET UNITYSDK_OFFSET(0xB852EF0)
+#define IPDFOCPPAHN_CTOR_OFFSET UNITYSDK_OFFSET(0xBF24F80)
 
-inline static constexpr unsigned int IPDFOCPPAHN_TypeDefinitionIndex = 58609;
+inline static constexpr unsigned int IPDFOCPPAHN_TypeDefinitionIndex = 59740;
 
 	class IPDFOCPPAHN : public ::System::Object
 	{

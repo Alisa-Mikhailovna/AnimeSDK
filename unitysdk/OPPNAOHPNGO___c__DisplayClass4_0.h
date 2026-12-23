@@ -6,16 +6,16 @@ class HMFFHLKHOMJ;
 class OPPNAOHPNGO;
 namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 
-#define OPPNAOHPNGO___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B7E80)
-#define OPPNAOHPNGO___C__DISPLAYCLASS4_0__SENDTEAMTOWERSFINISHPVESTAGECSREQ_B__0_OFFSET UNITYSDK_OFFSET(0xC8B8020)
+#define OPPNAOHPNGO___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0C2AD0)
+#define OPPNAOHPNGO___C__DISPLAYCLASS4_0__SENDTEAMTOWERSFINISHPVESTAGECSREQ_B__0_OFFSET UNITYSDK_OFFSET(0xD0C2C70)
 
-inline static constexpr unsigned int OPPNAOHPNGO___c__DisplayClass4_0_TypeDefinitionIndex = 81824;
+inline static constexpr unsigned int OPPNAOHPNGO___c__DisplayClass4_0_TypeDefinitionIndex = 83729;
 
 	class OPPNAOHPNGO___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::HMFFHLKHOMJ* resultData; // 0x10
-		::OPPNAOHPNGO* __4__this; // 0x18
+		::OPPNAOHPNGO* __4__this; // 0x10
+		::HMFFHLKHOMJ* resultData; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OPPNAOHPNGO___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightRoleRecomSpotLightConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTROLERECOMSPOTLIGHTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94F480)
-#define RPG_GAMECORE_GRIDFIGHTROLERECOMSPOTLIGHTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E94F2A0)
+#define RPG_GAMECORE_GRIDFIGHTROLERECOMSPOTLIGHTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DF6F0)
+#define RPG_GAMECORE_GRIDFIGHTROLERECOMSPOTLIGHTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7DF510)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightRoleRecomSpotLightConfigRow_TypeDefinitionIndex = 13721;
+	inline static constexpr unsigned int GridFightRoleRecomSpotLightConfigRow_TypeDefinitionIndex = 14087;
 
 	class GridFightRoleRecomSpotLightConfigRow : public ::System::Object
 	{

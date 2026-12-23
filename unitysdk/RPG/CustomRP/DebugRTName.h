@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CUSTOMRP_DEBUGRTNAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDCF080)
+#define RPG_CUSTOMRP_DEBUGRTNAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC36DB0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DebugRTName_TypeDefinitionIndex = 38788;
+	inline static constexpr unsigned int DebugRTName_TypeDefinitionIndex = 39448;
 
 	class DebugRTName : public ::System::Object
 	{

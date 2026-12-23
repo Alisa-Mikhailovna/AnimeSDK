@@ -4,11 +4,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class HideWaypoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MKPEHCNKPNI_BHJMPHKEGHL_OFFSET UNITYSDK_OFFSET(0xC25F710)
-#define MKPEHCNKPNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC25F5F0)
-#define MKPEHCNKPNI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC25F620)
+#define MKPEHCNKPNI_BHJMPHKEGHL_OFFSET UNITYSDK_OFFSET(0xC9F1280)
+#define MKPEHCNKPNI_CTOR_OFFSET UNITYSDK_OFFSET(0xC9F1160)
+#define MKPEHCNKPNI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9F1190)
 
-inline static constexpr unsigned int MKPEHCNKPNI_TypeDefinitionIndex = 59408;
+inline static constexpr unsigned int MKPEHCNKPNI_TypeDefinitionIndex = 60542;
 
 	class MKPEHCNKPNI
 	{

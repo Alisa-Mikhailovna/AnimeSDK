@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define SYSTEM_NET_AUTHORIZATION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x202CF5C0)
-#define SYSTEM_NET_AUTHORIZATION_CTOR_OFFSET UNITYSDK_OFFSET(0x202CF570)
-#define SYSTEM_NET_AUTHORIZATION_GET_COMPLETE_OFFSET UNITYSDK_OFFSET(0x202CF620)
-#define SYSTEM_NET_AUTHORIZATION_GET_MESSAGE_OFFSET UNITYSDK_OFFSET(0x202CF610)
+#define SYSTEM_NET_AUTHORIZATION_CTOR_1_OFFSET UNITYSDK_OFFSET(0x211CA5A0)
+#define SYSTEM_NET_AUTHORIZATION_CTOR_OFFSET UNITYSDK_OFFSET(0x211CA550)
+#define SYSTEM_NET_AUTHORIZATION_GET_COMPLETE_OFFSET UNITYSDK_OFFSET(0x211CA600)
+#define SYSTEM_NET_AUTHORIZATION_GET_MESSAGE_OFFSET UNITYSDK_OFFSET(0x211CA5F0)
 
 namespace System::Net
 {
@@ -15,8 +15,8 @@ namespace System::Net
 	class Authorization : public ::System::Object
 	{
 	public:
-		::System::String* ModuleAuthenticationType; // 0x10
-		::System::String* m_Message; // 0x18
+		::System::String* m_Message; // 0x10
+		::System::String* ModuleAuthenticationType; // 0x18
 		::System::Boolean m_Complete; // 0x20
 		::System::Void _ctor(::System::String* a1)
 		{

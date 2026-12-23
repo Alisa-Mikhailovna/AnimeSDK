@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CameraModuleConfigOverrideType_TypeDefinitionIndex = 25075;
+	inline static constexpr unsigned int CameraModuleConfigOverrideType_TypeDefinitionIndex = 25731;
 
 	enum class CameraModuleConfigOverrideType : ::System::Int32
 	{

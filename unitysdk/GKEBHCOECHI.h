@@ -3,9 +3,9 @@
 #include "unitysdk/OEEKHELGHKF.h"
 #include "unitysdk/System/Object.h"
 
-#define GKEBHCOECHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC73EB0)
+#define GKEBHCOECHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE4E30)
 
-inline static constexpr unsigned int GKEBHCOECHI_TypeDefinitionIndex = 44260;
+inline static constexpr unsigned int GKEBHCOECHI_TypeDefinitionIndex = 44918;
 
 	class GKEBHCOECHI : public ::System::Object
 	{

@@ -9,23 +9,23 @@ class FCOEMCEDLNL;
 class NGGLPLKJKMM;
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define NGGLPLKJKMM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E41C270)
-#define NGGLPLKJKMM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E41BE70)
+#define NGGLPLKJKMM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2B1410)
+#define NGGLPLKJKMM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2B1010)
 
-inline static constexpr unsigned int NGGLPLKJKMM_TypeDefinitionIndex = 18318;
+inline static constexpr unsigned int NGGLPLKJKMM_TypeDefinitionIndex = 18938;
 
 	class NGGLPLKJKMM : public ::RPG::GameCore::JsonConfig
 	{
 	public:
 		::RPG::GameCore::DynamicFloat* PIBDDOGGDKL; // 0x10
-		::RPG::GameCore::DynamicFloat* GKLLOMFGMBI; // 0x18
-		::RPG::GameCore::DynamicFloat* HDKGKHCCEGI; // 0x20
-		::RPG::GameCore::DynamicFloat* MJPLMGPIMHA; // 0x28
-		::RPG::GameCore::DynamicFloat* MDFKCMGPPDM; // 0x30
-		::RPG::GameCore::HealFormulaType PEBICIMMFMK; // 0x38
-		::RPG::GameCore::ShieldFormulaType BCCLOHGGLCH; // 0x3C
-		::RPG::GameCore::FinalDamageFormulaType NAGHIJIMOKL; // 0x40
-		::RPG::GameCore::AttackFormulaType OHIAHBOOGII; // 0x44
+		::RPG::GameCore::DynamicFloat* MDFKCMGPPDM; // 0x18
+		::RPG::GameCore::DynamicFloat* GKLLOMFGMBI; // 0x20
+		::RPG::GameCore::DynamicFloat* HDKGKHCCEGI; // 0x28
+		::RPG::GameCore::DynamicFloat* MJPLMGPIMHA; // 0x30
+		::RPG::GameCore::AttackFormulaType OHIAHBOOGII; // 0x38
+		::RPG::GameCore::FinalDamageFormulaType NAGHIJIMOKL; // 0x3C
+		::RPG::GameCore::ShieldFormulaType BCCLOHGGLCH; // 0x40
+		::RPG::GameCore::HealFormulaType PEBICIMMFMK; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NGGLPLKJKMM_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ITeleportableIcon_TypeDefinitionIndex = 64348;
+	inline static constexpr unsigned int ITeleportableIcon_TypeDefinitionIndex = 65526;
 
 	class ITeleportableIcon
 	{

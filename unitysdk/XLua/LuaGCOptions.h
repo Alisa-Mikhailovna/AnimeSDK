@@ -3,7 +3,7 @@
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaGCOptions_TypeDefinitionIndex = 51298;
+	inline static constexpr unsigned int LuaGCOptions_TypeDefinitionIndex = 52377;
 
 	enum class LuaGCOptions : ::System::Int32
 	{

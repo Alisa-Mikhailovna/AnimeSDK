@@ -3,10 +3,10 @@
 class LKAKGGLAHGA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HIFHDHKKMGF_CTOR_OFFSET UNITYSDK_OFFSET(0x16C31B70)
-#define HIFHDHKKMGF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C31BA0)
+#define HIFHDHKKMGF_CTOR_OFFSET UNITYSDK_OFFSET(0x177AA130)
+#define HIFHDHKKMGF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x177AA160)
 
-inline static constexpr unsigned int HIFHDHKKMGF_TypeDefinitionIndex = 55827;
+inline static constexpr unsigned int HIFHDHKKMGF_TypeDefinitionIndex = 56956;
 
 	class HIFHDHKKMGF
 	{

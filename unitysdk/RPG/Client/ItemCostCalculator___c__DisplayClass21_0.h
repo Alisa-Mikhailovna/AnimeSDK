@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ItemConfig; }
 
-#define RPG_CLIENT_ITEMCOSTCALCULATOR___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDB9360)
-#define RPG_CLIENT_ITEMCOSTCALCULATOR___C__DISPLAYCLASS21_0___GETTARGETNEEDCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0xDDBA2B0)
+#define RPG_CLIENT_ITEMCOSTCALCULATOR___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE75F860)
+#define RPG_CLIENT_ITEMCOSTCALCULATOR___C__DISPLAYCLASS21_0___GETTARGETNEEDCOUNT_B__0_OFFSET UNITYSDK_OFFSET(0xE7607B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ItemCostCalculator___c__DisplayClass21_0_TypeDefinitionIndex = 67625;
+	inline static constexpr unsigned int ItemCostCalculator___c__DisplayClass21_0_TypeDefinitionIndex = 68817;
 
 	class ItemCostCalculator___c__DisplayClass21_0 : public ::System::Object
 	{

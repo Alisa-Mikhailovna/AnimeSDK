@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCMarkTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEDLCMARKTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0FB80)
-#define RPG_GAMECORE_ROGUEDLCMARKTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC0F4C0)
+#define RPG_GAMECORE_ROGUEDLCMARKTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB6E20)
+#define RPG_GAMECORE_ROGUEDLCMARKTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB6760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCMarkTypeRow_TypeDefinitionIndex = 14941;
+	inline static constexpr unsigned int RogueDLCMarkTypeRow_TypeDefinitionIndex = 15309;
 
 	class RogueDLCMarkTypeRow : public ::System::Object
 	{
 	public:
 		::System::String* MarkTypeChessBoardIcon; // 0x10
-		::System::UInt32 MarkTypeID; // 0x18
-		::System::UInt32 BlockIntroID; // 0x1C
-		::RPG::Client::TextID MarkTypeNameID; // 0x20
+		::RPG::Client::TextID MarkTypeNameID; // 0x18
+		::System::UInt32 BlockIntroID; // 0x28
+		::System::UInt32 MarkTypeID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEDLCMARKTYPEROW_CTOR_OFFSET))(this);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantSelectEventBubbleType_TypeDefinitionIndex = 11378;
+	inline static constexpr unsigned int RestaurantSelectEventBubbleType_TypeDefinitionIndex = 11741;
 
 	enum class RestaurantSelectEventBubbleType : ::System::Int32
 	{

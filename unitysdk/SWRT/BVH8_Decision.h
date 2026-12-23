@@ -3,7 +3,7 @@
 
 namespace SWRT
 {
-	inline static constexpr unsigned int BVH8_Decision_TypeDefinitionIndex = 38438;
+	inline static constexpr unsigned int BVH8_Decision_TypeDefinitionIndex = 39098;
 
 	struct alignas(4) BVH8_Decision
 	{

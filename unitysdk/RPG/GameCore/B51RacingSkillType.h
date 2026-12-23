@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int B51RacingSkillType_TypeDefinitionIndex = 10963;
+	inline static constexpr unsigned int B51RacingSkillType_TypeDefinitionIndex = 11255;
 
 	enum class B51RacingSkillType : ::System::Int32
 	{

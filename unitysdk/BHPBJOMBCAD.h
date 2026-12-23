@@ -13,49 +13,48 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define BHPBJOMBCAD_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F00C460)
-#define BHPBJOMBCAD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F00C800)
-#define BHPBJOMBCAD_CLONE_OFFSET UNITYSDK_OFFSET(0x1F00BEE0)
-#define BHPBJOMBCAD_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F00BE40)
-#define BHPBJOMBCAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F00BE00)
-#define BHPBJOMBCAD_EJKLCCIOMDH_OFFSET UNITYSDK_OFFSET(0x1F00BF30)
-#define BHPBJOMBCAD_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F00C0C0)
-#define BHPBJOMBCAD_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F00BF60)
-#define BHPBJOMBCAD_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F00C200)
-#define BHPBJOMBCAD_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1F00BDC0)
-#define BHPBJOMBCAD_LHOBOHHKHKN_OFFSET UNITYSDK_OFFSET(0x1F00BF20)
-#define BHPBJOMBCAD_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F00C620)
-#define BHPBJOMBCAD_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F00C570)
-#define BHPBJOMBCAD_NJJPJAAPLNF_OFFSET UNITYSDK_OFFSET(0x1F00BF50)
-#define BHPBJOMBCAD_OAMFFKDDCON_OFFSET UNITYSDK_OFFSET(0x1F00BF40)
-#define BHPBJOMBCAD_OOJEIPOEALG_OFFSET UNITYSDK_OFFSET(0x1F00BF10)
-#define BHPBJOMBCAD_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F00BDF0)
-#define BHPBJOMBCAD_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F00C270)
-#define BHPBJOMBCAD_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F00C2D0)
+#define BHPBJOMBCAD_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FEB5670)
+#define BHPBJOMBCAD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEB5A30)
+#define BHPBJOMBCAD_CLONE_OFFSET UNITYSDK_OFFSET(0x1FEB5110)
+#define BHPBJOMBCAD_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FEB5070)
+#define BHPBJOMBCAD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB5030)
+#define BHPBJOMBCAD_EJKLCCIOMDH_OFFSET UNITYSDK_OFFSET(0x1FEB5150)
+#define BHPBJOMBCAD_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FEB52D0)
+#define BHPBJOMBCAD_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FEB5190)
+#define BHPBJOMBCAD_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FEB5400)
+#define BHPBJOMBCAD_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FEB4FF0)
+#define BHPBJOMBCAD_LHOBOHHKHKN_OFFSET UNITYSDK_OFFSET(0x1FEB5180)
+#define BHPBJOMBCAD_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FEB5850)
+#define BHPBJOMBCAD_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FEB57A0)
+#define BHPBJOMBCAD_NJJPJAAPLNF_OFFSET UNITYSDK_OFFSET(0x1FEB5140)
+#define BHPBJOMBCAD_OAMFFKDDCON_OFFSET UNITYSDK_OFFSET(0x1FEB5160)
+#define BHPBJOMBCAD_OOJEIPOEALG_OFFSET UNITYSDK_OFFSET(0x1FEB5170)
+#define BHPBJOMBCAD_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FEB5020)
+#define BHPBJOMBCAD_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FEB5470)
+#define BHPBJOMBCAD_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FEB54D0)
 
-inline static constexpr unsigned int BHPBJOMBCAD_TypeDefinitionIndex = 34358;
+inline static constexpr unsigned int BHPBJOMBCAD_TypeDefinitionIndex = 35116;
 
 	class BHPBJOMBCAD : public ::System::Object
 	{
 	public:
 		::Google::Protobuf::Collections::RepeatedField_1<::NEJPAGJBMDA*>* OIBJCELPBML; // 0x10
 		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
-		::System::Boolean PEODDLFBOMA; // 0x20
-		::System::Byte _padding0[0x3];
-		::System::UInt32 FLBKCMIIFFP; // 0x24
-		static ::Google::Protobuf::FieldCodec_1<::NEJPAGJBMDA*>** StaticGet_JLOMKHMIEGB()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::NEJPAGJBMDA*>**)UnitySDK::FromName("", "BHPBJOMBCAD")->GetStaticField(0x383E0);
-		}
-
+		::System::UInt32 FLBKCMIIFFP; // 0x20
+		::System::Boolean PEODDLFBOMA; // 0x24
 		static ::Google::Protobuf::MessageParser_1<::BHPBJOMBCAD*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::BHPBJOMBCAD*>**)UnitySDK::FromName("", "BHPBJOMBCAD")->GetStaticField(0x383E8);
+			return (::Google::Protobuf::MessageParser_1<::BHPBJOMBCAD*>**)UnitySDK::FromName("", "BHPBJOMBCAD")->GetStaticField(0x24870);
 		}
 
-		// static const ::System::Object CJNBODFHAPO; // 0x0
-		// static const ::System::Object IEAPGPOMBIN; // 0x0
+		static ::Google::Protobuf::FieldCodec_1<::NEJPAGJBMDA*>** StaticGet_JLOMKHMIEGB()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::NEJPAGJBMDA*>**)UnitySDK::FromName("", "BHPBJOMBCAD")->GetStaticField(0x24878);
+		}
+
 		// static const ::System::Object JPENJEPFBNO; // 0x0
+		// static const ::System::Object IEAPGPOMBIN; // 0x0
+		// static const ::System::Object CJNBODFHAPO; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_CTOR_OFFSET))(this);
@@ -86,14 +85,9 @@ inline static constexpr unsigned int BHPBJOMBCAD_TypeDefinitionIndex = 34358;
 			return ((::BHPBJOMBCAD*(*)(::PVOID))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_CLONE_OFFSET))(this);
 		}
 
-		::System::Boolean OOJEIPOEALG()
+		::Google::Protobuf::Collections::RepeatedField_1<::NEJPAGJBMDA*>* NJJPJAAPLNF()
 		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_OOJEIPOEALG_OFFSET))(this);
-		}
-
-		::System::Void LHOBOHHKHKN(::System::Boolean a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_LHOBOHHKHKN_OFFSET))(this, a1);
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::NEJPAGJBMDA*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_NJJPJAAPLNF_OFFSET))(this);
 		}
 
 		::System::UInt32 EJKLCCIOMDH()
@@ -106,9 +100,14 @@ inline static constexpr unsigned int BHPBJOMBCAD_TypeDefinitionIndex = 34358;
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_OAMFFKDDCON_OFFSET))(this, a1);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::NEJPAGJBMDA*>* NJJPJAAPLNF()
+		::System::Boolean OOJEIPOEALG()
 		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::NEJPAGJBMDA*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_NJJPJAAPLNF_OFFSET))(this);
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_OOJEIPOEALG_OFFSET))(this);
+		}
+
+		::System::Void LHOBOHHKHKN(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + BHPBJOMBCAD_LHOBOHHKHKN_OFFSET))(this, a1);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

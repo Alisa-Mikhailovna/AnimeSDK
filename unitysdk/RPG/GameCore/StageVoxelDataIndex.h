@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageVoxelDataIndex; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_STAGEVOXELDATAINDEX_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED29540)
-#define RPG_GAMECORE_STAGEVOXELDATAINDEX_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED29030)
+#define RPG_GAMECORE_STAGEVOXELDATAINDEX_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC71F40)
+#define RPG_GAMECORE_STAGEVOXELDATAINDEX_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC71A30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageVoxelDataIndex_TypeDefinitionIndex = 19343;
+	inline static constexpr unsigned int StageVoxelDataIndex_TypeDefinitionIndex = 19970;
 
 	class StageVoxelDataIndex : public ::RPG::GameCore::JsonConfig
 	{

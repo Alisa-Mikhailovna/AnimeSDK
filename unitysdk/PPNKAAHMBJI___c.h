@@ -5,23 +5,23 @@ class KAKADGHNMFK;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PPNKAAHMBJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCCCC7E0)
-#define PPNKAAHMBJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCCCC820)
-#define PPNKAAHMBJI___C__EVALUATE_B__12_0_OFFSET UNITYSDK_OFFSET(0xCCCC830)
+#define PPNKAAHMBJI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4FB260)
+#define PPNKAAHMBJI___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD4FB2A0)
+#define PPNKAAHMBJI___C__EVALUATE_B__12_0_OFFSET UNITYSDK_OFFSET(0xD4FB2B0)
 
-inline static constexpr unsigned int PPNKAAHMBJI___c_TypeDefinitionIndex = 80307;
+inline static constexpr unsigned int PPNKAAHMBJI___c_TypeDefinitionIndex = 81888;
 
 	class PPNKAAHMBJI___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::KAKADGHNMFK*, ::System::Boolean>** StaticGet___9__12_0()
-		{
-			return (::System::Func_2<::KAKADGHNMFK*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD960);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xD968);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A8A0);
+		}
+
+		static ::System::Func_2<::KAKADGHNMFK*, ::System::Boolean>** StaticGet___9__12_0()
+		{
+			return (::System::Func_2<::KAKADGHNMFK*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A8A8);
 		}
 
 		static ::System::Void _cctor()

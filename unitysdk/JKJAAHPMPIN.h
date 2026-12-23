@@ -5,33 +5,35 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define JKJAAHPMPIN_CTOR_OFFSET UNITYSDK_OFFSET(0xBA47310)
-#define JKJAAHPMPIN_DMPBDGEBGCH_OFFSET UNITYSDK_OFFSET(0xBA471E0)
-#define JKJAAHPMPIN_FKJCPLIBJJN_OFFSET UNITYSDK_OFFSET(0xBA46E30)
-#define JKJAAHPMPIN_GET_ID_OFFSET UNITYSDK_OFFSET(0xBA46E10)
-#define JKJAAHPMPIN_IOBJFEJFLJP_OFFSET UNITYSDK_OFFSET(0xBA46F00)
-#define JKJAAHPMPIN_JIADLIAHFNI_OFFSET UNITYSDK_OFFSET(0xBA46EA0)
-#define JKJAAHPMPIN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xBA47170)
-#define JKJAAHPMPIN_SET_ID_OFFSET UNITYSDK_OFFSET(0xBA46E20)
+#define JKJAAHPMPIN_CTOR_OFFSET UNITYSDK_OFFSET(0xC134040)
+#define JKJAAHPMPIN_DMPBDGEBGCH_OFFSET UNITYSDK_OFFSET(0xC133F10)
+#define JKJAAHPMPIN_FKJCPLIBJJN_OFFSET UNITYSDK_OFFSET(0xC133B20)
+#define JKJAAHPMPIN_GET_ID_OFFSET UNITYSDK_OFFSET(0xC133B00)
+#define JKJAAHPMPIN_IOBJFEJFLJP_OFFSET UNITYSDK_OFFSET(0xC133BF0)
+#define JKJAAHPMPIN_JIADLIAHFNI_OFFSET UNITYSDK_OFFSET(0xC133B90)
+#define JKJAAHPMPIN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0xC133E80)
+#define JKJAAHPMPIN_SET_ID_OFFSET UNITYSDK_OFFSET(0xC133B10)
 
-inline static constexpr unsigned int JKJAAHPMPIN_TypeDefinitionIndex = 58238;
+inline static constexpr unsigned int JKJAAHPMPIN_TypeDefinitionIndex = 59370;
 
 	class JKJAAHPMPIN : public ::System::Object
 	{
 	public:
 		::UnityEngine::AnimationCurve* HNAFDCODNGN; // 0x10
 		::UnityEngine::Quaternion NGEJDEFDOOP; // 0x18
-		::UnityEngine::Vector3 AKEGBNBJKKM; // 0x28
-		::System::UInt32 _ID_k__BackingField; // 0x34
-		::System::Single CDKHGBOPKDM; // 0x38
-		::System::Single GEJKDKGKFPK; // 0x3C
-		::System::Single KNCNBOIDKLD; // 0x40
+		::System::Boolean DMIBLDMPCMH; // 0x28
+		::System::Boolean HKBAKDEIEHK; // 0x29
+		::System::Boolean JDIALKFNJDP; // 0x2A
+		::System::Byte _padding0[0x1];
+		::System::Single KNCNBOIDKLD; // 0x2C
+		::UnityEngine::Vector3 AKEGBNBJKKM; // 0x30
+		::System::Single CDKHGBOPKDM; // 0x3C
+		::System::Single GEJKDKGKFPK; // 0x40
 		::System::Single MGIAJMOKOCC; // 0x44
 		::System::Boolean CJKOLDONNCL; // 0x48
 		::System::Boolean BJBBGPNPDNM; // 0x49
-		::System::Boolean HKBAKDEIEHK; // 0x4A
-		::System::Boolean DMIBLDMPCMH; // 0x4B
-		::System::Boolean JDIALKFNJDP; // 0x4C
+		::System::Byte _padding1[0x2];
+		::System::UInt32 _ID_k__BackingField; // 0x4C
 		// static const ::System::Object OFLDDKENMCE; // 0x0
 		// static const ::System::Object ICMKFFBMCJC; // 0x0
 		::System::Void _ctor()

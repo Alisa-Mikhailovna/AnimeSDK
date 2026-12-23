@@ -5,18 +5,18 @@
 class FCOEMCEDLNL;
 class MANIJAAODMF;
 
-#define MANIJAAODMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E332150)
-#define MANIJAAODMF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E331EA0)
+#define MANIJAAODMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1C2B20)
+#define MANIJAAODMF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1C2870)
 
-inline static constexpr unsigned int MANIJAAODMF_TypeDefinitionIndex = 14093;
+inline static constexpr unsigned int MANIJAAODMF_TypeDefinitionIndex = 14459;
 
 	class MANIJAAODMF : public ::System::Object
 	{
 	public:
-		::System::UInt32 MMDDLJCIJLE; // 0x10
-		::System::UInt32 FLLFLEEHCJI; // 0x14
-		::RPG::Client::TextID NHGEPMEBMCF; // 0x18
-		::System::UInt32 LPDDNLPNGJG; // 0x28
+		::RPG::Client::TextID NHGEPMEBMCF; // 0x10
+		::System::UInt32 FLLFLEEHCJI; // 0x20
+		::System::UInt32 LPDDNLPNGJG; // 0x24
+		::System::UInt32 MMDDLJCIJLE; // 0x28
 		::System::UInt32 KFAGIEFOAGN; // 0x2C
 		::RPG::Client::TextID KLOIMHOIHHI; // 0x30
 		::System::Void _ctor()

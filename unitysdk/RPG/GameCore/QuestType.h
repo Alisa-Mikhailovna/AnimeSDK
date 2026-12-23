@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QuestType_TypeDefinitionIndex = 10436;
+	inline static constexpr unsigned int QuestType_TypeDefinitionIndex = 10727;
 
 	enum class QuestType : ::System::Int32
 	{

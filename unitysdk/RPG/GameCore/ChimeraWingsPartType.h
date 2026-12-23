@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraWingsPartType_TypeDefinitionIndex = 13077;
+	inline static constexpr unsigned int ChimeraWingsPartType_TypeDefinitionIndex = 13443;
 
 	enum class ChimeraWingsPartType : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsInCharmAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define APIKJJLECAN_CTOR_OFFSET UNITYSDK_OFFSET(0x16A0C0A0)
-#define APIKJJLECAN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16A0C0D0)
+#define APIKJJLECAN_CTOR_OFFSET UNITYSDK_OFFSET(0x1768EDE0)
+#define APIKJJLECAN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1768EE10)
 
-inline static constexpr unsigned int APIKJJLECAN_TypeDefinitionIndex = 55831;
+inline static constexpr unsigned int APIKJJLECAN_TypeDefinitionIndex = 56960;
 
 	class APIKJJLECAN
 	{

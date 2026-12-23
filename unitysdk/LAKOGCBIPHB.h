@@ -3,9 +3,9 @@
 #include "unitysdk/OMAHHACEANO.h"
 class FCDDPJIEDGP;
 
-#define LAKOGCBIPHB_CTOR_OFFSET UNITYSDK_OFFSET(0xBE78150)
+#define LAKOGCBIPHB_CTOR_OFFSET UNITYSDK_OFFSET(0xC5AF070)
 
-inline static constexpr unsigned int LAKOGCBIPHB_TypeDefinitionIndex = 58856;
+inline static constexpr unsigned int LAKOGCBIPHB_TypeDefinitionIndex = 59987;
 
 	class LAKOGCBIPHB : public ::OMAHHACEANO
 	{

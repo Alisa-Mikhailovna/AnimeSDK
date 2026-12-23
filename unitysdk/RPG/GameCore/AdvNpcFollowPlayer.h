@@ -8,13 +8,13 @@ namespace RPG::GameCore { class AdvNpcFollowPlayer; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVNPCFOLLOWPLAYER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B6540)
-#define RPG_GAMECORE_ADVNPCFOLLOWPLAYER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5B6590)
-#define RPG_GAMECORE_ADVNPCFOLLOWPLAYER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5B64D0)
+#define RPG_GAMECORE_ADVNPCFOLLOWPLAYER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F462020)
+#define RPG_GAMECORE_ADVNPCFOLLOWPLAYER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F462070)
+#define RPG_GAMECORE_ADVNPCFOLLOWPLAYER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F461FB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvNpcFollowPlayer_TypeDefinitionIndex = 20321;
+	inline static constexpr unsigned int AdvNpcFollowPlayer_TypeDefinitionIndex = 20968;
 
 	class AdvNpcFollowPlayer : public ::RPG::GameCore::TaskConfig
 	{

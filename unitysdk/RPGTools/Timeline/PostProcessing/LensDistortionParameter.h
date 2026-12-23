@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector4.h"
 namespace UnityEngine { class Texture; }
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_LENSDISTORTIONPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x105D60)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_LENSDISTORTIONPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10BCA0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int LensDistortionParameter_TypeDefinitionIndex = 49617;
+	inline static constexpr unsigned int LensDistortionParameter_TypeDefinitionIndex = 50479;
 
 	struct alignas(8) LensDistortionParameter
 	{

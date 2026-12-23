@@ -7,7 +7,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_DynamicWavesManager_HitData_TypeDefinitionIndex = 72420;
+	inline static constexpr unsigned int Effect_DynamicWavesManager_HitData_TypeDefinitionIndex = 73635;
 
 	struct alignas(8) Effect_DynamicWavesManager_HitData
 	{

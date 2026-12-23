@@ -5,9 +5,9 @@ class BJHMBGLPOLB;
 class OOCCBMLAELL;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HMFIAKBFICH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D18010)
+#define HMFIAKBFICH_CTOR_OFFSET UNITYSDK_OFFSET(0x17855C20)
 
-inline static constexpr unsigned int HMFIAKBFICH_TypeDefinitionIndex = 83331;
+inline static constexpr unsigned int HMFIAKBFICH_TypeDefinitionIndex = 85258;
 
 	class HMFIAKBFICH : public ::System::Object
 	{

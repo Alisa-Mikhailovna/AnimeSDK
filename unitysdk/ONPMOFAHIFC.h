@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareEnhancedID; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ONPMOFAHIFC_CTOR_OFFSET UNITYSDK_OFFSET(0xC85FDE0)
-#define ONPMOFAHIFC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC85FE10)
+#define ONPMOFAHIFC_CTOR_OFFSET UNITYSDK_OFFSET(0xD063880)
+#define ONPMOFAHIFC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0638B0)
 
-inline static constexpr unsigned int ONPMOFAHIFC_TypeDefinitionIndex = 55696;
+inline static constexpr unsigned int ONPMOFAHIFC_TypeDefinitionIndex = 56825;
 
 	class ONPMOFAHIFC
 	{

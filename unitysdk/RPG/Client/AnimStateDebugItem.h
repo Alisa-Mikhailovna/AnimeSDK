@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI { class Text; }
 
-#define RPG_CLIENT_ANIMSTATEDEBUGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xCFD98C0)
+#define RPG_CLIENT_ANIMSTATEDEBUGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD8C9F50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AnimStateDebugItem_TypeDefinitionIndex = 74811;
+	inline static constexpr unsigned int AnimStateDebugItem_TypeDefinitionIndex = 76037;
 
 	class AnimStateDebugItem : public ::UnityEngine::MonoBehaviour
 	{

@@ -3,7 +3,7 @@
 
 namespace XInputDotNetPure
 {
-	inline static constexpr unsigned int GamePadState_ButtonsConstants_TypeDefinitionIndex = 41764;
+	inline static constexpr unsigned int GamePadState_ButtonsConstants_TypeDefinitionIndex = 42422;
 
 	enum class GamePadState_ButtonsConstants : ::System::Int32
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/UnitStatus.h"
 #include "unitysdk/System/Object.h"
 
-#define DCJPCOCAAKB_JIKPCACIDGJ_OFFSET UNITYSDK_OFFSET(0xEE06180)
-#define DCJPCOCAAKB_MDKKCOPCBMI_OFFSET UNITYSDK_OFFSET(0xEE06240)
+#define DCJPCOCAAKB_JIKPCACIDGJ_OFFSET UNITYSDK_OFFSET(0xF86CDD0)
+#define DCJPCOCAAKB_MDKKCOPCBMI_OFFSET UNITYSDK_OFFSET(0xF86CE90)
 
-inline static constexpr unsigned int DCJPCOCAAKB_TypeDefinitionIndex = 58786;
+inline static constexpr unsigned int DCJPCOCAAKB_TypeDefinitionIndex = 59917;
 
 	class DCJPCOCAAKB : public ::System::Object
 	{

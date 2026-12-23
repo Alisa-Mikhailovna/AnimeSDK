@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByIsInPhantomFrozen; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MCHIMDCGLGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC0E64F0)
-#define MCHIMDCGLGJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0E6520)
+#define MCHIMDCGLGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC8A9CF0)
+#define MCHIMDCGLGJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8A9D20)
 
-inline static constexpr unsigned int MCHIMDCGLGJ_TypeDefinitionIndex = 54279;
+inline static constexpr unsigned int MCHIMDCGLGJ_TypeDefinitionIndex = 55408;
 
 	class MCHIMDCGLGJ
 	{

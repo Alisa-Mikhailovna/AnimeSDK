@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/MechCraft/ViewModel/MechCraftDiyEditItemViewModelBase.h"
 class HEFLLOIJAOF;
 
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYMECHATRONPOSEITEMVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE10B740)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYMECHATRONPOSEITEMVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xEABDF50)
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftDiyMechatronPoseItemViewModel_TypeDefinitionIndex = 82378;
+	inline static constexpr unsigned int MechCraftDiyMechatronPoseItemViewModel_TypeDefinitionIndex = 84288;
 
 	class MechCraftDiyMechatronPoseItemViewModel : public ::RPG::Client::MechCraft::ViewModel::MechCraftDiyEditItemViewModelBase
 	{

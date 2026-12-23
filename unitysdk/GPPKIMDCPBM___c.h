@@ -4,18 +4,18 @@
 class GPPKIMDCPBM;
 namespace System { class Object; }
 
-#define GPPKIMDCPBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F813B40)
-#define GPPKIMDCPBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F813B80)
-#define GPPKIMDCPBM___C___CCTOR_B__76_0_OFFSET UNITYSDK_OFFSET(0x1F813B90)
+#define GPPKIMDCPBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206E5260)
+#define GPPKIMDCPBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206E52A0)
+#define GPPKIMDCPBM___C___CCTOR_B__76_0_OFFSET UNITYSDK_OFFSET(0x206E52B0)
 
-inline static constexpr unsigned int GPPKIMDCPBM___c_TypeDefinitionIndex = 32014;
+inline static constexpr unsigned int GPPKIMDCPBM___c_TypeDefinitionIndex = 32772;
 
 	class GPPKIMDCPBM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E780);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x9B30);
 		}
 
 		static ::System::Void _cctor()

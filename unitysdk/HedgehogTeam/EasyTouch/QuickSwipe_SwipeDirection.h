@@ -3,7 +3,7 @@
 
 namespace HedgehogTeam::EasyTouch
 {
-	inline static constexpr unsigned int QuickSwipe_SwipeDirection_TypeDefinitionIndex = 41247;
+	inline static constexpr unsigned int QuickSwipe_SwipeDirection_TypeDefinitionIndex = 41905;
 
 	enum class QuickSwipe_SwipeDirection : ::System::Int32
 	{

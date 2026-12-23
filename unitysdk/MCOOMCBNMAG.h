@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MCOOMCBNMAG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE4200)
+#define MCOOMCBNMAG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E934CE0)
 
-inline static constexpr unsigned int MCOOMCBNMAG_TypeDefinitionIndex = 44752;
+inline static constexpr unsigned int MCOOMCBNMAG_TypeDefinitionIndex = 45449;
 
 	class MCOOMCBNMAG : public ::System::Object
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class LevelAnchorInfo; }
 namespace RPG::GameCore { class LevelAnchorParameter; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELANCHORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E8190)
-#define RPG_GAMECORE_LEVELANCHORINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E9E81A0)
-#define RPG_GAMECORE_LEVELANCHORINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9E8160)
+#define RPG_GAMECORE_LEVELANCHORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F891E40)
+#define RPG_GAMECORE_LEVELANCHORINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F891E50)
+#define RPG_GAMECORE_LEVELANCHORINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F891E10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelAnchorInfo_TypeDefinitionIndex = 17414;
+	inline static constexpr unsigned int LevelAnchorInfo_TypeDefinitionIndex = 18031;
 
 	class LevelAnchorInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

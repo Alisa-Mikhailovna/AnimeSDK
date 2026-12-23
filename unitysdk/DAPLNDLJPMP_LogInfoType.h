@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DAPLNDLJPMP_LogInfoType_TypeDefinitionIndex = 60966;
+inline static constexpr unsigned int DAPLNDLJPMP_LogInfoType_TypeDefinitionIndex = 62103;
 
 	enum class DAPLNDLJPMP_LogInfoType : ::System::Int32
 	{

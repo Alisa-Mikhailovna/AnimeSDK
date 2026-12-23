@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_TEAMTOWERS_TEAMTOWERSWINDOWSERVICE___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xECB3440)
-#define RPG_CLIENT_TEAMTOWERS_TEAMTOWERSWINDOWSERVICE___C__DISPLAYCLASS5_0__SHOWRECONNECTCONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0xECB3450)
+#define RPG_CLIENT_TEAMTOWERS_TEAMTOWERSWINDOWSERVICE___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF6AB050)
+#define RPG_CLIENT_TEAMTOWERS_TEAMTOWERSWINDOWSERVICE___C__DISPLAYCLASS5_0__SHOWRECONNECTCONFIRM_B__0_OFFSET UNITYSDK_OFFSET(0xF6AB060)
 
 namespace RPG::Client::TeamTowers
 {
-	inline static constexpr unsigned int TeamTowersWindowService___c__DisplayClass5_0_TypeDefinitionIndex = 81831;
+	inline static constexpr unsigned int TeamTowersWindowService___c__DisplayClass5_0_TypeDefinitionIndex = 83736;
 
 	class TeamTowersWindowService___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::System::Action* onConfirm; // 0x10
-		::System::Action* onCancel; // 0x18
+		::System::Action* onCancel; // 0x10
+		::System::Action* onConfirm; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_TEAMTOWERS_TEAMTOWERSWINDOWSERVICE___C__DISPLAYCLASS5_0_CTOR_OFFSET))(this);

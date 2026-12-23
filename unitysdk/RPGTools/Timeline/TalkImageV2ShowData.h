@@ -5,26 +5,25 @@ namespace RPG::GameCore { class PerformanceBgImagePanelConfig; }
 namespace RPGTools::Timeline { class TalkImageV2ShowClip; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4690D0)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA_SETUP_OFFSET UNITYSDK_OFFSET(0xF4690E0)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA__GETFADESPEED_OFFSET UNITYSDK_OFFSET(0xF4696D0)
-#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA__GETPANELCONFIG_OFFSET UNITYSDK_OFFSET(0xF469500)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE3D5E0)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA_SETUP_OFFSET UNITYSDK_OFFSET(0xFE3D5F0)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA__GETFADESPEED_OFFSET UNITYSDK_OFFSET(0xFE3DE80)
+#define RPGTOOLS_TIMELINE_TALKIMAGEV2SHOWDATA__GETPANELCONFIG_OFFSET UNITYSDK_OFFSET(0xFE3DCB0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TalkImageV2ShowData_TypeDefinitionIndex = 49434;
+	inline static constexpr unsigned int TalkImageV2ShowData_TypeDefinitionIndex = 50295;
 
 	class TalkImageV2ShowData : public ::System::Object
 	{
 	public:
-		::System::String* PanelType; // 0x10
+		::System::String* ImagePath; // 0x10
 		::System::String* MaterialPath; // 0x18
-		::System::String* ImagePath; // 0x20
-		::System::Boolean IsCustomAspectRatio; // 0x28
-		::System::Byte _padding0[0x3];
-		::System::UInt32 PanelIndex; // 0x2C
-		::System::Single CustomAspectRatio; // 0x30
-		::System::Single FadeSpeed; // 0x34
+		::System::String* PanelType; // 0x20
+		::System::Single CustomAspectRatio; // 0x28
+		::System::Single FadeSpeed; // 0x2C
+		::System::UInt32 PanelIndex; // 0x30
+		::System::Boolean IsCustomAspectRatio; // 0x34
 		// static const ::System::Object DefaultAspectRatio; // 0x0
 		::System::Void _ctor()
 		{

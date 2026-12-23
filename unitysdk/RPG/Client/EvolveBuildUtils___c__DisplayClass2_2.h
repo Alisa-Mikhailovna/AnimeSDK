@@ -2,20 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_EVOLVEBUILDUTILS___C__DISPLAYCLASS2_2_CTOR_OFFSET UNITYSDK_OFFSET(0xD80CA00)
-#define RPG_CLIENT_EVOLVEBUILDUTILS___C__DISPLAYCLASS2_2__SORTWEAPONLIST_B__3_OFFSET UNITYSDK_OFFSET(0xD80CA70)
-#define RPG_CLIENT_EVOLVEBUILDUTILS___C__DISPLAYCLASS2_2__SORTWEAPONLIST_B__4_OFFSET UNITYSDK_OFFSET(0xD80CA80)
+#define RPG_CLIENT_EVOLVEBUILDUTILS___C__DISPLAYCLASS2_2_CTOR_OFFSET UNITYSDK_OFFSET(0xE1A3B90)
+#define RPG_CLIENT_EVOLVEBUILDUTILS___C__DISPLAYCLASS2_2__SORTWEAPONLIST_B__3_OFFSET UNITYSDK_OFFSET(0xE1A3C00)
+#define RPG_CLIENT_EVOLVEBUILDUTILS___C__DISPLAYCLASS2_2__SORTWEAPONLIST_B__4_OFFSET UNITYSDK_OFFSET(0xE1A3C10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EvolveBuildUtils___c__DisplayClass2_2_TypeDefinitionIndex = 65261;
+	inline static constexpr unsigned int EvolveBuildUtils___c__DisplayClass2_2_TypeDefinitionIndex = 66445;
 
-	template <typename T1, typename T2>
 	class EvolveBuildUtils___c__DisplayClass2_2 : public ::System::Object
 	{
 	public:
-		::System::UInt32 toFindA; // 0x10
-		::System::UInt32 toFindB; // 0x14
+		::System::UInt32 toFindB; // 0x10
+		::System::UInt32 toFindA; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_EVOLVEBUILDUTILS___C__DISPLAYCLASS2_2_CTOR_OFFSET))(this);

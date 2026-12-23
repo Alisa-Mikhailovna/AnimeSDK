@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetBattleResultAsWin; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DHNKLIIMNKC_CTOR_OFFSET UNITYSDK_OFFSET(0xF95D820)
-#define DHNKLIIMNKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF95D850)
+#define DHNKLIIMNKC_CTOR_OFFSET UNITYSDK_OFFSET(0x109D2850)
+#define DHNKLIIMNKC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x109D2880)
 
-inline static constexpr unsigned int DHNKLIIMNKC_TypeDefinitionIndex = 59782;
+inline static constexpr unsigned int DHNKLIIMNKC_TypeDefinitionIndex = 60916;
 
 	class DHNKLIIMNKC
 	{

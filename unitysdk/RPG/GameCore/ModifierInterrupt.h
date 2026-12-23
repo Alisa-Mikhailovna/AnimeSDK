@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierInterrupt_TypeDefinitionIndex = 18372;
+	inline static constexpr unsigned int ModifierInterrupt_TypeDefinitionIndex = 18992;
 
 	enum class ModifierInterrupt : ::System::Int32
 	{

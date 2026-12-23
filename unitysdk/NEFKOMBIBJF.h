@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NEFKOMBIBJF_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E411AF0)
-#define NEFKOMBIBJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E412070)
-#define NEFKOMBIBJF_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E411C60)
-#define NEFKOMBIBJF_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E4115E0)
-#define NEFKOMBIBJF_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E411870)
-#define NEFKOMBIBJF_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E411D00)
-#define NEFKOMBIBJF_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E411D50)
-#define NEFKOMBIBJF_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E411B30)
-#define NEFKOMBIBJF_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E411810)
-#define NEFKOMBIBJF_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E4119A0)
-#define NEFKOMBIBJF_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E411BC0)
-#define NEFKOMBIBJF_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E411560)
+#define NEFKOMBIBJF_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F2A6EC0)
+#define NEFKOMBIBJF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2A7440)
+#define NEFKOMBIBJF_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F2A7030)
+#define NEFKOMBIBJF_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F2A69B0)
+#define NEFKOMBIBJF_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F2A6C40)
+#define NEFKOMBIBJF_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F2A70D0)
+#define NEFKOMBIBJF_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F2A7120)
+#define NEFKOMBIBJF_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F2A6F00)
+#define NEFKOMBIBJF_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F2A6BE0)
+#define NEFKOMBIBJF_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F2A6D70)
+#define NEFKOMBIBJF_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F2A6F90)
+#define NEFKOMBIBJF_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F2A6930)
 
-inline static constexpr unsigned int NEFKOMBIBJF_TypeDefinitionIndex = 12269;
+inline static constexpr unsigned int NEFKOMBIBJF_TypeDefinitionIndex = 12632;
 
 	class NEFKOMBIBJF : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesCardRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x482D0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesCardRow*>**)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x49270);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x482D8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x49278);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesCardRow*>** StaticGet_EHNHPCGDOIO()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlanetFesCardRow*>**)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x482E0);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0xEE70);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x49280);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0xEE71);
+			return (::System::Boolean*)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x10BB0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "NEFKOMBIBJF")->GetStaticField(0x10BB1);
 		}
 
 		static ::System::Void _cctor()

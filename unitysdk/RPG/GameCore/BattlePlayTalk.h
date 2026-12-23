@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BackgroundTalkInfo; }
 namespace RPG::GameCore { class BattlePlayTalk; }
 
-#define RPG_GAMECORE_BATTLEPLAYTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E675350)
-#define RPG_GAMECORE_BATTLEPLAYTALK_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1E675360)
-#define RPG_GAMECORE_BATTLEPLAYTALK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E675320)
+#define RPG_GAMECORE_BATTLEPLAYTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F523DA0)
+#define RPG_GAMECORE_BATTLEPLAYTALK_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F523DB0)
+#define RPG_GAMECORE_BATTLEPLAYTALK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F523D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePlayTalk_TypeDefinitionIndex = 23828;
+	inline static constexpr unsigned int BattlePlayTalk_TypeDefinitionIndex = 24478;
 
 	class BattlePlayTalk : public ::RPG::GameCore::TaskConfig
 	{

@@ -8,12 +8,12 @@ namespace RPG::GameCore { class SubLevelGraphDynamicStringOverride; }
 namespace RPG::GameCore { class SummonUnitGameplayConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SUMMONUNITGAMEPLAYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDED520)
-#define RPG_GAMECORE_SUMMONUNITGAMEPLAYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDED1E0)
+#define RPG_GAMECORE_SUMMONUNITGAMEPLAYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC97120)
+#define RPG_GAMECORE_SUMMONUNITGAMEPLAYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC96DE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonUnitGameplayConfig_TypeDefinitionIndex = 17777;
+	inline static constexpr unsigned int SummonUnitGameplayConfig_TypeDefinitionIndex = 18397;
 
 	class SummonUnitGameplayConfig : public ::RPG::GameCore::JsonConfig
 	{

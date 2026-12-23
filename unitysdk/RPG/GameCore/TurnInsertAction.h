@@ -1,5 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/AliveStateMask.h"
 #include "unitysdk/RPG/GameCore/BoolEx.h"
 #include "unitysdk/RPG/GameCore/ControlSkillType.h"
 #include "unitysdk/RPG/GameCore/ModifierBehaviorFlag.h"
@@ -17,13 +18,13 @@ namespace RPG::GameCore { class TurnInsertActionUIConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_TURNINSERTACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE77640)
-#define RPG_GAMECORE_TURNINSERTACTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE776F0)
-#define RPG_GAMECORE_TURNINSERTACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE77570)
+#define RPG_GAMECORE_TURNINSERTACTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD21410)
+#define RPG_GAMECORE_TURNINSERTACTION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD214C0)
+#define RPG_GAMECORE_TURNINSERTACTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD21330)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnInsertAction_TypeDefinitionIndex = 23080;
+	inline static constexpr unsigned int TurnInsertAction_TypeDefinitionIndex = 23728;
 
 	class TurnInsertAction : public ::RPG::GameCore::TaskConfig
 	{
@@ -51,8 +52,9 @@ namespace RPG::GameCore
 		::System::Boolean AutoCast; // 0x78
 		::System::Byte _padding3[0x7];
 		::RPG::GameCore::TargetEvaluator* AutoCastTargetType; // 0x80
-		::System::Boolean CanRunAfterFightFinish; // 0x88
-		::System::Byte _padding4[0x7];
+		::RPG::GameCore::AliveStateMask AutoCastTargetAliveState; // 0x88
+		::System::Boolean CanRunAfterFightFinish; // 0x8A
+		::System::Byte _padding4[0x5];
 		::Il2CppArray<::RPG::GameCore::TaskConfig*>* OnInsertAbort; // 0x90
 		::System::Boolean CopyAbortContext; // 0x98
 		::System::Byte _padding5[0x7];
@@ -70,6 +72,7 @@ namespace RPG::GameCore
 		::JKMJGCFCMMC* PreCheck; // 0xD0
 		::RPG::GameCore::PredicateConfig* ActivePredicate; // 0xD8
 		::System::String* PendingInsertAbilityPriority; // 0xE0
+		::System::Boolean SkipPendingInsertAbilityPreCheck; // 0xE8
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TURNINSERTACTION_CTOR_OFFSET))(this);

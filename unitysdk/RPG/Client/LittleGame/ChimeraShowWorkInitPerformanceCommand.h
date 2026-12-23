@@ -5,19 +5,19 @@ namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraAbilityProgressBase; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_LITTLEGAME_CHIMERASHOWWORKINITPERFORMANCECOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xDE763C0)
-#define RPG_CLIENT_LITTLEGAME_CHIMERASHOWWORKINITPERFORMANCECOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xDE76400)
-#define RPG_CLIENT_LITTLEGAME_CHIMERASHOWWORKINITPERFORMANCECOMMAND__EXECUTE_B__3_0_OFFSET UNITYSDK_OFFSET(0xDE76540)
+#define RPG_CLIENT_LITTLEGAME_CHIMERASHOWWORKINITPERFORMANCECOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xE82FDD0)
+#define RPG_CLIENT_LITTLEGAME_CHIMERASHOWWORKINITPERFORMANCECOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xE82FE10)
+#define RPG_CLIENT_LITTLEGAME_CHIMERASHOWWORKINITPERFORMANCECOMMAND__EXECUTE_B__3_0_OFFSET UNITYSDK_OFFSET(0xE82FF50)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ChimeraShowWorkInitPerformanceCommand_TypeDefinitionIndex = 78978;
+	inline static constexpr unsigned int ChimeraShowWorkInitPerformanceCommand_TypeDefinitionIndex = 80223;
 
 	class ChimeraShowWorkInitPerformanceCommand : public ::System::Object
 	{
 	public:
-		::System::Action* _FinishCallback; // 0x10
-		::RPG::GameCore::ChimeraAbilityProgressBase* _Config; // 0x18
+		::RPG::GameCore::ChimeraAbilityProgressBase* _Config; // 0x10
+		::System::Action* _FinishCallback; // 0x18
 		::System::Void _ctor(::RPG::GameCore::ChimeraAbilityProgressBase* a1, ::System::Action* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ChimeraAbilityProgressBase*, ::System::Action*))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_CHIMERASHOWWORKINITPERFORMANCECOMMAND_CTOR_OFFSET))(this, a1, a2);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CumulativeConsumptionType_TypeDefinitionIndex = 14765;
+	inline static constexpr unsigned int CumulativeConsumptionType_TypeDefinitionIndex = 15133;
 
 	enum class CumulativeConsumptionType : ::System::Int32
 	{

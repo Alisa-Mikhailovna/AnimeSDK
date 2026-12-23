@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Material; }
 
-#define EFFECT_UVANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x164F6B90)
-#define EFFECT_UVANIMATION_START_OFFSET UNITYSDK_OFFSET(0x164F6930)
-#define EFFECT_UVANIMATION_UPDATE_OFFSET UNITYSDK_OFFSET(0x164F6A00)
+#define EFFECT_UVANIMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x16FD0A60)
+#define EFFECT_UVANIMATION_START_OFFSET UNITYSDK_OFFSET(0x16FD0800)
+#define EFFECT_UVANIMATION_UPDATE_OFFSET UNITYSDK_OFFSET(0x16FD08D0)
 
-inline static constexpr unsigned int Effect_UVAnimation_TypeDefinitionIndex = 48487;
+inline static constexpr unsigned int Effect_UVAnimation_TypeDefinitionIndex = 49333;
 
 	class Effect_UVAnimation : public ::UnityEngine::MonoBehaviour
 	{

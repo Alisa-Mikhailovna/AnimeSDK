@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define JMOGCELDGHK_NJDPOHCOEFF_OFFSET UNITYSDK_OFFSET(0xBA9ECE0)
+#define JMOGCELDGHK_NJDPOHCOEFF_OFFSET UNITYSDK_OFFSET(0xC18F860)
 
-inline static constexpr unsigned int JMOGCELDGHK_TypeDefinitionIndex = 80080;
+inline static constexpr unsigned int JMOGCELDGHK_TypeDefinitionIndex = 81661;
 
 	class JMOGCELDGHK : public ::System::Object
 	{

@@ -7,7 +7,7 @@ namespace UnityEngine { class Collider; }
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ControllerColliderHit_TypeDefinitionIndex = 5309;
+	inline static constexpr unsigned int ControllerColliderHit_TypeDefinitionIndex = 5321;
 
 	class ControllerColliderHit : public ::System::Object
 	{

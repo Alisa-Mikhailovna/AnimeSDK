@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define TMPRO_FONTASSETCREATIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x3EB66E0)
+#define TMPRO_FONTASSETCREATIONSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0x3F053C0)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int FontAssetCreationSettings_TypeDefinitionIndex = 45649;
+	inline static constexpr unsigned int FontAssetCreationSettings_TypeDefinitionIndex = 46477;
 
 	struct alignas(8) FontAssetCreationSettings
 	{

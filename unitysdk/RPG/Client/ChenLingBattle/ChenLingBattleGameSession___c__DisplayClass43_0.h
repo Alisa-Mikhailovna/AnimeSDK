@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::ChenLingBattle { class IEntity; }
 
-#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3AF8C0)
-#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS43_0__GETSOLDIERBYCONFIGID_B__0_OFFSET UNITYSDK_OFFSET(0xD3B5290)
+#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC99F80)
+#define RPG_CLIENT_CHENLINGBATTLE_CHENLINGBATTLEGAMESESSION___C__DISPLAYCLASS43_0__GETSOLDIERBYCONFIGID_B__0_OFFSET UNITYSDK_OFFSET(0xDC9F630)
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int ChenLingBattleGameSession___c__DisplayClass43_0_TypeDefinitionIndex = 78663;
+	inline static constexpr unsigned int ChenLingBattleGameSession___c__DisplayClass43_0_TypeDefinitionIndex = 79908;
 
 	class ChenLingBattleGameSession___c__DisplayClass43_0 : public ::System::Object
 	{

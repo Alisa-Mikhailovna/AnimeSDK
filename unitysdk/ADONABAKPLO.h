@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ADONABAKPLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9A70)
+#define ADONABAKPLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83DA00)
 
-inline static constexpr unsigned int ADONABAKPLO_TypeDefinitionIndex = 43962;
+inline static constexpr unsigned int ADONABAKPLO_TypeDefinitionIndex = 44620;
 
 	class ADONABAKPLO : public ::System::Object
 	{

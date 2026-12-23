@@ -8,12 +8,12 @@ namespace RPG::Client::Pet { class IPetInstanceRepository; }
 namespace System { template <typename T> class WeakReference_1; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define IFMEAICPKCI_AGHCACKCDAM_OFFSET UNITYSDK_OFFSET(0x16E93E00)
-#define IFMEAICPKCI_CTOR_OFFSET UNITYSDK_OFFSET(0x16E6CE60)
-#define IFMEAICPKCI_DJEEPPHMNNI_OFFSET UNITYSDK_OFFSET(0x16E93C40)
-#define IFMEAICPKCI_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x16E93BF0)
+#define IFMEAICPKCI_AGHCACKCDAM_OFFSET UNITYSDK_OFFSET(0x17A232C0)
+#define IFMEAICPKCI_CTOR_OFFSET UNITYSDK_OFFSET(0x17A22FF0)
+#define IFMEAICPKCI_DJEEPPHMNNI_OFFSET UNITYSDK_OFFSET(0x17A23100)
+#define IFMEAICPKCI_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x17A230B0)
 
-inline static constexpr unsigned int IFMEAICPKCI_TypeDefinitionIndex = 78038;
+inline static constexpr unsigned int IFMEAICPKCI_TypeDefinitionIndex = 79283;
 
 	class IFMEAICPKCI : public ::System::Object
 	{

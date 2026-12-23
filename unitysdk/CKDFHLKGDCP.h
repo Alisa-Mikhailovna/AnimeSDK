@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class ToastPileIgnore; }
 
-#define CKDFHLKGDCP_CTOR_OFFSET UNITYSDK_OFFSET(0xE0904A0)
-#define CKDFHLKGDCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE0904D0)
+#define CKDFHLKGDCP_CTOR_OFFSET UNITYSDK_OFFSET(0xEA9D7C0)
+#define CKDFHLKGDCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEA9D7F0)
 
-inline static constexpr unsigned int CKDFHLKGDCP_TypeDefinitionIndex = 54570;
+inline static constexpr unsigned int CKDFHLKGDCP_TypeDefinitionIndex = 55699;
 
 	class CKDFHLKGDCP
 	{

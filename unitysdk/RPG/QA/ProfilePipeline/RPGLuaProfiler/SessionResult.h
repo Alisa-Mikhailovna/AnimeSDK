@@ -6,11 +6,11 @@ namespace RPG::QA::ProfilePipeline::RPGLuaProfiler { class Session; }
 namespace System { class String; }
 namespace System::Collections { class Hashtable; }
 
-#define RPG_QA_PROFILEPIPELINE_RPGLUAPROFILER_SESSIONRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xF348E80)
+#define RPG_QA_PROFILEPIPELINE_RPGLUAPROFILER_SESSIONRESULT_CTOR_OFFSET UNITYSDK_OFFSET(0xFD11860)
 
 namespace RPG::QA::ProfilePipeline::RPGLuaProfiler
 {
-	inline static constexpr unsigned int SessionResult_TypeDefinitionIndex = 52910;
+	inline static constexpr unsigned int SessionResult_TypeDefinitionIndex = 54022;
 
 	class SessionResult : public ::System::Object
 	{

@@ -12,13 +12,13 @@ namespace RPG::GameCore { class PingPongProjectileGroup; }
 namespace RPG::GameCore { class PingPongRacketConfig; }
 namespace RPG::GameCore { class PingPongSkillConfig; }
 
-#define RPG_GAMECORE_PINGPONGGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB307E0)
-#define RPG_GAMECORE_PINGPONGGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB307F0)
-#define RPG_GAMECORE_PINGPONGGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB307B0)
+#define RPG_GAMECORE_PINGPONGGAMECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9DADC0)
+#define RPG_GAMECORE_PINGPONGGAMECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9DADD0)
+#define RPG_GAMECORE_PINGPONGGAMECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9DAD90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongGameConfig_TypeDefinitionIndex = 17142;
+	inline static constexpr unsigned int PingPongGameConfig_TypeDefinitionIndex = 17757;
 
 	class PingPongGameConfig : public ::RPG::GameCore::LittleGameConstConfig
 	{

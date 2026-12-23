@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertGlowUsage_TypeDefinitionIndex = 79927;
+	inline static constexpr unsigned int ComicDessertGlowUsage_TypeDefinitionIndex = 81508;
 
 	enum class ComicDessertGlowUsage : ::System::Int32
 	{

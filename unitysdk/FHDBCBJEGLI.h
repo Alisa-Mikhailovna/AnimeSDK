@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StackBoostPointDirty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FHDBCBJEGLI_CTOR_OFFSET UNITYSDK_OFFSET(0x166967D0)
-#define FHDBCBJEGLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16696800)
+#define FHDBCBJEGLI_CTOR_OFFSET UNITYSDK_OFFSET(0x171C4C70)
+#define FHDBCBJEGLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x171C4CA0)
 
-inline static constexpr unsigned int FHDBCBJEGLI_TypeDefinitionIndex = 56836;
+inline static constexpr unsigned int FHDBCBJEGLI_TypeDefinitionIndex = 57965;
 
 	class FHDBCBJEGLI
 	{

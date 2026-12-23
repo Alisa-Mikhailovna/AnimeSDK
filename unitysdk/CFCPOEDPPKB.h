@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CFCPOEDPPKB_TypeDefinitionIndex = 35828;
+inline static constexpr unsigned int CFCPOEDPPKB_TypeDefinitionIndex = 36586;
 
 	enum class CFCPOEDPPKB : ::System::Int32
 	{

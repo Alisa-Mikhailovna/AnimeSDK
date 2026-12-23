@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropCurveMoveRecover; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LADEKGAKNMN_CTOR_OFFSET UNITYSDK_OFFSET(0xBE6CD60)
-#define LADEKGAKNMN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE6CD90)
+#define LADEKGAKNMN_CTOR_OFFSET UNITYSDK_OFFSET(0xC5A28E0)
+#define LADEKGAKNMN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5A2910)
 
-inline static constexpr unsigned int LADEKGAKNMN_TypeDefinitionIndex = 59564;
+inline static constexpr unsigned int LADEKGAKNMN_TypeDefinitionIndex = 60698;
 
 	class LADEKGAKNMN
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int LPOFOAAMGMJ_TypeDefinitionIndex = 60697;
+inline static constexpr unsigned int LPOFOAAMGMJ_TypeDefinitionIndex = 61834;
 
 	class LPOFOAAMGMJ : public ::System::Object
 	{

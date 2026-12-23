@@ -6,10 +6,10 @@ class ICCLDNDNHPD;
 class KNFCEJEJINK;
 namespace RPG::GameCore { class ChimeraDuelSpawnAllyNpcHipplenMiniNode; }
 
-#define IMKCHCHHJPC_CTOR_OFFSET UNITYSDK_OFFSET(0xB80CC60)
-#define IMKCHCHHJPC_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xB80CB80)
+#define IMKCHCHHJPC_CTOR_OFFSET UNITYSDK_OFFSET(0xBE914E0)
+#define IMKCHCHHJPC_HJMLOLJBBPH_OFFSET UNITYSDK_OFFSET(0xBE91400)
 
-inline static constexpr unsigned int IMKCHCHHJPC_TypeDefinitionIndex = 80431;
+inline static constexpr unsigned int IMKCHCHHJPC_TypeDefinitionIndex = 82012;
 
 	class IMKCHCHHJPC : public ::HBLDGJCDJPF
 	{

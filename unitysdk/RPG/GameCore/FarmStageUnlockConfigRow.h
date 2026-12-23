@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FarmStageUnlockConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FARMSTAGEUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A5E50)
-#define RPG_GAMECORE_FARMSTAGEUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8A50E0)
+#define RPG_GAMECORE_FARMSTAGEUNLOCKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F73AC20)
+#define RPG_GAMECORE_FARMSTAGEUNLOCKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F739EA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FarmStageUnlockConfigRow_TypeDefinitionIndex = 12632;
+	inline static constexpr unsigned int FarmStageUnlockConfigRow_TypeDefinitionIndex = 12997;
 
 	class FarmStageUnlockConfigRow : public ::System::Object
 	{
@@ -19,14 +19,15 @@ namespace RPG::GameCore
 		::System::String* UIEntranceBgPath; // 0x10
 		::System::String* UIEnviromentConfig; // 0x18
 		::Il2CppArray<::System::UInt32>* FarmGachaIDList; // 0x20
-		::System::UInt32 ID; // 0x28
-		::System::UInt32 UnlockWorldLevelEnd; // 0x2C
-		::RPG::GameCore::FarmTypeConfig FarmType; // 0x30
-		::System::UInt32 UIEnterBattleArea; // 0x34
-		::System::UInt32 OpenInAdvanceLimitUnlockID; // 0x38
-		::System::UInt32 UnlockWorldLevelStart; // 0x3C
-		::System::UInt32 OpenInAdvanceLimitActivityModuleID; // 0x40
-		::System::UInt32 UIEntranceParam; // 0x44
+		::System::UInt32 UnlockWorldLevelEnd; // 0x28
+		::System::UInt32 OpenInAdvanceLimitActivityModuleID; // 0x2C
+		::System::UInt32 OpenInAdvanceLimitUnlockID; // 0x30
+		::System::UInt32 ActivityModuleID; // 0x34
+		::RPG::GameCore::FarmTypeConfig FarmType; // 0x38
+		::System::UInt32 UIEntranceParam; // 0x3C
+		::System::UInt32 UIEnterBattleArea; // 0x40
+		::System::UInt32 ID; // 0x44
+		::System::UInt32 UnlockWorldLevelStart; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_FARMSTAGEUNLOCKCONFIGROW_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTeamLeader; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMNOOJKLHEA_CTOR_OFFSET UNITYSDK_OFFSET(0xB810AD0)
-#define IMNOOJKLHEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB810B00)
+#define IMNOOJKLHEA_CTOR_OFFSET UNITYSDK_OFFSET(0xBE97F50)
+#define IMNOOJKLHEA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE97F80)
 
-inline static constexpr unsigned int IMNOOJKLHEA_TypeDefinitionIndex = 54312;
+inline static constexpr unsigned int IMNOOJKLHEA_TypeDefinitionIndex = 55441;
 
 	class IMNOOJKLHEA
 	{

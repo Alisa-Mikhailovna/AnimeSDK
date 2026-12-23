@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTimeRewindTargetMotionPause; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFCNGHMMNOC_CTOR_OFFSET UNITYSDK_OFFSET(0xB98FA60)
-#define JFCNGHMMNOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB98FA90)
+#define JFCNGHMMNOC_CTOR_OFFSET UNITYSDK_OFFSET(0xC073690)
+#define JFCNGHMMNOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0736C0)
 
-inline static constexpr unsigned int JFCNGHMMNOC_TypeDefinitionIndex = 54531;
+inline static constexpr unsigned int JFCNGHMMNOC_TypeDefinitionIndex = 55660;
 
 	class JFCNGHMMNOC
 	{

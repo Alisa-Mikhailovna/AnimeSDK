@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvNavigationState_TypeDefinitionIndex = 58344;
+	inline static constexpr unsigned int AdvNavigationState_TypeDefinitionIndex = 59476;
 
 	enum class AdvNavigationState : ::System::Int32
 	{

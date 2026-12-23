@@ -5,11 +5,11 @@ namespace RPGTools::Timeline { class CharacterBodyControlData; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define BJIFEEEDFAO_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xC0F0290)
-#define BJIFEEEDFAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F06C0)
-#define BJIFEEEDFAO_OBCKIOEGOGL_OFFSET UNITYSDK_OFFSET(0xC0F0510)
+#define BJIFEEEDFAO_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xC801310)
+#define BJIFEEEDFAO_CTOR_OFFSET UNITYSDK_OFFSET(0xC8017B0)
+#define BJIFEEEDFAO_OBCKIOEGOGL_OFFSET UNITYSDK_OFFSET(0xC801600)
 
-inline static constexpr unsigned int BJIFEEEDFAO_TypeDefinitionIndex = 48968;
+inline static constexpr unsigned int BJIFEEEDFAO_TypeDefinitionIndex = 49817;
 
 	class BJIFEEEDFAO : public ::RPGTools::Timeline::CustomEventBehaviour
 	{

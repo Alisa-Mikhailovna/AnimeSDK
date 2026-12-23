@@ -4,18 +4,18 @@
 class BPENENIMEFE;
 namespace System { class Object; }
 
-#define BPENENIMEFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3046F0)
-#define BPENENIMEFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F304730)
-#define BPENENIMEFE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F304740)
+#define BPENENIMEFE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201CFF10)
+#define BPENENIMEFE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201CFF50)
+#define BPENENIMEFE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x201CFF60)
 
-inline static constexpr unsigned int BPENENIMEFE___c_TypeDefinitionIndex = 30241;
+inline static constexpr unsigned int BPENENIMEFE___c_TypeDefinitionIndex = 30999;
 
 	class BPENENIMEFE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54E20);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A4D0);
 		}
 
 		static ::System::Void _cctor()

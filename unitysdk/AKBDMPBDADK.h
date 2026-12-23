@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class LockCurrentTeleportAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AKBDMPBDADK_CTOR_OFFSET UNITYSDK_OFFSET(0x12DAF510)
-#define AKBDMPBDADK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x12DAF520)
-#define AKBDMPBDADK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DAF560)
-#define AKBDMPBDADK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x12DAF610)
-#define AKBDMPBDADK_TICK_OFFSET UNITYSDK_OFFSET(0x12DAF660)
+#define AKBDMPBDADK_CTOR_OFFSET UNITYSDK_OFFSET(0x16D1F300)
+#define AKBDMPBDADK_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16D1F310)
+#define AKBDMPBDADK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D1F350)
+#define AKBDMPBDADK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16D1F410)
+#define AKBDMPBDADK_TICK_OFFSET UNITYSDK_OFFSET(0x16D1F460)
 
-inline static constexpr unsigned int AKBDMPBDADK_TypeDefinitionIndex = 54144;
+inline static constexpr unsigned int AKBDMPBDADK_TypeDefinitionIndex = 55273;
 
 	class AKBDMPBDADK : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::LockCurrentTeleportAction* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::LockCurrentTeleportAction* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::LockCurrentTeleportAction* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::LockCurrentTeleportAction*))((::PBYTE)hIl2Cpp + AKBDMPBDADK_CTOR_OFFSET))(this, a1, a2);

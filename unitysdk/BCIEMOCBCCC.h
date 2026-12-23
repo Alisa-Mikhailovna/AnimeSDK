@@ -7,18 +7,18 @@ namespace UnityEngine { class Animator; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class RawImage; }
 
-#define BCIEMOCBCCC_CTOR_OFFSET UNITYSDK_OFFSET(0x170A07A0)
-#define BCIEMOCBCCC_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0x170A0760)
-#define BCIEMOCBCCC_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0x170A0800)
+#define BCIEMOCBCCC_CTOR_OFFSET UNITYSDK_OFFSET(0xBB08DF0)
+#define BCIEMOCBCCC_IAMCNOAAALI_OFFSET UNITYSDK_OFFSET(0xBB08DB0)
+#define BCIEMOCBCCC_JCKGONAAIPB_OFFSET UNITYSDK_OFFSET(0xBB08E50)
 
-inline static constexpr unsigned int BCIEMOCBCCC_TypeDefinitionIndex = 74443;
+inline static constexpr unsigned int BCIEMOCBCCC_TypeDefinitionIndex = 75654;
 
 	class BCIEMOCBCCC : public ::LBAMBIMMJKB
 	{
 	public:
 		::UnityEngine::Animator* CKDKOONONCG; // 0x18
-		::UnityEngine::UI::RawImage* NEECNLPLKJG; // 0x20
-		::UnityEngine::Transform* NAGNPIOHKEF; // 0x28
+		::UnityEngine::Transform* NAGNPIOHKEF; // 0x20
+		::UnityEngine::UI::RawImage* NEECNLPLKJG; // 0x28
 		::System::String* GEJIJFFILEB; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TeamType a1)
 		{

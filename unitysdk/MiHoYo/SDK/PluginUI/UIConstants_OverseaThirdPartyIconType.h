@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int UIConstants_OverseaThirdPartyIconType_TypeDefinitionIndex = 47901;
+	inline static constexpr unsigned int UIConstants_OverseaThirdPartyIconType_TypeDefinitionIndex = 48744;
 
 	class UIConstants_OverseaThirdPartyIconType : public ::System::Object
 	{
@@ -13,6 +13,7 @@ namespace MiHoYo::SDK::PluginUI
 		// static const ::System::String* Apple; // 0x0
 		// static const ::System::String* Twitter; // 0x0
 		// static const ::System::String* Facebook; // 0x0
+		// static const ::System::String* Discord; // 0x0
 		// static const ::System::String* Timeout; // 0x0
 	};
 }

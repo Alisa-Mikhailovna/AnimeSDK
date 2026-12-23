@@ -1,0 +1,82 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/FateRinKeywordEventType.h"
+#include "unitysdk/System/Object.h"
+#include "unitysdk/KBHPNKKKAAL.h"
+class BJHMBGLPOLB;
+class OOCCBMLAELL;
+
+#define EDAACJOHDHH_FMOPPGBGABF_AGFNHKJAMAO_OFFSET UNITYSDK_OFFSET(0x15241BB0)
+#define EDAACJOHDHH_FMOPPGBGABF_AMFNFMKJMOP_OFFSET UNITYSDK_OFFSET(0x15241EC0)
+#define EDAACJOHDHH_FMOPPGBGABF_CCIENMEIBMJ_OFFSET UNITYSDK_OFFSET(0x15241CE0)
+#define EDAACJOHDHH_FMOPPGBGABF_CTOR_OFFSET UNITYSDK_OFFSET(0x15241F30)
+#define EDAACJOHDHH_FMOPPGBGABF_EFEICJGGOKA_OFFSET UNITYSDK_OFFSET(0x15241DC0)
+#define EDAACJOHDHH_FMOPPGBGABF_FAIGMHLIEJC_OFFSET UNITYSDK_OFFSET(0x15241B80)
+#define EDAACJOHDHH_FMOPPGBGABF_FFOKCGNFLJD_OFFSET UNITYSDK_OFFSET(0x15241D40)
+#define EDAACJOHDHH_FMOPPGBGABF_GDIMLJDEDKH_OFFSET UNITYSDK_OFFSET(0x15241E40)
+#define EDAACJOHDHH_FMOPPGBGABF_GET_EVENTMASK_OFFSET UNITYSDK_OFFSET(0x15241B90)
+#define EDAACJOHDHH_FMOPPGBGABF_MCOJDLAKCOI_OFFSET UNITYSDK_OFFSET(0x15241C10)
+#define EDAACJOHDHH_FMOPPGBGABF_SET_EVENTMASK_OFFSET UNITYSDK_OFFSET(0x15241BA0)
+
+inline static constexpr unsigned int EDAACJOHDHH_FMOPPGBGABF_TypeDefinitionIndex = 58319;
+
+	class EDAACJOHDHH_FMOPPGBGABF : public ::System::Object
+	{
+	public:
+		::RPG::GameCore::FateRinKeywordEventType _EventMask_k__BackingField; // 0x10
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_CTOR_OFFSET))(this);
+		}
+
+		::System::UInt32 FAIGMHLIEJC()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_FAIGMHLIEJC_OFFSET))(this);
+		}
+
+		::RPG::GameCore::FateRinKeywordEventType get_EventMask()
+		{
+			return ((::RPG::GameCore::FateRinKeywordEventType(*)(::PVOID))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_GET_EVENTMASK_OFFSET))(this);
+		}
+
+		::System::Void set_EventMask(::RPG::GameCore::FateRinKeywordEventType a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::FateRinKeywordEventType))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_SET_EVENTMASK_OFFSET))(this, a1);
+		}
+
+		::System::Void AGFNHKJAMAO(::KBHPNKKKAAL a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::KBHPNKKKAAL))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_AGFNHKJAMAO_OFFSET))(this, a1);
+		}
+
+		::System::Void CCIENMEIBMJ(::KBHPNKKKAAL a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::KBHPNKKKAAL))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_CCIENMEIBMJ_OFFSET))(this, a1);
+		}
+
+		::System::Void FFOKCGNFLJD(::KBHPNKKKAAL a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::KBHPNKKKAAL))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_FFOKCGNFLJD_OFFSET))(this, a1);
+		}
+
+		::System::Void EFEICJGGOKA(::KBHPNKKKAAL a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::KBHPNKKKAAL))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_EFEICJGGOKA_OFFSET))(this, a1);
+		}
+
+		::System::Void GDIMLJDEDKH(::KBHPNKKKAAL a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::KBHPNKKKAAL))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_GDIMLJDEDKH_OFFSET))(this, a1);
+		}
+
+		::System::Void AMFNFMKJMOP(::KBHPNKKKAAL a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::KBHPNKKKAAL))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_AMFNFMKJMOP_OFFSET))(this, a1);
+		}
+
+		::System::Void MCOJDLAKCOI(::BJHMBGLPOLB* a1, ::OOCCBMLAELL* a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::BJHMBGLPOLB*, ::OOCCBMLAELL*))((::PBYTE)hIl2Cpp + EDAACJOHDHH_FMOPPGBGABF_MCOJDLAKCOI_OFFSET))(this, a1, a2);
+		}
+
+	};

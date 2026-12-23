@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextmapDownloadManager_TextmapSizeErrorCode_TypeDefinitionIndex = 62630;
+	inline static constexpr unsigned int TextmapDownloadManager_TextmapSizeErrorCode_TypeDefinitionIndex = 63791;
 
 	enum class TextmapDownloadManager_TextmapSizeErrorCode : ::System::Int32
 	{

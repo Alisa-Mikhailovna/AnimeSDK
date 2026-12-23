@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResilienceEnum_TypeDefinitionIndex = 16664;
+	inline static constexpr unsigned int ResilienceEnum_TypeDefinitionIndex = 17099;
 
 	enum class ResilienceEnum : ::System::Int32
 	{

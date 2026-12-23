@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InsertAbilityState_TypeDefinitionIndex = 57439;
+	inline static constexpr unsigned int InsertAbilityState_TypeDefinitionIndex = 58571;
 
 	enum class InsertAbilityState : ::System::Byte
 	{

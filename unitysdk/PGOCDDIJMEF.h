@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverridePerformanceEndScreenCut; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PGOCDDIJMEF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB15180)
-#define PGOCDDIJMEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB151B0)
+#define PGOCDDIJMEF_CTOR_OFFSET UNITYSDK_OFFSET(0xD369200)
+#define PGOCDDIJMEF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD369230)
 
-inline static constexpr unsigned int PGOCDDIJMEF_TypeDefinitionIndex = 54214;
+inline static constexpr unsigned int PGOCDDIJMEF_TypeDefinitionIndex = 55343;
 
 	class PGOCDDIJMEF
 	{

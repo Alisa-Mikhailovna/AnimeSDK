@@ -5,10 +5,10 @@ class HOMJDGPEKOG;
 class IFEABBJBIGK;
 namespace System { template <typename T> class Action_1; }
 
-#define NOGABBAOAJN_HELEGONAMAL_OFFSET UNITYSDK_OFFSET(0xC5D7B90)
-#define NOGABBAOAJN_PFENFNFDDOM_OFFSET UNITYSDK_OFFSET(0xC5D7B20)
+#define NOGABBAOAJN_HELEGONAMAL_OFFSET UNITYSDK_OFFSET(0xCD94280)
+#define NOGABBAOAJN_PFENFNFDDOM_OFFSET UNITYSDK_OFFSET(0xCD94210)
 
-inline static constexpr unsigned int NOGABBAOAJN_TypeDefinitionIndex = 73098;
+inline static constexpr unsigned int NOGABBAOAJN_TypeDefinitionIndex = 74309;
 
 	class NOGABBAOAJN : public ::System::Object
 	{

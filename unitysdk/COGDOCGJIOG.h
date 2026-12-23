@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PausePropMoveTo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define COGDOCGJIOG_CTOR_OFFSET UNITYSDK_OFFSET(0xE603860)
-#define COGDOCGJIOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE603890)
+#define COGDOCGJIOG_CTOR_OFFSET UNITYSDK_OFFSET(0xF00E190)
+#define COGDOCGJIOG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF00E1C0)
 
-inline static constexpr unsigned int COGDOCGJIOG_TypeDefinitionIndex = 54220;
+inline static constexpr unsigned int COGDOCGJIOG_TypeDefinitionIndex = 55349;
 
 	class COGDOCGJIOG
 	{

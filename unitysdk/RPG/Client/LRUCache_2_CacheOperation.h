@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LRUCache_2_CacheOperation_TypeDefinitionIndex = 36216;
+	inline static constexpr unsigned int LRUCache_2_CacheOperation_TypeDefinitionIndex = 36974;
 
 	template <typename T1, typename T2>
 	class LRUCache_2_CacheOperation : public ::System::MulticastDelegate

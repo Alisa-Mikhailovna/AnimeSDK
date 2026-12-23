@@ -5,13 +5,13 @@ namespace Spine { class Attachment; }
 namespace Spine { class BoundingBoxAttachment; }
 namespace System { class String; }
 
-#define SPINE_BOUNDINGBOXATTACHMENT_COPY_OFFSET UNITYSDK_OFFSET(0x1FF51520)
-#define SPINE_BOUNDINGBOXATTACHMENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF514E0)
-#define SPINE_BOUNDINGBOXATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF4EE60)
+#define SPINE_BOUNDINGBOXATTACHMENT_COPY_OFFSET UNITYSDK_OFFSET(0x20E4BE70)
+#define SPINE_BOUNDINGBOXATTACHMENT_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20E4BE30)
+#define SPINE_BOUNDINGBOXATTACHMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20E496E0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int BoundingBoxAttachment_TypeDefinitionIndex = 40582;
+	inline static constexpr unsigned int BoundingBoxAttachment_TypeDefinitionIndex = 41241;
 
 	class BoundingBoxAttachment : public ::Spine::VertexAttachment
 	{

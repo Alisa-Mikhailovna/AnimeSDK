@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MHYSDKC_Login_TypeDefinitionIndex = 47171;
+	inline static constexpr unsigned int MHYSDKC_Login_TypeDefinitionIndex = 48000;
 
 	class MHYSDKC_Login : public ::System::Object
 	{

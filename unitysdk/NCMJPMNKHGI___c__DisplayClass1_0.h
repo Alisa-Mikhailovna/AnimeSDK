@@ -5,10 +5,10 @@ class HAJDFCHFBGN;
 class KAKADGHNMFK;
 namespace RPG::GameCore { class ChimeraDuelEntitiesFilterSelectorConfig; }
 
-#define NCMJPMNKHGI___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC39F690)
-#define NCMJPMNKHGI___C__DISPLAYCLASS1_0___SELECTTARGET_B__0_OFFSET UNITYSDK_OFFSET(0xC39F6B0)
+#define NCMJPMNKHGI___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB8B3A0)
+#define NCMJPMNKHGI___C__DISPLAYCLASS1_0___SELECTTARGET_B__0_OFFSET UNITYSDK_OFFSET(0xCB8B3C0)
 
-inline static constexpr unsigned int NCMJPMNKHGI___c__DisplayClass1_0_TypeDefinitionIndex = 80259;
+inline static constexpr unsigned int NCMJPMNKHGI___c__DisplayClass1_0_TypeDefinitionIndex = 81840;
 
 	class NCMJPMNKHGI___c__DisplayClass1_0 : public ::System::Object
 	{

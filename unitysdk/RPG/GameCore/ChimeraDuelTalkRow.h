@@ -6,19 +6,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelTalkRow; }
 
-#define RPG_GAMECORE_CHIMERADUELTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BC050)
-#define RPG_GAMECORE_CHIMERADUELTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7BBE30)
+#define RPG_GAMECORE_CHIMERADUELTALKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66A7F0)
+#define RPG_GAMECORE_CHIMERADUELTALKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F66A5D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelTalkRow_TypeDefinitionIndex = 11167;
+	inline static constexpr unsigned int ChimeraDuelTalkRow_TypeDefinitionIndex = 11499;
 
 	class ChimeraDuelTalkRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ID; // 0x10
-		::System::UInt32 TalkID; // 0x14
-		::RPG::GameCore::ChimeraDuelTalkType Type; // 0x18
+		::System::UInt32 TalkID; // 0x10
+		::RPG::GameCore::ChimeraDuelTalkType Type; // 0x14
+		::System::UInt32 ID; // 0x18
 		::System::UInt32 TriggerEventID; // 0x1C
 		::RPG::Client::TextID ChimeraDuelTalkText; // 0x20
 		::System::Void _ctor()

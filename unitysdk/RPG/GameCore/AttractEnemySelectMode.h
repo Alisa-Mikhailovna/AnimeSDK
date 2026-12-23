@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AttractEnemySelectMode_TypeDefinitionIndex = 24939;
+	inline static constexpr unsigned int AttractEnemySelectMode_TypeDefinitionIndex = 25593;
 
 	enum class AttractEnemySelectMode : ::System::Int32
 	{

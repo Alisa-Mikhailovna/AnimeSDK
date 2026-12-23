@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChooseDeliveryRow; }
 
-#define RPG_GAMECORE_CHOOSEDELIVERYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7C2060)
-#define RPG_GAMECORE_CHOOSEDELIVERYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7C1EC0)
+#define RPG_GAMECORE_CHOOSEDELIVERYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F670A40)
+#define RPG_GAMECORE_CHOOSEDELIVERYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6708A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChooseDeliveryRow_TypeDefinitionIndex = 13124;
+	inline static constexpr unsigned int ChooseDeliveryRow_TypeDefinitionIndex = 13490;
 
 	class ChooseDeliveryRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* RewardGroupList; // 0x10
 		::System::UInt32 ActivityModuleID; // 0x18
-		::System::UInt32 ID; // 0x1C
-		::System::UInt32 UnlockID; // 0x20
+		::System::UInt32 UnlockID; // 0x1C
+		::System::UInt32 ID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHOOSEDELIVERYROW_CTOR_OFFSET))(this);

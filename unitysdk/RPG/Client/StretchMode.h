@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StretchMode_TypeDefinitionIndex = 72573;
+	inline static constexpr unsigned int StretchMode_TypeDefinitionIndex = 73788;
 
 	enum class StretchMode : ::System::Int32
 	{

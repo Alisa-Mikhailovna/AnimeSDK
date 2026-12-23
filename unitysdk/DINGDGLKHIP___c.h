@@ -4,18 +4,18 @@
 class DINGDGLKHIP;
 namespace System { class Object; }
 
-#define DINGDGLKHIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F49EB70)
-#define DINGDGLKHIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F49EBA0)
-#define DINGDGLKHIP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F49EBB0)
+#define DINGDGLKHIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2036C870)
+#define DINGDGLKHIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2036C8A0)
+#define DINGDGLKHIP___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2036C8B0)
 
-inline static constexpr unsigned int DINGDGLKHIP___c_TypeDefinitionIndex = 34335;
+inline static constexpr unsigned int DINGDGLKHIP___c_TypeDefinitionIndex = 35093;
 
 	class DINGDGLKHIP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32D50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D1A0);
 		}
 
 		static ::System::Void _cctor()

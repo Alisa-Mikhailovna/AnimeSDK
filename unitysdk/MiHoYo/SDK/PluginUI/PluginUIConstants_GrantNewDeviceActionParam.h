@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_GrantNewDeviceActionParam_TypeDefinitionIndex = 9225;
+	inline static constexpr unsigned int PluginUIConstants_GrantNewDeviceActionParam_TypeDefinitionIndex = 9344;
 
 	class PluginUIConstants_GrantNewDeviceActionParam : public ::System::Object
 	{

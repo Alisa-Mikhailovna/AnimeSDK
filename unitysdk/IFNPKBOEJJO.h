@@ -9,49 +9,50 @@ namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine { class Shader; }
 namespace UnityEngine { class Texture2D; }
 
-#define IFNPKBOEJJO_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x16E96DE0)
-#define IFNPKBOEJJO_BBNACAKCOCL_OFFSET UNITYSDK_OFFSET(0x16E981B0)
-#define IFNPKBOEJJO_CTOR_OFFSET UNITYSDK_OFFSET(0x16E99D50)
-#define IFNPKBOEJJO_DHBFMONMAEO_OFFSET UNITYSDK_OFFSET(0x16E990F0)
-#define IFNPKBOEJJO_FJKLKOPDCLG_OFFSET UNITYSDK_OFFSET(0x16E98C50)
-#define IFNPKBOEJJO_HLDOCDODOHG_OFFSET UNITYSDK_OFFSET(0x16E999E0)
-#define IFNPKBOEJJO_KEJKDOCABII_OFFSET UNITYSDK_OFFSET(0x16E98EE0)
-#define IFNPKBOEJJO_NMKFFAMBCKE_OFFSET UNITYSDK_OFFSET(0x16E98680)
-#define IFNPKBOEJJO_NOPNOHMMIEB_OFFSET UNITYSDK_OFFSET(0x16E97410)
-#define IFNPKBOEJJO_OPOCOKKJCNJ_OFFSET UNITYSDK_OFFSET(0x16E99B20)
-#define IFNPKBOEJJO_PFCCBIKGLPL_OFFSET UNITYSDK_OFFSET(0x16E998E0)
+#define IFNPKBOEJJO_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x17A27280)
+#define IFNPKBOEJJO_BBNACAKCOCL_OFFSET UNITYSDK_OFFSET(0x17A28650)
+#define IFNPKBOEJJO_CTOR_OFFSET UNITYSDK_OFFSET(0x17A2A1E0)
+#define IFNPKBOEJJO_DHBFMONMAEO_OFFSET UNITYSDK_OFFSET(0x17A29580)
+#define IFNPKBOEJJO_FJKLKOPDCLG_OFFSET UNITYSDK_OFFSET(0x17A290F0)
+#define IFNPKBOEJJO_HLDOCDODOHG_OFFSET UNITYSDK_OFFSET(0x17A29E70)
+#define IFNPKBOEJJO_KEJKDOCABII_OFFSET UNITYSDK_OFFSET(0x17A29370)
+#define IFNPKBOEJJO_NMKFFAMBCKE_OFFSET UNITYSDK_OFFSET(0x17A28B20)
+#define IFNPKBOEJJO_NOPNOHMMIEB_OFFSET UNITYSDK_OFFSET(0x17A278B0)
+#define IFNPKBOEJJO_OPOCOKKJCNJ_OFFSET UNITYSDK_OFFSET(0x17A29FB0)
+#define IFNPKBOEJJO_PFCCBIKGLPL_OFFSET UNITYSDK_OFFSET(0x17A29D70)
 
-inline static constexpr unsigned int IFNPKBOEJJO_TypeDefinitionIndex = 50049;
+inline static constexpr unsigned int IFNPKBOEJJO_TypeDefinitionIndex = 50913;
 
 	class IFNPKBOEJJO : public ::System::Object
 	{
 	public:
-		::UnityEngine::RenderTexture* JAIJCHNBNJA; // 0x10
-		::UnityEngine::RenderTexture* BGHJBDABICK; // 0x18
-		::UnityEngine::RenderTexture* IBEJIKOOOOE; // 0x20
-		::UnityEngine::RenderTexture* MICCPGFBPBD; // 0x28
-		::UnityEngine::RenderTexture* PHIEDCAFGDL; // 0x30
-		::UnityEngine::RenderTexture* PPFCJMJCEIN; // 0x38
-		::UnityEngine::Material* KENDPCMNNEI; // 0x40
-		::UnityEngine::RenderTexture* MMEECOOHDID; // 0x48
-		::UnityEngine::ComputeShader* EBNAEPPAOPH; // 0x50
+		::UnityEngine::RenderTexture* MMEECOOHDID; // 0x10
+		::UnityEngine::RenderTexture* JAIJCHNBNJA; // 0x18
+		::UnityEngine::RenderTexture* CKPGANKHILD; // 0x20
+		::UnityEngine::RenderTexture* BGHJBDABICK; // 0x28
+		::UnityEngine::RenderTexture* MICCPGFBPBD; // 0x30
+		::UnityEngine::RenderTexture* PHIEDCAFGDL; // 0x38
+		::UnityEngine::ComputeShader* EBNAEPPAOPH; // 0x40
+		::UnityEngine::Texture2D* PDMBNMEAIDG; // 0x48
+		::UnityEngine::RenderTexture* BBCDDGGHMOH; // 0x50
 		::UnityEngine::ComputeShader* CJFHKLAKLBM; // 0x58
-		::Il2CppArray<::UnityEngine::Color>* PIOAGGMMLCL; // 0x60
-		::UnityEngine::RenderTexture* AGAODNAJEOE; // 0x68
-		::UnityEngine::RenderTexture* NIMCMMDBDOB; // 0x70
-		::UnityEngine::Texture2D* PDMBNMEAIDG; // 0x78
-		::UnityEngine::RenderTexture* BBCDDGGHMOH; // 0x80
-		::UnityEngine::Material* COMHMOMAFPD; // 0x88
-		::UnityEngine::RenderTexture* CKPGANKHILD; // 0x90
-		::System::Int32 OJLMBOKOFFL; // 0x98
-		::System::Single LINMLGPDPHA; // 0x9C
-		::System::Single GAKENFHDBEJ; // 0xA0
-		::System::Single GFMNPBNJLPA; // 0xA4
-		::System::Single DHNDCDKAJIF; // 0xA8
-		::System::Single IIEPDMJDGCL; // 0xAC
+		::UnityEngine::RenderTexture* IBEJIKOOOOE; // 0x60
+		::UnityEngine::Material* KENDPCMNNEI; // 0x68
+		::UnityEngine::Material* COMHMOMAFPD; // 0x70
+		::UnityEngine::RenderTexture* NIMCMMDBDOB; // 0x78
+		::Il2CppArray<::UnityEngine::Color>* PIOAGGMMLCL; // 0x80
+		::UnityEngine::RenderTexture* PPFCJMJCEIN; // 0x88
+		::UnityEngine::RenderTexture* AGAODNAJEOE; // 0x90
+		::System::Boolean HGLEGIJBIMA; // 0x98
+		::System::Byte _padding0[0x3];
+		::System::Single GFMNPBNJLPA; // 0x9C
+		::System::Single IIEPDMJDGCL; // 0xA0
+		::System::Int32 PDJMGJAELFE; // 0xA4
+		::System::Single LINMLGPDPHA; // 0xA8
+		::System::Single DHNDCDKAJIF; // 0xAC
 		::System::Single BJLOGBPLKKK; // 0xB0
-		::System::Int32 PDJMGJAELFE; // 0xB4
-		::System::Boolean HGLEGIJBIMA; // 0xB8
+		::System::Single GAKENFHDBEJ; // 0xB4
+		::System::Int32 OJLMBOKOFFL; // 0xB8
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IFNPKBOEJJO_CTOR_OFFSET))(this);

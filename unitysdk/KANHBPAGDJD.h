@@ -4,9 +4,9 @@
 class POEGKFEADIE;
 namespace RPG::GameCore { class GameWorld; }
 
-#define KANHBPAGDJD_CTOR_OFFSET UNITYSDK_OFFSET(0xBB642B0)
+#define KANHBPAGDJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC2004D0)
 
-inline static constexpr unsigned int KANHBPAGDJD_TypeDefinitionIndex = 55484;
+inline static constexpr unsigned int KANHBPAGDJD_TypeDefinitionIndex = 56613;
 
 	class KANHBPAGDJD : public ::NFFHMOLDPEH
 	{

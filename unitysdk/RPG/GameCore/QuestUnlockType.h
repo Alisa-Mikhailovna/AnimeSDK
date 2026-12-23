@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QuestUnlockType_TypeDefinitionIndex = 10433;
+	inline static constexpr unsigned int QuestUnlockType_TypeDefinitionIndex = 10724;
 
 	enum class QuestUnlockType : ::System::Int32
 	{
@@ -14,5 +14,6 @@ namespace RPG::GameCore
 		BattlePassWeekly = 4,
 		ManualUnlock = 5,
 		CakeCatchNotFinish = 6,
+		GridFightNotFinishDivision = 7,
 	};
 }

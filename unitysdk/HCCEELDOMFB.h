@@ -5,11 +5,11 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 namespace System::Net { class IPEndPoint; }
 
-#define HCCEELDOMFB_HICCDHCFMDG_OFFSET UNITYSDK_OFFSET(0x1EFAF140)
-#define HCCEELDOMFB_LJEHAMLEKDI_OFFSET UNITYSDK_OFFSET(0x1EFAF230)
-#define HCCEELDOMFB_NNAHGBKABPO_OFFSET UNITYSDK_OFFSET(0x1EFAFFD0)
+#define HCCEELDOMFB_HICCDHCFMDG_OFFSET UNITYSDK_OFFSET(0x1FE56280)
+#define HCCEELDOMFB_LJEHAMLEKDI_OFFSET UNITYSDK_OFFSET(0x1FE56370)
+#define HCCEELDOMFB_NNAHGBKABPO_OFFSET UNITYSDK_OFFSET(0x1FE57310)
 
-inline static constexpr unsigned int HCCEELDOMFB_TypeDefinitionIndex = 45037;
+inline static constexpr unsigned int HCCEELDOMFB_TypeDefinitionIndex = 45760;
 
 	class HCCEELDOMFB : public ::System::Object
 	{

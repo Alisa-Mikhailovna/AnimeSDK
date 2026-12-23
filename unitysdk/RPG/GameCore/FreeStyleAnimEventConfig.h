@@ -6,12 +6,12 @@ namespace RPG::GameCore { class FreeStyleAnimEventConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FREESTYLEANIMEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FD5E0)
-#define RPG_GAMECORE_FREESTYLEANIMEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FD360)
+#define RPG_GAMECORE_FREESTYLEANIMEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F792ED0)
+#define RPG_GAMECORE_FREESTYLEANIMEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F792C50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleAnimEventConfig_TypeDefinitionIndex = 16463;
+	inline static constexpr unsigned int FreeStyleAnimEventConfig_TypeDefinitionIndex = 16894;
 
 	class FreeStyleAnimEventConfig : public ::RPG::GameCore::JsonConfig
 	{

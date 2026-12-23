@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IMatchThreePropData_TypeDefinitionIndex = 67946;
+	inline static constexpr unsigned int IMatchThreePropData_TypeDefinitionIndex = 69138;
 
 	class IMatchThreePropData
 	{

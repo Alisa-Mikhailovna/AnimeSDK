@@ -4,18 +4,18 @@
 class GFFDMPOCAIP;
 namespace System { class Object; }
 
-#define GFFDMPOCAIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F755F40)
-#define GFFDMPOCAIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F755F80)
-#define GFFDMPOCAIP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F755F90)
+#define GFFDMPOCAIP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20626D30)
+#define GFFDMPOCAIP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20626D70)
+#define GFFDMPOCAIP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20626D80)
 
-inline static constexpr unsigned int GFFDMPOCAIP___c_TypeDefinitionIndex = 25595;
+inline static constexpr unsigned int GFFDMPOCAIP___c_TypeDefinitionIndex = 26253;
 
 	class GFFDMPOCAIP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB0F0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69050);
 		}
 
 		static ::System::Void _cctor()

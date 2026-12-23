@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace Code::Rendering::EnvironmentSystemV2 { class EnvV2ParamPreset; }
 
-#define EVIRONMENTSYSTEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1656C960)
+#define EVIRONMENTSYSTEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x17046580)
 
-inline static constexpr unsigned int EvironmentSystemConfig_TypeDefinitionIndex = 48338;
+inline static constexpr unsigned int EvironmentSystemConfig_TypeDefinitionIndex = 49184;
 
 	class EvironmentSystemConfig : public ::UnityEngine::ScriptableObject
 	{

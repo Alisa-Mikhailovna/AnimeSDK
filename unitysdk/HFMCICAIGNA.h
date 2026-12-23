@@ -4,10 +4,10 @@
 class IDNEFFCGFFL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFMCICAIGNA_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD3520)
-#define HFMCICAIGNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BD3600)
+#define HFMCICAIGNA_CTOR_OFFSET UNITYSDK_OFFSET(0x177474F0)
+#define HFMCICAIGNA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177475D0)
 
-inline static constexpr unsigned int HFMCICAIGNA_TypeDefinitionIndex = 56603;
+inline static constexpr unsigned int HFMCICAIGNA_TypeDefinitionIndex = 57732;
 
 	class HFMCICAIGNA
 	{

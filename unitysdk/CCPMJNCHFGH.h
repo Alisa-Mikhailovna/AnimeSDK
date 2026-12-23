@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define CCPMJNCHFGH_NDLHPJGNKDI_OFFSET UNITYSDK_OFFSET(0x1D5D4A50)
+#define CCPMJNCHFGH_NDLHPJGNKDI_OFFSET UNITYSDK_OFFSET(0x1E417980)
 
-inline static constexpr unsigned int CCPMJNCHFGH_TypeDefinitionIndex = 42367;
+inline static constexpr unsigned int CCPMJNCHFGH_TypeDefinitionIndex = 43012;
 
 	class CCPMJNCHFGH : public ::System::Object
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AutoUseUltraSkill; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AUTOUSEULTRASKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62AD90)
-#define RPG_GAMECORE_AUTOUSEULTRASKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E62ADA0)
-#define RPG_GAMECORE_AUTOUSEULTRASKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E62AD50)
+#define RPG_GAMECORE_AUTOUSEULTRASKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C5780)
+#define RPG_GAMECORE_AUTOUSEULTRASKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F4C5790)
+#define RPG_GAMECORE_AUTOUSEULTRASKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4C5740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AutoUseUltraSkill_TypeDefinitionIndex = 23916;
+	inline static constexpr unsigned int AutoUseUltraSkill_TypeDefinitionIndex = 24566;
 
 	class AutoUseUltraSkill : public ::RPG::GameCore::TaskConfig
 	{

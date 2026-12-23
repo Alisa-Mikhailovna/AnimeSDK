@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CRIWARE_CRIATOMEX_NATIVEVECTOR_CTOR_1_OFFSET UNITYSDK_OFFSET(0x305B2B0)
-#define CRIWARE_CRIATOMEX_NATIVEVECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x19910)
+#define CRIWARE_CRIATOMEX_NATIVEVECTOR_CTOR_1_OFFSET UNITYSDK_OFFSET(0x30839F0)
+#define CRIWARE_CRIATOMEX_NATIVEVECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1C360)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_NativeVector_TypeDefinitionIndex = 40954;
+	inline static constexpr unsigned int CriAtomEx_NativeVector_TypeDefinitionIndex = 41612;
 
 	struct alignas(4) CriAtomEx_NativeVector
 	{

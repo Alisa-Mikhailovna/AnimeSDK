@@ -10,27 +10,26 @@ namespace RPG::GameCore { class PlanetFesLandRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_PLANETFESLANDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB401D0)
-#define RPG_GAMECORE_PLANETFESLANDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3FDF0)
+#define RPG_GAMECORE_PLANETFESLANDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9EA7A0)
+#define RPG_GAMECORE_PLANETFESLANDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9EA3C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesLandRow_TypeDefinitionIndex = 12244;
+	inline static constexpr unsigned int PlanetFesLandRow_TypeDefinitionIndex = 12607;
 
 	class PlanetFesLandRow : public ::System::Object
 	{
 	public:
-		::System::String* CargoIcon; // 0x10
-		::RPG::GameCore::PlanetFesBigInt* PriceNum; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* GrantItemList; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::UInt32>* GrantItemList; // 0x10
+		::System::String* CargoIcon; // 0x18
+		::RPG::GameCore::PlanetFesBigInt* PriceNum; // 0x20
 		::System::String* Pic; // 0x28
 		::Il2CppArray<::System::UInt32>* UnlockIDList; // 0x30
-		::RPG::GameCore::PlanetFesStandType PlanetType; // 0x38
-		::System::UInt32 ID; // 0x3C
-		::RPG::GameCore::PlanetFesLandType LandType; // 0x40
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Description; // 0x48
-		::RPG::Client::TextID Name; // 0x58
+		::RPG::Client::TextID Description; // 0x38
+		::RPG::Client::TextID Name; // 0x48
+		::RPG::GameCore::PlanetFesStandType PlanetType; // 0x58
+		::RPG::GameCore::PlanetFesLandType LandType; // 0x5C
+		::System::UInt32 ID; // 0x60
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLANETFESLANDROW_CTOR_OFFSET))(this);

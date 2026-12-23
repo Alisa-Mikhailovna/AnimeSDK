@@ -4,18 +4,18 @@
 class EKMNFJIPCMI;
 namespace System { class Object; }
 
-#define EKMNFJIPCMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5A9950)
-#define EKMNFJIPCMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5A9990)
-#define EKMNFJIPCMI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F5A99A0)
+#define EKMNFJIPCMI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204797D0)
+#define EKMNFJIPCMI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20479810)
+#define EKMNFJIPCMI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20479820)
 
-inline static constexpr unsigned int EKMNFJIPCMI___c_TypeDefinitionIndex = 32582;
+inline static constexpr unsigned int EKMNFJIPCMI___c_TypeDefinitionIndex = 33340;
 
 	class EKMNFJIPCMI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47F40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39440);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class FONIEGCDBDF;
 namespace System { class Object; }
 
-#define FONIEGCDBDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6ED6B0)
-#define FONIEGCDBDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6ED6E0)
-#define FONIEGCDBDF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F6ED6F0)
+#define FONIEGCDBDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205BF290)
+#define FONIEGCDBDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205BF2C0)
+#define FONIEGCDBDF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205BF2D0)
 
-inline static constexpr unsigned int FONIEGCDBDF___c_TypeDefinitionIndex = 27206;
+inline static constexpr unsigned int FONIEGCDBDF___c_TypeDefinitionIndex = 27924;
 
 	class FONIEGCDBDF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51390);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B510);
 		}
 
 		static ::System::Void _cctor()

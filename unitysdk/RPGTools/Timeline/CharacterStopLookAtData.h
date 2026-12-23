@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERSTOPLOOKATDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A7970)
+#define RPGTOOLS_TIMELINE_CHARACTERSTOPLOOKATDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFD7C2A0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int CharacterStopLookAtData_TypeDefinitionIndex = 49022;
+	inline static constexpr unsigned int CharacterStopLookAtData_TypeDefinitionIndex = 49871;
 
 	class CharacterStopLookAtData : public ::System::Object
 	{

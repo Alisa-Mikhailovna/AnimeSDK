@@ -3,7 +3,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int NavMeshBuildSourceShape_TypeDefinitionIndex = 5665;
+	inline static constexpr unsigned int NavMeshBuildSourceShape_TypeDefinitionIndex = 5678;
 
 	enum class NavMeshBuildSourceShape : ::System::Int32
 	{

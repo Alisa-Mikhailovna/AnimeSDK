@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotBookTalkInfo; }
 
-#define RPG_GAMECORE_TAROTBOOKTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE27200)
-#define RPG_GAMECORE_TAROTBOOKTALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE27140)
+#define RPG_GAMECORE_TAROTBOOKTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD1150)
+#define RPG_GAMECORE_TAROTBOOKTALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD1090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotBookTalkInfo_TypeDefinitionIndex = 21483;
+	inline static constexpr unsigned int TarotBookTalkInfo_TypeDefinitionIndex = 22130;
 
 	class TarotBookTalkInfo : public ::RPG::GameCore::JsonConfig
 	{

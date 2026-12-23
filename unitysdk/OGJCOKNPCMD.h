@@ -8,51 +8,51 @@ namespace RPG::Client::Prop { class CommandRobotPuzzleBlock; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OGJCOKNPCMD_BBLMFIDEOAJ_OFFSET UNITYSDK_OFFSET(0xC712C50)
-#define OGJCOKNPCMD_CCTOR_OFFSET UNITYSDK_OFFSET(0xC7133A0)
-#define OGJCOKNPCMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC712950)
-#define OGJCOKNPCMD_DAGECALLDCI_OFFSET UNITYSDK_OFFSET(0xC712AF0)
-#define OGJCOKNPCMD_DBGAKEEMIJI_OFFSET UNITYSDK_OFFSET(0xC713280)
-#define OGJCOKNPCMD_DEEFFIGPONC_OFFSET UNITYSDK_OFFSET(0xC712D60)
-#define OGJCOKNPCMD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC712900)
-#define OGJCOKNPCMD_DMPJCIMBIKC_OFFSET UNITYSDK_OFFSET(0xC713030)
-#define OGJCOKNPCMD_GET_BEGINPOSITION_OFFSET UNITYSDK_OFFSET(0xC713360)
-#define OGJCOKNPCMD_GET_DESTINATIONPOSITION_OFFSET UNITYSDK_OFFSET(0xC713380)
-#define OGJCOKNPCMD_JBIHKPBDLLN_OFFSET UNITYSDK_OFFSET(0xC713100)
-#define OGJCOKNPCMD_ODDKHGLOLHH_OFFSET UNITYSDK_OFFSET(0xC712A10)
-#define OGJCOKNPCMD_SET_BEGINPOSITION_OFFSET UNITYSDK_OFFSET(0xC713370)
-#define OGJCOKNPCMD_SET_DESTINATIONPOSITION_OFFSET UNITYSDK_OFFSET(0xC713390)
+#define OGJCOKNPCMD_BBLMFIDEOAJ_OFFSET UNITYSDK_OFFSET(0xCF396C0)
+#define OGJCOKNPCMD_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF39E10)
+#define OGJCOKNPCMD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF393C0)
+#define OGJCOKNPCMD_DAGECALLDCI_OFFSET UNITYSDK_OFFSET(0xCF39560)
+#define OGJCOKNPCMD_DBGAKEEMIJI_OFFSET UNITYSDK_OFFSET(0xCF39CF0)
+#define OGJCOKNPCMD_DEEFFIGPONC_OFFSET UNITYSDK_OFFSET(0xCF397D0)
+#define OGJCOKNPCMD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCF39370)
+#define OGJCOKNPCMD_DMPJCIMBIKC_OFFSET UNITYSDK_OFFSET(0xCF39AA0)
+#define OGJCOKNPCMD_GET_BEGINPOSITION_OFFSET UNITYSDK_OFFSET(0xCF39DD0)
+#define OGJCOKNPCMD_GET_DESTINATIONPOSITION_OFFSET UNITYSDK_OFFSET(0xCF39DF0)
+#define OGJCOKNPCMD_JBIHKPBDLLN_OFFSET UNITYSDK_OFFSET(0xCF39B70)
+#define OGJCOKNPCMD_ODDKHGLOLHH_OFFSET UNITYSDK_OFFSET(0xCF39480)
+#define OGJCOKNPCMD_SET_BEGINPOSITION_OFFSET UNITYSDK_OFFSET(0xCF39DE0)
+#define OGJCOKNPCMD_SET_DESTINATIONPOSITION_OFFSET UNITYSDK_OFFSET(0xCF39E00)
 
-inline static constexpr unsigned int OGJCOKNPCMD_TypeDefinitionIndex = 81252;
+inline static constexpr unsigned int OGJCOKNPCMD_TypeDefinitionIndex = 83157;
 
 	class OGJCOKNPCMD : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>* EPEGPFJFBOO; // 0x10
 		::System::Object* GLELOFCFBCO; // 0x18
-		::System::Int32 LPFLIFFMJEL; // 0x20
-		::UnityEngine::Vector2Int _BeginPosition_k__BackingField; // 0x24
-		::System::Int32 DCBJLCHENHJ; // 0x2C
-		::System::Int32 NLIFGOAGCCG; // 0x30
-		::UnityEngine::Vector2Int _DestinationPosition_k__BackingField; // 0x34
-		static ::UnityEngine::Vector2Int* StaticGet_AJHIHGAINLC()
-		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x15190);
-		}
-
+		::System::Int32 DCBJLCHENHJ; // 0x20
+		::System::Int32 NLIFGOAGCCG; // 0x24
+		::UnityEngine::Vector2Int _DestinationPosition_k__BackingField; // 0x28
+		::System::Int32 LPFLIFFMJEL; // 0x30
+		::UnityEngine::Vector2Int _BeginPosition_k__BackingField; // 0x34
 		static ::UnityEngine::Vector2Int* StaticGet_IOEILNAMLFG()
 		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x15198);
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x149B0);
 		}
 
 		static ::UnityEngine::Vector2Int* StaticGet_DPONCNHGGNA()
 		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x151A0);
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x149B8);
 		}
 
 		static ::UnityEngine::Vector2Int* StaticGet_PBPNDAHPKNC()
 		{
-			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x151A8);
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x149C0);
+		}
+
+		static ::UnityEngine::Vector2Int* StaticGet_AJHIHGAINLC()
+		{
+			return (::UnityEngine::Vector2Int*)UnitySDK::FromName("", "OGJCOKNPCMD")->GetStaticField(0x149C8);
 		}
 
 		// static const ::System::Object OIONKEGECCE; // 0x0

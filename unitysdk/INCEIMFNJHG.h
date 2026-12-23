@@ -6,9 +6,9 @@
 class BGMKDGACBNI;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define INCEIMFNJHG_CHGHBOEABAK_OFFSET UNITYSDK_OFFSET(0xB8163D0)
+#define INCEIMFNJHG_CHGHBOEABAK_OFFSET UNITYSDK_OFFSET(0xBE9EF10)
 
-inline static constexpr unsigned int INCEIMFNJHG_TypeDefinitionIndex = 54903;
+inline static constexpr unsigned int INCEIMFNJHG_TypeDefinitionIndex = 56032;
 
 	class INCEIMFNJHG : public ::System::Object
 	{

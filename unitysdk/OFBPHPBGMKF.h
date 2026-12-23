@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TargetTimeSlow; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OFBPHPBGMKF_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F5B20)
-#define OFBPHPBGMKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6F5B50)
+#define OFBPHPBGMKF_CTOR_OFFSET UNITYSDK_OFFSET(0xCF176A0)
+#define OFBPHPBGMKF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF176D0)
 
-inline static constexpr unsigned int OFBPHPBGMKF_TypeDefinitionIndex = 56904;
+inline static constexpr unsigned int OFBPHPBGMKF_TypeDefinitionIndex = 58033;
 
 	class OFBPHPBGMKF
 	{

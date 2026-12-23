@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChaseBailuResult_TypeDefinitionIndex = 61435;
+	inline static constexpr unsigned int ChaseBailuResult_TypeDefinitionIndex = 62589;
 
 	enum class ChaseBailuResult : ::System::Int32
 	{

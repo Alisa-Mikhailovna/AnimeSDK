@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define CBAAFIAFLCL_KHFHNDEBGDH_OFFSET UNITYSDK_OFFSET(0xCE06530)
+#define CBAAFIAFLCL_KHFHNDEBGDH_OFFSET UNITYSDK_OFFSET(0xD7A2E40)
 
-inline static constexpr unsigned int CBAAFIAFLCL_TypeDefinitionIndex = 77970;
+inline static constexpr unsigned int CBAAFIAFLCL_TypeDefinitionIndex = 79214;
 
 	class CBAAFIAFLCL : public ::System::Object
 	{

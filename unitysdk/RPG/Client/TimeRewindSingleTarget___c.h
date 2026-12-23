@@ -6,25 +6,25 @@ namespace RPG::Client { class TimeRewindSingleTarget; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define RPG_CLIENT_TIMEREWINDSINGLETARGET___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xECF3720)
-#define RPG_CLIENT_TIMEREWINDSINGLETARGET___C_CTOR_OFFSET UNITYSDK_OFFSET(0xECF3760)
-#define RPG_CLIENT_TIMEREWINDSINGLETARGET___C__MANUALSNAPLOOPREWINDRATIO_B__9_0_OFFSET UNITYSDK_OFFSET(0xECF3770)
+#define RPG_CLIENT_TIMEREWINDSINGLETARGET___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF6EBDF0)
+#define RPG_CLIENT_TIMEREWINDSINGLETARGET___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF6EBE30)
+#define RPG_CLIENT_TIMEREWINDSINGLETARGET___C__MANUALSNAPLOOPREWINDRATIO_B__9_0_OFFSET UNITYSDK_OFFSET(0xF6EBE40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindSingleTarget___c_TypeDefinitionIndex = 62200;
+	inline static constexpr unsigned int TimeRewindSingleTarget___c_TypeDefinitionIndex = 63361;
 
 	class TimeRewindSingleTarget___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_2<::RPG::Client::TimeRewindSingleTarget*, ::KJFIKOKBCCA>** StaticGet___9__9_0()
 		{
-			return (::System::Action_2<::RPG::Client::TimeRewindSingleTarget*, ::KJFIKOKBCCA>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x280F0);
+			return (::System::Action_2<::RPG::Client::TimeRewindSingleTarget*, ::KJFIKOKBCCA>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2BEC0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x280F8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2BEC8);
 		}
 
 		static ::System::Void _cctor()

@@ -6,10 +6,10 @@ class LPHINGPIEAJ;
 class MJAOHLLPLGK;
 namespace Entitas { template <typename T> class IGroup_1; }
 
-#define PEODPILAKEI_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD4EC0)
-#define PEODPILAKEI_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCAD5110)
+#define PEODPILAKEI_CTOR_OFFSET UNITYSDK_OFFSET(0xD324AF0)
+#define PEODPILAKEI_EXECUTE_OFFSET UNITYSDK_OFFSET(0xD324D40)
 
-inline static constexpr unsigned int PEODPILAKEI_TypeDefinitionIndex = 80031;
+inline static constexpr unsigned int PEODPILAKEI_TypeDefinitionIndex = 81612;
 
 	class PEODPILAKEI : public ::System::Object
 	{

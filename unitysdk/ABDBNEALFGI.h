@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/AHDJACCHDCE.h"
 
-#define ABDBNEALFGI_IOJMJBCAADB_OFFSET UNITYSDK_OFFSET(0xB752BC0)
+#define ABDBNEALFGI_IOJMJBCAADB_OFFSET UNITYSDK_OFFSET(0xBA9D070)
 
-inline static constexpr unsigned int ABDBNEALFGI_TypeDefinitionIndex = 55938;
+inline static constexpr unsigned int ABDBNEALFGI_TypeDefinitionIndex = 57067;
 
 	class ABDBNEALFGI : public ::System::Object
 	{

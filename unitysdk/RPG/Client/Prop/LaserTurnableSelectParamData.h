@@ -4,11 +4,11 @@
 namespace RPG::Client::Prop { class LaserTurnablePuzzleRing; }
 namespace RPG::GameCore { class OptionTriggerInfo; }
 
-#define RPG_CLIENT_PROP_LASERTURNABLESELECTPARAMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE77CB00)
+#define RPG_CLIENT_PROP_LASERTURNABLESELECTPARAMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF132420)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int LaserTurnableSelectParamData_TypeDefinitionIndex = 81407;
+	inline static constexpr unsigned int LaserTurnableSelectParamData_TypeDefinitionIndex = 83312;
 
 	class LaserTurnableSelectParamData : public ::System::Object
 	{

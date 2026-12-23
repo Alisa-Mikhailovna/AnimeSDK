@@ -3,28 +3,28 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define UNITYENGINE_PROBUILDER_PREFERENCEKEYS_CCTOR_OFFSET UNITYSDK_OFFSET(0x204FFF90)
+#define UNITYENGINE_PROBUILDER_PREFERENCEKEYS_CCTOR_OFFSET UNITYSDK_OFFSET(0x213F7490)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int PreferenceKeys_TypeDefinitionIndex = 45461;
+	inline static constexpr unsigned int PreferenceKeys_TypeDefinitionIndex = 46289;
 
 	class PreferenceKeys : public ::System::Object
 	{
 	public:
+		static ::UnityEngine::Color* StaticGet_proBuilderDarkGray()
+		{
+			return (::UnityEngine::Color*)UnitySDK::FromName("UnityEngine.ProBuilder", "PreferenceKeys")->GetStaticField(0xF840);
+		}
+
 		static ::UnityEngine::Color* StaticGet_proBuilderBlue()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("UnityEngine.ProBuilder", "PreferenceKeys")->GetStaticField(0x14EA0);
+			return (::UnityEngine::Color*)UnitySDK::FromName("UnityEngine.ProBuilder", "PreferenceKeys")->GetStaticField(0xF850);
 		}
 
 		static ::UnityEngine::Color* StaticGet_proBuilderLightGray()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("UnityEngine.ProBuilder", "PreferenceKeys")->GetStaticField(0x14EB0);
-		}
-
-		static ::UnityEngine::Color* StaticGet_proBuilderDarkGray()
-		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("UnityEngine.ProBuilder", "PreferenceKeys")->GetStaticField(0x14EC0);
+			return (::UnityEngine::Color*)UnitySDK::FromName("UnityEngine.ProBuilder", "PreferenceKeys")->GetStaticField(0xF860);
 		}
 
 		// static const ::System::String* pluginTitle; // 0x0

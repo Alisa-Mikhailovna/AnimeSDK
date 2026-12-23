@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CrosshairLayoutType_TypeDefinitionIndex = 25250;
+	inline static constexpr unsigned int CrosshairLayoutType_TypeDefinitionIndex = 25907;
 
 	enum class CrosshairLayoutType : ::System::Int32
 	{

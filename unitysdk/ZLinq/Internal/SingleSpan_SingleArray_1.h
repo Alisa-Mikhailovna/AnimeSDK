@@ -4,7 +4,7 @@
 
 namespace ZLinq::Internal
 {
-	inline static constexpr unsigned int SingleSpan_SingleArray_1_TypeDefinitionIndex = 6163;
+	inline static constexpr unsigned int SingleSpan_SingleArray_1_TypeDefinitionIndex = 6176;
 
 	template <typename T>
 	class SingleSpan_SingleArray_1 : public ::System::Object

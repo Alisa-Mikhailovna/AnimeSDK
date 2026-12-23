@@ -4,12 +4,12 @@
 namespace System { class Type; }
 namespace System::Reflection { class FieldInfo; }
 
-#define IFIX_CORE_PATCHMANAGER__LOAD_C__ANONSTOREY2_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB50370)
-#define IFIX_CORE_PATCHMANAGER__LOAD_C__ANONSTOREY2___M__0_OFFSET UNITYSDK_OFFSET(0x1CB57790)
+#define IFIX_CORE_PATCHMANAGER__LOAD_C__ANONSTOREY2_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96B880)
+#define IFIX_CORE_PATCHMANAGER__LOAD_C__ANONSTOREY2___M__0_OFFSET UNITYSDK_OFFSET(0x1D972E50)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int PatchManager__Load_c__AnonStorey2_TypeDefinitionIndex = 7116;
+	inline static constexpr unsigned int PatchManager__Load_c__AnonStorey2_TypeDefinitionIndex = 7129;
 
 	class PatchManager__Load_c__AnonStorey2 : public ::System::Object
 	{

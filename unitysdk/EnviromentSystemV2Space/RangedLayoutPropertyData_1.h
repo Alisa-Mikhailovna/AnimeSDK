@@ -3,7 +3,7 @@
 
 namespace EnviromentSystemV2Space
 {
-	inline static constexpr unsigned int RangedLayoutPropertyData_1_TypeDefinitionIndex = 50443;
+	inline static constexpr unsigned int RangedLayoutPropertyData_1_TypeDefinitionIndex = 51300;
 
 	template <typename T>
 	class RangedLayoutPropertyData_1

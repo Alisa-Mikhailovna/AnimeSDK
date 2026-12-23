@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverrideSkillReadyCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AENOCHKGDKO_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B51C0)
-#define AENOCHKGDKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5B51F0)
+#define AENOCHKGDKO_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8F640)
+#define AENOCHKGDKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDA8F670)
 
-inline static constexpr unsigned int AENOCHKGDKO_TypeDefinitionIndex = 56425;
+inline static constexpr unsigned int AENOCHKGDKO_TypeDefinitionIndex = 57554;
 
 	class AENOCHKGDKO
 	{

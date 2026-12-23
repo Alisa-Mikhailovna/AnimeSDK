@@ -5,29 +5,29 @@ class MMNMMKNDPGN;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MMNMMKNDPGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC29B0F0)
-#define MMNMMKNDPGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC29B130)
-#define MMNMMKNDPGN___C__GET__FIXEDUPDATEACTION_B__40_0_OFFSET UNITYSDK_OFFSET(0xC29B1D0)
-#define MMNMMKNDPGN___C__GET__ONPLAYERCREATEACTION_B__38_0_OFFSET UNITYSDK_OFFSET(0xC29B140)
+#define MMNMMKNDPGN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCA30420)
+#define MMNMMKNDPGN___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCA30460)
+#define MMNMMKNDPGN___C__GET__FIXEDUPDATEACTION_B__40_0_OFFSET UNITYSDK_OFFSET(0xCA30500)
+#define MMNMMKNDPGN___C__GET__ONPLAYERCREATEACTION_B__38_0_OFFSET UNITYSDK_OFFSET(0xCA30470)
 
-inline static constexpr unsigned int MMNMMKNDPGN___c_TypeDefinitionIndex = 79261;
+inline static constexpr unsigned int MMNMMKNDPGN___c_TypeDefinitionIndex = 80506;
 
 	class MMNMMKNDPGN___c : public ::System::Object
 	{
 	public:
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB0A0);
+		}
+
 		static ::System::Action_1<::MMNMMKNDPGN*>** StaticGet___9__38_0()
 		{
-			return (::System::Action_1<::MMNMMKNDPGN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA9E0);
+			return (::System::Action_1<::MMNMMKNDPGN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB0A8);
 		}
 
 		static ::System::Action_1<::MMNMMKNDPGN*>** StaticGet___9__40_0()
 		{
-			return (::System::Action_1<::MMNMMKNDPGN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA9E8);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA9F0);
+			return (::System::Action_1<::MMNMMKNDPGN*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB0B0);
 		}
 
 		static ::System::Void _cctor()

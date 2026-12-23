@@ -5,25 +5,25 @@ namespace MiHoYo::SDK { class AccountPlatformPlugin_MessageHandler; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_PROTOCOLMANAGER_NATIVEPROTOCOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1440D0)
-#define MIHOYO_SDK_PROTOCOLMANAGER_NATIVEPROTOCOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D144110)
-#define MIHOYO_SDK_PROTOCOLMANAGER_NATIVEPROTOCOL___C__TRYSHOWLAUNCHERPROTOCOLCOMPLIANCE_B__13_0_OFFSET UNITYSDK_OFFSET(0x1D144120)
+#define MIHOYO_SDK_PROTOCOLMANAGER_NATIVEPROTOCOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF8DB80)
+#define MIHOYO_SDK_PROTOCOLMANAGER_NATIVEPROTOCOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF8DBC0)
+#define MIHOYO_SDK_PROTOCOLMANAGER_NATIVEPROTOCOL___C__TRYSHOWLAUNCHERPROTOCOLCOMPLIANCE_B__13_0_OFFSET UNITYSDK_OFFSET(0x1DF8DBD0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolManager_NativeProtocol___c_TypeDefinitionIndex = 8053;
+	inline static constexpr unsigned int ProtocolManager_NativeProtocol___c_TypeDefinitionIndex = 8096;
 
 	class ProtocolManager_NativeProtocol___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1B0D0);
-		}
-
 		static ::MiHoYo::SDK::AccountPlatformPlugin_MessageHandler** StaticGet___9__13_0()
 		{
-			return (::MiHoYo::SDK::AccountPlatformPlugin_MessageHandler**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x1B0D8);
+			return (::MiHoYo::SDK::AccountPlatformPlugin_MessageHandler**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xE2C0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xE2C8);
 		}
 
 		static ::System::Void _cctor()

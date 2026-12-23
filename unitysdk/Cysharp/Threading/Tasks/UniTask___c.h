@@ -4,20 +4,20 @@
 #include "unitysdk/Cysharp/Threading/Tasks/UniTask.h"
 namespace System { class Object; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203F5FA0)
-#define CYSHARP_THREADING_TASKS_UNITASK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203F5FE0)
-#define CYSHARP_THREADING_TASKS_UNITASK___C___CCTOR_B__201_0_OFFSET UNITYSDK_OFFSET(0x203F5FF0)
+#define CYSHARP_THREADING_TASKS_UNITASK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212EEE30)
+#define CYSHARP_THREADING_TASKS_UNITASK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212EEE60)
+#define CYSHARP_THREADING_TASKS_UNITASK___C___CCTOR_B__201_0_OFFSET UNITYSDK_OFFSET(0x212EEE70)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask___c_TypeDefinitionIndex = 39265;
+	inline static constexpr unsigned int UniTask___c_TypeDefinitionIndex = 39924;
 
 	class UniTask___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x39E40);
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xECC0);
 		}
 
 		static ::System::Void _cctor()

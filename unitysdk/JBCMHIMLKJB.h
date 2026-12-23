@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define JBCMHIMLKJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD536F0)
+#define JBCMHIMLKJB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBCC640)
 
-inline static constexpr unsigned int JBCMHIMLKJB_TypeDefinitionIndex = 43783;
+inline static constexpr unsigned int JBCMHIMLKJB_TypeDefinitionIndex = 44439;
 
 	class JBCMHIMLKJB : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

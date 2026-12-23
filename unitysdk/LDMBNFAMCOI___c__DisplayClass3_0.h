@@ -4,10 +4,10 @@
 class ECNEEKNHIOE;
 namespace RPG::GameCore { class GameEntity; }
 
-#define LDMBNFAMCOI___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBED39C0)
-#define LDMBNFAMCOI___C__DISPLAYCLASS3_0__REMOVEENEMY_B__0_OFFSET UNITYSDK_OFFSET(0xBED3BF0)
+#define LDMBNFAMCOI___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC620AF0)
+#define LDMBNFAMCOI___C__DISPLAYCLASS3_0__REMOVEENEMY_B__0_OFFSET UNITYSDK_OFFSET(0xC620D20)
 
-inline static constexpr unsigned int LDMBNFAMCOI___c__DisplayClass3_0_TypeDefinitionIndex = 83783;
+inline static constexpr unsigned int LDMBNFAMCOI___c__DisplayClass3_0_TypeDefinitionIndex = 85710;
 
 	class LDMBNFAMCOI___c__DisplayClass3_0 : public ::System::Object
 	{

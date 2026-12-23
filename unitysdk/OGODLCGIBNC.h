@@ -6,22 +6,22 @@
 class FCOEMCEDLNL;
 class OGODLCGIBNC;
 
-#define OGODLCGIBNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E47A230)
-#define OGODLCGIBNC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E479F10)
+#define OGODLCGIBNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3110E0)
+#define OGODLCGIBNC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F310DC0)
 
-inline static constexpr unsigned int OGODLCGIBNC_TypeDefinitionIndex = 14554;
+inline static constexpr unsigned int OGODLCGIBNC_TypeDefinitionIndex = 14920;
 
 	class OGODLCGIBNC : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Single>* KHDOMCOJDMI; // 0x10
-		::Il2CppArray<::System::Single>* KBHANONLIKP; // 0x18
-		::RPG::Client::TextID OENAMINOLLF; // 0x20
-		::System::Boolean IFHBHIHHFBM; // 0x30
+		::Il2CppArray<::System::Single>* KBHANONLIKP; // 0x10
+		::Il2CppArray<::System::Single>* KHDOMCOJDMI; // 0x18
+		::System::Boolean IFHBHIHHFBM; // 0x20
 		::System::Byte _padding0[0x3];
-		::EOCNNALBNJD GMPGDEINODK; // 0x34
-		::System::Int32 GBANBJFKIJL; // 0x38
-		::System::UInt32 AOBEAMFDGGC; // 0x3C
+		::System::Int32 GBANBJFKIJL; // 0x24
+		::System::UInt32 AOBEAMFDGGC; // 0x28
+		::EOCNNALBNJD GMPGDEINODK; // 0x2C
+		::RPG::Client::TextID OENAMINOLLF; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OGODLCGIBNC_CTOR_OFFSET))(this);

@@ -4,18 +4,18 @@
 class JOCIBBFJPMP;
 namespace System { class Object; }
 
-#define JOCIBBFJPMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FACD3D0)
-#define JOCIBBFJPMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FACD410)
-#define JOCIBBFJPMP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FACD420)
+#define JOCIBBFJPMP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209A83F0)
+#define JOCIBBFJPMP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209A8430)
+#define JOCIBBFJPMP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x209A8440)
 
-inline static constexpr unsigned int JOCIBBFJPMP___c_TypeDefinitionIndex = 25650;
+inline static constexpr unsigned int JOCIBBFJPMP___c_TypeDefinitionIndex = 26308;
 
 	class JOCIBBFJPMP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57730);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57060);
 		}
 
 		static ::System::Void _cctor()

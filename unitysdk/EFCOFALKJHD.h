@@ -5,9 +5,9 @@
 class AENHJIPFJPA;
 class KJBFNECBPPK;
 
-#define EFCOFALKJHD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x14809980)
+#define EFCOFALKJHD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x162E2BB0)
 
-inline static constexpr unsigned int EFCOFALKJHD_TypeDefinitionIndex = 77824;
+inline static constexpr unsigned int EFCOFALKJHD_TypeDefinitionIndex = 79068;
 
 	class EFCOFALKJHD : public ::System::Object
 	{

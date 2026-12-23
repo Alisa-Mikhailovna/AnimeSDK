@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define CRIWARE_CRIATOMEX3DSOURCE_CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF59D0)
+#define CRIWARE_CRIATOMEX3DSOURCE_CONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFB010)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx3dSource_Config_TypeDefinitionIndex = 40987;
+	inline static constexpr unsigned int CriAtomEx3dSource_Config_TypeDefinitionIndex = 41645;
 
 	struct alignas(4) CriAtomEx3dSource_Config
 	{

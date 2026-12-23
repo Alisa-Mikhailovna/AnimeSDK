@@ -5,10 +5,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class EDKEDOENAKO;
 
-#define JKFJOFFAFCG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA43DB0)
-#define JKFJOFFAFCG_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xBA43B50)
+#define JKFJOFFAFCG_CTOR_OFFSET UNITYSDK_OFFSET(0xC130A70)
+#define JKFJOFFAFCG_KHJNHDOJDDP_OFFSET UNITYSDK_OFFSET(0xC130810)
 
-inline static constexpr unsigned int JKFJOFFAFCG_TypeDefinitionIndex = 65325;
+inline static constexpr unsigned int JKFJOFFAFCG_TypeDefinitionIndex = 66509;
 
 	class JKFJOFFAFCG : public ::System::Object
 	{

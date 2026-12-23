@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/HGEAGNCENFG_IBHDBBFKKNP.h"
-#include "unitysdk/HGEAGNCENFG_KJKFDMILFAC.h"
+#include "unitysdk/HGEAGNCENFG_FLKOMLODCNN.h"
+#include "unitysdk/HGEAGNCENFG_PDFDLEDCCDK.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 #include "unitysdk/UnityEngine/Playables/FrameData.h"
 #include "unitysdk/UnityEngine/Playables/Playable.h"
@@ -11,30 +11,30 @@ class HGEAGNCENFG;
 namespace System { class Object; }
 namespace UnityEngine { class GameObject; }
 
-#define HGEAGNCENFG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16BDE360)
-#define HGEAGNCENFG_CTOR_OFFSET UNITYSDK_OFFSET(0x16BDE8F0)
-#define HGEAGNCENFG_ONBEHAVIOURPAUSE_OFFSET UNITYSDK_OFFSET(0x16BDE5F0)
-#define HGEAGNCENFG_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0x16BDE510)
-#define HGEAGNCENFG_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x16BDE790)
-#define HGEAGNCENFG_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x16BDE810)
-#define HGEAGNCENFG_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x16BDE6A0)
+#define HGEAGNCENFG_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x177524B0)
+#define HGEAGNCENFG_CTOR_OFFSET UNITYSDK_OFFSET(0x17752A40)
+#define HGEAGNCENFG_ONBEHAVIOURPAUSE_OFFSET UNITYSDK_OFFSET(0x17752740)
+#define HGEAGNCENFG_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0x17752660)
+#define HGEAGNCENFG_ONGRAPHSTART_OFFSET UNITYSDK_OFFSET(0x177528E0)
+#define HGEAGNCENFG_ONPLAYABLEDESTROY_OFFSET UNITYSDK_OFFSET(0x17752960)
+#define HGEAGNCENFG_PROCESSFRAME_OFFSET UNITYSDK_OFFSET(0x177527F0)
 
-inline static constexpr unsigned int HGEAGNCENFG_TypeDefinitionIndex = 48764;
+inline static constexpr unsigned int HGEAGNCENFG_TypeDefinitionIndex = 49613;
 
 	class HGEAGNCENFG : public ::UnityEngine::Playables::PlayableBehaviour
 	{
 	public:
 		::UnityEngine::GameObject* ICIMIPJLMJJ; // 0x10
-		::HGEAGNCENFG_IBHDBBFKKNP PHNPJJCOPKO; // 0x18
-		::HGEAGNCENFG_KJKFDMILFAC KOOMFLNHMHL; // 0x1C
+		::HGEAGNCENFG_FLKOMLODCNN KOOMFLNHMHL; // 0x18
+		::HGEAGNCENFG_PDFDLEDCCDK PHNPJJCOPKO; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HGEAGNCENFG_CTOR_OFFSET))(this);
 		}
 
-		static ::UnityEngine::Playables::ScriptPlayable_1<::HGEAGNCENFG*> BPLPBPMEODA(::UnityEngine::Playables::PlayableGraph a1, ::UnityEngine::GameObject* a2, ::HGEAGNCENFG_KJKFDMILFAC a3)
+		static ::UnityEngine::Playables::ScriptPlayable_1<::HGEAGNCENFG*> BPLPBPMEODA(::UnityEngine::Playables::PlayableGraph a1, ::UnityEngine::GameObject* a2, ::HGEAGNCENFG_FLKOMLODCNN a3)
 		{
-			return ((::UnityEngine::Playables::ScriptPlayable_1<::HGEAGNCENFG*>(*)(::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::HGEAGNCENFG_KJKFDMILFAC))((::PBYTE)hIl2Cpp + HGEAGNCENFG_BPLPBPMEODA_OFFSET))(a1, a2, a3);
+			return ((::UnityEngine::Playables::ScriptPlayable_1<::HGEAGNCENFG*>(*)(::UnityEngine::Playables::PlayableGraph, ::UnityEngine::GameObject*, ::HGEAGNCENFG_FLKOMLODCNN))((::PBYTE)hIl2Cpp + HGEAGNCENFG_BPLPBPMEODA_OFFSET))(a1, a2, a3);
 		}
 
 		::System::Void OnBehaviourPlay(::UnityEngine::Playables::Playable a1, ::UnityEngine::Playables::FrameData a2)

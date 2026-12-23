@@ -5,9 +5,9 @@ class HLJNBBHKKMI;
 class JMHHBMNIJJB;
 class LGFMGCDDBGM;
 
-#define BBGEINHCEEC_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0x16D0CDD0)
+#define BBGEINHCEEC_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0x1796A6B0)
 
-inline static constexpr unsigned int BBGEINHCEEC_TypeDefinitionIndex = 79917;
+inline static constexpr unsigned int BBGEINHCEEC_TypeDefinitionIndex = 81498;
 
 	class BBGEINHCEEC : public ::System::Object
 	{

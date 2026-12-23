@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AudioStateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AUDIOSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E629980)
-#define RPG_GAMECORE_AUDIOSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E629020)
+#define RPG_GAMECORE_AUDIOSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C4370)
+#define RPG_GAMECORE_AUDIOSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4C3A10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AudioStateConfig_TypeDefinitionIndex = 16547;
+	inline static constexpr unsigned int AudioStateConfig_TypeDefinitionIndex = 16978;
 
 	class AudioStateConfig : public ::RPG::GameCore::JsonConfig
 	{

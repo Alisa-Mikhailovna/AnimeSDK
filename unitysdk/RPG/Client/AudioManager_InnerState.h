@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudioManager_InnerState_TypeDefinitionIndex = 61008;
+	inline static constexpr unsigned int AudioManager_InnerState_TypeDefinitionIndex = 62145;
 
 	enum class AudioManager_InnerState : ::System::Int32
 	{

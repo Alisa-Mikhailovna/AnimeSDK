@@ -7,20 +7,20 @@ class LEMHHFCGFFH;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LHHOJMMEEBH_AMLBGOFAJKA_OFFSET UNITYSDK_OFFSET(0xBF4B620)
-#define LHHOJMMEEBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF4BF80)
-#define LHHOJMMEEBH_DHLBOBFAACE_OFFSET UNITYSDK_OFFSET(0xBF4B2D0)
-#define LHHOJMMEEBH_LDGOLILCBMI_OFFSET UNITYSDK_OFFSET(0xBF4B570)
-#define LHHOJMMEEBH_MNGLDJAECFP_OFFSET UNITYSDK_OFFSET(0xBF4BD30)
+#define LHHOJMMEEBH_AMLBGOFAJKA_OFFSET UNITYSDK_OFFSET(0xC6AA2B0)
+#define LHHOJMMEEBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC6AAC10)
+#define LHHOJMMEEBH_DHLBOBFAACE_OFFSET UNITYSDK_OFFSET(0xC6A9F60)
+#define LHHOJMMEEBH_LDGOLILCBMI_OFFSET UNITYSDK_OFFSET(0xC6AA200)
+#define LHHOJMMEEBH_MNGLDJAECFP_OFFSET UNITYSDK_OFFSET(0xC6AA9C0)
 
-inline static constexpr unsigned int LHHOJMMEEBH_TypeDefinitionIndex = 75049;
+inline static constexpr unsigned int LHHOJMMEEBH_TypeDefinitionIndex = 76275;
 
 	class LHHOJMMEEBH : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::Client::UISymbolFilterType, ::LEMHHFCGFFH*>** StaticGet_LNPAHCPDHPD()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::Client::UISymbolFilterType, ::LEMHHFCGFFH*>**)UnitySDK::FromName("", "LHHOJMMEEBH")->GetStaticField(0x5F290);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::Client::UISymbolFilterType, ::LEMHHFCGFFH*>**)UnitySDK::FromName("", "LHHOJMMEEBH")->GetStaticField(0x699D0);
 		}
 
 		static ::System::Void _cctor()

@@ -11,20 +11,20 @@ namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NELIBIOBALA_BIMBNNOLKEM_OFFSET UNITYSDK_OFFSET(0xC44B9B0)
-#define NELIBIOBALA_CTOR_OFFSET UNITYSDK_OFFSET(0xC44B260)
-#define NELIBIOBALA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xC44B660)
-#define NELIBIOBALA_FILTER_OFFSET UNITYSDK_OFFSET(0xC44B560)
-#define NELIBIOBALA_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xC44B3D0)
+#define NELIBIOBALA_BIMBNNOLKEM_OFFSET UNITYSDK_OFFSET(0xCBEE730)
+#define NELIBIOBALA_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEDFC0)
+#define NELIBIOBALA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xCBEE3E0)
+#define NELIBIOBALA_FILTER_OFFSET UNITYSDK_OFFSET(0xCBEE2C0)
+#define NELIBIOBALA_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xCBEE130)
 
-inline static constexpr unsigned int NELIBIOBALA_TypeDefinitionIndex = 80026;
+inline static constexpr unsigned int NELIBIOBALA_TypeDefinitionIndex = 81607;
 
 	class NELIBIOBALA
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::ComicDessert::PressBehaviour, ::MGKEKBAKMPK*>* DCNEHLOAIJD; // 0x28
+		::HLJNBBHKKMI* PDENFEFCAGN; // 0x28
 		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x30
-		::HLJNBBHKKMI* PDENFEFCAGN; // 0x38
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::ComicDessert::PressBehaviour, ::MGKEKBAKMPK*>* DCNEHLOAIJD; // 0x38
 		::System::Void _ctor(::MJAOHLLPLGK* a1, ::HLJNBBHKKMI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::MJAOHLLPLGK*, ::HLJNBBHKKMI*))((::PBYTE)hIl2Cpp + NELIBIOBALA_CTOR_OFFSET))(this, a1, a2);

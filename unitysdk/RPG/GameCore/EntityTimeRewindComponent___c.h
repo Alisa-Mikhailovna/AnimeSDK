@@ -6,25 +6,25 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 
-#define RPG_GAMECORE_ENTITYTIMEREWINDCOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF0FC930)
-#define RPG_GAMECORE_ENTITYTIMEREWINDCOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF0FC970)
-#define RPG_GAMECORE_ENTITYTIMEREWINDCOMPONENT___C__MANUALSNAPLOOPREWINDRATIO_B__269_0_OFFSET UNITYSDK_OFFSET(0xF0FC980)
+#define RPG_GAMECORE_ENTITYTIMEREWINDCOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFAF6640)
+#define RPG_GAMECORE_ENTITYTIMEREWINDCOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFAF6680)
+#define RPG_GAMECORE_ENTITYTIMEREWINDCOMPONENT___C__MANUALSNAPLOOPREWINDRATIO_B__269_0_OFFSET UNITYSDK_OFFSET(0xFAF6690)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityTimeRewindComponent___c_TypeDefinitionIndex = 58699;
+	inline static constexpr unsigned int EntityTimeRewindComponent___c_TypeDefinitionIndex = 59830;
 
 	class EntityTimeRewindComponent___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x6CAD0);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x69FA0);
 		}
 
 		static ::System::Action_2<::RPG::GameCore::EntityTimeRewindComponent*, ::System::Action*>** StaticGet___9__269_0()
 		{
-			return (::System::Action_2<::RPG::GameCore::EntityTimeRewindComponent*, ::System::Action*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x6CAD8);
+			return (::System::Action_2<::RPG::GameCore::EntityTimeRewindComponent*, ::System::Action*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x69FA8);
 		}
 
 		static ::System::Void _cctor()

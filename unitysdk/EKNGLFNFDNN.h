@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define EKNGLFNFDNN_CTOR_OFFSET UNITYSDK_OFFSET(0x16457D20)
+#define EKNGLFNFDNN_CTOR_OFFSET UNITYSDK_OFFSET(0x16F1AD70)
 
-inline static constexpr unsigned int EKNGLFNFDNN_TypeDefinitionIndex = 72208;
+inline static constexpr unsigned int EKNGLFNFDNN_TypeDefinitionIndex = 73421;
 
 	class EKNGLFNFDNN : public ::System::Attribute
 	{

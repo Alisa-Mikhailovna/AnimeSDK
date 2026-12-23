@@ -9,13 +9,13 @@ namespace RPG::GameCore { class ChenLingBattleAbility_Split; }
 namespace RPG::GameCore { class ChenLingBattleAirMotionConfig; }
 namespace RPG::GameCore { class ChenLingBattleEffectConfig; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SPLIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E792560)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SPLIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E792570)
-#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SPLIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E792510)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SPLIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6411B0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SPLIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6411C0)
+#define RPG_GAMECORE_CHENLINGBATTLEABILITY_SPLIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F641160)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAbility_Split_TypeDefinitionIndex = 15904;
+	inline static constexpr unsigned int ChenLingBattleAbility_Split_TypeDefinitionIndex = 16274;
 
 	class ChenLingBattleAbility_Split : public ::RPG::GameCore::BaseChenLingBattleAbilityNodeConfig
 	{

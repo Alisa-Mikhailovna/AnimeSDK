@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define DYNAMICSCALEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x13458190)
+#define DYNAMICSCALEOBJECT_CTOR_OFFSET UNITYSDK_OFFSET(0x144FA0C0)
 
-inline static constexpr unsigned int DynamicScaleObject_TypeDefinitionIndex = 48370;
+inline static constexpr unsigned int DynamicScaleObject_TypeDefinitionIndex = 49216;
 
 	class DynamicScaleObject : public ::UnityEngine::MonoBehaviour
 	{

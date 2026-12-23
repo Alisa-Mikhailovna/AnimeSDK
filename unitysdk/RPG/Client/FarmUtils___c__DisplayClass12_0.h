@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class ItemConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD8402D0)
-#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS12_0__ISDROPPINGONEOF_B__0_OFFSET UNITYSDK_OFFSET(0xD840300)
+#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE1D80D0)
+#define RPG_CLIENT_FARMUTILS___C__DISPLAYCLASS12_0__ISDROPPINGONEOF_B__0_OFFSET UNITYSDK_OFFSET(0xE1D8100)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FarmUtils___c__DisplayClass12_0_TypeDefinitionIndex = 65429;
+	inline static constexpr unsigned int FarmUtils___c__DisplayClass12_0_TypeDefinitionIndex = 66617;
 
 	class FarmUtils___c__DisplayClass12_0 : public ::System::Object
 	{

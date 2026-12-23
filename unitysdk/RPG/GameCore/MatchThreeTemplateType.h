@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeTemplateType_TypeDefinitionIndex = 11984;
+	inline static constexpr unsigned int MatchThreeTemplateType_TypeDefinitionIndex = 12347;
 
 	enum class MatchThreeTemplateType : ::System::Int32
 	{

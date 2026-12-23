@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TimeRewindSetSpecularMat; }
 
-#define JAJFNLAPNGE_CTOR_OFFSET UNITYSDK_OFFSET(0xB88C340)
-#define JAJFNLAPNGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB88C370)
+#define JAJFNLAPNGE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF615F0)
+#define JAJFNLAPNGE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF61620)
 
-inline static constexpr unsigned int JAJFNLAPNGE_TypeDefinitionIndex = 54567;
+inline static constexpr unsigned int JAJFNLAPNGE_TypeDefinitionIndex = 55696;
 
 	class JAJFNLAPNGE
 	{

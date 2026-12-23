@@ -4,10 +4,10 @@
 class GMGDNAPALCA;
 namespace RPG::Client::ActivityMarble { class MarblePVPMatchContext; }
 
-#define GMGDNAPALCA___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16A539A0)
-#define GMGDNAPALCA___C__DISPLAYCLASS15_0__OPENMATCHPAGE_B__0_OFFSET UNITYSDK_OFFSET(0x16A539B0)
+#define GMGDNAPALCA___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17570BD0)
+#define GMGDNAPALCA___C__DISPLAYCLASS15_0__OPENMATCHPAGE_B__0_OFFSET UNITYSDK_OFFSET(0x17570BE0)
 
-inline static constexpr unsigned int GMGDNAPALCA___c__DisplayClass15_0_TypeDefinitionIndex = 78324;
+inline static constexpr unsigned int GMGDNAPALCA___c__DisplayClass15_0_TypeDefinitionIndex = 79569;
 
 	class GMGDNAPALCA___c__DisplayClass15_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PatrolType_TypeDefinitionIndex = 15737;
+	inline static constexpr unsigned int PatrolType_TypeDefinitionIndex = 16107;
 
 	enum class PatrolType : ::System::Int32
 	{

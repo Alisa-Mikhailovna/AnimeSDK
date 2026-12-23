@@ -7,34 +7,34 @@ namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraBattleRunOut; }
 namespace System { class Action; }
 
-#define LMIBAPMLJND_CTOR_OFFSET UNITYSDK_OFFSET(0xC023960)
-#define LMIBAPMLJND_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0xC024580)
-#define LMIBAPMLJND_FCOJOHCNHMP_OFFSET UNITYSDK_OFFSET(0xC0249F0)
-#define LMIBAPMLJND_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xC024A40)
-#define LMIBAPMLJND_KLJGMNELENC_OFFSET UNITYSDK_OFFSET(0xC023C30)
-#define LMIBAPMLJND_LOCLIGNNNKO_OFFSET UNITYSDK_OFFSET(0xC024200)
-#define LMIBAPMLJND_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC023B90)
-#define LMIBAPMLJND_SET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xC024A50)
+#define LMIBAPMLJND_CTOR_OFFSET UNITYSDK_OFFSET(0xC790320)
+#define LMIBAPMLJND_DFFCHNLKELO_OFFSET UNITYSDK_OFFSET(0xC790F40)
+#define LMIBAPMLJND_FCOJOHCNHMP_OFFSET UNITYSDK_OFFSET(0xC7913B0)
+#define LMIBAPMLJND_GET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xC791400)
+#define LMIBAPMLJND_KLJGMNELENC_OFFSET UNITYSDK_OFFSET(0xC7905F0)
+#define LMIBAPMLJND_LOCLIGNNNKO_OFFSET UNITYSDK_OFFSET(0xC790BC0)
+#define LMIBAPMLJND_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0xC790550)
+#define LMIBAPMLJND_SET_ISFINISHED_OFFSET UNITYSDK_OFFSET(0xC791410)
 
-inline static constexpr unsigned int LMIBAPMLJND_TypeDefinitionIndex = 81176;
+inline static constexpr unsigned int LMIBAPMLJND_TypeDefinitionIndex = 83081;
 
 	class LMIBAPMLJND : public ::System::Object
 	{
 	public:
-		::System::Action* MECKBKLEHAN; // 0x10
-		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* NHNHKBJJKPP; // 0x18
-		::UnityEngine::Vector3 AHDEBHBGBCM; // 0x20
-		::System::Boolean _IsFinished_k__BackingField; // 0x2C
-		::System::Byte _padding0[0x3];
-		::System::Single CGKGMIEKCFK; // 0x30
-		::System::Single BNKPEFBBIDI; // 0x34
-		::LMIBAPMLJND_RunOutStage PMCOAFPCDFM; // 0x38
-		::System::Single FOMCKBAHCFM; // 0x3C
-		::System::Single DKOFFPPGEFI; // 0x40
-		::System::Single HDKHGKNBPBN; // 0x44
+		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* NHNHKBJJKPP; // 0x10
+		::System::Action* MECKBKLEHAN; // 0x18
+		::System::Single MOEGDGLAJOC; // 0x20
+		::LMIBAPMLJND_RunOutStage PMCOAFPCDFM; // 0x24
+		::System::Single CGKGMIEKCFK; // 0x28
+		::System::Single BNKPEFBBIDI; // 0x2C
+		::System::Single DKOFFPPGEFI; // 0x30
+		::System::Single HDKHGKNBPBN; // 0x34
+		::System::Single ANIPBKCEANB; // 0x38
+		::UnityEngine::Vector3 AHDEBHBGBCM; // 0x3C
 		::System::UInt32 NJFKHPIHDEF; // 0x48
-		::System::Single ANIPBKCEANB; // 0x4C
-		::System::Single MOEGDGLAJOC; // 0x50
+		::System::Boolean _IsFinished_k__BackingField; // 0x4C
+		::System::Byte _padding0[0x3];
+		::System::Single FOMCKBAHCFM; // 0x50
 		::System::Void _ctor(::RPG::GameCore::ChimeraBattleRunOut* a1, ::System::UInt32 a2, ::System::Int32 a3, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard* a4, ::System::Action* a5)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ChimeraBattleRunOut*, ::System::UInt32, ::System::Int32, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard*, ::System::Action*))((::PBYTE)hIl2Cpp + LMIBAPMLJND_CTOR_OFFSET))(this, a1, a2, a3, a4, a5);

@@ -4,18 +4,18 @@
 class IEOGEDFAELP;
 namespace System { class Object; }
 
-#define IEOGEDFAELP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F95EEE0)
-#define IEOGEDFAELP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95EF20)
-#define IEOGEDFAELP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F95EF30)
+#define IEOGEDFAELP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20834950)
+#define IEOGEDFAELP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20834990)
+#define IEOGEDFAELP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x208349A0)
 
-inline static constexpr unsigned int IEOGEDFAELP___c_TypeDefinitionIndex = 29341;
+inline static constexpr unsigned int IEOGEDFAELP___c_TypeDefinitionIndex = 30101;
 
 	class IEOGEDFAELP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47460);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F320);
 		}
 
 		static ::System::Void _cctor()

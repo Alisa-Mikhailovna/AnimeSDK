@@ -6,18 +6,18 @@ class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatTaskConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ENPEGNGIAEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7780E0)
-#define ENPEGNGIAEI_FAPNDMMBKLN_OFFSET UNITYSDK_OFFSET(0x1D788630)
-#define ENPEGNGIAEI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1D778690)
-#define ENPEGNGIAEI_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D778350)
+#define ENPEGNGIAEI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BB140)
+#define ENPEGNGIAEI_FAPNDMMBKLN_OFFSET UNITYSDK_OFFSET(0x1E5CB620)
+#define ENPEGNGIAEI_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0x1E5BB6F0)
+#define ENPEGNGIAEI_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E5BB3B0)
 
-inline static constexpr unsigned int ENPEGNGIAEI_TypeDefinitionIndex = 37265;
+inline static constexpr unsigned int ENPEGNGIAEI_TypeDefinitionIndex = 37925;
 
 	class ENPEGNGIAEI : public ::AJBKGPOEBFG
 	{
 	public:
-		::System::Collections::Generic::List_1<::AJBKGPOEBFG*>* IFMDBDJCCCI; // 0x18
-		::Il2CppArray<::RPG::GameCore::DiceCombatTaskConfig*>* DNJLAHPLLFB; // 0x20
+		::Il2CppArray<::RPG::GameCore::DiceCombatTaskConfig*>* DNJLAHPLLFB; // 0x18
+		::System::Collections::Generic::List_1<::AJBKGPOEBFG*>* IFMDBDJCCCI; // 0x20
 		::System::Void _ctor(::Il2CppArray<::RPG::GameCore::DiceCombatTaskConfig*>* a1, ::EGDGOMKKEJI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::RPG::GameCore::DiceCombatTaskConfig*>*, ::EGDGOMKKEJI*))((::PBYTE)hIl2Cpp + ENPEGNGIAEI_CTOR_OFFSET))(this, a1, a2);

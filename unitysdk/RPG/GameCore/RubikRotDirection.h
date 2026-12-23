@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RubikRotDirection_TypeDefinitionIndex = 10512;
+	inline static constexpr unsigned int RubikRotDirection_TypeDefinitionIndex = 10803;
 
 	enum class RubikRotDirection : ::System::Int32
 	{

@@ -13,28 +13,29 @@ namespace RPG::GameCore { class MazeBuffRow; }
 namespace RPG::GameCore { class RogueMagicScepterRow; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ROGUEMAGICSCEPTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC1F610)
-#define RPG_GAMECORE_ROGUEMAGICSCEPTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC1F200)
-#define RPG_GAMECORE_ROGUEMAGICSCEPTERROW_GETMAZEBUFF_OFFSET UNITYSDK_OFFSET(0x1EC1F620)
+#define RPG_GAMECORE_ROGUEMAGICSCEPTERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC67B0)
+#define RPG_GAMECORE_ROGUEMAGICSCEPTERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAC63A0)
+#define RPG_GAMECORE_ROGUEMAGICSCEPTERROW_GETMAZEBUFF_OFFSET UNITYSDK_OFFSET(0x1FAC67C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicScepterRow_TypeDefinitionIndex = 15036;
+	inline static constexpr unsigned int RogueMagicScepterRow_TypeDefinitionIndex = 15404;
 
 	class RogueMagicScepterRow : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::RogueMagicMountType, ::System::UInt32>* TrenchCount; // 0x10
-		::Il2CppArray<::RPG::GameCore::RogueMagicEffectType>* EffectTypeList; // 0x18
-		::Il2CppArray<::HADNKOIDKKF*>* LockMagicUnit; // 0x20
-		::RPG::GameCore::RogueMagicStyleType StyleType; // 0x28
-		::RPG::GameCore::RogueMagicScepterFuncType FuncType; // 0x2C
-		::RPG::GameCore::FixPoint ScepterBasicPower; // 0x30
-		::RPG::GameCore::RogueMagicRangeType LimitRangeType; // 0x38
+		::Il2CppArray<::HADNKOIDKKF*>* LockMagicUnit; // 0x18
+		::Il2CppArray<::RPG::GameCore::RogueMagicEffectType>* EffectTypeList; // 0x20
+		::RPG::GameCore::RogueMagicRangeType LimitRangeType; // 0x28
+		::System::UInt32 StaffMazeBuffID; // 0x2C
+		::RPG::GameCore::RogueMagicScepterFuncType FuncType; // 0x30
+		::RPG::GameCore::RogueMagicStyleType StyleType; // 0x34
+		::System::UInt32 ScepterLevel; // 0x38
 		::System::UInt32 UnlockID; // 0x3C
-		::System::UInt32 ScepterLevel; // 0x40
-		::System::UInt32 ScepterID; // 0x44
-		::System::UInt32 StaffMazeBuffID; // 0x48
+		::System::UInt32 ScepterID; // 0x40
+		::System::Byte _padding0[0x4];
+		::RPG::GameCore::FixPoint ScepterBasicPower; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEMAGICSCEPTERROW_CTOR_OFFSET))(this);

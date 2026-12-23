@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AIFollowMode_TypeDefinitionIndex = 25076;
+	inline static constexpr unsigned int AIFollowMode_TypeDefinitionIndex = 25732;
 
 	enum class AIFollowMode : ::System::Int32
 	{

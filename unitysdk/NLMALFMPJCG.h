@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerSoundHit; }
 
-#define NLMALFMPJCG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5596B0)
-#define NLMALFMPJCG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5596E0)
+#define NLMALFMPJCG_CTOR_OFFSET UNITYSDK_OFFSET(0xCD0D970)
+#define NLMALFMPJCG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD0D9A0)
 
-inline static constexpr unsigned int NLMALFMPJCG_TypeDefinitionIndex = 57689;
+inline static constexpr unsigned int NLMALFMPJCG_TypeDefinitionIndex = 58820;
 
 	class NLMALFMPJCG
 	{

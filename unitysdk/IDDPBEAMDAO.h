@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IDDPBEAMDAO_TypeDefinitionIndex = 25857;
+inline static constexpr unsigned int IDDPBEAMDAO_TypeDefinitionIndex = 26515;
 
 	enum class IDDPBEAMDAO : ::System::Int32
 	{

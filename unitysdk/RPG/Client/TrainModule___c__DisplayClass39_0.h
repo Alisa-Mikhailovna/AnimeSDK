@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 class NHECDKIDHDB;
 
-#define RPG_CLIENT_TRAINMODULE___C__DISPLAYCLASS39_0_CTOR_OFFSET UNITYSDK_OFFSET(0xED2FB90)
-#define RPG_CLIENT_TRAINMODULE___C__DISPLAYCLASS39_0___ADDTRAINVISITOR_B__0_OFFSET UNITYSDK_OFFSET(0xED30580)
-#define RPG_CLIENT_TRAINMODULE___C__DISPLAYCLASS39_0___ADDTRAINVISITOR_B__1_OFFSET UNITYSDK_OFFSET(0xED305B0)
+#define RPG_CLIENT_TRAINMODULE___C__DISPLAYCLASS39_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF7286F0)
+#define RPG_CLIENT_TRAINMODULE___C__DISPLAYCLASS39_0___ADDTRAINVISITOR_B__0_OFFSET UNITYSDK_OFFSET(0xF7290E0)
+#define RPG_CLIENT_TRAINMODULE___C__DISPLAYCLASS39_0___ADDTRAINVISITOR_B__1_OFFSET UNITYSDK_OFFSET(0xF729110)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrainModule___c__DisplayClass39_0_TypeDefinitionIndex = 70103;
+	inline static constexpr unsigned int TrainModule___c__DisplayClass39_0_TypeDefinitionIndex = 71305;
 
 	class TrainModule___c__DisplayClass39_0 : public ::System::Object
 	{
 	public:
-		::System::UInt32 behaviorID; // 0x10
-		::System::UInt32 visitorID; // 0x14
+		::System::UInt32 visitorID; // 0x10
+		::System::UInt32 behaviorID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_TRAINMODULE___C__DISPLAYCLASS39_0_CTOR_OFFSET))(this);

@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/AnimationClipMotionParams.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ANIMATIONCLIPMOTIONPARAMGROUP_CHNFHCIFPAH_OFFSET UNITYSDK_OFFSET(0xED020)
+#define RPG_CLIENT_ANIMATIONCLIPMOTIONPARAMGROUP_CHNFHCIFPAH_OFFSET UNITYSDK_OFFSET(0xF2250)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AnimationClipMotionParamGroup_TypeDefinitionIndex = 75371;
+	inline static constexpr unsigned int AnimationClipMotionParamGroup_TypeDefinitionIndex = 76605;
 
 	struct alignas(8) AnimationClipMotionParamGroup
 	{

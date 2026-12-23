@@ -3,7 +3,7 @@
 #include "unitysdk/System/Threading/WaitHandle.h"
 namespace Microsoft::Win32::SafeHandles { class SafeProcessHandle; }
 
-#define SYSTEM_DIAGNOSTICS_PROCESSWAITHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x202BB1D0)
+#define SYSTEM_DIAGNOSTICS_PROCESSWAITHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x211B6290)
 
 namespace System::Diagnostics
 {

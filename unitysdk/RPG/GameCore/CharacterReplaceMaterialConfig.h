@@ -8,12 +8,12 @@ namespace RPG::GameCore { class CharacterReplaceMaterialRenderList; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHARACTERREPLACEMATERIALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E788E80)
-#define RPG_GAMECORE_CHARACTERREPLACEMATERIALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E788D30)
+#define RPG_GAMECORE_CHARACTERREPLACEMATERIALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6378B0)
+#define RPG_GAMECORE_CHARACTERREPLACEMATERIALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F637760)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterReplaceMaterialConfig_TypeDefinitionIndex = 17610;
+	inline static constexpr unsigned int CharacterReplaceMaterialConfig_TypeDefinitionIndex = 18230;
 
 	class CharacterReplaceMaterialConfig : public ::RPG::GameCore::JsonConfig
 	{

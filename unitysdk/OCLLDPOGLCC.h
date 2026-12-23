@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OCLLDPOGLCC_CTOR_OFFSET UNITYSDK_OFFSET(0xC674400)
+#define OCLLDPOGLCC_CTOR_OFFSET UNITYSDK_OFFSET(0xCE8D8B0)
 
-inline static constexpr unsigned int OCLLDPOGLCC_TypeDefinitionIndex = 74952;
+inline static constexpr unsigned int OCLLDPOGLCC_TypeDefinitionIndex = 76178;
 
 	class OCLLDPOGLCC : public ::System::Object
 	{

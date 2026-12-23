@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class PDPIHJEBAEC;
 
-#define MCGBNCFAFAL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAE6150)
-#define MCGBNCFAFAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE61B0)
+#define MCGBNCFAFAL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E936CB0)
+#define MCGBNCFAFAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936D10)
 
-inline static constexpr unsigned int MCGBNCFAFAL_TypeDefinitionIndex = 44353;
+inline static constexpr unsigned int MCGBNCFAFAL_TypeDefinitionIndex = 45011;
 
 	class MCGBNCFAFAL : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AliveStateMask_TypeDefinitionIndex = 10513;
+	inline static constexpr unsigned int AliveStateMask_TypeDefinitionIndex = 10804;
 
 	enum class AliveStateMask : ::System::UInt16
 	{

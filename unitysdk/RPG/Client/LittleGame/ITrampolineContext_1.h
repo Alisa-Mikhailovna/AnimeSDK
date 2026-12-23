@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ITrampolineContext_1_TypeDefinitionIndex = 43743;
+	inline static constexpr unsigned int ITrampolineContext_1_TypeDefinitionIndex = 44397;
 
 	template <typename T>
 	class ITrampolineContext_1

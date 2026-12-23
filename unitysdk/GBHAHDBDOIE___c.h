@@ -4,18 +4,18 @@
 class GBHAHDBDOIE;
 namespace System { class Object; }
 
-#define GBHAHDBDOIE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F718CE0)
-#define GBHAHDBDOIE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F718D20)
-#define GBHAHDBDOIE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F718D30)
+#define GBHAHDBDOIE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205EA760)
+#define GBHAHDBDOIE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205EA7A0)
+#define GBHAHDBDOIE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205EA7B0)
 
-inline static constexpr unsigned int GBHAHDBDOIE___c_TypeDefinitionIndex = 33886;
+inline static constexpr unsigned int GBHAHDBDOIE___c_TypeDefinitionIndex = 34644;
 
 	class GBHAHDBDOIE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55570);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61D60);
 		}
 
 		static ::System::Void _cctor()

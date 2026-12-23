@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEffectAutoLayoutScale; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CHGJJPLLGPM_CTOR_OFFSET UNITYSDK_OFFSET(0xD8B2180)
-#define CHGJJPLLGPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD8B21B0)
+#define CHGJJPLLGPM_CTOR_OFFSET UNITYSDK_OFFSET(0xE29F9E0)
+#define CHGJJPLLGPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE29FA10)
 
-inline static constexpr unsigned int CHGJJPLLGPM_TypeDefinitionIndex = 56679;
+inline static constexpr unsigned int CHGJJPLLGPM_TypeDefinitionIndex = 57808;
 
 	class CHGJJPLLGPM
 	{

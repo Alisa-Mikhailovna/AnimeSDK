@@ -4,9 +4,9 @@
 class DPEGLPPPAJJ;
 class LEFAKCMDGNB;
 
-#define LPNGKICCHIC_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xC086660)
+#define LPNGKICCHIC_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0xC83A320)
 
-inline static constexpr unsigned int LPNGKICCHIC_TypeDefinitionIndex = 69102;
+inline static constexpr unsigned int LPNGKICCHIC_TypeDefinitionIndex = 70303;
 
 	class LPNGKICCHIC : public ::System::Object
 	{

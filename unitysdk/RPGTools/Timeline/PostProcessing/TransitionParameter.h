@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_TRANSITIONPARAMETER_JIHKKHMEKLO_OFFSET UNITYSDK_OFFSET(0xF4078B0)
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_TRANSITIONPARAMETER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x1062A0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_TRANSITIONPARAMETER_JIHKKHMEKLO_OFFSET UNITYSDK_OFFSET(0xFDDD550)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_TRANSITIONPARAMETER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x10C1E0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int TransitionParameter_TypeDefinitionIndex = 49665;
+	inline static constexpr unsigned int TransitionParameter_TypeDefinitionIndex = 50527;
 
 	struct alignas(4) TransitionParameter
 	{

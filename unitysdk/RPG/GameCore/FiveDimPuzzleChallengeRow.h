@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimPuzzleChallengeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMPUZZLECHALLENGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E1080)
-#define RPG_GAMECORE_FIVEDIMPUZZLECHALLENGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8E09D0)
+#define RPG_GAMECORE_FIVEDIMPUZZLECHALLENGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F775B80)
+#define RPG_GAMECORE_FIVEDIMPUZZLECHALLENGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7754D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPuzzleChallengeRow_TypeDefinitionIndex = 14268;
+	inline static constexpr unsigned int FiveDimPuzzleChallengeRow_TypeDefinitionIndex = 14634;
 
 	class FiveDimPuzzleChallengeRow : public ::System::Object
 	{
@@ -20,18 +20,19 @@ namespace RPG::GameCore
 		::System::String* UIActiveGP; // 0x18
 		::Il2CppArray<::System::UInt32>* RelatedMissionIDList; // 0x20
 		::Il2CppArray<::System::String*>* ProgressGPList; // 0x28
-		::RPG::Client::TextID FinishNameText; // 0x30
-		::System::UInt32 FloorID; // 0x40
-		::System::Int16 ProgressLimit; // 0x44
+		::RPG::Client::TextID NameText; // 0x30
+		::RPG::Client::TextID ActiveDescText; // 0x40
+		::System::UInt32 PuzzleID; // 0x50
+		::System::Int16 ProgressLimit; // 0x54
 		::System::Byte _padding0[0x2];
-		::RPG::Client::TextID ActiveNameText; // 0x48
-		::RPG::Client::TextID FinishDescText; // 0x58
-		::System::UInt32 GroupID; // 0x68
-		::System::UInt32 PuzzleID; // 0x6C
-		::RPG::Client::TextID NameText; // 0x70
-		::RPG::Client::TextID ActiveDescText; // 0x80
-		::RPG::Client::TextID DescText; // 0x90
+		::System::UInt32 GroupID; // 0x58
+		::System::Byte _padding1[0x4];
+		::RPG::Client::TextID FinishNameText; // 0x60
+		::RPG::Client::TextID DescText; // 0x70
+		::RPG::Client::TextID FinishDescText; // 0x80
+		::RPG::Client::TextID ActiveNameText; // 0x90
 		::System::UInt32 InstanceID; // 0xA0
+		::System::UInt32 FloorID; // 0xA4
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_FIVEDIMPUZZLECHALLENGEROW_CTOR_OFFSET))(this);

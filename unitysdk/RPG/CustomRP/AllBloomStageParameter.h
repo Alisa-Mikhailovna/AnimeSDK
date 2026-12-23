@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CUSTOMRP_ALLBLOOMSTAGEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD94F00)
+#define RPG_CUSTOMRP_ALLBLOOMSTAGEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBFB6B0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int AllBloomStageParameter_TypeDefinitionIndex = 38718;
+	inline static constexpr unsigned int AllBloomStageParameter_TypeDefinitionIndex = 39378;
 
 	class AllBloomStageParameter
 	{

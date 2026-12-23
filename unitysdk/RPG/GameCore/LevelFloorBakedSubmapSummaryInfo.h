@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelFloorBakedSubmapInfo; }
 namespace RPG::GameCore { class LevelFloorBakedSubmapSummaryInfo; }
 
-#define RPG_GAMECORE_LEVELFLOORBAKEDSUBMAPSUMMARYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F0380)
-#define RPG_GAMECORE_LEVELFLOORBAKEDSUBMAPSUMMARYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F0220)
+#define RPG_GAMECORE_LEVELFLOORBAKEDSUBMAPSUMMARYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89A420)
+#define RPG_GAMECORE_LEVELFLOORBAKEDSUBMAPSUMMARYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F89A2C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelFloorBakedSubmapSummaryInfo_TypeDefinitionIndex = 17333;
+	inline static constexpr unsigned int LevelFloorBakedSubmapSummaryInfo_TypeDefinitionIndex = 17950;
 
 	class LevelFloorBakedSubmapSummaryInfo : public ::RPG::GameCore::JsonConfig
 	{

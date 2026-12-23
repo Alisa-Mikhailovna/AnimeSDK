@@ -8,26 +8,26 @@ namespace MessagePack::Formatters { class ByteListFormatter; }
 namespace MessagePack::Formatters { template <typename T> class ListFormatter_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF88C0)
-#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF88B0)
-#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF8770)
-#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF86D0)
+#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB14400)
+#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB143F0)
+#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB142B0)
+#define MESSAGEPACK_FORMATTERS_BYTELISTFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB14210)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int ByteListFormatter_TypeDefinitionIndex = 7388;
+	inline static constexpr unsigned int ByteListFormatter_TypeDefinitionIndex = 7401;
 
 	class ByteListFormatter : public ::System::Object
 	{
 	public:
-		static ::MessagePack::Formatters::ListFormatter_1<::System::Byte>** StaticGet_InnerFormatter()
-		{
-			return (::MessagePack::Formatters::ListFormatter_1<::System::Byte>**)UnitySDK::FromName("MessagePack.Formatters", "ByteListFormatter")->GetStaticField(0x46880);
-		}
-
 		static ::MessagePack::Formatters::ByteListFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::ByteListFormatter**)UnitySDK::FromName("MessagePack.Formatters", "ByteListFormatter")->GetStaticField(0x46888);
+			return (::MessagePack::Formatters::ByteListFormatter**)UnitySDK::FromName("MessagePack.Formatters", "ByteListFormatter")->GetStaticField(0x34080);
+		}
+
+		static ::MessagePack::Formatters::ListFormatter_1<::System::Byte>** StaticGet_InnerFormatter()
+		{
+			return (::MessagePack::Formatters::ListFormatter_1<::System::Byte>**)UnitySDK::FromName("MessagePack.Formatters", "ByteListFormatter")->GetStaticField(0x34088);
 		}
 
 		::System::Void _ctor()

@@ -12,40 +12,40 @@ namespace System::Collections { class Hashtable; }
 namespace System::IO { class CStreamWriter; }
 namespace System::IO { class StreamReader; }
 
-#define SYSTEM_TERMINFODRIVER_ADDSTRINGMAPPING_OFFSET UNITYSDK_OFFSET(0x1D296E50)
-#define SYSTEM_TERMINFODRIVER_ADDTOBUFFER_OFFSET UNITYSDK_OFFSET(0x1D290F30)
-#define SYSTEM_TERMINFODRIVER_ADJUSTBUFFER_OFFSET UNITYSDK_OFFSET(0x1D291270)
-#define SYSTEM_TERMINFODRIVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D296FA0)
-#define SYSTEM_TERMINFODRIVER_CHECKWINDOWDIMENSIONS_OFFSET UNITYSDK_OFFSET(0x1D290FE0)
-#define SYSTEM_TERMINFODRIVER_CREATEKEYINFOFROMINT_OFFSET UNITYSDK_OFFSET(0x1D290AE0)
-#define SYSTEM_TERMINFODRIVER_CREATEKEYMAP_OFFSET UNITYSDK_OFFSET(0x1D293200)
-#define SYSTEM_TERMINFODRIVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D28EE70)
-#define SYSTEM_TERMINFODRIVER_ECHOFLUSH_OFFSET UNITYSDK_OFFSET(0x1D2921A0)
-#define SYSTEM_TERMINFODRIVER_ECHO_OFFSET UNITYSDK_OFFSET(0x1D292090)
-#define SYSTEM_TERMINFODRIVER_GETCURSORPOSITION_OFFSET UNITYSDK_OFFSET(0x1D2901D0)
-#define SYSTEM_TERMINFODRIVER_GETKEYFROMBUFFER_OFFSET UNITYSDK_OFFSET(0x1D2912A0)
-#define SYSTEM_TERMINFODRIVER_GET_INITIALIZED_OFFSET UNITYSDK_OFFSET(0x1D28F730)
-#define SYSTEM_TERMINFODRIVER_GET_WINDOWHEIGHT_OFFSET UNITYSDK_OFFSET(0x1D2903C0)
-#define SYSTEM_TERMINFODRIVER_GET_WINDOWWIDTH_OFFSET UNITYSDK_OFFSET(0x1D290390)
-#define SYSTEM_TERMINFODRIVER_INCREMENTX_OFFSET UNITYSDK_OFFSET(0x1D2902E0)
-#define SYSTEM_TERMINFODRIVER_INITKEYS_OFFSET UNITYSDK_OFFSET(0x1D291CA0)
-#define SYSTEM_TERMINFODRIVER_INIT_OFFSET UNITYSDK_OFFSET(0x1D28F740)
-#define SYSTEM_TERMINFODRIVER_INPUTPENDING_OFFSET UNITYSDK_OFFSET(0x1D291EF0)
-#define SYSTEM_TERMINFODRIVER_ISSPECIALKEY_1_OFFSET UNITYSDK_OFFSET(0x1D290DA0)
-#define SYSTEM_TERMINFODRIVER_ISSPECIALKEY_OFFSET UNITYSDK_OFFSET(0x1D290CB0)
-#define SYSTEM_TERMINFODRIVER_QUEUEECHO_OFFSET UNITYSDK_OFFSET(0x1D291F30)
-#define SYSTEM_TERMINFODRIVER_READKEYINTERNAL_OFFSET UNITYSDK_OFFSET(0x1D291940)
-#define SYSTEM_TERMINFODRIVER_READKEY_OFFSET UNITYSDK_OFFSET(0x1D2929E0)
-#define SYSTEM_TERMINFODRIVER_READLINE_OFFSET UNITYSDK_OFFSET(0x1D292C40)
-#define SYSTEM_TERMINFODRIVER_READTOEND_OFFSET UNITYSDK_OFFSET(0x1D2931F0)
-#define SYSTEM_TERMINFODRIVER_READUNTILCONDITIONINTERNAL_OFFSET UNITYSDK_OFFSET(0x1D292C50)
-#define SYSTEM_TERMINFODRIVER_READ_OFFSET UNITYSDK_OFFSET(0x1D292260)
-#define SYSTEM_TERMINFODRIVER_SEARCHTERMINFO_OFFSET UNITYSDK_OFFSET(0x1D28EA80)
-#define SYSTEM_TERMINFODRIVER_SETCURSORPOSITION_OFFSET UNITYSDK_OFFSET(0x1D290710)
-#define SYSTEM_TERMINFODRIVER_TRYTERMINFODIR_OFFSET UNITYSDK_OFFSET(0x1D28E8A0)
-#define SYSTEM_TERMINFODRIVER_WRITECONSOLE_OFFSET UNITYSDK_OFFSET(0x1D28EDD0)
-#define SYSTEM_TERMINFODRIVER_WRITESPECIALKEY_1_OFFSET UNITYSDK_OFFSET(0x1D290950)
-#define SYSTEM_TERMINFODRIVER_WRITESPECIALKEY_OFFSET UNITYSDK_OFFSET(0x1D2903F0)
+#define SYSTEM_TERMINFODRIVER_ADDSTRINGMAPPING_OFFSET UNITYSDK_OFFSET(0x1E0D5880)
+#define SYSTEM_TERMINFODRIVER_ADDTOBUFFER_OFFSET UNITYSDK_OFFSET(0x1E0CF970)
+#define SYSTEM_TERMINFODRIVER_ADJUSTBUFFER_OFFSET UNITYSDK_OFFSET(0x1E0CFCC0)
+#define SYSTEM_TERMINFODRIVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E0D59D0)
+#define SYSTEM_TERMINFODRIVER_CHECKWINDOWDIMENSIONS_OFFSET UNITYSDK_OFFSET(0x1E0CFA20)
+#define SYSTEM_TERMINFODRIVER_CREATEKEYINFOFROMINT_OFFSET UNITYSDK_OFFSET(0x1E0CF520)
+#define SYSTEM_TERMINFODRIVER_CREATEKEYMAP_OFFSET UNITYSDK_OFFSET(0x1E0D1C30)
+#define SYSTEM_TERMINFODRIVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0CD850)
+#define SYSTEM_TERMINFODRIVER_ECHOFLUSH_OFFSET UNITYSDK_OFFSET(0x1E0D0BF0)
+#define SYSTEM_TERMINFODRIVER_ECHO_OFFSET UNITYSDK_OFFSET(0x1E0D0AE0)
+#define SYSTEM_TERMINFODRIVER_GETCURSORPOSITION_OFFSET UNITYSDK_OFFSET(0x1E0CEBE0)
+#define SYSTEM_TERMINFODRIVER_GETKEYFROMBUFFER_OFFSET UNITYSDK_OFFSET(0x1E0CFCF0)
+#define SYSTEM_TERMINFODRIVER_GET_INITIALIZED_OFFSET UNITYSDK_OFFSET(0x1E0CE110)
+#define SYSTEM_TERMINFODRIVER_GET_WINDOWHEIGHT_OFFSET UNITYSDK_OFFSET(0x1E0CEDE0)
+#define SYSTEM_TERMINFODRIVER_GET_WINDOWWIDTH_OFFSET UNITYSDK_OFFSET(0x1E0CEDB0)
+#define SYSTEM_TERMINFODRIVER_INCREMENTX_OFFSET UNITYSDK_OFFSET(0x1E0CED00)
+#define SYSTEM_TERMINFODRIVER_INITKEYS_OFFSET UNITYSDK_OFFSET(0x1E0D06F0)
+#define SYSTEM_TERMINFODRIVER_INIT_OFFSET UNITYSDK_OFFSET(0x1E0CE120)
+#define SYSTEM_TERMINFODRIVER_INPUTPENDING_OFFSET UNITYSDK_OFFSET(0x1E0D0940)
+#define SYSTEM_TERMINFODRIVER_ISSPECIALKEY_1_OFFSET UNITYSDK_OFFSET(0x1E0CF7E0)
+#define SYSTEM_TERMINFODRIVER_ISSPECIALKEY_OFFSET UNITYSDK_OFFSET(0x1E0CF6F0)
+#define SYSTEM_TERMINFODRIVER_QUEUEECHO_OFFSET UNITYSDK_OFFSET(0x1E0D0980)
+#define SYSTEM_TERMINFODRIVER_READKEYINTERNAL_OFFSET UNITYSDK_OFFSET(0x1E0D0390)
+#define SYSTEM_TERMINFODRIVER_READKEY_OFFSET UNITYSDK_OFFSET(0x1E0D1420)
+#define SYSTEM_TERMINFODRIVER_READLINE_OFFSET UNITYSDK_OFFSET(0x1E0D1680)
+#define SYSTEM_TERMINFODRIVER_READTOEND_OFFSET UNITYSDK_OFFSET(0x1E0D1C20)
+#define SYSTEM_TERMINFODRIVER_READUNTILCONDITIONINTERNAL_OFFSET UNITYSDK_OFFSET(0x1E0D1690)
+#define SYSTEM_TERMINFODRIVER_READ_OFFSET UNITYSDK_OFFSET(0x1E0D0CB0)
+#define SYSTEM_TERMINFODRIVER_SEARCHTERMINFO_OFFSET UNITYSDK_OFFSET(0x1E0CD460)
+#define SYSTEM_TERMINFODRIVER_SETCURSORPOSITION_OFFSET UNITYSDK_OFFSET(0x1E0CF150)
+#define SYSTEM_TERMINFODRIVER_TRYTERMINFODIR_OFFSET UNITYSDK_OFFSET(0x1E0CD280)
+#define SYSTEM_TERMINFODRIVER_WRITECONSOLE_OFFSET UNITYSDK_OFFSET(0x1E0CD7B0)
+#define SYSTEM_TERMINFODRIVER_WRITESPECIALKEY_1_OFFSET UNITYSDK_OFFSET(0x1E0CF390)
+#define SYSTEM_TERMINFODRIVER_WRITESPECIALKEY_OFFSET UNITYSDK_OFFSET(0x1E0CEE10)
 
 namespace System
 {
@@ -54,64 +54,64 @@ namespace System
 	class TermInfoDriver : public ::System::Object
 	{
 	public:
-		::System::String* csrVisible; // 0x10
-		::System::String* setfgcolor; // 0x18
-		::System::String* csrInvisible; // 0x20
-		::System::IO::StreamReader* stdin; // 0x28
-		::System::String* bell; // 0x30
-		::System::String* cursorAddress; // 0x38
-		::Il2CppArray<::System::Char>* buffer; // 0x40
-		::System::String* clear; // 0x48
-		::System::Object* initLock; // 0x50
-		::System::String* keypadLocal; // 0x58
-		::System::IO::CStreamWriter* stdout; // 0x60
+		::System::Object* initLock; // 0x10
+		::System::String* csrInvisible; // 0x18
+		::System::String* bell; // 0x20
+		::System::String* keypadXmit; // 0x28
+		::System::String* keypadLocal; // 0x30
+		::System::String* term; // 0x38
+		::System::String* title; // 0x40
+		::System::String* csrVisible; // 0x48
+		::Il2CppArray<::System::Char>* buffer; // 0x50
+		::Il2CppArray<::System::Char>* echobuf; // 0x58
+		::Il2CppArray<::System::Byte>* control_characters; // 0x60
 		::System::String* origColors; // 0x68
-		::System::String* keypadXmit; // 0x70
-		::System::TermInfoReader* reader; // 0x78
-		::Il2CppArray<::System::Char>* echobuf; // 0x80
-		::System::String* setbgcolor; // 0x88
-		::System::String* title; // 0x90
-		::System::String* titleFormat; // 0x98
-		::Il2CppArray<::System::Byte>* control_characters; // 0xA0
-		::System::String* origPair; // 0xA8
-		::System::String* term; // 0xB0
-		::System::Collections::Hashtable* keymap; // 0xB8
-		::System::ByteMatcher* rootmap; // 0xC0
-		::System::Int32 cursorTop; // 0xC8
-		::System::Int32 rl_starty; // 0xCC
-		::System::Int32 writepos; // 0xD0
+		::System::String* cursorAddress; // 0x70
+		::System::String* setfgcolor; // 0x78
+		::System::TermInfoReader* reader; // 0x80
+		::System::String* clear; // 0x88
+		::System::ByteMatcher* rootmap; // 0x90
+		::System::String* origPair; // 0x98
+		::System::IO::CStreamWriter* stdout; // 0xA0
+		::System::Collections::Hashtable* keymap; // 0xA8
+		::System::IO::StreamReader* stdin; // 0xB0
+		::System::String* setbgcolor; // 0xB8
+		::System::String* titleFormat; // 0xC0
+		::System::Int32 cursorLeft; // 0xC8
+		::System::Int32 bufferWidth; // 0xCC
+		::System::Int32 rl_starty; // 0xD0
 		::System::Int32 rl_startx; // 0xD4
-		::System::Int32 maxColors; // 0xD8
-		::System::Int32 windowHeight; // 0xDC
-		::System::ConsoleColor fgcolor; // 0xE0
+		::System::Int32 bufferHeight; // 0xD8
+		::System::ConsoleColor fgcolor; // 0xDC
+		::System::Int32 windowWidth; // 0xE0
 		::System::Int32 echon; // 0xE4
-		::System::Int32 bufferHeight; // 0xE8
-		::System::Int32 bufferWidth; // 0xEC
-		::System::Int32 windowWidth; // 0xF0
-		::System::Boolean inited; // 0xF4
-		::System::Boolean noGetPosition; // 0xF5
-		::System::Boolean cursorVisible; // 0xF6
-		::System::Boolean initKeys; // 0xF7
-		::System::Int32 readpos; // 0xF8
-		::System::Int32 cursorLeft; // 0xFC
-		static ::Il2CppArray<::System::String*>** StaticGet_locations()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x201C0);
-		}
-
+		::System::Int32 readpos; // 0xE8
+		::System::Int32 maxColors; // 0xEC
+		::System::Int32 cursorTop; // 0xF0
+		::System::Int32 windowHeight; // 0xF4
+		::System::Int32 writepos; // 0xF8
+		::System::Boolean inited; // 0xFC
+		::System::Boolean cursorVisible; // 0xFD
+		::System::Boolean initKeys; // 0xFE
+		::System::Boolean noGetPosition; // 0xFF
 		static ::Il2CppArray<::System::Int32>** StaticGet__consoleColorToAnsiCode()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x201C8);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x25BE0);
 		}
 
-		static ::System::Int32* StaticGet_terminal_size()
+		static ::Il2CppArray<::System::String*>** StaticGet_locations()
 		{
-			return (::System::Int32*)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x6E30);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x25BE8);
 		}
 
 		static ::PVOID* StaticGet_native_terminal_size()
 		{
-			return (::PVOID*)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x6E38);
+			return (::PVOID*)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x82C0);
+		}
+
+		static ::System::Int32* StaticGet_terminal_size()
+		{
+			return (::System::Int32*)UnitySDK::FromName("System", "TermInfoDriver")->GetStaticField(0x82C8);
 		}
 
 		::System::Void _ctor(::System::String* a1)

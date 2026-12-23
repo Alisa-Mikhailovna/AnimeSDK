@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ONPNEOAPFJM_TypeDefinitionIndex = 42647;
+inline static constexpr unsigned int ONPNEOAPFJM_TypeDefinitionIndex = 43292;
 
 	class ONPNEOAPFJM
 	{

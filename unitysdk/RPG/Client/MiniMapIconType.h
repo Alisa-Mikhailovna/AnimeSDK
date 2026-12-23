@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MiniMapIconType_TypeDefinitionIndex = 62014;
+	inline static constexpr unsigned int MiniMapIconType_TypeDefinitionIndex = 63175;
 
 	enum class MiniMapIconType : ::System::Int32
 	{

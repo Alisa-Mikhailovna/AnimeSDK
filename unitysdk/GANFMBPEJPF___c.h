@@ -4,18 +4,18 @@
 class GANFMBPEJPF;
 namespace System { class Object; }
 
-#define GANFMBPEJPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F711910)
-#define GANFMBPEJPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F711940)
-#define GANFMBPEJPF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F711950)
+#define GANFMBPEJPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205E33F0)
+#define GANFMBPEJPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205E3420)
+#define GANFMBPEJPF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x205E3430)
 
-inline static constexpr unsigned int GANFMBPEJPF___c_TypeDefinitionIndex = 34160;
+inline static constexpr unsigned int GANFMBPEJPF___c_TypeDefinitionIndex = 34918;
 
 	class GANFMBPEJPF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54EB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61570);
 		}
 
 		static ::System::Void _cctor()

@@ -4,10 +4,10 @@
 class DIELGJIPJDM;
 namespace System { class String; }
 
-#define DIELGJIPJDM___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF9657E0)
-#define DIELGJIPJDM___C__DISPLAYCLASS21_0__SETNODEDYNAMICKEY_B__0_OFFSET UNITYSDK_OFFSET(0xF967C40)
+#define DIELGJIPJDM___C__DISPLAYCLASS21_0_CTOR_OFFSET UNITYSDK_OFFSET(0x109DA990)
+#define DIELGJIPJDM___C__DISPLAYCLASS21_0__SETNODEDYNAMICKEY_B__0_OFFSET UNITYSDK_OFFSET(0x109DCDD0)
 
-inline static constexpr unsigned int DIELGJIPJDM___c__DisplayClass21_0_TypeDefinitionIndex = 73806;
+inline static constexpr unsigned int DIELGJIPJDM___c__DisplayClass21_0_TypeDefinitionIndex = 75017;
 
 	class DIELGJIPJDM___c__DisplayClass21_0 : public ::System::Object
 	{

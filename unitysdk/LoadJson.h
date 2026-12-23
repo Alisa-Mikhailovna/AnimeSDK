@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace System { class String; }
 
-#define LOADJSON_CTOR_OFFSET UNITYSDK_OFFSET(0xC099940)
+#define LOADJSON_CTOR_OFFSET UNITYSDK_OFFSET(0xC850580)
 
-inline static constexpr unsigned int LoadJson_TypeDefinitionIndex = 48621;
+inline static constexpr unsigned int LoadJson_TypeDefinitionIndex = 49467;
 
 	class LoadJson : public ::UnityEngine::MonoBehaviour
 	{

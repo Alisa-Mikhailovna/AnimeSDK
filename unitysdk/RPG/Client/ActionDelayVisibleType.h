@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActionDelayVisibleType_TypeDefinitionIndex = 73184;
+	inline static constexpr unsigned int ActionDelayVisibleType_TypeDefinitionIndex = 74395;
 
 	enum class ActionDelayVisibleType : ::System::Int32
 	{

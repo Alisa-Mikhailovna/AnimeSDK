@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TakenMazePuzzleChallenge; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_TAKENMAZEPUZZLECHALLENGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE035B0)
-#define RPG_GAMECORE_TAKENMAZEPUZZLECHALLENGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE035F0)
-#define RPG_GAMECORE_TAKENMAZEPUZZLECHALLENGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE03550)
+#define RPG_GAMECORE_TAKENMAZEPUZZLECHALLENGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCAD340)
+#define RPG_GAMECORE_TAKENMAZEPUZZLECHALLENGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FCAD380)
+#define RPG_GAMECORE_TAKENMAZEPUZZLECHALLENGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCAD2E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TakenMazePuzzleChallenge_TypeDefinitionIndex = 22414;
+	inline static constexpr unsigned int TakenMazePuzzleChallenge_TypeDefinitionIndex = 23061;
 
 	class TakenMazePuzzleChallenge : public ::RPG::GameCore::TaskConfig
 	{

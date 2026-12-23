@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HAILIPBNAJL___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7D7C10)
-#define HAILIPBNAJL___C__DISPLAYCLASS17_0__AICONFIRMDICE_B__0_OFFSET UNITYSDK_OFFSET(0x1D7DC4A0)
+#define HAILIPBNAJL___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E61AD80)
+#define HAILIPBNAJL___C__DISPLAYCLASS17_0__AICONFIRMDICE_B__0_OFFSET UNITYSDK_OFFSET(0x1E61F5E0)
 
-inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass17_0_TypeDefinitionIndex = 37338;
+inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass17_0_TypeDefinitionIndex = 37998;
 
 	class HAILIPBNAJL___c__DisplayClass17_0 : public ::System::Object
 	{

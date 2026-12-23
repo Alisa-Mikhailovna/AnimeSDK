@@ -4,18 +4,18 @@
 class BDJLHJDPEEK;
 namespace System { class Object; }
 
-#define BDJLHJDPEEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBDD660)
-#define BDJLHJDPEEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBDD690)
-#define BDJLHJDPEEK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FBDD6A0)
+#define BDJLHJDPEEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BDEA00)
+#define BDJLHJDPEEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BDEA30)
+#define BDJLHJDPEEK___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20BDEA40)
 
-inline static constexpr unsigned int BDJLHJDPEEK___c_TypeDefinitionIndex = 33952;
+inline static constexpr unsigned int BDJLHJDPEEK___c_TypeDefinitionIndex = 34710;
 
 	class BDJLHJDPEEK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46530);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BA40);
 		}
 
 		static ::System::Void _cctor()

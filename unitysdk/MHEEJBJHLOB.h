@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/OFLBAIOGIMO.h"
 
-#define MHEEJBJHLOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E74F0)
-#define MHEEJBJHLOB_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0xC1E7470)
+#define MHEEJBJHLOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC96FA10)
+#define MHEEJBJHLOB_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0xC96F990)
 
-inline static constexpr unsigned int MHEEJBJHLOB_TypeDefinitionIndex = 50332;
+inline static constexpr unsigned int MHEEJBJHLOB_TypeDefinitionIndex = 51189;
 
 	class MHEEJBJHLOB : public ::OFLBAIOGIMO
 	{

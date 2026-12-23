@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class LockStance; }
 
-#define RPG_GAMECORE_LOCKSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA34620)
-#define RPG_GAMECORE_LOCKSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA34680)
-#define RPG_GAMECORE_LOCKSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA345A0)
+#define RPG_GAMECORE_LOCKSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8DEAD0)
+#define RPG_GAMECORE_LOCKSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8DEB30)
+#define RPG_GAMECORE_LOCKSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8DEA50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LockStance_TypeDefinitionIndex = 24070;
+	inline static constexpr unsigned int LockStance_TypeDefinitionIndex = 24720;
 
 	class LockStance : public ::RPG::GameCore::TaskConfig
 	{

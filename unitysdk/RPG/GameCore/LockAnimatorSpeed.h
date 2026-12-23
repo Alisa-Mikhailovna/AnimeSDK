@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class LockAnimatorSpeed; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_LOCKANIMATORSPEED_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA32A40)
-#define RPG_GAMECORE_LOCKANIMATORSPEED_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EA32A50)
-#define RPG_GAMECORE_LOCKANIMATORSPEED_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA32A10)
+#define RPG_GAMECORE_LOCKANIMATORSPEED_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8DCEF0)
+#define RPG_GAMECORE_LOCKANIMATORSPEED_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8DCF00)
+#define RPG_GAMECORE_LOCKANIMATORSPEED_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8DCEC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LockAnimatorSpeed_TypeDefinitionIndex = 23677;
+	inline static constexpr unsigned int LockAnimatorSpeed_TypeDefinitionIndex = 24325;
 
 	class LockAnimatorSpeed : public ::RPG::GameCore::TaskConfig
 	{

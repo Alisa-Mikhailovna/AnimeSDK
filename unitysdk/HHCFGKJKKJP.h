@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define HHCFGKJKKJP_CTOR_OFFSET UNITYSDK_OFFSET(0x16C00640)
+#define HHCFGKJKKJP_CTOR_OFFSET UNITYSDK_OFFSET(0x177744B0)
 
-inline static constexpr unsigned int HHCFGKJKKJP_TypeDefinitionIndex = 62658;
+inline static constexpr unsigned int HHCFGKJKKJP_TypeDefinitionIndex = 63819;
 
 	class HHCFGKJKKJP : public ::System::Exception
 	{

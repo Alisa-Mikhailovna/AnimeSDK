@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/LFKBKMDMAEM.h"
+#include "unitysdk/BDLLMBMMMJG.h"
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-inline static constexpr unsigned int AOEGKNPFGCB___c__1_2_TypeDefinitionIndex = 45211;
+inline static constexpr unsigned int AOEGKNPFGCB___c__1_2_TypeDefinitionIndex = 45941;
 
 	template <typename T1, typename T2>
 	class AOEGKNPFGCB___c__1_2 : public ::System::Object
@@ -17,9 +17,9 @@ inline static constexpr unsigned int AOEGKNPFGCB___c__1_2_TypeDefinitionIndex = 
 			return (::System::Object**)UnitySDK::FromName("", "<>c__1`2")->GetStaticField(0x0);
 		}
 
-		static ::System::Func_2<::LFKBKMDMAEM, ::System::Collections::Generic::IEnumerable_1<::System::Object*>*>** StaticGet___9__1_0()
+		static ::System::Func_2<::BDLLMBMMMJG, ::System::Collections::Generic::IEnumerable_1<::System::Object*>*>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::LFKBKMDMAEM, ::System::Collections::Generic::IEnumerable_1<::System::Object*>*>**)UnitySDK::FromName("", "<>c__1`2")->GetStaticField(0x0);
+			return (::System::Func_2<::BDLLMBMMMJG, ::System::Collections::Generic::IEnumerable_1<::System::Object*>*>**)UnitySDK::FromName("", "<>c__1`2")->GetStaticField(0x0);
 		}
 
 	};

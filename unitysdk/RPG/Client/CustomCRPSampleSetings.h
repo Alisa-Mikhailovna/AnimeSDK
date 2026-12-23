@@ -5,11 +5,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Camera; }
 
-#define RPG_CLIENT_CUSTOMCRPSAMPLESETINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xD553D50)
+#define RPG_CLIENT_CUSTOMCRPSAMPLESETINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xDE955C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CustomCRPSampleSetings_TypeDefinitionIndex = 72077;
+	inline static constexpr unsigned int CustomCRPSampleSetings_TypeDefinitionIndex = 73290;
 
 	class CustomCRPSampleSetings : public ::System::Object
 	{

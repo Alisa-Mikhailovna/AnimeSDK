@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GOCCDKLAIKG_CLEAR_OFFSET UNITYSDK_OFFSET(0x16AAF200)
-#define GOCCDKLAIKG_CTOR_OFFSET UNITYSDK_OFFSET(0x16AAF250)
+#define GOCCDKLAIKG_CLEAR_OFFSET UNITYSDK_OFFSET(0x175D0440)
+#define GOCCDKLAIKG_CTOR_OFFSET UNITYSDK_OFFSET(0x175D0490)
 
-inline static constexpr unsigned int GOCCDKLAIKG_TypeDefinitionIndex = 56025;
+inline static constexpr unsigned int GOCCDKLAIKG_TypeDefinitionIndex = 57154;
 
 	class GOCCDKLAIKG : public ::System::Object
 	{
 	public:
-		::System::Boolean MNDLIALMKGO; // 0x10
-		::System::Boolean IIPDCIMHGGH; // 0x11
+		::System::Boolean IIPDCIMHGGH; // 0x10
+		::System::Boolean MNDLIALMKGO; // 0x11
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GOCCDKLAIKG_CTOR_OFFSET))(this);

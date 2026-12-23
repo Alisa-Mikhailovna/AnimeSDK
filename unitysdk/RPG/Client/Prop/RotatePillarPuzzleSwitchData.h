@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLESWITCHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE7FF0C0)
+#define RPG_CLIENT_PROP_ROTATEPILLARPUZZLESWITCHDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF1B4CB0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RotatePillarPuzzleSwitchData_TypeDefinitionIndex = 81582;
+	inline static constexpr unsigned int RotatePillarPuzzleSwitchData_TypeDefinitionIndex = 83487;
 
 	class RotatePillarPuzzleSwitchData : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActionBarItemUIStyle_TypeDefinitionIndex = 73203;
+	inline static constexpr unsigned int ActionBarItemUIStyle_TypeDefinitionIndex = 74414;
 
 	enum class ActionBarItemUIStyle : ::System::Int32
 	{

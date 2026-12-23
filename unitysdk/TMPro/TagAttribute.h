@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TagAttribute_TypeDefinitionIndex = 45764;
+	inline static constexpr unsigned int TagAttribute_TypeDefinitionIndex = 46592;
 
 	struct alignas(4) TagAttribute
 	{

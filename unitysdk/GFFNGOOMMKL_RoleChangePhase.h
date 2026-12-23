@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GFFNGOOMMKL_RoleChangePhase_TypeDefinitionIndex = 78927;
+inline static constexpr unsigned int GFFNGOOMMKL_RoleChangePhase_TypeDefinitionIndex = 80172;
 
 	enum class GFFNGOOMMKL_RoleChangePhase : ::System::Int32
 	{

@@ -7,20 +7,20 @@ class LJEBKOIENMG;
 namespace RPG::Client::Prop { class DuelChimeraProxy; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KBDMHGCLEEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBB7AD80)
-#define KBDMHGCLEEJ_FLFOEBFLDNG_OFFSET UNITYSDK_OFFSET(0xBB7B8C0)
-#define KBDMHGCLEEJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBB7B830)
-#define KBDMHGCLEEJ_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0xBB7ADF0)
-#define KBDMHGCLEEJ_PFFICPCIMCM_OFFSET UNITYSDK_OFFSET(0xBB7AE50)
+#define KBDMHGCLEEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC25B490)
+#define KBDMHGCLEEJ_FLFOEBFLDNG_OFFSET UNITYSDK_OFFSET(0xC25BFD0)
+#define KBDMHGCLEEJ_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC25BF40)
+#define KBDMHGCLEEJ_MGFLFCHMGPA_OFFSET UNITYSDK_OFFSET(0xC25B500)
+#define KBDMHGCLEEJ_PFFICPCIMCM_OFFSET UNITYSDK_OFFSET(0xC25B560)
 
-inline static constexpr unsigned int KBDMHGCLEEJ_TypeDefinitionIndex = 81003;
+inline static constexpr unsigned int KBDMHGCLEEJ_TypeDefinitionIndex = 82908;
 
 	class KBDMHGCLEEJ : public ::KNFCEJEJINK
 	{
 	public:
-		::DLECIKAMKEG* EEFMDEHLLFI; // 0x18
-		::LJEBKOIENMG* MKKLHFCCCNF; // 0x20
-		::System::Collections::Generic::List_1<::System::ValueTuple_2<::RPG::Client::Prop::DuelChimeraProxy*, ::System::UInt32>>* GBINLLKJFPJ; // 0x28
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::RPG::Client::Prop::DuelChimeraProxy*, ::System::UInt32>>* GBINLLKJFPJ; // 0x18
+		::DLECIKAMKEG* EEFMDEHLLFI; // 0x20
+		::LJEBKOIENMG* MKKLHFCCCNF; // 0x28
 		::System::Single LLNIGIGFCEA; // 0x30
 		::System::Void _ctor(::LJEBKOIENMG* a1, ::DLECIKAMKEG* a2)
 		{

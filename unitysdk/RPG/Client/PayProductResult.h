@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PayProductResult_TypeDefinitionIndex = 61253;
+	inline static constexpr unsigned int PayProductResult_TypeDefinitionIndex = 62390;
 
 	enum class PayProductResult : ::System::Int32
 	{

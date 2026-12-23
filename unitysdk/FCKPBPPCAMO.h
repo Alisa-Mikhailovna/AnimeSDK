@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByHasTargetInAlertRange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCKPBPPCAMO_CTOR_OFFSET UNITYSDK_OFFSET(0x165E42D0)
-#define FCKPBPPCAMO_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165E4300)
+#define FCKPBPPCAMO_CTOR_OFFSET UNITYSDK_OFFSET(0x17102430)
+#define FCKPBPPCAMO_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17102460)
 
-inline static constexpr unsigned int FCKPBPPCAMO_TypeDefinitionIndex = 55086;
+inline static constexpr unsigned int FCKPBPPCAMO_TypeDefinitionIndex = 56215;
 
 	class FCKPBPPCAMO
 	{

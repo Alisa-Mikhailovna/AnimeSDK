@@ -5,12 +5,12 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define HOUDINIENGINEUNITY_HEU_PARTDATA___C__DISPLAYCLASS99_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CAF7860)
-#define HOUDINIENGINEUNITY_HEU_PARTDATA___C__DISPLAYCLASS99_0__BAKEPARTTOGAMEOBJECT_B__0_OFFSET UNITYSDK_OFFSET(0x1CAF8610)
+#define HOUDINIENGINEUNITY_HEU_PARTDATA___C__DISPLAYCLASS99_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9131F0)
+#define HOUDINIENGINEUNITY_HEU_PARTDATA___C__DISPLAYCLASS99_0__BAKEPARTTOGAMEOBJECT_B__0_OFFSET UNITYSDK_OFFSET(0x1D913FA0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_PartData___c__DisplayClass99_0_TypeDefinitionIndex = 41395;
+	inline static constexpr unsigned int HEU_PartData___c__DisplayClass99_0_TypeDefinitionIndex = 42053;
 
 	class HEU_PartData___c__DisplayClass99_0 : public ::System::Object
 	{

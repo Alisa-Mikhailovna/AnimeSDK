@@ -4,18 +4,18 @@
 class JOLGFGCFMAL;
 namespace System { class Object; }
 
-#define JOLGFGCFMAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAD6BA0)
-#define JOLGFGCFMAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD6BE0)
-#define JOLGFGCFMAL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FAD6BF0)
+#define JOLGFGCFMAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209B1AF0)
+#define JOLGFGCFMAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209B1B30)
+#define JOLGFGCFMAL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x209B1B40)
 
-inline static constexpr unsigned int JOLGFGCFMAL___c_TypeDefinitionIndex = 29011;
+inline static constexpr unsigned int JOLGFGCFMAL___c_TypeDefinitionIndex = 29771;
 
 	class JOLGFGCFMAL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x584D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x57E00);
 		}
 
 		static ::System::Void _cctor()

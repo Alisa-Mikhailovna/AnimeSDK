@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EntityLodLoadingArtData; }
 namespace RPG::GameCore { class EntityRuntimeReplaceArtPrefab; }
 
-#define RPG_GAMECORE_ENTITYRUNTIMEREPLACEARTPREFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E885EC0)
-#define RPG_GAMECORE_ENTITYRUNTIMEREPLACEARTPREFAB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E885E30)
+#define RPG_GAMECORE_ENTITYRUNTIMEREPLACEARTPREFAB_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71B010)
+#define RPG_GAMECORE_ENTITYRUNTIMEREPLACEARTPREFAB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F71AF80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityRuntimeReplaceArtPrefab_TypeDefinitionIndex = 19290;
+	inline static constexpr unsigned int EntityRuntimeReplaceArtPrefab_TypeDefinitionIndex = 19917;
 
 	class EntityRuntimeReplaceArtPrefab : public ::RPG::GameCore::JsonConfig
 	{

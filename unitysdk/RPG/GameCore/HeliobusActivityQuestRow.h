@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeliobusActivityQuestRow; }
 
-#define RPG_GAMECORE_HELIOBUSACTIVITYQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E96DCE0)
-#define RPG_GAMECORE_HELIOBUSACTIVITYQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E96D590)
+#define RPG_GAMECORE_HELIOBUSACTIVITYQUESTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8478D0)
+#define RPG_GAMECORE_HELIOBUSACTIVITYQUESTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8471C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusActivityQuestRow_TypeDefinitionIndex = 13916;
+	inline static constexpr unsigned int HeliobusActivityQuestRow_TypeDefinitionIndex = 14282;
 
 	class HeliobusActivityQuestRow : public ::System::Object
 	{

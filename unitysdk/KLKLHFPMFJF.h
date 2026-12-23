@@ -1,33 +1,33 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/OONGDLIDJJJ_KGFBJAABGAN.h"
+#include "unitysdk/OONGDLIDJJJ_KECMJCJFGIG.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class AGOFDNJAOMA;
 class OPEJFIDCNPO;
-class PNNPEPDNFEA_PEAIKOGICOC;
+class PNNPEPDNFEA_NNOHDPNNBBB;
 namespace RPG::GameCore { class ComplexSkillAIConfigEx; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KLKLHFPMFJF_BIBIKFEKEBF_OFFSET UNITYSDK_OFFSET(0xBD77AF0)
-#define KLKLHFPMFJF_BIDJOKFDNBL_OFFSET UNITYSDK_OFFSET(0xBD77410)
-#define KLKLHFPMFJF_CCTOR_OFFSET UNITYSDK_OFFSET(0xBD77B40)
-#define KLKLHFPMFJF_CTOR_OFFSET UNITYSDK_OFFSET(0xBD77B30)
-#define KLKLHFPMFJF_HFDPJMELCAC_OFFSET UNITYSDK_OFFSET(0xBD77AB0)
-#define KLKLHFPMFJF_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xBD775B0)
-#define KLKLHFPMFJF_PIEBKLDMPLH_OFFSET UNITYSDK_OFFSET(0xBD77A70)
+#define KLKLHFPMFJF_BIBIKFEKEBF_OFFSET UNITYSDK_OFFSET(0xC47AFD0)
+#define KLKLHFPMFJF_BIDJOKFDNBL_OFFSET UNITYSDK_OFFSET(0xC47A8E0)
+#define KLKLHFPMFJF_CCTOR_OFFSET UNITYSDK_OFFSET(0xC47B020)
+#define KLKLHFPMFJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC47B010)
+#define KLKLHFPMFJF_HFDPJMELCAC_OFFSET UNITYSDK_OFFSET(0xC47AF90)
+#define KLKLHFPMFJF_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xC47AA90)
+#define KLKLHFPMFJF_PIEBKLDMPLH_OFFSET UNITYSDK_OFFSET(0xC47AF50)
 
-inline static constexpr unsigned int KLKLHFPMFJF_TypeDefinitionIndex = 55298;
+inline static constexpr unsigned int KLKLHFPMFJF_TypeDefinitionIndex = 56427;
 
 	class KLKLHFPMFJF : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::TaskContext** StaticGet_BGPFIGKPKEJ()
 		{
-			return (::RPG::GameCore::TaskContext**)UnitySDK::FromName("", "KLKLHFPMFJF")->GetStaticField(0x556E0);
+			return (::RPG::GameCore::TaskContext**)UnitySDK::FromName("", "KLKLHFPMFJF")->GetStaticField(0x427C0);
 		}
 
 		::System::Void _ctor()
@@ -40,9 +40,9 @@ inline static constexpr unsigned int KLKLHFPMFJF_TypeDefinitionIndex = 55298;
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + KLKLHFPMFJF_CCTOR_OFFSET))();
 		}
 
-		static ::OONGDLIDJJJ_KGFBJAABGAN BIDJOKFDNBL(::RPG::GameCore::GameEntity* a1, ::System::Int32 a2, ::RPG::GameCore::ComplexSkillAIConfigEx* a3, ::RPG::GameCore::GameEntity* a4, ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* a5, ::PNNPEPDNFEA_PEAIKOGICOC* a6, ::AGOFDNJAOMA* a7)
+		static ::OONGDLIDJJJ_KECMJCJFGIG BIDJOKFDNBL(::RPG::GameCore::GameEntity* a1, ::System::Int32 a2, ::RPG::GameCore::ComplexSkillAIConfigEx* a3, ::RPG::GameCore::GameEntity* a4, ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* a5, ::PNNPEPDNFEA_NNOHDPNNBBB* a6, ::AGOFDNJAOMA* a7)
 		{
-			return ((::OONGDLIDJJJ_KGFBJAABGAN(*)(::RPG::GameCore::GameEntity*, ::System::Int32, ::RPG::GameCore::ComplexSkillAIConfigEx*, ::RPG::GameCore::GameEntity*, ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>*, ::PNNPEPDNFEA_PEAIKOGICOC*, ::AGOFDNJAOMA*))((::PBYTE)hIl2Cpp + KLKLHFPMFJF_BIDJOKFDNBL_OFFSET))(a1, a2, a3, a4, a5, a6, a7);
+			return ((::OONGDLIDJJJ_KECMJCJFGIG(*)(::RPG::GameCore::GameEntity*, ::System::Int32, ::RPG::GameCore::ComplexSkillAIConfigEx*, ::RPG::GameCore::GameEntity*, ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>*, ::PNNPEPDNFEA_NNOHDPNNBBB*, ::AGOFDNJAOMA*))((::PBYTE)hIl2Cpp + KLKLHFPMFJF_BIDJOKFDNBL_OFFSET))(a1, a2, a3, a4, a5, a6, a7);
 		}
 
 		static ::RPG::GameCore::FixPoint KFGJEKJHIMB(::RPG::GameCore::ComplexSkillAIConfigEx* a1, ::OPEJFIDCNPO* a2)

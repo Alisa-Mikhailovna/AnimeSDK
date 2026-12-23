@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MENALACGOCK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E3543D0)
-#define MENALACGOCK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E354950)
-#define MENALACGOCK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E354540)
-#define MENALACGOCK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E353E80)
-#define MENALACGOCK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E354110)
-#define MENALACGOCK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E3545E0)
-#define MENALACGOCK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E354630)
-#define MENALACGOCK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E354410)
-#define MENALACGOCK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E3540B0)
-#define MENALACGOCK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E354280)
-#define MENALACGOCK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E3544A0)
-#define MENALACGOCK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E353E00)
+#define MENALACGOCK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F1E74B0)
+#define MENALACGOCK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1E7A30)
+#define MENALACGOCK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F1E7620)
+#define MENALACGOCK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1E6F60)
+#define MENALACGOCK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F1E71F0)
+#define MENALACGOCK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F1E76C0)
+#define MENALACGOCK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F1E7710)
+#define MENALACGOCK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F1E74F0)
+#define MENALACGOCK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1E7190)
+#define MENALACGOCK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F1E7360)
+#define MENALACGOCK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F1E7580)
+#define MENALACGOCK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F1E6EE0)
 
-inline static constexpr unsigned int MENALACGOCK_TypeDefinitionIndex = 14703;
+inline static constexpr unsigned int MENALACGOCK_TypeDefinitionIndex = 15069;
 
 	class MENALACGOCK : public ::System::Object
 	{
 	public:
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlayerRoomDynamicConfigRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlayerRoomDynamicConfigRow*>**)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x6170);
+		}
+
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x39A90);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x6178);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x39A98);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlayerRoomDynamicConfigRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::PlayerRoomDynamicConfigRow*>**)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x39AA0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x6180);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0xCAB0);
+			return (::System::Boolean*)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x3730);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0xCAB1);
+			return (::System::Byte*)UnitySDK::FromName("", "MENALACGOCK")->GetStaticField(0x3731);
 		}
 
 		static ::System::Void _cctor()

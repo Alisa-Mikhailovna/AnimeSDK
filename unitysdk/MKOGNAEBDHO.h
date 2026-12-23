@@ -6,11 +6,11 @@ class ICKCNNLHLNF;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define MKOGNAEBDHO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC25C350)
-#define MKOGNAEBDHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC25C6A0)
-#define MKOGNAEBDHO_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC25CCA0)
+#define MKOGNAEBDHO_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC9EDDE0)
+#define MKOGNAEBDHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC9EE130)
+#define MKOGNAEBDHO_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC9EE730)
 
-inline static constexpr unsigned int MKOGNAEBDHO_TypeDefinitionIndex = 70166;
+inline static constexpr unsigned int MKOGNAEBDHO_TypeDefinitionIndex = 71368;
 
 	class MKOGNAEBDHO : public ::System::Object
 	{

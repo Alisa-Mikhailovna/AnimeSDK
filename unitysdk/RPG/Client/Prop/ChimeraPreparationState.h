@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraPreparationState_TypeDefinitionIndex = 81212;
+	inline static constexpr unsigned int ChimeraPreparationState_TypeDefinitionIndex = 83117;
 
 	enum class ChimeraPreparationState : ::System::Int32
 	{

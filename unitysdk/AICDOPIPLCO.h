@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LNHNHNPJKGD;
 
-#define AICDOPIPLCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA0F030)
+#define AICDOPIPLCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E853200)
 
-inline static constexpr unsigned int AICDOPIPLCO_TypeDefinitionIndex = 44630;
+inline static constexpr unsigned int AICDOPIPLCO_TypeDefinitionIndex = 45327;
 
 	class AICDOPIPLCO : public ::System::Object
 	{

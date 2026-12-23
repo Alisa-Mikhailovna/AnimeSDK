@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HEOIKBMIIBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC8BFF0)
+#define HEOIKBMIIBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFCFC0)
 
-inline static constexpr unsigned int HEOIKBMIIBP_TypeDefinitionIndex = 44763;
+inline static constexpr unsigned int HEOIKBMIIBP_TypeDefinitionIndex = 45460;
 
 	class HEOIKBMIIBP : public ::System::Object
 	{

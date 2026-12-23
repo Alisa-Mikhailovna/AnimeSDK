@@ -4,18 +4,18 @@
 class PEGDMEJLFML;
 namespace System { class Object; }
 
-#define PEGDMEJLFML___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1E5990)
-#define PEGDMEJLFML___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1E59D0)
-#define PEGDMEJLFML___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F1E59E0)
+#define PEGDMEJLFML___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200ADA80)
+#define PEGDMEJLFML___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200ADAC0)
+#define PEGDMEJLFML___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x200ADAD0)
 
-inline static constexpr unsigned int PEGDMEJLFML___c_TypeDefinitionIndex = 29682;
+inline static constexpr unsigned int PEGDMEJLFML___c_TypeDefinitionIndex = 30442;
 
 	class PEGDMEJLFML___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x304D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14430);
 		}
 
 		static ::System::Void _cctor()

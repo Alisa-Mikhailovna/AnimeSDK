@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsShowInActionBar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOPFJBECBIN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D626E0)
-#define HOPFJBECBIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D62710)
+#define HOPFJBECBIN_CTOR_OFFSET UNITYSDK_OFFSET(0x178A4DD0)
+#define HOPFJBECBIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x178A4E00)
 
-inline static constexpr unsigned int HOPFJBECBIN_TypeDefinitionIndex = 55848;
+inline static constexpr unsigned int HOPFJBECBIN_TypeDefinitionIndex = 56977;
 
 	class HOPFJBECBIN
 	{

@@ -7,22 +7,22 @@ namespace RPG::Client { class CameraDataAndFlags; }
 namespace RPG::Client { class CameraFightStateCommonConfig; }
 namespace RPG::Client { class CameraFightStateSelectDarkTeamSelfEntityConfig; }
 
-#define HDEPAIHHFCI_CTOR_OFFSET UNITYSDK_OFFSET(0x16B75EB0)
-#define HDEPAIHHFCI_GETFIGHTSTATECONFIG_OFFSET UNITYSDK_OFFSET(0x16B75E70)
-#define HDEPAIHHFCI_INIT_OFFSET UNITYSDK_OFFSET(0x16B75640)
-#define HDEPAIHHFCI_REFRESH_OFFSET UNITYSDK_OFFSET(0x16B757A0)
-#define HDEPAIHHFCI_RESET_OFFSET UNITYSDK_OFFSET(0x16B75700)
+#define HDEPAIHHFCI_CTOR_OFFSET UNITYSDK_OFFSET(0x176E2430)
+#define HDEPAIHHFCI_GETFIGHTSTATECONFIG_OFFSET UNITYSDK_OFFSET(0x176E23F0)
+#define HDEPAIHHFCI_INIT_OFFSET UNITYSDK_OFFSET(0x176E1BD0)
+#define HDEPAIHHFCI_REFRESH_OFFSET UNITYSDK_OFFSET(0x176E1D30)
+#define HDEPAIHHFCI_RESET_OFFSET UNITYSDK_OFFSET(0x176E1C90)
 
-inline static constexpr unsigned int HDEPAIHHFCI_TypeDefinitionIndex = 71560;
+inline static constexpr unsigned int HDEPAIHHFCI_TypeDefinitionIndex = 72766;
 
 	class HDEPAIHHFCI : public ::System::Object
 	{
 	public:
-		::RPG::Client::CameraDataAndFlags* OMKPPIGCFDN; // 0x10
+		::ACBFNEKJDNP* LEOGIKABIGF; // 0x10
 		::RPG::Client::CameraFightStateSelectDarkTeamSelfEntityConfig* MAFIONBKPIE; // 0x18
-		::ACBFNEKJDNP* LEOGIKABIGF; // 0x20
-		::UnityEngine::Vector3 EPGIKHNGDEB; // 0x28
-		::System::Single JONIHNEBKCO; // 0x34
+		::RPG::Client::CameraDataAndFlags* OMKPPIGCFDN; // 0x20
+		::System::Single JONIHNEBKCO; // 0x28
+		::UnityEngine::Vector3 EPGIKHNGDEB; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HDEPAIHHFCI_CTOR_OFFSET))(this);

@@ -6,11 +6,11 @@
 #include "unitysdk/RPG/GameCore/FixVec2.h"
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define GELOKMAINFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BD090)
-#define GELOKMAINFB_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D7BCC00)
-#define GELOKMAINFB_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D7BC8F0)
+#define GELOKMAINFB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E600270)
+#define GELOKMAINFB_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E5FFDE0)
+#define GELOKMAINFB_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E5FFAD0)
 
-inline static constexpr unsigned int GELOKMAINFB_TypeDefinitionIndex = 38130;
+inline static constexpr unsigned int GELOKMAINFB_TypeDefinitionIndex = 38790;
 
 	class GELOKMAINFB : public ::System::Object
 	{

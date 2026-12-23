@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int IVisualTreeUpdater_TypeDefinitionIndex = 5917;
+	inline static constexpr unsigned int IVisualTreeUpdater_TypeDefinitionIndex = 5930;
 
 	class IVisualTreeUpdater
 	{

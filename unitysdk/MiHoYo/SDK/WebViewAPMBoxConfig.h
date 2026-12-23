@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WEBVIEWAPMBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE61590)
+#define MIHOYO_SDK_WEBVIEWAPMBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC889C0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int WebViewAPMBoxConfig_TypeDefinitionIndex = 7929;
+	inline static constexpr unsigned int WebViewAPMBoxConfig_TypeDefinitionIndex = 7972;
 
 	class WebViewAPMBoxConfig : public ::System::Object
 	{

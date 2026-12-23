@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LockEntityStreamingReason_TypeDefinitionIndex = 58482;
+	inline static constexpr unsigned int LockEntityStreamingReason_TypeDefinitionIndex = 59613;
 
 	enum class LockEntityStreamingReason : ::System::Int32
 	{

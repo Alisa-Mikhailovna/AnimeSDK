@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TimelineWrapMode_TypeDefinitionIndex = 24985;
+	inline static constexpr unsigned int TimelineWrapMode_TypeDefinitionIndex = 25640;
 
 	enum class TimelineWrapMode : ::System::Int32
 	{

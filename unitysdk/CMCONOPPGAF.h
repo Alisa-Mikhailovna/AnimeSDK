@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchAliveSourceEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CMCONOPPGAF_CTOR_OFFSET UNITYSDK_OFFSET(0xE366B40)
-#define CMCONOPPGAF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xE366B60)
+#define CMCONOPPGAF_CTOR_OFFSET UNITYSDK_OFFSET(0xED6F710)
+#define CMCONOPPGAF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xED6F730)
 
-inline static constexpr unsigned int CMCONOPPGAF_TypeDefinitionIndex = 60427;
+inline static constexpr unsigned int CMCONOPPGAF_TypeDefinitionIndex = 61563;
 
 	class CMCONOPPGAF
 	{

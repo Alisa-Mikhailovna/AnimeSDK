@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NpcPerfStatConfig; }
 
-#define RPG_GAMECORE_NPCPERFSTATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF6270)
-#define RPG_GAMECORE_NPCPERFSTATCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF6230)
+#define RPG_GAMECORE_NPCPERFSTATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A0880)
+#define RPG_GAMECORE_NPCPERFSTATCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9A0840)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NpcPerfStatConfig_TypeDefinitionIndex = 19299;
+	inline static constexpr unsigned int NpcPerfStatConfig_TypeDefinitionIndex = 19926;
 
 	class NpcPerfStatConfig : public ::RPG::GameCore::JsonConfig
 	{

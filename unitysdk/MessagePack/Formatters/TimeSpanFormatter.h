@@ -7,21 +7,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 
-#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD08E50)
-#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD08D90)
-#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD08DB0)
-#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD08DA0)
+#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB24990)
+#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB248D0)
+#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB248F0)
+#define MESSAGEPACK_FORMATTERS_TIMESPANFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB248E0)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int TimeSpanFormatter_TypeDefinitionIndex = 7498;
+	inline static constexpr unsigned int TimeSpanFormatter_TypeDefinitionIndex = 7511;
 
 	class TimeSpanFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::TimeSpan>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::TimeSpan>**)UnitySDK::FromName("MessagePack.Formatters", "TimeSpanFormatter")->GetStaticField(0x47BF0);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::TimeSpan>**)UnitySDK::FromName("MessagePack.Formatters", "TimeSpanFormatter")->GetStaticField(0x34E20);
 		}
 
 		::System::Void _ctor()

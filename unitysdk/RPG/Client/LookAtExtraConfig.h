@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LookAtExtraConfig_TypeDefinitionIndex = 70260;
+	inline static constexpr unsigned int LookAtExtraConfig_TypeDefinitionIndex = 71462;
 
 	struct alignas(4) LookAtExtraConfig
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightBonfireKeyConfig; }
 
-#define RPG_GAMECORE_GRIDFIGHTBONFIREKEYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E931E10)
-#define RPG_GAMECORE_GRIDFIGHTBONFIREKEYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E931DD0)
+#define RPG_GAMECORE_GRIDFIGHTBONFIREKEYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C2020)
+#define RPG_GAMECORE_GRIDFIGHTBONFIREKEYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7C1FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightBonfireKeyConfig_TypeDefinitionIndex = 19780;
+	inline static constexpr unsigned int GridFightBonfireKeyConfig_TypeDefinitionIndex = 20407;
 
 	class GridFightBonfireKeyConfig : public ::RPG::GameCore::JsonConfig
 	{

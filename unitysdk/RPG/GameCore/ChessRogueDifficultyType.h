@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChessRogueDifficultyType_TypeDefinitionIndex = 14912;
+	inline static constexpr unsigned int ChessRogueDifficultyType_TypeDefinitionIndex = 15280;
 
 	enum class ChessRogueDifficultyType : ::System::Int32
 	{

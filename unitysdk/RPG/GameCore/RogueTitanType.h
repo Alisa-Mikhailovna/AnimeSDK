@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTitanType_TypeDefinitionIndex = 10644;
+	inline static constexpr unsigned int RogueTitanType_TypeDefinitionIndex = 10935;
 
 	enum class RogueTitanType : ::System::Int32
 	{

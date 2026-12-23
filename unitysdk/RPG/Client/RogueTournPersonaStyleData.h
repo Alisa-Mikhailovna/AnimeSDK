@@ -4,21 +4,21 @@
 namespace RPG::Client { class RogueTournPersonaStyleData; }
 namespace RPG::Client { template <typename T1, typename T2> class RogueInstanceCacheManager_2; }
 
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA9DD20)
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEA9DA90)
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA_GETDATA_OFFSET UNITYSDK_OFFSET(0xEA9DB50)
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA__CREATEDATA_OFFSET UNITYSDK_OFFSET(0xEA9DBE0)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA_CCTOR_OFFSET UNITYSDK_OFFSET(0xF45AEF0)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF45AC60)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA_GETDATA_OFFSET UNITYSDK_OFFSET(0xF45AD20)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEDATA__CREATEDATA_OFFSET UNITYSDK_OFFSET(0xF45ADB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournPersonaStyleData_TypeDefinitionIndex = 69696;
+	inline static constexpr unsigned int RogueTournPersonaStyleData_TypeDefinitionIndex = 70897;
 
 	class RogueTournPersonaStyleData : public ::RPG::Client::RogueTournPersonaStyleDataBase
 	{
 	public:
 		static ::RPG::Client::RogueInstanceCacheManager_2<::System::UInt32, ::RPG::Client::RogueTournPersonaStyleData*>** StaticGet__CacheManager()
 		{
-			return (::RPG::Client::RogueInstanceCacheManager_2<::System::UInt32, ::RPG::Client::RogueTournPersonaStyleData*>**)UnitySDK::FromName("RPG.Client", "RogueTournPersonaStyleData")->GetStaticField(0x728E0);
+			return (::RPG::Client::RogueInstanceCacheManager_2<::System::UInt32, ::RPG::Client::RogueTournPersonaStyleData*>**)UnitySDK::FromName("RPG.Client", "RogueTournPersonaStyleData")->GetStaticField(0x772B0);
 		}
 
 		::System::Void _ctor()

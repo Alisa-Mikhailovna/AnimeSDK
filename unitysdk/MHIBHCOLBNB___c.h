@@ -4,18 +4,18 @@
 class MHIBHCOLBNB;
 namespace System { class Object; }
 
-#define MHIBHCOLBNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD847A0)
-#define MHIBHCOLBNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD847E0)
-#define MHIBHCOLBNB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD847F0)
+#define MHIBHCOLBNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C65FC0)
+#define MHIBHCOLBNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C66000)
+#define MHIBHCOLBNB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C66010)
 
-inline static constexpr unsigned int MHIBHCOLBNB___c_TypeDefinitionIndex = 35181;
+inline static constexpr unsigned int MHIBHCOLBNB___c_TypeDefinitionIndex = 35939;
 
 	class MHIBHCOLBNB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x581D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x367A0);
 		}
 
 		static ::System::Void _cctor()

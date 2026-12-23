@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IRogueTournDifficultyWithDivision_TypeDefinitionIndex = 69523;
+	inline static constexpr unsigned int IRogueTournDifficultyWithDivision_TypeDefinitionIndex = 70724;
 
 	class IRogueTournDifficultyWithDivision
 	{

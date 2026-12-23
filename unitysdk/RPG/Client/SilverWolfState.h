@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SilverWolfState_TypeDefinitionIndex = 69912;
+	inline static constexpr unsigned int SilverWolfState_TypeDefinitionIndex = 71114;
 
 	enum class SilverWolfState : ::System::Int32
 	{

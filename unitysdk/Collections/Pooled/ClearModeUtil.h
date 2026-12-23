@@ -4,7 +4,7 @@
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int ClearModeUtil_TypeDefinitionIndex = 5092;
+	inline static constexpr unsigned int ClearModeUtil_TypeDefinitionIndex = 5104;
 
 	class ClearModeUtil : public ::System::Object
 	{

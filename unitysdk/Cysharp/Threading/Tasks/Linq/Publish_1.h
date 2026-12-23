@@ -9,7 +9,7 @@ namespace System::Threading { class CancellationTokenSource; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Publish_1_TypeDefinitionIndex = 46563;
+	inline static constexpr unsigned int Publish_1_TypeDefinitionIndex = 47391;
 
 	template <typename T>
 	class Publish_1 : public ::System::Object

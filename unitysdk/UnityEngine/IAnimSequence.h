@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int IAnimSequence_TypeDefinitionIndex = 5732;
+	inline static constexpr unsigned int IAnimSequence_TypeDefinitionIndex = 5745;
 
 	class IAnimSequence
 	{

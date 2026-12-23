@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class DestroyAllNPCMonsterInArea; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define INNFAFAKGKH_CTOR_OFFSET UNITYSDK_OFFSET(0xB8296F0)
-#define INNFAFAKGKH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB829700)
-#define INNFAFAKGKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB829740)
-#define INNFAFAKGKH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB829AB0)
-#define INNFAFAKGKH_TICK_OFFSET UNITYSDK_OFFSET(0xB829B00)
+#define INNFAFAKGKH_CTOR_OFFSET UNITYSDK_OFFSET(0xBEB23D0)
+#define INNFAFAKGKH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBEB23E0)
+#define INNFAFAKGKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEB2420)
+#define INNFAFAKGKH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBEB2790)
+#define INNFAFAKGKH_TICK_OFFSET UNITYSDK_OFFSET(0xBEB27E0)
 
-inline static constexpr unsigned int INNFAFAKGKH_TypeDefinitionIndex = 53876;
+inline static constexpr unsigned int INNFAFAKGKH_TypeDefinitionIndex = 55004;
 
 	class INNFAFAKGKH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::DestroyAllNPCMonsterInArea* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::DestroyAllNPCMonsterInArea* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DestroyAllNPCMonsterInArea* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::DestroyAllNPCMonsterInArea*))((::PBYTE)hIl2Cpp + INNFAFAKGKH_CTOR_OFFSET))(this, a1, a2);

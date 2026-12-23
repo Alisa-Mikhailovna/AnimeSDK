@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ITimeRewindTarget_TypeDefinitionIndex = 62190;
+	inline static constexpr unsigned int ITimeRewindTarget_TypeDefinitionIndex = 63351;
 
 	class ITimeRewindTarget
 	{

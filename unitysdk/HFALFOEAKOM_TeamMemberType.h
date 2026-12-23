@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HFALFOEAKOM_TeamMemberType_TypeDefinitionIndex = 69506;
+inline static constexpr unsigned int HFALFOEAKOM_TeamMemberType_TypeDefinitionIndex = 70707;
 
 	enum class HFALFOEAKOM_TeamMemberType : ::System::Byte
 	{

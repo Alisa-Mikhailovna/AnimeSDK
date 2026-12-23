@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define NCFMHIMFADM_CTOR_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define NCFMHIMFADM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x23FB0)
+#define NCFMHIMFADM_CTOR_OFFSET UNITYSDK_OFFSET(0xB540)
+#define NCFMHIMFADM_TOSTRING_OFFSET UNITYSDK_OFFSET(0x28130)
 
-inline static constexpr unsigned int NCFMHIMFADM_TypeDefinitionIndex = 69681;
+inline static constexpr unsigned int NCFMHIMFADM_TypeDefinitionIndex = 70882;
 
 	struct alignas(4) NCFMHIMFADM
 	{

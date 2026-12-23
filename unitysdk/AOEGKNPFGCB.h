@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int AOEGKNPFGCB_TypeDefinitionIndex = 45210;
+inline static constexpr unsigned int AOEGKNPFGCB_TypeDefinitionIndex = 45940;
 
 	class AOEGKNPFGCB : public ::System::Object
 	{

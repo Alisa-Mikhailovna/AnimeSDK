@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAnimStateLogicType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FGLNACGOGAK_CTOR_OFFSET UNITYSDK_OFFSET(0x16689F20)
-#define FGLNACGOGAK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16689F50)
+#define FGLNACGOGAK_CTOR_OFFSET UNITYSDK_OFFSET(0x171B7F90)
+#define FGLNACGOGAK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x171B7FC0)
 
-inline static constexpr unsigned int FGLNACGOGAK_TypeDefinitionIndex = 55645;
+inline static constexpr unsigned int FGLNACGOGAK_TypeDefinitionIndex = 56774;
 
 	class FGLNACGOGAK
 	{

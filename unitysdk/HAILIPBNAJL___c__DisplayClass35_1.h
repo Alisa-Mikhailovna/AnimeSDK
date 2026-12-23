@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections { class BitArray; }
 
-#define HAILIPBNAJL___C__DISPLAYCLASS35_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7DAEC0)
-#define HAILIPBNAJL___C__DISPLAYCLASS35_1___CALCAIREROLLINFO_B__5_OFFSET UNITYSDK_OFFSET(0x1D7DC9F0)
+#define HAILIPBNAJL___C__DISPLAYCLASS35_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1E61E020)
+#define HAILIPBNAJL___C__DISPLAYCLASS35_1___CALCAIREROLLINFO_B__5_OFFSET UNITYSDK_OFFSET(0x1E61FB30)
 
-inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass35_1_TypeDefinitionIndex = 37342;
+inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass35_1_TypeDefinitionIndex = 38002;
 
-	template <typename T>
 	class HAILIPBNAJL___c__DisplayClass35_1 : public ::System::Object
 	{
 	public:

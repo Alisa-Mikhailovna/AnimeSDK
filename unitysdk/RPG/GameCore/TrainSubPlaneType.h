@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainSubPlaneType_TypeDefinitionIndex = 14200;
+	inline static constexpr unsigned int TrainSubPlaneType_TypeDefinitionIndex = 14566;
 
 	enum class TrainSubPlaneType : ::System::Int32
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define CRIWARE_CRIATOMDEBUGDETAIL_UTILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x17511A70)
-#define CRIWARE_CRIATOMDEBUGDETAIL_UTILITY_PTRTOSTRINGAUTOORNULL_OFFSET UNITYSDK_OFFSET(0x17511A40)
+#define CRIWARE_CRIATOMDEBUGDETAIL_UTILITY_CTOR_OFFSET UNITYSDK_OFFSET(0x17E0B9C0)
+#define CRIWARE_CRIATOMDEBUGDETAIL_UTILITY_PTRTOSTRINGAUTOORNULL_OFFSET UNITYSDK_OFFSET(0x17E0B990)
 
 namespace CriWare::CriAtomDebugDetail
 {
-	inline static constexpr unsigned int Utility_TypeDefinitionIndex = 41179;
+	inline static constexpr unsigned int Utility_TypeDefinitionIndex = 41837;
 
 	class Utility : public ::System::Object
 	{

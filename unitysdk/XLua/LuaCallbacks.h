@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define XLUA_LUACALLBACKS_CTOR_OFFSET UNITYSDK_OFFSET(0x15C77B20)
-#define XLUA_LUACALLBACKS_INITARRAYGET_OFFSET UNITYSDK_OFFSET(0x15C77B10)
+#define XLUA_LUACALLBACKS_CTOR_OFFSET UNITYSDK_OFFSET(0x166731A0)
+#define XLUA_LUACALLBACKS_INITARRAYGET_OFFSET UNITYSDK_OFFSET(0x16673190)
 
 namespace XLua
 {
-	inline static constexpr unsigned int LuaCallbacks_TypeDefinitionIndex = 51309;
+	inline static constexpr unsigned int LuaCallbacks_TypeDefinitionIndex = 52388;
 
 	class LuaCallbacks : public ::System::Object
 	{

@@ -5,12 +5,12 @@ namespace RPG::Client::LittleGame::FourRotateVoxel { class FourRotateVoxelMapInf
 namespace RPG::GameCore { class FourRotateVoxelFloorMapInfoConfig; }
 namespace RPG::GameCore { class FourRotateVoxelMapInfoConfig; }
 
-#define RPG_CLIENT_LITTLEGAME_FOURROTATEVOXEL_FOURROTATEVOXELUIVIEWCONTEXT___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDEDBDF0)
-#define RPG_CLIENT_LITTLEGAME_FOURROTATEVOXEL_FOURROTATEVOXELUIVIEWCONTEXT___C__DISPLAYCLASS86_0__GETLEVELUICONFIG_B__0_OFFSET UNITYSDK_OFFSET(0xDEDC160)
+#define RPG_CLIENT_LITTLEGAME_FOURROTATEVOXEL_FOURROTATEVOXELUIVIEWCONTEXT___C__DISPLAYCLASS86_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE89CDB0)
+#define RPG_CLIENT_LITTLEGAME_FOURROTATEVOXEL_FOURROTATEVOXELUIVIEWCONTEXT___C__DISPLAYCLASS86_0__GETLEVELUICONFIG_B__0_OFFSET UNITYSDK_OFFSET(0xE89D130)
 
 namespace RPG::Client::LittleGame::FourRotateVoxel
 {
-	inline static constexpr unsigned int FourRotateVoxelUIViewContext___c__DisplayClass86_0_TypeDefinitionIndex = 79167;
+	inline static constexpr unsigned int FourRotateVoxelUIViewContext___c__DisplayClass86_0_TypeDefinitionIndex = 80412;
 
 	class FourRotateVoxelUIViewContext___c__DisplayClass86_0 : public ::System::Object
 	{

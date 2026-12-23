@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeTemplateApplyRuleRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREETEMPLATEAPPLYRULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA75CD0)
-#define RPG_GAMECORE_MATCHTHREETEMPLATEAPPLYRULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA75A90)
+#define RPG_GAMECORE_MATCHTHREETEMPLATEAPPLYRULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F920130)
+#define RPG_GAMECORE_MATCHTHREETEMPLATEAPPLYRULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F91FEF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeTemplateApplyRuleRow_TypeDefinitionIndex = 11985;
+	inline static constexpr unsigned int MatchThreeTemplateApplyRuleRow_TypeDefinitionIndex = 12348;
 
 	class MatchThreeTemplateApplyRuleRow : public ::System::Object
 	{
@@ -19,8 +19,8 @@ namespace RPG::GameCore
 		::System::String* Mode; // 0x10
 		::System::String* TemplatePath; // 0x18
 		::System::UInt32 Round; // 0x20
-		::RPG::GameCore::MatchThreeTemplateType Type; // 0x24
-		::System::UInt32 PR; // 0x28
+		::System::UInt32 PR; // 0x24
+		::RPG::GameCore::MatchThreeTemplateType Type; // 0x28
 		::System::UInt32 ID; // 0x2C
 		::System::Void _ctor()
 		{

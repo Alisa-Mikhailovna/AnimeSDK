@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_STORY_EDITORPERFORMANCECHARACTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF382B50)
+#define RPGTOOLS_STORY_EDITORPERFORMANCECHARACTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFD56810)
 
 namespace RPGTools::Story
 {
-	inline static constexpr unsigned int EditorPerformanceCharacterConfig_TypeDefinitionIndex = 50026;
+	inline static constexpr unsigned int EditorPerformanceCharacterConfig_TypeDefinitionIndex = 50890;
 
 	class EditorPerformanceCharacterConfig : public ::System::Object
 	{

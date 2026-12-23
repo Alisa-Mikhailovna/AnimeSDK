@@ -6,14 +6,14 @@ namespace Newtonsoft::Json::Linq { class JRaw; }
 namespace Newtonsoft::Json::Linq { class JToken; }
 namespace System { class Object; }
 
-#define NEWTONSOFT_JSON_LINQ_JRAW_CLONETOKEN_OFFSET UNITYSDK_OFFSET(0x1D5490A0)
-#define NEWTONSOFT_JSON_LINQ_JRAW_CREATE_OFFSET UNITYSDK_OFFSET(0x1D548DA0)
-#define NEWTONSOFT_JSON_LINQ_JRAW_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D548D20)
-#define NEWTONSOFT_JSON_LINQ_JRAW_CTOR_OFFSET UNITYSDK_OFFSET(0x1D548C80)
+#define NEWTONSOFT_JSON_LINQ_JRAW_CLONETOKEN_OFFSET UNITYSDK_OFFSET(0x1E388230)
+#define NEWTONSOFT_JSON_LINQ_JRAW_CREATE_OFFSET UNITYSDK_OFFSET(0x1E387F30)
+#define NEWTONSOFT_JSON_LINQ_JRAW_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E387EB0)
+#define NEWTONSOFT_JSON_LINQ_JRAW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E387E10)
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int JRaw_TypeDefinitionIndex = 9766;
+	inline static constexpr unsigned int JRaw_TypeDefinitionIndex = 9895;
 
 	class JRaw : public ::Newtonsoft::Json::Linq::JValue
 	{

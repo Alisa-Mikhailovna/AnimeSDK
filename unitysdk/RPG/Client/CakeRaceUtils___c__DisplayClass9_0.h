@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_CAKERACEUTILS___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD290500)
-#define RPG_CLIENT_CAKERACEUTILS___C__DISPLAYCLASS9_0__TRANSFERTOENTRANCE_B__0_OFFSET UNITYSDK_OFFSET(0xD290880)
+#define RPG_CLIENT_CAKERACEUTILS___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBC7160)
+#define RPG_CLIENT_CAKERACEUTILS___C__DISPLAYCLASS9_0__TRANSFERTOENTRANCE_B__0_OFFSET UNITYSDK_OFFSET(0xDBC74E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceUtils___c__DisplayClass9_0_TypeDefinitionIndex = 61594;
+	inline static constexpr unsigned int CakeRaceUtils___c__DisplayClass9_0_TypeDefinitionIndex = 62748;
 
 	class CakeRaceUtils___c__DisplayClass9_0 : public ::System::Object
 	{

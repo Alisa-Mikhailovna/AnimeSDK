@@ -4,18 +4,18 @@
 class PANIFOJDEBM;
 namespace System { class Object; }
 
-#define PANIFOJDEBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1BBB60)
-#define PANIFOJDEBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1BBB90)
-#define PANIFOJDEBM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F1BBBA0)
+#define PANIFOJDEBM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20083AF0)
+#define PANIFOJDEBM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20083B20)
+#define PANIFOJDEBM___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20083B30)
 
-inline static constexpr unsigned int PANIFOJDEBM___c_TypeDefinitionIndex = 33541;
+inline static constexpr unsigned int PANIFOJDEBM___c_TypeDefinitionIndex = 34299;
 
 	class PANIFOJDEBM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2A5C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xF0B0);
 		}
 
 		static ::System::Void _cctor()

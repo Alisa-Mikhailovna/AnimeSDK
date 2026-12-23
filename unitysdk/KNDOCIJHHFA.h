@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class SpecialNPCDataRow; }
 namespace System { class String; }
 
-#define KNDOCIJHHFA_CTOR_OFFSET UNITYSDK_OFFSET(0xBDCF2F0)
+#define KNDOCIJHHFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4D7CD0)
 
-inline static constexpr unsigned int KNDOCIJHHFA_TypeDefinitionIndex = 70051;
+inline static constexpr unsigned int KNDOCIJHHFA_TypeDefinitionIndex = 71253;
 
 	class KNDOCIJHHFA : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Protobuf::WellKnownTypes
 {
-	inline static constexpr unsigned int NullValue_TypeDefinitionIndex = 36674;
+	inline static constexpr unsigned int NullValue_TypeDefinitionIndex = 37432;
 
 	enum class NullValue : ::System::Int32
 	{

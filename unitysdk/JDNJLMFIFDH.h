@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ST_ByCompareVariableString; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JDNJLMFIFDH_CTOR_OFFSET UNITYSDK_OFFSET(0xB9598B0)
-#define JDNJLMFIFDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9598E0)
+#define JDNJLMFIFDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC03A8D0)
+#define JDNJLMFIFDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC03A900)
 
-inline static constexpr unsigned int JDNJLMFIFDH_TypeDefinitionIndex = 53289;
+inline static constexpr unsigned int JDNJLMFIFDH_TypeDefinitionIndex = 54402;
 
 	class JDNJLMFIFDH
 	{

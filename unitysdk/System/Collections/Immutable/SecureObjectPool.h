@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_COLLECTIONS_IMMUTABLE_SECUREOBJECTPOOL_NEWID_OFFSET UNITYSDK_OFFSET(0x20036CF0)
+#define SYSTEM_COLLECTIONS_IMMUTABLE_SECUREOBJECTPOOL_NEWID_OFFSET UNITYSDK_OFFSET(0x20F32300)
 
 namespace System::Collections::Immutable
 {
-	inline static constexpr unsigned int SecureObjectPool_TypeDefinitionIndex = 6675;
+	inline static constexpr unsigned int SecureObjectPool_TypeDefinitionIndex = 6688;
 
 	class SecureObjectPool : public ::System::Object
 	{

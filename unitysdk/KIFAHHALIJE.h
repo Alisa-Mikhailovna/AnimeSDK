@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareLastKillSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KIFAHHALIJE_CTOR_OFFSET UNITYSDK_OFFSET(0xBCB3860)
-#define KIFAHHALIJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBCB3890)
+#define KIFAHHALIJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC3A6D90)
+#define KIFAHHALIJE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3A6DC0)
 
-inline static constexpr unsigned int KIFAHHALIJE_TypeDefinitionIndex = 55704;
+inline static constexpr unsigned int KIFAHHALIJE_TypeDefinitionIndex = 56833;
 
 	class KIFAHHALIJE
 	{

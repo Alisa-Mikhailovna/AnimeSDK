@@ -4,12 +4,12 @@
 namespace MiHoYo::SDK::Win { class OverseaAlertWithTitle; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_OVERSEAALERTWITHTITLE___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF33D70)
-#define MIHOYO_SDK_WIN_OVERSEAALERTWITHTITLE___C__DISPLAYCLASS17_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1CF33E40)
+#define MIHOYO_SDK_WIN_OVERSEAALERTWITHTITLE___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD55790)
+#define MIHOYO_SDK_WIN_OVERSEAALERTWITHTITLE___C__DISPLAYCLASS17_0__SHOW_B__0_OFFSET UNITYSDK_OFFSET(0x1DD55860)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int OverseaAlertWithTitle___c__DisplayClass17_0_TypeDefinitionIndex = 9317;
+	inline static constexpr unsigned int OverseaAlertWithTitle___c__DisplayClass17_0_TypeDefinitionIndex = 9436;
 
 	class OverseaAlertWithTitle___c__DisplayClass17_0 : public ::System::Object
 	{

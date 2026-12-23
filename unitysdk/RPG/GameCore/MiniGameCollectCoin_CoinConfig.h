@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MiniGameCollectCoin_CoinConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MINIGAMECOLLECTCOIN_COINCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9AE80)
-#define RPG_GAMECORE_MINIGAMECOLLECTCOIN_COINCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA9AD50)
+#define RPG_GAMECORE_MINIGAMECOLLECTCOIN_COINCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F945040)
+#define RPG_GAMECORE_MINIGAMECOLLECTCOIN_COINCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F944F10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MiniGameCollectCoin_CoinConfig_TypeDefinitionIndex = 18964;
+	inline static constexpr unsigned int MiniGameCollectCoin_CoinConfig_TypeDefinitionIndex = 19584;
 
 	class MiniGameCollectCoin_CoinConfig : public ::RPG::GameCore::JsonConfig
 	{

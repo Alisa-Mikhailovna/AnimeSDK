@@ -4,26 +4,26 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203FCC00)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203FCC40)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C__CREATE_B__11_0_OFFSET UNITYSDK_OFFSET(0x203FCCB0)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x203FCC50)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212F4DC0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212F4E00)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C__CREATE_B__11_0_OFFSET UNITYSDK_OFFSET(0x212F4E70)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x212F4E10)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_WaitUntilPromise___c_TypeDefinitionIndex = 39182;
+	inline static constexpr unsigned int UniTask_WaitUntilPromise___c_TypeDefinitionIndex = 39841;
 
 	class UniTask_WaitUntilPromise___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Object*>** StaticGet___9__11_0()
-		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3A470);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3A478);
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF160);
+		}
+
+		static ::System::Action_1<::System::Object*>** StaticGet___9__11_0()
+		{
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF168);
 		}
 
 		static ::System::Void _cctor()

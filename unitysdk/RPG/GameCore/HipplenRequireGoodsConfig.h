@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HipplenRequireGoodsConfig; }
 
-#define RPG_GAMECORE_HIPPLENREQUIREGOODSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E983050)
-#define RPG_GAMECORE_HIPPLENREQUIREGOODSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E982E90)
+#define RPG_GAMECORE_HIPPLENREQUIREGOODSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85CA80)
+#define RPG_GAMECORE_HIPPLENREQUIREGOODSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85C8C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenRequireGoodsConfig_TypeDefinitionIndex = 16964;
+	inline static constexpr unsigned int HipplenRequireGoodsConfig_TypeDefinitionIndex = 17579;
 
 	class HipplenRequireGoodsConfig : public ::RPG::GameCore::JsonConfig
 	{

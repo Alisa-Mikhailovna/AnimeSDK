@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Sofa/BaseViewModel.h"
 
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESGAMEPLAYSTARVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD40F830)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESGAMEPLAYSTARVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xDCFC650)
 
 namespace RPG::Client::ChenLingFes
 {
-	inline static constexpr unsigned int ChenLingFesGameplayStarViewModel_TypeDefinitionIndex = 84168;
+	inline static constexpr unsigned int ChenLingFesGameplayStarViewModel_TypeDefinitionIndex = 86828;
 
 	class ChenLingFesGameplayStarViewModel : public ::Sofa::BaseViewModel
 	{

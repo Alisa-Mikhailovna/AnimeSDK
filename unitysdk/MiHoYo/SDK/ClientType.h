@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ClientType_TypeDefinitionIndex = 8096;
+	inline static constexpr unsigned int ClientType_TypeDefinitionIndex = 8140;
 
 	enum class ClientType : ::System::Int32
 	{

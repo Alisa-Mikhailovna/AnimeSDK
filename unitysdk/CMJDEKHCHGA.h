@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class CMJDEKHCHGA;
-class CMJDEKHCHGA_INCNAAKNJCP;
+class CMJDEKHCHGA_BJIPOGPIEEP;
 class EKACOEJLABN;
 class IKBAMHGDEJC;
 namespace System { class Object; }
@@ -12,36 +12,36 @@ namespace System::Collections::Generic { template <typename T> class LinkedList_
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define CMJDEKHCHGA_AJMDOFDBEPH_OFFSET UNITYSDK_OFFSET(0xE377900)
-#define CMJDEKHCHGA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xE377210)
-#define CMJDEKHCHGA_CENIHLGJJLN_OFFSET UNITYSDK_OFFSET(0xE377A70)
-#define CMJDEKHCHGA_CIJIENDMPJN_OFFSET UNITYSDK_OFFSET(0xE3783B0)
-#define CMJDEKHCHGA_CTOR_OFFSET UNITYSDK_OFFSET(0xE3773C0)
-#define CMJDEKHCHGA_DCCGAOLPDDF_OFFSET UNITYSDK_OFFSET(0xE378000)
-#define CMJDEKHCHGA_FIDDCHDLDBI_OFFSET UNITYSDK_OFFSET(0xE3779D0)
-#define CMJDEKHCHGA_GHFIJAHJFAK_OFFSET UNITYSDK_OFFSET(0xE3784E0)
-#define CMJDEKHCHGA_GIIMNBHFBPC_OFFSET UNITYSDK_OFFSET(0xE3777D0)
-#define CMJDEKHCHGA_HFBIBEGEEAI_OFFSET UNITYSDK_OFFSET(0xE377F70)
-#define CMJDEKHCHGA_HLLKLMNBGBP_OFFSET UNITYSDK_OFFSET(0xE377C60)
-#define CMJDEKHCHGA_INIJCJJLPKM_OFFSET UNITYSDK_OFFSET(0xE3775B0)
-#define CMJDEKHCHGA_JFCKFHAEEOO_OFFSET UNITYSDK_OFFSET(0xE3774E0)
-#define CMJDEKHCHGA_LAPGJHAGBOH_OFFSET UNITYSDK_OFFSET(0xE377820)
-#define CMJDEKHCHGA_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0xE377E30)
-#define CMJDEKHCHGA_NEIJJPIELPK_OFFSET UNITYSDK_OFFSET(0xE377B20)
-#define CMJDEKHCHGA_NNFIJFPGIGN_OFFSET UNITYSDK_OFFSET(0xE378560)
-#define CMJDEKHCHGA_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xE3782B0)
+#define CMJDEKHCHGA_AJMDOFDBEPH_OFFSET UNITYSDK_OFFSET(0xEFD6F50)
+#define CMJDEKHCHGA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xEFD6860)
+#define CMJDEKHCHGA_CENIHLGJJLN_OFFSET UNITYSDK_OFFSET(0xEFD70C0)
+#define CMJDEKHCHGA_CIJIENDMPJN_OFFSET UNITYSDK_OFFSET(0xEFD7A00)
+#define CMJDEKHCHGA_CTOR_OFFSET UNITYSDK_OFFSET(0xEFD6A10)
+#define CMJDEKHCHGA_DCCGAOLPDDF_OFFSET UNITYSDK_OFFSET(0xEFD7650)
+#define CMJDEKHCHGA_FIDDCHDLDBI_OFFSET UNITYSDK_OFFSET(0xEFD7020)
+#define CMJDEKHCHGA_GHFIJAHJFAK_OFFSET UNITYSDK_OFFSET(0xEFD7B30)
+#define CMJDEKHCHGA_GIIMNBHFBPC_OFFSET UNITYSDK_OFFSET(0xEFD6E20)
+#define CMJDEKHCHGA_HFBIBEGEEAI_OFFSET UNITYSDK_OFFSET(0xEFD75C0)
+#define CMJDEKHCHGA_HLLKLMNBGBP_OFFSET UNITYSDK_OFFSET(0xEFD72B0)
+#define CMJDEKHCHGA_INIJCJJLPKM_OFFSET UNITYSDK_OFFSET(0xEFD6C00)
+#define CMJDEKHCHGA_JFCKFHAEEOO_OFFSET UNITYSDK_OFFSET(0xEFD6B30)
+#define CMJDEKHCHGA_LAPGJHAGBOH_OFFSET UNITYSDK_OFFSET(0xEFD6E70)
+#define CMJDEKHCHGA_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0xEFD7480)
+#define CMJDEKHCHGA_NEIJJPIELPK_OFFSET UNITYSDK_OFFSET(0xEFD7170)
+#define CMJDEKHCHGA_NNFIJFPGIGN_OFFSET UNITYSDK_OFFSET(0xEFD7BB0)
+#define CMJDEKHCHGA_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xEFD7900)
 
-inline static constexpr unsigned int CMJDEKHCHGA_TypeDefinitionIndex = 74160;
+inline static constexpr unsigned int CMJDEKHCHGA_TypeDefinitionIndex = 75370;
 
 	class CMJDEKHCHGA : public ::System::Object
 	{
 	public:
-		::IKBAMHGDEJC* AEEKINDJLDO; // 0x10
-		::UnityEngine::Transform* MEDDFCFOHLB; // 0x18
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Object*>* DDNNPNPOLNP; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::LinkedList_1<::System::Object*>*>* PDACFPPCAPB; // 0x28
-		::System::Collections::Generic::LinkedList_1<::System::Object*>* LHEOJAENLJP; // 0x30
-		::System::Collections::Generic::LinkedList_1<::System::Object*>* ADNDACGIHCH; // 0x38
+		::System::Collections::Generic::LinkedList_1<::System::Object*>* ADNDACGIHCH; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Collections::Generic::LinkedList_1<::System::Object*>*>* PDACFPPCAPB; // 0x18
+		::UnityEngine::Transform* MEDDFCFOHLB; // 0x20
+		::System::Collections::Generic::LinkedList_1<::System::Object*>* LHEOJAENLJP; // 0x28
+		::IKBAMHGDEJC* AEEKINDJLDO; // 0x30
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Object*>* DDNNPNPOLNP; // 0x38
 		::System::Int32 JHEEAFBMLNF; // 0x40
 		::System::Void _ctor()
 		{
@@ -83,9 +83,9 @@ inline static constexpr unsigned int CMJDEKHCHGA_TypeDefinitionIndex = 74160;
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_FIDDCHDLDBI_OFFSET))(this);
 		}
 
-		::CMJDEKHCHGA_INCNAAKNJCP* LAPGJHAGBOH(::System::String* a1)
+		::CMJDEKHCHGA_BJIPOGPIEEP* LAPGJHAGBOH(::System::String* a1)
 		{
-			return ((::CMJDEKHCHGA_INCNAAKNJCP*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_LAPGJHAGBOH_OFFSET))(this, a1);
+			return ((::CMJDEKHCHGA_BJIPOGPIEEP*(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_LAPGJHAGBOH_OFFSET))(this, a1);
 		}
 
 		::UnityEngine::GameObject* NEIJJPIELPK(::System::String* a1, ::UnityEngine::Transform* a2, ::EKACOEJLABN* a3)
@@ -98,14 +98,14 @@ inline static constexpr unsigned int CMJDEKHCHGA_TypeDefinitionIndex = 74160;
 			return ((::UnityEngine::GameObject*(*)(::PVOID, ::System::String*, ::UnityEngine::Transform*, ::EKACOEJLABN*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_HLLKLMNBGBP_OFFSET))(this, a1, a2, a3);
 		}
 
-		::System::Void AJMDOFDBEPH(::CMJDEKHCHGA_INCNAAKNJCP* a1, ::UnityEngine::Transform* a2, ::EKACOEJLABN* a3)
+		::System::Void AJMDOFDBEPH(::CMJDEKHCHGA_BJIPOGPIEEP* a1, ::UnityEngine::Transform* a2, ::EKACOEJLABN* a3)
 		{
-			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_INCNAAKNJCP*, ::UnityEngine::Transform*, ::EKACOEJLABN*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_AJMDOFDBEPH_OFFSET))(this, a1, a2, a3);
+			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_BJIPOGPIEEP*, ::UnityEngine::Transform*, ::EKACOEJLABN*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_AJMDOFDBEPH_OFFSET))(this, a1, a2, a3);
 		}
 
-		::System::Void GHFIJAHJFAK(::CMJDEKHCHGA_INCNAAKNJCP* a1, ::EKACOEJLABN* a2)
+		::System::Void GHFIJAHJFAK(::CMJDEKHCHGA_BJIPOGPIEEP* a1, ::EKACOEJLABN* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_INCNAAKNJCP*, ::EKACOEJLABN*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_GHFIJAHJFAK_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_BJIPOGPIEEP*, ::EKACOEJLABN*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_GHFIJAHJFAK_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void NNFIJFPGIGN(::UnityEngine::GameObject* a1, ::UnityEngine::Transform* a2)
@@ -113,19 +113,19 @@ inline static constexpr unsigned int CMJDEKHCHGA_TypeDefinitionIndex = 74160;
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::GameObject*, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_NNFIJFPGIGN_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void DCCGAOLPDDF(::CMJDEKHCHGA_INCNAAKNJCP* a1)
+		::System::Void DCCGAOLPDDF(::CMJDEKHCHGA_BJIPOGPIEEP* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_INCNAAKNJCP*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_DCCGAOLPDDF_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_BJIPOGPIEEP*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_DCCGAOLPDDF_OFFSET))(this, a1);
 		}
 
-		::System::Void CIJIENDMPJN(::CMJDEKHCHGA_INCNAAKNJCP* a1)
+		::System::Void CIJIENDMPJN(::CMJDEKHCHGA_BJIPOGPIEEP* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_INCNAAKNJCP*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_CIJIENDMPJN_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_BJIPOGPIEEP*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_CIJIENDMPJN_OFFSET))(this, a1);
 		}
 
-		::System::Void HFBIBEGEEAI(::CMJDEKHCHGA_INCNAAKNJCP* a1)
+		::System::Void HFBIBEGEEAI(::CMJDEKHCHGA_BJIPOGPIEEP* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_INCNAAKNJCP*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_HFBIBEGEEAI_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::CMJDEKHCHGA_BJIPOGPIEEP*))((::PBYTE)hIl2Cpp + CMJDEKHCHGA_HFBIBEGEEAI_OFFSET))(this, a1);
 		}
 
 		::System::Void CENIHLGJJLN()

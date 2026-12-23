@@ -10,12 +10,12 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_SUBMODIFIERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDE74E0)
-#define RPG_GAMECORE_SUBMODIFIERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDE7080)
+#define RPG_GAMECORE_SUBMODIFIERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC91310)
+#define RPG_GAMECORE_SUBMODIFIERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC90EB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubModifierData_TypeDefinitionIndex = 18396;
+	inline static constexpr unsigned int SubModifierData_TypeDefinitionIndex = 19016;
 
 	class SubModifierData : public ::RPG::GameCore::JsonConfig
 	{

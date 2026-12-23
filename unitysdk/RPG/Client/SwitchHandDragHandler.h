@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine::EventSystems { class PointerEventData; }
 
-#define RPG_CLIENT_SWITCHHANDDRAGHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC02DB0)
-#define RPG_CLIENT_SWITCHHANDDRAGHANDLER_ONDRAG_OFFSET UNITYSDK_OFFSET(0xEC02D60)
+#define RPG_CLIENT_SWITCHHANDDRAGHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0xF5FAC70)
+#define RPG_CLIENT_SWITCHHANDDRAGHANDLER_ONDRAG_OFFSET UNITYSDK_OFFSET(0xF5FAC20)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SwitchHandDragHandler_TypeDefinitionIndex = 75040;
+	inline static constexpr unsigned int SwitchHandDragHandler_TypeDefinitionIndex = 76266;
 
 	class SwitchHandDragHandler : public ::UnityEngine::MonoBehaviour
 	{

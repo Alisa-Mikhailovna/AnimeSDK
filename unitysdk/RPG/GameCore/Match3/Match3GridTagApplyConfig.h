@@ -7,12 +7,12 @@ namespace RPG::GameCore::Match3 { class Match3GridTagApplyConfig; }
 namespace RPG::GameCore::Match3 { class Match3TagApplyCondition; }
 namespace RPG::GameCore::Match3 { class Match3TagApplyPostAction; }
 
-#define RPG_GAMECORE_MATCH3_MATCH3GRIDTAGAPPLYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA696A0)
-#define RPG_GAMECORE_MATCH3_MATCH3GRIDTAGAPPLYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA694F0)
+#define RPG_GAMECORE_MATCH3_MATCH3GRIDTAGAPPLYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F913B00)
+#define RPG_GAMECORE_MATCH3_MATCH3GRIDTAGAPPLYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F913950)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int Match3GridTagApplyConfig_TypeDefinitionIndex = 25421;
+	inline static constexpr unsigned int Match3GridTagApplyConfig_TypeDefinitionIndex = 26079;
 
 	class Match3GridTagApplyConfig : public ::RPG::GameCore::JsonConfig
 	{

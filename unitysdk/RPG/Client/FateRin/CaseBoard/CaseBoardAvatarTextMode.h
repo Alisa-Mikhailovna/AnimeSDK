@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::CaseBoard
 {
-	inline static constexpr unsigned int CaseBoardAvatarTextMode_TypeDefinitionIndex = 83551;
+	inline static constexpr unsigned int CaseBoardAvatarTextMode_TypeDefinitionIndex = 85478;
 
 	enum class CaseBoardAvatarTextMode : ::System::Int32
 	{

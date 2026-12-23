@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByStatusCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NPHCDDPKFAC_CTOR_OFFSET UNITYSDK_OFFSET(0xC5ED480)
-#define NPHCDDPKFAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5ED560)
+#define NPHCDDPKFAC_CTOR_OFFSET UNITYSDK_OFFSET(0xCDAE810)
+#define NPHCDDPKFAC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDAE8F0)
 
-inline static constexpr unsigned int NPHCDDPKFAC_TypeDefinitionIndex = 56658;
+inline static constexpr unsigned int NPHCDDPKFAC_TypeDefinitionIndex = 57787;
 
 	class NPHCDDPKFAC
 	{

@@ -6,20 +6,20 @@ namespace System { class String; }
 namespace UnityEngine { class Animation; }
 namespace UnityEngine { class Transform; }
 
-#define LGHLMNLLNBB_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xBF2EDB0)
-#define LGHLMNLLNBB_CTOR_OFFSET UNITYSDK_OFFSET(0xBF2EE00)
-#define LGHLMNLLNBB_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xBF2EC60)
-#define LGHLMNLLNBB__ONBIND_OFFSET UNITYSDK_OFFSET(0xBF2EAE0)
+#define LGHLMNLLNBB_BIOBBNGDGDF_OFFSET UNITYSDK_OFFSET(0xC68C450)
+#define LGHLMNLLNBB_CTOR_OFFSET UNITYSDK_OFFSET(0xC68C4A0)
+#define LGHLMNLLNBB_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC68C2F0)
+#define LGHLMNLLNBB__ONBIND_OFFSET UNITYSDK_OFFSET(0xC68C170)
 
-inline static constexpr unsigned int LGHLMNLLNBB_TypeDefinitionIndex = 73882;
+inline static constexpr unsigned int LGHLMNLLNBB_TypeDefinitionIndex = 75093;
 
 	class LGHLMNLLNBB : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* GHGAKNDLKGM; // 0x60
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x68
+		::UnityEngine::Transform* GHGAKNDLKGM; // 0x68
 		::UnityEngine::Transform* CBFEKJKIHLN; // 0x70
-		::System::Boolean IAPJFCPEOBL; // 0x78
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x78
+		::System::Boolean IAPJFCPEOBL; // 0x80
 		// static const ::System::String* FBJEELGJKLK; // 0x0
 		// static const ::System::String* IJHFOIAGGDI; // 0x0
 		// static const ::System::String* PFBDHNPIBOH; // 0x0

@@ -8,17 +8,17 @@ namespace System { class String; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_CONFIRMWITHTITLE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1CDE9960)
-#define MIHOYO_SDK_CONFIRMWITHTITLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDEA6E0)
-#define MIHOYO_SDK_CONFIRMWITHTITLE_HIDE_OFFSET UNITYSDK_OFFSET(0x1CDEA5D0)
-#define MIHOYO_SDK_CONFIRMWITHTITLE_ONTAPCANCEL_OFFSET UNITYSDK_OFFSET(0x1CDEA610)
-#define MIHOYO_SDK_CONFIRMWITHTITLE_ONTAPCONFIRM_OFFSET UNITYSDK_OFFSET(0x1CDEA670)
-#define MIHOYO_SDK_CONFIRMWITHTITLE_SHOW_OFFSET UNITYSDK_OFFSET(0x1CDEA3A0)
-#define MIHOYO_SDK_CONFIRMWITHTITLE_START_OFFSET UNITYSDK_OFFSET(0x1CDEA140)
+#define MIHOYO_SDK_CONFIRMWITHTITLE_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DC086B0)
+#define MIHOYO_SDK_CONFIRMWITHTITLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC09430)
+#define MIHOYO_SDK_CONFIRMWITHTITLE_HIDE_OFFSET UNITYSDK_OFFSET(0x1DC09320)
+#define MIHOYO_SDK_CONFIRMWITHTITLE_ONTAPCANCEL_OFFSET UNITYSDK_OFFSET(0x1DC09360)
+#define MIHOYO_SDK_CONFIRMWITHTITLE_ONTAPCONFIRM_OFFSET UNITYSDK_OFFSET(0x1DC093C0)
+#define MIHOYO_SDK_CONFIRMWITHTITLE_SHOW_OFFSET UNITYSDK_OFFSET(0x1DC090F0)
+#define MIHOYO_SDK_CONFIRMWITHTITLE_START_OFFSET UNITYSDK_OFFSET(0x1DC08E90)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ConfirmWithTitle_TypeDefinitionIndex = 8011;
+	inline static constexpr unsigned int ConfirmWithTitle_TypeDefinitionIndex = 8054;
 
 	class ConfirmWithTitle : public ::MiHoYo::SDK::UIElement
 	{
@@ -39,12 +39,12 @@ namespace MiHoYo::SDK
 		::UnityEngine::UI::Text* confirmText; // 0xB8
 		static ::MiHoYo::SDK::ConfirmWithTitle** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::ConfirmWithTitle**)UnitySDK::FromName("MiHoYo.SDK", "ConfirmWithTitle")->GetStaticField(0x55200);
+			return (::MiHoYo::SDK::ConfirmWithTitle**)UnitySDK::FromName("MiHoYo.SDK", "ConfirmWithTitle")->GetStaticField(0x3E060);
 		}
 
 		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
 		{
-			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "ConfirmWithTitle")->GetStaticField(0x55208);
+			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "ConfirmWithTitle")->GetStaticField(0x3E068);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0

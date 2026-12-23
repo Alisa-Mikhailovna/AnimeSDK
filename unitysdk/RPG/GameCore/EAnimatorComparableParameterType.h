@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAnimatorComparableParameterType_TypeDefinitionIndex = 10506;
+	inline static constexpr unsigned int EAnimatorComparableParameterType_TypeDefinitionIndex = 10797;
 
 	enum class EAnimatorComparableParameterType : ::System::Int32
 	{

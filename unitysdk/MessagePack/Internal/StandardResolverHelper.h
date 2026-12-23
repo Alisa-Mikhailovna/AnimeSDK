@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace MessagePack { class IFormatterResolver; }
 
-#define MESSAGEPACK_INTERNAL_STANDARDRESOLVERHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD34CD0)
+#define MESSAGEPACK_INTERNAL_STANDARDRESOLVERHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB50810)
 
 namespace MessagePack::Internal
 {
-	inline static constexpr unsigned int StandardResolverHelper_TypeDefinitionIndex = 7355;
+	inline static constexpr unsigned int StandardResolverHelper_TypeDefinitionIndex = 7368;
 
 	class StandardResolverHelper : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::MessagePack::IFormatterResolver*>** StaticGet_DefaultResolvers()
 		{
-			return (::Il2CppArray<::MessagePack::IFormatterResolver*>**)UnitySDK::FromName("MessagePack.Internal", "StandardResolverHelper")->GetStaticField(0x4AFD0);
+			return (::Il2CppArray<::MessagePack::IFormatterResolver*>**)UnitySDK::FromName("MessagePack.Internal", "StandardResolverHelper")->GetStaticField(0x36ED0);
 		}
 
 		static ::System::Void _cctor()

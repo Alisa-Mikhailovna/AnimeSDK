@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class RectTransform; }
 
-#define RPG_CLIENT_MONOTABCONTROL_LAYOUTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE2BC270)
+#define RPG_CLIENT_MONOTABCONTROL_LAYOUTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC71100)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoTabControl_LayoutItem_TypeDefinitionIndex = 74687;
+	inline static constexpr unsigned int MonoTabControl_LayoutItem_TypeDefinitionIndex = 75901;
 
 	class MonoTabControl_LayoutItem : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 namespace RPG::GameCore { class EvolveBuildRewardBoxGear; }
 namespace RPG::GameCore { class EvolveBuildRewardBoxGearUpgrade; }
 
-#define RPG_GAMECORE_EVOLVEBUILDREWARDBOX___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF115160)
-#define RPG_GAMECORE_EVOLVEBUILDREWARDBOX___C__DISPLAYCLASS16_0___ADDTOWAVEDATA_B__0_OFFSET UNITYSDK_OFFSET(0xF117A20)
+#define RPG_GAMECORE_EVOLVEBUILDREWARDBOX___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFB0EE40)
+#define RPG_GAMECORE_EVOLVEBUILDREWARDBOX___C__DISPLAYCLASS16_0___ADDTOWAVEDATA_B__0_OFFSET UNITYSDK_OFFSET(0xFB11700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildRewardBox___c__DisplayClass16_0_TypeDefinitionIndex = 54731;
+	inline static constexpr unsigned int EvolveBuildRewardBox___c__DisplayClass16_0_TypeDefinitionIndex = 55860;
 
 	class EvolveBuildRewardBox___c__DisplayClass16_0 : public ::System::Object
 	{

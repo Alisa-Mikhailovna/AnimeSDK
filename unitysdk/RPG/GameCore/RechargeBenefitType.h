@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RechargeBenefitType_TypeDefinitionIndex = 14766;
+	inline static constexpr unsigned int RechargeBenefitType_TypeDefinitionIndex = 15134;
 
 	enum class RechargeBenefitType : ::System::Int32
 	{

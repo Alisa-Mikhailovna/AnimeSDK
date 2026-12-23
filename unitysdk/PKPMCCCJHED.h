@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 namespace RPG::GameCore { class FloorCustomFloatConfig; }
 
-#define PKPMCCCJHED_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1B260)
-#define PKPMCCCJHED_ISVALUEEQUALSTO_OFFSET UNITYSDK_OFFSET(0xCC1B350)
+#define PKPMCCCJHED_CTOR_OFFSET UNITYSDK_OFFSET(0xD440D20)
+#define PKPMCCCJHED_ISVALUEEQUALSTO_OFFSET UNITYSDK_OFFSET(0xD440E10)
 
-inline static constexpr unsigned int PKPMCCCJHED_TypeDefinitionIndex = 63498;
+inline static constexpr unsigned int PKPMCCCJHED_TypeDefinitionIndex = 64676;
 
 	class PKPMCCCJHED
 	{

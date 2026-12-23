@@ -6,24 +6,24 @@ namespace RPG::Client::LittleGame { class ElfRestaurantGameEntity; }
 namespace RPG::GameCore { class ST_Side_ElfInteractCurrentSlot; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDKOJCCDEKJ_APCGKNBLMPE_OFFSET UNITYSDK_OFFSET(0xC924E80)
-#define PDKOJCCDEKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC924910)
-#define PDKOJCCDEKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC924940)
-#define PDKOJCCDEKJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC925180)
-#define PDKOJCCDEKJ_TICK_OFFSET UNITYSDK_OFFSET(0xC9251D0)
+#define PDKOJCCDEKJ_APCGKNBLMPE_OFFSET UNITYSDK_OFFSET(0xD1704C0)
+#define PDKOJCCDEKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD16FF50)
+#define PDKOJCCDEKJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD16FF80)
+#define PDKOJCCDEKJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD1707C0)
+#define PDKOJCCDEKJ_TICK_OFFSET UNITYSDK_OFFSET(0xD170810)
 
-inline static constexpr unsigned int PDKOJCCDEKJ_TypeDefinitionIndex = 53282;
+inline static constexpr unsigned int PDKOJCCDEKJ_TypeDefinitionIndex = 54395;
 
 	class PDKOJCCDEKJ
 	{
 	public:
 		::RPG::Client::LittleGame::ElfRestaurantGameEntity* EENKEBPDHCN; // 0x28
 		::UnityEngine::Vector3 OIMMGKNHKOA; // 0x30
-		::UnityEngine::Vector3 FCAOOKFEOHC; // 0x3C
-		::UnityEngine::Quaternion ACDOFFNEDEF; // 0x48
-		::System::Single KLBFFEFFJID; // 0x58
-		::System::Single PGMIOKKLHIE; // 0x5C
-		::UnityEngine::Quaternion HBAIICJGPGC; // 0x60
+		::UnityEngine::Quaternion HBAIICJGPGC; // 0x3C
+		::System::Single KLBFFEFFJID; // 0x4C
+		::UnityEngine::Vector3 FCAOOKFEOHC; // 0x50
+		::UnityEngine::Quaternion ACDOFFNEDEF; // 0x5C
+		::System::Single PGMIOKKLHIE; // 0x6C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Side_ElfInteractCurrentSlot* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ST_Side_ElfInteractCurrentSlot*))((::PBYTE)hIl2Cpp + PDKOJCCDEKJ_CTOR_OFFSET))(this, a1, a2);

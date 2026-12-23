@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int HENPKNCKGGI_TypeDefinitionIndex = 32415;
+inline static constexpr unsigned int HENPKNCKGGI_TypeDefinitionIndex = 33173;
 
 	enum class HENPKNCKGGI : ::System::Int32
 	{

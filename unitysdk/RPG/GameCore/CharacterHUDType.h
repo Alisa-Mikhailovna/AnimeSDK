@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterHUDType_TypeDefinitionIndex = 16716;
+	inline static constexpr unsigned int CharacterHUDType_TypeDefinitionIndex = 17151;
 
 	enum class CharacterHUDType : ::System::Int32
 	{

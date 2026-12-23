@@ -5,16 +5,16 @@
 class FCOEMCEDLNL;
 class GAEAILHCONM;
 
-#define GAEAILHCONM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFF97A0)
-#define GAEAILHCONM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFF9660)
+#define GAEAILHCONM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE790F0)
+#define GAEAILHCONM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE78FB0)
 
-inline static constexpr unsigned int GAEAILHCONM_TypeDefinitionIndex = 11219;
+inline static constexpr unsigned int GAEAILHCONM_TypeDefinitionIndex = 11551;
 
 	class GAEAILHCONM : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::ComicDessertDeviceAbilityKey BFLIFKBEOPJ; // 0x10
-		::System::Single MNDFOPKBHKP; // 0x14
+		::System::Single MNDFOPKBHKP; // 0x10
+		::RPG::GameCore::ComicDessertDeviceAbilityKey BFLIFKBEOPJ; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GAEAILHCONM_CTOR_OFFSET))(this);

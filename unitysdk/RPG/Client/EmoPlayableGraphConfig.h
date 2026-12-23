@@ -4,11 +4,11 @@
 namespace UnityEngine { class AnimationClip; }
 namespace UnityEngine { class AvatarMask; }
 
-#define RPG_CLIENT_EMOPLAYABLEGRAPHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B1100)
+#define RPG_CLIENT_EMOPLAYABLEGRAPHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE1480F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EmoPlayableGraphConfig_TypeDefinitionIndex = 73112;
+	inline static constexpr unsigned int EmoPlayableGraphConfig_TypeDefinitionIndex = 74323;
 
 	class EmoPlayableGraphConfig : public ::UnityEngine::ScriptableObject
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DFGEPHCKAHM_CTOR_OFFSET UNITYSDK_OFFSET(0xF18DFB0)
-#define DFGEPHCKAHM_GAOBNIHOCLL_OFFSET UNITYSDK_OFFSET(0xF18DF00)
+#define DFGEPHCKAHM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE198F0)
+#define DFGEPHCKAHM_GAOBNIHOCLL_OFFSET UNITYSDK_OFFSET(0xFE19840)
 
-inline static constexpr unsigned int DFGEPHCKAHM_TypeDefinitionIndex = 69270;
+inline static constexpr unsigned int DFGEPHCKAHM_TypeDefinitionIndex = 70471;
 
 	class DFGEPHCKAHM : public ::System::Object
 	{

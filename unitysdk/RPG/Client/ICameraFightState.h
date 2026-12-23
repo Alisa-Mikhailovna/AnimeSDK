@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ICameraFightState_TypeDefinitionIndex = 71546;
+	inline static constexpr unsigned int ICameraFightState_TypeDefinitionIndex = 72752;
 
 	class ICameraFightState
 	{

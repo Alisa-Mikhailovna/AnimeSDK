@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterRank_TypeDefinitionIndex = 10443;
+	inline static constexpr unsigned int MonsterRank_TypeDefinitionIndex = 10734;
 
 	enum class MonsterRank : ::System::Int32
 	{

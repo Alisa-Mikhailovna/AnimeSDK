@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CollierTriggerComponentEnableReason_TypeDefinitionIndex = 58734;
+	inline static constexpr unsigned int CollierTriggerComponentEnableReason_TypeDefinitionIndex = 59865;
 
 	enum class CollierTriggerComponentEnableReason : ::System::Int32
 	{

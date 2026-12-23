@@ -4,18 +4,18 @@
 class LCACCGHOGDB;
 namespace System { class Object; }
 
-#define LCACCGHOGDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC1FFC0)
-#define LCACCGHOGDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC20000)
-#define LCACCGHOGDB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FC20010)
+#define LCACCGHOGDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AFD960)
+#define LCACCGHOGDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AFD9A0)
+#define LCACCGHOGDB___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20AFD9B0)
 
-inline static constexpr unsigned int LCACCGHOGDB___c_TypeDefinitionIndex = 28503;
+inline static constexpr unsigned int LCACCGHOGDB___c_TypeDefinitionIndex = 29223;
 
 	class LCACCGHOGDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28070);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xDC60);
 		}
 
 		static ::System::Void _cctor()

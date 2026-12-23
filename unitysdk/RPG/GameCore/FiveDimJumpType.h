@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimJumpType_TypeDefinitionIndex = 16825;
+	inline static constexpr unsigned int FiveDimJumpType_TypeDefinitionIndex = 17440;
 
 	enum class FiveDimJumpType : ::System::UInt32
 	{

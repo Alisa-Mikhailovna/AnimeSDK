@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightNodePlugInType_TypeDefinitionIndex = 13761;
+	inline static constexpr unsigned int GridFightNodePlugInType_TypeDefinitionIndex = 14127;
 
 	enum class GridFightNodePlugInType : ::System::Int32
 	{

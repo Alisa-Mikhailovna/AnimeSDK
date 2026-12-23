@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_UINT64USERDATAATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6650C0)
+#define XLUA_UINT64USERDATAATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A81D0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int UInt64UserDataAttribute_TypeDefinitionIndex = 5610;
+	inline static constexpr unsigned int UInt64UserDataAttribute_TypeDefinitionIndex = 5622;
 
 	class UInt64UserDataAttribute : public ::System::Attribute
 	{

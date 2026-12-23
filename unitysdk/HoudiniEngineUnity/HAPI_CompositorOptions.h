@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_CompositorOptions_TypeDefinitionIndex = 41498;
+	inline static constexpr unsigned int HAPI_CompositorOptions_TypeDefinitionIndex = 42156;
 
 	struct alignas(4) HAPI_CompositorOptions
 	{

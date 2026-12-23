@@ -6,17 +6,17 @@ class MNKHPOAFPDP;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define MNKHPOAFPDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3EBFC0)
-#define MNKHPOAFPDP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E3EBFF0)
-#define MNKHPOAFPDP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3EBF70)
+#define MNKHPOAFPDP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F280D00)
+#define MNKHPOAFPDP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F280D30)
+#define MNKHPOAFPDP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F280CB0)
 
-inline static constexpr unsigned int MNKHPOAFPDP_TypeDefinitionIndex = 22733;
+inline static constexpr unsigned int MNKHPOAFPDP_TypeDefinitionIndex = 23380;
 
 	class MNKHPOAFPDP : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::Il2CppArray<::RPG::GameCore::DynamicFloat*>* EJHODPJIFIN; // 0x20
+		::Il2CppArray<::RPG::GameCore::DynamicFloat*>* EJHODPJIFIN; // 0x18
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
 		::System::UInt32 NFECLMGILCH; // 0x28
 		::System::Void _ctor()
 		{

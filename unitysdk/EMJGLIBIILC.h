@@ -6,9 +6,9 @@ class DODPFANHNDG;
 class KKIPKCDNPLE;
 namespace System { template <typename T> class Action_1; }
 
-#define EMJGLIBIILC_CTOR_OFFSET UNITYSDK_OFFSET(0x16492840)
+#define EMJGLIBIILC_CTOR_OFFSET UNITYSDK_OFFSET(0x16F57420)
 
-inline static constexpr unsigned int EMJGLIBIILC_TypeDefinitionIndex = 80148;
+inline static constexpr unsigned int EMJGLIBIILC_TypeDefinitionIndex = 81729;
 
 	class EMJGLIBIILC : public ::System::Object
 	{

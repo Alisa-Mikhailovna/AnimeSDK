@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::Console
 {
-	inline static constexpr unsigned int UGCProtocolManager_AgreementStatus_TypeDefinitionIndex = 8967;
+	inline static constexpr unsigned int UGCProtocolManager_AgreementStatus_TypeDefinitionIndex = 9074;
 
 	enum class UGCProtocolManager_AgreementStatus : ::System::Int32
 	{

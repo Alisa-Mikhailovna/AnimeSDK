@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinPreviewDirtyFlag_TypeDefinitionIndex = 57169;
+	inline static constexpr unsigned int FateRinPreviewDirtyFlag_TypeDefinitionIndex = 58300;
 
 	enum class FateRinPreviewDirtyFlag : ::System::Byte
 	{

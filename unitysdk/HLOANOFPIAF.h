@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByAttackSkillEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLOANOFPIAF_CTOR_OFFSET UNITYSDK_OFFSET(0x16CCEA10)
-#define HLOANOFPIAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16CCEA40)
+#define HLOANOFPIAF_CTOR_OFFSET UNITYSDK_OFFSET(0x1784C000)
+#define HLOANOFPIAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1784C030)
 
-inline static constexpr unsigned int HLOANOFPIAF_TypeDefinitionIndex = 55648;
+inline static constexpr unsigned int HLOANOFPIAF_TypeDefinitionIndex = 56777;
 
 	class HLOANOFPIAF
 	{

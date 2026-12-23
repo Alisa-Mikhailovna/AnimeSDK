@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HideEntityInActionBarByDelay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILKLJBPBDHI_CTOR_OFFSET UNITYSDK_OFFSET(0x1749C6F0)
-#define ILKLJBPBDHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1749C720)
+#define ILKLJBPBDHI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE71710)
+#define ILKLJBPBDHI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE71740)
 
-inline static constexpr unsigned int ILKLJBPBDHI_TypeDefinitionIndex = 56272;
+inline static constexpr unsigned int ILKLJBPBDHI_TypeDefinitionIndex = 57401;
 
 	class ILKLJBPBDHI
 	{

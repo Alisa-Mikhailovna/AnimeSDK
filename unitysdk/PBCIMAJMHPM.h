@@ -10,44 +10,44 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T1, typename T2> class IReadOnlyDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define PBCIMAJMHPM_BKKMOAEFCKG_1_OFFSET UNITYSDK_OFFSET(0xC8E4AF0)
-#define PBCIMAJMHPM_BKKMOAEFCKG_OFFSET UNITYSDK_OFFSET(0xC8E49F0)
-#define PBCIMAJMHPM_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8E5470)
-#define PBCIMAJMHPM_CJBBIPGADFA_OFFSET UNITYSDK_OFFSET(0xC8E4F30)
-#define PBCIMAJMHPM_ECAMENNGJPG_OFFSET UNITYSDK_OFFSET(0xC8E5200)
-#define PBCIMAJMHPM_EDMOBENDDJK_OFFSET UNITYSDK_OFFSET(0xC8E4E80)
-#define PBCIMAJMHPM_GET_REPLAYFILEPATH_OFFSET UNITYSDK_OFFSET(0xC8E4D00)
-#define PBCIMAJMHPM_GET_SCREENDEBUGLOGOWNERID_OFFSET UNITYSDK_OFFSET(0xC8E4DC0)
-#define PBCIMAJMHPM_IAKHCMHDHGE_OFFSET UNITYSDK_OFFSET(0xC8E4BD0)
-#define PBCIMAJMHPM_LNDHDLHHGOM_OFFSET UNITYSDK_OFFSET(0xC8E5090)
-#define PBCIMAJMHPM_NBKJMGEOKNK_OFFSET UNITYSDK_OFFSET(0xC8E5390)
-#define PBCIMAJMHPM_NJPBAMCKACJ_OFFSET UNITYSDK_OFFSET(0xC8E4C80)
-#define PBCIMAJMHPM_SET_REPLAYFILEPATH_OFFSET UNITYSDK_OFFSET(0xC8E4D60)
-#define PBCIMAJMHPM_SET_SCREENDEBUGLOGOWNERID_OFFSET UNITYSDK_OFFSET(0xC8E4E20)
+#define PBCIMAJMHPM_BKKMOAEFCKG_1_OFFSET UNITYSDK_OFFSET(0xD0F1EA0)
+#define PBCIMAJMHPM_BKKMOAEFCKG_OFFSET UNITYSDK_OFFSET(0xD0F1DA0)
+#define PBCIMAJMHPM_CCTOR_OFFSET UNITYSDK_OFFSET(0xD0F2820)
+#define PBCIMAJMHPM_CJBBIPGADFA_OFFSET UNITYSDK_OFFSET(0xD0F22E0)
+#define PBCIMAJMHPM_ECAMENNGJPG_OFFSET UNITYSDK_OFFSET(0xD0F25B0)
+#define PBCIMAJMHPM_EDMOBENDDJK_OFFSET UNITYSDK_OFFSET(0xD0F2230)
+#define PBCIMAJMHPM_GET_REPLAYFILEPATH_OFFSET UNITYSDK_OFFSET(0xD0F20B0)
+#define PBCIMAJMHPM_GET_SCREENDEBUGLOGOWNERID_OFFSET UNITYSDK_OFFSET(0xD0F2170)
+#define PBCIMAJMHPM_IAKHCMHDHGE_OFFSET UNITYSDK_OFFSET(0xD0F1F80)
+#define PBCIMAJMHPM_LNDHDLHHGOM_OFFSET UNITYSDK_OFFSET(0xD0F2440)
+#define PBCIMAJMHPM_NBKJMGEOKNK_OFFSET UNITYSDK_OFFSET(0xD0F2740)
+#define PBCIMAJMHPM_NJPBAMCKACJ_OFFSET UNITYSDK_OFFSET(0xD0F2030)
+#define PBCIMAJMHPM_SET_REPLAYFILEPATH_OFFSET UNITYSDK_OFFSET(0xD0F2110)
+#define PBCIMAJMHPM_SET_SCREENDEBUGLOGOWNERID_OFFSET UNITYSDK_OFFSET(0xD0F21D0)
 
-inline static constexpr unsigned int PBCIMAJMHPM_TypeDefinitionIndex = 78762;
+inline static constexpr unsigned int PBCIMAJMHPM_TypeDefinitionIndex = 80007;
 
 	class PBCIMAJMHPM : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet__ReplayFilePath_k__BackingField()
-		{
-			return (::System::String**)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x5BC00);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>** StaticGet_FFNIDFJHMPG()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x5BC08);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::System::String*>**)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x56B10);
 		}
 
 		static ::System::Collections::Generic::HashSet_1<::System::String*>** StaticGet_LPJPDBDJEAP()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x5BC10);
+			return (::System::Collections::Generic::HashSet_1<::System::String*>**)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x56B18);
+		}
+
+		static ::System::String** StaticGet__ReplayFilePath_k__BackingField()
+		{
+			return (::System::String**)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x56B20);
 		}
 
 		static ::System::Int32* StaticGet__ScreenDebugLogOwnerID_k__BackingField()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x13930);
+			return (::System::Int32*)UnitySDK::FromName("", "PBCIMAJMHPM")->GetStaticField(0x12B30);
 		}
 
 		static ::System::Void _cctor()

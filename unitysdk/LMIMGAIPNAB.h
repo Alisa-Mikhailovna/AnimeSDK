@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ModifyStance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMIMGAIPNAB_CTOR_OFFSET UNITYSDK_OFFSET(0xC025950)
-#define LMIMGAIPNAB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC025960)
-#define LMIMGAIPNAB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0259A0)
-#define LMIMGAIPNAB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC025F60)
-#define LMIMGAIPNAB_TICK_OFFSET UNITYSDK_OFFSET(0xC025FB0)
+#define LMIMGAIPNAB_CTOR_OFFSET UNITYSDK_OFFSET(0xC7921A0)
+#define LMIMGAIPNAB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7921B0)
+#define LMIMGAIPNAB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7921F0)
+#define LMIMGAIPNAB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC7927C0)
+#define LMIMGAIPNAB_TICK_OFFSET UNITYSDK_OFFSET(0xC792810)
 
-inline static constexpr unsigned int LMIMGAIPNAB_TypeDefinitionIndex = 56399;
+inline static constexpr unsigned int LMIMGAIPNAB_TypeDefinitionIndex = 57528;
 
 	class LMIMGAIPNAB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ModifyStance* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ModifyStance* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ModifyStance* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ModifyStance*))((::PBYTE)hIl2Cpp + LMIMGAIPNAB_CTOR_OFFSET))(this, a1, a2);

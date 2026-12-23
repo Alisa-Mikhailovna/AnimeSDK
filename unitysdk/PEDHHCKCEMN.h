@@ -4,27 +4,27 @@
 #include "unitysdk/RPG/MVector3.h"
 #include "unitysdk/System/Object.h"
 
-#define PEDHHCKCEMN_BGDKFHEBDFJ_OFFSET UNITYSDK_OFFSET(0x1D96E5A0)
-#define PEDHHCKCEMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D96E670)
-#define PEDHHCKCEMN_HEHJAJFJJMP_OFFSET UNITYSDK_OFFSET(0x1D96E5B0)
-#define PEDHHCKCEMN_HFMPHCOPNLJ_OFFSET UNITYSDK_OFFSET(0x1D96E5C0)
-#define PEDHHCKCEMN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x1D96E620)
+#define PEDHHCKCEMN_BGDKFHEBDFJ_OFFSET UNITYSDK_OFFSET(0x1E7B1E80)
+#define PEDHHCKCEMN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B1F50)
+#define PEDHHCKCEMN_HEHJAJFJJMP_OFFSET UNITYSDK_OFFSET(0x1E7B1E90)
+#define PEDHHCKCEMN_HFMPHCOPNLJ_OFFSET UNITYSDK_OFFSET(0x1E7B1EA0)
+#define PEDHHCKCEMN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x1E7B1F00)
 
-inline static constexpr unsigned int PEDHHCKCEMN_TypeDefinitionIndex = 38176;
+inline static constexpr unsigned int PEDHHCKCEMN_TypeDefinitionIndex = 38836;
 
 	class PEDHHCKCEMN : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::CakeRaceMoveState DLNIGFGLPLJ; // 0x10
-		::System::Int32 IIMCNHKCEJP; // 0x14
-		::RPG::MVector3 KIGGGJGOIGD; // 0x18
+		::RPG::MVector3 KIGGGJGOIGD; // 0x14
+		::System::UInt32 ELFFJOOPKJJ; // 0x20
 		::System::Int32 FLEBLJKCIID; // 0x24
 		::RPG::MVector3 GCJMFBKLGHI; // 0x28
-		::System::Boolean JBBGPCJHBFE; // 0x34
-		::System::Boolean PNONHPKIPAJ; // 0x35
+		::System::Int32 IIMCNHKCEJP; // 0x34
+		::System::Boolean JBBGPCJHBFE; // 0x38
+		::System::Boolean PNONHPKIPAJ; // 0x39
 		::System::Byte _padding0[0x2];
-		::System::Int32 CPADMPOLGMC; // 0x38
-		::System::UInt32 ELFFJOOPKJJ; // 0x3C
+		::System::Int32 CPADMPOLGMC; // 0x3C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PEDHHCKCEMN_CTOR_OFFSET))(this);

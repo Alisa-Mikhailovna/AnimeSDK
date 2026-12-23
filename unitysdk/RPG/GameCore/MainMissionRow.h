@@ -11,45 +11,44 @@ namespace RPG::GameCore { class MainMissionRow; }
 namespace RPG::GameCore { class MissionCondition; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MAINMISSIONROW_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EA3E3C0)
-#define RPG_GAMECORE_MAINMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA3E3B0)
-#define RPG_GAMECORE_MAINMISSIONROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1EA3B2B0)
-#define RPG_GAMECORE_MAINMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA3B950)
-#define RPG_GAMECORE_MAINMISSIONROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1EA3E320)
-#define RPG_GAMECORE_MAINMISSIONROW_RESET_OFFSET UNITYSDK_OFFSET(0x1EA3E380)
+#define RPG_GAMECORE_MAINMISSIONROW_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8E8810)
+#define RPG_GAMECORE_MAINMISSIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E8800)
+#define RPG_GAMECORE_MAINMISSIONROW_FROMBINARYWITHOUTNEW_OFFSET UNITYSDK_OFFSET(0x1F8E5700)
+#define RPG_GAMECORE_MAINMISSIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8E5DA0)
+#define RPG_GAMECORE_MAINMISSIONROW_FROMTABLEOFFSET_OFFSET UNITYSDK_OFFSET(0x1F8E8780)
+#define RPG_GAMECORE_MAINMISSIONROW_RESET_OFFSET UNITYSDK_OFFSET(0x1F8E87E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MainMissionRow_TypeDefinitionIndex = 14299;
+	inline static constexpr unsigned int MainMissionRow_TypeDefinitionIndex = 14665;
 
 	class MainMissionRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* NextMainMissionList; // 0x10
-		::Il2CppArray<::System::UInt32>* SubRewardList; // 0x18
-		::Il2CppArray<::RPG::GameCore::MissionCondition*>* TakeParam; // 0x20
-		::Il2CppArray<::RPG::GameCore::MissionCondition*>* BeginParam; // 0x28
-		::RPG::GameCore::LogicOperation TakeOperation; // 0x30
-		::System::UInt32 MissionStoryEvent; // 0x34
+		::Il2CppArray<::RPG::GameCore::MissionCondition*>* TakeParam; // 0x10
+		::Il2CppArray<::RPG::GameCore::MissionCondition*>* BeginParam; // 0x18
+		::Il2CppArray<::System::UInt32>* SubRewardList; // 0x20
+		::Il2CppArray<::System::UInt32>* NextMainMissionList; // 0x28
+		::System::UInt32 RewardID; // 0x30
+		::RPG::GameCore::MainMissionType Type; // 0x34
 		::System::UInt32 MissionAdvance; // 0x38
-		::System::UInt32 RewardID; // 0x3C
-		::RPG::Client::TextID Name; // 0x40
-		::RPG::GameCore::MainMissionSubType SubType; // 0x50
-		::System::UInt32 WorldID; // 0x54
-		::System::UInt32 MissionPack; // 0x58
-		::System::UInt32 TrackWeight; // 0x5C
-		::System::Boolean IsInRaid; // 0x60
-		::System::Byte _padding0[0x3];
-		::RPG::GameCore::LogicOperation BeginOperation; // 0x64
+		::System::UInt32 MissionStoryEvent; // 0x3C
+		::System::UInt32 DisplayRewardID; // 0x40
+		::System::UInt32 TrackWeight; // 0x44
+		::System::UInt32 WorldID; // 0x48
+		::RPG::GameCore::MainMissionSubType SubType; // 0x4C
+		::RPG::Client::TextID Name; // 0x50
+		::RPG::GameCore::LogicOperation BeginOperation; // 0x60
+		::System::UInt32 MissionPack; // 0x64
 		::System::UInt32 DisplayPriority; // 0x68
-		::System::UInt32 MainMissionID; // 0x6C
-		::RPG::GameCore::MainMissionType Type; // 0x70
+		::RPG::GameCore::LogicOperation TakeOperation; // 0x6C
+		::System::UInt32 NextTrackMainMission; // 0x70
 		::System::UInt32 ChapterID; // 0x74
-		::System::UInt32 NextTrackMainMission; // 0x78
-		::System::UInt32 DisplayRewardID; // 0x7C
+		::System::UInt32 MainMissionID; // 0x78
+		::System::Boolean IsInRaid; // 0x7C
 		static ::System::String** StaticGet_CONFIG_PATH()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.GameCore", "MainMissionRow")->GetStaticField(0x28360);
+			return (::System::String**)UnitySDK::FromName("RPG.GameCore", "MainMissionRow")->GetStaticField(0xBFF0);
 		}
 
 		::System::Void _ctor()

@@ -5,17 +5,18 @@
 class FCOEMCEDLNL;
 class OFNAKNBLMHH;
 
-#define OFNAKNBLMHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E471230)
-#define OFNAKNBLMHH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E471240)
-#define OFNAKNBLMHH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E471200)
+#define OFNAKNBLMHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F308110)
+#define OFNAKNBLMHH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F308120)
+#define OFNAKNBLMHH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3080E0)
 
-inline static constexpr unsigned int OFNAKNBLMHH_TypeDefinitionIndex = 20274;
+inline static constexpr unsigned int OFNAKNBLMHH_TypeDefinitionIndex = 20921;
 
 	class OFNAKNBLMHH : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::FateRinBattleHudAreaType ANKBAKDHDJD; // 0x18
-		::System::Boolean GNDCCBNILML; // 0x1C
+		::System::Boolean GNDCCBNILML; // 0x18
+		::System::Byte _padding0[0x3];
+		::RPG::GameCore::FateRinBattleHudAreaType ANKBAKDHDJD; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OFNAKNBLMHH_CTOR_OFFSET))(this);

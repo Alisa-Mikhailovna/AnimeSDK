@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define GEIFDGHFMMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16913060)
-#define GEIFDGHFMMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x169130A0)
-#define GEIFDGHFMMF___C__GET_PROPERTYTYPES_B__3_0_OFFSET UNITYSDK_OFFSET(0x169130B0)
+#define GEIFDGHFMMF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17462870)
+#define GEIFDGHFMMF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x174628B0)
+#define GEIFDGHFMMF___C__GET_PROPERTYTYPES_B__3_0_OFFSET UNITYSDK_OFFSET(0x174628C0)
 
-inline static constexpr unsigned int GEIFDGHFMMF___c_TypeDefinitionIndex = 66613;
+inline static constexpr unsigned int GEIFDGHFMMF___c_TypeDefinitionIndex = 67805;
 
 	class GEIFDGHFMMF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66DC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AB50);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::AvatarPropertyType>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66DC8);
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::AvatarPropertyType>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5AB58);
 		}
 
 		static ::System::Void _cctor()

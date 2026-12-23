@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PlayerSettingItem; }
 
-#define EOIJLIIHGJD_CTOR_OFFSET UNITYSDK_OFFSET(0x164D5D00)
-#define EOIJLIIHGJD_LFNIDOPEMEA_OFFSET UNITYSDK_OFFSET(0x164D4BE0)
+#define EOIJLIIHGJD_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA4CC0)
+#define EOIJLIIHGJD_LFNIDOPEMEA_OFFSET UNITYSDK_OFFSET(0x16FA3BA0)
 
-inline static constexpr unsigned int EOIJLIIHGJD_TypeDefinitionIndex = 68630;
+inline static constexpr unsigned int EOIJLIIHGJD_TypeDefinitionIndex = 69822;
 
 	class EOIJLIIHGJD : public ::System::Object
 	{

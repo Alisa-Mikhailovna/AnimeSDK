@@ -4,10 +4,10 @@
 #include "unitysdk/KDLIDKMMNOA.h"
 class BLPBNHJNGID;
 
-#define DAEAOGMOHHA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xE924770)
-#define DAEAOGMOHHA_CTOR_OFFSET UNITYSDK_OFFSET(0xE9247C0)
+#define DAEAOGMOHHA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xF5ABA40)
+#define DAEAOGMOHHA_CTOR_OFFSET UNITYSDK_OFFSET(0xF5ABA90)
 
-inline static constexpr unsigned int DAEAOGMOHHA_TypeDefinitionIndex = 64057;
+inline static constexpr unsigned int DAEAOGMOHHA_TypeDefinitionIndex = 65234;
 
 	class DAEAOGMOHHA : public ::System::Object
 	{

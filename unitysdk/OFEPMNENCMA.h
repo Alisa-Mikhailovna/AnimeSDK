@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleByIsAttacker; }
 
-#define OFEPMNENCMA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4EA80)
-#define OFEPMNENCMA_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1DB4EA90)
+#define OFEPMNENCMA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1B10)
+#define OFEPMNENCMA_KHNFOOKHOJF_OFFSET UNITYSDK_OFFSET(0x1E9A1B20)
 
-inline static constexpr unsigned int OFEPMNENCMA_TypeDefinitionIndex = 44118;
+inline static constexpr unsigned int OFEPMNENCMA_TypeDefinitionIndex = 44776;
 
 	class OFEPMNENCMA : public ::LHJPMDPJPEC
 	{

@@ -5,21 +5,21 @@
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2SensorHit.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2TASKCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9E7150)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2TASKCONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E82B030)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2TaskContext_TypeDefinitionIndex = 37719;
+	inline static constexpr unsigned int B2TaskContext_TypeDefinitionIndex = 38379;
 
 	class B2TaskContext : public ::System::Object
 	{
 	public:
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet jointStateBitSet; // 0x10
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2SensorHit> sensorHits; // 0x20
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet enlargedSimBitSet; // 0x10
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet contactStateBitSet; // 0x20
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2Array_1<::RPG::LittleGameShare::HoyoPhysics::Box2D::B2SensorHit> sensorHits; // 0x30
 		::System::Byte _padding0[0x8];
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet awakeIslandBitSet; // 0x30
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet contactStateBitSet; // 0x40
-		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet enlargedSimBitSet; // 0x50
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet jointStateBitSet; // 0x40
+		::RPG::LittleGameShare::HoyoPhysics::Box2D::B2BitSet awakeIslandBitSet; // 0x50
 		::System::Single splitSleepTime; // 0x60
 		::System::Int32 splitIslandId; // 0x64
 		::System::Void _ctor()

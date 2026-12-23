@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IChimeraDuelSkillData_TypeDefinitionIndex = 64825;
+	inline static constexpr unsigned int IChimeraDuelSkillData_TypeDefinitionIndex = 66009;
 
 	class IChimeraDuelSkillData
 	{

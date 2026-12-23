@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByContainsCharacterState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BIGFOBIGMON_CTOR_OFFSET UNITYSDK_OFFSET(0xBE3B0D0)
-#define BIGFOBIGMON_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE3B100)
+#define BIGFOBIGMON_CTOR_OFFSET UNITYSDK_OFFSET(0xC552170)
+#define BIGFOBIGMON_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5521A0)
 
-inline static constexpr unsigned int BIGFOBIGMON_TypeDefinitionIndex = 56064;
+inline static constexpr unsigned int BIGFOBIGMON_TypeDefinitionIndex = 57193;
 
 	class BIGFOBIGMON
 	{

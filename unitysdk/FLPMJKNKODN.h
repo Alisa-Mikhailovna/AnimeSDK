@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Entitas/CodeGeneration/Attributes/ContextAttribute.h"
 
-#define FLPMJKNKODN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC34C50)
+#define FLPMJKNKODN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA4E90)
 
-inline static constexpr unsigned int FLPMJKNKODN_TypeDefinitionIndex = 43804;
+inline static constexpr unsigned int FLPMJKNKODN_TypeDefinitionIndex = 44460;
 
 	class FLPMJKNKODN : public ::Entitas::CodeGeneration::Attributes::ContextAttribute
 	{

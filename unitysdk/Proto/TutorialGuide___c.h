@@ -4,20 +4,20 @@
 namespace Proto { class TutorialGuide; }
 namespace System { class Object; }
 
-#define PROTO_TUTORIALGUIDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2EA470)
-#define PROTO_TUTORIALGUIDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2EA4A0)
-#define PROTO_TUTORIALGUIDE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F2EA4B0)
+#define PROTO_TUTORIALGUIDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201B2F20)
+#define PROTO_TUTORIALGUIDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201B2F50)
+#define PROTO_TUTORIALGUIDE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x201B2F60)
 
 namespace Proto
 {
-	inline static constexpr unsigned int TutorialGuide___c_TypeDefinitionIndex = 35967;
+	inline static constexpr unsigned int TutorialGuide___c_TypeDefinitionIndex = 36725;
 
 	class TutorialGuide___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x53120);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x30D30);
 		}
 
 		static ::System::Void _cctor()

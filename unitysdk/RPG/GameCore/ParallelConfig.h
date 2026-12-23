@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ParallelConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PARALLELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB064D0)
-#define RPG_GAMECORE_PARALLELCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB064E0)
-#define RPG_GAMECORE_PARALLELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB064A0)
+#define RPG_GAMECORE_PARALLELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B0AA0)
+#define RPG_GAMECORE_PARALLELCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9B0AB0)
+#define RPG_GAMECORE_PARALLELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B0A70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParallelConfig_TypeDefinitionIndex = 24237;
+	inline static constexpr unsigned int ParallelConfig_TypeDefinitionIndex = 24887;
 
 	class ParallelConfig : public ::RPG::GameCore::CompositeConfig
 	{

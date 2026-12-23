@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StringMemoryDictionary_1_TypeDefinitionIndex = 6561;
+	inline static constexpr unsigned int StringMemoryDictionary_1_TypeDefinitionIndex = 6574;
 
 	template <typename T>
 	class StringMemoryDictionary_1

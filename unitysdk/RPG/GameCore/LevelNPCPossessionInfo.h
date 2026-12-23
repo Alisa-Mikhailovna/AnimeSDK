@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelNPCPossessionInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELNPCPOSSESSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9FA9B0)
-#define RPG_GAMECORE_LEVELNPCPOSSESSIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9EB280)
+#define RPG_GAMECORE_LEVELNPCPOSSESSIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8A4BD0)
+#define RPG_GAMECORE_LEVELNPCPOSSESSIONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F894F30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNPCPossessionInfo_TypeDefinitionIndex = 17446;
+	inline static constexpr unsigned int LevelNPCPossessionInfo_TypeDefinitionIndex = 18065;
 
 	class LevelNPCPossessionInfo : public ::RPG::GameCore::JsonConfig
 	{

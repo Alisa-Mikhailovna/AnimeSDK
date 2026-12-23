@@ -3,10 +3,10 @@
 class LMKKFPJBAFD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDFOLNCCELE_CTOR_OFFSET UNITYSDK_OFFSET(0x168D2650)
-#define GDFOLNCCELE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168D2680)
+#define GDFOLNCCELE_CTOR_OFFSET UNITYSDK_OFFSET(0x17420EC0)
+#define GDFOLNCCELE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17420EF0)
 
-inline static constexpr unsigned int GDFOLNCCELE_TypeDefinitionIndex = 56740;
+inline static constexpr unsigned int GDFOLNCCELE_TypeDefinitionIndex = 57869;
 
 	class GDFOLNCCELE
 	{

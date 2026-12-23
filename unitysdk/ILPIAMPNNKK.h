@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MuteEntitySound; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILPIAMPNNKK_CTOR_OFFSET UNITYSDK_OFFSET(0xB7FA770)
-#define ILPIAMPNNKK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7FA7A0)
+#define ILPIAMPNNKK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE7EC60)
+#define ILPIAMPNNKK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE7EC90)
 
-inline static constexpr unsigned int ILPIAMPNNKK_TypeDefinitionIndex = 54193;
+inline static constexpr unsigned int ILPIAMPNNKK_TypeDefinitionIndex = 55322;
 
 	class ILPIAMPNNKK
 	{

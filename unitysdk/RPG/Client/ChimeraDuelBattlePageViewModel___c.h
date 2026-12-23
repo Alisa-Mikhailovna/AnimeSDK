@@ -5,31 +5,31 @@ class DODPFANHNDG;
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD47EAB0)
-#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD47EAF0)
-#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C___CREATEFORSESSIONBATTLE_B__20_0_OFFSET UNITYSDK_OFFSET(0xD47EB00)
-#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C___CREATEFORSHOWCASEBATTLE_B__24_0_OFFSET UNITYSDK_OFFSET(0xD47EB90)
+#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDDB86F0)
+#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDDB8730)
+#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C___CREATEFORSESSIONBATTLE_B__20_0_OFFSET UNITYSDK_OFFSET(0xDDB8740)
+#define RPG_CLIENT_CHIMERADUELBATTLEPAGEVIEWMODEL___C___CREATEFORSHOWCASEBATTLE_B__24_0_OFFSET UNITYSDK_OFFSET(0xDDB87D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraDuelBattlePageViewModel___c_TypeDefinitionIndex = 64838;
+	inline static constexpr unsigned int ChimeraDuelBattlePageViewModel___c_TypeDefinitionIndex = 66022;
 
 	class ChimeraDuelBattlePageViewModel___c : public ::System::Object
 	{
 	public:
+		static ::System::Action_1<::DODPFANHNDG*>** StaticGet___9__20_0()
+		{
+			return (::System::Action_1<::DODPFANHNDG*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x19030);
+		}
+
 		static ::System::Action_1<::DODPFANHNDG*>** StaticGet___9__24_0()
 		{
-			return (::System::Action_1<::DODPFANHNDG*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF5B0);
+			return (::System::Action_1<::DODPFANHNDG*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x19038);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF5B8);
-		}
-
-		static ::System::Action_1<::DODPFANHNDG*>** StaticGet___9__20_0()
-		{
-			return (::System::Action_1<::DODPFANHNDG*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF5C0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x19040);
 		}
 
 		static ::System::Void _cctor()

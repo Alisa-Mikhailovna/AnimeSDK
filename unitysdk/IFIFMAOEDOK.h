@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ReleaseCharacterHUDVisibleControl; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFIFMAOEDOK_CTOR_OFFSET UNITYSDK_OFFSET(0x16E874C0)
-#define IFIFMAOEDOK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E874F0)
+#define IFIFMAOEDOK_CTOR_OFFSET UNITYSDK_OFFSET(0x17A13D50)
+#define IFIFMAOEDOK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A13D80)
 
-inline static constexpr unsigned int IFIFMAOEDOK_TypeDefinitionIndex = 56477;
+inline static constexpr unsigned int IFIFMAOEDOK_TypeDefinitionIndex = 57606;
 
 	class IFIFMAOEDOK
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int DMGDLANJGMI_TypeDefinitionIndex = 74317;
+inline static constexpr unsigned int DMGDLANJGMI_TypeDefinitionIndex = 75527;
 
 	struct alignas(8) DMGDLANJGMI
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PDOFJAJHMNE_TypeDefinitionIndex = 6456;
+inline static constexpr unsigned int PDOFJAJHMNE_TypeDefinitionIndex = 6469;
 
 	class PDOFJAJHMNE
 	{

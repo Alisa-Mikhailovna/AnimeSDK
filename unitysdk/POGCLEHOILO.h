@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEntityFollowAttachPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define POGCLEHOILO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC928B0)
-#define POGCLEHOILO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC928E0)
+#define POGCLEHOILO_CTOR_OFFSET UNITYSDK_OFFSET(0xD4BEEF0)
+#define POGCLEHOILO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD4BEF20)
 
-inline static constexpr unsigned int POGCLEHOILO_TypeDefinitionIndex = 56691;
+inline static constexpr unsigned int POGCLEHOILO_TypeDefinitionIndex = 57820;
 
 	class POGCLEHOILO
 	{

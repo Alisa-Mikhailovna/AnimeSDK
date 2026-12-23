@@ -8,21 +8,21 @@ namespace RPG::Client { class NetPacket; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 
-#define GEGGBMGKNGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFAF0A0)
-#define GEGGBMGKNGC_GBJNJBKJJLA_OFFSET UNITYSDK_OFFSET(0x1EFADCE0)
-#define GEGGBMGKNGC_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0x1EFA22B0)
-#define GEGGBMGKNGC_GHPNJOFKEOM_OFFSET UNITYSDK_OFFSET(0x1EFA2380)
+#define GEGGBMGKNGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE561E0)
+#define GEGGBMGKNGC_GBJNJBKJJLA_OFFSET UNITYSDK_OFFSET(0x1FE54E40)
+#define GEGGBMGKNGC_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0x1FE49550)
+#define GEGGBMGKNGC_GHPNJOFKEOM_OFFSET UNITYSDK_OFFSET(0x1FE49620)
 
-inline static constexpr unsigned int GEGGBMGKNGC_TypeDefinitionIndex = 45034;
+inline static constexpr unsigned int GEGGBMGKNGC_TypeDefinitionIndex = 45757;
 
 	class GEGGBMGKNGC : public ::System::Object
 	{
 	public:
-		::HDIHFIHMEIB* OPKAFIEEJCK; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::Stack_1<::Google::Protobuf::IMessage*>*>* EMKEOAAMKOH; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::Stack_1<::Google::Protobuf::IMessage*>*>* EMKEOAAMKOH; // 0x10
+		::HDIHFIHMEIB* OPKAFIEEJCK; // 0x18
 		static ::GEGGBMGKNGC** StaticGet_FLMODBLFAGD()
 		{
-			return (::GEGGBMGKNGC**)UnitySDK::FromName("", "GEGGBMGKNGC")->GetStaticField(0x5E950);
+			return (::GEGGBMGKNGC**)UnitySDK::FromName("", "GEGGBMGKNGC")->GetStaticField(0x37310);
 		}
 
 		::System::Void _ctor()

@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int IInitializeSystem_TypeDefinitionIndex = 10055;
+	inline static constexpr unsigned int IInitializeSystem_TypeDefinitionIndex = 10184;
 
 	class IInitializeSystem
 	{

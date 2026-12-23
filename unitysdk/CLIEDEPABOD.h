@@ -7,21 +7,21 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CLIEDEPABOD_CTOR_OFFSET UNITYSDK_OFFSET(0xE353EF0)
-#define CLIEDEPABOD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE354040)
-#define CLIEDEPABOD_ECEACGGFAOP_OFFSET UNITYSDK_OFFSET(0xE354340)
-#define CLIEDEPABOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE354080)
-#define CLIEDEPABOD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xE354400)
-#define CLIEDEPABOD_TICK_OFFSET UNITYSDK_OFFSET(0xE354450)
+#define CLIEDEPABOD_CTOR_OFFSET UNITYSDK_OFFSET(0xED5C190)
+#define CLIEDEPABOD_DISPOSE_OFFSET UNITYSDK_OFFSET(0xED5C2E0)
+#define CLIEDEPABOD_ECEACGGFAOP_OFFSET UNITYSDK_OFFSET(0xED5C5E0)
+#define CLIEDEPABOD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xED5C320)
+#define CLIEDEPABOD_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xED5C6A0)
+#define CLIEDEPABOD_TICK_OFFSET UNITYSDK_OFFSET(0xED5C6F0)
 
-inline static constexpr unsigned int CLIEDEPABOD_TypeDefinitionIndex = 57657;
+inline static constexpr unsigned int CLIEDEPABOD_TypeDefinitionIndex = 58788;
 
 	class CLIEDEPABOD : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowAttackTime* OFKGLJOAMLD; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ShowAttackTimeType, ::System::String*>* HPEFOLCMDHD; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowAttackTime* OFKGLJOAMLD; // 0x20
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::ShowAttackTimeType, ::System::String*>* HPEFOLCMDHD; // 0x28
 		// static const ::System::String* BJDEMECMDFO; // 0x0
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowAttackTime* a2)
 		{

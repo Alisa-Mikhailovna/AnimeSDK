@@ -8,12 +8,12 @@ namespace RPG::GameCore { class BaseChenLingBattleValueGetter; }
 namespace RPG::GameCore { class ChenLingAbilityConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHENLINGABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78ED40)
-#define RPG_GAMECORE_CHENLINGABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E78EB30)
+#define RPG_GAMECORE_CHENLINGABILITYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63D990)
+#define RPG_GAMECORE_CHENLINGABILITYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63D780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingAbilityConfig_TypeDefinitionIndex = 15863;
+	inline static constexpr unsigned int ChenLingAbilityConfig_TypeDefinitionIndex = 16233;
 
 	class ChenLingAbilityConfig : public ::RPG::GameCore::JsonConfig
 	{

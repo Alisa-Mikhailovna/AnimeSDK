@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DevTalkInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DEVTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E811390)
-#define RPG_GAMECORE_DEVTALKINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E811210)
+#define RPG_GAMECORE_DEVTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D1060)
+#define RPG_GAMECORE_DEVTALKINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D0EE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DevTalkInfo_TypeDefinitionIndex = 21475;
+	inline static constexpr unsigned int DevTalkInfo_TypeDefinitionIndex = 22122;
 
 	class DevTalkInfo : public ::RPG::GameCore::JsonConfig
 	{

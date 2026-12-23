@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearTalkUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IKDPNICCPHF_CTOR_OFFSET UNITYSDK_OFFSET(0x17457450)
-#define IKDPNICCPHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17457480)
+#define IKDPNICCPHF_CTOR_OFFSET UNITYSDK_OFFSET(0xBE29200)
+#define IKDPNICCPHF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE29230)
 
-inline static constexpr unsigned int IKDPNICCPHF_TypeDefinitionIndex = 59266;
+inline static constexpr unsigned int IKDPNICCPHF_TypeDefinitionIndex = 60398;
 
 	class IKDPNICCPHF
 	{

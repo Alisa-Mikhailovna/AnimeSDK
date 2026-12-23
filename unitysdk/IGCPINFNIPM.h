@@ -6,11 +6,11 @@
 #include "unitysdk/RPG/MVector3.h"
 namespace MessagePack { class MessagePackSerializerOptions; }
 
-#define IGCPINFNIPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D856C80)
-#define IGCPINFNIPM_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D856880)
-#define IGCPINFNIPM_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1D8567B0)
+#define IGCPINFNIPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E699F60)
+#define IGCPINFNIPM_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E699B60)
+#define IGCPINFNIPM_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1E699A90)
 
-inline static constexpr unsigned int IGCPINFNIPM_TypeDefinitionIndex = 38133;
+inline static constexpr unsigned int IGCPINFNIPM_TypeDefinitionIndex = 38793;
 
 	class IGCPINFNIPM : public ::System::Object
 	{

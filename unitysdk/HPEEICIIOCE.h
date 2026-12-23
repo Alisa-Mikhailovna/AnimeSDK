@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HPEEICIIOCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCBC250)
+#define HPEEICIIOCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB2F1A0)
 
-inline static constexpr unsigned int HPEEICIIOCE_TypeDefinitionIndex = 44756;
+inline static constexpr unsigned int HPEEICIIOCE_TypeDefinitionIndex = 45453;
 
 	class HPEEICIIOCE : public ::System::Object
 	{

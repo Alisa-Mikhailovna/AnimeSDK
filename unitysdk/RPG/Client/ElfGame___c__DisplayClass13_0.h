@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { class Promise; }
 
-#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD766100)
-#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS13_0___DISABLEELFSTREAMING_B__0_OFFSET UNITYSDK_OFFSET(0xD76A390)
+#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0FCD60)
+#define RPG_CLIENT_ELFGAME___C__DISPLAYCLASS13_0___DISABLEELFSTREAMING_B__0_OFFSET UNITYSDK_OFFSET(0xE100E10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfGame___c__DisplayClass13_0_TypeDefinitionIndex = 65135;
+	inline static constexpr unsigned int ElfGame___c__DisplayClass13_0_TypeDefinitionIndex = 66319;
 
 	class ElfGame___c__DisplayClass13_0 : public ::System::Object
 	{

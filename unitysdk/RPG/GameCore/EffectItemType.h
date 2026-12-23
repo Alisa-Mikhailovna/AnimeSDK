@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectItemType_TypeDefinitionIndex = 11113;
+	inline static constexpr unsigned int EffectItemType_TypeDefinitionIndex = 11445;
 
 	enum class EffectItemType : ::System::Int32
 	{

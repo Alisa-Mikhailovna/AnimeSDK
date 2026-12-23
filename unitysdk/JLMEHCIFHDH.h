@@ -8,26 +8,26 @@ class NGGLPLKJKMM;
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define JLMEHCIFHDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E236460)
-#define JLMEHCIFHDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E236040)
+#define JLMEHCIFHDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0C1EB0)
+#define JLMEHCIFHDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F0C1A90)
 
-inline static constexpr unsigned int JLMEHCIFHDH_TypeDefinitionIndex = 18317;
+inline static constexpr unsigned int JLMEHCIFHDH_TypeDefinitionIndex = 18937;
 
 	class JLMEHCIFHDH : public ::RPG::GameCore::JsonConfig
 	{
 	public:
-		::NGGLPLKJKMM* DPHAELOEHBM; // 0x10
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* FCGKIDGCMEN; // 0x10
 		::Il2CppArray<::RPG::GameCore::TaskConfig*>* KNFAIEMEFAI; // 0x18
-		::NGGLPLKJKMM* CIDPKCICEBG; // 0x20
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* BDDGJOHPLFB; // 0x28
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* FCGKIDGCMEN; // 0x30
-		::System::String* MBLKGJMPGKC; // 0x38
-		::System::String* DJGEFBEJKHL; // 0x40
-		::NGGLPLKJKMM* FIENHNJBCBH; // 0x48
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* IHGPLICHDLA; // 0x50
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* GFDOFDMBDAB; // 0x58
+		::NGGLPLKJKMM* FIENHNJBCBH; // 0x20
+		::System::String* MBLKGJMPGKC; // 0x28
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* IHGPLICHDLA; // 0x30
+		::NGGLPLKJKMM* CIDPKCICEBG; // 0x38
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* GFDOFDMBDAB; // 0x40
+		::NGGLPLKJKMM* DPHAELOEHBM; // 0x48
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* MFHALOHAMNO; // 0x50
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* BDDGJOHPLFB; // 0x58
 		::NGGLPLKJKMM* PNMCPEEAOMK; // 0x60
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* MFHALOHAMNO; // 0x68
+		::System::String* DJGEFBEJKHL; // 0x68
 		::RPG::GameCore::FateRinCardCasterSource JHBCCLOFBEN; // 0x70
 		::System::Void _ctor()
 		{

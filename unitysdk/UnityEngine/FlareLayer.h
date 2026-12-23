@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Behaviour.h"
 
-#define UNITYENGINE_FLARELAYER_CTOR_OFFSET UNITYSDK_OFFSET(0x2069C070)
+#define UNITYENGINE_FLARELAYER_CTOR_OFFSET UNITYSDK_OFFSET(0x215943E0)
 
 namespace UnityEngine
 {

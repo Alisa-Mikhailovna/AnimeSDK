@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define HCAGNJAIIDK_CTOR_OFFSET UNITYSDK_OFFSET(0x16B58110)
+#define HCAGNJAIIDK_CTOR_OFFSET UNITYSDK_OFFSET(0x17679DA0)
 
-inline static constexpr unsigned int HCAGNJAIIDK_TypeDefinitionIndex = 50736;
+inline static constexpr unsigned int HCAGNJAIIDK_TypeDefinitionIndex = 51593;
 
 	class HCAGNJAIIDK : public ::System::Attribute
 	{

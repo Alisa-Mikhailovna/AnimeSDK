@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterCollisionType_TypeDefinitionIndex = 16661;
+	inline static constexpr unsigned int CharacterCollisionType_TypeDefinitionIndex = 17096;
 
 	enum class CharacterCollisionType : ::System::Int32
 	{

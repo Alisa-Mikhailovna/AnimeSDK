@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class KFOLAGEHKGF;
 
-#define LJGOHFMCPPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DABB990)
+#define LJGOHFMCPPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E90BBC0)
 
-inline static constexpr unsigned int LJGOHFMCPPM_TypeDefinitionIndex = 44391;
+inline static constexpr unsigned int LJGOHFMCPPM_TypeDefinitionIndex = 45049;
 
 	class LJGOHFMCPPM : public ::System::Object
 	{

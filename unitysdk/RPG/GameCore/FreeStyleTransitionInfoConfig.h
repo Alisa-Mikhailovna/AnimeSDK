@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleMotionInfoConfig; }
 namespace RPG::GameCore { class FreeStyleTransitionInfoConfig; }
 
-#define RPG_GAMECORE_FREESTYLETRANSITIONINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FF3F0)
-#define RPG_GAMECORE_FREESTYLETRANSITIONINFOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FF330)
+#define RPG_GAMECORE_FREESTYLETRANSITIONINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F794CE0)
+#define RPG_GAMECORE_FREESTYLETRANSITIONINFOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F794C20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleTransitionInfoConfig_TypeDefinitionIndex = 16470;
+	inline static constexpr unsigned int FreeStyleTransitionInfoConfig_TypeDefinitionIndex = 16901;
 
 	class FreeStyleTransitionInfoConfig : public ::RPG::GameCore::JsonConfig
 	{

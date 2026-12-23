@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PDLOAMGLGJB_TypeDefinitionIndex = 33549;
+inline static constexpr unsigned int PDLOAMGLGJB_TypeDefinitionIndex = 34307;
 
 	enum class PDLOAMGLGJB : ::System::Int32
 	{

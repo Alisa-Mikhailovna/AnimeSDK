@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_CONSOLE_USERGAMESERVERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CFC4A00)
+#define MIHOYO_SDK_CONSOLE_USERGAMESERVERINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDFD730)
 
 namespace MiHoYo::SDK::Console
 {
-	inline static constexpr unsigned int UserGameServerInfo_TypeDefinitionIndex = 9006;
+	inline static constexpr unsigned int UserGameServerInfo_TypeDefinitionIndex = 9113;
 
 	class UserGameServerInfo : public ::System::Object
 	{

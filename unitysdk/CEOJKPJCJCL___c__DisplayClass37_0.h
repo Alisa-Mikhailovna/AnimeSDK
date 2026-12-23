@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class ADHGIJPHLEB;
 
-#define CEOJKPJCJCL___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD357720)
-#define CEOJKPJCJCL___C__DISPLAYCLASS37_0__TOPROTO_B__0_OFFSET UNITYSDK_OFFSET(0xD35B8D0)
+#define CEOJKPJCJCL___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD5E6C0)
+#define CEOJKPJCJCL___C__DISPLAYCLASS37_0__TOPROTO_B__0_OFFSET UNITYSDK_OFFSET(0xDD62850)
 
-inline static constexpr unsigned int CEOJKPJCJCL___c__DisplayClass37_0_TypeDefinitionIndex = 58843;
+inline static constexpr unsigned int CEOJKPJCJCL___c__DisplayClass37_0_TypeDefinitionIndex = 59974;
 
 	class CEOJKPJCJCL___c__DisplayClass37_0 : public ::System::Object
 	{

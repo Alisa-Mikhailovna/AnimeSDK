@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareAlertValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LIGPHPKBPBH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF64ED0)
-#define LIGPHPKBPBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF64F00)
+#define LIGPHPKBPBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC6C43E0)
+#define LIGPHPKBPBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC6C4410)
 
-inline static constexpr unsigned int LIGPHPKBPBH_TypeDefinitionIndex = 55624;
+inline static constexpr unsigned int LIGPHPKBPBH_TypeDefinitionIndex = 56753;
 
 	class LIGPHPKBPBH
 	{

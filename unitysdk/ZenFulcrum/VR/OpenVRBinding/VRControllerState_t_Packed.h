@@ -3,12 +3,12 @@
 #include "unitysdk/ZenFulcrum/VR/OpenVRBinding/VRControllerAxis_t.h"
 #include "unitysdk/ZenFulcrum/VR/OpenVRBinding/VRControllerState_t.h"
 
-#define ZENFULCRUM_VR_OPENVRBINDING_VRCONTROLLERSTATE_T_PACKED_CTOR_OFFSET UNITYSDK_OFFSET(0x3EE40A0)
-#define ZENFULCRUM_VR_OPENVRBINDING_VRCONTROLLERSTATE_T_PACKED_UNPACK_OFFSET UNITYSDK_OFFSET(0x3EE40D0)
+#define ZENFULCRUM_VR_OPENVRBINDING_VRCONTROLLERSTATE_T_PACKED_CTOR_OFFSET UNITYSDK_OFFSET(0x3F31770)
+#define ZENFULCRUM_VR_OPENVRBINDING_VRCONTROLLERSTATE_T_PACKED_UNPACK_OFFSET UNITYSDK_OFFSET(0x3F317A0)
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VRControllerState_t_Packed_TypeDefinitionIndex = 40236;
+	inline static constexpr unsigned int VRControllerState_t_Packed_TypeDefinitionIndex = 40895;
 
 	struct alignas(4) VRControllerState_t_Packed
 	{

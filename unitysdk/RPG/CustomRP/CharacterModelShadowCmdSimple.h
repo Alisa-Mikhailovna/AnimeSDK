@@ -13,24 +13,24 @@ namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Shader; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDC2F80)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDC2EB0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DDC1CC0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_GET_KEY_OFFSET UNITYSDK_OFFSET(0x1DDC1CB0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_INITLOWQUALITYSHADOW_OFFSET UNITYSDK_OFFSET(0x1DDC1940)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_INIT_OFFSET UNITYSDK_OFFSET(0x1DDC14E0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1DDC1C40)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1DDC17E0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1DDC1720)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1DDC1690)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_SETMATERIALPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1DDC14F0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_START_OFFSET UNITYSDK_OFFSET(0x1DDC14C0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE__DRAWSINGLECHARACTERRENDERERS_OFFSET UNITYSDK_OFFSET(0x1DDC1CD0)
-#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE__GETMATERIALSYNCEDPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1DDC24B0)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC299F0)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC29920)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1EC28730)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_GET_KEY_OFFSET UNITYSDK_OFFSET(0x1EC28720)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_INITLOWQUALITYSHADOW_OFFSET UNITYSDK_OFFSET(0x1EC283B0)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_INIT_OFFSET UNITYSDK_OFFSET(0x1EC27F50)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0x1EC286B0)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1EC28250)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1EC28190)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1EC28100)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_SETMATERIALPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1EC27F60)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE_START_OFFSET UNITYSDK_OFFSET(0x1EC27F30)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE__DRAWSINGLECHARACTERRENDERERS_OFFSET UNITYSDK_OFFSET(0x1EC28740)
+#define RPG_CUSTOMRP_CHARACTERMODELSHADOWCMDSIMPLE__GETMATERIALSYNCEDPROPERTIES_OFFSET UNITYSDK_OFFSET(0x1EC28F20)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CharacterModelShadowCmdSimple_TypeDefinitionIndex = 38534;
+	inline static constexpr unsigned int CharacterModelShadowCmdSimple_TypeDefinitionIndex = 39194;
 
 	class CharacterModelShadowCmdSimple : public ::UnityEngine::MonoBehaviour
 	{
@@ -49,92 +49,92 @@ namespace RPG::CustomRP
 		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Material*>* _materialInstances; // 0x68
 		static ::ICmdExecuteCb** StaticGet_current()
 		{
-			return (::ICmdExecuteCb**)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x27070);
-		}
-
-		static ::System::Int32* StaticGet__DissolveUVShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7CF0);
-		}
-
-		static ::System::Int32* StaticGet__OpacityShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7CF4);
-		}
-
-		static ::System::Int32* StaticGet__ShadowGroundShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7CF8);
-		}
-
-		static ::System::Int32* StaticGet__ShadowAttenScaleShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7CFC);
-		}
-
-		static ::System::Int32* StaticGet__DissolveUVSpeedShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D00);
-		}
-
-		static ::System::Int32* StaticGet__DissolveMapAddShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D04);
-		}
-
-		static ::System::Int32* StaticGet__ShadowAttenStartPosShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D08);
-		}
-
-		static ::System::Int32* StaticGet__DistortionSTShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D0C);
-		}
-
-		static ::System::Int32* StaticGet__DissolveDistortionIntensityShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D10);
+			return (::ICmdExecuteCb**)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x6E390);
 		}
 
 		static ::System::Int32* StaticGet__DissolveSTShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D14);
-		}
-
-		static ::System::Int32* StaticGet__ModelShadowColorShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D18);
-		}
-
-		static ::System::Int32* StaticGet__UseDitherAlpha()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D1C);
-		}
-
-		static ::System::Int32* StaticGet__DissolveOnShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D20);
-		}
-
-		static ::System::Int32* StaticGet__DitherAlpha()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D24);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x15980);
 		}
 
 		static ::System::Int32* StaticGet__ShadowDirAttenShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D28);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x15984);
 		}
 
-		static ::System::Int32* StaticGet__DissolveMapShaderProperty()
+		static ::System::Int32* StaticGet__UseDitherAlpha()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D2C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x15988);
+		}
+
+		static ::System::Int32* StaticGet__DissolveDistortionIntensityShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x1598C);
+		}
+
+		static ::System::Int32* StaticGet__ShadowAttenScaleShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x15990);
 		}
 
 		static ::System::Int32* StaticGet__DissolveRateShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x7D30);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x15994);
+		}
+
+		static ::System::Int32* StaticGet__DissolveMapShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x15998);
+		}
+
+		static ::System::Int32* StaticGet__DissolveMapAddShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x1599C);
+		}
+
+		static ::System::Int32* StaticGet__ShadowGroundShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159A0);
+		}
+
+		static ::System::Int32* StaticGet__DissolveUVSpeedShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159A4);
+		}
+
+		static ::System::Int32* StaticGet__DitherAlpha()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159A8);
+		}
+
+		static ::System::Int32* StaticGet__DissolveUVShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159AC);
+		}
+
+		static ::System::Int32* StaticGet__OpacityShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159B0);
+		}
+
+		static ::System::Int32* StaticGet__DistortionSTShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159B4);
+		}
+
+		static ::System::Int32* StaticGet__DissolveOnShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159B8);
+		}
+
+		static ::System::Int32* StaticGet__ShadowAttenStartPosShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159BC);
+		}
+
+		static ::System::Int32* StaticGet__ModelShadowColorShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CharacterModelShadowCmdSimple")->GetStaticField(0x159C0);
 		}
 
 		::System::Void _ctor()

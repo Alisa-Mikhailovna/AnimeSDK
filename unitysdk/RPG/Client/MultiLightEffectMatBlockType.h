@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MultiLightEffectMatBlockType_TypeDefinitionIndex = 72664;
+	inline static constexpr unsigned int MultiLightEffectMatBlockType_TypeDefinitionIndex = 73879;
 
 	enum class MultiLightEffectMatBlockType : ::System::Int32
 	{

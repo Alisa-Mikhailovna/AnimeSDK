@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int DiceCombatDiceEffectType_TypeDefinitionIndex = 37425;
+	inline static constexpr unsigned int DiceCombatDiceEffectType_TypeDefinitionIndex = 38085;
 
 	enum class DiceCombatDiceEffectType : ::System::Int32
 	{

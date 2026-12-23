@@ -5,25 +5,25 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace UnityEngine::Rendering { class DebugUI_Panel; }
 
-#define UNITYENGINE_RENDERING_DEBUGUI_PANEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205715F0)
-#define UNITYENGINE_RENDERING_DEBUGUI_PANEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20571630)
-#define UNITYENGINE_RENDERING_DEBUGUI_PANEL___C___CTOR_B__29_0_OFFSET UNITYSDK_OFFSET(0x20571640)
+#define UNITYENGINE_RENDERING_DEBUGUI_PANEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x21468B70)
+#define UNITYENGINE_RENDERING_DEBUGUI_PANEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x21468BB0)
+#define UNITYENGINE_RENDERING_DEBUGUI_PANEL___C___CTOR_B__29_0_OFFSET UNITYSDK_OFFSET(0x21468BC0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_Panel___c_TypeDefinitionIndex = 36472;
+	inline static constexpr unsigned int DebugUI_Panel___c_TypeDefinitionIndex = 37230;
 
 	class DebugUI_Panel___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Object*>** StaticGet___9__29_0()
-		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x5A580);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x5A588);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x3B510);
+		}
+
+		static ::System::Action_1<::System::Object*>** StaticGet___9__29_0()
+		{
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x3B518);
 		}
 
 		static ::System::Void _cctor()

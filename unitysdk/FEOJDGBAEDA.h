@@ -4,9 +4,9 @@
 class AOFHFKPKKJI;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FEOJDGBAEDA_CTOR_OFFSET UNITYSDK_OFFSET(0x16647B20)
+#define FEOJDGBAEDA_CTOR_OFFSET UNITYSDK_OFFSET(0x17170400)
 
-inline static constexpr unsigned int FEOJDGBAEDA_TypeDefinitionIndex = 83377;
+inline static constexpr unsigned int FEOJDGBAEDA_TypeDefinitionIndex = 85304;
 
 	class FEOJDGBAEDA : public ::System::Object
 	{

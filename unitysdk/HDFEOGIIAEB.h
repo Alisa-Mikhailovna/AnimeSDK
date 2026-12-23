@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class InventoryModule; }
 
-#define HDFEOGIIAEB_CTOR_OFFSET UNITYSDK_OFFSET(0x16B760C0)
-#define HDFEOGIIAEB_EMLGPKHMCAA_OFFSET UNITYSDK_OFFSET(0x16B760D0)
+#define HDFEOGIIAEB_CTOR_OFFSET UNITYSDK_OFFSET(0x176E2630)
+#define HDFEOGIIAEB_EMLGPKHMCAA_OFFSET UNITYSDK_OFFSET(0x176E2640)
 
-inline static constexpr unsigned int HDFEOGIIAEB_TypeDefinitionIndex = 76970;
+inline static constexpr unsigned int HDFEOGIIAEB_TypeDefinitionIndex = 78214;
 
 	class HDFEOGIIAEB : public ::System::Object
 	{

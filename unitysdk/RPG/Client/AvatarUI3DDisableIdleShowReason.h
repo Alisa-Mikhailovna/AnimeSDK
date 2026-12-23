@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarUI3DDisableIdleShowReason_TypeDefinitionIndex = 63898;
+	inline static constexpr unsigned int AvatarUI3DDisableIdleShowReason_TypeDefinitionIndex = 65075;
 
 	enum class AvatarUI3DDisableIdleShowReason : ::System::Int32
 	{

@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_CHALLENGE_CHALLENGETARGETINFOROWCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD2A6D10)
-#define RPG_CLIENT_CHALLENGE_CHALLENGETARGETINFOROWCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD2A6D50)
+#define RPG_CLIENT_CHALLENGE_CHALLENGETARGETINFOROWCONTROL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDBDD8A0)
+#define RPG_CLIENT_CHALLENGE_CHALLENGETARGETINFOROWCONTROL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDBDD8E0)
 
 namespace RPG::Client::Challenge
 {
-	inline static constexpr unsigned int ChallengeTargetInfoRowControl___c_TypeDefinitionIndex = 84201;
+	inline static constexpr unsigned int ChallengeTargetInfoRowControl___c_TypeDefinitionIndex = 86861;
 
 	class ChallengeTargetInfoRowControl___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.Challenge", "<>c")->GetStaticField(0x5F630);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.Challenge", "<>c")->GetStaticField(0x764D0);
 		}
 
 		static ::System::Void _cctor()

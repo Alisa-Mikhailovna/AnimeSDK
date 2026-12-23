@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PetMarble::Level
 {
-	inline static constexpr unsigned int PetMarbleLevelModeType_TypeDefinitionIndex = 76895;
+	inline static constexpr unsigned int PetMarbleLevelModeType_TypeDefinitionIndex = 78139;
 
 	enum class PetMarbleLevelModeType : ::System::Int32
 	{

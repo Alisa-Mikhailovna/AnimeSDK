@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIManager_ClearReason_TypeDefinitionIndex = 75193;
+	inline static constexpr unsigned int UIManager_ClearReason_TypeDefinitionIndex = 76425;
 
 	enum class UIManager_ClearReason : ::System::Int32
 	{

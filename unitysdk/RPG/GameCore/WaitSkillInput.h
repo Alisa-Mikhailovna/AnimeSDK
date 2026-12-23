@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitSkillInput; }
 
-#define RPG_GAMECORE_WAITSKILLINPUT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB46E0)
-#define RPG_GAMECORE_WAITSKILLINPUT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB46F0)
-#define RPG_GAMECORE_WAITSKILLINPUT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB46B0)
+#define RPG_GAMECORE_WAITSKILLINPUT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5E650)
+#define RPG_GAMECORE_WAITSKILLINPUT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD5E660)
+#define RPG_GAMECORE_WAITSKILLINPUT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD5E620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitSkillInput_TypeDefinitionIndex = 20532;
+	inline static constexpr unsigned int WaitSkillInput_TypeDefinitionIndex = 21179;
 
 	class WaitSkillInput : public ::RPG::GameCore::TaskConfig
 	{

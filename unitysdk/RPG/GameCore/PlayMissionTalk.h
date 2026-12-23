@@ -7,13 +7,13 @@ namespace RPG::GameCore { class MissionTalkStyle; }
 namespace RPG::GameCore { class PlayMissionTalk; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_PLAYMISSIONTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB46CD0)
-#define RPG_GAMECORE_PLAYMISSIONTALK_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1EB46CE0)
-#define RPG_GAMECORE_PLAYMISSIONTALK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB46C90)
+#define RPG_GAMECORE_PLAYMISSIONTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F1230)
+#define RPG_GAMECORE_PLAYMISSIONTALK_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F9F1240)
+#define RPG_GAMECORE_PLAYMISSIONTALK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9F11F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayMissionTalk_TypeDefinitionIndex = 24263;
+	inline static constexpr unsigned int PlayMissionTalk_TypeDefinitionIndex = 24913;
 
 	class PlayMissionTalk : public ::RPG::GameCore::SimpleTalkListConfig
 	{

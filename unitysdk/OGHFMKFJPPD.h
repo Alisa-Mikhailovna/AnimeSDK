@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddHitByTimeRewindListener; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OGHFMKFJPPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7112F0)
-#define OGHFMKFJPPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC711320)
+#define OGHFMKFJPPD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF371D0)
+#define OGHFMKFJPPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF37200)
 
-inline static constexpr unsigned int OGHFMKFJPPD_TypeDefinitionIndex = 54520;
+inline static constexpr unsigned int OGHFMKFJPPD_TypeDefinitionIndex = 55649;
 
 	class OGHFMKFJPPD
 	{

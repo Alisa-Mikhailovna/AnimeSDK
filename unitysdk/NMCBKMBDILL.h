@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NMCBKMBDILL_TypeDefinitionIndex = 31162;
+inline static constexpr unsigned int NMCBKMBDILL_TypeDefinitionIndex = 31920;
 
 	enum class NMCBKMBDILL : ::System::Int32
 	{

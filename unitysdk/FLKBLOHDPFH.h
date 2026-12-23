@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerRogueShopEnterBattle; }
 
-#define FLKBLOHDPFH_CTOR_OFFSET UNITYSDK_OFFSET(0x167A5490)
-#define FLKBLOHDPFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167A54C0)
+#define FLKBLOHDPFH_CTOR_OFFSET UNITYSDK_OFFSET(0x17298410)
+#define FLKBLOHDPFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17298440)
 
-inline static constexpr unsigned int FLKBLOHDPFH_TypeDefinitionIndex = 60068;
+inline static constexpr unsigned int FLKBLOHDPFH_TypeDefinitionIndex = 61204;
 
 	class FLKBLOHDPFH
 	{

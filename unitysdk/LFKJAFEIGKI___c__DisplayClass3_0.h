@@ -4,10 +4,10 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define LFKJAFEIGKI___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF172A0)
-#define LFKJAFEIGKI___C__DISPLAYCLASS3_0__OPENBUFFSELECTWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0xBF17AD0)
+#define LFKJAFEIGKI___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC668A10)
+#define LFKJAFEIGKI___C__DISPLAYCLASS3_0__OPENBUFFSELECTWINDOW_B__0_OFFSET UNITYSDK_OFFSET(0xC669240)
 
-inline static constexpr unsigned int LFKJAFEIGKI___c__DisplayClass3_0_TypeDefinitionIndex = 84296;
+inline static constexpr unsigned int LFKJAFEIGKI___c__DisplayClass3_0_TypeDefinitionIndex = 86968;
 
 	class LFKJAFEIGKI___c__DisplayClass3_0 : public ::System::Object
 	{

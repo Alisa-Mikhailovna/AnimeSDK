@@ -4,10 +4,10 @@
 class FOACJPEHDKO;
 namespace RPG::Client::MechCraft::ViewModel { class MechCraftTalentActorViewModel; }
 
-#define JBBAMLKCDKG___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB898D10)
-#define JBBAMLKCDKG___C__DISPLAYCLASS10_0___FINDACTOR_B__0_OFFSET UNITYSDK_OFFSET(0xB898D20)
+#define JBBAMLKCDKG___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF6E230)
+#define JBBAMLKCDKG___C__DISPLAYCLASS10_0___FINDACTOR_B__0_OFFSET UNITYSDK_OFFSET(0xBF6E240)
 
-inline static constexpr unsigned int JBBAMLKCDKG___c__DisplayClass10_0_TypeDefinitionIndex = 82545;
+inline static constexpr unsigned int JBBAMLKCDKG___c__DisplayClass10_0_TypeDefinitionIndex = 84455;
 
 	class JBBAMLKCDKG___c__DisplayClass10_0 : public ::System::Object
 	{

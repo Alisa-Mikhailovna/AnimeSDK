@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MBBNJLBLEOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE6040)
+#define MBBNJLBLEOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E936B90)
 
-inline static constexpr unsigned int MBBNJLBLEOL_TypeDefinitionIndex = 44254;
+inline static constexpr unsigned int MBBNJLBLEOL_TypeDefinitionIndex = 44912;
 
 	class MBBNJLBLEOL : public ::System::Object
 	{

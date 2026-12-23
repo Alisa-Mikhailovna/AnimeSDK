@@ -6,21 +6,21 @@ namespace RPG::Client { class GridFightGridMoveValidateResult; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xDB61130)
-#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xDB61120)
-#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR_VALIDATE_OFFSET UNITYSDK_OFFSET(0xDB60B10)
-#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR__DEFAULTREASON_OFFSET UNITYSDK_OFFSET(0xDB61050)
+#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xE4EB3D0)
+#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE4EB3C0)
+#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR_VALIDATE_OFFSET UNITYSDK_OFFSET(0xE4EADB0)
+#define RPG_CLIENT_GRIDFIGHTGRIDOPERATIONVALIDATOR__DEFAULTREASON_OFFSET UNITYSDK_OFFSET(0xE4EB2F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGridOperationValidator_TypeDefinitionIndex = 66394;
+	inline static constexpr unsigned int GridFightGridOperationValidator_TypeDefinitionIndex = 67582;
 
 	class GridFightGridOperationValidator : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::List_1<::FBLGAONBIFI*>** StaticGet__Constraits()
 		{
-			return (::System::Collections::Generic::List_1<::FBLGAONBIFI*>**)UnitySDK::FromName("RPG.Client", "GridFightGridOperationValidator")->GetStaticField(0x721A0);
+			return (::System::Collections::Generic::List_1<::FBLGAONBIFI*>**)UnitySDK::FromName("RPG.Client", "GridFightGridOperationValidator")->GetStaticField(0xD3A0);
 		}
 
 		::System::Void _ctor()

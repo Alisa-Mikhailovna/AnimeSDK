@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InteractCostType_TypeDefinitionIndex = 13982;
+	inline static constexpr unsigned int InteractCostType_TypeDefinitionIndex = 14348;
 
 	enum class InteractCostType : ::System::Int32
 	{

@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class GAJOCNCABJL;
+class GLJKFCBLBBM;
 namespace System { class String; }
 namespace System { class Type; }
 namespace UnityEngine { class Object; }
 
-#define CLOICIIPGMJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xE3608A0)
-#define CLOICIIPGMJ_CDKMNHGGDOD_OFFSET UNITYSDK_OFFSET(0xE3608F0)
-#define CLOICIIPGMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xE360B70)
-#define CLOICIIPGMJ_EGKNKHEANAN_1_OFFSET UNITYSDK_OFFSET(0xE3605A0)
-#define CLOICIIPGMJ_IGDIEBODAAH_1_OFFSET UNITYSDK_OFFSET(0xE3604A0)
+#define CLOICIIPGMJ_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0xED69540)
+#define CLOICIIPGMJ_CDKMNHGGDOD_OFFSET UNITYSDK_OFFSET(0xED69590)
+#define CLOICIIPGMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xED69810)
+#define CLOICIIPGMJ_EGKNKHEANAN_1_OFFSET UNITYSDK_OFFSET(0xED69240)
+#define CLOICIIPGMJ_IGDIEBODAAH_1_OFFSET UNITYSDK_OFFSET(0xED69140)
 
-inline static constexpr unsigned int CLOICIIPGMJ_TypeDefinitionIndex = 50828;
+inline static constexpr unsigned int CLOICIIPGMJ_TypeDefinitionIndex = 51746;
 
 	class CLOICIIPGMJ : public ::System::Object
 	{
@@ -27,9 +27,9 @@ inline static constexpr unsigned int CLOICIIPGMJ_TypeDefinitionIndex = 50828;
 			return ((::UnityEngine::Object*(*)(::PVOID, ::System::String*, ::System::Type*))((::PBYTE)hIl2Cpp + CLOICIIPGMJ_IGDIEBODAAH_1_OFFSET))(this, a1, a2);
 		}
 
-		::GAJOCNCABJL* EGKNKHEANAN_1(::System::String* a1, ::System::Type* a2)
+		::GLJKFCBLBBM* EGKNKHEANAN_1(::System::String* a1, ::System::Type* a2)
 		{
-			return ((::GAJOCNCABJL*(*)(::PVOID, ::System::String*, ::System::Type*))((::PBYTE)hIl2Cpp + CLOICIIPGMJ_EGKNKHEANAN_1_OFFSET))(this, a1, a2);
+			return ((::GLJKFCBLBBM*(*)(::PVOID, ::System::String*, ::System::Type*))((::PBYTE)hIl2Cpp + CLOICIIPGMJ_EGKNKHEANAN_1_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void ABKBOGIGAEH(::UnityEngine::Object* a1)
@@ -37,9 +37,9 @@ inline static constexpr unsigned int CLOICIIPGMJ_TypeDefinitionIndex = 50828;
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Object*))((::PBYTE)hIl2Cpp + CLOICIIPGMJ_ABKBOGIGAEH_OFFSET))(this, a1);
 		}
 
-		::System::Void CDKMNHGGDOD(::GAJOCNCABJL* a1)
+		::System::Void CDKMNHGGDOD(::GLJKFCBLBBM* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::GAJOCNCABJL*))((::PBYTE)hIl2Cpp + CLOICIIPGMJ_CDKMNHGGDOD_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::GLJKFCBLBBM*))((::PBYTE)hIl2Cpp + CLOICIIPGMJ_CDKMNHGGDOD_OFFSET))(this, a1);
 		}
 
 	};

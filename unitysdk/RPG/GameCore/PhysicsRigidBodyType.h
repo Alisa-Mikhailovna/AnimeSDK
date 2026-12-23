@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhysicsRigidBodyType_TypeDefinitionIndex = 19041;
+	inline static constexpr unsigned int PhysicsRigidBodyType_TypeDefinitionIndex = 19661;
 
 	enum class PhysicsRigidBodyType : ::System::Int32
 	{

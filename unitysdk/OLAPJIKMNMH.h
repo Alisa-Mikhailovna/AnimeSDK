@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OLAPJIKMNMH_TypeDefinitionIndex = 55388;
+inline static constexpr unsigned int OLAPJIKMNMH_TypeDefinitionIndex = 56517;
 
 	class OLAPJIKMNMH
 	{

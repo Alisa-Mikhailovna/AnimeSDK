@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DestroySummonUnit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMPJFOPDIPP_CTOR_OFFSET UNITYSDK_OFFSET(0xC847570)
-#define OMPJFOPDIPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC8475A0)
+#define OMPJFOPDIPP_CTOR_OFFSET UNITYSDK_OFFSET(0xD04ACD0)
+#define OMPJFOPDIPP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD04AD00)
 
-inline static constexpr unsigned int OMPJFOPDIPP_TypeDefinitionIndex = 59318;
+inline static constexpr unsigned int OMPJFOPDIPP_TypeDefinitionIndex = 60450;
 
 	class OMPJFOPDIPP
 	{

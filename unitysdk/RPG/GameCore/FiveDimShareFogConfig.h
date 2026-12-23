@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimShareFogConfig; }
 
-#define RPG_GAMECORE_FIVEDIMSHAREFOGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8E6220)
-#define RPG_GAMECORE_FIVEDIMSHAREFOGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8E61E0)
+#define RPG_GAMECORE_FIVEDIMSHAREFOGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F77AAF0)
+#define RPG_GAMECORE_FIVEDIMSHAREFOGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F77AAB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimShareFogConfig_TypeDefinitionIndex = 18689;
+	inline static constexpr unsigned int FiveDimShareFogConfig_TypeDefinitionIndex = 19309;
 
 	class FiveDimShareFogConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleActionEventRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEACTIONEVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6618C0)
-#define RPG_GAMECORE_BATTLEACTIONEVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E661480)
+#define RPG_GAMECORE_BATTLEACTIONEVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F50FD90)
+#define RPG_GAMECORE_BATTLEACTIONEVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F50F950)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleActionEventRow_TypeDefinitionIndex = 12902;
+	inline static constexpr unsigned int BattleActionEventRow_TypeDefinitionIndex = 13268;
 
 	class BattleActionEventRow : public ::System::Object
 	{
@@ -20,14 +20,14 @@ namespace RPG::GameCore
 		::System::String* IconPath; // 0x10
 		::System::String* AbilityName; // 0x18
 		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x20
-		::System::Boolean ActiveDefault; // 0x28
+		::RPG::Client::TextID EventName; // 0x28
+		::System::Boolean ActiveDefault; // 0x38
 		::System::Byte _padding0[0x3];
-		::System::UInt32 EventID; // 0x2C
-		::RPG::Client::TextID FullDescription; // 0x30
+		::System::UInt32 Interval; // 0x3C
 		::RPG::Client::TextID BriefDescription; // 0x40
-		::System::UInt32 Interval; // 0x50
-		::System::UInt32 InitialInterval; // 0x54
-		::RPG::Client::TextID EventName; // 0x58
+		::RPG::Client::TextID FullDescription; // 0x50
+		::System::UInt32 InitialInterval; // 0x60
+		::System::UInt32 EventID; // 0x64
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLEACTIONEVENTROW_CTOR_OFFSET))(this);

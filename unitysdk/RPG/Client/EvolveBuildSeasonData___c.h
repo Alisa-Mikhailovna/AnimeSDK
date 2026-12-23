@@ -5,25 +5,25 @@ namespace RPG::Client { class EvolveBuildStage; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_EVOLVEBUILDSEASONDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8037F0)
-#define RPG_CLIENT_EVOLVEBUILDSEASONDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD803820)
-#define RPG_CLIENT_EVOLVEBUILDSEASONDATA___C__INITSTAGES_B__9_0_OFFSET UNITYSDK_OFFSET(0xD803830)
+#define RPG_CLIENT_EVOLVEBUILDSEASONDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE198C20)
+#define RPG_CLIENT_EVOLVEBUILDSEASONDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE198C50)
+#define RPG_CLIENT_EVOLVEBUILDSEASONDATA___C__INITSTAGES_B__9_0_OFFSET UNITYSDK_OFFSET(0xE198C60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EvolveBuildSeasonData___c_TypeDefinitionIndex = 65246;
+	inline static constexpr unsigned int EvolveBuildSeasonData___c_TypeDefinitionIndex = 66430;
 
 	class EvolveBuildSeasonData___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::RPG::Client::EvolveBuildStage*>** StaticGet___9__9_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::EvolveBuildStage*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x513C0);
+			return (::System::Comparison_1<::RPG::Client::EvolveBuildStage*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x52C60);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x513C8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x52C68);
 		}
 
 		static ::System::Void _cctor()

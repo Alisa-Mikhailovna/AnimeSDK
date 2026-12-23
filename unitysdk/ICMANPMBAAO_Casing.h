@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ICMANPMBAAO_Casing_TypeDefinitionIndex = 85129;
+inline static constexpr unsigned int ICMANPMBAAO_Casing_TypeDefinitionIndex = 88488;
 
 	enum class ICMANPMBAAO_Casing : ::System::UInt32
 	{

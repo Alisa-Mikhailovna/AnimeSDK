@@ -11,21 +11,21 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_CONFIRM_AWAKE_OFFSET UNITYSDK_OFFSET(0x1CDE5C10)
-#define MIHOYO_SDK_CONFIRM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CDE6FD0)
-#define MIHOYO_SDK_CONFIRM_CLOSE_OFFSET UNITYSDK_OFFSET(0x1CDE6D60)
-#define MIHOYO_SDK_CONFIRM_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDE6F90)
-#define MIHOYO_SDK_CONFIRM_HIDE_OFFSET UNITYSDK_OFFSET(0x1CDE6AF0)
-#define MIHOYO_SDK_CONFIRM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1CDE6F00)
-#define MIHOYO_SDK_CONFIRM_ONTAPCANCEL_OFFSET UNITYSDK_OFFSET(0x1CDE6E20)
-#define MIHOYO_SDK_CONFIRM_ONTAPOK_OFFSET UNITYSDK_OFFSET(0x1CDE6E90)
-#define MIHOYO_SDK_CONFIRM_SHOWPLUGINUI_OFFSET UNITYSDK_OFFSET(0x1CDE6490)
-#define MIHOYO_SDK_CONFIRM_SHOW_OFFSET UNITYSDK_OFFSET(0x1CDAA690)
-#define MIHOYO_SDK_CONFIRM_START_OFFSET UNITYSDK_OFFSET(0x1CDE62D0)
+#define MIHOYO_SDK_CONFIRM_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DC049A0)
+#define MIHOYO_SDK_CONFIRM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DC05D60)
+#define MIHOYO_SDK_CONFIRM_CLOSE_OFFSET UNITYSDK_OFFSET(0x1DC05AF0)
+#define MIHOYO_SDK_CONFIRM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC05D20)
+#define MIHOYO_SDK_CONFIRM_HIDE_OFFSET UNITYSDK_OFFSET(0x1DC05880)
+#define MIHOYO_SDK_CONFIRM_ONDESTROY_OFFSET UNITYSDK_OFFSET(0x1DC05C90)
+#define MIHOYO_SDK_CONFIRM_ONTAPCANCEL_OFFSET UNITYSDK_OFFSET(0x1DC05BB0)
+#define MIHOYO_SDK_CONFIRM_ONTAPOK_OFFSET UNITYSDK_OFFSET(0x1DC05C20)
+#define MIHOYO_SDK_CONFIRM_SHOWPLUGINUI_OFFSET UNITYSDK_OFFSET(0x1DC05220)
+#define MIHOYO_SDK_CONFIRM_SHOW_OFFSET UNITYSDK_OFFSET(0x1DBC6650)
+#define MIHOYO_SDK_CONFIRM_START_OFFSET UNITYSDK_OFFSET(0x1DC05060)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int Confirm_TypeDefinitionIndex = 8242;
+	inline static constexpr unsigned int Confirm_TypeDefinitionIndex = 8289;
 
 	class Confirm : public ::MiHoYo::SDK::UIElement
 	{
@@ -41,19 +41,19 @@ namespace MiHoYo::SDK
 		::UnityEngine::UI::Text* contentText; // 0x90
 		::UnityEngine::UI::Text* okText; // 0x98
 		::UnityEngine::UI::Text* cancelText; // 0xA0
-		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
-		{
-			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "Confirm")->GetStaticField(0x55000);
-		}
-
 		static ::MiHoYo::SDK::Confirm** StaticGet_Instance()
 		{
-			return (::MiHoYo::SDK::Confirm**)UnitySDK::FromName("MiHoYo.SDK", "Confirm")->GetStaticField(0x55008);
+			return (::MiHoYo::SDK::Confirm**)UnitySDK::FromName("MiHoYo.SDK", "Confirm")->GetStaticField(0x3DF20);
+		}
+
+		static ::MiHoYo::SDK::UIManager** StaticGet_manager()
+		{
+			return (::MiHoYo::SDK::UIManager**)UnitySDK::FromName("MiHoYo.SDK", "Confirm")->GetStaticField(0x3DF28);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Action*>** StaticGet_sm_hideTask()
 		{
-			return (::System::Collections::Generic::List_1<::System::Action*>**)UnitySDK::FromName("MiHoYo.SDK", "Confirm")->GetStaticField(0x55010);
+			return (::System::Collections::Generic::List_1<::System::Action*>**)UnitySDK::FromName("MiHoYo.SDK", "Confirm")->GetStaticField(0x3DF30);
 		}
 
 		// static const ::System::String* PrefabName; // 0x0

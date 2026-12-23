@@ -4,18 +4,18 @@
 class HODPOGNIOOG;
 namespace System { class Object; }
 
-#define HODPOGNIOOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8E4050)
-#define HODPOGNIOOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E4090)
-#define HODPOGNIOOG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F8E40A0)
+#define HODPOGNIOOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207B9EE0)
+#define HODPOGNIOOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207B9F20)
+#define HODPOGNIOOG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x207B9F30)
 
-inline static constexpr unsigned int HODPOGNIOOG___c_TypeDefinitionIndex = 27879;
+inline static constexpr unsigned int HODPOGNIOOG___c_TypeDefinitionIndex = 28597;
 
 	class HODPOGNIOOG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3FEA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26A80);
 		}
 
 		static ::System::Void _cctor()

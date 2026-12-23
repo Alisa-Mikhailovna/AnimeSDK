@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IMonopolyVisualEffectTrigger_TypeDefinitionIndex = 68155;
+	inline static constexpr unsigned int IMonopolyVisualEffectTrigger_TypeDefinitionIndex = 69347;
 
 	class IMonopolyVisualEffectTrigger
 	{

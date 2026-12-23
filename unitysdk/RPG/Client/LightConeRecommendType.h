@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LightConeRecommendType_TypeDefinitionIndex = 68747;
+	inline static constexpr unsigned int LightConeRecommendType_TypeDefinitionIndex = 69948;
 
 	enum class LightConeRecommendType : ::System::Int32
 	{

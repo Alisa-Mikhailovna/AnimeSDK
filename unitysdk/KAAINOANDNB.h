@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG { template <typename T> class PoolList_1; }
 
-#define KAAINOANDNB_NHLFAAMAGKN_OFFSET UNITYSDK_OFFSET(0x17690)
+#define KAAINOANDNB_NHLFAAMAGKN_OFFSET UNITYSDK_OFFSET(0x192C0)
 
-inline static constexpr unsigned int KAAINOANDNB_TypeDefinitionIndex = 57501;
+inline static constexpr unsigned int KAAINOANDNB_TypeDefinitionIndex = 58632;
 
 	struct alignas(4) KAAINOANDNB
 	{

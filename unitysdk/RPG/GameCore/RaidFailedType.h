@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaidFailedType_TypeDefinitionIndex = 14740;
+	inline static constexpr unsigned int RaidFailedType_TypeDefinitionIndex = 15108;
 
 	enum class RaidFailedType : ::System::Int32
 	{

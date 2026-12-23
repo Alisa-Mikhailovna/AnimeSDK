@@ -5,10 +5,10 @@ class FKFPKFPHBJO;
 namespace CriWare::CriMana { class MovieInfo; }
 namespace UnityEngine { class Shader; }
 
-#define FKFPKFPHBJO___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1675F400)
-#define FKFPKFPHBJO___C__DISPLAYCLASS24_0__SPAWNUICONTROLLER_B__0_OFFSET UNITYSDK_OFFSET(0x1675FE80)
+#define FKFPKFPHBJO___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1724DC70)
+#define FKFPKFPHBJO___C__DISPLAYCLASS24_0__SPAWNUICONTROLLER_B__0_OFFSET UNITYSDK_OFFSET(0x1724E6F0)
 
-inline static constexpr unsigned int FKFPKFPHBJO___c__DisplayClass24_0_TypeDefinitionIndex = 75331;
+inline static constexpr unsigned int FKFPKFPHBJO___c__DisplayClass24_0_TypeDefinitionIndex = 76563;
 
 	class FKFPKFPHBJO___c__DisplayClass24_0 : public ::System::Object
 	{

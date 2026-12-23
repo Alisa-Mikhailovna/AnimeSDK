@@ -4,11 +4,11 @@
 namespace Mono::Security::Cryptography { class RC4_BBE2E2AECC964004; }
 namespace System::Security::Cryptography { class KeySizes; }
 
-#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D1B9600)
-#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_CREATE_OFFSET UNITYSDK_OFFSET(0x1D1B3F00)
-#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1B46B0)
-#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_GET_IV_OFFSET UNITYSDK_OFFSET(0x1D1B95F0)
-#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_SET_IV_OFFSET UNITYSDK_OFFSET(0x1D1B4CC0)
+#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DFF7290)
+#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_CREATE_OFFSET UNITYSDK_OFFSET(0x1DFF1BE0)
+#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFF2390)
+#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_GET_IV_OFFSET UNITYSDK_OFFSET(0x1DFF7280)
+#define MONO_SECURITY_CRYPTOGRAPHY_RC4_BBE2E2AECC964004_SET_IV_OFFSET UNITYSDK_OFFSET(0x1DFF29A0)
 
 namespace Mono::Security::Cryptography
 {
@@ -17,14 +17,14 @@ namespace Mono::Security::Cryptography
 	class RC4_BBE2E2AECC964004 : public ::System::Security::Cryptography::SymmetricAlgorithm
 	{
 	public:
-		static ::Il2CppArray<::System::Security::Cryptography::KeySizes*>** StaticGet_s_legalKeySizes()
-		{
-			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("Mono.Security.Cryptography", "RC4")->GetStaticField(0x26D00);
-		}
-
 		static ::Il2CppArray<::System::Security::Cryptography::KeySizes*>** StaticGet_s_legalBlockSizes()
 		{
-			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("Mono.Security.Cryptography", "RC4")->GetStaticField(0x26D08);
+			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("Mono.Security.Cryptography", "RC4")->GetStaticField(0x3B8D0);
+		}
+
+		static ::Il2CppArray<::System::Security::Cryptography::KeySizes*>** StaticGet_s_legalKeySizes()
+		{
+			return (::Il2CppArray<::System::Security::Cryptography::KeySizes*>**)UnitySDK::FromName("Mono.Security.Cryptography", "RC4")->GetStaticField(0x3B8D8);
 		}
 
 		::System::Void _ctor()

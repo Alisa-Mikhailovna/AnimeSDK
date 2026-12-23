@@ -8,85 +8,85 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Linq { template <typename T1, typename T2> class IGrouping_2; }
 
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC98C30)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC98C70)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__GETENUMERATOR_B__7_0_OFFSET UNITYSDK_OFFSET(0xDC99150)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_0_OFFSET UNITYSDK_OFFSET(0xDC98FD0)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_1_OFFSET UNITYSDK_OFFSET(0xDC98FF0)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_2_OFFSET UNITYSDK_OFFSET(0xDC99010)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_3_OFFSET UNITYSDK_OFFSET(0xDC99030)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_0_OFFSET UNITYSDK_OFFSET(0xDC98C80)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_1_OFFSET UNITYSDK_OFFSET(0xDC98CA0)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_2_OFFSET UNITYSDK_OFFSET(0xDC98CC0)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_3_OFFSET UNITYSDK_OFFSET(0xDC98CE0)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_4_OFFSET UNITYSDK_OFFSET(0xDC98E00)
-#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_5_OFFSET UNITYSDK_OFFSET(0xDC98F30)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE63A010)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE63A050)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__GETENUMERATOR_B__7_0_OFFSET UNITYSDK_OFFSET(0xE63A530)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_0_OFFSET UNITYSDK_OFFSET(0xE63A3B0)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_1_OFFSET UNITYSDK_OFFSET(0xE63A3D0)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_2_OFFSET UNITYSDK_OFFSET(0xE63A3F0)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCALLROUTENODES_B__5_3_OFFSET UNITYSDK_OFFSET(0xE63A410)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_0_OFFSET UNITYSDK_OFFSET(0xE63A060)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_1_OFFSET UNITYSDK_OFFSET(0xE63A080)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_2_OFFSET UNITYSDK_OFFSET(0xE63A0A0)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_3_OFFSET UNITYSDK_OFFSET(0xE63A0C0)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_4_OFFSET UNITYSDK_OFFSET(0xE63A1E0)
+#define RPG_CLIENT_GRIDFIGHTSTAGEROUTE___C__SYNCROUTENODES_B__4_5_OFFSET UNITYSDK_OFFSET(0xE63A310)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightStageRoute___c_TypeDefinitionIndex = 66999;
+	inline static constexpr unsigned int GridFightStageRoute___c_TypeDefinitionIndex = 68191;
 
 	class GridFightStageRoute___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__5_2()
 		{
-			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF050);
-		}
-
-		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__5_0()
-		{
-			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF058);
-		}
-
-		static ::System::Func_2<::BCCIJHPLJOJ*, ::RPG::Client::GridFightStageNode*>** StaticGet___9__4_5()
-		{
-			return (::System::Func_2<::BCCIJHPLJOJ*, ::RPG::Client::GridFightStageNode*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF060);
-		}
-
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF068);
-		}
-
-		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::Collections::Generic::List_1<::RPG::Client::GridFightStageNode*>*>** StaticGet___9__4_4()
-		{
-			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::Collections::Generic::List_1<::RPG::Client::GridFightStageNode*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF070);
-		}
-
-		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::UInt32>** StaticGet___9__4_3()
-		{
-			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF078);
+			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E9E0);
 		}
 
 		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF080);
+			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E9E8);
 		}
 
-		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__5_1()
+		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::UInt32>** StaticGet___9__4_3()
 		{
-			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF088);
+			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E9F0);
 		}
 
-		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__4_1()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF090);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E9F8);
 		}
 
 		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__4_2()
 		{
-			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF098);
+			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA00);
+		}
+
+		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__5_1()
+		{
+			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA08);
 		}
 
 		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::UInt32>** StaticGet___9__5_3()
 		{
-			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF0A0);
+			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA10);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::System::UInt32>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xF0A8);
+			return (::System::Func_2<::System::UInt32, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA18);
+		}
+
+		static ::System::Func_2<::BCCIJHPLJOJ*, ::RPG::Client::GridFightStageNode*>** StaticGet___9__4_5()
+		{
+			return (::System::Func_2<::BCCIJHPLJOJ*, ::RPG::Client::GridFightStageNode*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA20);
+		}
+
+		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__4_1()
+		{
+			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA28);
+		}
+
+		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::Collections::Generic::List_1<::RPG::Client::GridFightStageNode*>*>** StaticGet___9__4_4()
+		{
+			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BCCIJHPLJOJ*>*, ::System::Collections::Generic::List_1<::RPG::Client::GridFightStageNode*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA30);
+		}
+
+		static ::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>** StaticGet___9__5_0()
+		{
+			return (::System::Func_2<::BCCIJHPLJOJ*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1EA38);
 		}
 
 		static ::System::Void _cctor()

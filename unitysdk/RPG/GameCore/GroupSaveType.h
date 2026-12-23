@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GroupSaveType_TypeDefinitionIndex = 17341;
+	inline static constexpr unsigned int GroupSaveType_TypeDefinitionIndex = 17958;
 
 	enum class GroupSaveType : ::System::Int32
 	{

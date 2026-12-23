@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MKBPLNIIHID_RF_BlockComponent_TypeDefinitionIndex = 37998;
+inline static constexpr unsigned int MKBPLNIIHID_RF_BlockComponent_TypeDefinitionIndex = 38658;
 
 	enum class MKBPLNIIHID_RF_BlockComponent : ::System::Byte
 	{

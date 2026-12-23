@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace RPG::Client::AstraFX
 {
-	inline static constexpr unsigned int AstraFXDataNodeDescription_TypeDefinitionIndex = 75802;
+	inline static constexpr unsigned int AstraFXDataNodeDescription_TypeDefinitionIndex = 77033;
 
 	struct alignas(8) AstraFXDataNodeDescription
 	{

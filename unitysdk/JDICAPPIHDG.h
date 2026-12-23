@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class Action; }
 
-inline static constexpr unsigned int JDICAPPIHDG_TypeDefinitionIndex = 44366;
+inline static constexpr unsigned int JDICAPPIHDG_TypeDefinitionIndex = 45024;
 
 	struct alignas(8) JDICAPPIHDG
 	{

@@ -5,12 +5,12 @@ namespace RPG::GameCore { class EffectConfig; }
 namespace RPG::GameCore { class TriggerEffectListOnCharacter; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_TRIGGEREFFECTLISTONCHARACTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF46CA40)
-#define RPGTOOLS_TIMELINE_TRIGGEREFFECTLISTONCHARACTERDATA_IPGLHFHKIFM_OFFSET UNITYSDK_OFFSET(0xF46C980)
+#define RPGTOOLS_TIMELINE_TRIGGEREFFECTLISTONCHARACTERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE411F0)
+#define RPGTOOLS_TIMELINE_TRIGGEREFFECTLISTONCHARACTERDATA_IPGLHFHKIFM_OFFSET UNITYSDK_OFFSET(0xFE41130)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int TriggerEffectListOnCharacterData_TypeDefinitionIndex = 49376;
+	inline static constexpr unsigned int TriggerEffectListOnCharacterData_TypeDefinitionIndex = 50236;
 
 	class TriggerEffectListOnCharacterData : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class CCLFKMFJLPB;
 
-#define ABODKGPJMLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9F9130)
+#define ABODKGPJMLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83D0A0)
 
-inline static constexpr unsigned int ABODKGPJMLO_TypeDefinitionIndex = 43912;
+inline static constexpr unsigned int ABODKGPJMLO_TypeDefinitionIndex = 44570;
 
 	class ABODKGPJMLO : public ::System::Object
 	{

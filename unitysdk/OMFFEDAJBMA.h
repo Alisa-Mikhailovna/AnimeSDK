@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OMFFEDAJBMA_PGNGOMDAJKJ_OFFSET UNITYSDK_OFFSET(0x1FEF0360)
+#define OMFFEDAJBMA_PGNGOMDAJKJ_OFFSET UNITYSDK_OFFSET(0x20DBF670)
 
-inline static constexpr unsigned int OMFFEDAJBMA_TypeDefinitionIndex = 36211;
+inline static constexpr unsigned int OMFFEDAJBMA_TypeDefinitionIndex = 36969;
 
 	class OMFFEDAJBMA : public ::System::Object
 	{

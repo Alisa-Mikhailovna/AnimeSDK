@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UniqueItemKind_TypeDefinitionIndex = 67677;
+	inline static constexpr unsigned int UniqueItemKind_TypeDefinitionIndex = 68869;
 
 	enum class UniqueItemKind : ::System::Int32
 	{

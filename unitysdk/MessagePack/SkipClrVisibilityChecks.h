@@ -15,45 +15,45 @@ namespace System::Reflection { class TypeInfo; }
 namespace System::Reflection::Emit { class AssemblyBuilder; }
 namespace System::Reflection::Emit { class ModuleBuilder; }
 
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD60690)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD5ED60)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_EMITMAGICATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1CD60620)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_GETMAGICATTRIBUTECTOR_OFFSET UNITYSDK_OFFSET(0x1CD605A0)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_GETSKIPVISIBILITYCHECKSREQUIREMENTS_OFFSET UNITYSDK_OFFSET(0x1CD5EE30)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_SKIPVISIBILITYCHECKSFOR_1_OFFSET UNITYSDK_OFFSET(0x1CD60490)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_SKIPVISIBILITYCHECKSFOR_OFFSET UNITYSDK_OFFSET(0x1CD60010)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS__GETSKIPVISIBILITYCHECKSREQUIREMENTS_G__ADDTYPEIFNONPUBLIC_9_1_OFFSET UNITYSDK_OFFSET(0x1CD5F190)
-#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS__GETSKIPVISIBILITYCHECKSREQUIREMENTS_G__SCANDIRECTTYPE_9_0_OFFSET UNITYSDK_OFFSET(0x1CD5F570)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB7C140)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7A810)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_EMITMAGICATTRIBUTE_OFFSET UNITYSDK_OFFSET(0x1DB7C0D0)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_GETMAGICATTRIBUTECTOR_OFFSET UNITYSDK_OFFSET(0x1DB7C050)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_GETSKIPVISIBILITYCHECKSREQUIREMENTS_OFFSET UNITYSDK_OFFSET(0x1DB7A8E0)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_SKIPVISIBILITYCHECKSFOR_1_OFFSET UNITYSDK_OFFSET(0x1DB7BF40)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS_SKIPVISIBILITYCHECKSFOR_OFFSET UNITYSDK_OFFSET(0x1DB7BAC0)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS__GETSKIPVISIBILITYCHECKSREQUIREMENTS_G__ADDTYPEIFNONPUBLIC_9_1_OFFSET UNITYSDK_OFFSET(0x1DB7AC40)
+#define MESSAGEPACK_SKIPCLRVISIBILITYCHECKS__GETSKIPVISIBILITYCHECKSREQUIREMENTS_G__SCANDIRECTTYPE_9_0_OFFSET UNITYSDK_OFFSET(0x1DB7B020)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int SkipClrVisibilityChecks_TypeDefinitionIndex = 7247;
+	inline static constexpr unsigned int SkipClrVisibilityChecks_TypeDefinitionIndex = 7260;
 
 	class SkipClrVisibilityChecks : public ::System::Object
 	{
 	public:
 		::System::Reflection::ConstructorInfo* magicAttributeCtor; // 0x10
-		::System::Reflection::Emit::AssemblyBuilder* assemblyBuilder; // 0x18
-		::System::Collections::Generic::HashSet_1<::System::String*>* attributedAssemblyNames; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::String*>* attributedAssemblyNames; // 0x18
+		::System::Reflection::Emit::AssemblyBuilder* assemblyBuilder; // 0x20
 		::System::Reflection::Emit::ModuleBuilder* moduleBuilder; // 0x28
-		static ::System::Reflection::ConstructorInfo** StaticGet_AttributeBaseClassCtor()
-		{
-			return (::System::Reflection::ConstructorInfo**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x489E0);
-		}
-
-		static ::System::Collections::Immutable::ImmutableHashSet_1<::System::Reflection::AssemblyName*>** StaticGet_EmptySet()
-		{
-			return (::System::Collections::Immutable::ImmutableHashSet_1<::System::Reflection::AssemblyName*>**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x489E8);
-		}
-
 		static ::System::Reflection::ConstructorInfo** StaticGet_AttributeUsageCtor()
 		{
-			return (::System::Reflection::ConstructorInfo**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x489F0);
+			return (::System::Reflection::ConstructorInfo**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x35570);
 		}
 
 		static ::System::Reflection::PropertyInfo** StaticGet_AttributeUsageAllowMultipleProperty()
 		{
-			return (::System::Reflection::PropertyInfo**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x489F8);
+			return (::System::Reflection::PropertyInfo**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x35578);
+		}
+
+		static ::System::Collections::Immutable::ImmutableHashSet_1<::System::Reflection::AssemblyName*>** StaticGet_EmptySet()
+		{
+			return (::System::Collections::Immutable::ImmutableHashSet_1<::System::Reflection::AssemblyName*>**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x35580);
+		}
+
+		static ::System::Reflection::ConstructorInfo** StaticGet_AttributeBaseClassCtor()
+		{
+			return (::System::Reflection::ConstructorInfo**)UnitySDK::FromName("MessagePack", "SkipClrVisibilityChecks")->GetStaticField(0x35588);
 		}
 
 		::System::Void _ctor(::System::Reflection::Emit::AssemblyBuilder* a1, ::System::Reflection::Emit::ModuleBuilder* a2)

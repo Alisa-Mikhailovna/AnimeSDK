@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetLevel; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECC9B40)
-#define RPG_GAMECORE_SETLEVEL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECC9B80)
-#define RPG_GAMECORE_SETLEVEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECC9AE0)
+#define RPG_GAMECORE_SETLEVEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB71190)
+#define RPG_GAMECORE_SETLEVEL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB711D0)
+#define RPG_GAMECORE_SETLEVEL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB71130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetLevel_TypeDefinitionIndex = 24118;
+	inline static constexpr unsigned int SetLevel_TypeDefinitionIndex = 24768;
 
 	class SetLevel : public ::RPG::GameCore::TaskConfig
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define EDKELFHLNNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF42570)
+#define EDKELFHLNNH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDBD670)
 
-inline static constexpr unsigned int EDKELFHLNNH_TypeDefinitionIndex = 25509;
+inline static constexpr unsigned int EDKELFHLNNH_TypeDefinitionIndex = 26167;
 
 	class EDKELFHLNNH : public ::System::Attribute
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client::LittleGame::PingPong { class PingPongCameraView; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGBOARDVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDEE7A00)
+#define RPG_CLIENT_LITTLEGAME_PINGPONG_PINGPONGBOARDVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A8A20)
 
 namespace RPG::Client::LittleGame::PingPong
 {
-	inline static constexpr unsigned int PingPongBoardView_TypeDefinitionIndex = 79003;
+	inline static constexpr unsigned int PingPongBoardView_TypeDefinitionIndex = 80248;
 
 	class PingPongBoardView : public ::RPG::Client::LittleGame::PingPong::PingPongView
 	{

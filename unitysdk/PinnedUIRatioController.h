@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PINNEDUIRATIOCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD1170)
+#define PINNEDUIRATIOCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0xD4FFAB0)
 
-inline static constexpr unsigned int PinnedUIRatioController_TypeDefinitionIndex = 48612;
+inline static constexpr unsigned int PinnedUIRatioController_TypeDefinitionIndex = 49458;
 
 	class PinnedUIRatioController : public ::UnityEngine::MonoBehaviour
 	{

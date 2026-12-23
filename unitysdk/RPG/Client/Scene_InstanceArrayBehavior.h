@@ -20,43 +20,43 @@ namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_APGOLAKPKPB_OFFSET UNITYSDK_OFFSET(0xEB04C00)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB07650)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xEB03050)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CMNJJFNNPLC_OFFSET UNITYSDK_OFFSET(0xEB01AC0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xEB06F40)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_DMKFDFGHMHG_OFFSET UNITYSDK_OFFSET(0xEB03680)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_ENDOFLATETICK_OFFSET UNITYSDK_OFFSET(0xEB02CF0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_ENIEDGAMBGN_OFFSET UNITYSDK_OFFSET(0xEAFFFF0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GET__ISBAKEDATACONTAINERMODE_OFFSET UNITYSDK_OFFSET(0xEAFFCC0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET UNITYSDK_OFFSET(0xEAFFD50)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GGGIIHBKFAJ_OFFSET UNITYSDK_OFFSET(0xEB04E90)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GGPIBEJPLJH_OFFSET UNITYSDK_OFFSET(0xEB06DC0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_HBPEOKGAFBL_OFFSET UNITYSDK_OFFSET(0xEB04970)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_HDLPCFOCKLC_OFFSET UNITYSDK_OFFSET(0xEB03320)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_HOHBLKDLOEL_OFFSET UNITYSDK_OFFSET(0xEB035A0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_ICIHPGNCCCN_OFFSET UNITYSDK_OFFSET(0xEB00120)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_IEDENBINHAN_OFFSET UNITYSDK_OFFSET(0xEB03460)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_JPNAHEDJLKH_OFFSET UNITYSDK_OFFSET(0xEB04300)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_KKGAMPFPBFG_OFFSET UNITYSDK_OFFSET(0xEB03EA0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_KMOEIOPHGND_OFFSET UNITYSDK_OFFSET(0xEB040C0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xEAFFDA0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_LATETICK_OFFSET UNITYSDK_OFFSET(0xEB019C0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_LDABNJOLEFL_OFFSET UNITYSDK_OFFSET(0xEB04890)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xEB02F80)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_MHFNJCLKNMG_OFFSET UNITYSDK_OFFSET(0xEB032C0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_MPDKBLAAEAG_OFFSET UNITYSDK_OFFSET(0xEB01BE0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_NEKGALPLEOH_OFFSET UNITYSDK_OFFSET(0xEB031D0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_NJJPDFCOFAH_OFFSET UNITYSDK_OFFSET(0xEB052D0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xEAFFEF0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_PIKMJJIHPME_OFFSET UNITYSDK_OFFSET(0xEB03BC0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_PKAMJIMNLKM_OFFSET UNITYSDK_OFFSET(0xEB06EE0)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_POOKPLGCKFE_OFFSET UNITYSDK_OFFSET(0xEB03190)
-#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_TICK_OFFSET UNITYSDK_OFFSET(0xEB01930)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_APGOLAKPKPB_OFFSET UNITYSDK_OFFSET(0xF4BEA90)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xF4C1770)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xF4BCEE0)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CMNJJFNNPLC_OFFSET UNITYSDK_OFFSET(0xF4BB930)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF4C0DD0)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_DMKFDFGHMHG_OFFSET UNITYSDK_OFFSET(0xF4BD510)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_ENDOFLATETICK_OFFSET UNITYSDK_OFFSET(0xF4BCB80)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_ENIEDGAMBGN_OFFSET UNITYSDK_OFFSET(0xF4B9E60)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GET__ISBAKEDATACONTAINERMODE_OFFSET UNITYSDK_OFFSET(0xF4B9B30)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GET__OWNERMONOPLUGIN_OFFSET UNITYSDK_OFFSET(0xF4B9BC0)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GGGIIHBKFAJ_OFFSET UNITYSDK_OFFSET(0xF4BED20)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_GGPIBEJPLJH_OFFSET UNITYSDK_OFFSET(0xF4C0C50)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_HBPEOKGAFBL_OFFSET UNITYSDK_OFFSET(0xF4BE800)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_HDLPCFOCKLC_OFFSET UNITYSDK_OFFSET(0xF4BD1B0)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_HOHBLKDLOEL_OFFSET UNITYSDK_OFFSET(0xF4BD430)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_ICIHPGNCCCN_OFFSET UNITYSDK_OFFSET(0xF4B9F90)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_IEDENBINHAN_OFFSET UNITYSDK_OFFSET(0xF4BD2F0)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_JPNAHEDJLKH_OFFSET UNITYSDK_OFFSET(0xF4BE190)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_KKGAMPFPBFG_OFFSET UNITYSDK_OFFSET(0xF4BDD30)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_KMOEIOPHGND_OFFSET UNITYSDK_OFFSET(0xF4BDF50)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xF4B9C10)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_LATETICK_OFFSET UNITYSDK_OFFSET(0xF4BB830)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_LDABNJOLEFL_OFFSET UNITYSDK_OFFSET(0xF4BE720)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xF4BCE10)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_MHFNJCLKNMG_OFFSET UNITYSDK_OFFSET(0xF4BD150)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_MPDKBLAAEAG_OFFSET UNITYSDK_OFFSET(0xF4BBA50)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_NEKGALPLEOH_OFFSET UNITYSDK_OFFSET(0xF4BD060)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_NJJPDFCOFAH_OFFSET UNITYSDK_OFFSET(0xF4BF160)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xF4B9D60)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_PIKMJJIHPME_OFFSET UNITYSDK_OFFSET(0xF4BDA50)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_PKAMJIMNLKM_OFFSET UNITYSDK_OFFSET(0xF4C0D70)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_POOKPLGCKFE_OFFSET UNITYSDK_OFFSET(0xF4BD020)
+#define RPG_CLIENT_SCENE_INSTANCEARRAYBEHAVIOR_TICK_OFFSET UNITYSDK_OFFSET(0xF4BB7A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Scene_InstanceArrayBehavior_TypeDefinitionIndex = 72824;
+	inline static constexpr unsigned int Scene_InstanceArrayBehavior_TypeDefinitionIndex = 74039;
 
 	class Scene_InstanceArrayBehavior : public ::RPG::Client::TABehaviorBase
 	{
@@ -101,127 +101,127 @@ namespace RPG::Client
 		::System::Boolean _AnimatorCacheValid; // 0x168
 		static ::System::Int32* StaticGet__PropID_LinYX1()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16120);
-		}
-
-		static ::System::Int32* StaticGet__PropID_LinXZ2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16124);
-		}
-
-		static ::System::Int32* StaticGet__PropID_LinYZ1()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16128);
-		}
-
-		static ::System::Int32* StaticGet__PropID_LinForceUpN()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x1612C);
-		}
-
-		static ::System::Int32* StaticGet__PropID_LinXY1()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16130);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x3FF0);
 		}
 
 		static ::System::Int32* StaticGet__PropID_AtlasID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16134);
-		}
-
-		static ::System::Int32* StaticGet__Poly_DitherAlpha()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16138);
-		}
-
-		static ::System::Int32* StaticGet__PropID_LinZY2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x1613C);
-		}
-
-		static ::System::Int32* StaticGet__Poly_DitherFadeIn()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16140);
-		}
-
-		static ::System::Int32* StaticGet__PropID_ModuleSize()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16144);
-		}
-
-		static ::System::Int32* StaticGet__Poly_DitherOn()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16148);
-		}
-
-		static ::System::Int32* StaticGet__PropID_InstanceScale()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x1614C);
-		}
-
-		static ::System::Int32* StaticGet__PropID_LinYZ2()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16150);
-		}
-
-		static ::System::Int32* StaticGet__PropID_UseAtlas()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16154);
-		}
-
-		static ::System::Int32* StaticGet__Poly_AdjustAlbedo()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16158);
-		}
-
-		static ::System::Int32* StaticGet__PropID_RTY()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x1615C);
-		}
-
-		static ::System::Int32* StaticGet__PropID_RTZ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16160);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x3FF4);
 		}
 
 		static ::System::Int32* StaticGet__PropID_LinXZ1()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16164);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x3FF8);
 		}
 
 		static ::System::Int32* StaticGet__Poly_IsLodSwitching()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16168);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x3FFC);
 		}
 
-		static ::System::Int32* StaticGet__PropID_RTX()
+		static ::System::Int32* StaticGet__Poly_DitherAlpha()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x1616C);
-		}
-
-		static ::System::Int32* StaticGet__Poly_DistanceType()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16170);
-		}
-
-		static ::System::Int32* StaticGet__PropID_LTZ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16174);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4000);
 		}
 
 		static ::System::Int32* StaticGet__PropID_LinUVOffset()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16178);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4004);
+		}
+
+		static ::System::Int32* StaticGet__PropID_LinXY1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4008);
+		}
+
+		static ::System::Int32* StaticGet__Poly_DistanceType()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x400C);
+		}
+
+		static ::System::Int32* StaticGet__PropID_RTX()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4010);
+		}
+
+		static ::System::Int32* StaticGet__PropID_LTZ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4014);
+		}
+
+		static ::System::Int32* StaticGet__PropID_RTZ()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4018);
+		}
+
+		static ::System::Int32* StaticGet__PropID_UseAtlas()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x401C);
+		}
+
+		static ::System::Int32* StaticGet__PropID_LinZY2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4020);
+		}
+
+		static ::System::Int32* StaticGet__Poly_AdjustAlbedo()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4024);
+		}
+
+		static ::System::Int32* StaticGet__PropID_RTY()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4028);
+		}
+
+		static ::System::Int32* StaticGet__PropID_LinYZ1()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x402C);
+		}
+
+		static ::System::Int32* StaticGet__PropID_LinYZ2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4030);
+		}
+
+		static ::System::Int32* StaticGet__PropID_ModuleSize()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4034);
+		}
+
+		static ::System::Int32* StaticGet__PropID_LinXZ2()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4038);
 		}
 
 		static ::System::Int32* StaticGet__PropID_LinMainUVScale()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x1617C);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x403C);
+		}
+
+		static ::System::Int32* StaticGet__Poly_DitherOn()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4040);
+		}
+
+		static ::System::Int32* StaticGet__Poly_DitherFadeIn()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4044);
+		}
+
+		static ::System::Int32* StaticGet__PropID_InstanceScale()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4048);
+		}
+
+		static ::System::Int32* StaticGet__PropID_LinForceUpN()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x404C);
 		}
 
 		static ::System::Int32* StaticGet__Poly_TerrainRate()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x16180);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Scene_InstanceArrayBehavior")->GetStaticField(0x4050);
 		}
 
 		// static const ::System::Object kMaxBatchSize; // 0x0

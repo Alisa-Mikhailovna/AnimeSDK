@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ITerrainLayer_TypeDefinitionIndex = 5340;
+	inline static constexpr unsigned int ITerrainLayer_TypeDefinitionIndex = 5352;
 
 	class ITerrainLayer
 	{

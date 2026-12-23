@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueDLCEndGameRewardRow; }
 
-#define RPG_GAMECORE_ROGUEDLCENDGAMEREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC0A290)
-#define RPG_GAMECORE_ROGUEDLCENDGAMEREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC0A150)
+#define RPG_GAMECORE_ROGUEDLCENDGAMEREWARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAB1530)
+#define RPG_GAMECORE_ROGUEDLCENDGAMEREWARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAB13F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDLCEndGameRewardRow_TypeDefinitionIndex = 14957;
+	inline static constexpr unsigned int RogueDLCEndGameRewardRow_TypeDefinitionIndex = 15325;
 
 	class RogueDLCEndGameRewardRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 Sort; // 0x10
-		::System::UInt32 EndGameRewardID; // 0x14
+		::System::UInt32 EndGameRewardID; // 0x10
+		::System::UInt32 Sort; // 0x14
 		::System::UInt32 QuestID; // 0x18
 		::System::Void _ctor()
 		{

@@ -11,47 +11,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OEMFHCMCHIN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E4683A0)
-#define OEMFHCMCHIN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E468960)
-#define OEMFHCMCHIN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E468510)
-#define OEMFHCMCHIN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E467E00)
-#define OEMFHCMCHIN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E468090)
-#define OEMFHCMCHIN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E4685B0)
-#define OEMFHCMCHIN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E468600)
-#define OEMFHCMCHIN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E4683E0)
-#define OEMFHCMCHIN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E468030)
-#define OEMFHCMCHIN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E468200)
-#define OEMFHCMCHIN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E468470)
-#define OEMFHCMCHIN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E467D80)
+#define OEMFHCMCHIN_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F2FF2B0)
+#define OEMFHCMCHIN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2FF870)
+#define OEMFHCMCHIN_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F2FF420)
+#define OEMFHCMCHIN_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F2FED10)
+#define OEMFHCMCHIN_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F2FEFA0)
+#define OEMFHCMCHIN_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F2FF4C0)
+#define OEMFHCMCHIN_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F2FF510)
+#define OEMFHCMCHIN_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F2FF2F0)
+#define OEMFHCMCHIN_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F2FEF40)
+#define OEMFHCMCHIN_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F2FF110)
+#define OEMFHCMCHIN_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F2FF380)
+#define OEMFHCMCHIN_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F2FEC90)
 
-inline static constexpr unsigned int OEMFHCMCHIN_TypeDefinitionIndex = 11898;
+inline static constexpr unsigned int OEMFHCMCHIN_TypeDefinitionIndex = 12261;
 
 	class OEMFHCMCHIN : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityLocalLegendStageConfigRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityLocalLegendStageConfigRow*>**)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x4F330);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x4F220);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x4F338);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x4F228);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityLocalLegendStageConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x4F340);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0xFCC0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ActivityLocalLegendStageConfigRow*>**)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x4F230);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0xFCC1);
+			return (::System::Byte*)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x11CF0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "OEMFHCMCHIN")->GetStaticField(0x11CF1);
 		}
 
 		static ::System::Void _cctor()

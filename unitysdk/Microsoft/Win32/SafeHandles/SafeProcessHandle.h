@@ -3,10 +3,10 @@
 #include "unitysdk/Microsoft/Win32/SafeHandles/SafeHandleZeroOrMinusOneIsInvalid.h"
 namespace Microsoft::Win32::SafeHandles { class SafeProcessHandle; }
 
-#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20269AC0)
-#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x202698C0)
-#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x20269A80)
-#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_RELEASEHANDLE_OFFSET UNITYSDK_OFFSET(0x20269AA0)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x21164FF0)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x21164DF0)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0x21164FB0)
+#define MICROSOFT_WIN32_SAFEHANDLES_SAFEPROCESSHANDLE_RELEASEHANDLE_OFFSET UNITYSDK_OFFSET(0x21164FD0)
 
 namespace Microsoft::Win32::SafeHandles
 {
@@ -17,7 +17,7 @@ namespace Microsoft::Win32::SafeHandles
 	public:
 		static ::Microsoft::Win32::SafeHandles::SafeProcessHandle** StaticGet_InvalidHandle()
 		{
-			return (::Microsoft::Win32::SafeHandles::SafeProcessHandle**)UnitySDK::FromName("Microsoft.Win32.SafeHandles", "SafeProcessHandle")->GetStaticField(0x27D60);
+			return (::Microsoft::Win32::SafeHandles::SafeProcessHandle**)UnitySDK::FromName("Microsoft.Win32.SafeHandles", "SafeProcessHandle")->GetStaticField(0x3CDB0);
 		}
 
 		::System::Void _ctor(::System::IntPtr a1)

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterStanceBarStyle_TypeDefinitionIndex = 25147;
+	inline static constexpr unsigned int MonsterStanceBarStyle_TypeDefinitionIndex = 25804;
 
 	enum class MonsterStanceBarStyle : ::System::Int32
 	{

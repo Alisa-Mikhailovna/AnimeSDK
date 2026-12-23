@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightWaveMonsterEntry; }
 
-#define RPG_GAMECORE_GRIDFIGHTWAVEMONSTERENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95DC10)
-#define RPG_GAMECORE_GRIDFIGHTWAVEMONSTERENTRY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E95DAF0)
+#define RPG_GAMECORE_GRIDFIGHTWAVEMONSTERENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F837850)
+#define RPG_GAMECORE_GRIDFIGHTWAVEMONSTERENTRY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F837730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightWaveMonsterEntry_TypeDefinitionIndex = 18328;
+	inline static constexpr unsigned int GridFightWaveMonsterEntry_TypeDefinitionIndex = 18948;
 
 	class GridFightWaveMonsterEntry : public ::RPG::GameCore::JsonConfig
 	{

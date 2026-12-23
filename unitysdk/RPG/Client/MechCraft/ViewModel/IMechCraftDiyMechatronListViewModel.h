@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int IMechCraftDiyMechatronListViewModel_TypeDefinitionIndex = 82406;
+	inline static constexpr unsigned int IMechCraftDiyMechatronListViewModel_TypeDefinitionIndex = 84316;
 
 	class IMechCraftDiyMechatronListViewModel
 	{

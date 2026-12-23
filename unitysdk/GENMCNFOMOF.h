@@ -4,10 +4,10 @@
 #include "unitysdk/NOJEJFMMCEG.h"
 class FPNHGPEICOG;
 
-#define GENMCNFOMOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1691B860)
-#define GENMCNFOMOF_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0x1691B0A0)
+#define GENMCNFOMOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1746B230)
+#define GENMCNFOMOF_ILOHHJDPDBE_OFFSET UNITYSDK_OFFSET(0x1746AA70)
 
-inline static constexpr unsigned int GENMCNFOMOF_TypeDefinitionIndex = 54847;
+inline static constexpr unsigned int GENMCNFOMOF_TypeDefinitionIndex = 55976;
 
 	class GENMCNFOMOF : public ::System::Object
 	{

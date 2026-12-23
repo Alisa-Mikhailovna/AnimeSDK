@@ -5,20 +5,20 @@
 #include "unitysdk/System/ReadOnlySpan_1_075EFA8CFBE0DE9A.h"
 namespace MessagePack { class MessagePackPrimitives_Decoders_ReadInt64Int8; }
 
-#define MESSAGEPACK_MESSAGEPACKPRIMITIVES_DECODERS_READINT64INT8_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD405A0)
-#define MESSAGEPACK_MESSAGEPACKPRIMITIVES_DECODERS_READINT64INT8_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD40540)
-#define MESSAGEPACK_MESSAGEPACKPRIMITIVES_DECODERS_READINT64INT8_READ_OFFSET UNITYSDK_OFFSET(0x1CD40550)
+#define MESSAGEPACK_MESSAGEPACKPRIMITIVES_DECODERS_READINT64INT8_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB5C170)
+#define MESSAGEPACK_MESSAGEPACKPRIMITIVES_DECODERS_READINT64INT8_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5C110)
+#define MESSAGEPACK_MESSAGEPACKPRIMITIVES_DECODERS_READINT64INT8_READ_OFFSET UNITYSDK_OFFSET(0x1DB5C120)
 
 namespace MessagePack
 {
-	inline static constexpr unsigned int MessagePackPrimitives_Decoders_ReadInt64Int8_TypeDefinitionIndex = 7195;
+	inline static constexpr unsigned int MessagePackPrimitives_Decoders_ReadInt64Int8_TypeDefinitionIndex = 7208;
 
 	class MessagePackPrimitives_Decoders_ReadInt64Int8 : public ::System::Object
 	{
 	public:
 		static ::MessagePack::MessagePackPrimitives_Decoders_ReadInt64Int8** StaticGet_Instance()
 		{
-			return (::MessagePack::MessagePackPrimitives_Decoders_ReadInt64Int8**)UnitySDK::FromName("MessagePack", "ReadInt64Int8")->GetStaticField(0x4CA80);
+			return (::MessagePack::MessagePackPrimitives_Decoders_ReadInt64Int8**)UnitySDK::FromName("MessagePack", "ReadInt64Int8")->GetStaticField(0x37580);
 		}
 
 		::System::Void _ctor()

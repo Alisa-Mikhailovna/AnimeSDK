@@ -4,12 +4,12 @@
 class ECNEEKNHIOE;
 namespace RPG::Client::FateRin::Battle { class FateRinBattleEnemyHudSingleViewModel; }
 
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEENEMYHUDVIEWMODEL___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD87CF50)
-#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEENEMYHUDVIEWMODEL___C__DISPLAYCLASS13_0___REFRESHVIEWMODEL_B__0_OFFSET UNITYSDK_OFFSET(0xD87D190)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEENEMYHUDVIEWMODEL___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE214AC0)
+#define RPG_CLIENT_FATERIN_BATTLE_FATERINBATTLEENEMYHUDVIEWMODEL___C__DISPLAYCLASS13_0___REFRESHVIEWMODEL_B__0_OFFSET UNITYSDK_OFFSET(0xE214D00)
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int FateRinBattleEnemyHudViewModel___c__DisplayClass13_0_TypeDefinitionIndex = 83648;
+	inline static constexpr unsigned int FateRinBattleEnemyHudViewModel___c__DisplayClass13_0_TypeDefinitionIndex = 85575;
 
 	class FateRinBattleEnemyHudViewModel___c__DisplayClass13_0 : public ::System::Object
 	{

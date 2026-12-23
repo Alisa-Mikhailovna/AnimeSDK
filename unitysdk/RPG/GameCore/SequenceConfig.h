@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SequenceConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SEQUENCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9F110)
-#define RPG_GAMECORE_SEQUENCECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC9F120)
-#define RPG_GAMECORE_SEQUENCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9F0E0)
+#define RPG_GAMECORE_SEQUENCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB46460)
+#define RPG_GAMECORE_SEQUENCECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB46470)
+#define RPG_GAMECORE_SEQUENCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB46430)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SequenceConfig_TypeDefinitionIndex = 24235;
+	inline static constexpr unsigned int SequenceConfig_TypeDefinitionIndex = 24885;
 
 	class SequenceConfig : public ::RPG::GameCore::CompositeConfig
 	{

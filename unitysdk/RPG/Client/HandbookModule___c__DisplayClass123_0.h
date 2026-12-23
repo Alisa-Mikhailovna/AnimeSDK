@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class HandbookModule; }
 
-#define RPG_CLIENT_HANDBOOKMODULE___C__DISPLAYCLASS123_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD366F0)
-#define RPG_CLIENT_HANDBOOKMODULE___C__DISPLAYCLASS123_0__ADDROGUESCOREREWARDDATATIMER_B__0_OFFSET UNITYSDK_OFFSET(0xDD38C80)
+#define RPG_CLIENT_HANDBOOKMODULE___C__DISPLAYCLASS123_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6DAF20)
+#define RPG_CLIENT_HANDBOOKMODULE___C__DISPLAYCLASS123_0__ADDROGUESCOREREWARDDATATIMER_B__0_OFFSET UNITYSDK_OFFSET(0xE6DAF30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HandbookModule___c__DisplayClass123_0_TypeDefinitionIndex = 67560;
+	inline static constexpr unsigned int HandbookModule___c__DisplayClass123_0_TypeDefinitionIndex = 68752;
 
 	class HandbookModule___c__DisplayClass123_0 : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 #include "unitysdk/Cinemachine/CameraState.h"
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 
-#define CINEMACHINE_POSTFX_CINEMACHINEPOSTPROCESSING_CTOR_OFFSET UNITYSDK_OFFSET(0x174F0E40)
-#define CINEMACHINE_POSTFX_CINEMACHINEPOSTPROCESSING_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x174F0E30)
+#define CINEMACHINE_POSTFX_CINEMACHINEPOSTPROCESSING_CTOR_OFFSET UNITYSDK_OFFSET(0x17DEAE50)
+#define CINEMACHINE_POSTFX_CINEMACHINEPOSTPROCESSING_POSTPIPELINESTAGECALLBACK_OFFSET UNITYSDK_OFFSET(0x17DEAE40)
 
 namespace Cinemachine::PostFX
 {
-	inline static constexpr unsigned int CinemachinePostProcessing_TypeDefinitionIndex = 40813;
+	inline static constexpr unsigned int CinemachinePostProcessing_TypeDefinitionIndex = 41472;
 
 	class CinemachinePostProcessing : public ::Cinemachine::CinemachineExtension
 	{

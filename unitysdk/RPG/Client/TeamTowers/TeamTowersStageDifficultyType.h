@@ -3,7 +3,7 @@
 
 namespace RPG::Client::TeamTowers
 {
-	inline static constexpr unsigned int TeamTowersStageDifficultyType_TypeDefinitionIndex = 81803;
+	inline static constexpr unsigned int TeamTowersStageDifficultyType_TypeDefinitionIndex = 83708;
 
 	enum class TeamTowersStageDifficultyType : ::System::Int32
 	{

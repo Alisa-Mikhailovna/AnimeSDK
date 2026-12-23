@@ -5,19 +5,19 @@
 namespace RPG::Client { class MonoFourFeetSimpleIK_OriginTransform; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_MONOFOURFEETSIMPLEIK_PANANGPPCJC_CIJDJDICMMM_OFFSET UNITYSDK_OFFSET(0xE2829B0)
-#define RPG_CLIENT_MONOFOURFEETSIMPLEIK_PANANGPPCJC_CTOR_OFFSET UNITYSDK_OFFSET(0xE281BB0)
-#define RPG_CLIENT_MONOFOURFEETSIMPLEIK_PANANGPPCJC_MIBEAENEAFE_OFFSET UNITYSDK_OFFSET(0xE282270)
+#define RPG_CLIENT_MONOFOURFEETSIMPLEIK_PANANGPPCJC_CIJDJDICMMM_OFFSET UNITYSDK_OFFSET(0xEC374C0)
+#define RPG_CLIENT_MONOFOURFEETSIMPLEIK_PANANGPPCJC_CTOR_OFFSET UNITYSDK_OFFSET(0xEC366C0)
+#define RPG_CLIENT_MONOFOURFEETSIMPLEIK_PANANGPPCJC_MIBEAENEAFE_OFFSET UNITYSDK_OFFSET(0xEC36D80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoFourFeetSimpleIK_PANANGPPCJC_TypeDefinitionIndex = 70542;
+	inline static constexpr unsigned int MonoFourFeetSimpleIK_PANANGPPCJC_TypeDefinitionIndex = 71744;
 
 	class MonoFourFeetSimpleIK_PANANGPPCJC : public ::System::Object
 	{
 	public:
-		::RPG::Client::MonoFourFeetSimpleIK_OriginTransform* DICDJJOJKGF; // 0x10
-		::UnityEngine::Transform* DHIPFJBEJPI; // 0x18
+		::UnityEngine::Transform* DHIPFJBEJPI; // 0x10
+		::RPG::Client::MonoFourFeetSimpleIK_OriginTransform* DICDJJOJKGF; // 0x18
 		::System::Single APAKCBFMCAB; // 0x20
 		::UnityEngine::Quaternion DGKOGKGKHJG; // 0x24
 		::System::Void _ctor(::RPG::Client::MonoFourFeetSimpleIK_OriginTransform* a1, ::UnityEngine::Transform* a2)

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAnimStateTransitionType_TypeDefinitionIndex = 58392;
+	inline static constexpr unsigned int EAnimStateTransitionType_TypeDefinitionIndex = 59523;
 
 	enum class EAnimStateTransitionType : ::System::Int32
 	{

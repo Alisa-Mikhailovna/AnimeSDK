@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/HDJIGMBHENE.h"
 
-#define AEKAEOKFGLD_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B1500)
+#define AEKAEOKFGLD_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8B960)
 
-inline static constexpr unsigned int AEKAEOKFGLD_TypeDefinitionIndex = 62571;
+inline static constexpr unsigned int AEKAEOKFGLD_TypeDefinitionIndex = 63732;
 
 	class AEKAEOKFGLD : public ::HDJIGMBHENE
 	{

@@ -5,10 +5,10 @@
 class JFLFABLJOCJ;
 namespace RPG::Client { class IAssetOperation; }
 
-#define JFLFABLJOCJ___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB99D1B0)
-#define JFLFABLJOCJ___C__DISPLAYCLASS43_0__ASYNCLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xB99F0A0)
+#define JFLFABLJOCJ___C__DISPLAYCLASS43_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC081000)
+#define JFLFABLJOCJ___C__DISPLAYCLASS43_0__ASYNCLOAD_B__0_OFFSET UNITYSDK_OFFSET(0xC082F00)
 
-inline static constexpr unsigned int JFLFABLJOCJ___c__DisplayClass43_0_TypeDefinitionIndex = 50647;
+inline static constexpr unsigned int JFLFABLJOCJ___c__DisplayClass43_0_TypeDefinitionIndex = 51504;
 
 	class JFLFABLJOCJ___c__DisplayClass43_0 : public ::System::Object
 	{

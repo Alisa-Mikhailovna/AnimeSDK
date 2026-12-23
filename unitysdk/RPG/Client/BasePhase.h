@@ -3,13 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class BasePhaseContext; }
 
-#define RPG_CLIENT_BASEPHASE_CTOR_OFFSET UNITYSDK_OFFSET(0xD1509A0)
-#define RPG_CLIENT_BASEPHASE_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xD150960)
-#define RPG_CLIENT_BASEPHASE_SETCONTEXT_OFFSET UNITYSDK_OFFSET(0xD150910)
+#define RPG_CLIENT_BASEPHASE_CTOR_OFFSET UNITYSDK_OFFSET(0xD9F1240)
+#define RPG_CLIENT_BASEPHASE_GETCONTEXT_OFFSET UNITYSDK_OFFSET(0xD9F1200)
+#define RPG_CLIENT_BASEPHASE_SETCONTEXT_OFFSET UNITYSDK_OFFSET(0xD9F11B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BasePhase_TypeDefinitionIndex = 62512;
+	inline static constexpr unsigned int BasePhase_TypeDefinitionIndex = 63673;
 
 	class BasePhase : public ::System::Object
 	{

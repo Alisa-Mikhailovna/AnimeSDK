@@ -3,10 +3,10 @@
 class CKJKAFKLOIE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PIKDINBIJNP_CTOR_OFFSET UNITYSDK_OFFSET(0xCB93030)
-#define PIKDINBIJNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB93060)
+#define PIKDINBIJNP_CTOR_OFFSET UNITYSDK_OFFSET(0xD3B02F0)
+#define PIKDINBIJNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3B0320)
 
-inline static constexpr unsigned int PIKDINBIJNP_TypeDefinitionIndex = 55069;
+inline static constexpr unsigned int PIKDINBIJNP_TypeDefinitionIndex = 56198;
 
 	class PIKDINBIJNP
 	{

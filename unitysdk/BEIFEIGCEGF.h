@@ -6,18 +6,18 @@
 class BEIFEIGCEGF;
 class FCOEMCEDLNL;
 
-#define BEIFEIGCEGF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEAA9D0)
-#define BEIFEIGCEGF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEAA7B0)
+#define BEIFEIGCEGF_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED15E70)
+#define BEIFEIGCEGF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED15C50)
 
-inline static constexpr unsigned int BEIFEIGCEGF_TypeDefinitionIndex = 11344;
+inline static constexpr unsigned int BEIFEIGCEGF_TypeDefinitionIndex = 11676;
 
 	class BEIFEIGCEGF : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* PBLPLDJKPEI; // 0x10
 		::RPG::Client::TextID OACJHAFNCCB; // 0x18
-		::RPG::GameCore::ActivityDiceCombatV2ScoreType FBBBHPDMFAP; // 0x28
-		::System::UInt32 PHFMCACHFIJ; // 0x2C
+		::System::UInt32 PHFMCACHFIJ; // 0x28
+		::RPG::GameCore::ActivityDiceCombatV2ScoreType FBBBHPDMFAP; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BEIFEIGCEGF_CTOR_OFFSET))(this);

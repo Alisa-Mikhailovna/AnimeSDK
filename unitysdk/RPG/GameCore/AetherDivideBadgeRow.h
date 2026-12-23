@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AetherDivideBadgeRow; }
 
-#define RPG_GAMECORE_AETHERDIVIDEBADGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5E0C80)
-#define RPG_GAMECORE_AETHERDIVIDEBADGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5E0650)
+#define RPG_GAMECORE_AETHERDIVIDEBADGEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F48CA60)
+#define RPG_GAMECORE_AETHERDIVIDEBADGEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F48C8F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherDivideBadgeRow_TypeDefinitionIndex = 10952;
+	inline static constexpr unsigned int AetherDivideBadgeRow_TypeDefinitionIndex = 11244;
 
 	class AetherDivideBadgeRow : public ::System::Object
 	{

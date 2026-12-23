@@ -3,7 +3,7 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define UNITYENGINE_PLAYERPREFSEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x206BDF50)
+#define UNITYENGINE_PLAYERPREFSEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x215B6020)
 
 namespace UnityEngine
 {

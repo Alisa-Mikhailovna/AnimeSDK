@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ScreenTransferFullDuration; }
 
-#define RPG_GAMECORE_SCREENTRANSFERFULLDURATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9D9A0)
-#define RPG_GAMECORE_SCREENTRANSFERFULLDURATION_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC9D840)
+#define RPG_GAMECORE_SCREENTRANSFERFULLDURATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB44CF0)
+#define RPG_GAMECORE_SCREENTRANSFERFULLDURATION_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FB44B90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ScreenTransferFullDuration_TypeDefinitionIndex = 24268;
+	inline static constexpr unsigned int ScreenTransferFullDuration_TypeDefinitionIndex = 24918;
 
 	class ScreenTransferFullDuration : public ::RPG::GameCore::JsonConfig
 	{

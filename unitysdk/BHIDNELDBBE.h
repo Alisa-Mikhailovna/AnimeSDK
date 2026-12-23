@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 
-#define BHIDNELDBBE_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1DE36400)
-#define BHIDNELDBBE_CONVERT_OFFSET UNITYSDK_OFFSET(0x1DE36390)
-#define BHIDNELDBBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE36480)
+#define BHIDNELDBBE_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1EC9DDD0)
+#define BHIDNELDBBE_CONVERT_OFFSET UNITYSDK_OFFSET(0x1EC9DD60)
+#define BHIDNELDBBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9DE50)
 
-inline static constexpr unsigned int BHIDNELDBBE_TypeDefinitionIndex = 44968;
+inline static constexpr unsigned int BHIDNELDBBE_TypeDefinitionIndex = 45691;
 
 	class BHIDNELDBBE : public ::System::Object
 	{

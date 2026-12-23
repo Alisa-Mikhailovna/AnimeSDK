@@ -4,10 +4,10 @@
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionBase; }
 
-#define ONJKKFIPKHF___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D965840)
-#define ONJKKFIPKHF___C__DISPLAYCLASS3_0__TICK_B__0_OFFSET UNITYSDK_OFFSET(0x1D965A10)
+#define ONJKKFIPKHF___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A9100)
+#define ONJKKFIPKHF___C__DISPLAYCLASS3_0__TICK_B__0_OFFSET UNITYSDK_OFFSET(0x1E7A92D0)
 
-inline static constexpr unsigned int ONJKKFIPKHF___c__DisplayClass3_0_TypeDefinitionIndex = 38275;
+inline static constexpr unsigned int ONJKKFIPKHF___c__DisplayClass3_0_TypeDefinitionIndex = 38935;
 
 	class ONJKKFIPKHF___c__DisplayClass3_0 : public ::System::Object
 	{

@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_NATIVEDEVICEPROFILES_DUALSHOCK4MFINATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB92F80)
-#define INCONTROL_NATIVEDEVICEPROFILES_DUALSHOCK4MFINATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CB91CA0)
+#define INCONTROL_NATIVEDEVICEPROFILES_DUALSHOCK4MFINATIVEPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9AE7A0)
+#define INCONTROL_NATIVEDEVICEPROFILES_DUALSHOCK4MFINATIVEPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1D9AD4C0)
 
 namespace InControl::NativeDeviceProfiles
 {
-	inline static constexpr unsigned int DualShock4MFiNativeProfile_TypeDefinitionIndex = 42224;
+	inline static constexpr unsigned int DualShock4MFiNativeProfile_TypeDefinitionIndex = 42882;
 
 	class DualShock4MFiNativeProfile : public ::InControl::InputDeviceProfile
 	{

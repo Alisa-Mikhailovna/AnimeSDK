@@ -6,13 +6,13 @@
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_AIMVIRTUALTRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF976E0)
-#define RPG_CLIENT_AIMVIRTUALTRANSFORM_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xCF97500)
-#define RPG_CLIENT_AIMVIRTUALTRANSFORM_GET_ROTATION_OFFSET UNITYSDK_OFFSET(0xCF975C0)
+#define RPG_CLIENT_AIMVIRTUALTRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0xD887320)
+#define RPG_CLIENT_AIMVIRTUALTRANSFORM_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xD887140)
+#define RPG_CLIENT_AIMVIRTUALTRANSFORM_GET_ROTATION_OFFSET UNITYSDK_OFFSET(0xD887200)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AimVirtualTransform_TypeDefinitionIndex = 70437;
+	inline static constexpr unsigned int AimVirtualTransform_TypeDefinitionIndex = 71639;
 
 	class AimVirtualTransform : public ::System::Object
 	{

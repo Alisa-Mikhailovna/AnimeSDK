@@ -6,13 +6,13 @@ namespace RPG::GameCore { class FormationMoveAddGroup; }
 namespace RPG::GameCore { class FormationMoveMemberInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FORMATIONMOVEADDGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F4F60)
-#define RPG_GAMECORE_FORMATIONMOVEADDGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8F4F70)
-#define RPG_GAMECORE_FORMATIONMOVEADDGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F4F30)
+#define RPG_GAMECORE_FORMATIONMOVEADDGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78A660)
+#define RPG_GAMECORE_FORMATIONMOVEADDGROUP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F78A670)
+#define RPG_GAMECORE_FORMATIONMOVEADDGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78A630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FormationMoveAddGroup_TypeDefinitionIndex = 21599;
+	inline static constexpr unsigned int FormationMoveAddGroup_TypeDefinitionIndex = 22246;
 
 	class FormationMoveAddGroup : public ::RPG::GameCore::TaskConfig
 	{

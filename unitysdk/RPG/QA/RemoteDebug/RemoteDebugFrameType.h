@@ -3,7 +3,7 @@
 
 namespace RPG::QA::RemoteDebug
 {
-	inline static constexpr unsigned int RemoteDebugFrameType_TypeDefinitionIndex = 52917;
+	inline static constexpr unsigned int RemoteDebugFrameType_TypeDefinitionIndex = 54029;
 
 	enum class RemoteDebugFrameType : ::System::Byte
 	{

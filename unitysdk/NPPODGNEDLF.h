@@ -9,34 +9,34 @@ namespace System { class Action; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define NPPODGNEDLF_AALOEHPBOEP_OFFSET UNITYSDK_OFFSET(0xC613C60)
-#define NPPODGNEDLF_BAOGHGIGEMJ_OFFSET UNITYSDK_OFFSET(0xC613E70)
-#define NPPODGNEDLF_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC6130E0)
-#define NPPODGNEDLF_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC612E10)
-#define NPPODGNEDLF_MNOGBMKAKDH_OFFSET UNITYSDK_OFFSET(0xC613200)
-#define NPPODGNEDLF_MODHPOBBPDL_OFFSET UNITYSDK_OFFSET(0xC614270)
-#define NPPODGNEDLF_NAAMABDEJNF_OFFSET UNITYSDK_OFFSET(0xC613EB0)
-#define NPPODGNEDLF_NIKEFBPAJJC_OFFSET UNITYSDK_OFFSET(0xC613BD0)
-#define NPPODGNEDLF_ODMICAFBAKI_OFFSET UNITYSDK_OFFSET(0xC613D00)
+#define NPPODGNEDLF_AALOEHPBOEP_OFFSET UNITYSDK_OFFSET(0xCDD6900)
+#define NPPODGNEDLF_BAOGHGIGEMJ_OFFSET UNITYSDK_OFFSET(0xCDD6B10)
+#define NPPODGNEDLF_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xCDD5D90)
+#define NPPODGNEDLF_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCDD5AC0)
+#define NPPODGNEDLF_MNOGBMKAKDH_OFFSET UNITYSDK_OFFSET(0xCDD5EB0)
+#define NPPODGNEDLF_MODHPOBBPDL_OFFSET UNITYSDK_OFFSET(0xCDD6F20)
+#define NPPODGNEDLF_NAAMABDEJNF_OFFSET UNITYSDK_OFFSET(0xCDD6B50)
+#define NPPODGNEDLF_NIKEFBPAJJC_OFFSET UNITYSDK_OFFSET(0xCDD6870)
+#define NPPODGNEDLF_ODMICAFBAKI_OFFSET UNITYSDK_OFFSET(0xCDD69A0)
 
-inline static constexpr unsigned int NPPODGNEDLF_TypeDefinitionIndex = 62555;
+inline static constexpr unsigned int NPPODGNEDLF_TypeDefinitionIndex = 63716;
 
 	class NPPODGNEDLF : public ::System::Object
 	{
 	public:
-		static ::RPG::Client::AdventurePhaseInitParams** StaticGet_PDDPAJMFNHM()
+		static ::System::Action** StaticGet_GIMNCPBENKG()
 		{
-			return (::RPG::Client::AdventurePhaseInitParams**)UnitySDK::FromName("", "NPPODGNEDLF")->GetStaticField(0x5CB20);
+			return (::System::Action**)UnitySDK::FromName("", "NPPODGNEDLF")->GetStaticField(0x4E050);
 		}
 
 		static ::RPG::Client::FlagSwitch_1<::System::String*>** StaticGet_PGHCHKMLBBK()
 		{
-			return (::RPG::Client::FlagSwitch_1<::System::String*>**)UnitySDK::FromName("", "NPPODGNEDLF")->GetStaticField(0x5CB28);
+			return (::RPG::Client::FlagSwitch_1<::System::String*>**)UnitySDK::FromName("", "NPPODGNEDLF")->GetStaticField(0x4E058);
 		}
 
-		static ::System::Action** StaticGet_GIMNCPBENKG()
+		static ::RPG::Client::AdventurePhaseInitParams** StaticGet_PDDPAJMFNHM()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "NPPODGNEDLF")->GetStaticField(0x5CB30);
+			return (::RPG::Client::AdventurePhaseInitParams**)UnitySDK::FromName("", "NPPODGNEDLF")->GetStaticField(0x4E060);
 		}
 
 		static ::System::Void KPJGDHLENIP()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConditionType_TypeDefinitionIndex = 13145;
+	inline static constexpr unsigned int ConditionType_TypeDefinitionIndex = 13511;
 
 	enum class ConditionType : ::System::Int32
 	{
@@ -40,5 +40,6 @@ namespace RPG::GameCore
 		ActivityInSchedule = 31,
 		ActivityMainPageUnlock = 471,
 		AvatarEidolon = 32,
+		BangbooFinishLevel = 33,
 	};
 }

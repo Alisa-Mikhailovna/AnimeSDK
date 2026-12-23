@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IAbilityAttributeContext_1_TypeDefinitionIndex = 43679;
+	inline static constexpr unsigned int IAbilityAttributeContext_1_TypeDefinitionIndex = 44333;
 
 	template <typename T>
 	class IAbilityAttributeContext_1

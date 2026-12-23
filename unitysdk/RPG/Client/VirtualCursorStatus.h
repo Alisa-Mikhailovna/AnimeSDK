@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VirtualCursorStatus_TypeDefinitionIndex = 75343;
+	inline static constexpr unsigned int VirtualCursorStatus_TypeDefinitionIndex = 76577;
 
 	enum class VirtualCursorStatus : ::System::Int32
 	{

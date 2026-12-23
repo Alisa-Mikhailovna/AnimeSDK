@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckModifierDeathSource; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MMLOIAIKNNA_CTOR_OFFSET UNITYSDK_OFFSET(0xC294CE0)
-#define MMLOIAIKNNA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC294D10)
+#define MMLOIAIKNNA_CTOR_OFFSET UNITYSDK_OFFSET(0xCA2A030)
+#define MMLOIAIKNNA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCA2A060)
 
-inline static constexpr unsigned int MMLOIAIKNNA_TypeDefinitionIndex = 55707;
+inline static constexpr unsigned int MMLOIAIKNNA_TypeDefinitionIndex = 56836;
 
 	class MMLOIAIKNNA
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace RPG::Client { class CameraNormalConfigData; }
 
-#define RPG_CLIENT_CAMERAFIGHTSTATECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD29A570)
+#define RPG_CLIENT_CAMERAFIGHTSTATECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xDBD1EF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraFightStateCommonConfig_TypeDefinitionIndex = 71535;
+	inline static constexpr unsigned int CameraFightStateCommonConfig_TypeDefinitionIndex = 72741;
 
 	class CameraFightStateCommonConfig : public ::UnityEngine::ScriptableObject
 	{

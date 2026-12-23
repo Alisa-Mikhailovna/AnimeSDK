@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RefreshChangePhaseUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADFEINDJFEH_CTOR_OFFSET UNITYSDK_OFFSET(0xB79DA10)
-#define ADFEINDJFEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB79DA40)
+#define ADFEINDJFEH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEB4C0)
+#define ADFEINDJFEH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAEB4F0)
 
-inline static constexpr unsigned int ADFEINDJFEH_TypeDefinitionIndex = 56471;
+inline static constexpr unsigned int ADFEINDJFEH_TypeDefinitionIndex = 57600;
 
 	class ADFEINDJFEH
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTDISPLAYPAGEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD113500)
+#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTDISPLAYPAGEVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xD9B35B0)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingNewPartDisplayPageViewModel_TypeDefinitionIndex = 84788;
+	inline static constexpr unsigned int B51RacingNewPartDisplayPageViewModel_TypeDefinitionIndex = 87460;
 
 	class B51RacingNewPartDisplayPageViewModel : public ::System::Object
 	{

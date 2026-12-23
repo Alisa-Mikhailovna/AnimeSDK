@@ -3,7 +3,7 @@
 
 namespace SRDebugger::Services
 {
-	inline static constexpr unsigned int MihoyoOptionControlType_TypeDefinitionIndex = 38987;
+	inline static constexpr unsigned int MihoyoOptionControlType_TypeDefinitionIndex = 39646;
 
 	enum class MihoyoOptionControlType : ::System::Int32
 	{

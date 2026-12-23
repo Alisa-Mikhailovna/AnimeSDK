@@ -9,12 +9,12 @@ namespace RPG::GameCore { class ChimeraDuelBuffDisplayConfig; }
 namespace RPG::GameCore { class ChimeraDuelEffectConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHIMERADUELBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AC590)
-#define RPG_GAMECORE_CHIMERADUELBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AC3E0)
+#define RPG_GAMECORE_CHIMERADUELBUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F65ADB0)
+#define RPG_GAMECORE_CHIMERADUELBUFFCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F65AC00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelBuffConfig_TypeDefinitionIndex = 16162;
+	inline static constexpr unsigned int ChimeraDuelBuffConfig_TypeDefinitionIndex = 16532;
 
 	class ChimeraDuelBuffConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -9,12 +9,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ModifierStancePreshowConfig; }
 namespace RPG::GameCore { class PredicateConfig; }
 
-#define RPG_GAMECORE_MODIFIERSTANCEPRESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA9890)
-#define RPG_GAMECORE_MODIFIERSTANCEPRESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAA9390)
+#define RPG_GAMECORE_MODIFIERSTANCEPRESHOWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F953E40)
+#define RPG_GAMECORE_MODIFIERSTANCEPRESHOWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F953940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierStancePreshowConfig_TypeDefinitionIndex = 18346;
+	inline static constexpr unsigned int ModifierStancePreshowConfig_TypeDefinitionIndex = 18966;
 
 	class ModifierStancePreshowConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,10 +4,10 @@
 class JBNOOOMNDEJ;
 namespace RPG::Client { class GridFightTrait; }
 
-#define JBNOOOMNDEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB8AF4F0)
-#define JBNOOOMNDEJ_GDALGJLMAHG_OFFSET UNITYSDK_OFFSET(0xB8AF340)
+#define JBNOOOMNDEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBF8BBF0)
+#define JBNOOOMNDEJ_GDALGJLMAHG_OFFSET UNITYSDK_OFFSET(0xBF8BA40)
 
-inline static constexpr unsigned int JBNOOOMNDEJ_TypeDefinitionIndex = 67355;
+inline static constexpr unsigned int JBNOOOMNDEJ_TypeDefinitionIndex = 68547;
 
 	class JBNOOOMNDEJ : public ::System::Object
 	{

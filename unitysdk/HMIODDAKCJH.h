@@ -3,10 +3,10 @@
 class IPKEDJJCLNO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HMIODDAKCJH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D20CD0)
-#define HMIODDAKCJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D20D00)
+#define HMIODDAKCJH_CTOR_OFFSET UNITYSDK_OFFSET(0x1785E980)
+#define HMIODDAKCJH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1785E9B0)
 
-inline static constexpr unsigned int HMIODDAKCJH_TypeDefinitionIndex = 54515;
+inline static constexpr unsigned int HMIODDAKCJH_TypeDefinitionIndex = 55644;
 
 	class HMIODDAKCJH
 	{

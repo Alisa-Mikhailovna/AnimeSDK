@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PACGNMAOGEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9679B0)
+#define PACGNMAOGEP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AB270)
 
-inline static constexpr unsigned int PACGNMAOGEP_TypeDefinitionIndex = 37365;
+inline static constexpr unsigned int PACGNMAOGEP_TypeDefinitionIndex = 38025;
 
 	class PACGNMAOGEP : public ::System::Object
 	{

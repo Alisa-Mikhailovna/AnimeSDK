@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDialogueType_TypeDefinitionIndex = 10641;
+	inline static constexpr unsigned int RogueDialogueType_TypeDefinitionIndex = 10932;
 
 	enum class RogueDialogueType : ::System::Int32
 	{

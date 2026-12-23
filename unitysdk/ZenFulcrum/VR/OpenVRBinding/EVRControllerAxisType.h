@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRControllerAxisType_TypeDefinitionIndex = 40159;
+	inline static constexpr unsigned int EVRControllerAxisType_TypeDefinitionIndex = 40818;
 
 	enum class EVRControllerAxisType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudioBGMEmotionSourceType_TypeDefinitionIndex = 61781;
+	inline static constexpr unsigned int AudioBGMEmotionSourceType_TypeDefinitionIndex = 62935;
 
 	enum class AudioBGMEmotionSourceType : ::System::Int32
 	{

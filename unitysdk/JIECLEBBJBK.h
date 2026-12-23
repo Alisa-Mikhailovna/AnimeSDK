@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define JIECLEBBJBK_CTOR_OFFSET UNITYSDK_OFFSET(0x13290)
+#define JIECLEBBJBK_CTOR_OFFSET UNITYSDK_OFFSET(0x15A90)
 
-inline static constexpr unsigned int JIECLEBBJBK_TypeDefinitionIndex = 85126;
+inline static constexpr unsigned int JIECLEBBJBK_TypeDefinitionIndex = 88485;
 
 	struct alignas(4) JIECLEBBJBK
 	{
@@ -11,7 +11,7 @@ inline static constexpr unsigned int JIECLEBBJBK_TypeDefinitionIndex = 85126;
 		::System::UInt64 LBAFDJKPKEP; // 0x18
 		static ::JIECLEBBJBK* StaticGet_COAHELMPGLI()
 		{
-			return (::JIECLEBBJBK*)UnitySDK::FromName("", "JIECLEBBJBK")->GetStaticField(0x16220);
+			return (::JIECLEBBJBK*)UnitySDK::FromName("", "JIECLEBBJBK")->GetStaticField(0x4A80);
 		}
 
 		::System::Void _ctor(::System::UInt64 a1, ::System::UInt64 a2)

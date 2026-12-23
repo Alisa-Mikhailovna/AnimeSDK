@@ -10,19 +10,19 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CEIKOELFPOA_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xD3465E0)
-#define CEIKOELFPOA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD3463A0)
-#define CEIKOELFPOA_CTOR_OFFSET UNITYSDK_OFFSET(0xD346450)
-#define CEIKOELFPOA_FHFMMFPGNOF_OFFSET UNITYSDK_OFFSET(0xD346490)
-#define CEIKOELFPOA_OKPLPEELPBC_OFFSET UNITYSDK_OFFSET(0xD346860)
+#define CEIKOELFPOA_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xDD4CD60)
+#define CEIKOELFPOA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xDD4CB20)
+#define CEIKOELFPOA_CTOR_OFFSET UNITYSDK_OFFSET(0xDD4CBD0)
+#define CEIKOELFPOA_FHFMMFPGNOF_OFFSET UNITYSDK_OFFSET(0xDD4CC10)
+#define CEIKOELFPOA_OKPLPEELPBC_OFFSET UNITYSDK_OFFSET(0xDD4CFE0)
 
-inline static constexpr unsigned int CEIKOELFPOA_TypeDefinitionIndex = 76748;
+inline static constexpr unsigned int CEIKOELFPOA_TypeDefinitionIndex = 77992;
 
 	class CEIKOELFPOA : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::NavMap::NavNodeConditionParamType, ::System::Object*>* ILDKEOAMPAO; // 0x10
-		::RPG::Client::NavMap::IMapDataSource* PBDGDLLLHMA; // 0x18
+		::RPG::Client::NavMap::IMapDataSource* PBDGDLLLHMA; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::NavMap::NavNodeConditionParamType, ::System::Object*>* ILDKEOAMPAO; // 0x18
 		::System::Collections::Generic::List_1<::NHLGPCOOCMA*>* GGGKAACPPJF; // 0x20
 		::System::Void _ctor()
 		{

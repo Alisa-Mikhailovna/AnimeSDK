@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BezierProjectileData; }
 namespace RPG::GameCore { class ProjectileBezierControlPoint; }
 
-#define RPG_GAMECORE_BEZIERPROJECTILEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E67B340)
-#define RPG_GAMECORE_BEZIERPROJECTILEDATA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E67B350)
-#define RPG_GAMECORE_BEZIERPROJECTILEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E67B300)
+#define RPG_GAMECORE_BEZIERPROJECTILEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F529E00)
+#define RPG_GAMECORE_BEZIERPROJECTILEDATA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F529E10)
+#define RPG_GAMECORE_BEZIERPROJECTILEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F529DC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BezierProjectileData_TypeDefinitionIndex = 15826;
+	inline static constexpr unsigned int BezierProjectileData_TypeDefinitionIndex = 16196;
 
 	class BezierProjectileData : public ::RPG::GameCore::NewProjectileConfig
 	{

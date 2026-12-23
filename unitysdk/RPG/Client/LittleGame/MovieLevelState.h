@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int MovieLevelState_TypeDefinitionIndex = 43348;
+	inline static constexpr unsigned int MovieLevelState_TypeDefinitionIndex = 43996;
 
 	enum class MovieLevelState : ::System::Int32
 	{

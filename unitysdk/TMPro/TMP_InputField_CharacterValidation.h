@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMP_InputField_CharacterValidation_TypeDefinitionIndex = 45671;
+	inline static constexpr unsigned int TMP_InputField_CharacterValidation_TypeDefinitionIndex = 46499;
 
 	enum class TMP_InputField_CharacterValidation : ::System::Int32
 	{

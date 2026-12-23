@@ -4,18 +4,18 @@
 class DOEJLDNIDED;
 namespace System { class Object; }
 
-#define DOEJLDNIDED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4DB5F0)
-#define DOEJLDNIDED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DB630)
-#define DOEJLDNIDED___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4DB640)
+#define DOEJLDNIDED___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203AA4A0)
+#define DOEJLDNIDED___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203AA4E0)
+#define DOEJLDNIDED___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203AA4F0)
 
-inline static constexpr unsigned int DOEJLDNIDED___c_TypeDefinitionIndex = 34268;
+inline static constexpr unsigned int DOEJLDNIDED___c_TypeDefinitionIndex = 35026;
 
 	class DOEJLDNIDED___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C200);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24AD0);
 		}
 
 		static ::System::Void _cctor()

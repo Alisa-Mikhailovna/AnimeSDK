@@ -6,17 +6,17 @@ class KGDPHMBLLHE;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define KGDPHMBLLHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E281080)
-#define KGDPHMBLLHE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E281090)
-#define KGDPHMBLLHE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E281050)
+#define KGDPHMBLLHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F10F540)
+#define KGDPHMBLLHE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F10F550)
+#define KGDPHMBLLHE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F10F510)
 
-inline static constexpr unsigned int KGDPHMBLLHE_TypeDefinitionIndex = 21884;
+inline static constexpr unsigned int KGDPHMBLLHE_TypeDefinitionIndex = 22531;
 
 	class KGDPHMBLLHE : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* MGJPIILDPMF; // 0x18
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
+		::System::String* MGJPIILDPMF; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KGDPHMBLLHE_CTOR_OFFSET))(this);

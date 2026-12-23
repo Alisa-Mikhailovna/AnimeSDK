@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int WebFeature_TypeDefinitionIndex = 8125;
+	inline static constexpr unsigned int WebFeature_TypeDefinitionIndex = 8169;
 
 	enum class WebFeature : ::System::Int32
 	{

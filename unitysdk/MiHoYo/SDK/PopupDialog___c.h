@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_POPUPDIALOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D132F50)
-#define MIHOYO_SDK_POPUPDIALOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D132F90)
-#define MIHOYO_SDK_POPUPDIALOG___C__SHOW_B__25_1_OFFSET UNITYSDK_OFFSET(0x1D132FA0)
+#define MIHOYO_SDK_POPUPDIALOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF7B560)
+#define MIHOYO_SDK_POPUPDIALOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF7B5A0)
+#define MIHOYO_SDK_POPUPDIALOG___C__SHOW_B__25_1_OFFSET UNITYSDK_OFFSET(0x1DF7B5B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PopupDialog___c_TypeDefinitionIndex = 8021;
+	inline static constexpr unsigned int PopupDialog___c_TypeDefinitionIndex = 8064;
 
 	class PopupDialog___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x19AE0);
-		}
-
 		static ::System::Action** StaticGet___9__25_1()
 		{
-			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x19AE8);
+			return (::System::Action**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xD560);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xD568);
 		}
 
 		static ::System::Void _cctor()

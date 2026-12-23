@@ -4,18 +4,18 @@
 class DOEONJEAGPA;
 namespace System { class Object; }
 
-#define DOEONJEAGPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4DD390)
-#define DOEONJEAGPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4DD3D0)
-#define DOEONJEAGPA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F4DD3E0)
+#define DOEONJEAGPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203AC300)
+#define DOEONJEAGPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203AC340)
+#define DOEONJEAGPA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x203AC350)
 
-inline static constexpr unsigned int DOEONJEAGPA___c_TypeDefinitionIndex = 34608;
+inline static constexpr unsigned int DOEONJEAGPA___c_TypeDefinitionIndex = 35366;
 
 	class DOEONJEAGPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E680);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24CA0);
 		}
 
 		static ::System::Void _cctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CUSTOMRP_TRANSPARENTSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE207D0)
+#define RPG_CUSTOMRP_TRANSPARENTSETTING_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC87F80)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int TransparentSetting_TypeDefinitionIndex = 38787;
+	inline static constexpr unsigned int TransparentSetting_TypeDefinitionIndex = 39447;
 
 	class TransparentSetting : public ::System::Object
 	{

@@ -5,9 +5,9 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IOHKHBEPLOH_CTOR_OFFSET UNITYSDK_OFFSET(0xB8375F0)
+#define IOHKHBEPLOH_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC7DC0)
 
-inline static constexpr unsigned int IOHKHBEPLOH_TypeDefinitionIndex = 55395;
+inline static constexpr unsigned int IOHKHBEPLOH_TypeDefinitionIndex = 56524;
 
 	class IOHKHBEPLOH : public ::System::Object
 	{

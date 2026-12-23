@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int MetadataPropertyHandling_TypeDefinitionIndex = 9601;
+	inline static constexpr unsigned int MetadataPropertyHandling_TypeDefinitionIndex = 9730;
 
 	enum class MetadataPropertyHandling : ::System::Int32
 	{

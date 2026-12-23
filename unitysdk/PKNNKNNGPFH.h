@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define PKNNKNNGPFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBB7A50)
+#define PKNNKNNGPFH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA11CC0)
 
-inline static constexpr unsigned int PKNNKNNGPFH_TypeDefinitionIndex = 43924;
+inline static constexpr unsigned int PKNNKNNGPFH_TypeDefinitionIndex = 44582;
 
 	class PKNNKNNGPFH : public ::System::Object
 	{

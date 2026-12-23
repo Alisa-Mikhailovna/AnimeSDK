@@ -6,24 +6,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DecalConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DECALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E809F90)
-#define RPG_GAMECORE_DECALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E809730)
+#define RPG_GAMECORE_DECALCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C9C30)
+#define RPG_GAMECORE_DECALCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6C93D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DecalConfigRow_TypeDefinitionIndex = 12424;
+	inline static constexpr unsigned int DecalConfigRow_TypeDefinitionIndex = 12789;
 
 	class DecalConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* FigurePath; // 0x10
-		::System::String* BgPath; // 0x18
+		::System::String* Comment; // 0x10
+		::System::String* IconPath; // 0x18
 		::System::String* TextureMapPath; // 0x20
-		::System::String* Comment; // 0x28
-		::System::String* IconPath; // 0x30
-		::RPG::Client::TextID Desc; // 0x38
-		::System::UInt32 UnlockMission; // 0x48
-		::System::UInt32 DecalID; // 0x4C
+		::System::String* FigurePath; // 0x28
+		::System::String* BgPath; // 0x30
+		::System::UInt32 UnlockMission; // 0x38
+		::System::UInt32 DecalID; // 0x3C
+		::RPG::Client::TextID Desc; // 0x40
 		::RPG::Client::TextID Name; // 0x50
 		::System::Void _ctor()
 		{

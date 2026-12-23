@@ -8,12 +8,12 @@ namespace System::IO { class Stream; }
 namespace System::Net { class HttpListenerContext; }
 namespace System::Net { class MonoChunkStream; }
 
-#define SYSTEM_NET_CHUNKEDINPUTSTREAM_BEGINREAD_OFFSET UNITYSDK_OFFSET(0x202D04E0)
-#define SYSTEM_NET_CHUNKEDINPUTSTREAM_CLOSE_OFFSET UNITYSDK_OFFSET(0x202D0F30)
-#define SYSTEM_NET_CHUNKEDINPUTSTREAM_CTOR_OFFSET UNITYSDK_OFFSET(0x202D03D0)
-#define SYSTEM_NET_CHUNKEDINPUTSTREAM_ENDREAD_OFFSET UNITYSDK_OFFSET(0x202D0790)
-#define SYSTEM_NET_CHUNKEDINPUTSTREAM_ONREAD_OFFSET UNITYSDK_OFFSET(0x202D0B80)
-#define SYSTEM_NET_CHUNKEDINPUTSTREAM_READ_OFFSET UNITYSDK_OFFSET(0x202D04B0)
+#define SYSTEM_NET_CHUNKEDINPUTSTREAM_BEGINREAD_OFFSET UNITYSDK_OFFSET(0x211CB4F0)
+#define SYSTEM_NET_CHUNKEDINPUTSTREAM_CLOSE_OFFSET UNITYSDK_OFFSET(0x211CBF50)
+#define SYSTEM_NET_CHUNKEDINPUTSTREAM_CTOR_OFFSET UNITYSDK_OFFSET(0x211CB3B0)
+#define SYSTEM_NET_CHUNKEDINPUTSTREAM_ENDREAD_OFFSET UNITYSDK_OFFSET(0x211CB7B0)
+#define SYSTEM_NET_CHUNKEDINPUTSTREAM_ONREAD_OFFSET UNITYSDK_OFFSET(0x211CBBA0)
+#define SYSTEM_NET_CHUNKEDINPUTSTREAM_READ_OFFSET UNITYSDK_OFFSET(0x211CB4C0)
 
 namespace System::Net
 {
@@ -22,8 +22,8 @@ namespace System::Net
 	class ChunkedInputStream : public ::System::Net::RequestStream
 	{
 	public:
-		::System::Net::MonoChunkStream* decoder; // 0x50
-		::System::Net::HttpListenerContext* context; // 0x58
+		::System::Net::HttpListenerContext* context; // 0x50
+		::System::Net::MonoChunkStream* decoder; // 0x58
 		::System::Boolean no_more_data; // 0x60
 		::System::Boolean disposed; // 0x61
 		::System::Void _ctor(::System::Net::HttpListenerContext* a1, ::System::IO::Stream* a2, ::Il2CppArray<::System::Byte>* a3, ::System::Int32 a4, ::System::Int32 a5)

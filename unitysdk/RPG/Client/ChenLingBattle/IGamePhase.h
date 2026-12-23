@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ChenLingBattle
 {
-	inline static constexpr unsigned int IGamePhase_TypeDefinitionIndex = 78621;
+	inline static constexpr unsigned int IGamePhase_TypeDefinitionIndex = 79866;
 
 	class IGamePhase
 	{

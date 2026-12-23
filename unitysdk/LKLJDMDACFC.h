@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LKLJDMDACFC_EIIMAEHCGBC_OFFSET UNITYSDK_OFFSET(0xBFF3770)
-#define LKLJDMDACFC_PGKCLANAHLC_OFFSET UNITYSDK_OFFSET(0xBFF36A0)
+#define LKLJDMDACFC_EIIMAEHCGBC_OFFSET UNITYSDK_OFFSET(0xC757280)
+#define LKLJDMDACFC_PGKCLANAHLC_OFFSET UNITYSDK_OFFSET(0xC7571B0)
 
-inline static constexpr unsigned int LKLJDMDACFC_TypeDefinitionIndex = 79829;
+inline static constexpr unsigned int LKLJDMDACFC_TypeDefinitionIndex = 81410;
 
 	class LKLJDMDACFC : public ::System::Object
 	{

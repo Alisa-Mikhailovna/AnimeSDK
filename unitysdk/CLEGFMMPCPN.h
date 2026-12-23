@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByIsWeakTypeActive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CLEGFMMPCPN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0B7060)
-#define CLEGFMMPCPN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE0B7090)
+#define CLEGFMMPCPN_CTOR_OFFSET UNITYSDK_OFFSET(0xED4B0A0)
+#define CLEGFMMPCPN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xED4B0D0)
 
-inline static constexpr unsigned int CLEGFMMPCPN_TypeDefinitionIndex = 55634;
+inline static constexpr unsigned int CLEGFMMPCPN_TypeDefinitionIndex = 56763;
 
 	class CLEGFMMPCPN
 	{

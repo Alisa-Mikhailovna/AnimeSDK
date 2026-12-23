@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class WaitTimeline; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WAITTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEB5E90)
-#define RPG_GAMECORE_WAITTIMELINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEB5EA0)
-#define RPG_GAMECORE_WAITTIMELINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEB5E50)
+#define RPG_GAMECORE_WAITTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD5FE00)
+#define RPG_GAMECORE_WAITTIMELINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD5FE10)
+#define RPG_GAMECORE_WAITTIMELINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD5FDC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitTimeline_TypeDefinitionIndex = 22913;
+	inline static constexpr unsigned int WaitTimeline_TypeDefinitionIndex = 23561;
 
 	class WaitTimeline : public ::RPG::GameCore::TaskConfig
 	{

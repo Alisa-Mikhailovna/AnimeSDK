@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CharacterPrefabLodInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERPREFABLODINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E787CC0)
-#define RPG_GAMECORE_CHARACTERPREFABLODINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E787C00)
+#define RPG_GAMECORE_CHARACTERPREFABLODINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6366E0)
+#define RPG_GAMECORE_CHARACTERPREFABLODINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F636620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterPrefabLodInfo_TypeDefinitionIndex = 19286;
+	inline static constexpr unsigned int CharacterPrefabLodInfo_TypeDefinitionIndex = 19913;
 
 	class CharacterPrefabLodInfo : public ::RPG::GameCore::JsonConfig
 	{

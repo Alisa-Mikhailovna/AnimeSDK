@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class AvatarOutfitSlot; }
 
-#define AGELKCPKEPJ___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD5DEA90)
-#define AGELKCPKEPJ___C__DISPLAYCLASS11_0__GETSLOT_B__0_OFFSET UNITYSDK_OFFSET(0xD5E0030)
+#define AGELKCPKEPJ___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF55D300)
+#define AGELKCPKEPJ___C__DISPLAYCLASS11_0__GETSLOT_B__0_OFFSET UNITYSDK_OFFSET(0xF55E8A0)
 
-inline static constexpr unsigned int AGELKCPKEPJ___c__DisplayClass11_0_TypeDefinitionIndex = 63921;
+inline static constexpr unsigned int AGELKCPKEPJ___c__DisplayClass11_0_TypeDefinitionIndex = 65098;
 
 	class AGELKCPKEPJ___c__DisplayClass11_0 : public ::System::Object
 	{

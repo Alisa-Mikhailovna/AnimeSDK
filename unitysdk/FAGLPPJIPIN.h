@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyVersusBarProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FAGLPPJIPIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1658EFD0)
-#define FAGLPPJIPIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1658F000)
+#define FAGLPPJIPIN_CTOR_OFFSET UNITYSDK_OFFSET(0x17068D70)
+#define FAGLPPJIPIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17068DA0)
 
-inline static constexpr unsigned int FAGLPPJIPIN_TypeDefinitionIndex = 57004;
+inline static constexpr unsigned int FAGLPPJIPIN_TypeDefinitionIndex = 58133;
 
 	class FAGLPPJIPIN
 	{

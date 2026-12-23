@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DiceCombatPresetTurnActorConfig; }
 namespace RPG::GameCore { class DiceCombatPresetTurnConfig; }
 
-#define RPG_GAMECORE_DICECOMBATPRESETTURNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E84E350)
-#define RPG_GAMECORE_DICECOMBATPRESETTURNCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E84E240)
+#define RPG_GAMECORE_DICECOMBATPRESETTURNCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6E3280)
+#define RPG_GAMECORE_DICECOMBATPRESETTURNCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6E3170)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DiceCombatPresetTurnConfig_TypeDefinitionIndex = 16291;
+	inline static constexpr unsigned int DiceCombatPresetTurnConfig_TypeDefinitionIndex = 16661;
 
 	class DiceCombatPresetTurnConfig : public ::RPG::GameCore::JsonConfig
 	{

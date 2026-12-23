@@ -4,10 +4,10 @@
 class PHCMIJEDENP;
 namespace RPG::Client { template <typename T> class PrefHashSet_1; }
 
-#define JOMAECLEPIB___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD53D0)
-#define JOMAECLEPIB___C__DISPLAYCLASS17_0___DETERMINEAUTOUNLOCKEDPATHPOINT_B__0_OFFSET UNITYSDK_OFFSET(0xBAD5760)
+#define JOMAECLEPIB___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C62C0)
+#define JOMAECLEPIB___C__DISPLAYCLASS17_0___DETERMINEAUTOUNLOCKEDPATHPOINT_B__0_OFFSET UNITYSDK_OFFSET(0xC1C6650)
 
-inline static constexpr unsigned int JOMAECLEPIB___c__DisplayClass17_0_TypeDefinitionIndex = 82541;
+inline static constexpr unsigned int JOMAECLEPIB___c__DisplayClass17_0_TypeDefinitionIndex = 84451;
 
 	class JOMAECLEPIB___c__DisplayClass17_0 : public ::System::Object
 	{

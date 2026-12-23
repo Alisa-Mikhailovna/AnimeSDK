@@ -4,10 +4,10 @@
 class JOMBGMMOHDE;
 namespace RPG::GameCore { class GameComponentBase; }
 
-#define JOMBGMMOHDE_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD5800)
-#define JOMBGMMOHDE_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xBAD57B0)
+#define JOMBGMMOHDE_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C66F0)
+#define JOMBGMMOHDE_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC1C66A0)
 
-inline static constexpr unsigned int JOMBGMMOHDE_TypeDefinitionIndex = 58796;
+inline static constexpr unsigned int JOMBGMMOHDE_TypeDefinitionIndex = 59927;
 
 	class JOMBGMMOHDE : public ::System::Object
 	{

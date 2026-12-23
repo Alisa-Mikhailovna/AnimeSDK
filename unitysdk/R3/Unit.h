@@ -3,26 +3,26 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define R3_UNIT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5ACDF0)
-#define R3_UNIT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x3E76090)
-#define R3_UNIT_EQUALS_OFFSET UNITYSDK_OFFSET(0x30E00D0)
-#define R3_UNIT_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x305E7C0)
-#define R3_UNIT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3E760E0)
+#define R3_UNIT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3EFB30)
+#define R3_UNIT_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x3EC3F00)
+#define R3_UNIT_EQUALS_OFFSET UNITYSDK_OFFSET(0x30F8270)
+#define R3_UNIT_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3086EC0)
+#define R3_UNIT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3EC3F50)
 
 namespace R3
 {
-	inline static constexpr unsigned int Unit_TypeDefinitionIndex = 36902;
+	inline static constexpr unsigned int Unit_TypeDefinitionIndex = 10463;
 
 	struct alignas(4) Unit
 	{
 		static ::System::Object** StaticGet_Box()
 		{
-			return (::System::Object**)UnitySDK::FromName("R3", "Unit")->GetStaticField(0xA40);
+			return (::System::Object**)UnitySDK::FromName("R3", "Unit")->GetStaticField(0x8C0);
 		}
 
 		static ::R3::Unit* StaticGet_Default()
 		{
-			return (::R3::Unit*)UnitySDK::FromName("R3", "Unit")->GetStaticField(0x550);
+			return (::R3::Unit*)UnitySDK::FromName("R3", "Unit")->GetStaticField(0x500);
 		}
 
 		static ::System::Void _cctor()

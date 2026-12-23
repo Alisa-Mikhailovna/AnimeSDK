@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EMPEDCMNCKD_TypeDefinitionIndex = 77552;
+inline static constexpr unsigned int EMPEDCMNCKD_TypeDefinitionIndex = 78796;
 
 	class EMPEDCMNCKD
 	{

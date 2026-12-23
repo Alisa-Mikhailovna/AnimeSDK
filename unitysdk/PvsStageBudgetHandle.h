@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define PVSSTAGEBUDGETHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0xCCD27F0)
+#define PVSSTAGEBUDGETHANDLE_CTOR_OFFSET UNITYSDK_OFFSET(0xD501130)
 
-inline static constexpr unsigned int PvsStageBudgetHandle_TypeDefinitionIndex = 48429;
+inline static constexpr unsigned int PvsStageBudgetHandle_TypeDefinitionIndex = 49275;
 
 	class PvsStageBudgetHandle : public ::UnityEngine::MonoBehaviour
 	{

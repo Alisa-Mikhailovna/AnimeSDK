@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TestHotUpdateJson; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TESTHOTUPDATEJSON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE30760)
-#define RPG_GAMECORE_TESTHOTUPDATEJSON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE30600)
+#define RPG_GAMECORE_TESTHOTUPDATEJSON_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCDA740)
+#define RPG_GAMECORE_TESTHOTUPDATEJSON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCDA5E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TestHotUpdateJson_TypeDefinitionIndex = 24860;
+	inline static constexpr unsigned int TestHotUpdateJson_TypeDefinitionIndex = 25512;
 
 	class TestHotUpdateJson : public ::RPG::GameCore::JsonConfig
 	{

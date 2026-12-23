@@ -7,14 +7,14 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace RPG::Client::Challenge::Tierce
 {
-	inline static constexpr unsigned int ChallengeTierceStageViewModel___O_TypeDefinitionIndex = 84360;
+	inline static constexpr unsigned int ChallengeTierceStageViewModel___O_TypeDefinitionIndex = 87032;
 
 	class ChallengeTierceStageViewModel___O : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::Challenge::Tierce::ChallengeTierceAttackDamageType, ::RPG::GameCore::AttackDamageType>** StaticGet__0___Convert()
 		{
-			return (::System::Func_2<::RPG::Client::Challenge::Tierce::ChallengeTierceAttackDamageType, ::RPG::GameCore::AttackDamageType>**)UnitySDK::FromName("RPG.Client.Challenge.Tierce", "<>O")->GetStaticField(0x62160);
+			return (::System::Func_2<::RPG::Client::Challenge::Tierce::ChallengeTierceAttackDamageType, ::RPG::GameCore::AttackDamageType>**)UnitySDK::FromName("RPG.Client.Challenge.Tierce", "<>O")->GetStaticField(0x76A20);
 		}
 
 	};

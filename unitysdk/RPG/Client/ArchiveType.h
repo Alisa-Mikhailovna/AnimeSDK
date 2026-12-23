@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ArchiveType_TypeDefinitionIndex = 63827;
+	inline static constexpr unsigned int ArchiveType_TypeDefinitionIndex = 65004;
 
 	enum class ArchiveType : ::System::Int32
 	{

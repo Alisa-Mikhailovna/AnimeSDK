@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OAKPPPHIOCN_DeformMode_TypeDefinitionIndex = 49915;
+inline static constexpr unsigned int OAKPPPHIOCN_DeformMode_TypeDefinitionIndex = 50777;
 
 	enum class OAKPPPHIOCN_DeformMode : ::System::Int32
 	{

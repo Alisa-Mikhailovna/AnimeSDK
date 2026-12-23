@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define KILNFPKCBCP_CTOR_OFFSET UNITYSDK_OFFSET(0xBCCBB70)
+#define KILNFPKCBCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3C1B00)
 
-inline static constexpr unsigned int KILNFPKCBCP_TypeDefinitionIndex = 63278;
+inline static constexpr unsigned int KILNFPKCBCP_TypeDefinitionIndex = 64456;
 
 	class KILNFPKCBCP : public ::System::Object
 	{

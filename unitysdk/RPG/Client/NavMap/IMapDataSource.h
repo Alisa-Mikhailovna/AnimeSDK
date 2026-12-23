@@ -3,7 +3,7 @@
 
 namespace RPG::Client::NavMap
 {
-	inline static constexpr unsigned int IMapDataSource_TypeDefinitionIndex = 76766;
+	inline static constexpr unsigned int IMapDataSource_TypeDefinitionIndex = 78010;
 
 	class IMapDataSource
 	{

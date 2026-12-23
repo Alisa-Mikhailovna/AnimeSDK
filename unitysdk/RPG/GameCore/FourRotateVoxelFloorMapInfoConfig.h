@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FourRotateVoxelFloorMapInfoConfig; }
 namespace RPG::GameCore { class FourRotateVoxelMapInfoConfig; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELFLOORMAPINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8F8950)
-#define RPG_GAMECORE_FOURROTATEVOXELFLOORMAPINFOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8F8800)
+#define RPG_GAMECORE_FOURROTATEVOXELFLOORMAPINFOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78E140)
+#define RPG_GAMECORE_FOURROTATEVOXELFLOORMAPINFOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78DFF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelFloorMapInfoConfig_TypeDefinitionIndex = 16911;
+	inline static constexpr unsigned int FourRotateVoxelFloorMapInfoConfig_TypeDefinitionIndex = 17526;
 
 	class FourRotateVoxelFloorMapInfoConfig : public ::RPG::GameCore::JsonConfig
 	{

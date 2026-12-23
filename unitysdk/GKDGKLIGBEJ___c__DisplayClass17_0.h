@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class AbilityCurrentShieldChange; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define GKDGKLIGBEJ___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x169CFD60)
-#define GKDGKLIGBEJ___C__DISPLAYCLASS17_0___ONBATTLEABILITYCURRENTSHIELDCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x169D0420)
+#define GKDGKLIGBEJ___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1752F770)
+#define GKDGKLIGBEJ___C__DISPLAYCLASS17_0___ONBATTLEABILITYCURRENTSHIELDCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x1752FE60)
 
-inline static constexpr unsigned int GKDGKLIGBEJ___c__DisplayClass17_0_TypeDefinitionIndex = 74080;
+inline static constexpr unsigned int GKDGKLIGBEJ___c__DisplayClass17_0_TypeDefinitionIndex = 75291;
 
 	class GKDGKLIGBEJ___c__DisplayClass17_0 : public ::System::Object
 	{

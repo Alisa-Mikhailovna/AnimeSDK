@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StarFightQuestConfigRow; }
 
-#define RPG_GAMECORE_STARFIGHTQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED2D1D0)
-#define RPG_GAMECORE_STARFIGHTQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ED2CBF0)
+#define RPG_GAMECORE_STARFIGHTQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC75BD0)
+#define RPG_GAMECORE_STARFIGHTQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC755F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StarFightQuestConfigRow_TypeDefinitionIndex = 12461;
+	inline static constexpr unsigned int StarFightQuestConfigRow_TypeDefinitionIndex = 12826;
 
 	class StarFightQuestConfigRow : public ::System::Object
 	{

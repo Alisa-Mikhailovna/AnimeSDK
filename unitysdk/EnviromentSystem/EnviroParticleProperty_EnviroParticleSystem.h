@@ -11,7 +11,7 @@ namespace UnityEngine { class ParticleSystemRenderer; }
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviroParticleProperty_EnviroParticleSystem_TypeDefinitionIndex = 50685;
+	inline static constexpr unsigned int EnviroParticleProperty_EnviroParticleSystem_TypeDefinitionIndex = 51542;
 
 	struct alignas(8) EnviroParticleProperty_EnviroParticleSystem
 	{

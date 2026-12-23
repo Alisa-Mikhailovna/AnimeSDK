@@ -12,21 +12,21 @@ namespace RPG::GameCore { class AvatarSkillRowData; }
 namespace RPG::GameCore { class ICharacterSkillRowData; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NJIMFEGIGGE_BOJFECOMNJP_OFFSET UNITYSDK_OFFSET(0xC4F3CF0)
-#define NJIMFEGIGGE_CHBGKFKKFIC_OFFSET UNITYSDK_OFFSET(0xC4F4960)
-#define NJIMFEGIGGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F3B60)
-#define NJIMFEGIGGE_EHKLIDAMLEH_OFFSET UNITYSDK_OFFSET(0xC4F3EF0)
-#define NJIMFEGIGGE_ILDAIAFHIAA_OFFSET UNITYSDK_OFFSET(0xC4F4830)
+#define NJIMFEGIGGE_BOJFECOMNJP_OFFSET UNITYSDK_OFFSET(0xCCA18C0)
+#define NJIMFEGIGGE_CHBGKFKKFIC_OFFSET UNITYSDK_OFFSET(0xCCA2540)
+#define NJIMFEGIGGE_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA1730)
+#define NJIMFEGIGGE_EHKLIDAMLEH_OFFSET UNITYSDK_OFFSET(0xCCA1AD0)
+#define NJIMFEGIGGE_ILDAIAFHIAA_OFFSET UNITYSDK_OFFSET(0xCCA2410)
 
-inline static constexpr unsigned int NJIMFEGIGGE_TypeDefinitionIndex = 64062;
+inline static constexpr unsigned int NJIMFEGIGGE_TypeDefinitionIndex = 65240;
 
 	class NJIMFEGIGGE : public ::System::Object
 	{
 	public:
-		::KFMGKJPDLNB* BBHLBMONOIJ; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::RPG::GameCore::AvatarSkillRowData*>* PFBKNEFKOLB; // 0x10
 		::DPHIFKIPMLI* NOFADOEHCCJ; // 0x18
-		::HPJEECIEDAB* IHFNBHEIIAI; // 0x20
-		::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::System::UInt32, ::System::UInt32>, ::RPG::GameCore::AvatarSkillRowData*>* PFBKNEFKOLB; // 0x28
+		::KFMGKJPDLNB* BBHLBMONOIJ; // 0x20
+		::HPJEECIEDAB* IHFNBHEIIAI; // 0x28
 		::DNIAIFGHFLM* GOHMGCHLKLM; // 0x30
 		::APCGKBOPGJL ODMGLBEOBDP; // 0x38
 		::System::Void _ctor(::APCGKBOPGJL a1, ::HPJEECIEDAB* a2, ::DNIAIFGHFLM* a3, ::DPHIFKIPMLI* a4, ::KFMGKJPDLNB* a5)

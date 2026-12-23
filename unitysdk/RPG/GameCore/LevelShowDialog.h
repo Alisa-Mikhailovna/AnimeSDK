@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/TaskConfig.h"
 
-#define RPG_GAMECORE_LEVELSHOWDIALOG_CTOR_OFFSET UNITYSDK_OFFSET(0xF1F7C30)
+#define RPG_GAMECORE_LEVELSHOWDIALOG_CTOR_OFFSET UNITYSDK_OFFSET(0xFBBF5B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelShowDialog_TypeDefinitionIndex = 59440;
+	inline static constexpr unsigned int LevelShowDialog_TypeDefinitionIndex = 60574;
 
 	class LevelShowDialog : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByStatusProbability; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADCHNJFGKNF_CTOR_OFFSET UNITYSDK_OFFSET(0xB79C780)
-#define ADCHNJFGKNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB79C860)
+#define ADCHNJFGKNF_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEA230)
+#define ADCHNJFGKNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAEA310)
 
-inline static constexpr unsigned int ADCHNJFGKNF_TypeDefinitionIndex = 56660;
+inline static constexpr unsigned int ADCHNJFGKNF_TypeDefinitionIndex = 57789;
 
 	class ADCHNJFGKNF
 	{

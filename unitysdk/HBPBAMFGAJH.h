@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define HBPBAMFGAJH_CTOR_OFFSET UNITYSDK_OFFSET(0x16B55BF0)
+#define HBPBAMFGAJH_CTOR_OFFSET UNITYSDK_OFFSET(0x17677820)
 
-inline static constexpr unsigned int HBPBAMFGAJH_TypeDefinitionIndex = 78159;
+inline static constexpr unsigned int HBPBAMFGAJH_TypeDefinitionIndex = 79404;
 
 	class HBPBAMFGAJH
 	{

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LevelPedestrianV2RoadInfo; }
 namespace RPG::GameCore { class LevelPedestrianV2RoadMapInfo; }
 namespace RPG::GameCore { class NavMeshLinkInfo; }
 
-#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADMAPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA08970)
-#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADMAPINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA087E0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADMAPINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8B48B0)
+#define RPG_GAMECORE_LEVELPEDESTRIANV2ROADMAPINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8B0860)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPedestrianV2RoadMapInfo_TypeDefinitionIndex = 17480;
+	inline static constexpr unsigned int LevelPedestrianV2RoadMapInfo_TypeDefinitionIndex = 18099;
 
 	class LevelPedestrianV2RoadMapInfo : public ::RPG::GameCore::JsonConfig
 	{

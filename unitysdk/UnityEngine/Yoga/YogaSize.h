@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Yoga
 {
-	inline static constexpr unsigned int YogaSize_TypeDefinitionIndex = 5877;
+	inline static constexpr unsigned int YogaSize_TypeDefinitionIndex = 5890;
 
 	struct alignas(4) YogaSize
 	{

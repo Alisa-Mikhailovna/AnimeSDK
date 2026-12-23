@@ -8,22 +8,22 @@ namespace RPG::GameCore { class B51RacingDriverRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_B51RACINGDRIVERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E654820)
-#define RPG_GAMECORE_B51RACINGDRIVERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E654530)
+#define RPG_GAMECORE_B51RACINGDRIVERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EF0C0)
+#define RPG_GAMECORE_B51RACINGDRIVERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4EEDD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int B51RacingDriverRow_TypeDefinitionIndex = 10988;
+	inline static constexpr unsigned int B51RacingDriverRow_TypeDefinitionIndex = 11280;
 
 	class B51RacingDriverRow : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::B51RacingStatType, ::System::UInt32>* AddStatMap; // 0x10
-		::System::String* AvatarIconPath; // 0x18
+		::System::String* AvatarIconPath; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::B51RacingStatType, ::System::UInt32>* AddStatMap; // 0x18
 		::RPG::Client::TextID Desc; // 0x20
-		::System::UInt32 ID; // 0x30
-		::System::UInt32 SkillID; // 0x34
-		::RPG::Client::TextID Name; // 0x38
+		::RPG::Client::TextID Name; // 0x30
+		::System::UInt32 SkillID; // 0x40
+		::System::UInt32 ID; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_B51RACINGDRIVERROW_CTOR_OFFSET))(this);

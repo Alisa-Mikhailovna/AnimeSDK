@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int Services_1_TypeDefinitionIndex = 37933;
+	inline static constexpr unsigned int Services_1_TypeDefinitionIndex = 38593;
 
 	template <typename T>
 	class Services_1 : public ::System::Object

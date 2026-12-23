@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPG_CLIENT_PROPERTYRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0xE85FEC0)
+#define RPG_CLIENT_PROPERTYRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0xF215B90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PropertyRecord_TypeDefinitionIndex = 74705;
+	inline static constexpr unsigned int PropertyRecord_TypeDefinitionIndex = 75919;
 
 	class PropertyRecord : public ::System::Object
 	{

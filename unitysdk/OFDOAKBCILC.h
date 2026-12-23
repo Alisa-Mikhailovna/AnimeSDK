@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define OFDOAKBCILC_CTOR_OFFSET UNITYSDK_OFFSET(0xC6F6610)
+#define OFDOAKBCILC_CTOR_OFFSET UNITYSDK_OFFSET(0xCF18520)
 
-inline static constexpr unsigned int OFDOAKBCILC_TypeDefinitionIndex = 62522;
+inline static constexpr unsigned int OFDOAKBCILC_TypeDefinitionIndex = 63683;
 
 	class OFDOAKBCILC : public ::System::Exception
 	{

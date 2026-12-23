@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ParkourRailBallSkillConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PARKOURRAILBALLSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB09410)
-#define RPG_GAMECORE_PARKOURRAILBALLSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB090B0)
+#define RPG_GAMECORE_PARKOURRAILBALLSKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B39E0)
+#define RPG_GAMECORE_PARKOURRAILBALLSKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9B3680)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ParkourRailBallSkillConfigRow_TypeDefinitionIndex = 12158;
+	inline static constexpr unsigned int ParkourRailBallSkillConfigRow_TypeDefinitionIndex = 12521;
 
 	class ParkourRailBallSkillConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::System::String* MiniIconBGPath; // 0x18
-		::System::String* MiniIconPath; // 0x20
-		::System::UInt32 TutorialID; // 0x28
+		::System::String* MiniIconPath; // 0x18
+		::System::String* MiniIconBGPath; // 0x20
+		::System::UInt32 VideoID; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Desc; // 0x30
-		::System::UInt32 VideoID; // 0x40
-		::System::UInt32 ID; // 0x44
-		::RPG::Client::TextID Name; // 0x48
+		::RPG::Client::TextID Name; // 0x30
+		::RPG::Client::TextID Desc; // 0x40
+		::System::UInt32 TutorialID; // 0x50
+		::System::UInt32 ID; // 0x54
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PARKOURRAILBALLSKILLCONFIGROW_CTOR_OFFSET))(this);

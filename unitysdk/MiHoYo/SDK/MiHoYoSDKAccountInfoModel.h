@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace MiHoYo::SDK { class MiHoYoSDKUserDataModel; }
 
-#define MIHOYO_SDK_MIHOYOSDKACCOUNTINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB628CE0)
+#define MIHOYO_SDK_MIHOYOSDKACCOUNTINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB9649A0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKAccountInfoModel_TypeDefinitionIndex = 47361;
+	inline static constexpr unsigned int MiHoYoSDKAccountInfoModel_TypeDefinitionIndex = 48193;
 
 	class MiHoYoSDKAccountInfoModel : public ::System::Object
 	{

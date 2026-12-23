@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OpenWorldFilterVolumeType_TypeDefinitionIndex = 24896;
+	inline static constexpr unsigned int OpenWorldFilterVolumeType_TypeDefinitionIndex = 25548;
 
 	enum class OpenWorldFilterVolumeType : ::System::Int32
 	{

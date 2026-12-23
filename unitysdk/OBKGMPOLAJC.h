@@ -3,10 +3,10 @@
 class EIPNCIPFNNL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OBKGMPOLAJC_CTOR_OFFSET UNITYSDK_OFFSET(0xC64FA40)
-#define OBKGMPOLAJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC64FA70)
+#define OBKGMPOLAJC_CTOR_OFFSET UNITYSDK_OFFSET(0xCE68280)
+#define OBKGMPOLAJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE682B0)
 
-inline static constexpr unsigned int OBKGMPOLAJC_TypeDefinitionIndex = 59891;
+inline static constexpr unsigned int OBKGMPOLAJC_TypeDefinitionIndex = 61027;
 
 	class OBKGMPOLAJC
 	{

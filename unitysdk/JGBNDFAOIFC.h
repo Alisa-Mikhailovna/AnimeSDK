@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JGBNDFAOIFC_TypeDefinitionIndex = 61380;
+inline static constexpr unsigned int JGBNDFAOIFC_TypeDefinitionIndex = 62517;
 
 	class JGBNDFAOIFC
 	{

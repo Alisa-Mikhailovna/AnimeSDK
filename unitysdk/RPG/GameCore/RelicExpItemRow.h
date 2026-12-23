@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RelicExpItemRow; }
 
-#define RPG_GAMECORE_RELICEXPITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB94FA0)
-#define RPG_GAMECORE_RELICEXPITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB94970)
+#define RPG_GAMECORE_RELICEXPITEMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA6D010)
+#define RPG_GAMECORE_RELICEXPITEMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA6C9E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicExpItemRow_TypeDefinitionIndex = 14802;
+	inline static constexpr unsigned int RelicExpItemRow_TypeDefinitionIndex = 15170;
 
 	class RelicExpItemRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 CoinCost; // 0x10
-		::System::UInt32 ItemID; // 0x14
+		::System::UInt32 ItemID; // 0x10
+		::System::UInt32 CoinCost; // 0x14
 		::System::UInt32 ExpProvide; // 0x18
 		::System::Void _ctor()
 		{

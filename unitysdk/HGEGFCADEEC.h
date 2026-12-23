@@ -2,25 +2,25 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
-class HGEGFCADEEC_GOBPIMACLEE;
+class HGEGFCADEEC_DENHENFGHBF;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HGEGFCADEEC_CHCKKHBDDFN_OFFSET UNITYSDK_OFFSET(0x16BDEFF0)
-#define HGEGFCADEEC_CTOR_OFFSET UNITYSDK_OFFSET(0x16BDEAF0)
-#define HGEGFCADEEC_JPJAEBAIBFF_OFFSET UNITYSDK_OFFSET(0x16BDEEE0)
-#define HGEGFCADEEC_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x16BDF580)
-#define HGEGFCADEEC_NBJFLGNEBED_OFFSET UNITYSDK_OFFSET(0x16BDF080)
+#define HGEGFCADEEC_CHCKKHBDDFN_OFFSET UNITYSDK_OFFSET(0x17753140)
+#define HGEGFCADEEC_CTOR_OFFSET UNITYSDK_OFFSET(0x17752C40)
+#define HGEGFCADEEC_JPJAEBAIBFF_OFFSET UNITYSDK_OFFSET(0x17753030)
+#define HGEGFCADEEC_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x177536D0)
+#define HGEGFCADEEC_NBJFLGNEBED_OFFSET UNITYSDK_OFFSET(0x177531D0)
 
-inline static constexpr unsigned int HGEGFCADEEC_TypeDefinitionIndex = 71754;
+inline static constexpr unsigned int HGEGFCADEEC_TypeDefinitionIndex = 72965;
 
 	class HGEGFCADEEC : public ::System::Object
 	{
 	public:
-		::HGEGFCADEEC_GOBPIMACLEE* JLKLHLAPFMA; // 0x10
-		::System::Collections::Generic::List_1<::System::Action_1<::System::Object*>*>* MGGOBPCCILE; // 0x18
+		::System::Collections::Generic::List_1<::System::Action_1<::System::Object*>*>* MGGOBPCCILE; // 0x10
+		::HGEGFCADEEC_DENHENFGHBF* JLKLHLAPFMA; // 0x18
 		::System::String* KAMICNALBKI; // 0x20
 		::System::Void _ctor(::UnityEngine::Vector3 a1, ::UnityEngine::Vector3 a2, ::UnityEngine::Vector3 a3)
 		{

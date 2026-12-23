@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimPhysicsConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMPHYSICSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DB6E0)
-#define RPG_GAMECORE_FIVEDIMPHYSICSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8CCB10)
+#define RPG_GAMECORE_FIVEDIMPHYSICSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F770570)
+#define RPG_GAMECORE_FIVEDIMPHYSICSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7609D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPhysicsConfig_TypeDefinitionIndex = 16839;
+	inline static constexpr unsigned int FiveDimPhysicsConfig_TypeDefinitionIndex = 17454;
 
 	class FiveDimPhysicsConfig : public ::RPG::GameCore::JsonConfig
 	{

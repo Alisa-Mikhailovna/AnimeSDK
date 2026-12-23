@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define BMFFPNOKOJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC4333F0)
+#define BMFFPNOKOJF_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0C740)
 
-inline static constexpr unsigned int BMFFPNOKOJF_TypeDefinitionIndex = 67597;
+inline static constexpr unsigned int BMFFPNOKOJF_TypeDefinitionIndex = 68789;
 
 	class BMFFPNOKOJF : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AccountLoginMode_TypeDefinitionIndex = 62469;
+	inline static constexpr unsigned int AccountLoginMode_TypeDefinitionIndex = 63630;
 
 	enum class AccountLoginMode : ::System::Int32
 	{

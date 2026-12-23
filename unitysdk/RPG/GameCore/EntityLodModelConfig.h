@@ -7,13 +7,13 @@ namespace RPG::GameCore { class EntityLodModelConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ENTITYLODMODELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E885170)
-#define RPG_GAMECORE_ENTITYLODMODELCONFIG_FAKJGCAPKLM_OFFSET UNITYSDK_OFFSET(0x1E8851A0)
-#define RPG_GAMECORE_ENTITYLODMODELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E884E60)
+#define RPG_GAMECORE_ENTITYLODMODELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F71A2C0)
+#define RPG_GAMECORE_ENTITYLODMODELCONFIG_FAKJGCAPKLM_OFFSET UNITYSDK_OFFSET(0x1F71A2F0)
+#define RPG_GAMECORE_ENTITYLODMODELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F719FB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityLodModelConfig_TypeDefinitionIndex = 19403;
+	inline static constexpr unsigned int EntityLodModelConfig_TypeDefinitionIndex = 20030;
 
 	class EntityLodModelConfig : public ::RPG::GameCore::JsonConfig
 	{

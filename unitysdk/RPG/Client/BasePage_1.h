@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BasePage_1_TypeDefinitionIndex = 73338;
+	inline static constexpr unsigned int BasePage_1_TypeDefinitionIndex = 74549;
 
 	template <typename T>
 	class BasePage_1 : public ::RPG::Client::BasePage

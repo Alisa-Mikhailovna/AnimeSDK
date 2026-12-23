@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TutorialGuideConfigType_TypeDefinitionIndex = 70150;
+	inline static constexpr unsigned int TutorialGuideConfigType_TypeDefinitionIndex = 71352;
 
 	enum class TutorialGuideConfigType : ::System::Int32
 	{

@@ -6,11 +6,11 @@ namespace RPG::Client { class PlanetFesSkillPhase; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IFNHPAKOANE_CIOEDCPDEPA_OFFSET UNITYSDK_OFFSET(0x16E95670)
-#define IFNHPAKOANE_CTOR_OFFSET UNITYSDK_OFFSET(0x16E962F0)
-#define IFNHPAKOANE_IOKIHHEAJLL_OFFSET UNITYSDK_OFFSET(0x16E95E10)
+#define IFNHPAKOANE_CIOEDCPDEPA_OFFSET UNITYSDK_OFFSET(0x17A25930)
+#define IFNHPAKOANE_CTOR_OFFSET UNITYSDK_OFFSET(0x17A26790)
+#define IFNHPAKOANE_IOKIHHEAJLL_OFFSET UNITYSDK_OFFSET(0x17A260D0)
 
-inline static constexpr unsigned int IFNHPAKOANE_TypeDefinitionIndex = 68571;
+inline static constexpr unsigned int IFNHPAKOANE_TypeDefinitionIndex = 69763;
 
 	class IFNHPAKOANE : public ::System::Object
 	{

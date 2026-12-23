@@ -16,93 +16,94 @@ namespace UnityEngine { class RectTransform; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Image; }
 
-#define OBOEBAGLNDH_ANJFBGECOBN_OFFSET UNITYSDK_OFFSET(0xC6545A0)
-#define OBOEBAGLNDH_AUTOBINDCALLBACK_OFFSET UNITYSDK_OFFSET(0xC655330)
-#define OBOEBAGLNDH_AUTOREMOVECALLBACK_OFFSET UNITYSDK_OFFSET(0xC655400)
-#define OBOEBAGLNDH_BDPKLALECPC_OFFSET UNITYSDK_OFFSET(0xC654D50)
-#define OBOEBAGLNDH_CTOR_OFFSET UNITYSDK_OFFSET(0xC6554A0)
-#define OBOEBAGLNDH_DCPBJLDPPOK_OFFSET UNITYSDK_OFFSET(0xC654680)
-#define OBOEBAGLNDH_DEBLAHIGLKD_OFFSET UNITYSDK_OFFSET(0xC653770)
-#define OBOEBAGLNDH_DJCDLMABPPN_OFFSET UNITYSDK_OFFSET(0xC654920)
-#define OBOEBAGLNDH_ENHJNCMIHIG_OFFSET UNITYSDK_OFFSET(0xC655080)
-#define OBOEBAGLNDH_HJNKMFKMEKH_OFFSET UNITYSDK_OFFSET(0xC653ED0)
-#define OBOEBAGLNDH_HPFFMBONLCB_OFFSET UNITYSDK_OFFSET(0xC653B80)
-#define OBOEBAGLNDH_IFNOKMCBDFO_OFFSET UNITYSDK_OFFSET(0xC655270)
-#define OBOEBAGLNDH_IHECOPBGIAO_OFFSET UNITYSDK_OFFSET(0xC654450)
-#define OBOEBAGLNDH_JAFJGEOMAMP_OFFSET UNITYSDK_OFFSET(0xC6538D0)
-#define OBOEBAGLNDH_JBKLPDPIMHF_OFFSET UNITYSDK_OFFSET(0xC6551E0)
-#define OBOEBAGLNDH_KAEEKKBFGMO_OFFSET UNITYSDK_OFFSET(0xC654CF0)
-#define OBOEBAGLNDH_KOLDFOLFNEK_OFFSET UNITYSDK_OFFSET(0xC654C90)
-#define OBOEBAGLNDH_LACAPACNEPI_OFFSET UNITYSDK_OFFSET(0xC653860)
-#define OBOEBAGLNDH_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xC654BE0)
-#define OBOEBAGLNDH_NFOPMOBAOIM_OFFSET UNITYSDK_OFFSET(0xC655120)
-#define OBOEBAGLNDH_PADHGKJFDGD_OFFSET UNITYSDK_OFFSET(0xC654760)
-#define OBOEBAGLNDH_PGFBFPIEFAM_OFFSET UNITYSDK_OFFSET(0xC654DD0)
-#define OBOEBAGLNDH__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xC6532A0)
-#define OBOEBAGLNDH__ONBIND_OFFSET UNITYSDK_OFFSET(0xC651C80)
-#define OBOEBAGLNDH__ONDISPOSE_OFFSET UNITYSDK_OFFSET(0xC6531A0)
-#define OBOEBAGLNDH__ONINITPARAMS_OFFSET UNITYSDK_OFFSET(0xC653410)
-#define OBOEBAGLNDH__ONTICK_OFFSET UNITYSDK_OFFSET(0xC6531F0)
-#define OBOEBAGLNDH__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xC653160)
+#define OBOEBAGLNDH_ANJFBGECOBN_OFFSET UNITYSDK_OFFSET(0xCE6CCB0)
+#define OBOEBAGLNDH_AUTOBINDCALLBACK_OFFSET UNITYSDK_OFFSET(0xCE6D9B0)
+#define OBOEBAGLNDH_AUTOREMOVECALLBACK_OFFSET UNITYSDK_OFFSET(0xCE6DA80)
+#define OBOEBAGLNDH_BDPKLALECPC_OFFSET UNITYSDK_OFFSET(0xCE6D460)
+#define OBOEBAGLNDH_CTOR_OFFSET UNITYSDK_OFFSET(0xCE6DB60)
+#define OBOEBAGLNDH_DCPBJLDPPOK_OFFSET UNITYSDK_OFFSET(0xCE6CD90)
+#define OBOEBAGLNDH_DEBLAHIGLKD_OFFSET UNITYSDK_OFFSET(0xCE6BE80)
+#define OBOEBAGLNDH_DJCDLMABPPN_OFFSET UNITYSDK_OFFSET(0xCE6D030)
+#define OBOEBAGLNDH_ENHJNCMIHIG_OFFSET UNITYSDK_OFFSET(0xCE6D790)
+#define OBOEBAGLNDH_GET_HASTICK_OFFSET UNITYSDK_OFFSET(0xCE6DB20)
+#define OBOEBAGLNDH_HJNKMFKMEKH_OFFSET UNITYSDK_OFFSET(0xCE6C5E0)
+#define OBOEBAGLNDH_HPFFMBONLCB_OFFSET UNITYSDK_OFFSET(0xCE6C290)
+#define OBOEBAGLNDH_IFNOKMCBDFO_OFFSET UNITYSDK_OFFSET(0xCE6D8F0)
+#define OBOEBAGLNDH_IHECOPBGIAO_OFFSET UNITYSDK_OFFSET(0xCE6CB60)
+#define OBOEBAGLNDH_JAFJGEOMAMP_OFFSET UNITYSDK_OFFSET(0xCE6BFE0)
+#define OBOEBAGLNDH_JBKLPDPIMHF_OFFSET UNITYSDK_OFFSET(0xCE6BBE0)
+#define OBOEBAGLNDH_KAEEKKBFGMO_OFFSET UNITYSDK_OFFSET(0xCE6D400)
+#define OBOEBAGLNDH_KOLDFOLFNEK_OFFSET UNITYSDK_OFFSET(0xCE6D3A0)
+#define OBOEBAGLNDH_LACAPACNEPI_OFFSET UNITYSDK_OFFSET(0xCE6BF70)
+#define OBOEBAGLNDH_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xCE6D2F0)
+#define OBOEBAGLNDH_NFOPMOBAOIM_OFFSET UNITYSDK_OFFSET(0xCE6D830)
+#define OBOEBAGLNDH_PADHGKJFDGD_OFFSET UNITYSDK_OFFSET(0xCE6CE70)
+#define OBOEBAGLNDH_PGFBFPIEFAM_OFFSET UNITYSDK_OFFSET(0xCE6D4E0)
+#define OBOEBAGLNDH__INITVARONCE_OFFSET UNITYSDK_OFFSET(0xCE6BC70)
+#define OBOEBAGLNDH__ONBIND_OFFSET UNITYSDK_OFFSET(0xCE6A5C0)
+#define OBOEBAGLNDH__ONDISPOSE_OFFSET UNITYSDK_OFFSET(0xCE6BAE0)
+#define OBOEBAGLNDH__ONINITPARAMS_OFFSET UNITYSDK_OFFSET(0xCE6BDE0)
+#define OBOEBAGLNDH__ONTICK_OFFSET UNITYSDK_OFFSET(0xCE6BB30)
+#define OBOEBAGLNDH__SETUPVIEW_OFFSET UNITYSDK_OFFSET(0xCE6BAA0)
 
-inline static constexpr unsigned int OBOEBAGLNDH_TypeDefinitionIndex = 73238;
+inline static constexpr unsigned int OBOEBAGLNDH_TypeDefinitionIndex = 74449;
 
 	class OBOEBAGLNDH : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* JIADNAOBHDD; // 0x60
-		::UnityEngine::Transform* LOMBINHJMKB; // 0x68
-		::UnityEngine::Transform* GKCILCKOLNP; // 0x70
-		::UnityEngine::UI::Image* FCBPPBCLCDA; // 0x78
-		::UnityEngine::Transform* KFDOJBDFGMM; // 0x80
-		::UnityEngine::Transform* PHJICNHIAHK; // 0x88
-		::UnityEngine::Transform* JIIACEOHNMD; // 0x90
-		::UnityEngine::Transform* FDPFNIBKIGP; // 0x98
-		::UnityEngine::Transform* FOIGFOPJHEJ; // 0xA0
-		::UnityEngine::Transform* JFPFDGHPHDG; // 0xA8
-		::UnityEngine::Transform* BDIEBPHIBNG; // 0xB0
-		::UnityEngine::Transform* POIHIOHKFII; // 0xB8
-		::RPG::GameCore::GameEntity* KAKEIDJDNHJ; // 0xC0
-		::UnityEngine::Transform* GHKGMEOGPOM; // 0xC8
-		::UnityEngine::Transform* FHNOLNNMLCD; // 0xD0
-		::UnityEngine::Transform* NAHIKFMKDHJ; // 0xD8
-		::UnityEngine::Transform* JIOJNMALJDP; // 0xE0
-		::UnityEngine::Transform* JNEAJBKNKNH; // 0xE8
-		::RPG::GameCore::CharacterDataComponent* GOKPGBDMOLC; // 0xF0
-		::UnityEngine::Transform* OEOIGMMNKKA; // 0xF8
-		::UnityEngine::Transform* KDEFDNMADNL; // 0x100
-		::UnityEngine::UI::Image* NIKCLEKHJCN; // 0x108
-		::UnityEngine::RectTransform* JGHCIANLNMI; // 0x110
-		::UnityEngine::Transform* NBJMNJJMDGO; // 0x118
-		::UnityEngine::Transform* OCOFJIANGLF; // 0x120
-		::UnityEngine::CanvasGroup* FDBLEIAGBBB; // 0x128
-		::UnityEngine::CanvasGroup* JCJBIIMCGCF; // 0x130
-		::UnityEngine::CanvasGroup* CJDHCDIEHPJ; // 0x138
-		::System::String* HCBJBNKKJHC; // 0x140
-		::UnityEngine::Transform* IHPHIBBCONP; // 0x148
-		::UnityEngine::Transform* KHFDABJNCDD; // 0x150
-		::UnityEngine::Transform* JMPECOICNCL; // 0x158
-		::UnityEngine::Transform* BJGBFLPBKNL; // 0x160
-		::UnityEngine::Transform* ODCAKBFKKDG; // 0x168
-		::UnityEngine::Transform* NLOIGEBPIGL; // 0x170
-		::RPG::GameCore::BattleLineupData* MFOCCKGNFAG; // 0x178
-		::UnityEngine::Transform* FCOMPKMEKBM; // 0x180
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x188
-		::UnityEngine::UI::Image* MNAAJCICILK; // 0x190
-		::UnityEngine::Transform* EIBKPDKAPIO; // 0x198
-		::UnityEngine::Transform* CMKGNBEOCGK; // 0x1A0
-		::UnityEngine::Transform* NFNCBIKIDDA; // 0x1A8
-		::UnityEngine::UI::Image* HHOEIEEFKPH; // 0x1B0
+		::UnityEngine::Transform* NBJMNJJMDGO; // 0x68
+		::UnityEngine::Transform* OEOIGMMNKKA; // 0x70
+		::UnityEngine::Transform* FOIGFOPJHEJ; // 0x78
+		::UnityEngine::Transform* JIOJNMALJDP; // 0x80
+		::RPG::GameCore::BattleLineupData* MFOCCKGNFAG; // 0x88
+		::UnityEngine::Transform* FDPFNIBKIGP; // 0x90
+		::UnityEngine::Transform* FGGMLHIPELM; // 0x98
+		::UnityEngine::Transform* EIBKPDKAPIO; // 0xA0
+		::UnityEngine::Transform* JIIACEOHNMD; // 0xA8
+		::UnityEngine::Transform* POIHIOHKFII; // 0xB0
+		::UnityEngine::Transform* DOBBFGICHEP; // 0xB8
+		::RPG::GameCore::CharacterDataComponent* GOKPGBDMOLC; // 0xC0
+		::UnityEngine::Transform* NFNCBIKIDDA; // 0xC8
+		::UnityEngine::Transform* EOCAAGOCCEA; // 0xD0
+		::UnityEngine::Transform* ODCAKBFKKDG; // 0xD8
+		::UnityEngine::Transform* IHPHIBBCONP; // 0xE0
+		::UnityEngine::CanvasGroup* CJDHCDIEHPJ; // 0xE8
+		::UnityEngine::Transform* LOMBINHJMKB; // 0xF0
+		::UnityEngine::Transform* OCOFJIANGLF; // 0xF8
+		::UnityEngine::Transform* JMPECOICNCL; // 0x100
+		::UnityEngine::UI::Image* FCBPPBCLCDA; // 0x108
+		::UnityEngine::Transform* JNEAJBKNKNH; // 0x110
+		::UnityEngine::Transform* CMKGNBEOCGK; // 0x118
+		::UnityEngine::Transform* KFGHLPMNDEP; // 0x120
+		::UnityEngine::Transform* GKCILCKOLNP; // 0x128
+		::UnityEngine::UI::Image* MNAAJCICILK; // 0x130
+		::UnityEngine::Transform* KHFDABJNCDD; // 0x138
+		::UnityEngine::Transform* KDEFDNMADNL; // 0x140
+		::UnityEngine::Transform* PHJICNHIAHK; // 0x148
+		::UnityEngine::Transform* JIADNAOBHDD; // 0x150
+		::RPG::GameCore::GameEntity* KAKEIDJDNHJ; // 0x158
+		::UnityEngine::Transform* LNIBFAJLFLN; // 0x160
+		::UnityEngine::Transform* FHNOLNNMLCD; // 0x168
+		::UnityEngine::Transform* FCOMPKMEKBM; // 0x170
+		::UnityEngine::CanvasGroup* JCJBIIMCGCF; // 0x178
+		::UnityEngine::Transform* JFPFDGHPHDG; // 0x180
+		::UnityEngine::RectTransform* ANPPHCFNPNF; // 0x188
+		::System::String* HCBJBNKKJHC; // 0x190
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x198
+		::UnityEngine::Transform* NAHIKFMKDHJ; // 0x1A0
+		::UnityEngine::Transform* BJGBFLPBKNL; // 0x1A8
+		::UnityEngine::RectTransform* JGHCIANLNMI; // 0x1B0
 		::UnityEngine::Transform* LCBOMLKLFIG; // 0x1B8
-		::UnityEngine::Transform* KFGHLPMNDEP; // 0x1C0
-		::UnityEngine::Transform* FGGMLHIPELM; // 0x1C8
-		::UnityEngine::Transform* EOCAAGOCCEA; // 0x1D0
-		::UnityEngine::Transform* LNIBFAJLFLN; // 0x1D8
-		::UnityEngine::RectTransform* ANPPHCFNPNF; // 0x1E0
-		::UnityEngine::Transform* DOBBFGICHEP; // 0x1E8
-		::UnityEngine::CanvasGroup* JMMPMMOEANP; // 0x1F0
-		::GJPBCNIIEOB_Mode BHJDJDPLCLP; // 0x1F8
-		::System::Single CMKOAALCKAO; // 0x1FC
+		::UnityEngine::Transform* NLOIGEBPIGL; // 0x1C0
+		::UnityEngine::Transform* KFDOJBDFGMM; // 0x1C8
+		::UnityEngine::CanvasGroup* FDBLEIAGBBB; // 0x1D0
+		::UnityEngine::UI::Image* HHOEIEEFKPH; // 0x1D8
+		::UnityEngine::CanvasGroup* JMMPMMOEANP; // 0x1E0
+		::UnityEngine::Transform* GHKGMEOGPOM; // 0x1E8
+		::UnityEngine::Transform* BDIEBPHIBNG; // 0x1F0
+		::UnityEngine::UI::Image* NIKCLEKHJCN; // 0x1F8
+		::GJPBCNIIEOB_Mode BHJDJDPLCLP; // 0x200
+		::System::Single CMKOAALCKAO; // 0x204
 		// static const ::System::String* FOHFALFBMAP; // 0x0
 		// static const ::System::Object PCKKCHDMGEF; // 0x0
 		::System::Void _ctor()
@@ -243,6 +244,11 @@ inline static constexpr unsigned int OBOEBAGLNDH_TypeDefinitionIndex = 73238;
 		::System::Void AutoRemoveCallback()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OBOEBAGLNDH_AUTOREMOVECALLBACK_OFFSET))(this);
+		}
+
+		::System::Boolean get_HasTick()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + OBOEBAGLNDH_GET_HASTICK_OFFSET))(this);
 		}
 
 	};

@@ -5,16 +5,16 @@ class JBDOALOEMAB;
 class KAKADGHNMFK;
 namespace RPG::GameCore { class ChimeraDuelMasterSelectorConfig; }
 
-#define JBDOALOEMAB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A1D80)
-#define JBDOALOEMAB___C__DISPLAYCLASS6_0___SELECTENTITIES_B__0_OFFSET UNITYSDK_OFFSET(0xB8A1F70)
+#define JBDOALOEMAB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBF76C10)
+#define JBDOALOEMAB___C__DISPLAYCLASS6_0___SELECTENTITIES_B__0_OFFSET UNITYSDK_OFFSET(0xBF76E00)
 
-inline static constexpr unsigned int JBDOALOEMAB___c__DisplayClass6_0_TypeDefinitionIndex = 80373;
+inline static constexpr unsigned int JBDOALOEMAB___c__DisplayClass6_0_TypeDefinitionIndex = 81954;
 
 	class JBDOALOEMAB___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::JBDOALOEMAB* __4__this; // 0x10
-		::RPG::GameCore::ChimeraDuelMasterSelectorConfig* masterConfig; // 0x18
+		::RPG::GameCore::ChimeraDuelMasterSelectorConfig* masterConfig; // 0x10
+		::JBDOALOEMAB* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JBDOALOEMAB___C__DISPLAYCLASS6_0_CTOR_OFFSET))(this);

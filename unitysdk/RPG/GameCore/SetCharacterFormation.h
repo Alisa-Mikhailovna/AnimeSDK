@@ -10,13 +10,13 @@ namespace RPG::GameCore { class SetCharacterFormation; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETCHARACTERFORMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECACBB0)
-#define RPG_GAMECORE_SETCHARACTERFORMATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECACC20)
-#define RPG_GAMECORE_SETCHARACTERFORMATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECACB10)
+#define RPG_GAMECORE_SETCHARACTERFORMATION_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB541D0)
+#define RPG_GAMECORE_SETCHARACTERFORMATION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB54240)
+#define RPG_GAMECORE_SETCHARACTERFORMATION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB54130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetCharacterFormation_TypeDefinitionIndex = 23065;
+	inline static constexpr unsigned int SetCharacterFormation_TypeDefinitionIndex = 23713;
 
 	class SetCharacterFormation : public ::RPG::GameCore::TaskConfig
 	{
@@ -29,13 +29,15 @@ namespace RPG::GameCore
 		::RPG::MVector3 FixedPos; // 0x28
 		::System::Single FixedYawAngle; // 0x34
 		::RPG::GameCore::DynamicFloat* TeamFormationIndex; // 0x38
-		::System::String* AnchorAreaPath; // 0x40
-		::System::String* AnchorName; // 0x48
-		::RPG::GameCore::TargetEvaluator* FollowTarget; // 0x50
-		::RPG::MVector3 FollowOffset; // 0x58
-		::System::Single FollowAngleOffset; // 0x64
-		::RPG::GameCore::CharacterFollowOffsetMode FollowOffsetMode; // 0x68
-		::System::Boolean DelyRefresh; // 0x6C
+		::System::Boolean UseCacheFormationIndex; // 0x40
+		::System::Byte _padding1[0x7];
+		::System::String* AnchorAreaPath; // 0x48
+		::System::String* AnchorName; // 0x50
+		::RPG::GameCore::TargetEvaluator* FollowTarget; // 0x58
+		::RPG::MVector3 FollowOffset; // 0x60
+		::System::Single FollowAngleOffset; // 0x6C
+		::RPG::GameCore::CharacterFollowOffsetMode FollowOffsetMode; // 0x70
+		::System::Boolean DelyRefresh; // 0x74
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SETCHARACTERFORMATION_CTOR_OFFSET))(this);

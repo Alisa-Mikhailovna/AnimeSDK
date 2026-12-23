@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_HeightFieldSampling_TypeDefinitionIndex = 41458;
+	inline static constexpr unsigned int HAPI_HeightFieldSampling_TypeDefinitionIndex = 42116;
 
 	enum class HAPI_HeightFieldSampling : ::System::Int32
 	{

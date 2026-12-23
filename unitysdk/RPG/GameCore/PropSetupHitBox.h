@@ -7,13 +7,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPSETUPHITBOX_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6D9B0)
-#define RPG_GAMECORE_PROPSETUPHITBOX_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB6D9E0)
-#define RPG_GAMECORE_PROPSETUPHITBOX_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6D960)
+#define RPG_GAMECORE_PROPSETUPHITBOX_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA45700)
+#define RPG_GAMECORE_PROPSETUPHITBOX_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA45730)
+#define RPG_GAMECORE_PROPSETUPHITBOX_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA456B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSetupHitBox_TypeDefinitionIndex = 20727;
+	inline static constexpr unsigned int PropSetupHitBox_TypeDefinitionIndex = 21374;
 
 	class PropSetupHitBox : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfSelectEventTalk; }
 
-#define RPG_GAMECORE_ELFSELECTEVENTTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8760D0)
-#define RPG_GAMECORE_ELFSELECTEVENTTALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E875F70)
+#define RPG_GAMECORE_ELFSELECTEVENTTALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70B260)
+#define RPG_GAMECORE_ELFSELECTEVENTTALK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F70B100)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfSelectEventTalk_TypeDefinitionIndex = 18654;
+	inline static constexpr unsigned int ElfSelectEventTalk_TypeDefinitionIndex = 19274;
 
 	class ElfSelectEventTalk : public ::RPG::GameCore::JsonConfig
 	{

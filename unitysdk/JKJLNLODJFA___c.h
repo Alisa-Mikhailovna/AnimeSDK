@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define JKJLNLODJFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8841F0)
-#define JKJLNLODJFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D884230)
-#define JKJLNLODJFA___C___UPDATEPREVIEW_SKILL_B__13_0_OFFSET UNITYSDK_OFFSET(0x1D884240)
+#define JKJLNLODJFA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6C75E0)
+#define JKJLNLODJFA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6C7620)
+#define JKJLNLODJFA___C___UPDATEPREVIEW_SKILL_B__13_0_OFFSET UNITYSDK_OFFSET(0x1E6C7630)
 
-inline static constexpr unsigned int JKJLNLODJFA___c_TypeDefinitionIndex = 37429;
+inline static constexpr unsigned int JKJLNLODJFA___c_TypeDefinitionIndex = 38089;
 
 	class JKJLNLODJFA___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>** StaticGet___9__13_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71150);
+			return (::System::Func_2<::System::UInt32, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x601A0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71158);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x601A8);
 		}
 
 		static ::System::Void _cctor()

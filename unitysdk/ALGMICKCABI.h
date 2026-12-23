@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ALGMICKCABI_TypeDefinitionIndex = 32922;
+inline static constexpr unsigned int ALGMICKCABI_TypeDefinitionIndex = 33680;
 
 	enum class ALGMICKCABI : ::System::Int32
 	{

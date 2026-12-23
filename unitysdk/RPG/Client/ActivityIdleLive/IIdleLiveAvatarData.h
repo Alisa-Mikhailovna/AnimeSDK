@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int IIdleLiveAvatarData_TypeDefinitionIndex = 77399;
+	inline static constexpr unsigned int IIdleLiveAvatarData_TypeDefinitionIndex = 78643;
 
 	class IIdleLiveAvatarData
 	{

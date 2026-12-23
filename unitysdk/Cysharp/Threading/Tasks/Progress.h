@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int Progress_TypeDefinitionIndex = 39144;
+	inline static constexpr unsigned int Progress_TypeDefinitionIndex = 39803;
 
 	class Progress : public ::System::Object
 	{

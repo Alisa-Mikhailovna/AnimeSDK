@@ -6,10 +6,10 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class NewFireProjectile; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBHJMBEHEHB_CTOR_OFFSET UNITYSDK_OFFSET(0xEB84420)
-#define DBHJMBEHEHB_KAMBFDCONPJ_OFFSET UNITYSDK_OFFSET(0xEB84440)
+#define DBHJMBEHEHB_CTOR_OFFSET UNITYSDK_OFFSET(0xF5D54A0)
+#define DBHJMBEHEHB_KAMBFDCONPJ_OFFSET UNITYSDK_OFFSET(0xF5D54C0)
 
-inline static constexpr unsigned int DBHJMBEHEHB_TypeDefinitionIndex = 56413;
+inline static constexpr unsigned int DBHJMBEHEHB_TypeDefinitionIndex = 57542;
 
 	class DBHJMBEHEHB : public ::BBPFGANJMPN
 	{

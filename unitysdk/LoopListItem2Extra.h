@@ -4,10 +4,10 @@
 namespace UnityEngine { class CanvasGroup; }
 namespace UnityEngine { class GameObject; }
 
-#define LOOPLISTITEM2EXTRA_AWAKE_OFFSET UNITYSDK_OFFSET(0xC09E750)
-#define LOOPLISTITEM2EXTRA_CTOR_OFFSET UNITYSDK_OFFSET(0xC09E810)
+#define LOOPLISTITEM2EXTRA_AWAKE_OFFSET UNITYSDK_OFFSET(0xC8552D0)
+#define LOOPLISTITEM2EXTRA_CTOR_OFFSET UNITYSDK_OFFSET(0xC855390)
 
-inline static constexpr unsigned int LoopListItem2Extra_TypeDefinitionIndex = 48656;
+inline static constexpr unsigned int LoopListItem2Extra_TypeDefinitionIndex = 49502;
 
 	class LoopListItem2Extra : public ::UnityEngine::MonoBehaviour
 	{

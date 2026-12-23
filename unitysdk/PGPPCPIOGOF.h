@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/BaseRedDotFilter.h"
 
-#define PGPPCPIOGOF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB202D0)
+#define PGPPCPIOGOF_CTOR_OFFSET UNITYSDK_OFFSET(0xD377740)
 
-inline static constexpr unsigned int PGPPCPIOGOF_TypeDefinitionIndex = 65707;
+inline static constexpr unsigned int PGPPCPIOGOF_TypeDefinitionIndex = 66895;
 
 	class PGPPCPIOGOF : public ::RPG::Client::BaseRedDotFilter
 	{

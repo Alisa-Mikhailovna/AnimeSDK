@@ -4,18 +4,18 @@
 class PLHPJCKDEDI;
 namespace System { class Object; }
 
-#define PLHPJCKDEDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F252730)
-#define PLHPJCKDEDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F252770)
-#define PLHPJCKDEDI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F252780)
+#define PLHPJCKDEDI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2011B4D0)
+#define PLHPJCKDEDI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2011B510)
+#define PLHPJCKDEDI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x2011B520)
 
-inline static constexpr unsigned int PLHPJCKDEDI___c_TypeDefinitionIndex = 29335;
+inline static constexpr unsigned int PLHPJCKDEDI___c_TypeDefinitionIndex = 30095;
 
 	class PLHPJCKDEDI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D130);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x24580);
 		}
 
 		static ::System::Void _cctor()

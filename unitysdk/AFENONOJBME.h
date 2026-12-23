@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleAddSkillLog; }
 
-#define AFENONOJBME_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9FAD30)
-#define AFENONOJBME_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1D9FAD40)
+#define AFENONOJBME_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83ECC0)
+#define AFENONOJBME_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E83ECD0)
 
-inline static constexpr unsigned int AFENONOJBME_TypeDefinitionIndex = 44112;
+inline static constexpr unsigned int AFENONOJBME_TypeDefinitionIndex = 44770;
 
 	class AFENONOJBME : public ::BKABEBEPPJK
 	{

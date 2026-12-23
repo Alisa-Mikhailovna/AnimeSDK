@@ -6,18 +6,18 @@ class OFKKIMABHJD;
 namespace RPG::Client { class UIController; }
 namespace System { class Object; }
 
-#define LMFLBGKCGFD_AHEEAFKFALM_OFFSET UNITYSDK_OFFSET(0xC01D1A0)
-#define LMFLBGKCGFD_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xC01D040)
-#define LMFLBGKCGFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC01D030)
-#define LMFLBGKCGFD_OHINFDICPFI_OFFSET UNITYSDK_OFFSET(0xC01D280)
+#define LMFLBGKCGFD_AHEEAFKFALM_OFFSET UNITYSDK_OFFSET(0xC789970)
+#define LMFLBGKCGFD_CLJEBKODGHK_OFFSET UNITYSDK_OFFSET(0xC789810)
+#define LMFLBGKCGFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC789800)
+#define LMFLBGKCGFD_OHINFDICPFI_OFFSET UNITYSDK_OFFSET(0xC789A50)
 
-inline static constexpr unsigned int LMFLBGKCGFD_TypeDefinitionIndex = 65492;
+inline static constexpr unsigned int LMFLBGKCGFD_TypeDefinitionIndex = 66680;
 
 	class LMFLBGKCGFD : public ::BMPICAPOOFD
 	{
 	public:
-		::RPG::Client::UIController* NJGMENOFECG; // 0x18
-		::RPG::Client::UIController* FAJFHDCOEGE; // 0x20
+		::RPG::Client::UIController* FAJFHDCOEGE; // 0x18
+		::RPG::Client::UIController* NJGMENOFECG; // 0x20
 		::System::Void _ctor(::OFKKIMABHJD* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::OFKKIMABHJD*))((::PBYTE)hIl2Cpp + LMFLBGKCGFD_CTOR_OFFSET))(this, a1);

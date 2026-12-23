@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define BIPLDMJCFMH_CTOR_1_OFFSET UNITYSDK_OFFSET(0xBE59180)
-#define BIPLDMJCFMH_CTOR_OFFSET UNITYSDK_OFFSET(0xBE59170)
+#define BIPLDMJCFMH_CTOR_1_OFFSET UNITYSDK_OFFSET(0xC5706B0)
+#define BIPLDMJCFMH_CTOR_OFFSET UNITYSDK_OFFSET(0xC5706A0)
 
-inline static constexpr unsigned int BIPLDMJCFMH_TypeDefinitionIndex = 53166;
+inline static constexpr unsigned int BIPLDMJCFMH_TypeDefinitionIndex = 54278;
 
 	class BIPLDMJCFMH : public ::System::Attribute
 	{

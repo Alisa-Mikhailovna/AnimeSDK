@@ -4,18 +4,18 @@
 class FNGKJFAMKLI;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define JMGKOCCHEFG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA8FAE0)
-#define JMGKOCCHEFG_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBA8FEF0)
-#define JMGKOCCHEFG_IFKJNDBNBLM_OFFSET UNITYSDK_OFFSET(0xBA90030)
-#define JMGKOCCHEFG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xBA8FF80)
+#define JMGKOCCHEFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC180370)
+#define JMGKOCCHEFG_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xC180780)
+#define JMGKOCCHEFG_IFKJNDBNBLM_OFFSET UNITYSDK_OFFSET(0xC1808C0)
+#define JMGKOCCHEFG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xC180810)
 
-inline static constexpr unsigned int JMGKOCCHEFG_TypeDefinitionIndex = 64797;
+inline static constexpr unsigned int JMGKOCCHEFG_TypeDefinitionIndex = 65981;
 
 	class JMGKOCCHEFG : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::FNGKJFAMKLI*>* DPHNABJHCFI; // 0x10
-		::FNGKJFAMKLI* DPFOPINNHLI; // 0x18
+		::FNGKJFAMKLI* DPFOPINNHLI; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::FNGKJFAMKLI*>* DPHNABJHCFI; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JMGKOCCHEFG_CTOR_OFFSET))(this);

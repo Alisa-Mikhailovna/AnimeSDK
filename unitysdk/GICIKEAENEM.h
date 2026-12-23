@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RestoreTeamFormationSnapshot; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GICIKEAENEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1696BBA0)
-#define GICIKEAENEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1696BBD0)
+#define GICIKEAENEM_CTOR_OFFSET UNITYSDK_OFFSET(0x174C4630)
+#define GICIKEAENEM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174C4660)
 
-inline static constexpr unsigned int GICIKEAENEM_TypeDefinitionIndex = 57605;
+inline static constexpr unsigned int GICIKEAENEM_TypeDefinitionIndex = 58736;
 
 	class GICIKEAENEM
 	{

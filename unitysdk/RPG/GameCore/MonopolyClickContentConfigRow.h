@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyClickContentConfigRow; }
 
-#define RPG_GAMECORE_MONOPOLYCLICKCONTENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB76D0)
-#define RPG_GAMECORE_MONOPOLYCLICKCONTENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAB75B0)
+#define RPG_GAMECORE_MONOPOLYCLICKCONTENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F961C80)
+#define RPG_GAMECORE_MONOPOLYCLICKCONTENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F961B60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyClickContentConfigRow_TypeDefinitionIndex = 12092;
+	inline static constexpr unsigned int MonopolyClickContentConfigRow_TypeDefinitionIndex = 12455;
 
 	class MonopolyClickContentConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ClickNum; // 0x10
-		::System::UInt32 ID; // 0x14
+		::System::UInt32 ID; // 0x10
+		::System::UInt32 ClickNum; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MONOPOLYCLICKCONTENTCONFIGROW_CTOR_OFFSET))(this);

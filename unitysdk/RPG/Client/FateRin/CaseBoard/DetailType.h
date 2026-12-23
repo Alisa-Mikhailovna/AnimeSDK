@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::CaseBoard
 {
-	inline static constexpr unsigned int DetailType_TypeDefinitionIndex = 83575;
+	inline static constexpr unsigned int DetailType_TypeDefinitionIndex = 85502;
 
 	enum class DetailType : ::System::Int32
 	{

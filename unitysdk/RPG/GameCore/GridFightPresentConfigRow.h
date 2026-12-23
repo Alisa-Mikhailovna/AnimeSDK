@@ -6,22 +6,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightPresentConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTPRESENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E94BE30)
-#define RPG_GAMECORE_GRIDFIGHTPRESENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E94BB90)
+#define RPG_GAMECORE_GRIDFIGHTPRESENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DC0A0)
+#define RPG_GAMECORE_GRIDFIGHTPRESENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7DBE00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPresentConfigRow_TypeDefinitionIndex = 13499;
+	inline static constexpr unsigned int GridFightPresentConfigRow_TypeDefinitionIndex = 13865;
 
 	class GridFightPresentConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GridFightPresentShortenType ShortenType; // 0x10
+		::RPG::Client::TextID PresentName; // 0x10
+		::System::UInt32 ID; // 0x20
+		::System::UInt32 BonusID; // 0x24
+		::RPG::GameCore::GridFightPresentShortenType ShortenType; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID PresentDesc; // 0x18
-		::System::UInt32 BonusID; // 0x28
-		::System::UInt32 ID; // 0x2C
-		::RPG::Client::TextID PresentName; // 0x30
+		::RPG::Client::TextID PresentDesc; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTPRESENTCONFIGROW_CTOR_OFFSET))(this);

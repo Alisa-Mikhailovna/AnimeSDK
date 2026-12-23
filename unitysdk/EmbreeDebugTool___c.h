@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define EMBREEDEBUGTOOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB57EFA0)
-#define EMBREEDEBUGTOOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB57EFE0)
-#define EMBREEDEBUGTOOL___C__CASTRAYGRID_B__19_0_OFFSET UNITYSDK_OFFSET(0xB57EFF0)
+#define EMBREEDEBUGTOOL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8B6000)
+#define EMBREEDEBUGTOOL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB8B6040)
+#define EMBREEDEBUGTOOL___C__CASTRAYGRID_B__19_0_OFFSET UNITYSDK_OFFSET(0xB8B6050)
 
-inline static constexpr unsigned int EmbreeDebugTool___c_TypeDefinitionIndex = 46948;
+inline static constexpr unsigned int EmbreeDebugTool___c_TypeDefinitionIndex = 47776;
 
 	class EmbreeDebugTool___c : public ::System::Object
 	{
 	public:
 		static ::System::Predicate_1<::System::Object*>** StaticGet___9__19_0()
 		{
-			return (::System::Predicate_1<::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14A60);
+			return (::System::Predicate_1<::System::Object*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63470);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x14A68);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63478);
 		}
 
 		static ::System::Void _cctor()

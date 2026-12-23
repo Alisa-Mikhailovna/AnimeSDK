@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RandomTaskOdds; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_RANDOMTASKODDS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB852C0)
-#define RPG_GAMECORE_RANDOMTASKODDS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB85170)
+#define RPG_GAMECORE_RANDOMTASKODDS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5D130)
+#define RPG_GAMECORE_RANDOMTASKODDS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA5CFE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RandomTaskOdds_TypeDefinitionIndex = 21621;
+	inline static constexpr unsigned int RandomTaskOdds_TypeDefinitionIndex = 22268;
 
 	class RandomTaskOdds : public ::RPG::GameCore::JsonConfig
 	{

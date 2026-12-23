@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightOneWeightConfig; }
 
-#define RPG_GAMECORE_GRIDFIGHTONEWEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E946700)
-#define RPG_GAMECORE_GRIDFIGHTONEWEIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9465E0)
+#define RPG_GAMECORE_GRIDFIGHTONEWEIGHTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7D6970)
+#define RPG_GAMECORE_GRIDFIGHTONEWEIGHTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7D6850)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightOneWeightConfig_TypeDefinitionIndex = 10568;
+	inline static constexpr unsigned int GridFightOneWeightConfig_TypeDefinitionIndex = 10859;
 
 	class GridFightOneWeightConfig : public ::RPG::GameCore::JsonConfig
 	{

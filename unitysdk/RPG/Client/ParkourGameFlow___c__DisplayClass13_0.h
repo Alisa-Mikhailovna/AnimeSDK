@@ -4,12 +4,12 @@
 namespace RPG::Client { class ParkourGameFlow; }
 namespace RPG::Client::Promises { class Promise; }
 
-#define RPG_CLIENT_PARKOURGAMEFLOW___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D34F0)
-#define RPG_CLIENT_PARKOURGAMEFLOW___C__DISPLAYCLASS13_0__ONENTERED_B__0_OFFSET UNITYSDK_OFFSET(0xE4D5A60)
+#define RPG_CLIENT_PARKOURGAMEFLOW___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE8A280)
+#define RPG_CLIENT_PARKOURGAMEFLOW___C__DISPLAYCLASS13_0__ONENTERED_B__0_OFFSET UNITYSDK_OFFSET(0xEE8C7E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParkourGameFlow___c__DisplayClass13_0_TypeDefinitionIndex = 63247;
+	inline static constexpr unsigned int ParkourGameFlow___c__DisplayClass13_0_TypeDefinitionIndex = 64425;
 
 	class ParkourGameFlow___c__DisplayClass13_0 : public ::System::Object
 	{

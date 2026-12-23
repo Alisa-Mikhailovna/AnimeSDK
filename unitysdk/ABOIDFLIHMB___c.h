@@ -4,18 +4,18 @@
 class ABOIDFLIHMB;
 namespace System { class Object; }
 
-#define ABOIDFLIHMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFD5D40)
-#define ABOIDFLIHMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFD5D80)
-#define ABOIDFLIHMB___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1EFD5D90)
+#define ABOIDFLIHMB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE7E5E0)
+#define ABOIDFLIHMB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE7E620)
+#define ABOIDFLIHMB___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FE7E630)
 
-inline static constexpr unsigned int ABOIDFLIHMB___c_TypeDefinitionIndex = 27146;
+inline static constexpr unsigned int ABOIDFLIHMB___c_TypeDefinitionIndex = 27864;
 
 	class ABOIDFLIHMB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x350E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21F90);
 		}
 
 		static ::System::Void _cctor()

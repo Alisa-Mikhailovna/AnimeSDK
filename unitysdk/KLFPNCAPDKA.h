@@ -3,10 +3,10 @@
 class NPCJAJABFIB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define KLFPNCAPDKA_CTOR_OFFSET UNITYSDK_OFFSET(0xBD70DB0)
-#define KLFPNCAPDKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD70DE0)
+#define KLFPNCAPDKA_CTOR_OFFSET UNITYSDK_OFFSET(0xC473D50)
+#define KLFPNCAPDKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC473D80)
 
-inline static constexpr unsigned int KLFPNCAPDKA_TypeDefinitionIndex = 54501;
+inline static constexpr unsigned int KLFPNCAPDKA_TypeDefinitionIndex = 55630;
 
 	class KLFPNCAPDKA
 	{

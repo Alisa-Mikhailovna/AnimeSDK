@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class DMOJAEDFBID;
 
-#define DMOJAEDFBID___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x106426C0)
-#define DMOJAEDFBID___C__DISPLAYCLASS47_0___TRYHIGHTLIGHTBUFFPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x106469F0)
+#define DMOJAEDFBID___C__DISPLAYCLASS47_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11CCD0C0)
+#define DMOJAEDFBID___C__DISPLAYCLASS47_0___TRYHIGHTLIGHTBUFFPANEL_B__0_OFFSET UNITYSDK_OFFSET(0x11CD1450)
 
-inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass47_0_TypeDefinitionIndex = 73295;
+inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass47_0_TypeDefinitionIndex = 74506;
 
 	class DMOJAEDFBID___c__DisplayClass47_0 : public ::System::Object
 	{

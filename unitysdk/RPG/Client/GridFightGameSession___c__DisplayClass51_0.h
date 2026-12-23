@@ -4,12 +4,12 @@
 namespace RPG::Client { class GridFightRole; }
 namespace RPG::Client { class RoleStarChangeData; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS51_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB4EF60)
-#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS51_0___ADDROLEIDCHANGEDROLETOBATTLECHANGEEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xDB506E0)
+#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS51_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D90E0)
+#define RPG_CLIENT_GRIDFIGHTGAMESESSION___C__DISPLAYCLASS51_0___ADDROLEIDCHANGEDROLETOBATTLECHANGEEVENT_B__0_OFFSET UNITYSDK_OFFSET(0xE4DA8D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameSession___c__DisplayClass51_0_TypeDefinitionIndex = 66417;
+	inline static constexpr unsigned int GridFightGameSession___c__DisplayClass51_0_TypeDefinitionIndex = 67606;
 
 	class GridFightGameSession___c__DisplayClass51_0 : public ::System::Object
 	{

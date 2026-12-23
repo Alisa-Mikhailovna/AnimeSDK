@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class AkRoom;
 
-#define AKROOM_PRIORITYLIST_COMPAREBYPRIORITY_COMPARE_OFFSET UNITYSDK_OFFSET(0x2086A3B0)
-#define AKROOM_PRIORITYLIST_COMPAREBYPRIORITY_CTOR_OFFSET UNITYSDK_OFFSET(0x2086A3A0)
+#define AKROOM_PRIORITYLIST_COMPAREBYPRIORITY_COMPARE_OFFSET UNITYSDK_OFFSET(0x21761020)
+#define AKROOM_PRIORITYLIST_COMPAREBYPRIORITY_CTOR_OFFSET UNITYSDK_OFFSET(0x21761010)
 
-inline static constexpr unsigned int AkRoom_PriorityList_CompareByPriority_TypeDefinitionIndex = 46020;
+inline static constexpr unsigned int AkRoom_PriorityList_CompareByPriority_TypeDefinitionIndex = 46848;
 
 	class AkRoom_PriorityList_CompareByPriority : public ::System::Object
 	{

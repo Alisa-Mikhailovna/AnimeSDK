@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SwitchMascotSetPickupCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJDLGGEGFHM_CTOR_OFFSET UNITYSDK_OFFSET(0xBA24280)
-#define JJDLGGEGFHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA242B0)
+#define JJDLGGEGFHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC10CB30)
+#define JJDLGGEGFHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC10CB60)
 
-inline static constexpr unsigned int JJDLGGEGFHM_TypeDefinitionIndex = 60018;
+inline static constexpr unsigned int JJDLGGEGFHM_TypeDefinitionIndex = 61154;
 
 	class JJDLGGEGFHM
 	{

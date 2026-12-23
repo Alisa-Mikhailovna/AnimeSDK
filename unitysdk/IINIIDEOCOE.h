@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IINIIDEOCOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1741C4F0)
+#define IINIIDEOCOE_CTOR_OFFSET UNITYSDK_OFFSET(0xBDE4E00)
 
-inline static constexpr unsigned int IINIIDEOCOE_TypeDefinitionIndex = 83797;
+inline static constexpr unsigned int IINIIDEOCOE_TypeDefinitionIndex = 85724;
 
 	class IINIIDEOCOE : public ::System::Object
 	{

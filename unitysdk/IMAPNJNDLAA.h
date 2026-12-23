@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/PJPHDHBAADE.h"
 
-#define IMAPNJNDLAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1068E0)
+#define IMAPNJNDLAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF8F910)
 
-inline static constexpr unsigned int IMAPNJNDLAA_TypeDefinitionIndex = 25502;
+inline static constexpr unsigned int IMAPNJNDLAA_TypeDefinitionIndex = 26160;
 
 	class IMAPNJNDLAA : public ::PJPHDHBAADE
 	{

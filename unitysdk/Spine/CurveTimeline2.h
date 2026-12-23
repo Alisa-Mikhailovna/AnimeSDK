@@ -3,13 +3,13 @@
 #include "unitysdk/Spine/CurveTimeline.h"
 namespace System { class String; }
 
-#define SPINE_CURVETIMELINE2_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF51E40)
-#define SPINE_CURVETIMELINE2_GET_FRAMEENTRIES_OFFSET UNITYSDK_OFFSET(0x1FF51F60)
-#define SPINE_CURVETIMELINE2_SETFRAME_OFFSET UNITYSDK_OFFSET(0x1FF51F70)
+#define SPINE_CURVETIMELINE2_CTOR_OFFSET UNITYSDK_OFFSET(0x20E4C790)
+#define SPINE_CURVETIMELINE2_GET_FRAMEENTRIES_OFFSET UNITYSDK_OFFSET(0x20E4C8B0)
+#define SPINE_CURVETIMELINE2_SETFRAME_OFFSET UNITYSDK_OFFSET(0x20E4C8C0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int CurveTimeline2_TypeDefinitionIndex = 40531;
+	inline static constexpr unsigned int CurveTimeline2_TypeDefinitionIndex = 41190;
 
 	class CurveTimeline2 : public ::Spine::CurveTimeline
 	{

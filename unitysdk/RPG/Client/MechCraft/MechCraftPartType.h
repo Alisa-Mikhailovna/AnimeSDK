@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft
 {
-	inline static constexpr unsigned int MechCraftPartType_TypeDefinitionIndex = 42634;
+	inline static constexpr unsigned int MechCraftPartType_TypeDefinitionIndex = 43279;
 
 	enum class MechCraftPartType : ::System::Int32
 	{

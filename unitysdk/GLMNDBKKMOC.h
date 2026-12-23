@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class AdventureStackProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GLMNDBKKMOC_CTOR_OFFSET UNITYSDK_OFFSET(0x16A40060)
-#define GLMNDBKKMOC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16A40090)
-#define GLMNDBKKMOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16A400D0)
-#define GLMNDBKKMOC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16A40310)
-#define GLMNDBKKMOC_TICK_OFFSET UNITYSDK_OFFSET(0x16A40360)
+#define GLMNDBKKMOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1755CF00)
+#define GLMNDBKKMOC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1755CF30)
+#define GLMNDBKKMOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1755CF70)
+#define GLMNDBKKMOC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1755D1B0)
+#define GLMNDBKKMOC_TICK_OFFSET UNITYSDK_OFFSET(0x1755D200)
 
-inline static constexpr unsigned int GLMNDBKKMOC_TypeDefinitionIndex = 56004;
+inline static constexpr unsigned int GLMNDBKKMOC_TypeDefinitionIndex = 57133;
 
 	class GLMNDBKKMOC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::AdventureStackProperty* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::AdventureStackProperty* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::AdventureStackProperty* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::AdventureStackProperty*))((::PBYTE)hIl2Cpp + GLMNDBKKMOC_CTOR_OFFSET))(this, a1, a2);

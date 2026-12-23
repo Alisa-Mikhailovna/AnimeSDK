@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FourRotateVoxel
 {
-	inline static constexpr unsigned int InputSignalType_TypeDefinitionIndex = 44193;
+	inline static constexpr unsigned int InputSignalType_TypeDefinitionIndex = 44851;
 
 	enum class InputSignalType : ::System::Int32
 	{

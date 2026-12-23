@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::CakeRaceCore
 {
-	inline static constexpr unsigned int SparkleStatus_TypeDefinitionIndex = 38227;
+	inline static constexpr unsigned int SparkleStatus_TypeDefinitionIndex = 38887;
 
 	enum class SparkleStatus : ::System::Int32
 	{

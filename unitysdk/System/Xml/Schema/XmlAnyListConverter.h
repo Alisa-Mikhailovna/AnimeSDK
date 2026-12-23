@@ -7,9 +7,9 @@ namespace System::Xml { class IXmlNamespaceResolver; }
 namespace System::Xml::Schema { class XmlBaseConverter; }
 namespace System::Xml::Schema { class XmlValueConverter; }
 
-#define SYSTEM_XML_SCHEMA_XMLANYLISTCONVERTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20181440)
-#define SYSTEM_XML_SCHEMA_XMLANYLISTCONVERTER_CHANGETYPE_OFFSET UNITYSDK_OFFSET(0x20180B90)
-#define SYSTEM_XML_SCHEMA_XMLANYLISTCONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x20180A70)
+#define SYSTEM_XML_SCHEMA_XMLANYLISTCONVERTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2107C9F0)
+#define SYSTEM_XML_SCHEMA_XMLANYLISTCONVERTER_CHANGETYPE_OFFSET UNITYSDK_OFFSET(0x2107C140)
+#define SYSTEM_XML_SCHEMA_XMLANYLISTCONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x2107C020)
 
 namespace System::Xml::Schema
 {
@@ -18,14 +18,14 @@ namespace System::Xml::Schema
 	class XmlAnyListConverter : public ::System::Xml::Schema::XmlListConverter
 	{
 	public:
-		static ::System::Xml::Schema::XmlValueConverter** StaticGet_AnyAtomicList()
-		{
-			return (::System::Xml::Schema::XmlValueConverter**)UnitySDK::FromName("System.Xml.Schema", "XmlAnyListConverter")->GetStaticField(0x2ED70);
-		}
-
 		static ::System::Xml::Schema::XmlValueConverter** StaticGet_ItemList()
 		{
-			return (::System::Xml::Schema::XmlValueConverter**)UnitySDK::FromName("System.Xml.Schema", "XmlAnyListConverter")->GetStaticField(0x2ED78);
+			return (::System::Xml::Schema::XmlValueConverter**)UnitySDK::FromName("System.Xml.Schema", "XmlAnyListConverter")->GetStaticField(0x30580);
+		}
+
+		static ::System::Xml::Schema::XmlValueConverter** StaticGet_AnyAtomicList()
+		{
+			return (::System::Xml::Schema::XmlValueConverter**)UnitySDK::FromName("System.Xml.Schema", "XmlAnyListConverter")->GetStaticField(0x30588);
 		}
 
 		::System::Void _ctor(::System::Xml::Schema::XmlBaseConverter* a1)

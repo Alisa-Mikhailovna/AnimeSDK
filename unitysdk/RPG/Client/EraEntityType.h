@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EraEntityType_TypeDefinitionIndex = 75431;
+	inline static constexpr unsigned int EraEntityType_TypeDefinitionIndex = 76665;
 
 	enum class EraEntityType : ::System::Int32
 	{

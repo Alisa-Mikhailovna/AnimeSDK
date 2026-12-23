@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int POSMType_TypeDefinitionIndex = 38605;
+	inline static constexpr unsigned int POSMType_TypeDefinitionIndex = 39265;
 
 	enum class POSMType : ::System::Int32
 	{

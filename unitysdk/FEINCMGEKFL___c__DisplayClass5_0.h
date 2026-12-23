@@ -4,10 +4,10 @@
 class FEINCMGEKFL;
 class IFEABBJBIGK;
 
-#define FEINCMGEKFL___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1663D950)
-#define FEINCMGEKFL___C__DISPLAYCLASS5_0___STARTCHILD_B__0_OFFSET UNITYSDK_OFFSET(0x1663DCE0)
+#define FEINCMGEKFL___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17164690)
+#define FEINCMGEKFL___C__DISPLAYCLASS5_0___STARTCHILD_B__0_OFFSET UNITYSDK_OFFSET(0x17164A20)
 
-inline static constexpr unsigned int FEINCMGEKFL___c__DisplayClass5_0_TypeDefinitionIndex = 83634;
+inline static constexpr unsigned int FEINCMGEKFL___c__DisplayClass5_0_TypeDefinitionIndex = 85561;
 
 	class FEINCMGEKFL___c__DisplayClass5_0 : public ::System::Object
 	{

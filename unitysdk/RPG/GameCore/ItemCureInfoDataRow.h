@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ItemCureInfoDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ITEMCUREINFODATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D9280)
-#define RPG_GAMECORE_ITEMCUREINFODATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9D8FE0)
+#define RPG_GAMECORE_ITEMCUREINFODATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F882E50)
+#define RPG_GAMECORE_ITEMCUREINFODATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8826C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemCureInfoDataRow_TypeDefinitionIndex = 14036;
+	inline static constexpr unsigned int ItemCureInfoDataRow_TypeDefinitionIndex = 14402;
 
 	class ItemCureInfoDataRow : public ::System::Object
 	{
 	public:
 		::System::String* ImgPath; // 0x10
-		::RPG::Client::TextID CureInfoTitle; // 0x18
-		::RPG::Client::TextID CureInfoDesc; // 0x28
-		::System::UInt32 ID; // 0x38
-		::System::UInt32 PageID; // 0x3C
+		::RPG::Client::TextID CureInfoDesc; // 0x18
+		::System::UInt32 ID; // 0x28
+		::System::UInt32 PageID; // 0x2C
+		::RPG::Client::TextID CureInfoTitle; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ITEMCUREINFODATAROW_CTOR_OFFSET))(this);

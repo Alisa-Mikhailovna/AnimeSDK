@@ -4,18 +4,18 @@
 class CILKBJMGNGL;
 namespace System { class Object; }
 
-#define CILKBJMGNGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3A6820)
-#define CILKBJMGNGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3A6850)
-#define CILKBJMGNGL___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F3A6860)
+#define CILKBJMGNGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20273F20)
+#define CILKBJMGNGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20273F50)
+#define CILKBJMGNGL___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x20273F60)
 
-inline static constexpr unsigned int CILKBJMGNGL___c_TypeDefinitionIndex = 34467;
+inline static constexpr unsigned int CILKBJMGNGL___c_TypeDefinitionIndex = 35225;
 
 	class CILKBJMGNGL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x116E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5FA80);
 		}
 
 		static ::System::Void _cctor()

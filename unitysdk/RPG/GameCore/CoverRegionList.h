@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CoverRegionList; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COVERREGIONLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F28E0)
-#define RPG_GAMECORE_COVERREGIONLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F27F0)
+#define RPG_GAMECORE_COVERREGIONLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B2540)
+#define RPG_GAMECORE_COVERREGIONLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B2450)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CoverRegionList_TypeDefinitionIndex = 19409;
+	inline static constexpr unsigned int CoverRegionList_TypeDefinitionIndex = 20036;
 
 	class CoverRegionList : public ::RPG::GameCore::JsonConfig
 	{

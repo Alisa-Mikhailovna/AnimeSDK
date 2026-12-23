@@ -5,11 +5,11 @@ namespace RPG::GameCore { class ModifySpecialSP; }
 namespace RPG::GameCore { class SkillData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGAFIFAHKFL_ANAGAHONMKO_OFFSET UNITYSDK_OFFSET(0xBAFDF70)
-#define BGAFIFAHKFL_CTOR_OFFSET UNITYSDK_OFFSET(0xBAFD570)
-#define BGAFIFAHKFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAFD5A0)
+#define BGAFIFAHKFL_ANAGAHONMKO_OFFSET UNITYSDK_OFFSET(0xC20B990)
+#define BGAFIFAHKFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC20AF90)
+#define BGAFIFAHKFL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC20AFC0)
 
-inline static constexpr unsigned int BGAFIFAHKFL_TypeDefinitionIndex = 56398;
+inline static constexpr unsigned int BGAFIFAHKFL_TypeDefinitionIndex = 57527;
 
 	class BGAFIFAHKFL
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AudioBookDataRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AUDIOBOOKDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E625970)
-#define RPG_GAMECORE_AUDIOBOOKDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E625400)
+#define RPG_GAMECORE_AUDIOBOOKDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C0360)
+#define RPG_GAMECORE_AUDIOBOOKDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4BFDF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AudioBookDataRow_TypeDefinitionIndex = 12981;
+	inline static constexpr unsigned int AudioBookDataRow_TypeDefinitionIndex = 13347;
 
 	class AudioBookDataRow : public ::System::Object
 	{

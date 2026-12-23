@@ -9,11 +9,11 @@ namespace System::Net { class ICredentialPolicy; }
 namespace System::Net { class ICredentials; }
 namespace System::Net { class WebRequest; }
 
-#define SYSTEM_NET_AUTHENTICATIONMANAGER_AUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x202CDF10)
-#define SYSTEM_NET_AUTHENTICATIONMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x202CF460)
-#define SYSTEM_NET_AUTHENTICATIONMANAGER_DOAUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x202CE010)
-#define SYSTEM_NET_AUTHENTICATIONMANAGER_ENSUREMODULES_OFFSET UNITYSDK_OFFSET(0x202CDB60)
-#define SYSTEM_NET_AUTHENTICATIONMANAGER_PREAUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x202CEA20)
+#define SYSTEM_NET_AUTHENTICATIONMANAGER_AUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x211C8EF0)
+#define SYSTEM_NET_AUTHENTICATIONMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x211CA440)
+#define SYSTEM_NET_AUTHENTICATIONMANAGER_DOAUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x211C8FF0)
+#define SYSTEM_NET_AUTHENTICATIONMANAGER_ENSUREMODULES_OFFSET UNITYSDK_OFFSET(0x211C8B40)
+#define SYSTEM_NET_AUTHENTICATIONMANAGER_PREAUTHENTICATE_OFFSET UNITYSDK_OFFSET(0x211C9A00)
 
 namespace System::Net
 {
@@ -22,19 +22,19 @@ namespace System::Net
 	class AuthenticationManager : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet_locker()
+		static ::System::Collections::ArrayList** StaticGet_modules()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Net", "AuthenticationManager")->GetStaticField(0x2DAE0);
+			return (::System::Collections::ArrayList**)UnitySDK::FromName("System.Net", "AuthenticationManager")->GetStaticField(0x40890);
 		}
 
 		static ::System::Net::ICredentialPolicy** StaticGet_credential_policy()
 		{
-			return (::System::Net::ICredentialPolicy**)UnitySDK::FromName("System.Net", "AuthenticationManager")->GetStaticField(0x2DAE8);
+			return (::System::Net::ICredentialPolicy**)UnitySDK::FromName("System.Net", "AuthenticationManager")->GetStaticField(0x40898);
 		}
 
-		static ::System::Collections::ArrayList** StaticGet_modules()
+		static ::System::Object** StaticGet_locker()
 		{
-			return (::System::Collections::ArrayList**)UnitySDK::FromName("System.Net", "AuthenticationManager")->GetStaticField(0x2DAF0);
+			return (::System::Object**)UnitySDK::FromName("System.Net", "AuthenticationManager")->GetStaticField(0x408A0);
 		}
 
 		static ::System::Void _cctor()

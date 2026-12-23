@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropSoundConfigOverrideConfig; }
 namespace RPG::GameCore { class PropSoundOverrideConfig; }
 
-#define RPG_GAMECORE_PROPSOUNDOVERRIDECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB70450)
-#define RPG_GAMECORE_PROPSOUNDOVERRIDECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB70390)
+#define RPG_GAMECORE_PROPSOUNDOVERRIDECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA481E0)
+#define RPG_GAMECORE_PROPSOUNDOVERRIDECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA48120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSoundOverrideConfig_TypeDefinitionIndex = 17728;
+	inline static constexpr unsigned int PropSoundOverrideConfig_TypeDefinitionIndex = 18348;
 
 	class PropSoundOverrideConfig : public ::RPG::GameCore::JsonConfig
 	{

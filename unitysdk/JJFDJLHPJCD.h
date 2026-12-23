@@ -5,17 +5,16 @@
 class FCOEMCEDLNL;
 class JJFDJLHPJCD;
 
-#define JJFDJLHPJCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2273B0)
-#define JJFDJLHPJCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E227230)
+#define JJFDJLHPJCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0B2CF0)
+#define JJFDJLHPJCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F0B2B70)
 
-inline static constexpr unsigned int JJFDJLHPJCD_TypeDefinitionIndex = 12969;
+inline static constexpr unsigned int JJFDJLHPJCD_TypeDefinitionIndex = 13335;
 
 	class JJFDJLHPJCD : public ::System::Object
 	{
 	public:
-		::System::UInt32 PHFMCACHFIJ; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID ONBFILEPHPC; // 0x18
+		::RPG::Client::TextID ONBFILEPHPC; // 0x10
+		::System::UInt32 PHFMCACHFIJ; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JJFDJLHPJCD_CTOR_OFFSET))(this);

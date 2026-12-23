@@ -7,7 +7,7 @@ namespace UnityEngine { class Component; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ComponentExtensions___c__28_1_TypeDefinitionIndex = 74856;
+	inline static constexpr unsigned int ComponentExtensions___c__28_1_TypeDefinitionIndex = 76082;
 
 	template <typename T>
 	class ComponentExtensions___c__28_1 : public ::System::Object

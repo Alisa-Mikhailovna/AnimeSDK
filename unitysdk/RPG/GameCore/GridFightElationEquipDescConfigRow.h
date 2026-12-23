@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightElationEquipDescConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTELATIONEQUIPDESCCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E937160)
-#define RPG_GAMECORE_GRIDFIGHTELATIONEQUIPDESCCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E936F80)
+#define RPG_GAMECORE_GRIDFIGHTELATIONEQUIPDESCCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C7330)
+#define RPG_GAMECORE_GRIDFIGHTELATIONEQUIPDESCCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C7150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightElationEquipDescConfigRow_TypeDefinitionIndex = 13545;
+	inline static constexpr unsigned int GridFightElationEquipDescConfigRow_TypeDefinitionIndex = 13911;
 
 	class GridFightElationEquipDescConfigRow : public ::System::Object
 	{

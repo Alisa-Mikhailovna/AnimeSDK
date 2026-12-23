@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareQuestGetReward; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NIJBCFPHMMD_CTOR_OFFSET UNITYSDK_OFFSET(0xC4D05C0)
-#define NIJBCFPHMMD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC4D05F0)
+#define NIJBCFPHMMD_CTOR_OFFSET UNITYSDK_OFFSET(0xCC7D490)
+#define NIJBCFPHMMD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC7D4C0)
 
-inline static constexpr unsigned int NIJBCFPHMMD_TypeDefinitionIndex = 54297;
+inline static constexpr unsigned int NIJBCFPHMMD_TypeDefinitionIndex = 55426;
 
 	class NIJBCFPHMMD
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerCommonActiveSkillAbility; }
 
-#define ELFCABIJPOM_CTOR_OFFSET UNITYSDK_OFFSET(0x16467330)
-#define ELFCABIJPOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16467360)
+#define ELFCABIJPOM_CTOR_OFFSET UNITYSDK_OFFSET(0x16F2A8A0)
+#define ELFCABIJPOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F2A8D0)
 
-inline static constexpr unsigned int ELFCABIJPOM_TypeDefinitionIndex = 56927;
+inline static constexpr unsigned int ELFCABIJPOM_TypeDefinitionIndex = 58056;
 
 	class ELFCABIJPOM
 	{

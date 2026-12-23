@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePropType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ONFDGCCECGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC84F790)
-#define ONFDGCCECGA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC84F7C0)
+#define ONFDGCCECGA_CTOR_OFFSET UNITYSDK_OFFSET(0xD053090)
+#define ONFDGCCECGA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0530C0)
 
-inline static constexpr unsigned int ONFDGCCECGA_TypeDefinitionIndex = 53695;
+inline static constexpr unsigned int ONFDGCCECGA_TypeDefinitionIndex = 54823;
 
 	class ONFDGCCECGA
 	{

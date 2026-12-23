@@ -8,13 +8,13 @@ namespace RPG::GameCore { class OptionTalkInfo; }
 namespace RPG::GameCore { class PredicateConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_OPTIONTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAFDAA0)
-#define RPG_GAMECORE_OPTIONTALKINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1EAFDAE0)
-#define RPG_GAMECORE_OPTIONTALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAFD770)
+#define RPG_GAMECORE_OPTIONTALKINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9A8090)
+#define RPG_GAMECORE_OPTIONTALKINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F9A80D0)
+#define RPG_GAMECORE_OPTIONTALKINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9A7D60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int OptionTalkInfo_TypeDefinitionIndex = 15635;
+	inline static constexpr unsigned int OptionTalkInfo_TypeDefinitionIndex = 16005;
 
 	class OptionTalkInfo : public ::RPG::GameCore::JsonConfig
 	{

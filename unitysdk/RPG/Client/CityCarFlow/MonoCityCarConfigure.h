@@ -10,12 +10,12 @@ namespace RPG::Client::CityCarFlow { class MonoCityCarIRI; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARCONFIGURE_CREATEMANAGER_OFFSET UNITYSDK_OFFSET(0xD4D6BD0)
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARCONFIGURE_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D6C40)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARCONFIGURE_CREATEMANAGER_OFFSET UNITYSDK_OFFSET(0xDE11EF0)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARCONFIGURE_CTOR_OFFSET UNITYSDK_OFFSET(0xDE11F80)
 
 namespace RPG::Client::CityCarFlow
 {
-	inline static constexpr unsigned int MonoCityCarConfigure_TypeDefinitionIndex = 85094;
+	inline static constexpr unsigned int MonoCityCarConfigure_TypeDefinitionIndex = 88453;
 
 	class MonoCityCarConfigure : public ::UnityEngine::MonoBehaviour
 	{

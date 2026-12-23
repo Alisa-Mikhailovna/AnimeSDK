@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FormulaType_TypeDefinitionIndex = 13992;
+	inline static constexpr unsigned int FormulaType_TypeDefinitionIndex = 14358;
 
 	enum class FormulaType : ::System::Int32
 	{

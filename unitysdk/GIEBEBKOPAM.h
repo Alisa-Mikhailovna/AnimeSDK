@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define GIEBEBKOPAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A7CF0)
-#define GIEBEBKOPAM_GET_PARAMETERNAME_OFFSET UNITYSDK_OFFSET(0x1D5A7D00)
+#define GIEBEBKOPAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E7040)
+#define GIEBEBKOPAM_GET_PARAMETERNAME_OFFSET UNITYSDK_OFFSET(0x1E3E7050)
 
-inline static constexpr unsigned int GIEBEBKOPAM_TypeDefinitionIndex = 5087;
+inline static constexpr unsigned int GIEBEBKOPAM_TypeDefinitionIndex = 5099;
 
 	class GIEBEBKOPAM : public ::System::Attribute
 	{

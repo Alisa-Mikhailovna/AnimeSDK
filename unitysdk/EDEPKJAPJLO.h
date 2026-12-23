@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvTrackNpcTrigger; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDEPKJAPJLO_CTOR_OFFSET UNITYSDK_OFFSET(0x140CF920)
-#define EDEPKJAPJLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x140CF950)
+#define EDEPKJAPJLO_CTOR_OFFSET UNITYSDK_OFFSET(0x15246670)
+#define EDEPKJAPJLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x152466A0)
 
-inline static constexpr unsigned int EDEPKJAPJLO_TypeDefinitionIndex = 53621;
+inline static constexpr unsigned int EDEPKJAPJLO_TypeDefinitionIndex = 54734;
 
 	class EDEPKJAPJLO
 	{

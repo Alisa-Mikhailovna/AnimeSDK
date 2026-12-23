@@ -4,13 +4,13 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::EventSystems { class PointerEventData; }
 
-#define MIHOYO_SDK_WIN_BUBBLETOOLTIPHOST_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE83EF0)
-#define MIHOYO_SDK_WIN_BUBBLETOOLTIPHOST_ONPOINTERENTER_OFFSET UNITYSDK_OFFSET(0x1CE83E90)
-#define MIHOYO_SDK_WIN_BUBBLETOOLTIPHOST_ONPOINTEREXIT_OFFSET UNITYSDK_OFFSET(0x1CE83EC0)
+#define MIHOYO_SDK_WIN_BUBBLETOOLTIPHOST_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCAAD40)
+#define MIHOYO_SDK_WIN_BUBBLETOOLTIPHOST_ONPOINTERENTER_OFFSET UNITYSDK_OFFSET(0x1DCAACE0)
+#define MIHOYO_SDK_WIN_BUBBLETOOLTIPHOST_ONPOINTEREXIT_OFFSET UNITYSDK_OFFSET(0x1DCAAD10)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int BubbleTooltipHost_TypeDefinitionIndex = 9553;
+	inline static constexpr unsigned int BubbleTooltipHost_TypeDefinitionIndex = 9666;
 
 	class BubbleTooltipHost : public ::UnityEngine::MonoBehaviour
 	{

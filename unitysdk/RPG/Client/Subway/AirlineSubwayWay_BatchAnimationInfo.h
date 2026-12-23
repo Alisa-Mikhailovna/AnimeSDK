@@ -5,7 +5,7 @@ namespace System { class String; }
 
 namespace RPG::Client::Subway
 {
-	inline static constexpr unsigned int AirlineSubwayWay_BatchAnimationInfo_TypeDefinitionIndex = 85070;
+	inline static constexpr unsigned int AirlineSubwayWay_BatchAnimationInfo_TypeDefinitionIndex = 88429;
 
 	struct alignas(8) AirlineSubwayWay_BatchAnimationInfo
 	{

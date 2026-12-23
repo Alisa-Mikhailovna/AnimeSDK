@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KLEFBEGIEGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E297890)
-#define KLEFBEGIEGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E297E60)
-#define KLEFBEGIEGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E297A00)
-#define KLEFBEGIEGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E297300)
-#define KLEFBEGIEGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E297590)
-#define KLEFBEGIEGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E297AA0)
-#define KLEFBEGIEGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E297AF0)
-#define KLEFBEGIEGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2978D0)
-#define KLEFBEGIEGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E297530)
-#define KLEFBEGIEGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E297700)
-#define KLEFBEGIEGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E297960)
-#define KLEFBEGIEGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E297280)
+#define KLEFBEGIEGA_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F126D30)
+#define KLEFBEGIEGA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F127300)
+#define KLEFBEGIEGA_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F126EA0)
+#define KLEFBEGIEGA_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F1267A0)
+#define KLEFBEGIEGA_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F126A30)
+#define KLEFBEGIEGA_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F126F40)
+#define KLEFBEGIEGA_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F126F90)
+#define KLEFBEGIEGA_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F126D70)
+#define KLEFBEGIEGA_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F1269D0)
+#define KLEFBEGIEGA_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F126BA0)
+#define KLEFBEGIEGA_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F126E00)
+#define KLEFBEGIEGA_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F126720)
 
-inline static constexpr unsigned int KLEFBEGIEGA_TypeDefinitionIndex = 11211;
+inline static constexpr unsigned int KLEFBEGIEGA_TypeDefinitionIndex = 11543;
 
 	class KLEFBEGIEGA : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0x2F9B0);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalkTextRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalkTextRow*>**)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0x2F9B8);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ClockParkTalkTextRow*>**)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0x3AAE0);
+		}
+
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0x3AAE8);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0x2F9C0);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0xA050);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0x3AAF0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0xA051);
+			return (::System::Byte*)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0xDDD0);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "KLEFBEGIEGA")->GetStaticField(0xDDD1);
 		}
 
 		static ::System::Void _cctor()

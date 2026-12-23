@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByHasMoveSinceLastTeleport; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDJOIONGIKM_CTOR_OFFSET UNITYSDK_OFFSET(0xC91F5D0)
-#define PDJOIONGIKM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC91F600)
+#define PDJOIONGIKM_CTOR_OFFSET UNITYSDK_OFFSET(0xD16A840)
+#define PDJOIONGIKM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD16A870)
 
-inline static constexpr unsigned int PDJOIONGIKM_TypeDefinitionIndex = 54277;
+inline static constexpr unsigned int PDJOIONGIKM_TypeDefinitionIndex = 55406;
 
 	class PDJOIONGIKM
 	{

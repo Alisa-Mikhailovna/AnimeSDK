@@ -4,18 +4,18 @@
 class LLBOLICFOEA;
 namespace System { class Object; }
 
-#define LLBOLICFOEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCBA0F0)
-#define LLBOLICFOEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCBA130)
-#define LLBOLICFOEA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FCBA140)
+#define LLBOLICFOEA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B99C00)
+#define LLBOLICFOEA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B99C40)
+#define LLBOLICFOEA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20B99C50)
 
-inline static constexpr unsigned int LLBOLICFOEA___c_TypeDefinitionIndex = 27923;
+inline static constexpr unsigned int LLBOLICFOEA___c_TypeDefinitionIndex = 28641;
 
 	class LLBOLICFOEA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E670);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x23BE0);
 		}
 
 		static ::System::Void _cctor()

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattleStageConfigDataKeys; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLESTAGECONFIGDATAKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E678590)
-#define RPG_GAMECORE_BATTLESTAGECONFIGDATAKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6780A0)
+#define RPG_GAMECORE_BATTLESTAGECONFIGDATAKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F527560)
+#define RPG_GAMECORE_BATTLESTAGECONFIGDATAKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F527070)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleStageConfigDataKeys_TypeDefinitionIndex = 17286;
+	inline static constexpr unsigned int BattleStageConfigDataKeys_TypeDefinitionIndex = 17903;
 
 	class BattleStageConfigDataKeys : public ::RPG::GameCore::JsonConfig
 	{

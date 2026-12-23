@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/EventSystems/UIBehaviour.h"
 namespace RPG::Client { class MonoUILayoutElementAutoSwitch_LayoutElementProperty; }
 
-#define RPG_CLIENT_MONOUILAYOUTELEMENTAUTOSWITCH_AWAKE_OFFSET UNITYSDK_OFFSET(0xE2CEA20)
-#define RPG_CLIENT_MONOUILAYOUTELEMENTAUTOSWITCH_CTOR_OFFSET UNITYSDK_OFFSET(0xE2CEFB0)
-#define RPG_CLIENT_MONOUILAYOUTELEMENTAUTOSWITCH_NAJOPNMPHPF_OFFSET UNITYSDK_OFFSET(0xE2CEA90)
+#define RPG_CLIENT_MONOUILAYOUTELEMENTAUTOSWITCH_AWAKE_OFFSET UNITYSDK_OFFSET(0xEC838B0)
+#define RPG_CLIENT_MONOUILAYOUTELEMENTAUTOSWITCH_CTOR_OFFSET UNITYSDK_OFFSET(0xEC83E40)
+#define RPG_CLIENT_MONOUILAYOUTELEMENTAUTOSWITCH_NAJOPNMPHPF_OFFSET UNITYSDK_OFFSET(0xEC83920)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoUILayoutElementAutoSwitch_TypeDefinitionIndex = 74693;
+	inline static constexpr unsigned int MonoUILayoutElementAutoSwitch_TypeDefinitionIndex = 75907;
 
 	class MonoUILayoutElementAutoSwitch : public ::UnityEngine::EventSystems::UIBehaviour
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KIHPGEJOMHC_NavigatePhase_TypeDefinitionIndex = 54245;
+inline static constexpr unsigned int KIHPGEJOMHC_NavigatePhase_TypeDefinitionIndex = 55374;
 
 	enum class KIHPGEJOMHC_NavigatePhase : ::System::Int32
 	{

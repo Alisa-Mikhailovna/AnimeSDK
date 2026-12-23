@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder::Poly2Tri
 {
-	inline static constexpr unsigned int Triangulatable_TypeDefinitionIndex = 39677;
+	inline static constexpr unsigned int Triangulatable_TypeDefinitionIndex = 40336;
 
 	class Triangulatable
 	{

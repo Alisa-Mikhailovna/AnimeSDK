@@ -4,18 +4,18 @@
 class NIEPBHBOCBI;
 namespace System { class Object; }
 
-#define NIEPBHBOCBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F013C20)
-#define NIEPBHBOCBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F013C60)
-#define NIEPBHBOCBI___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F013C70)
+#define NIEPBHBOCBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FED5AC0)
+#define NIEPBHBOCBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FED5B00)
+#define NIEPBHBOCBI___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FED5B10)
 
-inline static constexpr unsigned int NIEPBHBOCBI___c_TypeDefinitionIndex = 28814;
+inline static constexpr unsigned int NIEPBHBOCBI___c_TypeDefinitionIndex = 29574;
 
 	class NIEPBHBOCBI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CBB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x501B0);
 		}
 
 		static ::System::Void _cctor()

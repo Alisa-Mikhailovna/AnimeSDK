@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int IHEU_HoudiniAssetSubcomponent_TypeDefinitionIndex = 41536;
+	inline static constexpr unsigned int IHEU_HoudiniAssetSubcomponent_TypeDefinitionIndex = 42194;
 
 	class IHEU_HoudiniAssetSubcomponent
 	{

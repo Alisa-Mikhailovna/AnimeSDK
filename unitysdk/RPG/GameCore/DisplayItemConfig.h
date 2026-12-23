@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DisplayItemConfig; }
 
-#define RPG_GAMECORE_DISPLAYITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E855FC0)
-#define RPG_GAMECORE_DISPLAYITEMCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E855ED0)
+#define RPG_GAMECORE_DISPLAYITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EAF60)
+#define RPG_GAMECORE_DISPLAYITEMCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6EAE70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DisplayItemConfig_TypeDefinitionIndex = 10913;
+	inline static constexpr unsigned int DisplayItemConfig_TypeDefinitionIndex = 11205;
 
 	class DisplayItemConfig : public ::System::Object
 	{
 	public:
-		::System::UInt32 ItemNum; // 0x10
-		::System::UInt32 ItemID; // 0x14
+		::System::UInt32 ItemID; // 0x10
+		::System::UInt32 ItemNum; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_DISPLAYITEMCONFIG_CTOR_OFFSET))(this);

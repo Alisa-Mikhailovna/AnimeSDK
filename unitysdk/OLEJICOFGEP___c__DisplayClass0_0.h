@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightEquipItemData; }
 
-#define OLEJICOFGEP___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC7FE6E0)
-#define OLEJICOFGEP___C__DISPLAYCLASS0_0__SATISFY_B__0_OFFSET UNITYSDK_OFFSET(0xC7FE700)
+#define OLEJICOFGEP___C__DISPLAYCLASS0_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF87A0)
+#define OLEJICOFGEP___C__DISPLAYCLASS0_0__SATISFY_B__0_OFFSET UNITYSDK_OFFSET(0xCFF87C0)
 
-inline static constexpr unsigned int OLEJICOFGEP___c__DisplayClass0_0_TypeDefinitionIndex = 66577;
+inline static constexpr unsigned int OLEJICOFGEP___c__DisplayClass0_0_TypeDefinitionIndex = 67769;
 
 	class OLEJICOFGEP___c__DisplayClass0_0 : public ::System::Object
 	{

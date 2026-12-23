@@ -3,7 +3,7 @@
 
 namespace RPGTools::LDWhiteBox
 {
-	inline static constexpr unsigned int PolishItemKind_TypeDefinitionIndex = 49983;
+	inline static constexpr unsigned int PolishItemKind_TypeDefinitionIndex = 50845;
 
 	enum class PolishItemKind : ::System::Int32
 	{

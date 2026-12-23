@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FightFestPaper; }
 
-#define RPG_CLIENT_FIGHTFESTMODULE___C__DISPLAYCLASS83_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD977FE0)
-#define RPG_CLIENT_FIGHTFESTMODULE___C__DISPLAYCLASS83_0__GETPAPER_B__0_OFFSET UNITYSDK_OFFSET(0xD980780)
+#define RPG_CLIENT_FIGHTFESTMODULE___C__DISPLAYCLASS83_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE302690)
+#define RPG_CLIENT_FIGHTFESTMODULE___C__DISPLAYCLASS83_0__GETPAPER_B__0_OFFSET UNITYSDK_OFFSET(0xE30ADC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FightFestModule___c__DisplayClass83_0_TypeDefinitionIndex = 65635;
+	inline static constexpr unsigned int FightFestModule___c__DisplayClass83_0_TypeDefinitionIndex = 66823;
 
 	class FightFestModule___c__DisplayClass83_0 : public ::System::Object
 	{

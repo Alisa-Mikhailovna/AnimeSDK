@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IAvatarComparer; }
 
-#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY_CREATEFORHIGHLIGHT_OFFSET UNITYSDK_OFFSET(0xD02CB60)
-#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xD02CF40)
+#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY_CREATEFORHIGHLIGHT_OFFSET UNITYSDK_OFFSET(0xD91D2A0)
+#define RPG_CLIENT_AVATAREDUCATIONCOMPARERFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xD91D680)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarEducationComparerFactory_TypeDefinitionIndex = 63873;
+	inline static constexpr unsigned int AvatarEducationComparerFactory_TypeDefinitionIndex = 65050;
 
 	class AvatarEducationComparerFactory : public ::System::Object
 	{

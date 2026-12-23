@@ -5,25 +5,25 @@ namespace RPG::Client { class MonsterData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_STARFIGHTLEVELDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEBD54A0)
-#define RPG_CLIENT_STARFIGHTLEVELDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEBD54E0)
-#define RPG_CLIENT_STARFIGHTLEVELDATA___C__GETMONSTERDATA_B__1_0_OFFSET UNITYSDK_OFFSET(0xEBD54F0)
+#define RPG_CLIENT_STARFIGHTLEVELDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF54E500)
+#define RPG_CLIENT_STARFIGHTLEVELDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF54E540)
+#define RPG_CLIENT_STARFIGHTLEVELDATA___C__GETMONSTERDATA_B__1_0_OFFSET UNITYSDK_OFFSET(0xF54E550)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StarFightLevelData___c_TypeDefinitionIndex = 69929;
+	inline static constexpr unsigned int StarFightLevelData___c_TypeDefinitionIndex = 71131;
 
 	class StarFightLevelData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xC210);
-		}
-
 		static ::System::Comparison_1<::RPG::Client::MonsterData*>** StaticGet___9__1_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::MonsterData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xC218);
+			return (::System::Comparison_1<::RPG::Client::MonsterData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x14180);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x14188);
 		}
 
 		static ::System::Void _cctor()

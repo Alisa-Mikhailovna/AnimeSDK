@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define RPG_CLIENT_TILTCOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xECD3E90)
+#define RPG_CLIENT_TILTCOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF6CC2F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TiltCommonConfig_TypeDefinitionIndex = 61348;
+	inline static constexpr unsigned int TiltCommonConfig_TypeDefinitionIndex = 62485;
 
 	class TiltCommonConfig : public ::UnityEngine::ScriptableObject
 	{

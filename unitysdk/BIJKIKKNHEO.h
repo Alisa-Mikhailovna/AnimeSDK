@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BIJKIKKNHEO_CTOR_OFFSET UNITYSDK_OFFSET(0xBE41390)
+#define BIJKIKKNHEO_CTOR_OFFSET UNITYSDK_OFFSET(0xC558400)
 
-inline static constexpr unsigned int BIJKIKKNHEO_TypeDefinitionIndex = 74960;
+inline static constexpr unsigned int BIJKIKKNHEO_TypeDefinitionIndex = 76186;
 
 	class BIJKIKKNHEO : public ::System::Object
 	{

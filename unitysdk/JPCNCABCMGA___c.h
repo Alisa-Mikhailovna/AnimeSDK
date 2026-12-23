@@ -4,18 +4,18 @@
 class JPCNCABCMGA;
 namespace System { class Object; }
 
-#define JPCNCABCMGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAE3940)
-#define JPCNCABCMGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE3980)
-#define JPCNCABCMGA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FAE3990)
+#define JPCNCABCMGA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209BE840)
+#define JPCNCABCMGA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209BE880)
+#define JPCNCABCMGA___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x209BE890)
 
-inline static constexpr unsigned int JPCNCABCMGA___c_TypeDefinitionIndex = 33310;
+inline static constexpr unsigned int JPCNCABCMGA___c_TypeDefinitionIndex = 34068;
 
 	class JPCNCABCMGA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48910);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59210);
 		}
 
 		static ::System::Void _cctor()

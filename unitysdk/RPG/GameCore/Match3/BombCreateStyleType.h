@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int BombCreateStyleType_TypeDefinitionIndex = 25346;
+	inline static constexpr unsigned int BombCreateStyleType_TypeDefinitionIndex = 26004;
 
 	enum class BombCreateStyleType : ::System::Int32
 	{

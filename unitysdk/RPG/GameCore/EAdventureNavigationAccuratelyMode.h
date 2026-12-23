@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAdventureNavigationAccuratelyMode_TypeDefinitionIndex = 58353;
+	inline static constexpr unsigned int EAdventureNavigationAccuratelyMode_TypeDefinitionIndex = 59485;
 
 	enum class EAdventureNavigationAccuratelyMode : ::System::Int32
 	{

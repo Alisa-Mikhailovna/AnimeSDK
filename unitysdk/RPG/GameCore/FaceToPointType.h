@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FaceToPointType_TypeDefinitionIndex = 24977;
+	inline static constexpr unsigned int FaceToPointType_TypeDefinitionIndex = 25632;
 
 	enum class FaceToPointType : ::System::Int32
 	{

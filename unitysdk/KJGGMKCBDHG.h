@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetEffectAnimSpeed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KJGGMKCBDHG_CTOR_OFFSET UNITYSDK_OFFSET(0xBCE08B0)
-#define KJGGMKCBDHG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBCE08C0)
-#define KJGGMKCBDHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCE0900)
-#define KJGGMKCBDHG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBCE0B80)
-#define KJGGMKCBDHG_TICK_OFFSET UNITYSDK_OFFSET(0xBCE0BD0)
+#define KJGGMKCBDHG_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DAD80)
+#define KJGGMKCBDHG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC3DAD90)
+#define KJGGMKCBDHG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3DADD0)
+#define KJGGMKCBDHG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC3DB050)
+#define KJGGMKCBDHG_TICK_OFFSET UNITYSDK_OFFSET(0xC3DB0A0)
 
-inline static constexpr unsigned int KJGGMKCBDHG_TypeDefinitionIndex = 56674;
+inline static constexpr unsigned int KJGGMKCBDHG_TypeDefinitionIndex = 57803;
 
 	class KJGGMKCBDHG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::SetEffectAnimSpeed* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::SetEffectAnimSpeed* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetEffectAnimSpeed* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetEffectAnimSpeed*))((::PBYTE)hIl2Cpp + KJGGMKCBDHG_CTOR_OFFSET))(this, a1, a2);

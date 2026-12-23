@@ -8,12 +8,12 @@ namespace RPG::GameCore { class DynamicValueRangeCallback; }
 namespace RPG::GameCore { class RtDynamicValueRangeGroup; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_RTDYNAMICVALUERANGEGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC6FA50)
-#define RPG_GAMECORE_RTDYNAMICVALUERANGEGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC6F840)
+#define RPG_GAMECORE_RTDYNAMICVALUERANGEGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB16FC0)
+#define RPG_GAMECORE_RTDYNAMICVALUERANGEGROUP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB16DB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDynamicValueRangeGroup_TypeDefinitionIndex = 17829;
+	inline static constexpr unsigned int RtDynamicValueRangeGroup_TypeDefinitionIndex = 18449;
 
 	class RtDynamicValueRangeGroup : public ::RPG::GameCore::JsonConfig
 	{

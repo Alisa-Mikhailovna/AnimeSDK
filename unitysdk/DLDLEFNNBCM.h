@@ -5,10 +5,10 @@
 class LPHINGPIEAJ;
 namespace RPG::Client::LittleGame::ComicDessert { class ComicDessertView; }
 
-#define DLDLEFNNBCM_BHKLCDOALOB_OFFSET UNITYSDK_OFFSET(0x10608B70)
-#define DLDLEFNNBCM_MMDJFFEGDOG_OFFSET UNITYSDK_OFFSET(0x10608DA0)
+#define DLDLEFNNBCM_BHKLCDOALOB_OFFSET UNITYSDK_OFFSET(0x1166F4F0)
+#define DLDLEFNNBCM_MMDJFFEGDOG_OFFSET UNITYSDK_OFFSET(0x1166F720)
 
-inline static constexpr unsigned int DLDLEFNNBCM_TypeDefinitionIndex = 79751;
+inline static constexpr unsigned int DLDLEFNNBCM_TypeDefinitionIndex = 81332;
 
 	class DLDLEFNNBCM : public ::System::Object
 	{

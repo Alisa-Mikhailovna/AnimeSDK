@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class PropSelectionStateConfig; }
 
-#define RPG_CLIENT_PROPSELECTIONEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE85FDB0)
+#define RPG_CLIENT_PROPSELECTIONEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF215A80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PropSelectionEffectConfig_TypeDefinitionIndex = 61540;
+	inline static constexpr unsigned int PropSelectionEffectConfig_TypeDefinitionIndex = 62694;
 
 	class PropSelectionEffectConfig : public ::System::Object
 	{

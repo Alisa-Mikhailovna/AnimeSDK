@@ -7,20 +7,20 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TravelShipWaitNavigationArrive; }
 namespace System { class Object; }
 
-#define NFJKFNPHBPH_CTOR_OFFSET UNITYSDK_OFFSET(0xC471D10)
-#define NFJKFNPHBPH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC471D90)
-#define NFJKFNPHBPH_FDKMILKJEMG_OFFSET UNITYSDK_OFFSET(0xC472350)
-#define NFJKFNPHBPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC472000)
-#define NFJKFNPHBPH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC471F00)
-#define NFJKFNPHBPH_TICK_OFFSET UNITYSDK_OFFSET(0xC4722B0)
+#define NFJKFNPHBPH_CTOR_OFFSET UNITYSDK_OFFSET(0xCC18600)
+#define NFJKFNPHBPH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC18680)
+#define NFJKFNPHBPH_FDKMILKJEMG_OFFSET UNITYSDK_OFFSET(0xCC18C50)
+#define NFJKFNPHBPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC188F0)
+#define NFJKFNPHBPH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC187F0)
+#define NFJKFNPHBPH_TICK_OFFSET UNITYSDK_OFFSET(0xCC18BB0)
 
-inline static constexpr unsigned int NFJKFNPHBPH_TypeDefinitionIndex = 54604;
+inline static constexpr unsigned int NFJKFNPHBPH_TypeDefinitionIndex = 55733;
 
 	class NFJKFNPHBPH : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TravelShipWaitNavigationArrive* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TravelShipWaitNavigationArrive* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::KFELGAIGHAP* HFOFIODMFGB; // 0x28
 		::UnityEngine::Vector3 MAJNABOELDH; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TravelShipWaitNavigationArrive* a2)

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DMDBFINNIMA_CTOR_OFFSET UNITYSDK_OFFSET(0x10631D30)
+#define DMDBFINNIMA_CTOR_OFFSET UNITYSDK_OFFSET(0x11698FE0)
 
-inline static constexpr unsigned int DMDBFINNIMA_TypeDefinitionIndex = 84066;
+inline static constexpr unsigned int DMDBFINNIMA_TypeDefinitionIndex = 86726;
 
 	class DMDBFINNIMA : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define TMPRO_FACEINFO_LEGACY_CTOR_OFFSET UNITYSDK_OFFSET(0x20596420)
+#define TMPRO_FACEINFO_LEGACY_CTOR_OFFSET UNITYSDK_OFFSET(0x2148D890)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int FaceInfo_Legacy_TypeDefinitionIndex = 45647;
+	inline static constexpr unsigned int FaceInfo_Legacy_TypeDefinitionIndex = 46475;
 
 	class FaceInfo_Legacy : public ::System::Object
 	{

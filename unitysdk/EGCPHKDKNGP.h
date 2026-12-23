@@ -1,9 +1,9 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define EGCPHKDKNGP_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
+#define EGCPHKDKNGP_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
 
-inline static constexpr unsigned int EGCPHKDKNGP_TypeDefinitionIndex = 79805;
+inline static constexpr unsigned int EGCPHKDKNGP_TypeDefinitionIndex = 81386;
 
 	struct alignas(4) EGCPHKDKNGP
 	{

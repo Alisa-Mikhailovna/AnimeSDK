@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DynamicStringContextScope_TypeDefinitionIndex = 25266;
+	inline static constexpr unsigned int DynamicStringContextScope_TypeDefinitionIndex = 25923;
 
 	enum class DynamicStringContextScope : ::System::Int32
 	{

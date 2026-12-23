@@ -4,10 +4,10 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define HCPOGOIJDHI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16B72BF0)
-#define HCPOGOIJDHI_CTOR_OFFSET UNITYSDK_OFFSET(0x16B72B90)
+#define HCPOGOIJDHI_CTOR_1_OFFSET UNITYSDK_OFFSET(0x176DF180)
+#define HCPOGOIJDHI_CTOR_OFFSET UNITYSDK_OFFSET(0x176DF120)
 
-inline static constexpr unsigned int HCPOGOIJDHI_TypeDefinitionIndex = 69453;
+inline static constexpr unsigned int HCPOGOIJDHI_TypeDefinitionIndex = 70654;
 
 	class HCPOGOIJDHI : public ::System::Exception
 	{

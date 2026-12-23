@@ -5,23 +5,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesOpticalRow; }
 
-#define RPG_GAMECORE_PLANETFESOPTICALROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB436D0)
-#define RPG_GAMECORE_PLANETFESOPTICALROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB43430)
+#define RPG_GAMECORE_PLANETFESOPTICALROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9EDC60)
+#define RPG_GAMECORE_PLANETFESOPTICALROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9ED9C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesOpticalRow_TypeDefinitionIndex = 12339;
+	inline static constexpr unsigned int PlanetFesOpticalRow_TypeDefinitionIndex = 12702;
 
 	class PlanetFesOpticalRow : public ::System::Object
 	{
 	public:
 		::System::UInt32 MainMissionID; // 0x10
 		::System::UInt32 ActivityModuleID; // 0x14
-		::System::UInt32 GotoConfig; // 0x18
-		::System::UInt32 Type; // 0x1C
-		::RPG::Client::TextID Progress; // 0x20
-		::System::UInt32 QuestID; // 0x30
-		::System::UInt32 RealProgress; // 0x34
+		::System::UInt32 RealProgress; // 0x18
+		::System::UInt32 GotoConfig; // 0x1C
+		::System::UInt32 Type; // 0x20
+		::System::UInt32 QuestID; // 0x24
+		::RPG::Client::TextID Progress; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLANETFESOPTICALROW_CTOR_OFFSET))(this);

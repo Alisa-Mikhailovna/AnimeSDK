@@ -4,18 +4,18 @@
 class LFEFLIMJOGO;
 namespace System { class Object; }
 
-#define LFEFLIMJOGO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC5A550)
-#define LFEFLIMJOGO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5A590)
-#define LFEFLIMJOGO___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FC5A5A0)
+#define LFEFLIMJOGO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B38D00)
+#define LFEFLIMJOGO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B38D40)
+#define LFEFLIMJOGO___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20B38D50)
 
-inline static constexpr unsigned int LFEFLIMJOGO___c_TypeDefinitionIndex = 30165;
+inline static constexpr unsigned int LFEFLIMJOGO___c_TypeDefinitionIndex = 30923;
 
 	class LFEFLIMJOGO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2FF30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19AF0);
 		}
 
 		static ::System::Void _cctor()

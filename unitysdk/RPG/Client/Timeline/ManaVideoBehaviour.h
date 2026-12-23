@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define RPG_CLIENT_TIMELINE_MANAVIDEOBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xED0EF10)
+#define RPG_CLIENT_TIMELINE_MANAVIDEOBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF7076E0)
 
 namespace RPG::Client::Timeline
 {
-	inline static constexpr unsigned int ManaVideoBehaviour_TypeDefinitionIndex = 75463;
+	inline static constexpr unsigned int ManaVideoBehaviour_TypeDefinitionIndex = 76697;
 
 	class ManaVideoBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{

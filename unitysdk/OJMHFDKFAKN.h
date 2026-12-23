@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetPerformanceResult; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OJMHFDKFAKN_CTOR_OFFSET UNITYSDK_OFFSET(0xC7BEEF0)
-#define OJMHFDKFAKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7BEF20)
+#define OJMHFDKFAKN_CTOR_OFFSET UNITYSDK_OFFSET(0xCFB5350)
+#define OJMHFDKFAKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCFB5380)
 
-inline static constexpr unsigned int OJMHFDKFAKN_TypeDefinitionIndex = 54414;
+inline static constexpr unsigned int OJMHFDKFAKN_TypeDefinitionIndex = 55543;
 
 	class OJMHFDKFAKN
 	{

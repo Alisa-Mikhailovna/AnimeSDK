@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionReplayModule_DownloadState_TypeDefinitionIndex = 68142;
+	inline static constexpr unsigned int MissionReplayModule_DownloadState_TypeDefinitionIndex = 69334;
 
 	enum class MissionReplayModule_DownloadState : ::System::Int32
 	{

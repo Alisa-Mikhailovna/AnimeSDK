@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/Client/MonoEffectPluginCharaReplaceMatBase.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPG_CLIENT_MONOEFFECTPLUGINHOLOGRAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE2520B0)
-#define RPG_CLIENT_MONOEFFECTPLUGINHOLOGRAM_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xE251DD0)
+#define RPG_CLIENT_MONOEFFECTPLUGINHOLOGRAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC06860)
+#define RPG_CLIENT_MONOEFFECTPLUGINHOLOGRAM_IFOEAAAKONL_OFFSET UNITYSDK_OFFSET(0xEC06580)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginHologram_TypeDefinitionIndex = 71968;
+	inline static constexpr unsigned int MonoEffectPluginHologram_TypeDefinitionIndex = 73181;
 
 	class MonoEffectPluginHologram : public ::RPG::Client::MonoEffectPluginCharaReplaceMatBase
 	{

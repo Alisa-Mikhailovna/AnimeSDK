@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/Client/TimelineControlGameCharacterConfigAsset.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_TIMELINECONTROLGAMEPLAYERCONFIGASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xED14130)
+#define RPG_CLIENT_TIMELINECONTROLGAMEPLAYERCONFIGASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xF70C900)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimelineControlGamePlayerConfigAsset_TypeDefinitionIndex = 61724;
+	inline static constexpr unsigned int TimelineControlGamePlayerConfigAsset_TypeDefinitionIndex = 62878;
 
 	class TimelineControlGamePlayerConfigAsset : public ::RPG::Client::TimelineControlGameCharacterConfigAsset
 	{

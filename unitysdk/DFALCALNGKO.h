@@ -5,10 +5,10 @@ class IFBFJDCECML;
 class PBGNKMMDBGD;
 namespace RPG::GameCore { class CakeRaceActionTriggerActionOnFight; }
 
-#define DFALCALNGKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D76A150)
-#define DFALCALNGKO_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1D76A160)
+#define DFALCALNGKO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5AD1B0)
+#define DFALCALNGKO_GAILDDCMCHP_OFFSET UNITYSDK_OFFSET(0x1E5AD1C0)
 
-inline static constexpr unsigned int DFALCALNGKO_TypeDefinitionIndex = 38327;
+inline static constexpr unsigned int DFALCALNGKO_TypeDefinitionIndex = 38987;
 
 	class DFALCALNGKO : public ::GPLOFONGBGI
 	{

@@ -5,13 +5,13 @@ class FJDBIPNBNEE;
 namespace RPG::GameCore { class GameComponentBase; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PROP_PUZZLEITEMBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xE7E65E0)
-#define RPG_CLIENT_PROP_PUZZLEITEMBASE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE7E6520)
-#define RPG_CLIENT_PROP_PUZZLEITEMBASE_INITPUZZLEITEM_OFFSET UNITYSDK_OFFSET(0xE7E64E0)
+#define RPG_CLIENT_PROP_PUZZLEITEMBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xF19BBF0)
+#define RPG_CLIENT_PROP_PUZZLEITEMBASE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF19BB30)
+#define RPG_CLIENT_PROP_PUZZLEITEMBASE_INITPUZZLEITEM_OFFSET UNITYSDK_OFFSET(0xF19BAF0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PuzzleItemBase_TypeDefinitionIndex = 81525;
+	inline static constexpr unsigned int PuzzleItemBase_TypeDefinitionIndex = 83430;
 
 	class PuzzleItemBase : public ::UnityEngine::MonoBehaviour
 	{

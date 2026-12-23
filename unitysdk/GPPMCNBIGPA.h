@@ -5,11 +5,11 @@
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define GPPMCNBIGPA_CTOR_OFFSET UNITYSDK_OFFSET(0x16AEEE50)
-#define GPPMCNBIGPA_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0x16AEED80)
-#define GPPMCNBIGPA_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0x16AEECA0)
+#define GPPMCNBIGPA_CTOR_OFFSET UNITYSDK_OFFSET(0x17617E70)
+#define GPPMCNBIGPA_SETPROPERTY_1_OFFSET UNITYSDK_OFFSET(0x17617DA0)
+#define GPPMCNBIGPA_SETPROPERTY_OFFSET UNITYSDK_OFFSET(0x17617CC0)
 
-inline static constexpr unsigned int GPPMCNBIGPA_TypeDefinitionIndex = 71783;
+inline static constexpr unsigned int GPPMCNBIGPA_TypeDefinitionIndex = 72994;
 
 	class GPPMCNBIGPA : public ::System::Object
 	{

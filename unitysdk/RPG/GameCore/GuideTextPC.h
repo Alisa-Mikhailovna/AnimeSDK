@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class GuideTextPC; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_GUIDETEXTPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E964EA0)
-#define RPG_GAMECORE_GUIDETEXTPC_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E964A10)
+#define RPG_GAMECORE_GUIDETEXTPC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F83EAF0)
+#define RPG_GAMECORE_GUIDETEXTPC_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F83E660)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GuideTextPC_TypeDefinitionIndex = 24792;
+	inline static constexpr unsigned int GuideTextPC_TypeDefinitionIndex = 25444;
 
 	class GuideTextPC : public ::RPG::GameCore::JsonConfig
 	{

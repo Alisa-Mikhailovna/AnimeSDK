@@ -4,21 +4,21 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/RPG/GameCore/LogSamplerType.h"
 
-#define OGAIPOKKFGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC708350)
-#define OGAIPOKKFGH_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xC708130)
-#define OGAIPOKKFGH_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xC708170)
-#define OGAIPOKKFGH_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xC707E20)
-#define OGAIPOKKFGH_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xC707E30)
+#define OGAIPOKKFGH_CTOR_OFFSET UNITYSDK_OFFSET(0xCF2D730)
+#define OGAIPOKKFGH_ELEPDOMDAGA_OFFSET UNITYSDK_OFFSET(0xCF2D510)
+#define OGAIPOKKFGH_FPKLDCGAJGP_OFFSET UNITYSDK_OFFSET(0xCF2D550)
+#define OGAIPOKKFGH_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xCF2D200)
+#define OGAIPOKKFGH_JAILHGGFLDH_OFFSET UNITYSDK_OFFSET(0xCF2D210)
 
-inline static constexpr unsigned int OGAIPOKKFGH_TypeDefinitionIndex = 57371;
+inline static constexpr unsigned int OGAIPOKKFGH_TypeDefinitionIndex = 58501;
 
 	class OGAIPOKKFGH : public ::DBGDNLLDPFI
 	{
 	public:
-		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x10
-		::System::Int32 ACHILGIPGKL; // 0x14
+		::RPG::GameCore::FixPoint DHPDILNLIPC; // 0x10
 		::RPG::GameCore::FixPoint KHBBNDBJAFK; // 0x18
-		::RPG::GameCore::FixPoint DHPDILNLIPC; // 0x20
+		::System::Int32 ACHILGIPGKL; // 0x20
+		::RPG::GameCore::LogSamplerType _Type_k__BackingField; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OGAIPOKKFGH_CTOR_OFFSET))(this);

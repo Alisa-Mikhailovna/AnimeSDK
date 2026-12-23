@@ -7,12 +7,12 @@ namespace RPG::GameCore { class AlleyPackAnchorsConfig; }
 namespace RPG::GameCore { class AlleyPackGoodItemConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ALLEYPACKGOODITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E60A160)
-#define RPG_GAMECORE_ALLEYPACKGOODITEMCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E609F90)
+#define RPG_GAMECORE_ALLEYPACKGOODITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4A4BD0)
+#define RPG_GAMECORE_ALLEYPACKGOODITEMCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4A4A00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyPackGoodItemConfig_TypeDefinitionIndex = 15843;
+	inline static constexpr unsigned int AlleyPackGoodItemConfig_TypeDefinitionIndex = 16213;
 
 	class AlleyPackGoodItemConfig : public ::RPG::GameCore::JsonConfig
 	{

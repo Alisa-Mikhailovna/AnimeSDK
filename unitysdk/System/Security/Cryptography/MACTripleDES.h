@@ -6,11 +6,11 @@ namespace System::Security::Cryptography { class ICryptoTransform; }
 namespace System::Security::Cryptography { class TailStream; }
 namespace System::Security::Cryptography { class TripleDES; }
 
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4DFDD0)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D4EC090)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_HASHCORE_OFFSET UNITYSDK_OFFSET(0x1D4EBC60)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_HASHFINAL_OFFSET UNITYSDK_OFFSET(0x1D4EBE80)
-#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1D4EBC50)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_CTOR_OFFSET UNITYSDK_OFFSET(0x1E31F7B0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1E32BAD0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_HASHCORE_OFFSET UNITYSDK_OFFSET(0x1E32B6A0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_HASHFINAL_OFFSET UNITYSDK_OFFSET(0x1E32B8C0)
+#define SYSTEM_SECURITY_CRYPTOGRAPHY_MACTRIPLEDES_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x1E32B690)
 
 namespace System::Security::Cryptography
 {
@@ -19,10 +19,10 @@ namespace System::Security::Cryptography
 	class MACTripleDES : public ::System::Security::Cryptography::KeyedHashAlgorithm
 	{
 	public:
-		::System::Security::Cryptography::TailStream* _ts; // 0x30
-		::System::Security::Cryptography::ICryptoTransform* m_encryptor; // 0x38
-		::System::Security::Cryptography::CryptoStream* _cs; // 0x40
-		::System::Security::Cryptography::TripleDES* des; // 0x48
+		::System::Security::Cryptography::CryptoStream* _cs; // 0x30
+		::System::Security::Cryptography::TailStream* _ts; // 0x38
+		::System::Security::Cryptography::TripleDES* des; // 0x40
+		::System::Security::Cryptography::ICryptoTransform* m_encryptor; // 0x48
 		::System::Int32 m_bytesPerBlock; // 0x50
 		::System::Void _ctor()
 		{

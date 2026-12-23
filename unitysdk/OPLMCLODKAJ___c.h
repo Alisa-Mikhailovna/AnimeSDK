@@ -4,18 +4,18 @@
 class OPLMCLODKAJ;
 namespace System { class Object; }
 
-#define OPLMCLODKAJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1AFFD0)
-#define OPLMCLODKAJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1B0010)
-#define OPLMCLODKAJ___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F1B0020)
+#define OPLMCLODKAJ___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20077FD0)
+#define OPLMCLODKAJ___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20078010)
+#define OPLMCLODKAJ___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20078020)
 
-inline static constexpr unsigned int OPLMCLODKAJ___c_TypeDefinitionIndex = 32304;
+inline static constexpr unsigned int OPLMCLODKAJ___c_TypeDefinitionIndex = 33062;
 
 	class OPLMCLODKAJ___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x29450);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xDAD0);
 		}
 
 		static ::System::Void _cctor()

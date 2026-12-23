@@ -5,13 +5,13 @@ namespace MiHoYo::SDK::UI { class Confirm_OnConfirmDelegate; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_UI_CONFIRM___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D17CF80)
-#define MIHOYO_SDK_UI_CONFIRM___C__DISPLAYCLASS23_0__SHOWPLUGINUI_B__0_OFFSET UNITYSDK_OFFSET(0x1D17DA40)
-#define MIHOYO_SDK_UI_CONFIRM___C__DISPLAYCLASS23_0__SHOWPLUGINUI_B__1_OFFSET UNITYSDK_OFFSET(0x1D17DAB0)
+#define MIHOYO_SDK_UI_CONFIRM___C__DISPLAYCLASS23_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFC9FC0)
+#define MIHOYO_SDK_UI_CONFIRM___C__DISPLAYCLASS23_0__SHOWPLUGINUI_B__0_OFFSET UNITYSDK_OFFSET(0x1DFCAB20)
+#define MIHOYO_SDK_UI_CONFIRM___C__DISPLAYCLASS23_0__SHOWPLUGINUI_B__1_OFFSET UNITYSDK_OFFSET(0x1DFCAB90)
 
 namespace MiHoYo::SDK::UI
 {
-	inline static constexpr unsigned int Confirm___c__DisplayClass23_0_TypeDefinitionIndex = 8412;
+	inline static constexpr unsigned int Confirm___c__DisplayClass23_0_TypeDefinitionIndex = 8475;
 
 	class Confirm___c__DisplayClass23_0 : public ::System::Object
 	{

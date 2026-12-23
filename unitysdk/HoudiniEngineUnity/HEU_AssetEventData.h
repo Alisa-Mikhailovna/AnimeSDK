@@ -6,17 +6,17 @@ namespace HoudiniEngineUnity { class HEU_HoudiniAsset; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define HOUDINIENGINEUNITY_HEU_ASSETEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CA4E9F0)
+#define HOUDINIENGINEUNITY_HEU_ASSETEVENTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D86A340)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_AssetEventData_TypeDefinitionIndex = 41331;
+	inline static constexpr unsigned int HEU_AssetEventData_TypeDefinitionIndex = 41989;
 
 	class HEU_AssetEventData : public ::System::Object
 	{
 	public:
-		::HoudiniEngineUnity::HEU_HoudiniAsset* Asset; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* OutputObjects; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* OutputObjects; // 0x10
+		::HoudiniEngineUnity::HEU_HoudiniAsset* Asset; // 0x18
 		::System::Boolean CookSuccess; // 0x20
 		::System::Byte _padding0[0x3];
 		::HoudiniEngineUnity::HEU_AssetEventType EventType; // 0x24

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchCurrentDamageAttacker; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MKGJJIODMMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC251020)
-#define MKGJJIODMMJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC251070)
+#define MKGJJIODMMJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC9E19D0)
+#define MKGJJIODMMJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC9E1A20)
 
-inline static constexpr unsigned int MKGJJIODMMJ_TypeDefinitionIndex = 60393;
+inline static constexpr unsigned int MKGJJIODMMJ_TypeDefinitionIndex = 61529;
 
 	class MKGJJIODMMJ
 	{

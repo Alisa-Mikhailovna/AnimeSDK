@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_HELIOBUSMODULE___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD4FB60)
-#define RPG_CLIENT_HELIOBUSMODULE___C__DISPLAYCLASS67_0___GETHELIOBUSSKILLDATA_B__0_OFFSET UNITYSDK_OFFSET(0xDD52C80)
+#define RPG_CLIENT_HELIOBUSMODULE___C__DISPLAYCLASS67_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6F25E0)
+#define RPG_CLIENT_HELIOBUSMODULE___C__DISPLAYCLASS67_0___GETHELIOBUSSKILLDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE6F5700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int HeliobusModule___c__DisplayClass67_0_TypeDefinitionIndex = 67588;
+	inline static constexpr unsigned int HeliobusModule___c__DisplayClass67_0_TypeDefinitionIndex = 68780;
 
 	class HeliobusModule___c__DisplayClass67_0 : public ::System::Object
 	{

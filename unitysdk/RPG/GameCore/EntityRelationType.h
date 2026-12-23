@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityRelationType_TypeDefinitionIndex = 25136;
+	inline static constexpr unsigned int EntityRelationType_TypeDefinitionIndex = 25793;
 
 	enum class EntityRelationType : ::System::Int32
 	{

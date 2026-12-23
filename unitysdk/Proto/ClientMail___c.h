@@ -4,20 +4,20 @@
 namespace Proto { class ClientMail; }
 namespace System { class Object; }
 
-#define PROTO_CLIENTMAIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F29CE20)
-#define PROTO_CLIENTMAIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F29CE50)
-#define PROTO_CLIENTMAIL___C___CCTOR_B__73_0_OFFSET UNITYSDK_OFFSET(0x1F29CE60)
+#define PROTO_CLIENTMAIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20183F90)
+#define PROTO_CLIENTMAIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20183FC0)
+#define PROTO_CLIENTMAIL___C___CCTOR_B__73_0_OFFSET UNITYSDK_OFFSET(0x20183FD0)
 
 namespace Proto
 {
-	inline static constexpr unsigned int ClientMail___c_TypeDefinitionIndex = 31391;
+	inline static constexpr unsigned int ClientMail___c_TypeDefinitionIndex = 32149;
 
 	class ClientMail___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x4BBC0);
+			return (::System::Object**)UnitySDK::FromName("Proto", "<>c")->GetStaticField(0x2B940);
 		}
 
 		static ::System::Void _cctor()

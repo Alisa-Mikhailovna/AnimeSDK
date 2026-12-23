@@ -6,20 +6,20 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaitMusicCompositionStageStartEvent; }
 namespace System { class Object; }
 
-#define FAHINIEDBKN_CTOR_OFFSET UNITYSDK_OFFSET(0x1658F540)
-#define FAHINIEDBKN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1658F6E0)
-#define FAHINIEDBKN_OEIGHILHALB_OFFSET UNITYSDK_OFFSET(0x1658F830)
-#define FAHINIEDBKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1658F5D0)
-#define FAHINIEDBKN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1658F690)
-#define FAHINIEDBKN_TICK_OFFSET UNITYSDK_OFFSET(0x1658F940)
+#define FAHINIEDBKN_CTOR_OFFSET UNITYSDK_OFFSET(0x170692E0)
+#define FAHINIEDBKN_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17069480)
+#define FAHINIEDBKN_OEIGHILHALB_OFFSET UNITYSDK_OFFSET(0x170695D0)
+#define FAHINIEDBKN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17069370)
+#define FAHINIEDBKN_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17069430)
+#define FAHINIEDBKN_TICK_OFFSET UNITYSDK_OFFSET(0x170696E0)
 
-inline static constexpr unsigned int FAHINIEDBKN_TypeDefinitionIndex = 54640;
+inline static constexpr unsigned int FAHINIEDBKN_TypeDefinitionIndex = 55769;
 
 	class FAHINIEDBKN : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::WaitMusicCompositionStageStartEvent* IGHAHBNLIJA; // 0x18
-		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
+		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x18
+		::RPG::GameCore::WaitMusicCompositionStageStartEvent* IGHAHBNLIJA; // 0x20
 		::KFELGAIGHAP* ILEMLGEGLCC; // 0x28
 		::System::Boolean BHEIANKOOPN; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaitMusicCompositionStageStartEvent* a2)

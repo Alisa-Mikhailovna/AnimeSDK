@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define GKCICCMHIIN_CTOR_OFFSET UNITYSDK_OFFSET(0x169C0D80)
-#define GKCICCMHIIN_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0x169C0D00)
+#define GKCICCMHIIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1751FD20)
+#define GKCICCMHIIN_MBABPIHGAJN_OFFSET UNITYSDK_OFFSET(0x1751FCA0)
 
-inline static constexpr unsigned int GKCICCMHIIN_TypeDefinitionIndex = 56296;
+inline static constexpr unsigned int GKCICCMHIIN_TypeDefinitionIndex = 57425;
 
 	class GKCICCMHIIN
 	{

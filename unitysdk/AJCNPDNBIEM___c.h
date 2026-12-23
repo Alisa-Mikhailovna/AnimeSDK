@@ -4,18 +4,18 @@
 class AJCNPDNBIEM;
 namespace System { class Object; }
 
-#define AJCNPDNBIEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F67A820)
-#define AJCNPDNBIEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F67A860)
-#define AJCNPDNBIEM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F67A870)
+#define AJCNPDNBIEM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20544ED0)
+#define AJCNPDNBIEM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20544F10)
+#define AJCNPDNBIEM___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20544F20)
 
-inline static constexpr unsigned int AJCNPDNBIEM___c_TypeDefinitionIndex = 32061;
+inline static constexpr unsigned int AJCNPDNBIEM___c_TypeDefinitionIndex = 32819;
 
 	class AJCNPDNBIEM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D940);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2BB90);
 		}
 
 		static ::System::Void _cctor()

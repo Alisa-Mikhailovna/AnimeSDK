@@ -5,7 +5,7 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-inline static constexpr unsigned int FHMCLFNOJNJ_TypeDefinitionIndex = 55610;
+inline static constexpr unsigned int FHMCLFNOJNJ_TypeDefinitionIndex = 56739;
 
 	struct alignas(8) FHMCLFNOJNJ
 	{

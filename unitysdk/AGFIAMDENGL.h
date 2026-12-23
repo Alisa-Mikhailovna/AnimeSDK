@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WolfBroGunFire; }
 
-#define AGFIAMDENGL_CTOR_OFFSET UNITYSDK_OFFSET(0xD5E0900)
-#define AGFIAMDENGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5E0930)
+#define AGFIAMDENGL_CTOR_OFFSET UNITYSDK_OFFSET(0xF55F190)
+#define AGFIAMDENGL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF55F1C0)
 
-inline static constexpr unsigned int AGFIAMDENGL_TypeDefinitionIndex = 60227;
+inline static constexpr unsigned int AGFIAMDENGL_TypeDefinitionIndex = 61363;
 
 	class AGFIAMDENGL
 	{

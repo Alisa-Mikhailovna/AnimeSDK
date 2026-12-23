@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class ToggleSkillPreShow; }
 
-#define KGIJIJGDHMC_CTOR_OFFSET UNITYSDK_OFFSET(0xBC807C0)
-#define KGIJIJGDHMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBC807F0)
+#define KGIJIJGDHMC_CTOR_OFFSET UNITYSDK_OFFSET(0xC36DD90)
+#define KGIJIJGDHMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC36DDC0)
 
-inline static constexpr unsigned int KGIJIJGDHMC_TypeDefinitionIndex = 56909;
+inline static constexpr unsigned int KGIJIJGDHMC_TypeDefinitionIndex = 58038;
 
 	class KGIJIJGDHMC
 	{

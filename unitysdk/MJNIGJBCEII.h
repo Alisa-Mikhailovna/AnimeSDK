@@ -5,10 +5,10 @@ class ACNFHAKPMIK;
 namespace RPG::Client { class MonoEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MJNIGJBCEII_CTOR_OFFSET UNITYSDK_OFFSET(0xC229190)
-#define MJNIGJBCEII_GEOAKBLMIEG_OFFSET UNITYSDK_OFFSET(0xC229250)
+#define MJNIGJBCEII_CTOR_OFFSET UNITYSDK_OFFSET(0xC9B8460)
+#define MJNIGJBCEII_GEOAKBLMIEG_OFFSET UNITYSDK_OFFSET(0xC9B8520)
 
-inline static constexpr unsigned int MJNIGJBCEII_TypeDefinitionIndex = 56928;
+inline static constexpr unsigned int MJNIGJBCEII_TypeDefinitionIndex = 58057;
 
 	class MJNIGJBCEII : public ::NFGENDDOCJJ
 	{

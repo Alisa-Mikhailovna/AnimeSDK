@@ -3,10 +3,10 @@
 namespace RPG::Client { class RoadRashGameAbility_Charging; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CPPOFHANPJD_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F20D0)
-#define CPPOFHANPJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE8F2100)
+#define CPPOFHANPJD_CTOR_OFFSET UNITYSDK_OFFSET(0xF30F420)
+#define CPPOFHANPJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF30F450)
 
-inline static constexpr unsigned int CPPOFHANPJD_TypeDefinitionIndex = 59659;
+inline static constexpr unsigned int CPPOFHANPJD_TypeDefinitionIndex = 60793;
 
 	class CPPOFHANPJD
 	{

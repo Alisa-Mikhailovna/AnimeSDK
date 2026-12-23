@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int OOONMHBBJOP_TypeDefinitionIndex = 79840;
+inline static constexpr unsigned int OOONMHBBJOP_TypeDefinitionIndex = 81421;
 
 	class OOONMHBBJOP : public ::System::Object
 	{

@@ -5,16 +5,17 @@
 class PCOMPBCHHKC;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DKFOGCDDCEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D777140)
+#define DKFOGCDDCEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BA1A0)
 
-inline static constexpr unsigned int DKFOGCDDCEF_TypeDefinitionIndex = 37861;
+inline static constexpr unsigned int DKFOGCDDCEF_TypeDefinitionIndex = 38521;
 
 	class DKFOGCDDCEF : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::PCOMPBCHHKC*>* MGNIOFFNIGH; // 0x10
-		::System::DateTime CMIEOOODDIA; // 0x18
-		::System::Int32 DAPKEKNHHMH; // 0x20
+		::System::Int32 DAPKEKNHHMH; // 0x18
+		::System::Byte _padding0[0x4];
+		::System::DateTime CMIEOOODDIA; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DKFOGCDDCEF_CTOR_OFFSET))(this);

@@ -5,16 +5,16 @@ class OMGONAELHIE;
 namespace RPG::Client { class IAssetOperation; }
 namespace System { class String; }
 
-#define OMGONAELHIE___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC827840)
-#define OMGONAELHIE___C__DISPLAYCLASS10_0___DICEAPPEAR_B__1_OFFSET UNITYSDK_OFFSET(0xC828CE0)
+#define OMGONAELHIE___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD029C20)
+#define OMGONAELHIE___C__DISPLAYCLASS10_0___DICEAPPEAR_B__1_OFFSET UNITYSDK_OFFSET(0xD02B0C0)
 
-inline static constexpr unsigned int OMGONAELHIE___c__DisplayClass10_0_TypeDefinitionIndex = 59711;
+inline static constexpr unsigned int OMGONAELHIE___c__DisplayClass10_0_TypeDefinitionIndex = 60845;
 
 	class OMGONAELHIE___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::System::String* texturePath; // 0x10
-		::OMGONAELHIE* __4__this; // 0x18
+		::OMGONAELHIE* __4__this; // 0x10
+		::System::String* texturePath; // 0x18
 		::System::UInt32 slotID; // 0x20
 		::System::Void _ctor()
 		{

@@ -5,10 +5,10 @@ class DMOJAEDFBID;
 class GEDMHFPPBHN;
 namespace RPG::GameCore { class GameEntity; }
 
-#define DMOJAEDFBID___C__DISPLAYCLASS73_0_CTOR_OFFSET UNITYSDK_OFFSET(0x10C3B580)
-#define DMOJAEDFBID___C__DISPLAYCLASS73_0___GETSUMMONEDITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x10C3B590)
+#define DMOJAEDFBID___C__DISPLAYCLASS73_0_CTOR_OFFSET UNITYSDK_OFFSET(0x11CD0A90)
+#define DMOJAEDFBID___C__DISPLAYCLASS73_0___GETSUMMONEDITEMS_B__0_OFFSET UNITYSDK_OFFSET(0x11CD16B0)
 
-inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass73_0_TypeDefinitionIndex = 73299;
+inline static constexpr unsigned int DMOJAEDFBID___c__DisplayClass73_0_TypeDefinitionIndex = 74510;
 
 	class DMOJAEDFBID___c__DisplayClass73_0 : public ::System::Object
 	{

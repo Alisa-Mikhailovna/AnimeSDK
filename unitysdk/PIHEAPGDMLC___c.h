@@ -4,18 +4,18 @@
 class PIHEAPGDMLC;
 namespace System { class Object; }
 
-#define PIHEAPGDMLC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2188D0)
-#define PIHEAPGDMLC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F218910)
-#define PIHEAPGDMLC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F218920)
+#define PIHEAPGDMLC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200E1770)
+#define PIHEAPGDMLC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200E17B0)
+#define PIHEAPGDMLC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200E17C0)
 
-inline static constexpr unsigned int PIHEAPGDMLC___c_TypeDefinitionIndex = 28756;
+inline static constexpr unsigned int PIHEAPGDMLC___c_TypeDefinitionIndex = 29516;
 
 	class PIHEAPGDMLC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x38460);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DC90);
 		}
 
 		static ::System::Void _cctor()

@@ -2,13 +2,13 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Rendering/IntParameter.h"
 
-#define UNITYENGINE_RENDERING_MININTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20575790)
-#define UNITYENGINE_RENDERING_MININTPARAMETER_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x20575770)
-#define UNITYENGINE_RENDERING_MININTPARAMETER_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x20575780)
+#define UNITYENGINE_RENDERING_MININTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2146CCE0)
+#define UNITYENGINE_RENDERING_MININTPARAMETER_GET_VALUE_OFFSET UNITYSDK_OFFSET(0x2146CCC0)
+#define UNITYENGINE_RENDERING_MININTPARAMETER_SET_VALUE_OFFSET UNITYSDK_OFFSET(0x2146CCD0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int MinIntParameter_TypeDefinitionIndex = 36555;
+	inline static constexpr unsigned int MinIntParameter_TypeDefinitionIndex = 37313;
 
 	class MinIntParameter : public ::UnityEngine::Rendering::IntParameter
 	{

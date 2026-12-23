@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int STDetectMoneyType_TypeDefinitionIndex = 24938;
+	inline static constexpr unsigned int STDetectMoneyType_TypeDefinitionIndex = 25592;
 
 	enum class STDetectMoneyType : ::System::Int32
 	{

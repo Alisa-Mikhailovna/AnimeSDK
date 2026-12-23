@@ -4,20 +4,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ItemUseDataRow; }
 
-#define RPG_GAMECORE_ITEMUSEDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E3160)
-#define RPG_GAMECORE_ITEMUSEDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9E2AB0)
+#define RPG_GAMECORE_ITEMUSEDATAROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F88CD00)
+#define RPG_GAMECORE_ITEMUSEDATAROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F88C650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemUseDataRow_TypeDefinitionIndex = 14028;
+	inline static constexpr unsigned int ItemUseDataRow_TypeDefinitionIndex = 14394;
 
 	class ItemUseDataRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* UseParam; // 0x10
 		::System::UInt32 UseMultipleMax; // 0x18
-		::System::UInt32 UseDataID; // 0x1C
-		::System::Boolean IsAutoUse; // 0x20
+		::System::Boolean IsAutoUse; // 0x1C
+		::System::Byte _padding0[0x3];
+		::System::UInt32 UseDataID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ITEMUSEDATAROW_CTOR_OFFSET))(this);

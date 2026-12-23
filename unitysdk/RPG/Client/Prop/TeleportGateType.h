@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int TeleportGateType_TypeDefinitionIndex = 81670;
+	inline static constexpr unsigned int TeleportGateType_TypeDefinitionIndex = 83575;
 
 	enum class TeleportGateType : ::System::Int32
 	{

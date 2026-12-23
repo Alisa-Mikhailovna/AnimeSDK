@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SpanSplitEnumerator_1_SpanSplitValue_TypeDefinitionIndex = 6573;
+	inline static constexpr unsigned int SpanSplitEnumerator_1_SpanSplitValue_TypeDefinitionIndex = 6586;
 
 	template <typename T>
 	struct alignas(8) SpanSplitEnumerator_1_SpanSplitValue

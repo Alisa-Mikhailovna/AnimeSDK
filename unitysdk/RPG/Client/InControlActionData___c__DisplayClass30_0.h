@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace InControl { class PlayerAction; }
 
-#define RPG_CLIENT_INCONTROLACTIONDATA___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD78E00)
-#define RPG_CLIENT_INCONTROLACTIONDATA___C__DISPLAYCLASS30_0__SWITCHDEFAULTSUBMITANDCANCEL_B__0_OFFSET UNITYSDK_OFFSET(0xDD7AD00)
+#define RPG_CLIENT_INCONTROLACTIONDATA___C__DISPLAYCLASS30_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE71DED0)
+#define RPG_CLIENT_INCONTROLACTIONDATA___C__DISPLAYCLASS30_0__SWITCHDEFAULTSUBMITANDCANCEL_B__0_OFFSET UNITYSDK_OFFSET(0xE71FA00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int InControlActionData___c__DisplayClass30_0_TypeDefinitionIndex = 62681;
+	inline static constexpr unsigned int InControlActionData___c__DisplayClass30_0_TypeDefinitionIndex = 63842;
 
 	class InControlActionData___c__DisplayClass30_0 : public ::System::Object
 	{

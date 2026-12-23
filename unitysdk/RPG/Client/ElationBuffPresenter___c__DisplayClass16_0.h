@@ -5,12 +5,12 @@ class DEKIPIJNJBJ;
 class LDJIOJPKFAJ;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ELATIONBUFFPRESENTER___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD740B10)
-#define RPG_CLIENT_ELATIONBUFFPRESENTER___C__DISPLAYCLASS16_0__SETUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xD741570)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0D7AF0)
+#define RPG_CLIENT_ELATIONBUFFPRESENTER___C__DISPLAYCLASS16_0__SETUPVIEW_B__0_OFFSET UNITYSDK_OFFSET(0xE0D8550)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElationBuffPresenter___c__DisplayClass16_0_TypeDefinitionIndex = 73175;
+	inline static constexpr unsigned int ElationBuffPresenter___c__DisplayClass16_0_TypeDefinitionIndex = 74386;
 
 	class ElationBuffPresenter___c__DisplayClass16_0 : public ::System::Object
 	{

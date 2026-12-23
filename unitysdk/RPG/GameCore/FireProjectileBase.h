@@ -9,13 +9,13 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_FIREPROJECTILEBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B8B70)
-#define RPG_GAMECORE_FIREPROJECTILEBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8B8D70)
-#define RPG_GAMECORE_FIREPROJECTILEBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8B8B90)
+#define RPG_GAMECORE_FIREPROJECTILEBASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74D990)
+#define RPG_GAMECORE_FIREPROJECTILEBASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F74DB90)
+#define RPG_GAMECORE_FIREPROJECTILEBASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F74D9B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FireProjectileBase_TypeDefinitionIndex = 22994;
+	inline static constexpr unsigned int FireProjectileBase_TypeDefinitionIndex = 23642;
 
 	class FireProjectileBase : public ::RPG::GameCore::TaskConfig
 	{

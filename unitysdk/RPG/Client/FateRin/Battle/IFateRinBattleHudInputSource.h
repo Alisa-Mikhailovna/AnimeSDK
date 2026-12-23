@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int IFateRinBattleHudInputSource_TypeDefinitionIndex = 83748;
+	inline static constexpr unsigned int IFateRinBattleHudInputSource_TypeDefinitionIndex = 85675;
 
 	class IFateRinBattleHudInputSource
 	{

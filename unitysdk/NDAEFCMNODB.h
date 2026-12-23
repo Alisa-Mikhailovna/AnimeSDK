@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define NDAEFCMNODB_CTOR_OFFSET UNITYSDK_OFFSET(0x1D907DB0)
+#define NDAEFCMNODB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E74B770)
 
-inline static constexpr unsigned int NDAEFCMNODB_TypeDefinitionIndex = 37807;
+inline static constexpr unsigned int NDAEFCMNODB_TypeDefinitionIndex = 38467;
 
 	class NDAEFCMNODB : public ::System::Attribute
 	{

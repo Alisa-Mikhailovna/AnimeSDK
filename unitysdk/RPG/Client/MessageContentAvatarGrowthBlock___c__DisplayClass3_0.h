@@ -4,18 +4,18 @@
 namespace RPG::Client { class MessageContentAvatarGrowthBlock; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_MESSAGECONTENTAVATARGROWTHBLOCK___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE12C590)
-#define RPG_CLIENT_MESSAGECONTENTAVATARGROWTHBLOCK___C__DISPLAYCLASS3_0__REQUESTDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE12C6C0)
+#define RPG_CLIENT_MESSAGECONTENTAVATARGROWTHBLOCK___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEADF070)
+#define RPG_CLIENT_MESSAGECONTENTAVATARGROWTHBLOCK___C__DISPLAYCLASS3_0__REQUESTDATA_B__0_OFFSET UNITYSDK_OFFSET(0xEADF1A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MessageContentAvatarGrowthBlock___c__DisplayClass3_0_TypeDefinitionIndex = 64694;
+	inline static constexpr unsigned int MessageContentAvatarGrowthBlock___c__DisplayClass3_0_TypeDefinitionIndex = 65878;
 
 	class MessageContentAvatarGrowthBlock___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::MessageContentAvatarGrowthBlock* __4__this; // 0x10
-		::System::Action_1<::System::UInt32>* callback; // 0x18
+		::System::Action_1<::System::UInt32>* callback; // 0x10
+		::RPG::Client::MessageContentAvatarGrowthBlock* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_MESSAGECONTENTAVATARGROWTHBLOCK___C__DISPLAYCLASS3_0_CTOR_OFFSET))(this);

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define LAGKECNIKFL_CTOR_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define LAGKECNIKFL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1BAE0)
+#define LAGKECNIKFL_CTOR_OFFSET UNITYSDK_OFFSET(0xB540)
+#define LAGKECNIKFL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E840)
 
-inline static constexpr unsigned int LAGKECNIKFL_TypeDefinitionIndex = 69619;
+inline static constexpr unsigned int LAGKECNIKFL_TypeDefinitionIndex = 70820;
 
 	struct alignas(4) LAGKECNIKFL
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChronicleStatus_TypeDefinitionIndex = 68015;
+	inline static constexpr unsigned int ChronicleStatus_TypeDefinitionIndex = 69207;
 
 	enum class ChronicleStatus : ::System::Int32
 	{

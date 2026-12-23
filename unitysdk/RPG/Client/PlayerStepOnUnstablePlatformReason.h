@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayerStepOnUnstablePlatformReason_TypeDefinitionIndex = 62289;
+	inline static constexpr unsigned int PlayerStepOnUnstablePlatformReason_TypeDefinitionIndex = 63450;
 
 	enum class PlayerStepOnUnstablePlatformReason : ::System::Int32
 	{

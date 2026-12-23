@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class RetrySwordTrainingFinalBattle; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DOENAKODAJI_CTOR_OFFSET UNITYSDK_OFFSET(0x12DDB510)
-#define DOENAKODAJI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x12DDB520)
-#define DOENAKODAJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DDB560)
-#define DOENAKODAJI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x12DDB5E0)
-#define DOENAKODAJI_TICK_OFFSET UNITYSDK_OFFSET(0x12DDB630)
+#define DOENAKODAJI_CTOR_OFFSET UNITYSDK_OFFSET(0x13E91670)
+#define DOENAKODAJI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x13E91680)
+#define DOENAKODAJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E916C0)
+#define DOENAKODAJI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x13E91740)
+#define DOENAKODAJI_TICK_OFFSET UNITYSDK_OFFSET(0x13E91790)
 
-inline static constexpr unsigned int DOENAKODAJI_TypeDefinitionIndex = 59658;
+inline static constexpr unsigned int DOENAKODAJI_TypeDefinitionIndex = 60792;
 
 	class DOENAKODAJI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::RetrySwordTrainingFinalBattle* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::RetrySwordTrainingFinalBattle* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RetrySwordTrainingFinalBattle* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::RetrySwordTrainingFinalBattle*))((::PBYTE)hIl2Cpp + DOENAKODAJI_CTOR_OFFSET))(this, a1, a2);

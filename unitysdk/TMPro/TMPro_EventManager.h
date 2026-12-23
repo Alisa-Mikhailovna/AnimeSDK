@@ -11,85 +11,85 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Object; }
 
-#define TMPRO_TMPRO_EVENTMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20600650)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_COLOR_GRADIENT_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x20600190)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_COMPUTE_DT_EVENT_OFFSET UNITYSDK_OFFSET(0x20600550)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_DRAG_AND_DROP_MATERIAL_CHANGED_OFFSET UNITYSDK_OFFSET(0x205FFFE0)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_FONT_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x205FFCE0)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_MATERIAL_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x205FFBE0)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_RESOURCES_LOADED_OFFSET UNITYSDK_OFFSET(0x206003A0)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_SPRITE_ASSET_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x205FFDE0)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXTMESHPRO_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x205FFEE0)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXTMESHPRO_UGUI_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x20600450)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXT_CHANGED_OFFSET UNITYSDK_OFFSET(0x20600240)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXT_STYLE_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x206000E0)
-#define TMPRO_TMPRO_EVENTMANAGER_ON_TMP_SETTINGS_CHANGED_OFFSET UNITYSDK_OFFSET(0x206002F0)
+#define TMPRO_TMPRO_EVENTMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x214F7EC0)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_COLOR_GRADIENT_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7A00)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_COMPUTE_DT_EVENT_OFFSET UNITYSDK_OFFSET(0x214F7DC0)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_DRAG_AND_DROP_MATERIAL_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7850)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_FONT_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7550)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_MATERIAL_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7450)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_RESOURCES_LOADED_OFFSET UNITYSDK_OFFSET(0x214F7C10)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_SPRITE_ASSET_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7650)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXTMESHPRO_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7750)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXTMESHPRO_UGUI_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7CC0)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXT_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7AB0)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_TEXT_STYLE_PROPERTY_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7950)
+#define TMPRO_TMPRO_EVENTMANAGER_ON_TMP_SETTINGS_CHANGED_OFFSET UNITYSDK_OFFSET(0x214F7B60)
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TMPro_EventManager_TypeDefinitionIndex = 45751;
+	inline static constexpr unsigned int TMPro_EventManager_TypeDefinitionIndex = 46579;
 
 	class TMPro_EventManager : public ::System::Object
 	{
 	public:
-		static ::TMPro::FastAction_1<::UnityEngine::Object*>** StaticGet_TEXT_CHANGED_EVENT()
-		{
-			return (::TMPro::FastAction_1<::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A7E0);
-		}
-
-		static ::TMPro::FastAction_2<::System::Object*, ::TMPro::Compute_DT_EventArgs*>** StaticGet_COMPUTE_DT_EVENT()
-		{
-			return (::TMPro::FastAction_2<::System::Object*, ::TMPro::Compute_DT_EventArgs*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A7E8);
-		}
-
 		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>** StaticGet_SPRITE_ASSET_PROPERTY_EVENT()
 		{
-			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A7F0);
-		}
-
-		static ::TMPro::FastAction** StaticGet_RESOURCE_LOAD_EVENT()
-		{
-			return (::TMPro::FastAction**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A7F8);
-		}
-
-		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>** StaticGet_FONT_PROPERTY_EVENT()
-		{
-			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A800);
-		}
-
-		static ::TMPro::FastAction_3<::UnityEngine::GameObject*, ::UnityEngine::Material*, ::UnityEngine::Material*>** StaticGet_DRAG_AND_DROP_MATERIAL_EVENT()
-		{
-			return (::TMPro::FastAction_3<::UnityEngine::GameObject*, ::UnityEngine::Material*, ::UnityEngine::Material*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A808);
-		}
-
-		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>** StaticGet_TEXTMESHPRO_UGUI_PROPERTY_EVENT()
-		{
-			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A810);
+			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x497E0);
 		}
 
 		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Material*>** StaticGet_MATERIAL_PROPERTY_EVENT()
 		{
-			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Material*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A818);
+			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Material*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x497E8);
 		}
 
-		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>** StaticGet_TEXTMESHPRO_PROPERTY_EVENT()
+		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>** StaticGet_TEXTMESHPRO_UGUI_PROPERTY_EVENT()
 		{
-			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A820);
+			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x497F0);
 		}
 
 		static ::TMPro::FastAction_1<::System::Boolean>** StaticGet_TEXT_STYLE_PROPERTY_EVENT()
 		{
-			return (::TMPro::FastAction_1<::System::Boolean>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A828);
-		}
-
-		static ::TMPro::FastAction** StaticGet_TMP_SETTINGS_PROPERTY_EVENT()
-		{
-			return (::TMPro::FastAction**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A830);
+			return (::TMPro::FastAction_1<::System::Boolean>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x497F8);
 		}
 
 		static ::TMPro::FastAction_1<::UnityEngine::Object*>** StaticGet_COLOR_GRADIENT_PROPERTY_EVENT()
 		{
-			return (::TMPro::FastAction_1<::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x6A838);
+			return (::TMPro::FastAction_1<::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49800);
+		}
+
+		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>** StaticGet_FONT_PROPERTY_EVENT()
+		{
+			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49808);
+		}
+
+		static ::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>** StaticGet_TEXTMESHPRO_PROPERTY_EVENT()
+		{
+			return (::TMPro::FastAction_2<::System::Boolean, ::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49810);
+		}
+
+		static ::TMPro::FastAction** StaticGet_RESOURCE_LOAD_EVENT()
+		{
+			return (::TMPro::FastAction**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49818);
+		}
+
+		static ::TMPro::FastAction_2<::System::Object*, ::TMPro::Compute_DT_EventArgs*>** StaticGet_COMPUTE_DT_EVENT()
+		{
+			return (::TMPro::FastAction_2<::System::Object*, ::TMPro::Compute_DT_EventArgs*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49820);
+		}
+
+		static ::TMPro::FastAction** StaticGet_TMP_SETTINGS_PROPERTY_EVENT()
+		{
+			return (::TMPro::FastAction**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49828);
+		}
+
+		static ::TMPro::FastAction_1<::UnityEngine::Object*>** StaticGet_TEXT_CHANGED_EVENT()
+		{
+			return (::TMPro::FastAction_1<::UnityEngine::Object*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49830);
+		}
+
+		static ::TMPro::FastAction_3<::UnityEngine::GameObject*, ::UnityEngine::Material*, ::UnityEngine::Material*>** StaticGet_DRAG_AND_DROP_MATERIAL_EVENT()
+		{
+			return (::TMPro::FastAction_3<::UnityEngine::GameObject*, ::UnityEngine::Material*, ::UnityEngine::Material*>**)UnitySDK::FromName("TMPro", "TMPro_EventManager")->GetStaticField(0x49838);
 		}
 
 		static ::System::Void _cctor()

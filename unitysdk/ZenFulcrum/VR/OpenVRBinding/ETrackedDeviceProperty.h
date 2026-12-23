@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int ETrackedDeviceProperty_TypeDefinitionIndex = 40150;
+	inline static constexpr unsigned int ETrackedDeviceProperty_TypeDefinitionIndex = 40809;
 
 	enum class ETrackedDeviceProperty : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace Proto { class MonopolyActionResult; }
 
-#define OEDKBKLPANI_CTOR_OFFSET UNITYSDK_OFFSET(0xC6DCD20)
-#define OEDKBKLPANI_EIMIIHEDKFM_OFFSET UNITYSDK_OFFSET(0xC6DCDB0)
-#define OEDKBKLPANI_TRIGGER_OFFSET UNITYSDK_OFFSET(0xC6DCC80)
+#define OEDKBKLPANI_CTOR_OFFSET UNITYSDK_OFFSET(0xCEFB8A0)
+#define OEDKBKLPANI_EIMIIHEDKFM_OFFSET UNITYSDK_OFFSET(0xCEFB930)
+#define OEDKBKLPANI_TRIGGER_OFFSET UNITYSDK_OFFSET(0xCEFB800)
 
-inline static constexpr unsigned int OEDKBKLPANI_TypeDefinitionIndex = 68162;
+inline static constexpr unsigned int OEDKBKLPANI_TypeDefinitionIndex = 69354;
 
 	class OEDKBKLPANI : public ::System::Object
 	{

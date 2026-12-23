@@ -1,33 +1,33 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-#include "unitysdk/NKGFGOAEKJC_AFLGOJFICFH.h"
+#include "unitysdk/NKGFGOAEKJC_DCKEIBOBODK.h"
 class HJKGHIFLLAO;
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NKGFGOAEKJC_CCALJNGOIPK_OFFSET UNITYSDK_OFFSET(0xC5185C0)
-#define NKGFGOAEKJC_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5187C0)
-#define NKGFGOAEKJC_GNNMKIOFKKB_OFFSET UNITYSDK_OFFSET(0xC517E50)
-#define NKGFGOAEKJC_HIIMEIFGMFF_1_OFFSET UNITYSDK_OFFSET(0xC518380)
-#define NKGFGOAEKJC_HIIMEIFGMFF_OFFSET UNITYSDK_OFFSET(0xC517F00)
-#define NKGFGOAEKJC_MEILPOCGIIK_OFFSET UNITYSDK_OFFSET(0xC517D50)
+#define NKGFGOAEKJC_CCALJNGOIPK_OFFSET UNITYSDK_OFFSET(0xCCC6EA0)
+#define NKGFGOAEKJC_CCTOR_OFFSET UNITYSDK_OFFSET(0xCCC70A0)
+#define NKGFGOAEKJC_GNNMKIOFKKB_OFFSET UNITYSDK_OFFSET(0xCCC6730)
+#define NKGFGOAEKJC_HIIMEIFGMFF_1_OFFSET UNITYSDK_OFFSET(0xCCC6C60)
+#define NKGFGOAEKJC_HIIMEIFGMFF_OFFSET UNITYSDK_OFFSET(0xCCC67E0)
+#define NKGFGOAEKJC_MEILPOCGIIK_OFFSET UNITYSDK_OFFSET(0xCCC6630)
 
-inline static constexpr unsigned int NKGFGOAEKJC_TypeDefinitionIndex = 81313;
+inline static constexpr unsigned int NKGFGOAEKJC_TypeDefinitionIndex = 83218;
 
 	class NKGFGOAEKJC : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::Object*>** StaticGet_DMPIGOFPLLB()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::Object*>**)UnitySDK::FromName("", "NKGFGOAEKJC")->GetStaticField(0x415E0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::Object*>**)UnitySDK::FromName("", "NKGFGOAEKJC")->GetStaticField(0x3B4E0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::String*>** StaticGet_CAPEMEGKBPD()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::String*>**)UnitySDK::FromName("", "NKGFGOAEKJC")->GetStaticField(0x415E8);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::String*>**)UnitySDK::FromName("", "NKGFGOAEKJC")->GetStaticField(0x3B4E8);
 		}
 
 		static ::System::Void _cctor()
@@ -35,9 +35,9 @@ inline static constexpr unsigned int NKGFGOAEKJC_TypeDefinitionIndex = 81313;
 			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + NKGFGOAEKJC_CCTOR_OFFSET))();
 		}
 
-		static ::System::Void MEILPOCGIIK(::RPG::GameCore::GameEntity* a1, ::NKGFGOAEKJC_AFLGOJFICFH a2)
+		static ::System::Void MEILPOCGIIK(::RPG::GameCore::GameEntity* a1, ::NKGFGOAEKJC_DCKEIBOBODK a2)
 		{
-			return ((::System::Void(*)(::RPG::GameCore::GameEntity*, ::NKGFGOAEKJC_AFLGOJFICFH))((::PBYTE)hIl2Cpp + NKGFGOAEKJC_MEILPOCGIIK_OFFSET))(a1, a2);
+			return ((::System::Void(*)(::RPG::GameCore::GameEntity*, ::NKGFGOAEKJC_DCKEIBOBODK))((::PBYTE)hIl2Cpp + NKGFGOAEKJC_MEILPOCGIIK_OFFSET))(a1, a2);
 		}
 
 		static ::System::Void GNNMKIOFKKB(::RPG::GameCore::GameEntity* a1)

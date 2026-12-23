@@ -4,18 +4,18 @@
 class DCAMGFEKEBH;
 namespace System { class Object; }
 
-#define JBIAMEODIHF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8749A0)
-#define JBIAMEODIHF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8749E0)
-#define JBIAMEODIHF___C___CCTOR_B__8_0_OFFSET UNITYSDK_OFFSET(0x1D8749F0)
+#define JBIAMEODIHF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E6B7B90)
+#define JBIAMEODIHF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6B7BD0)
+#define JBIAMEODIHF___C___CCTOR_B__8_0_OFFSET UNITYSDK_OFFSET(0x1E6B7BE0)
 
-inline static constexpr unsigned int JBIAMEODIHF___c_TypeDefinitionIndex = 37826;
+inline static constexpr unsigned int JBIAMEODIHF___c_TypeDefinitionIndex = 38486;
 
 	class JBIAMEODIHF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70FB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F520);
 		}
 
 		static ::System::Void _cctor()

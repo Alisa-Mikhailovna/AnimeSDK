@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityTimeModuleType_TypeDefinitionIndex = 11249;
+	inline static constexpr unsigned int ActivityTimeModuleType_TypeDefinitionIndex = 11581;
 
 	enum class ActivityTimeModuleType : ::System::Int32
 	{

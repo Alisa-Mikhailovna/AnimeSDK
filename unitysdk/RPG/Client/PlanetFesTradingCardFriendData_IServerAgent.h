@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesTradingCardFriendData_IServerAgent_TypeDefinitionIndex = 68520;
+	inline static constexpr unsigned int PlanetFesTradingCardFriendData_IServerAgent_TypeDefinitionIndex = 69712;
 
 	class PlanetFesTradingCardFriendData_IServerAgent
 	{

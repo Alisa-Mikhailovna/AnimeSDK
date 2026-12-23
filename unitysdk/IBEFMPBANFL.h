@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class DDJGBFMADIB;
 
-#define IBEFMPBANFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DCCBC20)
-#define IBEFMPBANFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCBCA0)
+#define IBEFMPBANFL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EB3E450)
+#define IBEFMPBANFL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3E4D0)
 
-inline static constexpr unsigned int IBEFMPBANFL_TypeDefinitionIndex = 44486;
+inline static constexpr unsigned int IBEFMPBANFL_TypeDefinitionIndex = 45144;
 
 	class IBEFMPBANFL : public ::System::Object
 	{

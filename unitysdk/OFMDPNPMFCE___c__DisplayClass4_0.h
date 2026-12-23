@@ -4,10 +4,10 @@
 class OFMDPNPMFCE;
 namespace System { class Action; }
 
-#define OFMDPNPMFCE___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6FC2F0)
-#define OFMDPNPMFCE___C__DISPLAYCLASS4_0___SUBSCRIBE_B__0_OFFSET UNITYSDK_OFFSET(0x1D6FC4B0)
+#define OFMDPNPMFCE___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E53F230)
+#define OFMDPNPMFCE___C__DISPLAYCLASS4_0___SUBSCRIBE_B__0_OFFSET UNITYSDK_OFFSET(0x1E53F3D0)
 
-inline static constexpr unsigned int OFMDPNPMFCE___c__DisplayClass4_0_TypeDefinitionIndex = 42833;
+inline static constexpr unsigned int OFMDPNPMFCE___c__DisplayClass4_0_TypeDefinitionIndex = 43478;
 
 	class OFMDPNPMFCE___c__DisplayClass4_0 : public ::System::Object
 	{

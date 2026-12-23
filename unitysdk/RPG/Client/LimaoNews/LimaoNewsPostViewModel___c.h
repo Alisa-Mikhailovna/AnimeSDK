@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOSTVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE328E0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOSTVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDE32920)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOSTVIEWMODEL___C__SHOWSUBMITTEDPOSTWINDOW_B__76_0_OFFSET UNITYSDK_OFFSET(0xDE32930)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOSTVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE7BD2C0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOSTVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE7BD300)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSPOSTVIEWMODEL___C__SHOWSUBMITTEDPOSTWINDOW_B__76_0_OFFSET UNITYSDK_OFFSET(0xE7BD310)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsPostViewModel___c_TypeDefinitionIndex = 83251;
+	inline static constexpr unsigned int LimaoNewsPostViewModel___c_TypeDefinitionIndex = 85159;
 
 	class LimaoNewsPostViewModel___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__76_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client.LimaoNews", "<>c")->GetStaticField(0x30F90);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.LimaoNews", "<>c")->GetStaticField(0x30F98);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.LimaoNews", "<>c")->GetStaticField(0x371D0);
+		}
+
+		static ::System::Action** StaticGet___9__76_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.Client.LimaoNews", "<>c")->GetStaticField(0x371D8);
 		}
 
 		static ::System::Void _cctor()

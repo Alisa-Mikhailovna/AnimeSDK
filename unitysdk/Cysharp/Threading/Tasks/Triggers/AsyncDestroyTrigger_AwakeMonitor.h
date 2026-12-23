@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace Cysharp::Threading::Tasks::Triggers { class AsyncDestroyTrigger; }
 
-#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCDESTROYTRIGGER_AWAKEMONITOR_CTOR_OFFSET UNITYSDK_OFFSET(0x203DD600)
-#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCDESTROYTRIGGER_AWAKEMONITOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x203DD8F0)
+#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCDESTROYTRIGGER_AWAKEMONITOR_CTOR_OFFSET UNITYSDK_OFFSET(0x212D68C0)
+#define CYSHARP_THREADING_TASKS_TRIGGERS_ASYNCDESTROYTRIGGER_AWAKEMONITOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x212D6BB0)
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int AsyncDestroyTrigger_AwakeMonitor_TypeDefinitionIndex = 39425;
+	inline static constexpr unsigned int AsyncDestroyTrigger_AwakeMonitor_TypeDefinitionIndex = 40084;
 
 	class AsyncDestroyTrigger_AwakeMonitor : public ::System::Object
 	{

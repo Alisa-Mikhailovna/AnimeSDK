@@ -7,18 +7,18 @@ class FCOEMCEDLNL;
 class MFHGBPDJJPE;
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define MFHGBPDJJPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3580D0)
-#define MFHGBPDJJPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E3580E0)
-#define MFHGBPDJJPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E358090)
+#define MFHGBPDJJPE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1EBE50)
+#define MFHGBPDJJPE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F1EBE60)
+#define MFHGBPDJJPE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1EBE10)
 
-inline static constexpr unsigned int MFHGBPDJJPE_TypeDefinitionIndex = 23035;
+inline static constexpr unsigned int MFHGBPDJJPE_TypeDefinitionIndex = 23683;
 
 	class MFHGBPDJJPE : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::System::Boolean FGFILICHKOH; // 0x20
-		::System::Boolean GNDCCBNILML; // 0x21
+		::System::Boolean GNDCCBNILML; // 0x20
+		::System::Boolean FGFILICHKOH; // 0x21
 		::System::Byte _padding0[0x2];
 		::RPG::GameCore::ElationTimeAtmosphereShowNumberType CBFGKOPANAK; // 0x24
 		::RPG::GameCore::ElationTimeAtmosphereType GMPGDEINODK; // 0x28

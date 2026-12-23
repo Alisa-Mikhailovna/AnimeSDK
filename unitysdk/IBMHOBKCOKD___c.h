@@ -7,29 +7,29 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IBMHOBKCOKD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16DEBE20)
-#define IBMHOBKCOKD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16DEBE60)
-#define IBMHOBKCOKD___C__DEEPCOPY_B__3_0_OFFSET UNITYSDK_OFFSET(0x16DEBE70)
-#define IBMHOBKCOKD___C__DEEPCOPY_B__3_1_OFFSET UNITYSDK_OFFSET(0x16DEBE80)
+#define IBMHOBKCOKD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17930070)
+#define IBMHOBKCOKD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x179300B0)
+#define IBMHOBKCOKD___C__DEEPCOPY_B__3_0_OFFSET UNITYSDK_OFFSET(0x179300C0)
+#define IBMHOBKCOKD___C__DEEPCOPY_B__3_1_OFFSET UNITYSDK_OFFSET(0x179300D0)
 
-inline static constexpr unsigned int IBMHOBKCOKD___c_TypeDefinitionIndex = 81472;
+inline static constexpr unsigned int IBMHOBKCOKD___c_TypeDefinitionIndex = 83377;
 
 	class IBMHOBKCOKD___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>** StaticGet___9__3_1()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31710);
-		}
-
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>, ::System::Int32>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31718);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19960);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>** StaticGet___9__3_1()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>, ::System::Collections::Generic::List_1<::UnityEngine::Vector2Int>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19968);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31720);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x19970);
 		}
 
 		static ::System::Void _cctor()

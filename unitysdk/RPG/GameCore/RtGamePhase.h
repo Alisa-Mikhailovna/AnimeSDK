@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtGamePhase_TypeDefinitionIndex = 17811;
+	inline static constexpr unsigned int RtGamePhase_TypeDefinitionIndex = 18431;
 
 	enum class RtGamePhase : ::System::Int32
 	{

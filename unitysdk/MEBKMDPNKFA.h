@@ -13,37 +13,36 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace System::Collections::Generic { template <typename T> class Stack_1; }
 namespace UnityEngine { class Collider; }
 
-#define MEBKMDPNKFA_BMKKLCMFJKG_OFFSET UNITYSDK_OFFSET(0xC16B9F0)
-#define MEBKMDPNKFA_CCTOR_OFFSET UNITYSDK_OFFSET(0xC16BAA0)
-#define MEBKMDPNKFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC16A6C0)
-#define MEBKMDPNKFA_DAAMKEHFPHM_OFFSET UNITYSDK_OFFSET(0xC16ADA0)
-#define MEBKMDPNKFA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC16A920)
-#define MEBKMDPNKFA_EDOIEDCFCGC_OFFSET UNITYSDK_OFFSET(0xC16AAC0)
-#define MEBKMDPNKFA_EHIPPPBOCOO_OFFSET UNITYSDK_OFFSET(0xC16B8E0)
-#define MEBKMDPNKFA_KDIFIJLKFPH_OFFSET UNITYSDK_OFFSET(0xC16AB10)
-#define MEBKMDPNKFA_KOAPJBOGKNG_OFFSET UNITYSDK_OFFSET(0xC16B850)
-#define MEBKMDPNKFA_MIJIOLLEBCD_OFFSET UNITYSDK_OFFSET(0xC16AA50)
-#define MEBKMDPNKFA_NCIGEJABJGG_OFFSET UNITYSDK_OFFSET(0xC16ACB0)
+#define MEBKMDPNKFA_BMKKLCMFJKG_OFFSET UNITYSDK_OFFSET(0xC8EDF70)
+#define MEBKMDPNKFA_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8EE020)
+#define MEBKMDPNKFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC8ECC40)
+#define MEBKMDPNKFA_DAAMKEHFPHM_OFFSET UNITYSDK_OFFSET(0xC8ED320)
+#define MEBKMDPNKFA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC8ECEA0)
+#define MEBKMDPNKFA_EDOIEDCFCGC_OFFSET UNITYSDK_OFFSET(0xC8ED040)
+#define MEBKMDPNKFA_EHIPPPBOCOO_OFFSET UNITYSDK_OFFSET(0xC8EDE60)
+#define MEBKMDPNKFA_KDIFIJLKFPH_OFFSET UNITYSDK_OFFSET(0xC8ED090)
+#define MEBKMDPNKFA_KOAPJBOGKNG_OFFSET UNITYSDK_OFFSET(0xC8EDDD0)
+#define MEBKMDPNKFA_MIJIOLLEBCD_OFFSET UNITYSDK_OFFSET(0xC8ECFD0)
+#define MEBKMDPNKFA_NCIGEJABJGG_OFFSET UNITYSDK_OFFSET(0xC8ED230)
 
-inline static constexpr unsigned int MEBKMDPNKFA_TypeDefinitionIndex = 62216;
+inline static constexpr unsigned int MEBKMDPNKFA_TypeDefinitionIndex = 63377;
 
 	class MEBKMDPNKFA : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::IDMGCEJLKLL*>* OPBHIAOJKIJ; // 0x10
-		::RPG::Client::TimeRewindRaycast* GDPMKBNGDKD; // 0x18
+		::Il2CppArray<::UnityEngine::Collider*>* CPBGNCJOOEO; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::RPG::Client::TimeRewindAnimRaycastBind*>* JDNHAGDIBFG; // 0x18
 		::RPG::GameCore::GameEntity* CFKHNPGEAJA; // 0x20
-		::System::Collections::Generic::Stack_1<::IDMGCEJLKLL*>* OAJEFLIPCNJ; // 0x28
-		::Il2CppArray<::UnityEngine::Collider*>* CPBGNCJOOEO; // 0x30
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::RPG::Client::TimeRewindAnimRaycastBind*>* JDNHAGDIBFG; // 0x38
-		::System::Int32 LHNHIOEGJAO; // 0x40
-		::System::Single NCFGEFEFDFA; // 0x44
-		::System::Boolean JAIFGEJPIAB; // 0x48
-		::System::Byte _padding0[0x3];
-		::System::Int32 LECLNGBPOBK; // 0x4C
+		::RPG::Client::TimeRewindRaycast* GDPMKBNGDKD; // 0x28
+		::System::Collections::Generic::List_1<::IDMGCEJLKLL*>* OPBHIAOJKIJ; // 0x30
+		::System::Collections::Generic::Stack_1<::IDMGCEJLKLL*>* OAJEFLIPCNJ; // 0x38
+		::System::Int32 LECLNGBPOBK; // 0x40
+		::System::Int32 LHNHIOEGJAO; // 0x44
+		::System::Single NCFGEFEFDFA; // 0x48
+		::System::Boolean JAIFGEJPIAB; // 0x4C
 		static ::Il2CppArray<::RPG::GameCore::EntityType>** StaticGet_EIFKMLHHPJB()
 		{
-			return (::Il2CppArray<::RPG::GameCore::EntityType>**)UnitySDK::FromName("", "MEBKMDPNKFA")->GetStaticField(0x71A10);
+			return (::Il2CppArray<::RPG::GameCore::EntityType>**)UnitySDK::FromName("", "MEBKMDPNKFA")->GetStaticField(0x77CA0);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::GameEntity* a1, ::RPG::Client::TimeRewindRaycast* a2)

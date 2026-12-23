@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtFlagRef_1_TypeDefinitionIndex = 55154;
+	inline static constexpr unsigned int RtFlagRef_1_TypeDefinitionIndex = 56283;
 
 	template <typename T>
 	class RtFlagRef_1 : public ::System::Object

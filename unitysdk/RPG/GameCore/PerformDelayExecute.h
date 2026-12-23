@@ -7,13 +7,13 @@ namespace RPG::GameCore { class PerformDelayExecute; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_PERFORMDELAYEXECUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0EA60)
-#define RPG_GAMECORE_PERFORMDELAYEXECUTE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB0EA70)
-#define RPG_GAMECORE_PERFORMDELAYEXECUTE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB0EA30)
+#define RPG_GAMECORE_PERFORMDELAYEXECUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B9010)
+#define RPG_GAMECORE_PERFORMDELAYEXECUTE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9B9020)
+#define RPG_GAMECORE_PERFORMDELAYEXECUTE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B8FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerformDelayExecute_TypeDefinitionIndex = 23257;
+	inline static constexpr unsigned int PerformDelayExecute_TypeDefinitionIndex = 23905;
 
 	class PerformDelayExecute : public ::RPG::GameCore::TaskConfig
 	{

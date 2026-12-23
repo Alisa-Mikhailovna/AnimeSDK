@@ -6,21 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyQuizPlayerConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONOPOLYQUIZPLAYERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAC28D0)
-#define RPG_GAMECORE_MONOPOLYQUIZPLAYERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAC21B0)
+#define RPG_GAMECORE_MONOPOLYQUIZPLAYERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F96CDC0)
+#define RPG_GAMECORE_MONOPOLYQUIZPLAYERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F96C6A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyQuizPlayerConfigRow_TypeDefinitionIndex = 12120;
+	inline static constexpr unsigned int MonopolyQuizPlayerConfigRow_TypeDefinitionIndex = 12483;
 
 	class MonopolyQuizPlayerConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::System::UInt32 QuizPlayerID; // 0x28
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Desc; // 0x30
+		::RPG::Client::TextID Desc; // 0x18
+		::RPG::Client::TextID Name; // 0x28
+		::System::UInt32 QuizPlayerID; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MONOPOLYQUIZPLAYERCONFIGROW_CTOR_OFFSET))(this);

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameSandboxAudioConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26D80)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA26A80)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D1280)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D0F80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxAudioConfig_TypeDefinitionIndex = 19112;
+	inline static constexpr unsigned int LittleGameSandboxAudioConfig_TypeDefinitionIndex = 19733;
 
 	class LittleGameSandboxAudioConfig : public ::RPG::GameCore::JsonConfig
 	{

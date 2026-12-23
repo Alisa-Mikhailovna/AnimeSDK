@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_NET_CACHE_REQUESTCACHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x202CFC30)
+#define SYSTEM_NET_CACHE_REQUESTCACHE_CCTOR_OFFSET UNITYSDK_OFFSET(0x211CAC10)
 
 namespace System::Net::Cache
 {
@@ -13,7 +13,7 @@ namespace System::Net::Cache
 	public:
 		static ::Il2CppArray<::System::Char>** StaticGet_LineSplits()
 		{
-			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Net.Cache", "RequestCache")->GetStaticField(0x2DBB0);
+			return (::Il2CppArray<::System::Char>**)UnitySDK::FromName("System.Net.Cache", "RequestCache")->GetStaticField(0x40980);
 		}
 
 		static ::System::Void _cctor()

@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SelectMissionItemConfig; }
 namespace RPG::GameCore { class SimpleTalkInfo; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SELECTMISSIONITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9E4F0)
-#define RPG_GAMECORE_SELECTMISSIONITEM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC9E570)
-#define RPG_GAMECORE_SELECTMISSIONITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9E450)
+#define RPG_GAMECORE_SELECTMISSIONITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB45840)
+#define RPG_GAMECORE_SELECTMISSIONITEM_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB458C0)
+#define RPG_GAMECORE_SELECTMISSIONITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB457A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SelectMissionItem_TypeDefinitionIndex = 20782;
+	inline static constexpr unsigned int SelectMissionItem_TypeDefinitionIndex = 21429;
 
 	class SelectMissionItem : public ::RPG::GameCore::TaskConfig
 	{

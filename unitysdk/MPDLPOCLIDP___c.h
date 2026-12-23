@@ -6,23 +6,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MPDLPOCLIDP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D8DA230)
-#define MPDLPOCLIDP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8DA270)
-#define MPDLPOCLIDP___C___ROLLDICEBYPRESET_B__8_0_OFFSET UNITYSDK_OFFSET(0x1D8DA280)
+#define MPDLPOCLIDP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E71DC10)
+#define MPDLPOCLIDP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E71DC50)
+#define MPDLPOCLIDP___C___ROLLDICEBYPRESET_B__8_0_OFFSET UNITYSDK_OFFSET(0x1E71DC60)
 
-inline static constexpr unsigned int MPDLPOCLIDP___c_TypeDefinitionIndex = 37433;
+inline static constexpr unsigned int MPDLPOCLIDP___c_TypeDefinitionIndex = 38093;
 
 	class MPDLPOCLIDP___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Int32>, ::System::String*>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Int32>, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xEC80);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Int32>, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63560);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xEC88);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63568);
 		}
 
 		static ::System::Void _cctor()

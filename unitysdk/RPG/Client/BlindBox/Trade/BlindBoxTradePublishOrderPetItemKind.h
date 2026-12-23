@@ -3,7 +3,7 @@
 
 namespace RPG::Client::BlindBox::Trade
 {
-	inline static constexpr unsigned int BlindBoxTradePublishOrderPetItemKind_TypeDefinitionIndex = 77214;
+	inline static constexpr unsigned int BlindBoxTradePublishOrderPetItemKind_TypeDefinitionIndex = 78458;
 
 	enum class BlindBoxTradePublishOrderPetItemKind : ::System::Int32
 	{

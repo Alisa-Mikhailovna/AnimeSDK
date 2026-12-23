@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define MJNKALNNAFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC22C760)
+#define MJNKALNNAFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC9BBD80)
 
-inline static constexpr unsigned int MJNKALNNAFA_TypeDefinitionIndex = 66565;
+inline static constexpr unsigned int MJNKALNNAFA_TypeDefinitionIndex = 67757;
 
 	class MJNKALNNAFA : public ::System::Object
 	{

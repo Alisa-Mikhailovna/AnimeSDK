@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ProbeRangeMode_TypeDefinitionIndex = 38611;
+	inline static constexpr unsigned int ProbeRangeMode_TypeDefinitionIndex = 39271;
 
 	enum class ProbeRangeMode : ::System::Int32
 	{

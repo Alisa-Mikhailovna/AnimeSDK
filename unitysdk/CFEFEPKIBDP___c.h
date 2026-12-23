@@ -6,29 +6,29 @@ namespace RPG::Client::Prop { class ChimeraPreparationStateControllerBase; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define CFEFEPKIBDP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD376470)
-#define CFEFEPKIBDP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3764B0)
-#define CFEFEPKIBDP___C___CTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0xD3764C0)
-#define CFEFEPKIBDP___C___CTOR_B__3_1_OFFSET UNITYSDK_OFFSET(0xD376550)
+#define CFEFEPKIBDP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD7D860)
+#define CFEFEPKIBDP___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDD7D8A0)
+#define CFEFEPKIBDP___C___CTOR_B__3_0_OFFSET UNITYSDK_OFFSET(0xDD7D8B0)
+#define CFEFEPKIBDP___C___CTOR_B__3_1_OFFSET UNITYSDK_OFFSET(0xDD7D940)
 
-inline static constexpr unsigned int CFEFEPKIBDP___c_TypeDefinitionIndex = 81216;
+inline static constexpr unsigned int CFEFEPKIBDP___c_TypeDefinitionIndex = 83121;
 
 	class CFEFEPKIBDP___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*, ::RPG::Client::Prop::ChimeraPreparationState>** StaticGet___9__3_0()
-		{
-			return (::System::Func_2<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*, ::RPG::Client::Prop::ChimeraPreparationState>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xCA00);
-		}
-
 		static ::System::Func_2<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*, ::RPG::Client::Prop::ChimeraPreparationStateControllerBase*>** StaticGet___9__3_1()
 		{
-			return (::System::Func_2<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*, ::RPG::Client::Prop::ChimeraPreparationStateControllerBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xCA08);
+			return (::System::Func_2<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*, ::RPG::Client::Prop::ChimeraPreparationStateControllerBase*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77610);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xCA10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77618);
+		}
+
+		static ::System::Func_2<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*, ::RPG::Client::Prop::ChimeraPreparationState>** StaticGet___9__3_0()
+		{
+			return (::System::Func_2<::RPG::Client::Prop::ChimeraPreparationStateControllerBase*, ::RPG::Client::Prop::ChimeraPreparationState>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77620);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinExtraSource_TypeDefinitionIndex = 57170;
+	inline static constexpr unsigned int FateRinExtraSource_TypeDefinitionIndex = 58301;
 
 	enum class FateRinExtraSource : ::System::Byte
 	{

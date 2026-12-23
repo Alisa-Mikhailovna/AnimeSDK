@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimSpikeConfig; }
 
-#define KMGHCLKMCLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB4C30)
+#define KMGHCLKMCLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E904E10)
 
-inline static constexpr unsigned int KMGHCLKMCLA_TypeDefinitionIndex = 44453;
+inline static constexpr unsigned int KMGHCLKMCLA_TypeDefinitionIndex = 45111;
 
 	class KMGHCLKMCLA : public ::System::Object
 	{

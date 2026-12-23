@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BOCDPIPEGMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3E670)
+#define BOCDPIPEGMJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88C630)
 
-inline static constexpr unsigned int BOCDPIPEGMJ_TypeDefinitionIndex = 44708;
+inline static constexpr unsigned int BOCDPIPEGMJ_TypeDefinitionIndex = 45405;
 
 	class BOCDPIPEGMJ : public ::System::Object
 	{

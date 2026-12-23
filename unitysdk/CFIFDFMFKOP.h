@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByInfiniteWaveData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CFIFDFMFKOP_CTOR_OFFSET UNITYSDK_OFFSET(0xD5FB940)
-#define CFIFDFMFKOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD5FBA20)
+#define CFIFDFMFKOP_CTOR_OFFSET UNITYSDK_OFFSET(0xDFE87C0)
+#define CFIFDFMFKOP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDFE88A0)
 
-inline static constexpr unsigned int CFIFDFMFKOP_TypeDefinitionIndex = 56638;
+inline static constexpr unsigned int CFIFDFMFKOP_TypeDefinitionIndex = 57767;
 
 	class CFIFDFMFKOP
 	{

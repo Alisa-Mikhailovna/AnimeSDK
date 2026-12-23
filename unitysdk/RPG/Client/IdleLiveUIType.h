@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IdleLiveUIType_TypeDefinitionIndex = 10333;
+	inline static constexpr unsigned int IdleLiveUIType_TypeDefinitionIndex = 10624;
 
 	enum class IdleLiveUIType : ::System::Int32
 	{

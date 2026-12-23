@@ -4,16 +4,16 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/ValueTuple_2.h"
 
-#define OFOAPMIACIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4EB20)
+#define OFOAPMIACIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1C10)
 
-inline static constexpr unsigned int OFOAPMIACIF_TypeDefinitionIndex = 43241;
+inline static constexpr unsigned int OFOAPMIACIF_TypeDefinitionIndex = 43889;
 
 	class OFOAPMIACIF : public ::System::Object
 	{
 	public:
-		::System::UInt32 JCAEANLAGMB; // 0x10
-		::RPG::GameCore::Match3::BombType FEKGEPDLOCE; // 0x14
-		::System::ValueTuple_2<::System::UInt32, ::System::UInt32> LBMFPCIBMAC; // 0x18
+		::System::ValueTuple_2<::System::UInt32, ::System::UInt32> LBMFPCIBMAC; // 0x10
+		::System::UInt32 JCAEANLAGMB; // 0x18
+		::RPG::GameCore::Match3::BombType FEKGEPDLOCE; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OFOAPMIACIF_CTOR_OFFSET))(this);

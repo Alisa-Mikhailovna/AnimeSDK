@@ -8,50 +8,50 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MACJPMIDFNL_AKOJHBDFOPN_OFFSET UNITYSDK_OFFSET(0xC0A34D0)
-#define MACJPMIDFNL_BEFCGMHDBOP_OFFSET UNITYSDK_OFFSET(0xC0A21E0)
-#define MACJPMIDFNL_CAAJLAOIEJI_OFFSET UNITYSDK_OFFSET(0xC0A2DE0)
-#define MACJPMIDFNL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC0A3A50)
-#define MACJPMIDFNL_CTOR_OFFSET UNITYSDK_OFFSET(0xC0A0E30)
-#define MACJPMIDFNL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0A1550)
-#define MACJPMIDFNL_DMCHEDILPKP_OFFSET UNITYSDK_OFFSET(0xC0A1C50)
-#define MACJPMIDFNL_EPBJHNBJBMC_OFFSET UNITYSDK_OFFSET(0xC0A3330)
-#define MACJPMIDFNL_GPOLBDHKLCI_OFFSET UNITYSDK_OFFSET(0xC0A23D0)
-#define MACJPMIDFNL_IECIAPPANHI_OFFSET UNITYSDK_OFFSET(0xC0A1A90)
-#define MACJPMIDFNL_JDDAGHGHPGP_OFFSET UNITYSDK_OFFSET(0xC0A3780)
-#define MACJPMIDFNL_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC0A25B0)
-#define MACJPMIDFNL_KOEAIIEENCF_OFFSET UNITYSDK_OFFSET(0xC0A1FB0)
-#define MACJPMIDFNL_LJFPKNJJOOE_OFFSET UNITYSDK_OFFSET(0xC0A2B20)
-#define MACJPMIDFNL_OEHMIDGKIOD_OFFSET UNITYSDK_OFFSET(0xC0A33C0)
-#define MACJPMIDFNL_OHMHJFANEIF_OFFSET UNITYSDK_OFFSET(0xC0A18D0)
-#define MACJPMIDFNL_PJMLDMJDHMA_OFFSET UNITYSDK_OFFSET(0xC0A2AE0)
-#define MACJPMIDFNL_PLGNLKALBNN_OFFSET UNITYSDK_OFFSET(0xC0A1E00)
+#define MACJPMIDFNL_AKOJHBDFOPN_OFFSET UNITYSDK_OFFSET(0xC85A1B0)
+#define MACJPMIDFNL_BEFCGMHDBOP_OFFSET UNITYSDK_OFFSET(0xC858EC0)
+#define MACJPMIDFNL_CAAJLAOIEJI_OFFSET UNITYSDK_OFFSET(0xC859AC0)
+#define MACJPMIDFNL_CCTOR_OFFSET UNITYSDK_OFFSET(0xC85A730)
+#define MACJPMIDFNL_CTOR_OFFSET UNITYSDK_OFFSET(0xC857AF0)
+#define MACJPMIDFNL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC858210)
+#define MACJPMIDFNL_DMCHEDILPKP_OFFSET UNITYSDK_OFFSET(0xC858930)
+#define MACJPMIDFNL_EPBJHNBJBMC_OFFSET UNITYSDK_OFFSET(0xC85A010)
+#define MACJPMIDFNL_GPOLBDHKLCI_OFFSET UNITYSDK_OFFSET(0xC8590B0)
+#define MACJPMIDFNL_IECIAPPANHI_OFFSET UNITYSDK_OFFSET(0xC858770)
+#define MACJPMIDFNL_JDDAGHGHPGP_OFFSET UNITYSDK_OFFSET(0xC85A460)
+#define MACJPMIDFNL_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC859290)
+#define MACJPMIDFNL_KOEAIIEENCF_OFFSET UNITYSDK_OFFSET(0xC858C90)
+#define MACJPMIDFNL_LJFPKNJJOOE_OFFSET UNITYSDK_OFFSET(0xC859800)
+#define MACJPMIDFNL_OEHMIDGKIOD_OFFSET UNITYSDK_OFFSET(0xC85A0A0)
+#define MACJPMIDFNL_OHMHJFANEIF_OFFSET UNITYSDK_OFFSET(0xC8585B0)
+#define MACJPMIDFNL_PJMLDMJDHMA_OFFSET UNITYSDK_OFFSET(0xC8597C0)
+#define MACJPMIDFNL_PLGNLKALBNN_OFFSET UNITYSDK_OFFSET(0xC858AE0)
 
-inline static constexpr unsigned int MACJPMIDFNL_TypeDefinitionIndex = 65685;
+inline static constexpr unsigned int MACJPMIDFNL_TypeDefinitionIndex = 66873;
 
 	class MACJPMIDFNL : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* FDHOAEDHKCH; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::KDOJKNPADNC*>* BJGMIIELLKH; // 0x18
-		::System::Collections::Generic::List_1<::System::UInt32>* GFGBFKPKDDL; // 0x20
-		::System::Collections::Generic::List_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>* GANCEIODDPB; // 0x28
-		::System::Collections::Generic::List_1<::JANIKHDFJLA*>* GADMAOCHBKN; // 0x30
-		::System::Collections::Generic::List_1<::System::UInt32>* HPGMBOKOGAA; // 0x38
+		::System::Collections::Generic::List_1<::JANIKHDFJLA*>* GADMAOCHBKN; // 0x10
+		::System::Collections::Generic::List_1<::System::UInt32>* GFGBFKPKDDL; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::KDOJKNPADNC*>* BJGMIIELLKH; // 0x20
+		::System::Collections::Generic::List_1<::System::UInt32>* FDHOAEDHKCH; // 0x28
+		::System::Collections::Generic::List_1<::System::UInt32>* HPGMBOKOGAA; // 0x30
+		::System::Collections::Generic::List_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>* GANCEIODDPB; // 0x38
 		::System::Int32 HEKJKPOBAED; // 0x40
-		::System::Boolean MCAPIAKDMAA; // 0x44
-		::System::Boolean FMNEEONAMNO; // 0x45
-		::System::Boolean CMMCCMBHNJH; // 0x46
+		::System::Single HPCHCEFOKJB; // 0x44
+		::System::UInt32 MFGLBHGCOOJ; // 0x48
+		::System::Boolean MCAPIAKDMAA; // 0x4C
+		::System::Boolean CMMCCMBHNJH; // 0x4D
+		::System::Boolean FMNEEONAMNO; // 0x4E
 		::System::Byte _padding0[0x1];
-		::System::Single DNNNHDAEAHH; // 0x48
-		::System::Single IJKFPHAKDEA; // 0x4C
-		::System::UInt32 MFGLBHGCOOJ; // 0x50
-		::System::Int32 LAOKICEOJFB; // 0x54
-		::System::Single HPCHCEFOKJB; // 0x58
-		::System::Int32 CIAJDNHFBKN; // 0x5C
+		::System::Single DNNNHDAEAHH; // 0x50
+		::System::Single IJKFPHAKDEA; // 0x54
+		::System::Int32 CIAJDNHFBKN; // 0x58
+		::System::Int32 LAOKICEOJFB; // 0x5C
 		static ::System::Int32* StaticGet_KNMJMOMOPFG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "MACJPMIDFNL")->GetStaticField(0x159C0);
+			return (::System::Int32*)UnitySDK::FromName("", "MACJPMIDFNL")->GetStaticField(0x161E0);
 		}
 
 		::System::Void _ctor(::System::UInt32 a1, ::Il2CppArray<::System::UInt32>* a2, ::Il2CppArray<::System::UInt32>* a3, ::System::Single a4, ::System::Int32 a5, ::System::Single a6, ::System::Int32 a7)

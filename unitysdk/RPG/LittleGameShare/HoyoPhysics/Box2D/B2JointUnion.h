@@ -10,7 +10,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2JointUnion_TypeDefinitionIndex = 37630;
+	inline static constexpr unsigned int B2JointUnion_TypeDefinitionIndex = 38290;
 
 	struct alignas(4) B2JointUnion
 	{

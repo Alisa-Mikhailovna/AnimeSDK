@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class CJCHKDLALDN;
 
-#define HJAGOKIHCLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E9400)
+#define HJAGOKIHCLK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62C430)
 
-inline static constexpr unsigned int HJAGOKIHCLK_TypeDefinitionIndex = 37199;
+inline static constexpr unsigned int HJAGOKIHCLK_TypeDefinitionIndex = 37859;
 
 	class HJAGOKIHCLK : public ::System::Object
 	{

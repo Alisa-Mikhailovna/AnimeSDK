@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_SHOWCUMULATIVESCOREBOARDTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF456900)
-#define RPGTOOLS_TIMELINE_SHOWCUMULATIVESCOREBOARDTRACK_ONCREATECLIP_OFFSET UNITYSDK_OFFSET(0xF456890)
+#define RPGTOOLS_TIMELINE_SHOWCUMULATIVESCOREBOARDTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDEAA90)
+#define RPGTOOLS_TIMELINE_SHOWCUMULATIVESCOREBOARDTRACK_ONCREATECLIP_OFFSET UNITYSDK_OFFSET(0xFDEAA20)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ShowCumulativeScoreBoardTrack_TypeDefinitionIndex = 49321;
+	inline static constexpr unsigned int ShowCumulativeScoreBoardTrack_TypeDefinitionIndex = 50181;
 
 	class ShowCumulativeScoreBoardTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

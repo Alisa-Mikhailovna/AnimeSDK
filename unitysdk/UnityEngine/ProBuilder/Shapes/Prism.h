@@ -7,13 +7,13 @@
 namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 namespace UnityEngine::ProBuilder::Shapes { class Shape; }
 
-#define UNITYENGINE_PROBUILDER_SHAPES_PRISM_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x20530220)
-#define UNITYENGINE_PROBUILDER_SHAPES_PRISM_CTOR_OFFSET UNITYSDK_OFFSET(0x20530FB0)
-#define UNITYENGINE_PROBUILDER_SHAPES_PRISM_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x20530230)
+#define UNITYENGINE_PROBUILDER_SHAPES_PRISM_COPYSHAPE_OFFSET UNITYSDK_OFFSET(0x214277D0)
+#define UNITYENGINE_PROBUILDER_SHAPES_PRISM_CTOR_OFFSET UNITYSDK_OFFSET(0x21428560)
+#define UNITYENGINE_PROBUILDER_SHAPES_PRISM_REBUILDMESH_OFFSET UNITYSDK_OFFSET(0x214277E0)
 
 namespace UnityEngine::ProBuilder::Shapes
 {
-	inline static constexpr unsigned int Prism_TypeDefinitionIndex = 45540;
+	inline static constexpr unsigned int Prism_TypeDefinitionIndex = 46368;
 
 	class Prism : public ::UnityEngine::ProBuilder::Shapes::Shape
 	{

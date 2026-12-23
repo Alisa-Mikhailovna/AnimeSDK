@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveEquipRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVEEQUIPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98E540)
-#define RPG_GAMECORE_IDLELIVEEQUIPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98E380)
+#define RPG_GAMECORE_IDLELIVEEQUIPROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F867F00)
+#define RPG_GAMECORE_IDLELIVEEQUIPROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F867D40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveEquipRow_TypeDefinitionIndex = 11812;
+	inline static constexpr unsigned int IdleLiveEquipRow_TypeDefinitionIndex = 12175;
 
 	class IdleLiveEquipRow : public ::System::Object
 	{

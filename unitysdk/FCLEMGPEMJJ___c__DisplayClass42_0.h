@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class FCLEMGPEMJJ_BLBIIBDHFNF;
+class FCLEMGPEMJJ_EEPJPBAFPFL;
 class ILOOAAOHIIG;
 
-#define FCLEMGPEMJJ___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0x165E6880)
-#define FCLEMGPEMJJ___C__DISPLAYCLASS42_0___ONSELECTMOLDMESSAGE_B__0_OFFSET UNITYSDK_OFFSET(0x165E6FB0)
+#define FCLEMGPEMJJ___C__DISPLAYCLASS42_0_CTOR_OFFSET UNITYSDK_OFFSET(0x171049E0)
+#define FCLEMGPEMJJ___C__DISPLAYCLASS42_0___ONSELECTMOLDMESSAGE_B__0_OFFSET UNITYSDK_OFFSET(0x17105110)
 
-inline static constexpr unsigned int FCLEMGPEMJJ___c__DisplayClass42_0_TypeDefinitionIndex = 82245;
+inline static constexpr unsigned int FCLEMGPEMJJ___c__DisplayClass42_0_TypeDefinitionIndex = 84156;
 
 	class FCLEMGPEMJJ___c__DisplayClass42_0 : public ::System::Object
 	{
 	public:
-		::FCLEMGPEMJJ_BLBIIBDHFNF* message; // 0x10
+		::FCLEMGPEMJJ_EEPJPBAFPFL* message; // 0x10
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FCLEMGPEMJJ___C__DISPLAYCLASS42_0_CTOR_OFFSET))(this);

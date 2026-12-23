@@ -7,12 +7,12 @@ namespace RPG::GameCore { class DynamicToastConfig; }
 namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class UsableConditionConfig; }
 
-#define RPG_GAMECORE_USABLECONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8BA90)
-#define RPG_GAMECORE_USABLECONDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE8B950)
+#define RPG_GAMECORE_USABLECONDITIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD35A00)
+#define RPG_GAMECORE_USABLECONDITIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD358C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UsableConditionConfig_TypeDefinitionIndex = 18349;
+	inline static constexpr unsigned int UsableConditionConfig_TypeDefinitionIndex = 18969;
 
 	class UsableConditionConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PODJDAMJIPK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBBCA10)
-#define PODJDAMJIPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCB20)
-#define PODJDAMJIPK_PHEMNJKGMDD_OFFSET UNITYSDK_OFFSET(0x1DBBCA60)
+#define PODJDAMJIPK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA16C30)
+#define PODJDAMJIPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16D40)
+#define PODJDAMJIPK_PHEMNJKGMDD_OFFSET UNITYSDK_OFFSET(0x1EA16C80)
 
-inline static constexpr unsigned int PODJDAMJIPK_TypeDefinitionIndex = 43071;
+inline static constexpr unsigned int PODJDAMJIPK_TypeDefinitionIndex = 43719;
 
 	class PODJDAMJIPK : public ::System::Object
 	{

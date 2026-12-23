@@ -4,10 +4,10 @@
 namespace RPG::Client::ActivityIdleLive { class IdleLiveNode; }
 namespace RPG::Client::ActivityIdleLive { class StoryLine; }
 
-#define OEAHGHEJCPA_BFDECCFKKOK_OFFSET UNITYSDK_OFFSET(0xC6A8950)
-#define OEAHGHEJCPA_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A89C0)
+#define OEAHGHEJCPA_BFDECCFKKOK_OFFSET UNITYSDK_OFFSET(0xCEC6470)
+#define OEAHGHEJCPA_CTOR_OFFSET UNITYSDK_OFFSET(0xCEC64E0)
 
-inline static constexpr unsigned int OEAHGHEJCPA_TypeDefinitionIndex = 77468;
+inline static constexpr unsigned int OEAHGHEJCPA_TypeDefinitionIndex = 78712;
 
 	class OEAHGHEJCPA : public ::System::Object
 	{

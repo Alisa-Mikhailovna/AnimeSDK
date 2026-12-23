@@ -7,13 +7,13 @@ namespace RPG::GameCore { class ShowGuide; }
 namespace RPG::GameCore { class TutorialAnimConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SHOWGUIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEFA80)
-#define RPG_GAMECORE_SHOWGUIDE_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1ECEFA90)
-#define RPG_GAMECORE_SHOWGUIDE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1ECEFA40)
+#define RPG_GAMECORE_SHOWGUIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC37400)
+#define RPG_GAMECORE_SHOWGUIDE_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1FC37410)
+#define RPG_GAMECORE_SHOWGUIDE_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC373C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowGuide_TypeDefinitionIndex = 24796;
+	inline static constexpr unsigned int ShowGuide_TypeDefinitionIndex = 25448;
 
 	class ShowGuide : public ::RPG::GameCore::TaskConfig
 	{

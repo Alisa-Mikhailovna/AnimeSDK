@@ -8,10 +8,10 @@ class OIFNCDILIHL;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FHMPDLFMOFD_NGBHKLEFLLG_OFFSET UNITYSDK_OFFSET(0x166B0AD0)
-#define FHMPDLFMOFD_OONNHKJLIEP_OFFSET UNITYSDK_OFFSET(0x166B0C80)
+#define FHMPDLFMOFD_NGBHKLEFLLG_OFFSET UNITYSDK_OFFSET(0x171E1C20)
+#define FHMPDLFMOFD_OONNHKJLIEP_OFFSET UNITYSDK_OFFSET(0x171E1DD0)
 
-inline static constexpr unsigned int FHMPDLFMOFD_TypeDefinitionIndex = 79858;
+inline static constexpr unsigned int FHMPDLFMOFD_TypeDefinitionIndex = 81439;
 
 	class FHMPDLFMOFD : public ::System::Object
 	{

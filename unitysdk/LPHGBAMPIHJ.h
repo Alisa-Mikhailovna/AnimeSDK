@@ -5,10 +5,10 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class GridFightBattleGameContext; }
 namespace RPG::Client { class GridFightRole; }
 
-#define LPHGBAMPIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC081210)
-#define LPHGBAMPIHJ_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0xC081220)
+#define LPHGBAMPIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F03F0)
+#define LPHGBAMPIHJ_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0xC7F0400)
 
-inline static constexpr unsigned int LPHGBAMPIHJ_TypeDefinitionIndex = 66890;
+inline static constexpr unsigned int LPHGBAMPIHJ_TypeDefinitionIndex = 68083;
 
 	class LPHGBAMPIHJ : public ::DLKIJPKFOFO
 	{

@@ -4,7 +4,7 @@
 namespace System { class Object; }
 namespace System::Xml { class XmlNode; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLNODEEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x201B6C30)
+#define SYSTEM_XML_SERIALIZATION_XMLNODEEVENTARGS_CTOR_OFFSET UNITYSDK_OFFSET(0x210B2110)
 
 namespace System::Xml::Serialization
 {
@@ -15,8 +15,8 @@ namespace System::Xml::Serialization
 	public:
 		::System::Xml::XmlNode* xmlNode; // 0x10
 		::System::Object* o; // 0x18
-		::System::Int32 lineNumber; // 0x20
-		::System::Int32 linePosition; // 0x24
+		::System::Int32 linePosition; // 0x20
+		::System::Int32 lineNumber; // 0x24
 		::System::Void _ctor(::System::Xml::XmlNode* a1, ::System::Int32 a2, ::System::Int32 a3, ::System::Object* a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Xml::XmlNode*, ::System::Int32, ::System::Int32, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_XML_SERIALIZATION_XMLNODEEVENTARGS_CTOR_OFFSET))(this, a1, a2, a3, a4);

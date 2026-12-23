@@ -5,10 +5,10 @@ class DBPJGJICHOI;
 class KDCNOMHGMNO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CELIPIMJDPA_CTOR_OFFSET UNITYSDK_OFFSET(0xD3493F0)
-#define CELIPIMJDPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD349500)
+#define CELIPIMJDPA_CTOR_OFFSET UNITYSDK_OFFSET(0xDD4FC50)
+#define CELIPIMJDPA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDD4FD60)
 
-inline static constexpr unsigned int CELIPIMJDPA_TypeDefinitionIndex = 55024;
+inline static constexpr unsigned int CELIPIMJDPA_TypeDefinitionIndex = 56153;
 
 	class CELIPIMJDPA
 	{

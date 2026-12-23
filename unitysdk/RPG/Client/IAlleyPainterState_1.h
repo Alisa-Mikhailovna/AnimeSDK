@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IAlleyPainterState_1_TypeDefinitionIndex = 63738;
+	inline static constexpr unsigned int IAlleyPainterState_1_TypeDefinitionIndex = 64915;
 
 	template <typename T>
 	class IAlleyPainterState_1

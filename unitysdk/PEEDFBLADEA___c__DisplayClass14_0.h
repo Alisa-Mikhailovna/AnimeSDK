@@ -5,10 +5,10 @@ class AIBOPLOBAFN;
 class PEEDFBLADEA;
 namespace System { template <typename T> class Action_1; }
 
-#define PEEDFBLADEA___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC93C910)
-#define PEEDFBLADEA___C__DISPLAYCLASS14_0___PRELOADEXITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xC93CA40)
+#define PEEDFBLADEA___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD18C150)
+#define PEEDFBLADEA___C__DISPLAYCLASS14_0___PRELOADEXITEFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xD18C2B0)
 
-inline static constexpr unsigned int PEEDFBLADEA___c__DisplayClass14_0_TypeDefinitionIndex = 81553;
+inline static constexpr unsigned int PEEDFBLADEA___c__DisplayClass14_0_TypeDefinitionIndex = 83458;
 
 	class PEEDFBLADEA___c__DisplayClass14_0 : public ::System::Object
 	{

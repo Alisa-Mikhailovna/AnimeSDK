@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MARBLEHEXDEACTIVATEDNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xDFC5D70)
+#define RPG_CLIENT_MARBLEHEXDEACTIVATEDNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xE9871C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MarbleHexDeactivatedNotify_TypeDefinitionIndex = 67739;
+	inline static constexpr unsigned int MarbleHexDeactivatedNotify_TypeDefinitionIndex = 68931;
 
 	class MarbleHexDeactivatedNotify : public ::System::Object
 	{

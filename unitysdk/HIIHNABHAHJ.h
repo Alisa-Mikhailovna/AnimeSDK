@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define HIIHNABHAHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16C38C40)
-#define HIIHNABHAHJ_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x16C38C50)
+#define HIIHNABHAHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x177B11E0)
+#define HIIHNABHAHJ_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x177B11F0)
 
-inline static constexpr unsigned int HIIHNABHAHJ_TypeDefinitionIndex = 63946;
+inline static constexpr unsigned int HIIHNABHAHJ_TypeDefinitionIndex = 65123;
 
 	class HIIHNABHAHJ : public ::System::Object
 	{

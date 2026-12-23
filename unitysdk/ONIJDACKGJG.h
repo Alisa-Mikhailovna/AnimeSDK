@@ -35,117 +35,118 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ONIJDACKGJG_AACAKGCAMPG_OFFSET UNITYSDK_OFFSET(0x1D95C800)
-#define ONIJDACKGJG_ALAPOHGBCND_OFFSET UNITYSDK_OFFSET(0x1D95C8A0)
-#define ONIJDACKGJG_BAMKPAKENCF_OFFSET UNITYSDK_OFFSET(0x1D960490)
-#define ONIJDACKGJG_BFLDNNEKPFO_OFFSET UNITYSDK_OFFSET(0x1D95DFF0)
-#define ONIJDACKGJG_CGCEOLMFEPO_OFFSET UNITYSDK_OFFSET(0x1D95E430)
-#define ONIJDACKGJG_COPLNILJBOB_OFFSET UNITYSDK_OFFSET(0x1D960940)
-#define ONIJDACKGJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D95B880)
-#define ONIJDACKGJG_DIHCJBBJECM_OFFSET UNITYSDK_OFFSET(0x1D95CC30)
-#define ONIJDACKGJG_DJAAIIJJHFH_OFFSET UNITYSDK_OFFSET(0x1D95C570)
-#define ONIJDACKGJG_ECPNPOMNEOD_OFFSET UNITYSDK_OFFSET(0x1D963DB0)
-#define ONIJDACKGJG_EGLOBLMEADJ_OFFSET UNITYSDK_OFFSET(0x1D95D640)
-#define ONIJDACKGJG_EOPJNOBBGEC_OFFSET UNITYSDK_OFFSET(0x1D95CE20)
-#define ONIJDACKGJG_EPGEIFHDAMB_OFFSET UNITYSDK_OFFSET(0x1D963FC0)
-#define ONIJDACKGJG_FAFKKJPKOFF_OFFSET UNITYSDK_OFFSET(0x1D962F20)
-#define ONIJDACKGJG_FEACOOFIJKH_OFFSET UNITYSDK_OFFSET(0x1D95C940)
-#define ONIJDACKGJG_FLFAFOKHJNG_OFFSET UNITYSDK_OFFSET(0x1D95EDB0)
-#define ONIJDACKGJG_GET_BATTLEITEMCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964D90)
-#define ONIJDACKGJG_GET_BETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1D964E10)
-#define ONIJDACKGJG_GET_CATABILITYCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964CC0)
-#define ONIJDACKGJG_GET_CATCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964CB0)
-#define ONIJDACKGJG_GET_CATSTATETREECONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964CD0)
-#define ONIJDACKGJG_GET_CELLTYPE2MOVECONFIG_OFFSET UNITYSDK_OFFSET(0x1D964DC0)
-#define ONIJDACKGJG_GET_CONSTVALUELITTLEGAMECONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964C60)
-#define ONIJDACKGJG_GET_EFFECTCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964C90)
-#define ONIJDACKGJG_GET_EMOJICONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964D00)
-#define ONIJDACKGJG_GET_FIELD2REGIONS_OFFSET UNITYSDK_OFFSET(0x1D964D50)
-#define ONIJDACKGJG_GET_FIELDCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964C80)
-#define ONIJDACKGJG_GET_FIELDEFFECTABILITYCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964DA0)
-#define ONIJDACKGJG_GET_FIELDSCORECONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964CA0)
-#define ONIJDACKGJG_GET_HITTEDCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964DD0)
-#define ONIJDACKGJG_GET_ITEMID2ABILITYCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964D80)
-#define ONIJDACKGJG_GET_MESSAGECONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964CF0)
-#define ONIJDACKGJG_GET_MOVESTATE2MOVECONFIG_OFFSET UNITYSDK_OFFSET(0x1D964DB0)
-#define ONIJDACKGJG_GET_NPCCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964D10)
-#define ONIJDACKGJG_GET_NPCSTATETREECONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964D20)
-#define ONIJDACKGJG_GET_REGION2TAGS_OFFSET UNITYSDK_OFFSET(0x1D964D70)
-#define ONIJDACKGJG_GET_REGIONCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964C70)
-#define ONIJDACKGJG_GET_REGIONID2REGIONCONFIG_OFFSET UNITYSDK_OFFSET(0x1D964D40)
-#define ONIJDACKGJG_GET_SCORERANKRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1D964E00)
-#define ONIJDACKGJG_GET_SECTIONCONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964CE0)
-#define ONIJDACKGJG_GET_SPARKLECONFIG_OFFSET UNITYSDK_OFFSET(0x1D964E50)
-#define ONIJDACKGJG_GET_SPECIALBETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1D964E30)
-#define ONIJDACKGJG_GET_STARTREGIONLENGTH_OFFSET UNITYSDK_OFFSET(0x1D964DE0)
-#define ONIJDACKGJG_GET_TAG2REGIONS_OFFSET UNITYSDK_OFFSET(0x1D964D60)
-#define ONIJDACKGJG_GET_TITLECONFIGS_OFFSET UNITYSDK_OFFSET(0x1D964D30)
-#define ONIJDACKGJG_GOMFOBODFJG_OFFSET UNITYSDK_OFFSET(0x1D960730)
-#define ONIJDACKGJG_GOOMKAONELJ_OFFSET UNITYSDK_OFFSET(0x1D95DC10)
-#define ONIJDACKGJG_HNFAAJKMCMH_OFFSET UNITYSDK_OFFSET(0x1D9641F0)
-#define ONIJDACKGJG_IDMLJPJPMMA_OFFSET UNITYSDK_OFFSET(0x1D961580)
-#define ONIJDACKGJG_IIOBFJIEICI_OFFSET UNITYSDK_OFFSET(0x1D963BD0)
-#define ONIJDACKGJG_IJOEDPMHHKN_OFFSET UNITYSDK_OFFSET(0x1D963C70)
-#define ONIJDACKGJG_IMDOMFGDHHG_OFFSET UNITYSDK_OFFSET(0x1D95C990)
-#define ONIJDACKGJG_INKOLKIONPO_OFFSET UNITYSDK_OFFSET(0x1D95CA40)
-#define ONIJDACKGJG_INNCAHBBOKK_OFFSET UNITYSDK_OFFSET(0x1D95D010)
-#define ONIJDACKGJG_JEODJGGCJAB_OFFSET UNITYSDK_OFFSET(0x1D95F3E0)
-#define ONIJDACKGJG_LPHDOHFAKBA_OFFSET UNITYSDK_OFFSET(0x1D960CC0)
-#define ONIJDACKGJG_MJDPABKDEOK_OFFSET UNITYSDK_OFFSET(0x1D95F4B0)
-#define ONIJDACKGJG_MJPHDGIPBNB_OFFSET UNITYSDK_OFFSET(0x1D9623B0)
-#define ONIJDACKGJG_NAMKAHLOBML_OFFSET UNITYSDK_OFFSET(0x1D95C430)
-#define ONIJDACKGJG_NFCPDGAPDKI_OFFSET UNITYSDK_OFFSET(0x1D962270)
-#define ONIJDACKGJG_NLIKKGDFHNI_OFFSET UNITYSDK_OFFSET(0x1D964750)
-#define ONIJDACKGJG_OBMFBBLKIHD_OFFSET UNITYSDK_OFFSET(0x1D9624F0)
-#define ONIJDACKGJG_OFFEGFABNDM_OFFSET UNITYSDK_OFFSET(0x1D95D830)
-#define ONIJDACKGJG_OLAONAHACOB_OFFSET UNITYSDK_OFFSET(0x1D95E730)
-#define ONIJDACKGJG_OOLPAGPCMDH_OFFSET UNITYSDK_OFFSET(0x1D962F80)
-#define ONIJDACKGJG_PCKNLBIPOJE_OFFSET UNITYSDK_OFFSET(0x1D95EA60)
-#define ONIJDACKGJG_PKPGMBKHFEI_OFFSET UNITYSDK_OFFSET(0x1D95DA20)
-#define ONIJDACKGJG_POFLHGDOPNA_OFFSET UNITYSDK_OFFSET(0x1D962120)
-#define ONIJDACKGJG_SET_BETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1D964E20)
-#define ONIJDACKGJG_SET_SPECIALBETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1D964E40)
-#define ONIJDACKGJG_SET_STARTREGIONLENGTH_OFFSET UNITYSDK_OFFSET(0x1D964DF0)
+#define ONIJDACKGJG_AACAKGCAMPG_OFFSET UNITYSDK_OFFSET(0x1E7A0230)
+#define ONIJDACKGJG_ALAPOHGBCND_OFFSET UNITYSDK_OFFSET(0x1E7A02D0)
+#define ONIJDACKGJG_BAMKPAKENCF_OFFSET UNITYSDK_OFFSET(0x1E7A3DE0)
+#define ONIJDACKGJG_BFLDNNEKPFO_OFFSET UNITYSDK_OFFSET(0x1E7A19A0)
+#define ONIJDACKGJG_CGCEOLMFEPO_OFFSET UNITYSDK_OFFSET(0x1E7A1DE0)
+#define ONIJDACKGJG_COPLNILJBOB_OFFSET UNITYSDK_OFFSET(0x1E7A4290)
+#define ONIJDACKGJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79F2F0)
+#define ONIJDACKGJG_DIHCJBBJECM_OFFSET UNITYSDK_OFFSET(0x1E7A0640)
+#define ONIJDACKGJG_DJAAIIJJHFH_OFFSET UNITYSDK_OFFSET(0x1E79FFC0)
+#define ONIJDACKGJG_ECPNPOMNEOD_OFFSET UNITYSDK_OFFSET(0x1E7A7680)
+#define ONIJDACKGJG_EGLOBLMEADJ_OFFSET UNITYSDK_OFFSET(0x1E7A1010)
+#define ONIJDACKGJG_EOPJNOBBGEC_OFFSET UNITYSDK_OFFSET(0x1E7A0830)
+#define ONIJDACKGJG_EPGEIFHDAMB_OFFSET UNITYSDK_OFFSET(0x1E7A7890)
+#define ONIJDACKGJG_FAFKKJPKOFF_OFFSET UNITYSDK_OFFSET(0x1E7A67F0)
+#define ONIJDACKGJG_FEACOOFIJKH_OFFSET UNITYSDK_OFFSET(0x1E7A0370)
+#define ONIJDACKGJG_FLFAFOKHJNG_OFFSET UNITYSDK_OFFSET(0x1E7A2720)
+#define ONIJDACKGJG_GET_BATTLEITEMCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8660)
+#define ONIJDACKGJG_GET_BETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1E7A86E0)
+#define ONIJDACKGJG_GET_CATABILITYCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8590)
+#define ONIJDACKGJG_GET_CATCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8580)
+#define ONIJDACKGJG_GET_CATSTATETREECONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A85A0)
+#define ONIJDACKGJG_GET_CELLTYPE2MOVECONFIG_OFFSET UNITYSDK_OFFSET(0x1E7A8690)
+#define ONIJDACKGJG_GET_CONSTVALUELITTLEGAMECONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8530)
+#define ONIJDACKGJG_GET_EFFECTCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8560)
+#define ONIJDACKGJG_GET_EMOJICONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A85D0)
+#define ONIJDACKGJG_GET_FIELD2REGIONS_OFFSET UNITYSDK_OFFSET(0x1E7A8620)
+#define ONIJDACKGJG_GET_FIELDCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8550)
+#define ONIJDACKGJG_GET_FIELDEFFECTABILITYCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8670)
+#define ONIJDACKGJG_GET_FIELDSCORECONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8570)
+#define ONIJDACKGJG_GET_HITTEDCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A86A0)
+#define ONIJDACKGJG_GET_ITEMID2ABILITYCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8650)
+#define ONIJDACKGJG_GET_MESSAGECONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A85C0)
+#define ONIJDACKGJG_GET_MOVESTATE2MOVECONFIG_OFFSET UNITYSDK_OFFSET(0x1E7A8680)
+#define ONIJDACKGJG_GET_NPCCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A85E0)
+#define ONIJDACKGJG_GET_NPCSTATETREECONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A85F0)
+#define ONIJDACKGJG_GET_REGION2TAGS_OFFSET UNITYSDK_OFFSET(0x1E7A8640)
+#define ONIJDACKGJG_GET_REGIONCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8540)
+#define ONIJDACKGJG_GET_REGIONID2REGIONCONFIG_OFFSET UNITYSDK_OFFSET(0x1E7A8610)
+#define ONIJDACKGJG_GET_SCORERANKRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1E7A86D0)
+#define ONIJDACKGJG_GET_SECTIONCONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A85B0)
+#define ONIJDACKGJG_GET_SPARKLECONFIG_OFFSET UNITYSDK_OFFSET(0x1E7A8720)
+#define ONIJDACKGJG_GET_SPECIALBETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1E7A8700)
+#define ONIJDACKGJG_GET_STARTREGIONLENGTH_OFFSET UNITYSDK_OFFSET(0x1E7A86B0)
+#define ONIJDACKGJG_GET_TAG2REGIONS_OFFSET UNITYSDK_OFFSET(0x1E7A8630)
+#define ONIJDACKGJG_GET_TITLECONFIGS_OFFSET UNITYSDK_OFFSET(0x1E7A8600)
+#define ONIJDACKGJG_GOMFOBODFJG_OFFSET UNITYSDK_OFFSET(0x1E7A4080)
+#define ONIJDACKGJG_GOOMKAONELJ_OFFSET UNITYSDK_OFFSET(0x1E7A15E0)
+#define ONIJDACKGJG_HNFAAJKMCMH_OFFSET UNITYSDK_OFFSET(0x1E7A7AC0)
+#define ONIJDACKGJG_IDMLJPJPMMA_OFFSET UNITYSDK_OFFSET(0x1E7A4ED0)
+#define ONIJDACKGJG_IIOBFJIEICI_OFFSET UNITYSDK_OFFSET(0x1E7A74A0)
+#define ONIJDACKGJG_IJOEDPMHHKN_OFFSET UNITYSDK_OFFSET(0x1E7A7540)
+#define ONIJDACKGJG_IMDOMFGDHHG_OFFSET UNITYSDK_OFFSET(0x1E7A03B0)
+#define ONIJDACKGJG_INKOLKIONPO_OFFSET UNITYSDK_OFFSET(0x1E7A0450)
+#define ONIJDACKGJG_INNCAHBBOKK_OFFSET UNITYSDK_OFFSET(0x1E7A0A20)
+#define ONIJDACKGJG_JEODJGGCJAB_OFFSET UNITYSDK_OFFSET(0x1E7A2D50)
+#define ONIJDACKGJG_LPHDOHFAKBA_OFFSET UNITYSDK_OFFSET(0x1E7A4610)
+#define ONIJDACKGJG_MJDPABKDEOK_OFFSET UNITYSDK_OFFSET(0x1E7A2E10)
+#define ONIJDACKGJG_MJPHDGIPBNB_OFFSET UNITYSDK_OFFSET(0x1E7A5CB0)
+#define ONIJDACKGJG_NAMKAHLOBML_OFFSET UNITYSDK_OFFSET(0x1E79FEA0)
+#define ONIJDACKGJG_NFCPDGAPDKI_OFFSET UNITYSDK_OFFSET(0x1E7A5B80)
+#define ONIJDACKGJG_NLIKKGDFHNI_OFFSET UNITYSDK_OFFSET(0x1E7A8020)
+#define ONIJDACKGJG_OBMFBBLKIHD_OFFSET UNITYSDK_OFFSET(0x1E7A5DE0)
+#define ONIJDACKGJG_OFFEGFABNDM_OFFSET UNITYSDK_OFFSET(0x1E7A1200)
+#define ONIJDACKGJG_OLAONAHACOB_OFFSET UNITYSDK_OFFSET(0x1E7A20C0)
+#define ONIJDACKGJG_OOLPAGPCMDH_OFFSET UNITYSDK_OFFSET(0x1E7A6850)
+#define ONIJDACKGJG_PCKNLBIPOJE_OFFSET UNITYSDK_OFFSET(0x1E7A23D0)
+#define ONIJDACKGJG_PKPGMBKHFEI_OFFSET UNITYSDK_OFFSET(0x1E7A13F0)
+#define ONIJDACKGJG_POFLHGDOPNA_OFFSET UNITYSDK_OFFSET(0x1E7A5A50)
+#define ONIJDACKGJG_SET_BETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1E7A86F0)
+#define ONIJDACKGJG_SET_SPECIALBETCOINREWARDRATIOLIST_OFFSET UNITYSDK_OFFSET(0x1E7A8710)
+#define ONIJDACKGJG_SET_STARTREGIONLENGTH_OFFSET UNITYSDK_OFFSET(0x1E7A86C0)
 
-inline static constexpr unsigned int ONIJDACKGJG_TypeDefinitionIndex = 38155;
+inline static constexpr unsigned int ONIJDACKGJG_TypeDefinitionIndex = 38815;
 
 	class ONIJDACKGJG : public ::KILOJFMKNAI
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceAbilityConfig*>* _ItemId2AbilityConfigs_k__BackingField; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceNPCRow*>* _NpcConfigs_k__BackingField; // 0x20
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceCellType, ::RPG::GameCore::CakeRaceTrapCellConfig*>* _CellType2MoveConfig_k__BackingField; // 0x28
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>* _Field2Regions_k__BackingField; // 0x30
-		::RPG::GameCore::CakeRaceAbilityConfig* LGFALBOPNIP; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceFieldScoreRow*>* _FieldScoreConfigs_k__BackingField; // 0x40
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceFieldRow*>* _FieldConfigs_k__BackingField; // 0x48
-		::System::Collections::Generic::List_1<::System::UInt32>* _SpecialBetCoinRewardRatioList_k__BackingField; // 0x50
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::ConstValueLittleGameRow*>* _ConstValueLittleGameConfigs_k__BackingField; // 0x58
-		::System::Collections::Generic::List_1<::System::UInt32>* _BetCoinRewardRatioList_k__BackingField; // 0x60
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceEmojiRow*>* _EmojiConfigs_k__BackingField; // 0x68
-		::System::Collections::Generic::List_1<::RPG::GameCore::CakeRaceTitleRow*>* _TitleConfigs_k__BackingField; // 0x70
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceAbilityConfig*>* _CatAbilityConfigs_k__BackingField; // 0x78
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceEffectRow*>* _EffectConfigs_k__BackingField; // 0x80
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceHitType, ::RPG::GameCore::CakeRaceHitConfig*>* _HittedConfigs_k__BackingField; // 0x88
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceSectionRow*>* _SectionConfigs_k__BackingField; // 0x90
-		::OEIJDDBIPAJ* _SparkleConfig_k__BackingField; // 0x98
+		::System::Collections::Generic::List_1<::System::UInt32>* _BetCoinRewardRatioList_k__BackingField; // 0x18
+		::RPG::GameCore::CakeRaceGameConfig* OEBCGADNGII; // 0x20
+		::RPG::GameCore::LittleGameLevelConfig* CLKEPOJFDPD; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceBattleItemRow*>* _BattleItemConfigs_k__BackingField; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceFieldRow*>* _FieldConfigs_k__BackingField; // 0x38
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::List_1<::System::UInt32>*>* _Field2Regions_k__BackingField; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceEmojiRow*>* _EmojiConfigs_k__BackingField; // 0x48
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceAbilityConfig*>* _CatAbilityConfigs_k__BackingField; // 0x50
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceMoveState, ::RPG::GameCore::CakeRaceMoveStateConfig*>* _MoveState2MoveConfig_k__BackingField; // 0x58
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceAbilityConfig*>* _FieldEffectAbilityConfigs_k__BackingField; // 0x60
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::AIConfig*>* _CatStateTreeConfigs_k__BackingField; // 0x68
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::ConstValueLittleGameRow*>* _ConstValueLittleGameConfigs_k__BackingField; // 0x70
+		::OEIJDDBIPAJ* _SparkleConfig_k__BackingField; // 0x78
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceAbilityConfig*>* _ItemId2AbilityConfigs_k__BackingField; // 0x80
+		::RPG::GameCore::CakeRaceAbilityConfig* LGFALBOPNIP; // 0x88
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceRegionRow*>* _RegionID2RegionConfig_k__BackingField; // 0x90
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceHitType, ::RPG::GameCore::CakeRaceHitConfig*>* _HittedConfigs_k__BackingField; // 0x98
 		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceCatRow*>* _CatConfigs_k__BackingField; // 0xA0
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceBattleItemRow*>* _BattleItemConfigs_k__BackingField; // 0xA8
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::AIConfig*>* _NpcStateTreeConfigs_k__BackingField; // 0xB0
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceRegionRow*>* _RegionID2RegionConfig_k__BackingField; // 0xB8
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceAbilityConfig*>* _FieldEffectAbilityConfigs_k__BackingField; // 0xC0
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::HashSet_1<::RPG::GameCore::CakeRaceRegionTag>*>* _Region2Tags_k__BackingField; // 0xC8
-		::RPG::GameCore::CakeRaceGameConfig* OEBCGADNGII; // 0xD0
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::AIConfig*>* _CatStateTreeConfigs_k__BackingField; // 0xD8
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceMessageRow*>* _MessageConfigs_k__BackingField; // 0xE0
-		::RPG::GameCore::CakeRaceAbilityConfig* ADBDKHJFAFJ; // 0xE8
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceRegionTag, ::System::Collections::Generic::List_1<::System::UInt32>*>* _Tag2Regions_k__BackingField; // 0xF0
-		::RPG::GameCore::LittleGameLevelConfig* CLKEPOJFDPD; // 0xF8
-		::System::Collections::Generic::List_1<::System::UInt32>* _ScoreRankRatioList_k__BackingField; // 0x100
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceMoveState, ::RPG::GameCore::CakeRaceMoveStateConfig*>* _MoveState2MoveConfig_k__BackingField; // 0x108
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::PECDJPIHMAM*>* _RegionConfigs_k__BackingField; // 0x110
-		::System::UInt64 OHNODJBABAJ; // 0x118
-		::System::UInt32 _StartRegionLength_k__BackingField; // 0x120
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceMessageRow*>* _MessageConfigs_k__BackingField; // 0xA8
+		::System::Collections::Generic::List_1<::RPG::GameCore::CakeRaceTitleRow*>* _TitleConfigs_k__BackingField; // 0xB0
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceCellType, ::RPG::GameCore::CakeRaceTrapCellConfig*>* _CellType2MoveConfig_k__BackingField; // 0xB8
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::System::Collections::Generic::HashSet_1<::RPG::GameCore::CakeRaceRegionTag>*>* _Region2Tags_k__BackingField; // 0xC0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceSectionRow*>* _SectionConfigs_k__BackingField; // 0xC8
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::AIConfig*>* _NpcStateTreeConfigs_k__BackingField; // 0xD0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::PECDJPIHMAM*>* _RegionConfigs_k__BackingField; // 0xD8
+		::RPG::GameCore::CakeRaceAbilityConfig* ADBDKHJFAFJ; // 0xE0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceFieldScoreRow*>* _FieldScoreConfigs_k__BackingField; // 0xE8
+		::System::Collections::Generic::List_1<::System::UInt32>* _ScoreRankRatioList_k__BackingField; // 0xF0
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceNPCRow*>* _NpcConfigs_k__BackingField; // 0xF8
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::GameCore::CakeRaceEffectRow*>* _EffectConfigs_k__BackingField; // 0x100
+		::System::Collections::Generic::List_1<::System::UInt32>* _SpecialBetCoinRewardRatioList_k__BackingField; // 0x108
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CakeRaceRegionTag, ::System::Collections::Generic::List_1<::System::UInt32>*>* _Tag2Regions_k__BackingField; // 0x110
+		::System::UInt32 _StartRegionLength_k__BackingField; // 0x118
+		::System::Byte _padding0[0x4];
+		::System::UInt64 OHNODJBABAJ; // 0x120
 		::System::Void _ctor(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + ONIJDACKGJG_CTOR_OFFSET))(this, a1);

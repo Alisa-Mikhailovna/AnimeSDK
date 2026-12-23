@@ -3,7 +3,7 @@
 
 namespace ObservableCollections
 {
-	inline static constexpr unsigned int ObservableCollectionChanged_1__ObservableCollectionAdd_TypeDefinitionIndex = 42341;
+	inline static constexpr unsigned int ObservableCollectionChanged_1__ObservableCollectionAdd_TypeDefinitionIndex = 37564;
 
 	template <typename T>
 	class ObservableCollectionChanged_1__ObservableCollectionAdd

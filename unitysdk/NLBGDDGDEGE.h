@@ -6,17 +6,17 @@ class FFOAFCPMFCA;
 class OLKIGNMJDMA;
 namespace RPG::Client::ComicDessert { class ComicDessertUpgradeViewModel; }
 
-#define NLBGDDGDEGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC545130)
-#define NLBGDDGDEGE_JMAEMEFEPHB_OFFSET UNITYSDK_OFFSET(0xC5451B0)
+#define NLBGDDGDEGE_CTOR_OFFSET UNITYSDK_OFFSET(0xCCF6F00)
+#define NLBGDDGDEGE_JMAEMEFEPHB_OFFSET UNITYSDK_OFFSET(0xCCF6F80)
 
-inline static constexpr unsigned int NLBGDDGDEGE_TypeDefinitionIndex = 77107;
+inline static constexpr unsigned int NLBGDDGDEGE_TypeDefinitionIndex = 78351;
 
 	class NLBGDDGDEGE : public ::System::Object
 	{
 	public:
 		::CIIBMCPDOEG* JAIBNHJHJIO; // 0x10
-		::FFOAFCPMFCA* GCFHKJJNIFH; // 0x18
-		::OLKIGNMJDMA* NAOOPJJJDJL; // 0x20
+		::OLKIGNMJDMA* NAOOPJJJDJL; // 0x18
+		::FFOAFCPMFCA* GCFHKJJNIFH; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + NLBGDDGDEGE_CTOR_OFFSET))(this);

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class KNADGNOONMC;
 
-#define LNLKODEPCLB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC047D70)
-#define LNLKODEPCLB_CTOR_OFFSET UNITYSDK_OFFSET(0xC047E30)
+#define LNLKODEPCLB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC7B52F0)
+#define LNLKODEPCLB_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B53B0)
 
-inline static constexpr unsigned int LNLKODEPCLB_TypeDefinitionIndex = 65307;
+inline static constexpr unsigned int LNLKODEPCLB_TypeDefinitionIndex = 66491;
 
 	class LNLKODEPCLB : public ::System::Object
 	{

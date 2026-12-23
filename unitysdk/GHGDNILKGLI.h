@@ -3,20 +3,20 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define GHGDNILKGLI_CTOR_OFFSET UNITYSDK_OFFSET(0x16959270)
-#define GHGDNILKGLI_IEKFPFNIEHF_OFFSET UNITYSDK_OFFSET(0x16959090)
-#define GHGDNILKGLI_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x16959180)
+#define GHGDNILKGLI_CTOR_OFFSET UNITYSDK_OFFSET(0x174AD8D0)
+#define GHGDNILKGLI_IEKFPFNIEHF_OFFSET UNITYSDK_OFFSET(0x174AD6F0)
+#define GHGDNILKGLI_PAGKOAEOLKA_OFFSET UNITYSDK_OFFSET(0x174AD7E0)
 
-inline static constexpr unsigned int GHGDNILKGLI_TypeDefinitionIndex = 53537;
+inline static constexpr unsigned int GHGDNILKGLI_TypeDefinitionIndex = 54650;
 
 	class GHGDNILKGLI : public ::System::Object
 	{
 	public:
 		::UnityEngine::Vector3 JFAGECNFHJL; // 0x10
-		::UnityEngine::Vector3 KONBAMDOGDH; // 0x1C
-		::UnityEngine::Vector3 HFOMPEEAPCG; // 0x28
-		::UnityEngine::Vector3 PHMKDHKBLDE; // 0x34
-		::UnityEngine::Vector3 HFLAAJNMCOH; // 0x40
+		::UnityEngine::Vector3 HFOMPEEAPCG; // 0x1C
+		::UnityEngine::Vector3 PHMKDHKBLDE; // 0x28
+		::UnityEngine::Vector3 HFLAAJNMCOH; // 0x34
+		::UnityEngine::Vector3 KONBAMDOGDH; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GHGDNILKGLI_CTOR_OFFSET))(this);

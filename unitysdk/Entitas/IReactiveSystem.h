@@ -3,7 +3,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int IReactiveSystem_TypeDefinitionIndex = 10056;
+	inline static constexpr unsigned int IReactiveSystem_TypeDefinitionIndex = 10185;
 
 	class IReactiveSystem
 	{

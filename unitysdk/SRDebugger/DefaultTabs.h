@@ -3,7 +3,7 @@
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int DefaultTabs_TypeDefinitionIndex = 38899;
+	inline static constexpr unsigned int DefaultTabs_TypeDefinitionIndex = 39558;
 
 	enum class DefaultTabs : ::System::Int32
 	{

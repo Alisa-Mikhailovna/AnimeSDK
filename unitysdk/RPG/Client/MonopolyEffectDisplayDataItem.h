@@ -3,21 +3,21 @@
 #include "unitysdk/RPG/Client/MonopolyEffectDisplayEnum.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE2D9E40)
-#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xE2D9E50)
-#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xE2D9E70)
-#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_SET_TYPE_OFFSET UNITYSDK_OFFSET(0xE2D9E60)
-#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_SET_VALUE_OFFSET UNITYSDK_OFFSET(0xE2D9E80)
+#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEC8EC50)
+#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_GET_TYPE_OFFSET UNITYSDK_OFFSET(0xEC8EC60)
+#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_GET_VALUE_OFFSET UNITYSDK_OFFSET(0xEC8EC80)
+#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_SET_TYPE_OFFSET UNITYSDK_OFFSET(0xEC8EC70)
+#define RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_SET_VALUE_OFFSET UNITYSDK_OFFSET(0xEC8EC90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonopolyEffectDisplayDataItem_TypeDefinitionIndex = 68167;
+	inline static constexpr unsigned int MonopolyEffectDisplayDataItem_TypeDefinitionIndex = 69359;
 
 	class MonopolyEffectDisplayDataItem : public ::System::Object
 	{
 	public:
-		::System::UInt32 _Value_k__BackingField; // 0x10
-		::RPG::Client::MonopolyEffectDisplayEnum _Type_k__BackingField; // 0x14
+		::RPG::Client::MonopolyEffectDisplayEnum _Type_k__BackingField; // 0x10
+		::System::UInt32 _Value_k__BackingField; // 0x14
 		::System::Void _ctor(::RPG::Client::MonopolyEffectDisplayEnum a1, ::System::UInt32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::MonopolyEffectDisplayEnum, ::System::UInt32))((::PBYTE)hIl2Cpp + RPG_CLIENT_MONOPOLYEFFECTDISPLAYDATAITEM_CTOR_OFFSET))(this, a1, a2);

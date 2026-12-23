@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimPropMoveConfig; }
 
-#define LOBMJPNJGGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DACAD20)
+#define LOBMJPNJGGM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E91AF00)
 
-inline static constexpr unsigned int LOBMJPNJGGM_TypeDefinitionIndex = 44506;
+inline static constexpr unsigned int LOBMJPNJGGM_TypeDefinitionIndex = 45164;
 
 	class LOBMJPNJGGM : public ::System::Object
 	{

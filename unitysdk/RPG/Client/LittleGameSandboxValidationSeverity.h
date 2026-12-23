@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LittleGameSandboxValidationSeverity_TypeDefinitionIndex = 61901;
+	inline static constexpr unsigned int LittleGameSandboxValidationSeverity_TypeDefinitionIndex = 63058;
 
 	enum class LittleGameSandboxValidationSeverity : ::System::Int32
 	{

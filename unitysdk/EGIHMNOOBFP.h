@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareHeartDialScriptStep; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EGIHMNOOBFP_CTOR_OFFSET UNITYSDK_OFFSET(0x152F0420)
-#define EGIHMNOOBFP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x152F0450)
+#define EGIHMNOOBFP_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE7D00)
+#define EGIHMNOOBFP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16BE7D30)
 
-inline static constexpr unsigned int EGIHMNOOBFP_TypeDefinitionIndex = 53676;
+inline static constexpr unsigned int EGIHMNOOBFP_TypeDefinitionIndex = 54804;
 
 	class EGIHMNOOBFP
 	{

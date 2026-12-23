@@ -3,10 +3,10 @@
 class DKBHPNAJNPD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CMBEPNFAJBM_CTOR_OFFSET UNITYSDK_OFFSET(0xE363520)
-#define CMBEPNFAJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE363550)
+#define CMBEPNFAJBM_CTOR_OFFSET UNITYSDK_OFFSET(0xED6C0F0)
+#define CMBEPNFAJBM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xED6C120)
 
-inline static constexpr unsigned int CMBEPNFAJBM_TypeDefinitionIndex = 53950;
+inline static constexpr unsigned int CMBEPNFAJBM_TypeDefinitionIndex = 55079;
 
 	class CMBEPNFAJBM
 	{

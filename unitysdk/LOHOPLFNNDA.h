@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class PPMIMKCKGME;
 
-#define LOHOPLFNNDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC064A00)
-#define LOHOPLFNNDA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC0649B0)
+#define LOHOPLFNNDA_CTOR_OFFSET UNITYSDK_OFFSET(0xC7D27C0)
+#define LOHOPLFNNDA_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC7D2770)
 
-inline static constexpr unsigned int LOHOPLFNNDA_TypeDefinitionIndex = 73751;
+inline static constexpr unsigned int LOHOPLFNNDA_TypeDefinitionIndex = 74962;
 
 	class LOHOPLFNNDA : public ::System::Object
 	{

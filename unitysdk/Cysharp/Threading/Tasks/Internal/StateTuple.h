@@ -4,7 +4,7 @@
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int StateTuple_TypeDefinitionIndex = 39596;
+	inline static constexpr unsigned int StateTuple_TypeDefinitionIndex = 40255;
 
 	class StateTuple : public ::System::Object
 	{

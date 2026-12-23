@@ -4,15 +4,15 @@
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_CCTOR_OFFSET UNITYSDK_OFFSET(0xD704F40)
-#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_CTOR_OFFSET UNITYSDK_OFFSET(0xD704F30)
-#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xD704E30)
-#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xD704A20)
-#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_UPDATE_OFFSET UNITYSDK_OFFSET(0xD704B20)
+#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_CCTOR_OFFSET UNITYSDK_OFFSET(0xE09B660)
+#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_CTOR_OFFSET UNITYSDK_OFFSET(0xE09B650)
+#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xE09B550)
+#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE09B140)
+#define RPG_CLIENT_EFFECT_INVSCENEROTATIONTRANSMITTER_UPDATE_OFFSET UNITYSDK_OFFSET(0xE09B240)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_InvSceneRotationTransmitter_TypeDefinitionIndex = 72466;
+	inline static constexpr unsigned int Effect_InvSceneRotationTransmitter_TypeDefinitionIndex = 73681;
 
 	class Effect_InvSceneRotationTransmitter : public ::UnityEngine::MonoBehaviour
 	{
@@ -23,12 +23,12 @@ namespace RPG::Client
 		::UnityEngine::MaterialPropertyBlock* BMCPFHADPKJ; // 0x28
 		static ::System::Int32* StaticGet_AIBNFJNLLPD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_InvSceneRotationTransmitter")->GetStaticField(0xC130);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_InvSceneRotationTransmitter")->GetStaticField(0xF9E0);
 		}
 
 		static ::System::Int32* StaticGet_BNKGBAGOBEC()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_InvSceneRotationTransmitter")->GetStaticField(0xC134);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_InvSceneRotationTransmitter")->GetStaticField(0xF9E4);
 		}
 
 		::System::Void _ctor()

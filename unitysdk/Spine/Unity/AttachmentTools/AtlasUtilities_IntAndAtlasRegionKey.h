@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace Spine { class AtlasRegion; }
 
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_INTANDATLASREGIONKEY_CTOR_OFFSET UNITYSDK_OFFSET(0xE590)
-#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_INTANDATLASREGIONKEY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3EA2570)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_INTANDATLASREGIONKEY_CTOR_OFFSET UNITYSDK_OFFSET(0xEB90)
+#define SPINE_UNITY_ATTACHMENTTOOLS_ATLASUTILITIES_INTANDATLASREGIONKEY_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3EF1560)
 
 namespace Spine::Unity::AttachmentTools
 {
-	inline static constexpr unsigned int AtlasUtilities_IntAndAtlasRegionKey_TypeDefinitionIndex = 46188;
+	inline static constexpr unsigned int AtlasUtilities_IntAndAtlasRegionKey_TypeDefinitionIndex = 47016;
 
 	struct alignas(8) AtlasUtilities_IntAndAtlasRegionKey
 	{

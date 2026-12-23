@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EVideoPlayMode_TypeDefinitionIndex = 75329;
+	inline static constexpr unsigned int EVideoPlayMode_TypeDefinitionIndex = 76561;
 
 	enum class EVideoPlayMode : ::System::Int32
 	{

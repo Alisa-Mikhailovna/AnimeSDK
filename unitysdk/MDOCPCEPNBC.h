@@ -4,7 +4,7 @@
 class ODGPPIHLOFF;
 namespace System { class Exception; }
 
-inline static constexpr unsigned int MDOCPCEPNBC_TypeDefinitionIndex = 50315;
+inline static constexpr unsigned int MDOCPCEPNBC_TypeDefinitionIndex = 51172;
 
 	class MDOCPCEPNBC : public ::System::Object
 	{

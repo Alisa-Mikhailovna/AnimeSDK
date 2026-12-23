@@ -12,48 +12,48 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define GGIAJBANHCC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E01CA60)
-#define GGIAJBANHCC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E01CFE0)
-#define GGIAJBANHCC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E01CBD0)
-#define GGIAJBANHCC_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1E01C8B0)
-#define GGIAJBANHCC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E01C4F0)
-#define GGIAJBANHCC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E01C780)
-#define GGIAJBANHCC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E01CC70)
-#define GGIAJBANHCC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E01CCC0)
-#define GGIAJBANHCC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E01CAA0)
-#define GGIAJBANHCC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E01C720)
-#define GGIAJBANHCC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E01C910)
-#define GGIAJBANHCC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E01CB30)
-#define GGIAJBANHCC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E01C470)
+#define GGIAJBANHCC_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EE9E0E0)
+#define GGIAJBANHCC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EE9E660)
+#define GGIAJBANHCC_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EE9E250)
+#define GGIAJBANHCC_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1EE9DEF0)
+#define GGIAJBANHCC_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EE9DB30)
+#define GGIAJBANHCC_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EE9DDC0)
+#define GGIAJBANHCC_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EE9E2F0)
+#define GGIAJBANHCC_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EE9E340)
+#define GGIAJBANHCC_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EE9E120)
+#define GGIAJBANHCC_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EE9DD60)
+#define GGIAJBANHCC_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EE9DF50)
+#define GGIAJBANHCC_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EE9E1B0)
+#define GGIAJBANHCC_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EE9DAB0)
 
-inline static constexpr unsigned int GGIAJBANHCC_TypeDefinitionIndex = 11333;
+inline static constexpr unsigned int GGIAJBANHCC_TypeDefinitionIndex = 11665;
 
 	class GGIAJBANHCC : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::GDPGBLHPJNO*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0xF600);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::GDPGBLHPJNO*>**)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0x63830);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0xF608);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0x63838);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::GDPGBLHPJNO*>** StaticGet_EHNHPCGDOIO()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::GDPGBLHPJNO*>**)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0xF610);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0x63840);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0x3230);
+			return (::System::Boolean*)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0x14A90);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0x3231);
+			return (::System::Byte*)UnitySDK::FromName("", "GGIAJBANHCC")->GetStaticField(0x14A91);
 		}
 
 		static ::System::Void _cctor()

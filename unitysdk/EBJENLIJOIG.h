@@ -4,17 +4,17 @@
 namespace RPG::Client { class SwordTrainingGameInstance; }
 namespace RPG::GameCore { class SwordTrainingEffectRow; }
 
-#define EBJENLIJOIG_CFINKMFANFE_OFFSET UNITYSDK_OFFSET(0x13AB0A20)
-#define EBJENLIJOIG_CTOR_OFFSET UNITYSDK_OFFSET(0x13AB0980)
-#define EBJENLIJOIG_FMPJJHKCNGG_OFFSET UNITYSDK_OFFSET(0x13AB09D0)
+#define EBJENLIJOIG_CFINKMFANFE_OFFSET UNITYSDK_OFFSET(0x15218DD0)
+#define EBJENLIJOIG_CTOR_OFFSET UNITYSDK_OFFSET(0x15218D30)
+#define EBJENLIJOIG_FMPJJHKCNGG_OFFSET UNITYSDK_OFFSET(0x15218D80)
 
-inline static constexpr unsigned int EBJENLIJOIG_TypeDefinitionIndex = 77357;
+inline static constexpr unsigned int EBJENLIJOIG_TypeDefinitionIndex = 78601;
 
 	class EBJENLIJOIG : public ::System::Object
 	{
 	public:
-		::System::UInt32 IEKDHCNIOGD; // 0x10
-		::System::UInt32 ICLAJLOLELO; // 0x14
+		::System::UInt32 ICLAJLOLELO; // 0x10
+		::System::UInt32 IEKDHCNIOGD; // 0x14
 		::System::Void _ctor(::RPG::GameCore::SwordTrainingEffectRow* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::SwordTrainingEffectRow*))((::PBYTE)hIl2Cpp + EBJENLIJOIG_CTOR_OFFSET))(this, a1);

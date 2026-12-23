@@ -4,7 +4,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExTween_Config_Target_TypeDefinitionIndex = 41044;
+	inline static constexpr unsigned int CriAtomExTween_Config_Target_TypeDefinitionIndex = 41702;
 
 	struct alignas(4) CriAtomExTween_Config_Target
 	{

@@ -5,10 +5,10 @@ namespace System { class Object; }
 namespace System::Threading { class SendOrPostCallback; }
 namespace System::Threading { class WaitCallback; }
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D44D340)
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D44D380)
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C__THROWASYNC_B__6_0_OFFSET UNITYSDK_OFFSET(0x1D44D390)
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C__THROWASYNC_B__6_1_OFFSET UNITYSDK_OFFSET(0x1D44D450)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E28CB80)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E28CBC0)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C__THROWASYNC_B__6_0_OFFSET UNITYSDK_OFFSET(0x1E28CBD0)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ASYNCMETHODBUILDERCORE___C__THROWASYNC_B__6_1_OFFSET UNITYSDK_OFFSET(0x1E28CC90)
 
 namespace System::Runtime::CompilerServices
 {
@@ -17,19 +17,19 @@ namespace System::Runtime::CompilerServices
 	class AsyncMethodBuilderCore___c : public ::System::Object
 	{
 	public:
-		static ::System::Threading::WaitCallback** StaticGet___9__6_1()
-		{
-			return (::System::Threading::WaitCallback**)UnitySDK::FromName("System.Runtime.CompilerServices", "<>c")->GetStaticField(0x197E0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Runtime.CompilerServices", "<>c")->GetStaticField(0x197E8);
+			return (::System::Object**)UnitySDK::FromName("System.Runtime.CompilerServices", "<>c")->GetStaticField(0x1C030);
 		}
 
 		static ::System::Threading::SendOrPostCallback** StaticGet___9__6_0()
 		{
-			return (::System::Threading::SendOrPostCallback**)UnitySDK::FromName("System.Runtime.CompilerServices", "<>c")->GetStaticField(0x197F0);
+			return (::System::Threading::SendOrPostCallback**)UnitySDK::FromName("System.Runtime.CompilerServices", "<>c")->GetStaticField(0x1C038);
+		}
+
+		static ::System::Threading::WaitCallback** StaticGet___9__6_1()
+		{
+			return (::System::Threading::WaitCallback**)UnitySDK::FromName("System.Runtime.CompilerServices", "<>c")->GetStaticField(0x1C040);
 		}
 
 		static ::System::Void _cctor()

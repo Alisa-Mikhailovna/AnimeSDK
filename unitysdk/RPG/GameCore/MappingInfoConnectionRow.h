@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MappingInfoConnectionRow; }
 
-#define RPG_GAMECORE_MAPPINGINFOCONNECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4EAE0)
-#define RPG_GAMECORE_MAPPINGINFOCONNECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA4E440)
+#define RPG_GAMECORE_MAPPINGINFOCONNECTIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F8F40)
+#define RPG_GAMECORE_MAPPINGINFOCONNECTIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8F88A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MappingInfoConnectionRow_TypeDefinitionIndex = 12641;
+	inline static constexpr unsigned int MappingInfoConnectionRow_TypeDefinitionIndex = 13006;
 
 	class MappingInfoConnectionRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 TargetEntranceID; // 0x10
-		::System::UInt32 SourceMappingInfoID; // 0x14
-		::System::UInt32 TargetMappingInfoID; // 0x18
+		::System::UInt32 SourceMappingInfoID; // 0x10
+		::System::UInt32 TargetMappingInfoID; // 0x14
+		::System::UInt32 TargetEntranceID; // 0x18
 		::System::UInt32 SourceEntranceID; // 0x1C
 		::System::Void _ctor()
 		{

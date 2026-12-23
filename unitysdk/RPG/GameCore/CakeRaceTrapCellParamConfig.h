@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceTrapCellParamConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKERACETRAPCELLPARAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E765770)
-#define RPG_GAMECORE_CAKERACETRAPCELLPARAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E765650)
+#define RPG_GAMECORE_CAKERACETRAPCELLPARAMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6143D0)
+#define RPG_GAMECORE_CAKERACETRAPCELLPARAMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6142B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceTrapCellParamConfig_TypeDefinitionIndex = 18572;
+	inline static constexpr unsigned int CakeRaceTrapCellParamConfig_TypeDefinitionIndex = 19192;
 
 	class CakeRaceTrapCellParamConfig : public ::RPG::GameCore::JsonConfig
 	{

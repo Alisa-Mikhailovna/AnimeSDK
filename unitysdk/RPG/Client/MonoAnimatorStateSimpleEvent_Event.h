@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MONOANIMATORSTATESIMPLEEVENT_EVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE1BEBD0)
+#define RPG_CLIENT_MONOANIMATORSTATESIMPLEEVENT_EVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xEB71A90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoAnimatorStateSimpleEvent_Event_TypeDefinitionIndex = 70470;
+	inline static constexpr unsigned int MonoAnimatorStateSimpleEvent_Event_TypeDefinitionIndex = 71672;
 
 	class MonoAnimatorStateSimpleEvent_Event : public ::System::Object
 	{

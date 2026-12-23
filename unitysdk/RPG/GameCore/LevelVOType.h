@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelVOType_TypeDefinitionIndex = 18454;
+	inline static constexpr unsigned int LevelVOType_TypeDefinitionIndex = 19074;
 
 	enum class LevelVOType : ::System::Int32
 	{

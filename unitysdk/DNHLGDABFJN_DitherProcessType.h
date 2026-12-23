@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DNHLGDABFJN_DitherProcessType_TypeDefinitionIndex = 71575;
+inline static constexpr unsigned int DNHLGDABFJN_DitherProcessType_TypeDefinitionIndex = 72781;
 
 	enum class DNHLGDABFJN_DitherProcessType : ::System::Int32
 	{

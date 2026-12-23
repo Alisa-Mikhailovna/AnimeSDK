@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class BuffConfig; }
 
-#define RPG_GAMECORE_BUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E68FDC0)
-#define RPG_GAMECORE_BUFFCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E68FCA0)
+#define RPG_GAMECORE_BUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F53E850)
+#define RPG_GAMECORE_BUFFCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F53E730)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BuffConfig_TypeDefinitionIndex = 13139;
+	inline static constexpr unsigned int BuffConfig_TypeDefinitionIndex = 13505;
 
 	class BuffConfig : public ::System::Object
 	{

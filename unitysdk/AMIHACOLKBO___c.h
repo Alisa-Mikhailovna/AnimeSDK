@@ -4,18 +4,18 @@
 class AMIHACOLKBO;
 namespace System { class Object; }
 
-#define AMIHACOLKBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7DEAB0)
-#define AMIHACOLKBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7DEAF0)
-#define AMIHACOLKBO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7DEB00)
+#define AMIHACOLKBO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206A5030)
+#define AMIHACOLKBO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206A5070)
+#define AMIHACOLKBO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x206A5080)
 
-inline static constexpr unsigned int AMIHACOLKBO___c_TypeDefinitionIndex = 29690;
+inline static constexpr unsigned int AMIHACOLKBO___c_TypeDefinitionIndex = 30450;
 
 	class AMIHACOLKBO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40440);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30C20);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JIAFOPELMJJ_IndexType_TypeDefinitionIndex = 60773;
+inline static constexpr unsigned int JIAFOPELMJJ_IndexType_TypeDefinitionIndex = 61910;
 
 	enum class JIAFOPELMJJ_IndexType : ::System::Int32
 	{

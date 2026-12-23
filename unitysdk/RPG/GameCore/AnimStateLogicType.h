@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimStateLogicType_TypeDefinitionIndex = 16448;
+	inline static constexpr unsigned int AnimStateLogicType_TypeDefinitionIndex = 16879;
 
 	enum class AnimStateLogicType : ::System::Int32
 	{

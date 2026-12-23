@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_NodeType_TypeDefinitionIndex = 41435;
+	inline static constexpr unsigned int HAPI_NodeType_TypeDefinitionIndex = 42093;
 
 	enum class HAPI_NodeType : ::System::Int32
 	{

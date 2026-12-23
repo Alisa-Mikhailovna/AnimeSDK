@@ -5,11 +5,11 @@
 namespace RPG::Client { class IRogueMiracle; }
 namespace System { class Object; }
 
-#define BPEPLABIOEB_CTOR_OFFSET UNITYSDK_OFFSET(0xCB44D40)
-#define BPEPLABIOEB_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xCB44D50)
-#define BPEPLABIOEB_MNJBPJFMLJD_OFFSET UNITYSDK_OFFSET(0xCB44ED0)
+#define BPEPLABIOEB_CTOR_OFFSET UNITYSDK_OFFSET(0xD15A2F0)
+#define BPEPLABIOEB_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xD15A300)
+#define BPEPLABIOEB_MNJBPJFMLJD_OFFSET UNITYSDK_OFFSET(0xD15A480)
 
-inline static constexpr unsigned int BPEPLABIOEB_TypeDefinitionIndex = 69205;
+inline static constexpr unsigned int BPEPLABIOEB_TypeDefinitionIndex = 70406;
 
 	class BPEPLABIOEB : public ::System::Object
 	{

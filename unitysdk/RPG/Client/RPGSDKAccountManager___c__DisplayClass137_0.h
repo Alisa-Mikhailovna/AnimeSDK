@@ -3,12 +3,12 @@
 #include "unitysdk/MiHoYo/SDK/MiHoYoSDKUniWebViewMessage.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS137_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE8A0600)
-#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS137_0___ONUNIWEBVIEWMESSAGEOPENITEMDETAILDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xE8A4790)
+#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS137_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF2566D0)
+#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS137_0___ONUNIWEBVIEWMESSAGEOPENITEMDETAILDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xF25A870)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGSDKAccountManager___c__DisplayClass137_0_TypeDefinitionIndex = 62475;
+	inline static constexpr unsigned int RPGSDKAccountManager___c__DisplayClass137_0_TypeDefinitionIndex = 63636;
 
 	class RPGSDKAccountManager___c__DisplayClass137_0 : public ::System::Object
 	{

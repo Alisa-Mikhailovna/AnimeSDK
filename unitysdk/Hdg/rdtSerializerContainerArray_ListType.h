@@ -3,7 +3,7 @@
 
 namespace Hdg
 {
-	inline static constexpr unsigned int rdtSerializerContainerArray_ListType_TypeDefinitionIndex = 47986;
+	inline static constexpr unsigned int rdtSerializerContainerArray_ListType_TypeDefinitionIndex = 48832;
 
 	enum class rdtSerializerContainerArray_ListType : ::System::Int32
 	{

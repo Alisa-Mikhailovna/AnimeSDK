@@ -10,7 +10,7 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-inline static constexpr unsigned int MMENAAHCEIJ_TypeDefinitionIndex = 55273;
+inline static constexpr unsigned int MMENAAHCEIJ_TypeDefinitionIndex = 56402;
 
 	struct alignas(8) MMENAAHCEIJ
 	{

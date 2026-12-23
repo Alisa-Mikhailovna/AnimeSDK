@@ -10,69 +10,69 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define HNHPHDLGHHB_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x16D36A50)
-#define HNHPHDLGHHB_AHNDNJDFPED_OFFSET UNITYSDK_OFFSET(0x16D37650)
-#define HNHPHDLGHHB_BBALAIEDJCG_OFFSET UNITYSDK_OFFSET(0x16D36A10)
-#define HNHPHDLGHHB_BIHLEOGDIDK_OFFSET UNITYSDK_OFFSET(0x16D365C0)
-#define HNHPHDLGHHB_BLILDBCEGFH_OFFSET UNITYSDK_OFFSET(0x16D36890)
-#define HNHPHDLGHHB_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D378E0)
-#define HNHPHDLGHHB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D377C0)
-#define HNHPHDLGHHB_EPNKLHCHFIH_OFFSET UNITYSDK_OFFSET(0x16D36520)
-#define HNHPHDLGHHB_GGHGDFBEANG_OFFSET UNITYSDK_OFFSET(0x16D36730)
-#define HNHPHDLGHHB_GHNMPAHLLJA_1_OFFSET UNITYSDK_OFFSET(0x16D36FE0)
-#define HNHPHDLGHHB_GHNMPAHLLJA_OFFSET UNITYSDK_OFFSET(0x16D373B0)
-#define HNHPHDLGHHB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16D36350)
-#define HNHPHDLGHHB_MIDBIIDBIMC_OFFSET UNITYSDK_OFFSET(0x16D374B0)
-#define HNHPHDLGHHB_ONGEFLHHCAG_OFFSET UNITYSDK_OFFSET(0x16D36AF0)
-#define HNHPHDLGHHB_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x16D36E30)
-#define HNHPHDLGHHB__INIT_B__4_0_OFFSET UNITYSDK_OFFSET(0x16D37950)
-#define HNHPHDLGHHB__INIT_B__4_1_OFFSET UNITYSDK_OFFSET(0x16D37970)
-#define HNHPHDLGHHB__INIT_B__4_2_OFFSET UNITYSDK_OFFSET(0x16D37990)
-#define HNHPHDLGHHB__INIT_B__4_3_OFFSET UNITYSDK_OFFSET(0x16D379C0)
+#define HNHPHDLGHHB_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x178758C0)
+#define HNHPHDLGHHB_AHNDNJDFPED_OFFSET UNITYSDK_OFFSET(0x178764D0)
+#define HNHPHDLGHHB_BBALAIEDJCG_OFFSET UNITYSDK_OFFSET(0x17875880)
+#define HNHPHDLGHHB_BIHLEOGDIDK_OFFSET UNITYSDK_OFFSET(0x17875430)
+#define HNHPHDLGHHB_BLILDBCEGFH_OFFSET UNITYSDK_OFFSET(0x17875700)
+#define HNHPHDLGHHB_CCTOR_OFFSET UNITYSDK_OFFSET(0x17876760)
+#define HNHPHDLGHHB_CTOR_OFFSET UNITYSDK_OFFSET(0x17876640)
+#define HNHPHDLGHHB_EPNKLHCHFIH_OFFSET UNITYSDK_OFFSET(0x17875390)
+#define HNHPHDLGHHB_GGHGDFBEANG_OFFSET UNITYSDK_OFFSET(0x178755A0)
+#define HNHPHDLGHHB_GHNMPAHLLJA_1_OFFSET UNITYSDK_OFFSET(0x17875E60)
+#define HNHPHDLGHHB_GHNMPAHLLJA_OFFSET UNITYSDK_OFFSET(0x17876220)
+#define HNHPHDLGHHB_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x178751C0)
+#define HNHPHDLGHHB_MIDBIIDBIMC_OFFSET UNITYSDK_OFFSET(0x17876320)
+#define HNHPHDLGHHB_ONGEFLHHCAG_OFFSET UNITYSDK_OFFSET(0x17875960)
+#define HNHPHDLGHHB_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x17875CB0)
+#define HNHPHDLGHHB__INIT_B__4_0_OFFSET UNITYSDK_OFFSET(0x178767D0)
+#define HNHPHDLGHHB__INIT_B__4_1_OFFSET UNITYSDK_OFFSET(0x178767F0)
+#define HNHPHDLGHHB__INIT_B__4_2_OFFSET UNITYSDK_OFFSET(0x17876810)
+#define HNHPHDLGHHB__INIT_B__4_3_OFFSET UNITYSDK_OFFSET(0x17876840)
 
-inline static constexpr unsigned int HNHPHDLGHHB_TypeDefinitionIndex = 50392;
+inline static constexpr unsigned int HNHPHDLGHHB_TypeDefinitionIndex = 51249;
 
 	class HNHPHDLGHHB : public ::KHAKCLAJLOB
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::Client::GpuParticleOccluder*>* NOOHFKBEHOH; // 0x70
+		::Il2CppArray<::UnityEngine::Matrix4x4>* PNMIACMCOCC; // 0x70
 		::IOAJJFGGHAF* CELDAJGLMEI; // 0x78
-		::Il2CppArray<::UnityEngine::Matrix4x4>* PNMIACMCOCC; // 0x80
+		::System::Collections::Generic::List_1<::RPG::Client::GpuParticleOccluder*>* NOOHFKBEHOH; // 0x80
 		::IOAJJFGGHAF* ECJNALNIKIF; // 0x88
 		::System::Boolean ECIAIPLAENC; // 0x90
-		static ::System::String** StaticGet_HKAMADMCGLB()
+		static ::UnityEngine::Texture2D** StaticGet_PEFKMODDAAB()
 		{
-			return (::System::String**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x1CD00);
-		}
-
-		static ::UnityEngine::Texture2D** StaticGet_BIIKOOAPPPF()
-		{
-			return (::UnityEngine::Texture2D**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x1CD08);
+			return (::UnityEngine::Texture2D**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x54A0);
 		}
 
 		static ::System::String** StaticGet_IGJIENODPCA()
 		{
-			return (::System::String**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x1CD10);
+			return (::System::String**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x54A8);
 		}
 
-		static ::UnityEngine::Texture2D** StaticGet_PEFKMODDAAB()
+		static ::System::String** StaticGet_HKAMADMCGLB()
 		{
-			return (::UnityEngine::Texture2D**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x1CD18);
+			return (::System::String**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x54B0);
 		}
 
-		static ::System::Int32* StaticGet_HJMHJLLIPCF()
+		static ::UnityEngine::Texture2D** StaticGet_BIIKOOAPPPF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x5E40);
+			return (::UnityEngine::Texture2D**)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x54B8);
 		}
 
 		static ::System::Int32* StaticGet_JCKILNLNDJO()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x5E44);
+			return (::System::Int32*)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x3530);
 		}
 
 		static ::System::Int32* StaticGet_CHDFDHFNOBE()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x5E48);
+			return (::System::Int32*)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x3534);
+		}
+
+		static ::System::Int32* StaticGet_HJMHJLLIPCF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "HNHPHDLGHHB")->GetStaticField(0x3538);
 		}
 
 		::System::Void _ctor()

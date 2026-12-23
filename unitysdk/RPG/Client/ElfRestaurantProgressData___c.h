@@ -5,25 +5,25 @@ namespace RPG::Client { class ElfRestaurantDayData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ELFRESTAURANTPROGRESSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD79CEA0)
-#define RPG_CLIENT_ELFRESTAURANTPROGRESSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD79CED0)
-#define RPG_CLIENT_ELFRESTAURANTPROGRESSDATA___C__CREATE_B__0_0_OFFSET UNITYSDK_OFFSET(0xD79CEE0)
+#define RPG_CLIENT_ELFRESTAURANTPROGRESSDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE135E60)
+#define RPG_CLIENT_ELFRESTAURANTPROGRESSDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE135E90)
+#define RPG_CLIENT_ELFRESTAURANTPROGRESSDATA___C__CREATE_B__0_0_OFFSET UNITYSDK_OFFSET(0xE135EA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ElfRestaurantProgressData___c_TypeDefinitionIndex = 65166;
+	inline static constexpr unsigned int ElfRestaurantProgressData___c_TypeDefinitionIndex = 66350;
 
 	class ElfRestaurantProgressData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x45D70);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4AE70);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::ElfRestaurantDayData*>** StaticGet___9__0_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ElfRestaurantDayData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x45D78);
+			return (::System::Comparison_1<::RPG::Client::ElfRestaurantDayData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4AE78);
 		}
 
 		static ::System::Void _cctor()

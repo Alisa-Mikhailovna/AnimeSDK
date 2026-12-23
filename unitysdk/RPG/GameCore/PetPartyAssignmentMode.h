@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PetPartyAssignmentMode_TypeDefinitionIndex = 54668;
+	inline static constexpr unsigned int PetPartyAssignmentMode_TypeDefinitionIndex = 55797;
 
 	enum class PetPartyAssignmentMode : ::System::Int32
 	{

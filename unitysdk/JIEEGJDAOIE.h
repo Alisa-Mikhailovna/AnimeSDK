@@ -5,15 +5,15 @@ namespace RPG::Client { class UIController; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System { class Exception; }
 
-#define JIEEGJDAOIE_CTOR_OFFSET UNITYSDK_OFFSET(0xBA110C0)
-#define JIEEGJDAOIE_DMJOKNMPLHJ_OFFSET UNITYSDK_OFFSET(0xBA11610)
-#define JIEEGJDAOIE_HGAMLCFBAHL_OFFSET UNITYSDK_OFFSET(0xBA11470)
-#define JIEEGJDAOIE_JALNEMBGHEF_OFFSET UNITYSDK_OFFSET(0xBA115B0)
-#define JIEEGJDAOIE_KBPBMDFLFHP_OFFSET UNITYSDK_OFFSET(0xBA11550)
-#define JIEEGJDAOIE_KGDLMPEABGG_OFFSET UNITYSDK_OFFSET(0xBA11110)
-#define JIEEGJDAOIE__PLAYTRANSITION_B__1_0_OFFSET UNITYSDK_OFFSET(0xBA11800)
+#define JIEEGJDAOIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F87C0)
+#define JIEEGJDAOIE_DMJOKNMPLHJ_OFFSET UNITYSDK_OFFSET(0xC0F8D10)
+#define JIEEGJDAOIE_HGAMLCFBAHL_OFFSET UNITYSDK_OFFSET(0xC0F8B70)
+#define JIEEGJDAOIE_JALNEMBGHEF_OFFSET UNITYSDK_OFFSET(0xC0F8CB0)
+#define JIEEGJDAOIE_KBPBMDFLFHP_OFFSET UNITYSDK_OFFSET(0xC0F8C50)
+#define JIEEGJDAOIE_KGDLMPEABGG_OFFSET UNITYSDK_OFFSET(0xC0F8810)
+#define JIEEGJDAOIE__PLAYTRANSITION_B__1_0_OFFSET UNITYSDK_OFFSET(0xC0F8F00)
 
-inline static constexpr unsigned int JIEEGJDAOIE_TypeDefinitionIndex = 75227;
+inline static constexpr unsigned int JIEEGJDAOIE_TypeDefinitionIndex = 76459;
 
 	class JIEEGJDAOIE : public ::KNAKIBHJLFN
 	{
@@ -21,8 +21,8 @@ inline static constexpr unsigned int JIEEGJDAOIE_TypeDefinitionIndex = 75227;
 		::RPG::Client::Promises::Promise* OBLMKODKNCA; // 0x28
 		::RPG::Client::Promises::Promise* ECDCAFKFIFJ; // 0x30
 		::RPG::Client::Promises::Promise* NFEBMNGKADJ; // 0x38
-		::RPG::Client::UIController* HKJLKMCDMGB; // 0x40
-		::RPG::Client::UIController* IBLBKLNHKLL; // 0x48
+		::RPG::Client::UIController* IBLBKLNHKLL; // 0x40
+		::RPG::Client::UIController* HKJLKMCDMGB; // 0x48
 		::System::Void _ctor(::RPG::Client::UIController* a1, ::RPG::Client::UIController* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::UIController*, ::RPG::Client::UIController*))((::PBYTE)hIl2Cpp + JIEEGJDAOIE_CTOR_OFFSET))(this, a1, a2);

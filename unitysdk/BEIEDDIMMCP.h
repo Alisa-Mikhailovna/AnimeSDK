@@ -4,9 +4,9 @@
 class KPIPGBDLNMM;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BEIEDDIMMCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA39570)
+#define BEIEDDIMMCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8874C0)
 
-inline static constexpr unsigned int BEIEDDIMMCP_TypeDefinitionIndex = 43819;
+inline static constexpr unsigned int BEIEDDIMMCP_TypeDefinitionIndex = 44477;
 
 	class BEIEDDIMMCP : public ::System::Object
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define ADKPKLKIELC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE55DB0)
+#define ADKPKLKIELC_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECBEE60)
 
-inline static constexpr unsigned int ADKPKLKIELC_TypeDefinitionIndex = 25479;
+inline static constexpr unsigned int ADKPKLKIELC_TypeDefinitionIndex = 26137;
 
 	class ADKPKLKIELC : public ::System::Attribute
 	{

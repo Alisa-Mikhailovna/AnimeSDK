@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int PreserveReferencesHandling_TypeDefinitionIndex = 9604;
+	inline static constexpr unsigned int PreserveReferencesHandling_TypeDefinitionIndex = 9733;
 
 	enum class PreserveReferencesHandling : ::System::Int32
 	{

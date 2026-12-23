@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/Mono/Net/CFObject.h"
 
-#define MONO_NET_CFDICTIONARY_CCTOR_OFFSET UNITYSDK_OFFSET(0x2026AD30)
-#define MONO_NET_CFDICTIONARY_CFDICTIONARYGETVALUE_OFFSET UNITYSDK_OFFSET(0x2026B080)
-#define MONO_NET_CFDICTIONARY_CTOR_OFFSET UNITYSDK_OFFSET(0x2026AFF0)
-#define MONO_NET_CFDICTIONARY_GETVALUE_OFFSET UNITYSDK_OFFSET(0x2026B110)
-#define MONO_NET_CFDICTIONARY_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x2026B200)
+#define MONO_NET_CFDICTIONARY_CCTOR_OFFSET UNITYSDK_OFFSET(0x21166260)
+#define MONO_NET_CFDICTIONARY_CFDICTIONARYGETVALUE_OFFSET UNITYSDK_OFFSET(0x211665B0)
+#define MONO_NET_CFDICTIONARY_CTOR_OFFSET UNITYSDK_OFFSET(0x21166520)
+#define MONO_NET_CFDICTIONARY_GETVALUE_OFFSET UNITYSDK_OFFSET(0x21166640)
+#define MONO_NET_CFDICTIONARY_GET_ITEM_OFFSET UNITYSDK_OFFSET(0x21166730)
 
 namespace Mono::Net
 {
@@ -17,12 +17,12 @@ namespace Mono::Net
 	public:
 		static ::System::IntPtr* StaticGet_ValueCallbacks()
 		{
-			return (::System::IntPtr*)UnitySDK::FromName("Mono.Net", "CFDictionary")->GetStaticField(0x81D0);
+			return (::System::IntPtr*)UnitySDK::FromName("Mono.Net", "CFDictionary")->GetStaticField(0xE2B0);
 		}
 
 		static ::System::IntPtr* StaticGet_KeyCallbacks()
 		{
-			return (::System::IntPtr*)UnitySDK::FromName("Mono.Net", "CFDictionary")->GetStaticField(0x81D8);
+			return (::System::IntPtr*)UnitySDK::FromName("Mono.Net", "CFDictionary")->GetStaticField(0xE2B8);
 		}
 
 		static ::System::Void _cctor()

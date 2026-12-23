@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeV2SpecialRuleRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEV2SPECIALRULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA78010)
-#define RPG_GAMECORE_MATCHTHREEV2SPECIALRULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA77E50)
+#define RPG_GAMECORE_MATCHTHREEV2SPECIALRULEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F922470)
+#define RPG_GAMECORE_MATCHTHREEV2SPECIALRULEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9222B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeV2SpecialRuleRow_TypeDefinitionIndex = 11991;
+	inline static constexpr unsigned int MatchThreeV2SpecialRuleRow_TypeDefinitionIndex = 12354;
 
 	class MatchThreeV2SpecialRuleRow : public ::System::Object
 	{

@@ -7,11 +7,11 @@ namespace RPG::Client { class CloudUIPosReporterMono; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IEAMIGONODJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16E528A0)
-#define IEAMIGONODJ_DNLHBKDMIHI_OFFSET UNITYSDK_OFFSET(0x16E52080)
-#define IEAMIGONODJ_OOGADPGOAIK_OFFSET UNITYSDK_OFFSET(0x16E527D0)
+#define IEAMIGONODJ_CTOR_OFFSET UNITYSDK_OFFSET(0x179DA180)
+#define IEAMIGONODJ_DNLHBKDMIHI_OFFSET UNITYSDK_OFFSET(0x179D9960)
+#define IEAMIGONODJ_OOGADPGOAIK_OFFSET UNITYSDK_OFFSET(0x179DA0B0)
 
-inline static constexpr unsigned int IEAMIGONODJ_TypeDefinitionIndex = 61143;
+inline static constexpr unsigned int IEAMIGONODJ_TypeDefinitionIndex = 62280;
 
 	class IEAMIGONODJ : public ::System::Object
 	{

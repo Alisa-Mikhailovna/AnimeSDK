@@ -1,27 +1,29 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+class OEIKFPLBOMH;
 namespace System { class Object; }
 namespace System { class String; }
 namespace System::Text { class StringBuilder; }
 
-#define DAKCNNBAHEP_CTOR_OFFSET UNITYSDK_OFFSET(0x94B0)
-#define DAKCNNBAHEP_DECONSTRUCT_OFFSET UNITYSDK_OFFSET(0x3EA1380)
-#define DAKCNNBAHEP_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x3EA1850)
-#define DAKCNNBAHEP_EQUALS_OFFSET UNITYSDK_OFFSET(0x3EA17F0)
-#define DAKCNNBAHEP_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3EA17E0)
-#define DAKCNNBAHEP_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x1FF17EE0)
-#define DAKCNNBAHEP_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x1FF17EC0)
-#define DAKCNNBAHEP_PRINTMEMBERS_OFFSET UNITYSDK_OFFSET(0x3EA1700)
-#define DAKCNNBAHEP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3EA16F0)
+#define DAKCNNBAHEP_CTOR_OFFSET UNITYSDK_OFFSET(0x15A90)
+#define DAKCNNBAHEP_DECONSTRUCT_OFFSET UNITYSDK_OFFSET(0x21FC0)
+#define DAKCNNBAHEP_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x3EEFA30)
+#define DAKCNNBAHEP_EQUALS_OFFSET UNITYSDK_OFFSET(0x3EEF9C0)
+#define DAKCNNBAHEP_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3EEF9B0)
+#define DAKCNNBAHEP_OP_EQUALITY_OFFSET UNITYSDK_OFFSET(0x20DF6E20)
+#define DAKCNNBAHEP_OP_INEQUALITY_OFFSET UNITYSDK_OFFSET(0x20DF6DF0)
+#define DAKCNNBAHEP_PRINTMEMBERS_OFFSET UNITYSDK_OFFSET(0x3EEF820)
+#define DAKCNNBAHEP_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3EEF810)
 
-inline static constexpr unsigned int DAKCNNBAHEP_TypeDefinitionIndex = 45269;
+inline static constexpr unsigned int DAKCNNBAHEP_TypeDefinitionIndex = 46056;
 
 	struct alignas(8) DAKCNNBAHEP
 	{
-		::System::String* ELEPDOMDAGA; // 0x10
-		::System::Void _ctor(::System::String* a1)
+		::OEIKFPLBOMH* EJCMGGCECEI; // 0x10
+		::System::String* ELEPDOMDAGA; // 0x18
+		::System::Void _ctor(::OEIKFPLBOMH* a1, ::System::String* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + DAKCNNBAHEP_CTOR_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::OEIKFPLBOMH*, ::System::String*))((::PBYTE)hIl2Cpp + DAKCNNBAHEP_CTOR_OFFSET))(this, a1, a2);
 		}
 
 		::System::String* ToString()
@@ -65,9 +67,9 @@ inline static constexpr unsigned int DAKCNNBAHEP_TypeDefinitionIndex = 45269;
 		}
 		*/
 
-		::System::Void Deconstruct(::System::String* a1)
+		::System::Void Deconstruct(::OEIKFPLBOMH* a1, ::System::String* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*))((::PBYTE)hIl2Cpp + DAKCNNBAHEP_DECONSTRUCT_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::OEIKFPLBOMH*, ::System::String*))((::PBYTE)hIl2Cpp + DAKCNNBAHEP_DECONSTRUCT_OFFSET))(this, a1, a2);
 		}
 
 	};

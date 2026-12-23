@@ -4,10 +4,10 @@
 namespace RPG::Client::ActivityIdleLive { class IIdleLiveAvatarData; }
 namespace RPG::Client::ActivityIdleLive { class IdleLiveAvatarPromotionPropertyData; }
 
-#define IFPDAIALNLL_CTOR_OFFSET UNITYSDK_OFFSET(0x16E9FF30)
-#define IFPDAIALNLL_EDGLFNBMGPD_OFFSET UNITYSDK_OFFSET(0x16E9FF40)
+#define IFPDAIALNLL_CTOR_OFFSET UNITYSDK_OFFSET(0x17A30580)
+#define IFPDAIALNLL_EDGLFNBMGPD_OFFSET UNITYSDK_OFFSET(0x17A30590)
 
-inline static constexpr unsigned int IFPDAIALNLL_TypeDefinitionIndex = 77441;
+inline static constexpr unsigned int IFPDAIALNLL_TypeDefinitionIndex = 78685;
 
 	class IFPDAIALNLL : public ::OLBAIJKEIBM
 	{

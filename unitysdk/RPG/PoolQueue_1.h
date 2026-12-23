@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int PoolQueue_1_TypeDefinitionIndex = 5639;
+	inline static constexpr unsigned int PoolQueue_1_TypeDefinitionIndex = 5652;
 
 	template <typename T>
 	class PoolQueue_1

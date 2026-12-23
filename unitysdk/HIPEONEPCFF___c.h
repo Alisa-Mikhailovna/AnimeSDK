@@ -4,18 +4,18 @@
 class HIPEONEPCFF;
 namespace System { class Object; }
 
-#define HIPEONEPCFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F89B7B0)
-#define HIPEONEPCFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89B7F0)
-#define HIPEONEPCFF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F89B800)
+#define HIPEONEPCFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2076F340)
+#define HIPEONEPCFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2076F380)
+#define HIPEONEPCFF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2076F390)
 
-inline static constexpr unsigned int HIPEONEPCFF___c_TypeDefinitionIndex = 32994;
+inline static constexpr unsigned int HIPEONEPCFF___c_TypeDefinitionIndex = 33752;
 
 	class HIPEONEPCFF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33380);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E940);
 		}
 
 		static ::System::Void _cctor()

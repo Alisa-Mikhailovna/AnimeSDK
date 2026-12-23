@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MABHMGJMHFC_EventUsage_TypeDefinitionIndex = 25493;
+inline static constexpr unsigned int MABHMGJMHFC_EventUsage_TypeDefinitionIndex = 26151;
 
 	enum class MABHMGJMHFC_EventUsage : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class FFDLJDAGEML;
 namespace System { class Object; }
 
-#define FFDLJDAGEML___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F653330)
-#define FFDLJDAGEML___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F653370)
-#define FFDLJDAGEML___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F653380)
+#define FFDLJDAGEML___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20523350)
+#define FFDLJDAGEML___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20523390)
+#define FFDLJDAGEML___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205233A0)
 
-inline static constexpr unsigned int FFDLJDAGEML___c_TypeDefinitionIndex = 28257;
+inline static constexpr unsigned int FFDLJDAGEML___c_TypeDefinitionIndex = 28975;
 
 	class FFDLJDAGEML___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5BB70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D170);
 		}
 
 		static ::System::Void _cctor()

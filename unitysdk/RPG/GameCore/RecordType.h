@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RecordType_TypeDefinitionIndex = 10904;
+	inline static constexpr unsigned int RecordType_TypeDefinitionIndex = 11194;
 
 	enum class RecordType : ::System::Int32
 	{

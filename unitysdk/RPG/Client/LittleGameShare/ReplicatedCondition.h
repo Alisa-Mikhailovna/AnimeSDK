@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int ReplicatedCondition_TypeDefinitionIndex = 37802;
+	inline static constexpr unsigned int ReplicatedCondition_TypeDefinitionIndex = 38462;
 
 	enum class ReplicatedCondition : ::System::Byte
 	{

@@ -1,0 +1,56 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/MIGEAMGGJFN_SummonUnitSummonerType.h"
+namespace System { class Object; }
+
+#define MIGEAMGGJFN_FGFEKDIOLCK_DGCGLNOLDIB_OFFSET UNITYSDK_OFFSET(0x25180)
+#define MIGEAMGGJFN_FGFEKDIOLCK_DLDBLNNPHKE_OFFSET UNITYSDK_OFFSET(0xC997020)
+#define MIGEAMGGJFN_FGFEKDIOLCK_EQUALS_OFFSET UNITYSDK_OFFSET(0x251F0)
+#define MIGEAMGGJFN_FGFEKDIOLCK_FEIIDFFOICL_OFFSET UNITYSDK_OFFSET(0xC996B50)
+#define MIGEAMGGJFN_FGFEKDIOLCK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x25200)
+#define MIGEAMGGJFN_FGFEKDIOLCK_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x25120)
+
+inline static constexpr unsigned int MIGEAMGGJFN_FGFEKDIOLCK_TypeDefinitionIndex = 64804;
+
+	struct alignas(4) MIGEAMGGJFN_FGFEKDIOLCK
+	{
+		::MIGEAMGGJFN_SummonUnitSummonerType KECFACOJBDL; // 0x10
+		::System::UInt32 BEOHABIPEKK; // 0x14
+		::System::UInt32 KADMCKOGGFN; // 0x18
+		::System::Boolean LDAMHBBILAD()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MIGEAMGGJFN_FGFEKDIOLCK_LDAMHBBILAD_OFFSET))(this);
+		}
+
+		/*
+		static ::System::Boolean FEIIDFFOICL(::MIGEAMGGJFN_FGFEKDIOLCK a1, ::MIGEAMGGJFN_FGFEKDIOLCK a2)
+		{
+			return ((::System::Boolean(*)(::MIGEAMGGJFN_FGFEKDIOLCK, ::MIGEAMGGJFN_FGFEKDIOLCK))((::PBYTE)hIl2Cpp + MIGEAMGGJFN_FGFEKDIOLCK_FEIIDFFOICL_OFFSET))(a1, a2);
+		}
+		*/
+
+		/*
+		static ::System::Boolean DLDBLNNPHKE(::MIGEAMGGJFN_FGFEKDIOLCK a1, ::MIGEAMGGJFN_FGFEKDIOLCK a2)
+		{
+			return ((::System::Boolean(*)(::MIGEAMGGJFN_FGFEKDIOLCK, ::MIGEAMGGJFN_FGFEKDIOLCK))((::PBYTE)hIl2Cpp + MIGEAMGGJFN_FGFEKDIOLCK_DLDBLNNPHKE_OFFSET))(a1, a2);
+		}
+		*/
+
+		/*
+		::System::Boolean DGCGLNOLDIB(::MIGEAMGGJFN_FGFEKDIOLCK a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::MIGEAMGGJFN_FGFEKDIOLCK))((::PBYTE)hIl2Cpp + MIGEAMGGJFN_FGFEKDIOLCK_DGCGLNOLDIB_OFFSET))(this, a1);
+		}
+		*/
+
+		::System::Boolean Equals(::System::Object* a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + MIGEAMGGJFN_FGFEKDIOLCK_EQUALS_OFFSET))(this, a1);
+		}
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + MIGEAMGGJFN_FGFEKDIOLCK_GETHASHCODE_OFFSET))(this);
+		}
+
+	};

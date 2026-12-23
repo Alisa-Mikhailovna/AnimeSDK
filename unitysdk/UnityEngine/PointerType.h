@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int PointerType_TypeDefinitionIndex = 5168;
+	inline static constexpr unsigned int PointerType_TypeDefinitionIndex = 5180;
 
 	enum class PointerType : ::System::Int32
 	{

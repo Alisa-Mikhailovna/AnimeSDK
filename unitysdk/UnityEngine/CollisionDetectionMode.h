@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int CollisionDetectionMode_TypeDefinitionIndex = 5314;
+	inline static constexpr unsigned int CollisionDetectionMode_TypeDefinitionIndex = 5326;
 
 	enum class CollisionDetectionMode : ::System::Int32
 	{

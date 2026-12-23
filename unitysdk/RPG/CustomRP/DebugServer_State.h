@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DebugServer_State_TypeDefinitionIndex = 38850;
+	inline static constexpr unsigned int DebugServer_State_TypeDefinitionIndex = 39509;
 
 	enum class DebugServer_State : ::System::Int32
 	{

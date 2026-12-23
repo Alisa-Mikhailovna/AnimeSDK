@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VersusBarPropertyType_TypeDefinitionIndex = 25173;
+	inline static constexpr unsigned int VersusBarPropertyType_TypeDefinitionIndex = 25830;
 
 	enum class VersusBarPropertyType : ::System::Int32
 	{

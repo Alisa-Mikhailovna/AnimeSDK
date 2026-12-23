@@ -8,13 +8,13 @@ namespace RPG::GameCore { class StackRedirectSkillTarget; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_STACKREDIRECTSKILLTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED159F0)
-#define RPG_GAMECORE_STACKREDIRECTSKILLTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED15A90)
-#define RPG_GAMECORE_STACKREDIRECTSKILLTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED15930)
+#define RPG_GAMECORE_STACKREDIRECTSKILLTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC5D5B0)
+#define RPG_GAMECORE_STACKREDIRECTSKILLTARGET_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC5D650)
+#define RPG_GAMECORE_STACKREDIRECTSKILLTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC5D4F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StackRedirectSkillTarget_TypeDefinitionIndex = 24073;
+	inline static constexpr unsigned int StackRedirectSkillTarget_TypeDefinitionIndex = 24723;
 
 	class StackRedirectSkillTarget : public ::RPG::GameCore::TaskConfig
 	{

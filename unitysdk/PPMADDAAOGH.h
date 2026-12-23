@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByCheckNeedWaitServerCheckSkillResult; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PPMADDAAOGH_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC7710)
-#define PPMADDAAOGH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCCC7740)
+#define PPMADDAAOGH_CTOR_OFFSET UNITYSDK_OFFSET(0xD4F61D0)
+#define PPMADDAAOGH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD4F6200)
 
-inline static constexpr unsigned int PPMADDAAOGH_TypeDefinitionIndex = 53442;
+inline static constexpr unsigned int PPMADDAAOGH_TypeDefinitionIndex = 54555;
 
 	class PPMADDAAOGH
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SRDEBUGGER_INCREMENTATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE66F0)
+#define SRDEBUGGER_INCREMENTATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE1C70)
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int IncrementAttribute_TypeDefinitionIndex = 38889;
+	inline static constexpr unsigned int IncrementAttribute_TypeDefinitionIndex = 39548;
 
 	class IncrementAttribute : public ::System::Attribute
 	{

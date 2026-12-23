@@ -7,29 +7,29 @@ namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LBJLBMOOJGM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF35310)
-#define LBJLBMOOJGM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF35340)
-#define LBJLBMOOJGM___C___CTOR_B__9_0_OFFSET UNITYSDK_OFFSET(0x1FF35350)
-#define LBJLBMOOJGM___C___CTOR_B__9_1_OFFSET UNITYSDK_OFFSET(0x1FF353B0)
+#define LBJLBMOOJGM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E22DE0)
+#define LBJLBMOOJGM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20E22E10)
+#define LBJLBMOOJGM___C___CTOR_B__9_0_OFFSET UNITYSDK_OFFSET(0x20E22E20)
+#define LBJLBMOOJGM___C___CTOR_B__9_1_OFFSET UNITYSDK_OFFSET(0x20E22E80)
 
-inline static constexpr unsigned int LBJLBMOOJGM___c_TypeDefinitionIndex = 45371;
+inline static constexpr unsigned int LBJLBMOOJGM___c_TypeDefinitionIndex = 46195;
 
 	class LBJLBMOOJGM___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_1<::System::Collections::Generic::List_1<::FIEBGAGBELM>*>** StaticGet___9__9_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_1<::System::Collections::Generic::List_1<::FIEBGAGBELM>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65540);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C9B0);
 		}
 
 		static ::System::Func_1<::System::Collections::Generic::HashSet_1<::FIEBGAGBELM>*>** StaticGet___9__9_1()
 		{
-			return (::System::Func_1<::System::Collections::Generic::HashSet_1<::FIEBGAGBELM>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65548);
+			return (::System::Func_1<::System::Collections::Generic::HashSet_1<::FIEBGAGBELM>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C9B8);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_1<::System::Collections::Generic::List_1<::FIEBGAGBELM>*>** StaticGet___9__9_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x65550);
+			return (::System::Func_1<::System::Collections::Generic::List_1<::FIEBGAGBELM>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C9C0);
 		}
 
 		static ::System::Void _cctor()

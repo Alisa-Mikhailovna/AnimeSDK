@@ -9,21 +9,21 @@ namespace Entitas { class IEntity; }
 namespace System { class String; }
 namespace UnityEngine { class CapsuleCollider; }
 
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMMISSILEVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDEB4220)
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMMISSILEVIEW_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xDEB3E90)
-#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMMISSILEVIEW_RELEASE_OFFSET UNITYSDK_OFFSET(0xDEB4130)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMMISSILEVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE872A20)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMMISSILEVIEW_INITIALIZE_OFFSET UNITYSDK_OFFSET(0xE872660)
+#define RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMMISSILEVIEW_RELEASE_OFFSET UNITYSDK_OFFSET(0xE872930)
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimMissileView_TypeDefinitionIndex = 79521;
+	inline static constexpr unsigned int FiveDimMissileView_TypeDefinitionIndex = 80766;
 
 	class FiveDimMissileView : public ::RPG::Client::LittleGame::FiveDim::FiveDimPropView
 	{
 	public:
-		::UnityEngine::CapsuleCollider* MissileCollider; // 0x208
-		::UnityEngine::Vector2 EJLBICDOEPN; // 0x210
-		::UnityEngine::Vector3 EIKLCFAGEKP; // 0x218
-		::System::Boolean AGDANMMCNOM; // 0x224
+		::UnityEngine::CapsuleCollider* MissileCollider; // 0x230
+		::UnityEngine::Vector2 EJLBICDOEPN; // 0x238
+		::UnityEngine::Vector3 EIKLCFAGEKP; // 0x240
+		::System::Boolean AGDANMMCNOM; // 0x24C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_FIVEDIM_FIVEDIMMISSILEVIEW_CTOR_OFFSET))(this);

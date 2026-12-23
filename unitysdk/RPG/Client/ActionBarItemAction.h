@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActionBarItemAction_TypeDefinitionIndex = 73181;
+	inline static constexpr unsigned int ActionBarItemAction_TypeDefinitionIndex = 74392;
 
 	enum class ActionBarItemAction : ::System::Int32
 	{

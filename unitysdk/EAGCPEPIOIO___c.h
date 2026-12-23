@@ -4,18 +4,18 @@
 class EAGCPEPIOIO;
 namespace System { class Object; }
 
-#define EAGCPEPIOIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F509090)
-#define EAGCPEPIOIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5090D0)
-#define EAGCPEPIOIO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F5090E0)
+#define EAGCPEPIOIO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203D7E90)
+#define EAGCPEPIOIO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203D7ED0)
+#define EAGCPEPIOIO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203D7EE0)
 
-inline static constexpr unsigned int EAGCPEPIOIO___c_TypeDefinitionIndex = 29357;
+inline static constexpr unsigned int EAGCPEPIOIO___c_TypeDefinitionIndex = 30117;
 
 	class EAGCPEPIOIO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45EE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x28BA0);
 		}
 
 		static ::System::Void _cctor()

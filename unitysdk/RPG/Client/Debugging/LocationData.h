@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_DEBUGGING_LOCATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD560B40)
+#define RPG_CLIENT_DEBUGGING_LOCATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDEA2410)
 
 namespace RPG::Client::Debugging
 {
-	inline static constexpr unsigned int LocationData_TypeDefinitionIndex = 84999;
+	inline static constexpr unsigned int LocationData_TypeDefinitionIndex = 88358;
 
 	class LocationData : public ::System::Object
 	{

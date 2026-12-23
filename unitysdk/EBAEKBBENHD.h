@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class HipplenMiniGameCreateCharacters; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EBAEKBBENHD_CTOR_OFFSET UNITYSDK_OFFSET(0x13A95840)
-#define EBAEKBBENHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13A95870)
+#define EBAEKBBENHD_CTOR_OFFSET UNITYSDK_OFFSET(0x14B1D3C0)
+#define EBAEKBBENHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B1D3F0)
 
-inline static constexpr unsigned int EBAEKBBENHD_TypeDefinitionIndex = 53384;
+inline static constexpr unsigned int EBAEKBBENHD_TypeDefinitionIndex = 54497;
 
 	class EBAEKBBENHD
 	{

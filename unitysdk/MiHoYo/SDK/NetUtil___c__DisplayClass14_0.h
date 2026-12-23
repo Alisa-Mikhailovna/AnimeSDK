@@ -5,12 +5,12 @@ namespace System { class String; }
 namespace UnityEngine { class WWWForm; }
 namespace UnityEngine::Networking { class UnityWebRequest; }
 
-#define MIHOYO_SDK_NETUTIL___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D02F9B0)
-#define MIHOYO_SDK_NETUTIL___C__DISPLAYCLASS14_0__HTTPPOSTFORM_B__0_OFFSET UNITYSDK_OFFSET(0x1D030670)
+#define MIHOYO_SDK_NETUTIL___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE6A6E0)
+#define MIHOYO_SDK_NETUTIL___C__DISPLAYCLASS14_0__HTTPPOSTFORM_B__0_OFFSET UNITYSDK_OFFSET(0x1DE6B3A0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NetUtil___c__DisplayClass14_0_TypeDefinitionIndex = 8200;
+	inline static constexpr unsigned int NetUtil___c__DisplayClass14_0_TypeDefinitionIndex = 8245;
 
 	class NetUtil___c__DisplayClass14_0 : public ::System::Object
 	{

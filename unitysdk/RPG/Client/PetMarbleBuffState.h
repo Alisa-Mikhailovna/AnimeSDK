@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PETMARBLEBUFFSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xE542000)
+#define RPG_CLIENT_PETMARBLEBUFFSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0xEEF94E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PetMarbleBuffState_TypeDefinitionIndex = 67746;
+	inline static constexpr unsigned int PetMarbleBuffState_TypeDefinitionIndex = 68938;
 
 	class PetMarbleBuffState : public ::System::Object
 	{

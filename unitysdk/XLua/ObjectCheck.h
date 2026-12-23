@@ -5,14 +5,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define XLUA_OBJECTCHECK_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x15C8FC00)
-#define XLUA_OBJECTCHECK_CTOR_OFFSET UNITYSDK_OFFSET(0x15C8FB80)
-#define XLUA_OBJECTCHECK_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x15C8FC70)
-#define XLUA_OBJECTCHECK_INVOKE_OFFSET UNITYSDK_OFFSET(0x15C8FBF0)
+#define XLUA_OBJECTCHECK_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x1668B190)
+#define XLUA_OBJECTCHECK_CTOR_OFFSET UNITYSDK_OFFSET(0x1668B110)
+#define XLUA_OBJECTCHECK_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x1668B200)
+#define XLUA_OBJECTCHECK_INVOKE_OFFSET UNITYSDK_OFFSET(0x1668B180)
 
 namespace XLua
 {
-	inline static constexpr unsigned int ObjectCheck_TypeDefinitionIndex = 51281;
+	inline static constexpr unsigned int ObjectCheck_TypeDefinitionIndex = 52360;
 
 	class ObjectCheck : public ::System::MulticastDelegate
 	{

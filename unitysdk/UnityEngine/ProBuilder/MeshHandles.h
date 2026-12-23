@@ -12,69 +12,69 @@ namespace UnityEngine { class Mesh; }
 namespace UnityEngine::ProBuilder { class Face; }
 namespace UnityEngine::ProBuilder { class ProBuilderMesh; }
 
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CCTOR_OFFSET UNITYSDK_OFFSET(0x204A6430)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEBILLBOARDMESH_1_OFFSET UNITYSDK_OFFSET(0x204A55F0)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEBILLBOARDMESH_OFFSET UNITYSDK_OFFSET(0x204A4B40)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEMESH_1_OFFSET UNITYSDK_OFFSET(0x204A23F0)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEMESH_OFFSET UNITYSDK_OFFSET(0x204A1E00)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEFACEMESHFROMFACES_OFFSET UNITYSDK_OFFSET(0x204A1B70)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEFACEMESH_OFFSET UNITYSDK_OFFSET(0x204A18E0)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEPOINTBILLBOARDMESH_1_OFFSET UNITYSDK_OFFSET(0x204A2EA0)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEPOINTBILLBOARDMESH_OFFSET UNITYSDK_OFFSET(0x204A3D80)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEPOINTMESH_OFFSET UNITYSDK_OFFSET(0x204A2BD0)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEVERTEXMESH_1_OFFSET UNITYSDK_OFFSET(0x204A2A70)
-#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEVERTEXMESH_OFFSET UNITYSDK_OFFSET(0x204A2860)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CCTOR_OFFSET UNITYSDK_OFFSET(0x2139D9B0)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEBILLBOARDMESH_1_OFFSET UNITYSDK_OFFSET(0x2139CB70)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEBILLBOARDMESH_OFFSET UNITYSDK_OFFSET(0x2139C0C0)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEMESH_1_OFFSET UNITYSDK_OFFSET(0x21399970)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEEDGEMESH_OFFSET UNITYSDK_OFFSET(0x21399380)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEFACEMESHFROMFACES_OFFSET UNITYSDK_OFFSET(0x213990F0)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEFACEMESH_OFFSET UNITYSDK_OFFSET(0x21398E60)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEPOINTBILLBOARDMESH_1_OFFSET UNITYSDK_OFFSET(0x2139A420)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEPOINTBILLBOARDMESH_OFFSET UNITYSDK_OFFSET(0x2139B300)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEPOINTMESH_OFFSET UNITYSDK_OFFSET(0x2139A150)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEVERTEXMESH_1_OFFSET UNITYSDK_OFFSET(0x21399FF0)
+#define UNITYENGINE_PROBUILDER_MESHHANDLES_CREATEVERTEXMESH_OFFSET UNITYSDK_OFFSET(0x21399DE0)
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int MeshHandles_TypeDefinitionIndex = 45450;
+	inline static constexpr unsigned int MeshHandles_TypeDefinitionIndex = 46278;
 
 	class MeshHandles : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_s_SharedVertexIndexList()
+		static ::System::Collections::Generic::List_1<::UnityEngine::Vector4>** StaticGet_s_Vector4List()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x67010);
-		}
-
-		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_s_Vector3List()
-		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x67018);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector4>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x405A0);
 		}
 
 		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_s_Vector2List()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x67020);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x405A8);
 		}
 
-		static ::System::Collections::Generic::List_1<::UnityEngine::Vector4>** StaticGet_s_Vector4List()
+		static ::System::Collections::Generic::List_1<::UnityEngine::Vector3>** StaticGet_s_Vector3List()
 		{
-			return (::System::Collections::Generic::List_1<::UnityEngine::Vector4>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x67028);
+			return (::System::Collections::Generic::List_1<::UnityEngine::Vector3>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x405B0);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_s_SharedVertexIndexList()
+		{
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x405B8);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet_s_IndexList()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x67030);
-		}
-
-		static ::UnityEngine::Vector2* StaticGet_k_Billboard0()
-		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x14A10);
-		}
-
-		static ::UnityEngine::Vector2* StaticGet_k_Billboard3()
-		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x14A18);
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x405C0);
 		}
 
 		static ::UnityEngine::Vector2* StaticGet_k_Billboard2()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x14A20);
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0xEE80);
 		}
 
 		static ::UnityEngine::Vector2* StaticGet_k_Billboard1()
 		{
-			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0x14A28);
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0xEE88);
+		}
+
+		static ::UnityEngine::Vector2* StaticGet_k_Billboard3()
+		{
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0xEE90);
+		}
+
+		static ::UnityEngine::Vector2* StaticGet_k_Billboard0()
+		{
+			return (::UnityEngine::Vector2*)UnitySDK::FromName("UnityEngine.ProBuilder", "MeshHandles")->GetStaticField(0xEE98);
 		}
 
 		static ::System::Void _cctor()

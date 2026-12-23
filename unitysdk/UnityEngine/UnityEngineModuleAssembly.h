@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define UNITYENGINE_UNITYENGINEMODULEASSEMBLY_CTOR_OFFSET UNITYSDK_OFFSET(0x2074D220)
+#define UNITYENGINE_UNITYENGINEMODULEASSEMBLY_CTOR_OFFSET UNITYSDK_OFFSET(0x21643FE0)
 
 namespace UnityEngine
 {

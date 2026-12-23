@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class DeployPuzzleFinished; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGCCNGGLHBC_CTOR_OFFSET UNITYSDK_OFFSET(0xBF249D0)
-#define LGCCNGGLHBC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF24A00)
+#define LGCCNGGLHBC_CTOR_OFFSET UNITYSDK_OFFSET(0xC6788B0)
+#define LGCCNGGLHBC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC6788E0)
 
-inline static constexpr unsigned int LGCCNGGLHBC_TypeDefinitionIndex = 59310;
+inline static constexpr unsigned int LGCCNGGLHBC_TypeDefinitionIndex = 60442;
 
 	class LGCCNGGLHBC
 	{

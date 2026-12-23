@@ -4,18 +4,18 @@
 class NEMAKFJPGDF;
 namespace System { class Object; }
 
-#define NEMAKFJPGDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE3BFB0)
-#define NEMAKFJPGDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE3BFF0)
-#define NEMAKFJPGDF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FE3C000)
+#define NEMAKFJPGDF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D228C0)
+#define NEMAKFJPGDF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D22900)
+#define NEMAKFJPGDF___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20D22910)
 
-inline static constexpr unsigned int NEMAKFJPGDF___c_TypeDefinitionIndex = 30304;
+inline static constexpr unsigned int NEMAKFJPGDF___c_TypeDefinitionIndex = 31062;
 
 	class NEMAKFJPGDF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69370);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x49F10);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MapRotation
 {
-	inline static constexpr unsigned int HideNpcState_TypeDefinitionIndex = 78075;
+	inline static constexpr unsigned int HideNpcState_TypeDefinitionIndex = 79320;
 
 	enum class HideNpcState : ::System::Int32
 	{

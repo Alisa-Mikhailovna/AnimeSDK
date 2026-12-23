@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IGenericViewService_1_TypeDefinitionIndex = 43383;
+	inline static constexpr unsigned int IGenericViewService_1_TypeDefinitionIndex = 44031;
 
 	template <typename T>
 	class IGenericViewService_1

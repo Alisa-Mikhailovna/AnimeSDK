@@ -6,21 +6,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TeamLimitConditionRow; }
 
-#define RPG_GAMECORE_TEAMLIMITCONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE2A8C0)
-#define RPG_GAMECORE_TEAMLIMITCONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE29E50)
+#define RPG_GAMECORE_TEAMLIMITCONDITIONROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD4880)
+#define RPG_GAMECORE_TEAMLIMITCONDITIONROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD3D50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamLimitConditionRow_TypeDefinitionIndex = 15433;
+	inline static constexpr unsigned int TeamLimitConditionRow_TypeDefinitionIndex = 15803;
 
 	class TeamLimitConditionRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ParamIntList; // 0x10
-		::System::UInt32 ParamInt1; // 0x18
-		::System::UInt32 ID; // 0x1C
-		::RPG::Client::TextID LimitDesc; // 0x20
-		::RPG::GameCore::TeamLimitType LimitType; // 0x30
+		::RPG::Client::TextID LimitDesc; // 0x18
+		::System::UInt32 ID; // 0x28
+		::RPG::GameCore::TeamLimitType LimitType; // 0x2C
+		::System::UInt32 ParamInt1; // 0x30
 		::System::UInt32 ParamInt2; // 0x34
 		::System::Void _ctor()
 		{

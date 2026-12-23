@@ -5,9 +5,9 @@
 class OMBIMJDIHLE;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KHGFBJNGOIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA6AC10)
+#define KHGFBJNGOIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BA670)
 
-inline static constexpr unsigned int KHGFBJNGOIB_TypeDefinitionIndex = 42972;
+inline static constexpr unsigned int KHGFBJNGOIB_TypeDefinitionIndex = 43618;
 
 	class KHGFBJNGOIB : public ::System::Object
 	{

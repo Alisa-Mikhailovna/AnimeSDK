@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class Product; }
 
-#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4EA400)
-#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS32_0__GETPRODUCTSBYTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xE4EB9D0)
+#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA1130)
+#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS32_0__GETPRODUCTSBYTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xEEA2700)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PayModule___c__DisplayClass32_0_TypeDefinitionIndex = 68374;
+	inline static constexpr unsigned int PayModule___c__DisplayClass32_0_TypeDefinitionIndex = 69566;
 
 	class PayModule___c__DisplayClass32_0 : public ::System::Object
 	{

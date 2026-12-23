@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareInfiniteWaveSummonProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LHHGJJOJIMH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF4AEA0)
-#define LHHGJJOJIMH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF4AED0)
+#define LHHGJJOJIMH_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A9B30)
+#define LHHGJJOJIMH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC6A9B60)
 
-inline static constexpr unsigned int LHHGJJOJIMH_TypeDefinitionIndex = 56056;
+inline static constexpr unsigned int LHHGJJOJIMH_TypeDefinitionIndex = 57185;
 
 	class LHHGJJOJIMH
 	{

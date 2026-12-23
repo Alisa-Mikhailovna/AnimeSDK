@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveEquipType_TypeDefinitionIndex = 11809;
+	inline static constexpr unsigned int IdleLiveEquipType_TypeDefinitionIndex = 12172;
 
 	enum class IdleLiveEquipType : ::System::Int32
 	{

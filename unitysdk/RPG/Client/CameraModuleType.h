@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraModuleType_TypeDefinitionIndex = 71650;
+	inline static constexpr unsigned int CameraModuleType_TypeDefinitionIndex = 72861;
 
 	enum class CameraModuleType : ::System::Int32
 	{

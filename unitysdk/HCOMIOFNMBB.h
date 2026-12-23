@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class EKJELNMHMON;
 
-#define HCOMIOFNMBB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC81AF0)
+#define HCOMIOFNMBB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF2B10)
 
-inline static constexpr unsigned int HCOMIOFNMBB_TypeDefinitionIndex = 44216;
+inline static constexpr unsigned int HCOMIOFNMBB_TypeDefinitionIndex = 44874;
 
 	class HCOMIOFNMBB : public ::System::Object
 	{

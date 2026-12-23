@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/UITransitionAnimType.h"
 
-#define MNHBKGOGEIA_CTOR_OFFSET UNITYSDK_OFFSET(0x22D10)
+#define MNHBKGOGEIA_CTOR_OFFSET UNITYSDK_OFFSET(0x26920)
 
-inline static constexpr unsigned int MNHBKGOGEIA_TypeDefinitionIndex = 75247;
+inline static constexpr unsigned int MNHBKGOGEIA_TypeDefinitionIndex = 76479;
 
 	struct alignas(4) MNHBKGOGEIA
 	{

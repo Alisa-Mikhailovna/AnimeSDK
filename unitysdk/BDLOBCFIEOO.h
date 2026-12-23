@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BDLOBCFIEOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D725520)
+#define BDLOBCFIEOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5683B0)
 
-inline static constexpr unsigned int BDLOBCFIEOO_TypeDefinitionIndex = 37383;
+inline static constexpr unsigned int BDLOBCFIEOO_TypeDefinitionIndex = 38043;
 
 	class BDLOBCFIEOO : public ::System::Object
 	{

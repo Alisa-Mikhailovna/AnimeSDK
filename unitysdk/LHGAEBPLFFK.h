@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LHGAEBPLFFK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6EFBF0)
+#define LHGAEBPLFFK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E532B80)
 
-inline static constexpr unsigned int LHGAEBPLFFK_TypeDefinitionIndex = 42723;
+inline static constexpr unsigned int LHGAEBPLFFK_TypeDefinitionIndex = 43368;
 
 	class LHGAEBPLFFK : public ::System::Object
 	{

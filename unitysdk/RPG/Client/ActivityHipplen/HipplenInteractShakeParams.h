@@ -3,11 +3,11 @@
 #include "unitysdk/RPG/GameCore/HipplenInteractLikeType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_ACTIVITYHIPPLEN_HIPPLENINTERACTSHAKEPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xCD6E7F0)
+#define RPG_CLIENT_ACTIVITYHIPPLEN_HIPPLENINTERACTSHAKEPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xD650850)
 
 namespace RPG::Client::ActivityHipplen
 {
-	inline static constexpr unsigned int HipplenInteractShakeParams_TypeDefinitionIndex = 77904;
+	inline static constexpr unsigned int HipplenInteractShakeParams_TypeDefinitionIndex = 79148;
 
 	class HipplenInteractShakeParams : public ::System::Object
 	{

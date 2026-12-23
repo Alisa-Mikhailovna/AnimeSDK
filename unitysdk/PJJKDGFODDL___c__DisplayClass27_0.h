@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class PJJKDGFODDL;
-class PJJKDGFODDL_CNDPPBCPHOJ;
+class PJJKDGFODDL_PDEJOLMNLEJ;
 namespace System { class String; }
 
-#define PJJKDGFODDL___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCBBCA80)
-#define PJJKDGFODDL___C__DISPLAYCLASS27_0___SHOWSELFSLOT_B__0_OFFSET UNITYSDK_OFFSET(0xCBBE110)
+#define PJJKDGFODDL___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3DA000)
+#define PJJKDGFODDL___C__DISPLAYCLASS27_0___SHOWSELFSLOT_B__0_OFFSET UNITYSDK_OFFSET(0xD3DB730)
 
-inline static constexpr unsigned int PJJKDGFODDL___c__DisplayClass27_0_TypeDefinitionIndex = 77966;
+inline static constexpr unsigned int PJJKDGFODDL___c__DisplayClass27_0_TypeDefinitionIndex = 79210;
 
 	class PJJKDGFODDL___c__DisplayClass27_0 : public ::System::Object
 	{
 	public:
 		::PJJKDGFODDL* __4__this; // 0x10
-		::PJJKDGFODDL_CNDPPBCPHOJ* profile; // 0x18
+		::PJJKDGFODDL_PDEJOLMNLEJ* profile; // 0x18
 		::System::String* baseName; // 0x20
 		::System::UInt32 summonUnitId; // 0x28
 		::System::Void _ctor()

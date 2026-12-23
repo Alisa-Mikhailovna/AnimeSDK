@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int CommentHandling_TypeDefinitionIndex = 9758;
+	inline static constexpr unsigned int CommentHandling_TypeDefinitionIndex = 9887;
 
 	enum class CommentHandling : ::System::Int32
 	{

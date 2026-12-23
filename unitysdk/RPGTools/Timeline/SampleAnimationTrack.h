@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define RPGTOOLS_TIMELINE_SAMPLEANIMATIONTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF40ECB0)
+#define RPGTOOLS_TIMELINE_SAMPLEANIMATIONTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE4C10)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int SampleAnimationTrack_TypeDefinitionIndex = 48890;
+	inline static constexpr unsigned int SampleAnimationTrack_TypeDefinitionIndex = 49739;
 
 	class SampleAnimationTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

@@ -10,7 +10,7 @@ namespace System { template <typename T> class Action_1; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Publish_1__Publish_TypeDefinitionIndex = 46565;
+	inline static constexpr unsigned int Publish_1__Publish_TypeDefinitionIndex = 47393;
 
 	template <typename T>
 	class Publish_1__Publish : public ::Cysharp::Threading::Tasks::MoveNextSource

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class GlobalModifyInsertAbilityPriority; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_GLOBALMODIFYINSERTABILITYPRIORITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E928E10)
-#define RPG_GAMECORE_GLOBALMODIFYINSERTABILITYPRIORITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E928E20)
-#define RPG_GAMECORE_GLOBALMODIFYINSERTABILITYPRIORITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E928DE0)
+#define RPG_GAMECORE_GLOBALMODIFYINSERTABILITYPRIORITY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B9450)
+#define RPG_GAMECORE_GLOBALMODIFYINSERTABILITYPRIORITY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F7B9460)
+#define RPG_GAMECORE_GLOBALMODIFYINSERTABILITYPRIORITY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7B9420)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GlobalModifyInsertAbilityPriority_TypeDefinitionIndex = 23089;
+	inline static constexpr unsigned int GlobalModifyInsertAbilityPriority_TypeDefinitionIndex = 23737;
 
 	class GlobalModifyInsertAbilityPriority : public ::RPG::GameCore::TaskConfig
 	{

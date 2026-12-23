@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KAGDDMKFKGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD79F10)
+#define KAGDDMKFKGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8AA880)
 
-inline static constexpr unsigned int KAGDDMKFKGC_TypeDefinitionIndex = 44751;
+inline static constexpr unsigned int KAGDDMKFKGC_TypeDefinitionIndex = 45448;
 
 	class KAGDDMKFKGC : public ::System::Object
 	{

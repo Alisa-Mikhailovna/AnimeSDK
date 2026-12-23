@@ -5,12 +5,12 @@
 #include "unitysdk/UnityEngine/Playables/PlayableGraph.h"
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_YCORRECTIONENABLETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xF47B380)
-#define RPGTOOLS_TIMELINE_YCORRECTIONENABLETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xF47B480)
+#define RPGTOOLS_TIMELINE_YCORRECTIONENABLETRACK_CREATETRACKMIXER_OFFSET UNITYSDK_OFFSET(0xFE4FB10)
+#define RPGTOOLS_TIMELINE_YCORRECTIONENABLETRACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4FC10)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int YCorrectionEnableTrack_TypeDefinitionIndex = 49461;
+	inline static constexpr unsigned int YCorrectionEnableTrack_TypeDefinitionIndex = 50322;
 
 	class YCorrectionEnableTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

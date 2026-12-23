@@ -7,13 +7,13 @@
 namespace RPGTools::Timeline { class ActiveTimelineBehaviour; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_ACTIVETIMELINECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF382DD0)
-#define RPGTOOLS_TIMELINE_ACTIVETIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF382EC0)
-#define RPGTOOLS_TIMELINE_ACTIVETIMELINECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF382DC0)
+#define RPGTOOLS_TIMELINE_ACTIVETIMELINECLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFD56A90)
+#define RPGTOOLS_TIMELINE_ACTIVETIMELINECLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFD56B80)
+#define RPGTOOLS_TIMELINE_ACTIVETIMELINECLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFD56A80)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ActiveTimelineClip_TypeDefinitionIndex = 48818;
+	inline static constexpr unsigned int ActiveTimelineClip_TypeDefinitionIndex = 49667;
 
 	class ActiveTimelineClip : public ::UnityEngine::Playables::PlayableAsset
 	{

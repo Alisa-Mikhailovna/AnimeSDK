@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define HJLFGJNMPPC_EXECUTE_OFFSET UNITYSDK_OFFSET(0x3054930)
+#define HJLFGJNMPPC_EXECUTE_OFFSET UNITYSDK_OFFSET(0x307DF10)
 
-inline static constexpr unsigned int HJLFGJNMPPC_TypeDefinitionIndex = 73087;
+inline static constexpr unsigned int HJLFGJNMPPC_TypeDefinitionIndex = 74298;
 
 	struct alignas(4) HJLFGJNMPPC
 	{

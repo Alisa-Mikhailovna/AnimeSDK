@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ADDMAZEBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5963B0)
-#define RPG_GAMECORE_ADDMAZEBUFF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E598750)
-#define RPG_GAMECORE_ADDMAZEBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E598600)
+#define RPG_GAMECORE_ADDMAZEBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F430E30)
+#define RPG_GAMECORE_ADDMAZEBUFF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F433200)
+#define RPG_GAMECORE_ADDMAZEBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4330B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddMazeBuff_TypeDefinitionIndex = 20754;
+	inline static constexpr unsigned int AddMazeBuff_TypeDefinitionIndex = 21401;
 
 	class AddMazeBuff : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,17 +4,17 @@
 namespace RPG::Client::Promises { class Promise; }
 namespace RPG::GameCore { class ChimeraBattleShowNPCTalkBubble; }
 
-#define BKJCBPDEAPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC1219A0)
-#define BKJCBPDEAPC_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xC121B20)
-#define BKJCBPDEAPC_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC1219E0)
+#define BKJCBPDEAPC_CTOR_OFFSET UNITYSDK_OFFSET(0xC832D30)
+#define BKJCBPDEAPC_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xC832EB0)
+#define BKJCBPDEAPC_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC832D70)
 
-inline static constexpr unsigned int BKJCBPDEAPC_TypeDefinitionIndex = 81144;
+inline static constexpr unsigned int BKJCBPDEAPC_TypeDefinitionIndex = 83049;
 
 	class BKJCBPDEAPC : public ::System::Object
 	{
 	public:
-		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x10
-		::RPG::GameCore::ChimeraBattleShowNPCTalkBubble* IGHAHBNLIJA; // 0x18
+		::RPG::GameCore::ChimeraBattleShowNPCTalkBubble* IGHAHBNLIJA; // 0x10
+		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x18
 		::System::Void _ctor(::RPG::GameCore::ChimeraBattleShowNPCTalkBubble* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ChimeraBattleShowNPCTalkBubble*))((::PBYTE)hIl2Cpp + BKJCBPDEAPC_CTOR_OFFSET))(this, a1);

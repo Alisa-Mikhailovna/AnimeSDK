@@ -5,20 +5,20 @@ namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define KNGDBHDPINK_CTOR_OFFSET UNITYSDK_OFFSET(0xBDD2120)
-#define KNGDBHDPINK_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xBDD1EA0)
-#define KNGDBHDPINK__ONBIND_OFFSET UNITYSDK_OFFSET(0xBDD1C10)
+#define KNGDBHDPINK_CTOR_OFFSET UNITYSDK_OFFSET(0xC4DABC0)
+#define KNGDBHDPINK_NKPPGDENJAE_OFFSET UNITYSDK_OFFSET(0xC4DA930)
+#define KNGDBHDPINK__ONBIND_OFFSET UNITYSDK_OFFSET(0xC4DA690)
 
-inline static constexpr unsigned int KNGDBHDPINK_TypeDefinitionIndex = 73351;
+inline static constexpr unsigned int KNGDBHDPINK_TypeDefinitionIndex = 74562;
 
 	class KNGDBHDPINK : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::UI::Text* EGAEPHINFAP; // 0x60
-		::UnityEngine::Transform* FCDDMEAANPH; // 0x68
-		::UnityEngine::Transform* LHIBEDODAHA; // 0x70
-		::UnityEngine::UI::Image* HPCAJDKDMEI; // 0x78
-		::UnityEngine::Transform* AOKHJDHAAKP; // 0x80
+		::UnityEngine::UI::Image* HPCAJDKDMEI; // 0x68
+		::UnityEngine::Transform* FCDDMEAANPH; // 0x70
+		::UnityEngine::Transform* LHIBEDODAHA; // 0x78
+		::UnityEngine::UI::Text* EGAEPHINFAP; // 0x80
+		::UnityEngine::Transform* AOKHJDHAAKP; // 0x88
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KNGDBHDPINK_CTOR_OFFSET))(this);

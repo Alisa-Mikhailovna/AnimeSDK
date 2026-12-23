@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ACLLOIADCBC_CTOR_OFFSET UNITYSDK_OFFSET(0xB78A430)
+#define ACLLOIADCBC_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD5E20)
 
-inline static constexpr unsigned int ACLLOIADCBC_TypeDefinitionIndex = 79908;
+inline static constexpr unsigned int ACLLOIADCBC_TypeDefinitionIndex = 81489;
 
 	class ACLLOIADCBC : public ::System::Object
 	{

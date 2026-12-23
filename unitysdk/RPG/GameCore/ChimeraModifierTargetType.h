@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraModifierTargetType_TypeDefinitionIndex = 15977;
+	inline static constexpr unsigned int ChimeraModifierTargetType_TypeDefinitionIndex = 16347;
 
 	enum class ChimeraModifierTargetType : ::System::Int32
 	{

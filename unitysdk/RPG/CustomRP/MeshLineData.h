@@ -6,22 +6,22 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Mesh; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CUSTOMRP_MESHLINEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDDEDC0)
-#define RPG_CUSTOMRP_MESHLINEDATA_RESET_OFFSET UNITYSDK_OFFSET(0x1DDDED40)
+#define RPG_CUSTOMRP_MESHLINEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC46A30)
+#define RPG_CUSTOMRP_MESHLINEDATA_RESET_OFFSET UNITYSDK_OFFSET(0x1EC469B0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MeshLineData_TypeDefinitionIndex = 38863;
+	inline static constexpr unsigned int MeshLineData_TypeDefinitionIndex = 39522;
 
 	class MeshLineData : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* t; // 0x10
-		::UnityEngine::MaterialPropertyBlock* mpb; // 0x18
-		::UnityEngine::Mesh* m; // 0x20
+		::UnityEngine::MaterialPropertyBlock* mpb; // 0x10
+		::UnityEngine::Mesh* m; // 0x18
+		::UnityEngine::Transform* t; // 0x20
 		::UnityEngine::Bounds aabb; // 0x28
-		::System::Int32 instanceCount; // 0x40
-		::System::Int32 meshOffset; // 0x44
+		::System::Int32 meshOffset; // 0x40
+		::System::Int32 instanceCount; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_MESHLINEDATA_CTOR_OFFSET))(this);

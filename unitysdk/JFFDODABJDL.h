@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByMoveInputTowardsTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFFDODABJDL_CTOR_OFFSET UNITYSDK_OFFSET(0xB992C00)
-#define JFFDODABJDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB992C30)
+#define JFFDODABJDL_CTOR_OFFSET UNITYSDK_OFFSET(0xC076840)
+#define JFFDODABJDL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC076870)
 
-inline static constexpr unsigned int JFFDODABJDL_TypeDefinitionIndex = 54286;
+inline static constexpr unsigned int JFFDODABJDL_TypeDefinitionIndex = 55415;
 
 	class JFFDODABJDL
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define COMPOUNDUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0xE904B20)
+#define COMPOUNDUNIT_CTOR_OFFSET UNITYSDK_OFFSET(0xF321E80)
 
-inline static constexpr unsigned int CompoundUnit_TypeDefinitionIndex = 48206;
+inline static constexpr unsigned int CompoundUnit_TypeDefinitionIndex = 49052;
 
 	class CompoundUnit : public ::System::Object
 	{

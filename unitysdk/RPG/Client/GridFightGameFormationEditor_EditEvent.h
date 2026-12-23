@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR_EDITEVENT_CLEAR_OFFSET UNITYSDK_OFFSET(0xDB17A30)
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR_EDITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDB17EA0)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR_EDITEVENT_CLEAR_OFFSET UNITYSDK_OFFSET(0xE4A1E70)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR_EDITEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE4A2330)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameFormationEditor_EditEvent_TypeDefinitionIndex = 66181;
+	inline static constexpr unsigned int GridFightGameFormationEditor_EditEvent_TypeDefinitionIndex = 67369;
 
 	class GridFightGameFormationEditor_EditEvent : public ::System::Object
 	{

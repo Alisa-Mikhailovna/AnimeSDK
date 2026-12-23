@@ -9,73 +9,73 @@ namespace RPG::GameCore { class PVECharacterStt; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF27E320)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF27E350)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_0_OFFSET UNITYSDK_OFFSET(0xF27E360)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_1_OFFSET UNITYSDK_OFFSET(0xF27E380)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_2_OFFSET UNITYSDK_OFFSET(0xF27E3A0)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_3_OFFSET UNITYSDK_OFFSET(0xF27E3C0)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_4_OFFSET UNITYSDK_OFFSET(0xF27E410)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_5_OFFSET UNITYSDK_OFFSET(0xF27E460)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_6_OFFSET UNITYSDK_OFFSET(0xF27E4B0)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_7_OFFSET UNITYSDK_OFFSET(0xF27E500)
-#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_8_OFFSET UNITYSDK_OFFSET(0xF27E550)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xFC44CA0)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xFC44CD0)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_0_OFFSET UNITYSDK_OFFSET(0xFC44CE0)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_1_OFFSET UNITYSDK_OFFSET(0xFC44D00)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_2_OFFSET UNITYSDK_OFFSET(0xFC44D20)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_3_OFFSET UNITYSDK_OFFSET(0xFC44D40)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_4_OFFSET UNITYSDK_OFFSET(0xFC44D90)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_5_OFFSET UNITYSDK_OFFSET(0xFC44DE0)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_6_OFFSET UNITYSDK_OFFSET(0xFC44E30)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_7_OFFSET UNITYSDK_OFFSET(0xFC44E80)
+#define RPG_GAMECORE_STATISTICSCOMPONENT___C__BUILDPVESTATISTICS_B__2_8_OFFSET UNITYSDK_OFFSET(0xFC44ED0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StatisticsComponent___c_TypeDefinitionIndex = 58863;
+	inline static constexpr unsigned int StatisticsComponent___c_TypeDefinitionIndex = 59994;
 
 	class StatisticsComponent___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::Boolean>** StaticGet___9__2_1()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EA0);
-		}
-
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_6()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EA8);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::PVECharacterStt*, ::System::Int32>** StaticGet___9__2_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::PVECharacterStt*, ::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EB0);
-		}
-
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_8()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EB8);
+			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::Boolean>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76A90);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_4()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EC0);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::UInt32>** StaticGet___9__2_2()
-		{
-			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::UInt32>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EC8);
-		}
-
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_7()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72ED0);
-		}
-
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Object*>, ::COMGNGLLCFN*>** StaticGet___9__2_3()
-		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Object*>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72ED8);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76A98);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_5()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EE0);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AA0);
 		}
 
-		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::Boolean>** StaticGet___9__2_1()
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_8()
 		{
-			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::Boolean>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x72EE8);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AA8);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::UInt32>** StaticGet___9__2_2()
+		{
+			return (::System::Func_2<::RPG::GameCore::LineUpCharacter*, ::System::UInt32>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AB0);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_7()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AB8);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Object*>, ::COMGNGLLCFN*>** StaticGet___9__2_3()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::Object*>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AC0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AC8);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>** StaticGet___9__2_6()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::FixPoint>, ::COMGNGLLCFN*>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AD0);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::PVECharacterStt*, ::System::Int32>** StaticGet___9__2_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::PVECharacterStt*, ::System::Int32>**)UnitySDK::FromName("RPG.GameCore", "<>c")->GetStaticField(0x76AD8);
 		}
 
 		static ::System::Void _cctor()

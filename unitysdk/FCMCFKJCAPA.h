@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define FCMCFKJCAPA_CTOR_OFFSET UNITYSDK_OFFSET(0x165E8160)
+#define FCMCFKJCAPA_CTOR_OFFSET UNITYSDK_OFFSET(0x171062D0)
 
-inline static constexpr unsigned int FCMCFKJCAPA_TypeDefinitionIndex = 53157;
+inline static constexpr unsigned int FCMCFKJCAPA_TypeDefinitionIndex = 54269;
 
 	class FCMCFKJCAPA : public ::System::Attribute
 	{

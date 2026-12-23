@@ -5,18 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class EnergyBarConfigRow; }
 
-#define RPG_GAMECORE_ENERGYBARCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E880720)
-#define RPG_GAMECORE_ENERGYBARCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8800E0)
+#define RPG_GAMECORE_ENERGYBARCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7158D0)
+#define RPG_GAMECORE_ENERGYBARCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F715290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnergyBarConfigRow_TypeDefinitionIndex = 13301;
+	inline static constexpr unsigned int EnergyBarConfigRow_TypeDefinitionIndex = 13667;
 
 	class EnergyBarConfigRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID EnergyBarDesc; // 0x10
-		::System::UInt32 EnergyBarID; // 0x20
+		::System::UInt32 EnergyBarID; // 0x10
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID EnergyBarDesc; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ENERGYBARCONFIGROW_CTOR_OFFSET))(this);

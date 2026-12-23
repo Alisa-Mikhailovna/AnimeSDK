@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BaseChimeraDuelValueGetter; }
 namespace RPG::GameCore { class ChimeraDuelStatusConfig; }
 
-#define RPG_GAMECORE_CHIMERADUELSTATUSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BB150)
-#define RPG_GAMECORE_CHIMERADUELSTATUSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7BB030)
+#define RPG_GAMECORE_CHIMERADUELSTATUSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6698F0)
+#define RPG_GAMECORE_CHIMERADUELSTATUSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6697D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelStatusConfig_TypeDefinitionIndex = 16164;
+	inline static constexpr unsigned int ChimeraDuelStatusConfig_TypeDefinitionIndex = 16534;
 
 	class ChimeraDuelStatusConfig : public ::RPG::GameCore::JsonConfig
 	{

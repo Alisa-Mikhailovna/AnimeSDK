@@ -5,23 +5,23 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define EIJDPLEBFPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1640EDA0)
-#define EIJDPLEBFPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1640EDD0)
-#define EIJDPLEBFPG___C__CHOOSESLOT_B__7_0_OFFSET UNITYSDK_OFFSET(0x1640EDE0)
+#define EIJDPLEBFPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16EC79A0)
+#define EIJDPLEBFPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16EC79D0)
+#define EIJDPLEBFPG___C__CHOOSESLOT_B__7_0_OFFSET UNITYSDK_OFFSET(0x16EC79E0)
 
-inline static constexpr unsigned int EIJDPLEBFPG___c_TypeDefinitionIndex = 53523;
+inline static constexpr unsigned int EIJDPLEBFPG___c_TypeDefinitionIndex = 54636;
 
 	class EIJDPLEBFPG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B720);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x788E0);
 		}
 
 		static ::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>** StaticGet___9__7_0()
 		{
-			return (::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B728);
+			return (::System::Comparison_1<::System::Collections::Generic::KeyValuePair_2<::System::Int32, ::System::Single>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x788E8);
 		}
 
 		static ::System::Void _cctor()

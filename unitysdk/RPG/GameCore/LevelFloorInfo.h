@@ -12,12 +12,12 @@ namespace RPG::GameCore { class LevelGroupInstanceInfo; }
 namespace RPG::GameCore { class LevelValidNavmapSubmapConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELFLOORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F0F30)
-#define RPG_GAMECORE_LEVELFLOORINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9F0790)
+#define RPG_GAMECORE_LEVELFLOORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89AFD0)
+#define RPG_GAMECORE_LEVELFLOORINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F89A830)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelFloorInfo_TypeDefinitionIndex = 17524;
+	inline static constexpr unsigned int LevelFloorInfo_TypeDefinitionIndex = 18143;
 
 	class LevelFloorInfo : public ::RPG::GameCore::JsonConfig
 	{

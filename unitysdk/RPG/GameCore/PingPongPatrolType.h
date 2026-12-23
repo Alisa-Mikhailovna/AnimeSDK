@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PingPongPatrolType_TypeDefinitionIndex = 19123;
+	inline static constexpr unsigned int PingPongPatrolType_TypeDefinitionIndex = 19744;
 
 	enum class PingPongPatrolType : ::System::Int32
 	{

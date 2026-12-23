@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define AIOKAIODPOL_CTOR_OFFSET UNITYSDK_OFFSET(0xAF40)
-#define AIOKAIODPOL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1DC47E0)
+#define AIOKAIODPOL_CTOR_OFFSET UNITYSDK_OFFSET(0xB540)
+#define AIOKAIODPOL_TOSTRING_OFFSET UNITYSDK_OFFSET(0x180A250)
 
-inline static constexpr unsigned int AIOKAIODPOL_TypeDefinitionIndex = 69805;
+inline static constexpr unsigned int AIOKAIODPOL_TypeDefinitionIndex = 71006;
 
 	struct alignas(4) AIOKAIODPOL
 	{

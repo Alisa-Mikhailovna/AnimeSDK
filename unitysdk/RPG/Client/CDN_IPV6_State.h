@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CDN_IPV6_State_TypeDefinitionIndex = 60867;
+	inline static constexpr unsigned int CDN_IPV6_State_TypeDefinitionIndex = 62004;
 
 	enum class CDN_IPV6_State : ::System::Int32
 	{

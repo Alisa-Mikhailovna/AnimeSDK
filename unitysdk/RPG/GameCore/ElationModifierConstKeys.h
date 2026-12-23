@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElationModifierConstKeys; }
 
-#define RPG_GAMECORE_ELATIONMODIFIERCONSTKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8703E0)
-#define RPG_GAMECORE_ELATIONMODIFIERCONSTKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E870300)
+#define RPG_GAMECORE_ELATIONMODIFIERCONSTKEYS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F705260)
+#define RPG_GAMECORE_ELATIONMODIFIERCONSTKEYS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F705180)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElationModifierConstKeys_TypeDefinitionIndex = 17270;
+	inline static constexpr unsigned int ElationModifierConstKeys_TypeDefinitionIndex = 17887;
 
 	class ElationModifierConstKeys : public ::RPG::GameCore::JsonConfig
 	{

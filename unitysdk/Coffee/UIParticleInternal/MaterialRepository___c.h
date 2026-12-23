@@ -7,31 +7,31 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class Material; }
 
-#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17509940)
-#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17509980)
-#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C__GET_B__5_0_OFFSET UNITYSDK_OFFSET(0x17509990)
-#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C__GET_B__6_0_OFFSET UNITYSDK_OFFSET(0x175099E0)
+#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17E03940)
+#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17E03980)
+#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C__GET_B__5_0_OFFSET UNITYSDK_OFFSET(0x17E03990)
+#define COFFEE_UIPARTICLEINTERNAL_MATERIALREPOSITORY___C__GET_B__6_0_OFFSET UNITYSDK_OFFSET(0x17E039E0)
 
 namespace Coffee::UIParticleInternal
 {
-	inline static constexpr unsigned int MaterialRepository___c_TypeDefinitionIndex = 40848;
+	inline static constexpr unsigned int MaterialRepository___c_TypeDefinitionIndex = 41507;
 
 	class MaterialRepository___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC00);
+			return (::System::Object**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC80);
 		}
 
 		static ::System::Func_2<::System::String*, ::UnityEngine::Material*>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::System::String*, ::UnityEngine::Material*>**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC08);
+			return (::System::Func_2<::System::String*, ::UnityEngine::Material*>**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC88);
 		}
 
 		static ::System::Func_2<::System::ValueTuple_2<::System::String*, ::Il2CppArray<::System::String*>*>, ::UnityEngine::Material*>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::System::ValueTuple_2<::System::String*, ::Il2CppArray<::System::String*>*>, ::UnityEngine::Material*>**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC10);
+			return (::System::Func_2<::System::ValueTuple_2<::System::String*, ::Il2CppArray<::System::String*>*>, ::UnityEngine::Material*>**)UnitySDK::FromName("Coffee.UIParticleInternal", "<>c")->GetStaticField(0xC90);
 		}
 
 		static ::System::Void _cctor()

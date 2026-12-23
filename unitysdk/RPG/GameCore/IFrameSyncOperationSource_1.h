@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IFrameSyncOperationSource_1_TypeDefinitionIndex = 54821;
+	inline static constexpr unsigned int IFrameSyncOperationSource_1_TypeDefinitionIndex = 55950;
 
 	template <typename T>
 	class IFrameSyncOperationSource_1

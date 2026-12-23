@@ -4,10 +4,10 @@ class MEIGMBOLDOF;
 namespace UnityEngine::Events { template <typename T1, typename T2> class UnityAction_2; }
 namespace UnityEngine::Events { template <typename T> class UnityAction_1; }
 
-#define NPAGGDLHIND_CTOR_OFFSET UNITYSDK_OFFSET(0xC5E89C0)
-#define NPAGGDLHIND_DMIAKCFEDKH_OFFSET UNITYSDK_OFFSET(0xC5E89F0)
+#define NPAGGDLHIND_CTOR_OFFSET UNITYSDK_OFFSET(0xCDA8BD0)
+#define NPAGGDLHIND_DMIAKCFEDKH_OFFSET UNITYSDK_OFFSET(0xCDA8C00)
 
-inline static constexpr unsigned int NPAGGDLHIND_TypeDefinitionIndex = 50245;
+inline static constexpr unsigned int NPAGGDLHIND_TypeDefinitionIndex = 51102;
 
 	class NPAGGDLHIND
 	{

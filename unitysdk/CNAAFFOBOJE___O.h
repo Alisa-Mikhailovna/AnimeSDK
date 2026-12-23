@@ -3,14 +3,14 @@
 #include "unitysdk/System/Object.h"
 class LBOKPEKBPOK;
 
-inline static constexpr unsigned int CNAAFFOBOJE___O_TypeDefinitionIndex = 54976;
+inline static constexpr unsigned int CNAAFFOBOJE___O_TypeDefinitionIndex = 56105;
 
 	class CNAAFFOBOJE___O : public ::System::Object
 	{
 	public:
 		static ::LBOKPEKBPOK** StaticGet__0___CheckGridNoCharacter()
 		{
-			return (::LBOKPEKBPOK**)UnitySDK::FromName("", "<>O")->GetStaticField(0x37DA0);
+			return (::LBOKPEKBPOK**)UnitySDK::FromName("", "<>O")->GetStaticField(0xF430);
 		}
 
 	};

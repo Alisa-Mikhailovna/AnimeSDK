@@ -4,9 +4,9 @@
 class EOPFDKJOBIO;
 namespace System { class String; }
 
-#define HPHEFKBGFOF_PCAHDDGPMOA_OFFSET UNITYSDK_OFFSET(0x16D6B8F0)
+#define HPHEFKBGFOF_PCAHDDGPMOA_OFFSET UNITYSDK_OFFSET(0x178ADB60)
 
-inline static constexpr unsigned int HPHEFKBGFOF_TypeDefinitionIndex = 83871;
+inline static constexpr unsigned int HPHEFKBGFOF_TypeDefinitionIndex = 85798;
 
 	class HPHEFKBGFOF : public ::System::Object
 	{

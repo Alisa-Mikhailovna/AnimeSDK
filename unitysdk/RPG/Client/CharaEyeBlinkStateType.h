@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharaEyeBlinkStateType_TypeDefinitionIndex = 70319;
+	inline static constexpr unsigned int CharaEyeBlinkStateType_TypeDefinitionIndex = 71521;
 
 	enum class CharaEyeBlinkStateType : ::System::Int32
 	{

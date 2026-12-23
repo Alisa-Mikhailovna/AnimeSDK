@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+namespace RPG::GameCore { class BattlePerformCaptureActor; }
+namespace RPG::GameCore { class GameEntity; }
+
+#define LEILONLGEGA_KDEIAEAKIIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC63C290)
+
+inline static constexpr unsigned int LEILONLGEGA_KDEIAEAKIIG_TypeDefinitionIndex = 59711;
+
+	class LEILONLGEGA_KDEIAEAKIIG : public ::System::Object
+	{
+	public:
+		::RPG::GameCore::BattlePerformCaptureActor* CIKPBGDIABO; // 0x10
+		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x18
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LEILONLGEGA_KDEIAEAKIIG_CTOR_OFFSET))(this);
+		}
+
+	};

@@ -5,23 +5,23 @@ namespace RPG::Client { class MonsterData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define LGCLPNOGKLH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF25C30)
-#define LGCLPNOGKLH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xBF25C60)
-#define LGCLPNOGKLH___C__GETMONSTERDATALIST_B__5_0_OFFSET UNITYSDK_OFFSET(0xBF25C70)
+#define LGCLPNOGKLH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC679B10)
+#define LGCLPNOGKLH___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC679B40)
+#define LGCLPNOGKLH___C__GETMONSTERDATALIST_B__5_0_OFFSET UNITYSDK_OFFSET(0xC679B50)
 
-inline static constexpr unsigned int LGCLPNOGKLH___c_TypeDefinitionIndex = 70202;
+inline static constexpr unsigned int LGCLPNOGKLH___c_TypeDefinitionIndex = 71404;
 
 	class LGCLPNOGKLH___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::MonsterData*>** StaticGet___9__5_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::MonsterData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CEC0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CEC8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64560);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::MonsterData*>** StaticGet___9__5_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::MonsterData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x64568);
 		}
 
 		static ::System::Void _cctor()

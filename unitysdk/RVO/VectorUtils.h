@@ -5,14 +5,14 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define RVO_VECTORUTILS_TORVO_1_OFFSET UNITYSDK_OFFSET(0xB6F90C0)
-#define RVO_VECTORUTILS_TORVO_OFFSET UNITYSDK_OFFSET(0xB6F90B0)
-#define RVO_VECTORUTILS_TOUNITYX0Z_OFFSET UNITYSDK_OFFSET(0xB6F9090)
-#define RVO_VECTORUTILS_TOUNITY_OFFSET UNITYSDK_OFFSET(0xB6F9080)
+#define RVO_VECTORUTILS_TORVO_1_OFFSET UNITYSDK_OFFSET(0xBA421C0)
+#define RVO_VECTORUTILS_TORVO_OFFSET UNITYSDK_OFFSET(0xBA421B0)
+#define RVO_VECTORUTILS_TOUNITYX0Z_OFFSET UNITYSDK_OFFSET(0xBA42190)
+#define RVO_VECTORUTILS_TOUNITY_OFFSET UNITYSDK_OFFSET(0xBA42180)
 
 namespace RVO
 {
-	inline static constexpr unsigned int VectorUtils_TypeDefinitionIndex = 47072;
+	inline static constexpr unsigned int VectorUtils_TypeDefinitionIndex = 47901;
 
 	class VectorUtils : public ::System::Object
 	{

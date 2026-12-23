@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AvatarColliderCameraConfig; }
 namespace RPG::GameCore { class CharacterEntityColliderConfig; }
 namespace RPG::GameCore { class EntityColliderCameraConfig; }
 
-#define RPG_GAMECORE_CHARACTERENTITYCOLLIDERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7818C0)
-#define RPG_GAMECORE_CHARACTERENTITYCOLLIDERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7804D0)
+#define RPG_GAMECORE_CHARACTERENTITYCOLLIDERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6302F0)
+#define RPG_GAMECORE_CHARACTERENTITYCOLLIDERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F62F0F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterEntityColliderConfig_TypeDefinitionIndex = 16724;
+	inline static constexpr unsigned int CharacterEntityColliderConfig_TypeDefinitionIndex = 17159;
 
 	class CharacterEntityColliderConfig : public ::RPG::GameCore::JsonConfig
 	{

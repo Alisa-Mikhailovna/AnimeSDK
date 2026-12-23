@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierStackingFlag_TypeDefinitionIndex = 25155;
+	inline static constexpr unsigned int ModifierStackingFlag_TypeDefinitionIndex = 25812;
 
 	enum class ModifierStackingFlag : ::System::Int32
 	{

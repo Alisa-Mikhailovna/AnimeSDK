@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PIXAIR_PIXAIRBATTLEDROPDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE58C040)
+#define RPG_CLIENT_PIXAIR_PIXAIRBATTLEDROPDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEF43450)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirBattleDropDisplayData_TypeDefinitionIndex = 82096;
+	inline static constexpr unsigned int PixAirBattleDropDisplayData_TypeDefinitionIndex = 84007;
 
 	class PixAirBattleDropDisplayData : public ::System::Object
 	{

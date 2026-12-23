@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetInwardBubbleInfo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NOIPOEHMNPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DECE0)
-#define NOIPOEHMNPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5DED10)
+#define NOIPOEHMNPM_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9B740)
+#define NOIPOEHMNPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD9B770)
 
-inline static constexpr unsigned int NOIPOEHMNPM_TypeDefinitionIndex = 59814;
+inline static constexpr unsigned int NOIPOEHMNPM_TypeDefinitionIndex = 60948;
 
 	class NOIPOEHMNPM
 	{

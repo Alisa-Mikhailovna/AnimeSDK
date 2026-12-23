@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/HoudiniEngineUnity/HAPI_RSTOrder.h"
 
-#define HOUDINIENGINEUNITY_HAPI_TRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x322CF00)
-#define HOUDINIENGINEUNITY_HAPI_TRANSFORM_INIT_OFFSET UNITYSDK_OFFSET(0x322CF90)
+#define HOUDINIENGINEUNITY_HAPI_TRANSFORM_CTOR_OFFSET UNITYSDK_OFFSET(0x325A900)
+#define HOUDINIENGINEUNITY_HAPI_TRANSFORM_INIT_OFFSET UNITYSDK_OFFSET(0x325A990)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_Transform_TypeDefinitionIndex = 41465;
+	inline static constexpr unsigned int HAPI_Transform_TypeDefinitionIndex = 42123;
 
 	struct alignas(8) HAPI_Transform
 	{

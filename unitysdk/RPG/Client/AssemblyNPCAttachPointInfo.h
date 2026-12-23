@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ASSEMBLYNPCATTACHPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF85F0)
+#define RPG_CLIENT_ASSEMBLYNPCATTACHPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD8E8F40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AssemblyNPCAttachPointInfo_TypeDefinitionIndex = 61334;
+	inline static constexpr unsigned int AssemblyNPCAttachPointInfo_TypeDefinitionIndex = 62471;
 
 	class AssemblyNPCAttachPointInfo : public ::System::Object
 	{

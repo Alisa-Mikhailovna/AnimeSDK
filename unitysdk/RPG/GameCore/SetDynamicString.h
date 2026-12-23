@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class SetDynamicString; }
 
-#define RPG_GAMECORE_SETDYNAMICSTRING_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECB1E90)
-#define RPG_GAMECORE_SETDYNAMICSTRING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECB1EA0)
-#define RPG_GAMECORE_SETDYNAMICSTRING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECB1E60)
+#define RPG_GAMECORE_SETDYNAMICSTRING_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB59510)
+#define RPG_GAMECORE_SETDYNAMICSTRING_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB59520)
+#define RPG_GAMECORE_SETDYNAMICSTRING_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB594E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetDynamicString_TypeDefinitionIndex = 24275;
+	inline static constexpr unsigned int SetDynamicString_TypeDefinitionIndex = 24925;
 
 	class SetDynamicString : public ::RPG::GameCore::SetDynamicStringBase
 	{

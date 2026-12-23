@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define IIJIEHBNKPF_CTOR_OFFSET UNITYSDK_OFFSET(0x173F7BA0)
+#define IIJIEHBNKPF_CTOR_OFFSET UNITYSDK_OFFSET(0xBDBF4B0)
 
-inline static constexpr unsigned int IIJIEHBNKPF_TypeDefinitionIndex = 84051;
+inline static constexpr unsigned int IIJIEHBNKPF_TypeDefinitionIndex = 86711;
 
 	class IIJIEHBNKPF : public ::System::Object
 	{

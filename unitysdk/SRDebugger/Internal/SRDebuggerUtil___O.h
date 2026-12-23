@@ -9,19 +9,19 @@ namespace System::Reflection { class PropertyInfo; }
 
 namespace SRDebugger::Internal
 {
-	inline static constexpr unsigned int SRDebuggerUtil___O_TypeDefinitionIndex = 39038;
+	inline static constexpr unsigned int SRDebuggerUtil___O_TypeDefinitionIndex = 39697;
 
 	class SRDebuggerUtil___O : public ::System::Object
 	{
 	public:
-		static ::System::Func_3<::System::Object*, ::System::Reflection::MethodInfo*, ::SRDebugger::OptionDefinition*>** StaticGet__1___GetMethodOptionDefinition()
-		{
-			return (::System::Func_3<::System::Object*, ::System::Reflection::MethodInfo*, ::SRDebugger::OptionDefinition*>**)UnitySDK::FromName("SRDebugger.Internal", "<>O")->GetStaticField(0x316C0);
-		}
-
 		static ::System::Func_3<::System::Object*, ::System::Reflection::PropertyInfo*, ::SRDebugger::OptionDefinition*>** StaticGet__0___GetPropertyOptionDefinition()
 		{
-			return (::System::Func_3<::System::Object*, ::System::Reflection::PropertyInfo*, ::SRDebugger::OptionDefinition*>**)UnitySDK::FromName("SRDebugger.Internal", "<>O")->GetStaticField(0x316C8);
+			return (::System::Func_3<::System::Object*, ::System::Reflection::PropertyInfo*, ::SRDebugger::OptionDefinition*>**)UnitySDK::FromName("SRDebugger.Internal", "<>O")->GetStaticField(0x94C0);
+		}
+
+		static ::System::Func_3<::System::Object*, ::System::Reflection::MethodInfo*, ::SRDebugger::OptionDefinition*>** StaticGet__1___GetMethodOptionDefinition()
+		{
+			return (::System::Func_3<::System::Object*, ::System::Reflection::MethodInfo*, ::SRDebugger::OptionDefinition*>**)UnitySDK::FromName("SRDebugger.Internal", "<>O")->GetStaticField(0x94C8);
 		}
 
 	};

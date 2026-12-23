@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/PingPong/GameState.h"
 #include "unitysdk/System/Object.h"
 
-#define MFHJNCNJLAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAE6980)
+#define MFHJNCNJLAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E937530)
 
-inline static constexpr unsigned int MFHJNCNJLAA_TypeDefinitionIndex = 43956;
+inline static constexpr unsigned int MFHJNCNJLAA_TypeDefinitionIndex = 44614;
 
 	class MFHJNCNJLAA : public ::System::Object
 	{

@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int GenericEnumFormatter_1_TypeDefinitionIndex = 7442;
+	inline static constexpr unsigned int GenericEnumFormatter_1_TypeDefinitionIndex = 7455;
 
 	template <typename T>
 	class GenericEnumFormatter_1 : public ::System::Object

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtSkillUseResult_TypeDefinitionIndex = 55224;
+	inline static constexpr unsigned int RtSkillUseResult_TypeDefinitionIndex = 56353;
 
 	enum class RtSkillUseResult : ::System::Int32
 	{

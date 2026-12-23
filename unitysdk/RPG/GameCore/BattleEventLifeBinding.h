@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleEventLifeBinding_TypeDefinitionIndex = 16689;
+	inline static constexpr unsigned int BattleEventLifeBinding_TypeDefinitionIndex = 17124;
 
 	enum class BattleEventLifeBinding : ::System::Int32
 	{

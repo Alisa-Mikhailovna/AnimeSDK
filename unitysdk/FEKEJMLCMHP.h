@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/GridFightGameModifier.h"
 class NJKFOJJDGGG;
 
-#define FEKEJMLCMHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1663EF80)
-#define FEKEJMLCMHP_KIABKDHANGN_OFFSET UNITYSDK_OFFSET(0x1663EF90)
+#define FEKEJMLCMHP_CTOR_OFFSET UNITYSDK_OFFSET(0x17166270)
+#define FEKEJMLCMHP_KIABKDHANGN_OFFSET UNITYSDK_OFFSET(0x17166280)
 
-inline static constexpr unsigned int FEKEJMLCMHP_TypeDefinitionIndex = 66644;
+inline static constexpr unsigned int FEKEJMLCMHP_TypeDefinitionIndex = 67836;
 
 	class FEKEJMLCMHP : public ::RPG::Client::GridFightGameModifier
 	{

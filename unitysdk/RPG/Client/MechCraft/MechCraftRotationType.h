@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft
 {
-	inline static constexpr unsigned int MechCraftRotationType_TypeDefinitionIndex = 42635;
+	inline static constexpr unsigned int MechCraftRotationType_TypeDefinitionIndex = 43280;
 
 	enum class MechCraftRotationType : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PROP_CHIMERAEVALUATIONSLOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE715BD0)
+#define RPG_CLIENT_PROP_CHIMERAEVALUATIONSLOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF0CBB30)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraEvaluationSlotConfig_TypeDefinitionIndex = 81188;
+	inline static constexpr unsigned int ChimeraEvaluationSlotConfig_TypeDefinitionIndex = 83093;
 
 	class ChimeraEvaluationSlotConfig : public ::System::Object
 	{

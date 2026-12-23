@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IPoolableComponentEx_TypeDefinitionIndex = 38458;
+	inline static constexpr unsigned int IPoolableComponentEx_TypeDefinitionIndex = 39118;
 
 	class IPoolableComponentEx
 	{

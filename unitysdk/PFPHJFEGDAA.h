@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PFPHJFEGDAA_TypeDefinitionIndex = 29315;
+inline static constexpr unsigned int PFPHJFEGDAA_TypeDefinitionIndex = 30075;
 
 	enum class PFPHJFEGDAA : ::System::Int32
 	{

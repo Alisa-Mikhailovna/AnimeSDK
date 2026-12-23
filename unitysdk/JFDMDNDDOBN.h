@@ -3,10 +3,10 @@
 namespace RPG::Client { class ByIsPlanetFesLandAvailableForPurchase; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JFDMDNDDOBN_CTOR_OFFSET UNITYSDK_OFFSET(0xB990150)
-#define JFDMDNDDOBN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB990180)
+#define JFDMDNDDOBN_CTOR_OFFSET UNITYSDK_OFFSET(0xC073D90)
+#define JFDMDNDDOBN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC073DC0)
 
-inline static constexpr unsigned int JFDMDNDDOBN_TypeDefinitionIndex = 59222;
+inline static constexpr unsigned int JFDMDNDDOBN_TypeDefinitionIndex = 60354;
 
 	class JFDMDNDDOBN
 	{

@@ -4,10 +4,10 @@
 namespace BansheeGz::BGSpline::Components { class BGCcMath; }
 namespace BansheeGz::BGSpline::Components { class BGCcTrs; }
 
-#define DABEBEKCMNO_CTOR_OFFSET UNITYSDK_OFFSET(0xE91DC90)
-#define DABEBEKCMNO_IGICAMCPABK_OFFSET UNITYSDK_OFFSET(0xE91DAD0)
+#define DABEBEKCMNO_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A4F70)
+#define DABEBEKCMNO_IGICAMCPABK_OFFSET UNITYSDK_OFFSET(0xF5A4DB0)
 
-inline static constexpr unsigned int DABEBEKCMNO_TypeDefinitionIndex = 63708;
+inline static constexpr unsigned int DABEBEKCMNO_TypeDefinitionIndex = 64885;
 
 	class DABEBEKCMNO : public ::System::Object
 	{

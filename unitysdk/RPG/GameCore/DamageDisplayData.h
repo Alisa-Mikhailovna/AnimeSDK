@@ -8,12 +8,12 @@ namespace RPG::GameCore { class AdditionalDisplayData; }
 namespace RPG::GameCore { class DamageDisplayData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DAMAGEDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E802C60)
-#define RPG_GAMECORE_DAMAGEDISPLAYDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8026B0)
+#define RPG_GAMECORE_DAMAGEDISPLAYDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C28E0)
+#define RPG_GAMECORE_DAMAGEDISPLAYDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6C2330)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DamageDisplayData_TypeDefinitionIndex = 22992;
+	inline static constexpr unsigned int DamageDisplayData_TypeDefinitionIndex = 23640;
 
 	class DamageDisplayData : public ::RPG::GameCore::JsonConfig
 	{

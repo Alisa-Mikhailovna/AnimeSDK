@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define DLBAMAJBEPB_CTOR_OFFSET UNITYSDK_OFFSET(0x10600070)
+#define DLBAMAJBEPB_CTOR_OFFSET UNITYSDK_OFFSET(0x11663810)
 
-inline static constexpr unsigned int DLBAMAJBEPB_TypeDefinitionIndex = 50825;
+inline static constexpr unsigned int DLBAMAJBEPB_TypeDefinitionIndex = 51743;
 
 	class DLBAMAJBEPB : public ::System::Attribute
 	{

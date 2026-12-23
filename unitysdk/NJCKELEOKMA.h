@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int NJCKELEOKMA_TypeDefinitionIndex = 44179;
+inline static constexpr unsigned int NJCKELEOKMA_TypeDefinitionIndex = 44837;
 
 	class NJCKELEOKMA : public ::System::Object
 	{

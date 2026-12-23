@@ -5,14 +5,14 @@ namespace System { class Object; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ByContainBehaviorFlag___O_TypeDefinitionIndex = 23439;
+	inline static constexpr unsigned int ByContainBehaviorFlag___O_TypeDefinitionIndex = 24087;
 
 	class ByContainBehaviorFlag___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x545E0);
+			return (::System::Object**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6CA60);
 		}
 
 	};

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HoYoGroupStreamingBlackList; }
 namespace RPG::GameCore { class HoYoGroupStreamingBlackListItem; }
 
-#define RPG_GAMECORE_HOYOGROUPSTREAMINGBLACKLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E984460)
-#define RPG_GAMECORE_HOYOGROUPSTREAMINGBLACKLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E984370)
+#define RPG_GAMECORE_HOYOGROUPSTREAMINGBLACKLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F85DEC0)
+#define RPG_GAMECORE_HOYOGROUPSTREAMINGBLACKLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F85DDD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HoYoGroupStreamingBlackList_TypeDefinitionIndex = 17520;
+	inline static constexpr unsigned int HoYoGroupStreamingBlackList_TypeDefinitionIndex = 18139;
 
 	class HoYoGroupStreamingBlackList : public ::RPG::GameCore::JsonConfig
 	{

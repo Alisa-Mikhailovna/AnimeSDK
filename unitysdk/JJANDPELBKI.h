@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvNpcMoveTo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJANDPELBKI_CTOR_OFFSET UNITYSDK_OFFSET(0xBA22170)
-#define JJANDPELBKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA221A0)
+#define JJANDPELBKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC10A960)
+#define JJANDPELBKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC10A990)
 
-inline static constexpr unsigned int JJANDPELBKI_TypeDefinitionIndex = 53561;
+inline static constexpr unsigned int JJANDPELBKI_TypeDefinitionIndex = 54674;
 
 	class JJANDPELBKI
 	{

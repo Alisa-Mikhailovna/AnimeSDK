@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FireProjectile; }
 namespace RPG::GameCore { class ProjectileData; }
 
-#define RPG_GAMECORE_FIREPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B8740)
-#define RPG_GAMECORE_FIREPROJECTILE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8B8760)
-#define RPG_GAMECORE_FIREPROJECTILE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8B8700)
+#define RPG_GAMECORE_FIREPROJECTILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74D560)
+#define RPG_GAMECORE_FIREPROJECTILE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F74D580)
+#define RPG_GAMECORE_FIREPROJECTILE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F74D520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FireProjectile_TypeDefinitionIndex = 22995;
+	inline static constexpr unsigned int FireProjectile_TypeDefinitionIndex = 23643;
 
 	class FireProjectile : public ::RPG::GameCore::FireProjectileBase
 	{

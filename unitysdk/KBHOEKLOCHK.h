@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KBHOEKLOCHK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E250BD0)
-#define KBHOEKLOCHK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E251150)
-#define KBHOEKLOCHK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E250D40)
-#define KBHOEKLOCHK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E250680)
-#define KBHOEKLOCHK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E250910)
-#define KBHOEKLOCHK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E250DE0)
-#define KBHOEKLOCHK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E250E30)
-#define KBHOEKLOCHK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E250C10)
-#define KBHOEKLOCHK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E2508B0)
-#define KBHOEKLOCHK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E250A80)
-#define KBHOEKLOCHK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E250CA0)
-#define KBHOEKLOCHK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E250600)
+#define KBHOEKLOCHK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F0DC850)
+#define KBHOEKLOCHK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0DCDD0)
+#define KBHOEKLOCHK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F0DC9C0)
+#define KBHOEKLOCHK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F0DC300)
+#define KBHOEKLOCHK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F0DC590)
+#define KBHOEKLOCHK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F0DCA60)
+#define KBHOEKLOCHK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F0DCAB0)
+#define KBHOEKLOCHK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F0DC890)
+#define KBHOEKLOCHK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F0DC530)
+#define KBHOEKLOCHK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F0DC700)
+#define KBHOEKLOCHK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F0DC920)
+#define KBHOEKLOCHK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F0DC280)
 
-inline static constexpr unsigned int KBHOEKLOCHK_TypeDefinitionIndex = 12935;
+inline static constexpr unsigned int KBHOEKLOCHK_TypeDefinitionIndex = 13301;
 
 	class KBHOEKLOCHK : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
-		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x2A3A0);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::BattleEventButtonTypeConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::BattleEventButtonTypeConfigRow*>**)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x2A3A8);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::BattleEventButtonTypeConfigRow*>**)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x35300);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x2A3B0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x35308);
+		}
+
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		{
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x35310);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x8830);
+			return (::System::Boolean*)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0xCA50);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0x8831);
+			return (::System::Byte*)UnitySDK::FromName("", "KBHOEKLOCHK")->GetStaticField(0xCA51);
 		}
 
 		static ::System::Void _cctor()

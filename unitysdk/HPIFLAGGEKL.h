@@ -4,10 +4,10 @@
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client { class GridFightRole; }
 
-#define HPIFLAGGEKL_CTOR_OFFSET UNITYSDK_OFFSET(0x16D71CE0)
-#define HPIFLAGGEKL_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0x16D71C90)
+#define HPIFLAGGEKL_CTOR_OFFSET UNITYSDK_OFFSET(0x178B3F90)
+#define HPIFLAGGEKL_DPJAHBLOBOM_OFFSET UNITYSDK_OFFSET(0x178B3F40)
 
-inline static constexpr unsigned int HPIFLAGGEKL_TypeDefinitionIndex = 66888;
+inline static constexpr unsigned int HPIFLAGGEKL_TypeDefinitionIndex = 68081;
 
 	class HPIFLAGGEKL : public ::DLKIJPKFOFO
 	{

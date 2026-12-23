@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfDrinkMachineCommonConfig; }
 
-#define RPG_GAMECORE_ELFDRINKMACHINECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E872E00)
-#define RPG_GAMECORE_ELFDRINKMACHINECOMMONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E872CE0)
+#define RPG_GAMECORE_ELFDRINKMACHINECOMMONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F707F90)
+#define RPG_GAMECORE_ELFDRINKMACHINECOMMONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F707E70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfDrinkMachineCommonConfig_TypeDefinitionIndex = 18633;
+	inline static constexpr unsigned int ElfDrinkMachineCommonConfig_TypeDefinitionIndex = 19253;
 
 	class ElfDrinkMachineCommonConfig : public ::RPG::GameCore::JsonConfig
 	{

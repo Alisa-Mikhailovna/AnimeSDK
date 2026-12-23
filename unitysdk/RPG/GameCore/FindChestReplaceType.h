@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FindChestReplaceType_TypeDefinitionIndex = 13367;
+	inline static constexpr unsigned int FindChestReplaceType_TypeDefinitionIndex = 13733;
 
 	enum class FindChestReplaceType : ::System::Int32
 	{

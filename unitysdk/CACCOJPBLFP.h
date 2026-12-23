@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class DHAEANMEFLE;
 
-#define CACCOJPBLFP_EGLMGIIHDKA_OFFSET UNITYSDK_OFFSET(0xCB5F0E0)
-#define CACCOJPBLFP_PNLGDDFHCNC_OFFSET UNITYSDK_OFFSET(0xCB5EFE0)
+#define CACCOJPBLFP_EGLMGIIHDKA_OFFSET UNITYSDK_OFFSET(0xD520300)
+#define CACCOJPBLFP_PNLGDDFHCNC_OFFSET UNITYSDK_OFFSET(0xD520200)
 
-inline static constexpr unsigned int CACCOJPBLFP_TypeDefinitionIndex = 62198;
+inline static constexpr unsigned int CACCOJPBLFP_TypeDefinitionIndex = 63359;
 
 	class CACCOJPBLFP : public ::System::Object
 	{

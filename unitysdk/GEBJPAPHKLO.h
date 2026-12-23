@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define GEBJPAPHKLO_CTOR_OFFSET UNITYSDK_OFFSET(0x168FF550)
+#define GEBJPAPHKLO_CTOR_OFFSET UNITYSDK_OFFSET(0x1744EE20)
 
-inline static constexpr unsigned int GEBJPAPHKLO_TypeDefinitionIndex = 69180;
+inline static constexpr unsigned int GEBJPAPHKLO_TypeDefinitionIndex = 70381;
 
 	class GEBJPAPHKLO : public ::System::Attribute
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/JDKNLNLGODN.h"
 
-#define BLKFJOLACOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC40AF10)
-#define BLKFJOLACOB_ONSTARTLOADING_OFFSET UNITYSDK_OFFSET(0xC40AEC0)
+#define BLKFJOLACOB_CTOR_OFFSET UNITYSDK_OFFSET(0xCAE5B30)
+#define BLKFJOLACOB_ONSTARTLOADING_OFFSET UNITYSDK_OFFSET(0xCAE5AE0)
 
-inline static constexpr unsigned int BLKFJOLACOB_TypeDefinitionIndex = 62453;
+inline static constexpr unsigned int BLKFJOLACOB_TypeDefinitionIndex = 63614;
 
 	class BLKFJOLACOB : public ::JDKNLNLGODN
 	{

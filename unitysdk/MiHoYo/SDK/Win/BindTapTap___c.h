@@ -5,25 +5,25 @@ namespace MiHoYo::SDK::Win { class BindTapTap; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_WIN_BINDTAPTAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CE83E30)
-#define MIHOYO_SDK_WIN_BINDTAPTAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CE83E70)
-#define MIHOYO_SDK_WIN_BINDTAPTAP___C__SHOW_B__14_0_OFFSET UNITYSDK_OFFSET(0x1CE83E80)
+#define MIHOYO_SDK_WIN_BINDTAPTAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DCAAC80)
+#define MIHOYO_SDK_WIN_BINDTAPTAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCAACC0)
+#define MIHOYO_SDK_WIN_BINDTAPTAP___C__SHOW_B__14_0_OFFSET UNITYSDK_OFFSET(0x1DCAACD0)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int BindTapTap___c_TypeDefinitionIndex = 9517;
+	inline static constexpr unsigned int BindTapTap___c_TypeDefinitionIndex = 9630;
 
 	class BindTapTap___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::MiHoYo::SDK::Win::BindTapTap*>** StaticGet___9__14_0()
-		{
-			return (::System::Action_1<::MiHoYo::SDK::Win::BindTapTap*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x27390);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x27398);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x1AEC0);
+		}
+
+		static ::System::Action_1<::MiHoYo::SDK::Win::BindTapTap*>** StaticGet___9__14_0()
+		{
+			return (::System::Action_1<::MiHoYo::SDK::Win::BindTapTap*>**)UnitySDK::FromName("MiHoYo.SDK.Win", "<>c")->GetStaticField(0x1AEC8);
 		}
 
 		static ::System::Void _cctor()

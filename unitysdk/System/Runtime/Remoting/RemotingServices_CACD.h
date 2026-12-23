@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define SYSTEM_RUNTIME_REMOTING_REMOTINGSERVICES_CACD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D48F980)
+#define SYSTEM_RUNTIME_REMOTING_REMOTINGSERVICES_CACD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2CF070)
 
 namespace System::Runtime::Remoting
 {

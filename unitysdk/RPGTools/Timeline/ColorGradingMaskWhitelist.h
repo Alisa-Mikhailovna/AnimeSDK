@@ -4,7 +4,7 @@ namespace System { class Object; }
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int ColorGradingMaskWhitelist_TypeDefinitionIndex = 49503;
+	inline static constexpr unsigned int ColorGradingMaskWhitelist_TypeDefinitionIndex = 50364;
 
 	struct alignas(8) ColorGradingMaskWhitelist
 	{

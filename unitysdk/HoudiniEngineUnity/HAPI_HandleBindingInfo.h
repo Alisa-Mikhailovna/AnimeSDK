@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_HandleBindingInfo_TypeDefinitionIndex = 41477;
+	inline static constexpr unsigned int HAPI_HandleBindingInfo_TypeDefinitionIndex = 42135;
 
 	struct alignas(4) HAPI_HandleBindingInfo
 	{

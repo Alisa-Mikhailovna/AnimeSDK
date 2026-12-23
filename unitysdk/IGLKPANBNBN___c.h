@@ -4,18 +4,18 @@
 class IGLKPANBNBN;
 namespace System { class Object; }
 
-#define IGLKPANBNBN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F971BB0)
-#define IGLKPANBNBN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F971BF0)
-#define IGLKPANBNBN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F971C00)
+#define IGLKPANBNBN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20847660)
+#define IGLKPANBNBN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208476A0)
+#define IGLKPANBNBN___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x208476B0)
 
-inline static constexpr unsigned int IGLKPANBNBN___c_TypeDefinitionIndex = 30146;
+inline static constexpr unsigned int IGLKPANBNBN___c_TypeDefinitionIndex = 30906;
 
 	class IGLKPANBNBN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A710);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31B10);
 		}
 
 		static ::System::Void _cctor()

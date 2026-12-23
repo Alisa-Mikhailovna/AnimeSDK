@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LMLONCKKIJL;
 
-#define JOLDHDEFMOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD79420)
+#define JOLDHDEFMOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A9D70)
 
-inline static constexpr unsigned int JOLDHDEFMOE_TypeDefinitionIndex = 44874;
+inline static constexpr unsigned int JOLDHDEFMOE_TypeDefinitionIndex = 45571;
 
 	class JOLDHDEFMOE : public ::System::Object
 	{

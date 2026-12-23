@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MusicVisualizeDataSourceType_TypeDefinitionIndex = 61015;
+	inline static constexpr unsigned int MusicVisualizeDataSourceType_TypeDefinitionIndex = 62152;
 
 	enum class MusicVisualizeDataSourceType : ::System::Int32
 	{

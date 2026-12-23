@@ -7,21 +7,21 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define FGCPOAGKGCE_CAKOHLBDKGO_OFFSET UNITYSDK_OFFSET(0x16673520)
-#define FGCPOAGKGCE_CTOR_OFFSET UNITYSDK_OFFSET(0x16673880)
-#define FGCPOAGKGCE_EBIHCCJFCPA_OFFSET UNITYSDK_OFFSET(0x166737C0)
-#define FGCPOAGKGCE_HABFIFCKMKG_OFFSET UNITYSDK_OFFSET(0x166733D0)
-#define FGCPOAGKGCE_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0x16673320)
-#define FGCPOAGKGCE_NJOBMENFBFJ_OFFSET UNITYSDK_OFFSET(0x16673420)
+#define FGCPOAGKGCE_CAKOHLBDKGO_OFFSET UNITYSDK_OFFSET(0x1719DB90)
+#define FGCPOAGKGCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1719DEF0)
+#define FGCPOAGKGCE_EBIHCCJFCPA_OFFSET UNITYSDK_OFFSET(0x1719DE30)
+#define FGCPOAGKGCE_HABFIFCKMKG_OFFSET UNITYSDK_OFFSET(0x1719DA40)
+#define FGCPOAGKGCE_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0x1719D990)
+#define FGCPOAGKGCE_NJOBMENFBFJ_OFFSET UNITYSDK_OFFSET(0x1719DA90)
 
-inline static constexpr unsigned int FGCPOAGKGCE_TypeDefinitionIndex = 74457;
+inline static constexpr unsigned int FGCPOAGKGCE_TypeDefinitionIndex = 75668;
 
 	class FGCPOAGKGCE : public ::System::Object
 	{
 	public:
 		::RPG::Client::PrefabLoadMeta* BFACGOBBOBH; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::SkillCounterItem*>* LKICMLJHCAK; // 0x18
-		::UnityEngine::GameObject* BPEEKJFKHNI; // 0x20
+		::UnityEngine::GameObject* BPEEKJFKHNI; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::SkillCounterItem*>* LKICMLJHCAK; // 0x20
 		::UnityEngine::Transform* LKECMFKKOHA; // 0x28
 		::System::Void _ctor()
 		{

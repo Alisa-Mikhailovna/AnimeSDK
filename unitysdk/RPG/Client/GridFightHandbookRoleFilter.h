@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightHandbookRoleFilter_TypeDefinitionIndex = 66431;
+	inline static constexpr unsigned int GridFightHandbookRoleFilter_TypeDefinitionIndex = 67621;
 
 	enum class GridFightHandbookRoleFilter : ::System::Int32
 	{

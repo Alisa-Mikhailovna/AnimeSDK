@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnviromentControlPriority_TypeDefinitionIndex = 24897;
+	inline static constexpr unsigned int EnviromentControlPriority_TypeDefinitionIndex = 25549;
 
 	enum class EnviromentControlPriority : ::System::Int32
 	{

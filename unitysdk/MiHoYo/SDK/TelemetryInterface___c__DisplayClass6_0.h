@@ -6,13 +6,13 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_TELEMETRYINTERFACE___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB6AFE00)
-#define MIHOYO_SDK_TELEMETRYINTERFACE___C__DISPLAYCLASS6_0__DESTORY_B__0_OFFSET UNITYSDK_OFFSET(0xB6B17B0)
-#define MIHOYO_SDK_TELEMETRYINTERFACE___C__DISPLAYCLASS6_0__DESTORY_B__1_OFFSET UNITYSDK_OFFSET(0xB6B1970)
+#define MIHOYO_SDK_TELEMETRYINTERFACE___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9EC9F0)
+#define MIHOYO_SDK_TELEMETRYINTERFACE___C__DISPLAYCLASS6_0__DESTORY_B__0_OFFSET UNITYSDK_OFFSET(0xB9EE3A0)
+#define MIHOYO_SDK_TELEMETRYINTERFACE___C__DISPLAYCLASS6_0__DESTORY_B__1_OFFSET UNITYSDK_OFFSET(0xB9EE560)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int TelemetryInterface___c__DisplayClass6_0_TypeDefinitionIndex = 47601;
+	inline static constexpr unsigned int TelemetryInterface___c__DisplayClass6_0_TypeDefinitionIndex = 48432;
 
 	class TelemetryInterface___c__DisplayClass6_0 : public ::System::Object
 	{

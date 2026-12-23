@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FateGameData; }
 
-#define OFKKIMABHJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC6FF720)
+#define OFKKIMABHJD_CTOR_OFFSET UNITYSDK_OFFSET(0xCF24AF0)
 
-inline static constexpr unsigned int OFKKIMABHJD_TypeDefinitionIndex = 65482;
+inline static constexpr unsigned int OFKKIMABHJD_TypeDefinitionIndex = 66670;
 
 	class OFKKIMABHJD : public ::System::Object
 	{

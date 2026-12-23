@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NIODADALNHA_CTOR_OFFSET UNITYSDK_OFFSET(0xC4E88C0)
+#define NIODADALNHA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC95AC0)
 
-inline static constexpr unsigned int NIODADALNHA_TypeDefinitionIndex = 57522;
+inline static constexpr unsigned int NIODADALNHA_TypeDefinitionIndex = 58653;
 
 	class NIODADALNHA : public ::System::Object
 	{

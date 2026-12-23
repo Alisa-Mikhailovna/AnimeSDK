@@ -9,25 +9,25 @@ namespace RPG::Client { class LocalizedText; }
 namespace RPG::Client { class MonoUIColorSwitcher; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xDC34740)
-#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__BINDCOLORSTATE_OFFSET UNITYSDK_OFFSET(0xDC34410)
-#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__BINDDISPLAYTYPE_OFFSET UNITYSDK_OFFSET(0xDC339E0)
-#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xDC33980)
-#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__GETTEXTID_OFFSET UNITYSDK_OFFSET(0xDC34650)
+#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xE5D4D90)
+#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__BINDCOLORSTATE_OFFSET UNITYSDK_OFFSET(0xE5D4A50)
+#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__BINDDISPLAYTYPE_OFFSET UNITYSDK_OFFSET(0xE5D3F80)
+#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xE5D3F20)
+#define RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL__GETTEXTID_OFFSET UNITYSDK_OFFSET(0xE5D4CA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPositionTagControl_TypeDefinitionIndex = 61385;
+	inline static constexpr unsigned int GridFightPositionTagControl_TypeDefinitionIndex = 62522;
 
 	class GridFightPositionTagControl
 	{
 	public:
-		::UnityEngine::Transform* _FrontMark; // 0x70
-		::UnityEngine::Transform* _BackMark; // 0x78
-		::UnityEngine::Transform* _FrontAndBackMark; // 0x80
-		::UnityEngine::Transform* _ProjectionMark; // 0x88
-		::RPG::Client::MonoUIColorSwitcher* _ColorSwitch; // 0x90
-		::RPG::Client::LocalizedText* _FrontBackNameText; // 0x98
+		::UnityEngine::Transform* _FrontMark; // 0x60
+		::UnityEngine::Transform* _BackMark; // 0x68
+		::UnityEngine::Transform* _FrontAndBackMark; // 0x70
+		::UnityEngine::Transform* _ProjectionMark; // 0x78
+		::RPG::Client::MonoUIColorSwitcher* _ColorSwitch; // 0x80
+		::RPG::Client::LocalizedText* _FrontBackNameText; // 0x88
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTPOSITIONTAGCONTROL_CTOR_OFFSET))(this);

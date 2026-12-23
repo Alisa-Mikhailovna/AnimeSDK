@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtCharacterState_TypeDefinitionIndex = 17821;
+	inline static constexpr unsigned int RtCharacterState_TypeDefinitionIndex = 18441;
 
 	enum class RtCharacterState : ::System::Int32
 	{

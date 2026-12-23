@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int SelectionModifierBehavior_TypeDefinitionIndex = 45492;
+	inline static constexpr unsigned int SelectionModifierBehavior_TypeDefinitionIndex = 46320;
 
 	enum class SelectionModifierBehavior : ::System::Int32
 	{

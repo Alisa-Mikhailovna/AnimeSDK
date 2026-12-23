@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GameLevelDiceCombatNPCConfig; }
 
-#define RPG_GAMECORE_GAMELEVELDICECOMBATNPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E920F10)
-#define RPG_GAMECORE_GAMELEVELDICECOMBATNPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E920DD0)
+#define RPG_GAMECORE_GAMELEVELDICECOMBATNPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B1550)
+#define RPG_GAMECORE_GAMELEVELDICECOMBATNPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F7B13E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameLevelDiceCombatNPCConfig_TypeDefinitionIndex = 17561;
+	inline static constexpr unsigned int GameLevelDiceCombatNPCConfig_TypeDefinitionIndex = 18180;
 
 	class GameLevelDiceCombatNPCConfig : public ::RPG::GameCore::JsonConfig
 	{

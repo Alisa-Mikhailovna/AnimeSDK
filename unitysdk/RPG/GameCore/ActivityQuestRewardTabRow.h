@@ -5,20 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityQuestRewardTabRow; }
 
-#define RPG_GAMECORE_ACTIVITYQUESTREWARDTABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E583D20)
-#define RPG_GAMECORE_ACTIVITYQUESTREWARDTABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5836F0)
+#define RPG_GAMECORE_ACTIVITYQUESTREWARDTABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F41E760)
+#define RPG_GAMECORE_ACTIVITYQUESTREWARDTABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F41E120)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityQuestRewardTabRow_TypeDefinitionIndex = 12362;
+	inline static constexpr unsigned int ActivityQuestRewardTabRow_TypeDefinitionIndex = 12727;
 
 	class ActivityQuestRewardTabRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* QuestTabList; // 0x10
-		::System::UInt32 QuestTabGroupID; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID QuestTabGroupName; // 0x20
+		::RPG::Client::TextID QuestTabGroupName; // 0x18
+		::System::UInt32 QuestTabGroupID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ACTIVITYQUESTREWARDTABROW_CTOR_OFFSET))(this);

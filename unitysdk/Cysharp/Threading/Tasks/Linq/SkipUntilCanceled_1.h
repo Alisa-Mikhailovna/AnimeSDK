@@ -6,7 +6,7 @@ namespace Cysharp::Threading::Tasks { template <typename T> class IUniTaskAsyncE
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int SkipUntilCanceled_1_TypeDefinitionIndex = 46615;
+	inline static constexpr unsigned int SkipUntilCanceled_1_TypeDefinitionIndex = 47443;
 
 	template <typename T>
 	class SkipUntilCanceled_1 : public ::System::Object

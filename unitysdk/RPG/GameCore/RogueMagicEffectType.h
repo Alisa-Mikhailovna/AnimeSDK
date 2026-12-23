@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicEffectType_TypeDefinitionIndex = 10634;
+	inline static constexpr unsigned int RogueMagicEffectType_TypeDefinitionIndex = 10925;
 
 	enum class RogueMagicEffectType : ::System::Int32
 	{

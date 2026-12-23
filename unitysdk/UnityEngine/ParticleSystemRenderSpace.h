@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemRenderSpace_TypeDefinitionIndex = 5259;
+	inline static constexpr unsigned int ParticleSystemRenderSpace_TypeDefinitionIndex = 5271;
 
 	enum class ParticleSystemRenderSpace : ::System::Int32
 	{

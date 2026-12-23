@@ -3,10 +3,10 @@
 class AJBACDGLCMO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMGDIJLJFAA_CTOR_OFFSET UNITYSDK_OFFSET(0xC824FF0)
-#define OMGDIJLJFAA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC825020)
+#define OMGDIJLJFAA_CTOR_OFFSET UNITYSDK_OFFSET(0xD0273C0)
+#define OMGDIJLJFAA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0273F0)
 
-inline static constexpr unsigned int OMGDIJLJFAA_TypeDefinitionIndex = 53926;
+inline static constexpr unsigned int OMGDIJLJFAA_TypeDefinitionIndex = 55055;
 
 	class OMGDIJLJFAA
 	{

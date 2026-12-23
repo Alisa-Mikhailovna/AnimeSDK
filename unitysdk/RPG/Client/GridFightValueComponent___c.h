@@ -5,25 +5,25 @@ namespace RPG::Client { class GridFightRole; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTVALUECOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD08290)
-#define RPG_CLIENT_GRIDFIGHTVALUECOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDD082D0)
-#define RPG_CLIENT_GRIDFIGHTVALUECOMPONENT___C__TRYGETVALUEFROMTEAM_B__3_0_OFFSET UNITYSDK_OFFSET(0xDD082E0)
+#define RPG_CLIENT_GRIDFIGHTVALUECOMPONENT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6AA5D0)
+#define RPG_CLIENT_GRIDFIGHTVALUECOMPONENT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE6AA610)
+#define RPG_CLIENT_GRIDFIGHTVALUECOMPONENT___C__TRYGETVALUEFROMTEAM_B__3_0_OFFSET UNITYSDK_OFFSET(0xE6AA620)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightValueComponent___c_TypeDefinitionIndex = 66881;
+	inline static constexpr unsigned int GridFightValueComponent___c_TypeDefinitionIndex = 68074;
 
 	class GridFightValueComponent___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x16ED0);
+			return (::System::Func_2<::RPG::Client::GridFightRole*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x265B0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x16ED8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x265B8);
 		}
 
 		static ::System::Void _cctor()

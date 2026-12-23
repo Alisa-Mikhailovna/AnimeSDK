@@ -3,10 +3,10 @@
 namespace RPG::Client { class ParkourSetCountDownAnimSpeed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FAJDHEEANKP_CTOR_OFFSET UNITYSDK_OFFSET(0x16595810)
-#define FAJDHEEANKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16595840)
+#define FAJDHEEANKP_CTOR_OFFSET UNITYSDK_OFFSET(0x1706F6A0)
+#define FAJDHEEANKP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1706F6D0)
 
-inline static constexpr unsigned int FAJDHEEANKP_TypeDefinitionIndex = 54217;
+inline static constexpr unsigned int FAJDHEEANKP_TypeDefinitionIndex = 55346;
 
 	class FAJDHEEANKP
 	{

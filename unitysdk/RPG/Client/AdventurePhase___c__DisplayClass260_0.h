@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ToastPile; }
 
-#define RPG_CLIENT_ADVENTUREPHASE___C__DISPLAYCLASS260_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCF6B170)
-#define RPG_CLIENT_ADVENTUREPHASE___C__DISPLAYCLASS260_0___ONMAZEREFRESCHARACTERHP_B__0_OFFSET UNITYSDK_OFFSET(0xCF6C5F0)
+#define RPG_CLIENT_ADVENTUREPHASE___C__DISPLAYCLASS260_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD85BEE0)
+#define RPG_CLIENT_ADVENTUREPHASE___C__DISPLAYCLASS260_0___ONMAZEREFRESCHARACTERHP_B__0_OFFSET UNITYSDK_OFFSET(0xD85D290)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventurePhase___c__DisplayClass260_0_TypeDefinitionIndex = 61407;
+	inline static constexpr unsigned int AdventurePhase___c__DisplayClass260_0_TypeDefinitionIndex = 62561;
 
 	class AdventurePhase___c__DisplayClass260_0 : public ::System::Object
 	{

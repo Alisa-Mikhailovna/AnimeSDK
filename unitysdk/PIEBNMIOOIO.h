@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFilterTargetType; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PIEBNMIOOIO_CTOR_OFFSET UNITYSDK_OFFSET(0xCB856E0)
-#define PIEBNMIOOIO_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCB85700)
+#define PIEBNMIOOIO_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A2770)
+#define PIEBNMIOOIO_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xD3A2790)
 
-inline static constexpr unsigned int PIEBNMIOOIO_TypeDefinitionIndex = 60532;
+inline static constexpr unsigned int PIEBNMIOOIO_TypeDefinitionIndex = 61668;
 
 	class PIEBNMIOOIO
 	{

@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SkillDataPropertyModifyItem; }
 
-#define RPG_GAMECORE_SKILLDATAPROPERTYMODIFYITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED012F0)
-#define RPG_GAMECORE_SKILLDATAPROPERTYMODIFYITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED01100)
+#define RPG_GAMECORE_SKILLDATAPROPERTYMODIFYITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC48CD0)
+#define RPG_GAMECORE_SKILLDATAPROPERTYMODIFYITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC48AE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillDataPropertyModifyItem_TypeDefinitionIndex = 24001;
+	inline static constexpr unsigned int SkillDataPropertyModifyItem_TypeDefinitionIndex = 24651;
 
 	class SkillDataPropertyModifyItem : public ::RPG::GameCore::JsonConfig
 	{

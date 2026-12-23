@@ -3,11 +3,11 @@
 #include "unitysdk/CriWare/CriAtomEx_SoundRendererType.h"
 #include "unitysdk/CriWare/CriAtom_SpeakerMapping.h"
 
-#define CRIWARE_CRIATOMEXASRRACK_CONFIG_DEFAULT_OFFSET UNITYSDK_OFFSET(0x1752BBD0)
+#define CRIWARE_CRIATOMEXASRRACK_CONFIG_DEFAULT_OFFSET UNITYSDK_OFFSET(0x17E25B20)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExAsrRack_Config_TypeDefinitionIndex = 40892;
+	inline static constexpr unsigned int CriAtomExAsrRack_Config_TypeDefinitionIndex = 41550;
 
 	struct alignas(4) CriAtomExAsrRack_Config
 	{

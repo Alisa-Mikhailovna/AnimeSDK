@@ -5,25 +5,25 @@ namespace RPG::Client { class IRogueTournClassicGameLevelRoom; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ROGUETOURNCLASSICGAMELEVELLAYERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA46B10)
-#define RPG_CLIENT_ROGUETOURNCLASSICGAMELEVELLAYERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA46B50)
-#define RPG_CLIENT_ROGUETOURNCLASSICGAMELEVELLAYERDATA___C___SYNCROOMSFULL_B__9_0_OFFSET UNITYSDK_OFFSET(0xEA46B60)
+#define RPG_CLIENT_ROGUETOURNCLASSICGAMELEVELLAYERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF4039F0)
+#define RPG_CLIENT_ROGUETOURNCLASSICGAMELEVELLAYERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF403A30)
+#define RPG_CLIENT_ROGUETOURNCLASSICGAMELEVELLAYERDATA___C___SYNCROOMSFULL_B__9_0_OFFSET UNITYSDK_OFFSET(0xF403A40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournClassicGameLevelLayerData___c_TypeDefinitionIndex = 69576;
+	inline static constexpr unsigned int RogueTournClassicGameLevelLayerData___c_TypeDefinitionIndex = 70777;
 
 	class RogueTournClassicGameLevelLayerData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x716B0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x769B0);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::IRogueTournClassicGameLevelRoom*>** StaticGet___9__9_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::IRogueTournClassicGameLevelRoom*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x716B8);
+			return (::System::Comparison_1<::RPG::Client::IRogueTournClassicGameLevelRoom*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x769B8);
 		}
 
 		static ::System::Void _cctor()

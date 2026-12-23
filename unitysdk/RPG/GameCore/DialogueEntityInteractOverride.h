@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DialogueEntityInteractOverride; }
 namespace RPG::GameCore { class VCameraBlend; }
 
-#define RPG_GAMECORE_DIALOGUEENTITYINTERACTOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E83ED30)
-#define RPG_GAMECORE_DIALOGUEENTITYINTERACTOVERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E83EC00)
+#define RPG_GAMECORE_DIALOGUEENTITYINTERACTOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6D3C50)
+#define RPG_GAMECORE_DIALOGUEENTITYINTERACTOVERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6D3B20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DialogueEntityInteractOverride_TypeDefinitionIndex = 20728;
+	inline static constexpr unsigned int DialogueEntityInteractOverride_TypeDefinitionIndex = 21375;
 
 	class DialogueEntityInteractOverride : public ::RPG::GameCore::JsonConfig
 	{

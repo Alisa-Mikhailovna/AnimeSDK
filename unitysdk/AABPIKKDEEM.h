@@ -4,11 +4,11 @@ namespace RPG::Client { class MockAnimator; }
 namespace RPG::GameCore { class ByAnimatorParam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AABPIKKDEEM_CMIKPABDNLD_OFFSET UNITYSDK_OFFSET(0xB7220E0)
-#define AABPIKKDEEM_CTOR_OFFSET UNITYSDK_OFFSET(0xB721CD0)
-#define AABPIKKDEEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB721D00)
+#define AABPIKKDEEM_CMIKPABDNLD_OFFSET UNITYSDK_OFFSET(0xBA6B090)
+#define AABPIKKDEEM_CTOR_OFFSET UNITYSDK_OFFSET(0xBA6AC80)
+#define AABPIKKDEEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA6ACB0)
 
-inline static constexpr unsigned int AABPIKKDEEM_TypeDefinitionIndex = 55646;
+inline static constexpr unsigned int AABPIKKDEEM_TypeDefinitionIndex = 56775;
 
 	class AABPIKKDEEM
 	{

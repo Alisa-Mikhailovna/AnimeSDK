@@ -12,13 +12,13 @@ namespace RPG::GameCore { class LittleGameRequireMissionInfo; }
 namespace RPG::GameCore { class LittleGameSandboxProfileRef; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELLITTLEGAMEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F4E40)
-#define RPG_GAMECORE_LEVELLITTLEGAMEINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1E9F4E50)
-#define RPG_GAMECORE_LEVELLITTLEGAMEINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9F4E00)
+#define RPG_GAMECORE_LEVELLITTLEGAMEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89EF30)
+#define RPG_GAMECORE_LEVELLITTLEGAMEINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F89EF40)
+#define RPG_GAMECORE_LEVELLITTLEGAMEINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F89EEF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelLittleGameInfo_TypeDefinitionIndex = 17509;
+	inline static constexpr unsigned int LevelLittleGameInfo_TypeDefinitionIndex = 18128;
 
 	class LevelLittleGameInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{

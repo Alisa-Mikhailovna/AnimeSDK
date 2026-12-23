@@ -4,11 +4,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class HideSummonUnit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OLDIEIKKCAK_CTOR_OFFSET UNITYSDK_OFFSET(0xC7FD9B0)
-#define OLDIEIKKCAK_JGEKMJNBDJM_OFFSET UNITYSDK_OFFSET(0xC7FDCB0)
-#define OLDIEIKKCAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7FD9E0)
+#define OLDIEIKKCAK_CTOR_OFFSET UNITYSDK_OFFSET(0xCFF7AB0)
+#define OLDIEIKKCAK_JGEKMJNBDJM_OFFSET UNITYSDK_OFFSET(0xCFF7D80)
+#define OLDIEIKKCAK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCFF7AE0)
 
-inline static constexpr unsigned int OLDIEIKKCAK_TypeDefinitionIndex = 59405;
+inline static constexpr unsigned int OLDIEIKKCAK_TypeDefinitionIndex = 60539;
 
 	class OLDIEIKKCAK
 	{

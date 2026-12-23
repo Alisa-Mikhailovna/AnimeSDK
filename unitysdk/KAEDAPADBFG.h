@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetAlleyPackEnable3DControl; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KAEDAPADBFG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB57BC0)
-#define KAEDAPADBFG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBB57BD0)
-#define KAEDAPADBFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB57C10)
-#define KAEDAPADBFG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBB57C90)
-#define KAEDAPADBFG_TICK_OFFSET UNITYSDK_OFFSET(0xBB57CE0)
+#define KAEDAPADBFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F4280)
+#define KAEDAPADBFG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1F4290)
+#define KAEDAPADBFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1F42D0)
+#define KAEDAPADBFG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1F4350)
+#define KAEDAPADBFG_TICK_OFFSET UNITYSDK_OFFSET(0xC1F43A0)
 
-inline static constexpr unsigned int KAEDAPADBFG_TypeDefinitionIndex = 59773;
+inline static constexpr unsigned int KAEDAPADBFG_TypeDefinitionIndex = 60907;
 
 	class KAEDAPADBFG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetAlleyPackEnable3DControl* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetAlleyPackEnable3DControl* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetAlleyPackEnable3DControl* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetAlleyPackEnable3DControl*))((::PBYTE)hIl2Cpp + KAEDAPADBFG_CTOR_OFFSET))(this, a1, a2);

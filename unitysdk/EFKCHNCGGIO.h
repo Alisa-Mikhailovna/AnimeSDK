@@ -6,11 +6,11 @@ class EFKCHNCGGIO;
 namespace RPG::Client { class GridFightGameSession; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EFKCHNCGGIO_CTOR_OFFSET UNITYSDK_OFFSET(0x14813C00)
-#define EFKCHNCGGIO_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0x14813B60)
-#define EFKCHNCGGIO_IJDBKJANJGD_OFFSET UNITYSDK_OFFSET(0x14814100)
+#define EFKCHNCGGIO_CTOR_OFFSET UNITYSDK_OFFSET(0x162ECE50)
+#define EFKCHNCGGIO_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0x162ECDB0)
+#define EFKCHNCGGIO_IJDBKJANJGD_OFFSET UNITYSDK_OFFSET(0x162ED350)
 
-inline static constexpr unsigned int EFKCHNCGGIO_TypeDefinitionIndex = 66389;
+inline static constexpr unsigned int EFKCHNCGGIO_TypeDefinitionIndex = 67577;
 
 	class EFKCHNCGGIO : public ::System::Object
 	{
@@ -18,7 +18,7 @@ inline static constexpr unsigned int EFKCHNCGGIO_TypeDefinitionIndex = 66389;
 		::System::Collections::Generic::List_1<::EBMFAGKJIIM*>* APPIAANONPF; // 0x10
 		static ::EFKCHNCGGIO** StaticGet_FLMODBLFAGD()
 		{
-			return (::EFKCHNCGGIO**)UnitySDK::FromName("", "EFKCHNCGGIO")->GetStaticField(0x73760);
+			return (::EFKCHNCGGIO**)UnitySDK::FromName("", "EFKCHNCGGIO")->GetStaticField(0x6DD20);
 		}
 
 		::System::Void _ctor()

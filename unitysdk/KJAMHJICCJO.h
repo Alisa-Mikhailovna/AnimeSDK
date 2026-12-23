@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/SlotState.h"
 #include "unitysdk/System/Object.h"
 
-#define KJAMHJICCJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAAF440)
+#define KJAMHJICCJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FF690)
 
-inline static constexpr unsigned int KJAMHJICCJO_TypeDefinitionIndex = 44713;
+inline static constexpr unsigned int KJAMHJICCJO_TypeDefinitionIndex = 45410;
 
 	class KJAMHJICCJO : public ::System::Object
 	{

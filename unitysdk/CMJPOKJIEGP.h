@@ -3,7 +3,7 @@
 class EANJILGOKBE;
 class HPKFLCMEFOI;
 
-inline static constexpr unsigned int CMJPOKJIEGP_TypeDefinitionIndex = 73427;
+inline static constexpr unsigned int CMJPOKJIEGP_TypeDefinitionIndex = 74638;
 
 	struct alignas(8) CMJPOKJIEGP
 	{

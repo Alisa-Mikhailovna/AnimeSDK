@@ -4,16 +4,16 @@
 class FCOEMCEDLNL;
 class KKFMLPEPGKM;
 
-#define KKFMLPEPGKM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E28FEA0)
-#define KKFMLPEPGKM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E28FDB0)
+#define KKFMLPEPGKM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F11F0C0)
+#define KKFMLPEPGKM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F11EFD0)
 
-inline static constexpr unsigned int KKFMLPEPGKM_TypeDefinitionIndex = 11606;
+inline static constexpr unsigned int KKFMLPEPGKM_TypeDefinitionIndex = 11969;
 
 	class KKFMLPEPGKM : public ::System::Object
 	{
 	public:
-		::System::UInt32 KGOOAOJLLDA; // 0x10
-		::System::UInt32 PHFMCACHFIJ; // 0x14
+		::System::UInt32 PHFMCACHFIJ; // 0x10
+		::System::UInt32 KGOOAOJLLDA; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + KKFMLPEPGKM_CTOR_OFFSET))(this);

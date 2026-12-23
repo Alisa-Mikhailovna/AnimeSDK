@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/JCAMAKMFPNP.h"
 
-inline static constexpr unsigned int AAAGCHBIIFI_TypeDefinitionIndex = 50612;
+inline static constexpr unsigned int AAAGCHBIIFI_TypeDefinitionIndex = 51469;
 
 	class AAAGCHBIIFI : public ::JCAMAKMFPNP
 	{

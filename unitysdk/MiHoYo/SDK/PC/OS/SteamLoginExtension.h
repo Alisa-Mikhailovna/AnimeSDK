@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PC_OS_STEAMLOGINEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0C93B0)
+#define MIHOYO_SDK_PC_OS_STEAMLOGINEXTENSION_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF0F730)
 
 namespace MiHoYo::SDK::PC::OS
 {
-	inline static constexpr unsigned int SteamLoginExtension_TypeDefinitionIndex = 8711;
+	inline static constexpr unsigned int SteamLoginExtension_TypeDefinitionIndex = 8790;
 
 	class SteamLoginExtension : public ::System::Object
 	{

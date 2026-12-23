@@ -8,23 +8,23 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HEGKIBHLMEF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x16B949F0)
-#define HEGKIBHLMEF_HJAHNPCADNC_OFFSET UNITYSDK_OFFSET(0x16B94EC0)
-#define HEGKIBHLMEF_LMEAHGFFMIB_OFFSET UNITYSDK_OFFSET(0x16B94E10)
+#define HEGKIBHLMEF_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0x177034E0)
+#define HEGKIBHLMEF_HJAHNPCADNC_OFFSET UNITYSDK_OFFSET(0x17703990)
+#define HEGKIBHLMEF_LMEAHGFFMIB_OFFSET UNITYSDK_OFFSET(0x177038E0)
 
-inline static constexpr unsigned int HEGKIBHLMEF_TypeDefinitionIndex = 57711;
+inline static constexpr unsigned int HEGKIBHLMEF_TypeDefinitionIndex = 58842;
 
 	class HEGKIBHLMEF : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::CharacterSomatoCommonConfig** StaticGet_KCDHNPFJLME()
 		{
-			return (::RPG::GameCore::CharacterSomatoCommonConfig**)UnitySDK::FromName("", "HEGKIBHLMEF")->GetStaticField(0x735F0);
+			return (::RPG::GameCore::CharacterSomatoCommonConfig**)UnitySDK::FromName("", "HEGKIBHLMEF")->GetStaticField(0x77750);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CharacterSomatoType, ::System::Collections::Generic::Dictionary_2<::System::String*, ::PFBOPCJOKDO*>*>** StaticGet_OKOOADMMAFO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CharacterSomatoType, ::System::Collections::Generic::Dictionary_2<::System::String*, ::PFBOPCJOKDO*>*>**)UnitySDK::FromName("", "HEGKIBHLMEF")->GetStaticField(0x735F8);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CharacterSomatoType, ::System::Collections::Generic::Dictionary_2<::System::String*, ::PFBOPCJOKDO*>*>**)UnitySDK::FromName("", "HEGKIBHLMEF")->GetStaticField(0x77758);
 		}
 
 		static ::System::Void HCFINLKPIHL()

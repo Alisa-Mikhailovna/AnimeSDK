@@ -4,18 +4,18 @@
 namespace RPG::GameCore { class CollectHeartDialCameraIndex; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BBBPLPJDHJI_CCTOR_OFFSET UNITYSDK_OFFSET(0x16D073B0)
-#define BBBPLPJDHJI_CTOR_OFFSET UNITYSDK_OFFSET(0x16D070D0)
-#define BBBPLPJDHJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D07100)
+#define BBBPLPJDHJI_CCTOR_OFFSET UNITYSDK_OFFSET(0x17964D20)
+#define BBBPLPJDHJI_CTOR_OFFSET UNITYSDK_OFFSET(0x17964A40)
+#define BBBPLPJDHJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17964A70)
 
-inline static constexpr unsigned int BBBPLPJDHJI_TypeDefinitionIndex = 53806;
+inline static constexpr unsigned int BBBPLPJDHJI_TypeDefinitionIndex = 54934;
 
 	class BBBPLPJDHJI
 	{
 	public:
 		static ::RPG::GameCore::StringHash* StaticGet_DCDBCKCIDCI()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "BBBPLPJDHJI")->GetStaticField(0x14840);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "BBBPLPJDHJI")->GetStaticField(0x104B0);
 		}
 
 		// static const ::System::String* FPICBLBBAAN; // 0x0

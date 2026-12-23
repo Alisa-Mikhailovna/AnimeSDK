@@ -6,11 +6,11 @@ namespace Newtonsoft::Json::Serialization { class JsonContract; }
 namespace Newtonsoft::Json::Utilities { class PropertyNameTable; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVERSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D557400)
+#define NEWTONSOFT_JSON_SERIALIZATION_DEFAULTCONTRACTRESOLVERSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E396650)
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int DefaultContractResolverState_TypeDefinitionIndex = 9712;
+	inline static constexpr unsigned int DefaultContractResolverState_TypeDefinitionIndex = 9841;
 
 	class DefaultContractResolverState : public ::System::Object
 	{

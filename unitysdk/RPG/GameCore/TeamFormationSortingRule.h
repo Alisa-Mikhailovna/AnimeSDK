@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TeamFormationSortingRule_TypeDefinitionIndex = 58946;
+	inline static constexpr unsigned int TeamFormationSortingRule_TypeDefinitionIndex = 60077;
 
 	enum class TeamFormationSortingRule : ::System::Int32
 	{

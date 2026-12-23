@@ -1,10 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/EffectDelayType.h"
 #include "unitysdk/RPG/GameCore/ModifierHitEffectStacking.h"
 #include "unitysdk/RPG/MVector3.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int KCNLLMOFJNM_TypeDefinitionIndex = 58976;
+inline static constexpr unsigned int KCNLLMOFJNM_TypeDefinitionIndex = 60107;
 
 	struct alignas(8) KCNLLMOFJNM
 	{
@@ -22,4 +23,6 @@ inline static constexpr unsigned int KCNLLMOFJNM_TypeDefinitionIndex = 58976;
 		::System::Byte _padding2[0x3];
 		::System::UInt32 OOIOLIBOGIN; // 0x48
 		::System::Boolean NIPJKIPJPCN; // 0x4C
+		::System::Byte _padding3[0x3];
+		::RPG::GameCore::EffectDelayType JIOGAMNBGPH; // 0x50
 	};

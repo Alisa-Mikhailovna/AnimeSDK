@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/UIController.h"
 namespace System { class String; }
 
-#define JMHICJJKKCI_CTOR_OFFSET UNITYSDK_OFFSET(0xBA91D80)
-#define JMHICJJKKCI_VIEWPREFABPATH_OFFSET UNITYSDK_OFFSET(0xBA91E00)
+#define JMHICJJKKCI_CTOR_OFFSET UNITYSDK_OFFSET(0xC1821E0)
+#define JMHICJJKKCI_VIEWPREFABPATH_OFFSET UNITYSDK_OFFSET(0xC182270)
 
-inline static constexpr unsigned int JMHICJJKKCI_TypeDefinitionIndex = 73713;
+inline static constexpr unsigned int JMHICJJKKCI_TypeDefinitionIndex = 74924;
 
 	class JMHICJJKKCI : public ::RPG::Client::UIController
 	{

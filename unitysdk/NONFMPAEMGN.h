@@ -5,18 +5,18 @@ namespace RPG::Client::Promises { class Promise; }
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace RPG::GameCore { class ChimeraBattlePlayDestruction; }
 
-#define NONFMPAEMGN_CTOR_OFFSET UNITYSDK_OFFSET(0xC5E3940)
-#define NONFMPAEMGN_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xC5E3DF0)
-#define NONFMPAEMGN_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xC5E39A0)
+#define NONFMPAEMGN_CTOR_OFFSET UNITYSDK_OFFSET(0xCDA2ED0)
+#define NONFMPAEMGN_KMFNKDMEJBC_OFFSET UNITYSDK_OFFSET(0xCDA3310)
+#define NONFMPAEMGN_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0xCDA2F30)
 
-inline static constexpr unsigned int NONFMPAEMGN_TypeDefinitionIndex = 81136;
+inline static constexpr unsigned int NONFMPAEMGN_TypeDefinitionIndex = 83041;
 
 	class NONFMPAEMGN : public ::System::Object
 	{
 	public:
 		::RPG::Client::Promises::Promise* KKHPFDBFKHH; // 0x10
-		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x18
-		::RPG::GameCore::ChimeraBattlePlayDestruction* IGHAHBNLIJA; // 0x20
+		::RPG::GameCore::ChimeraBattlePlayDestruction* IGHAHBNLIJA; // 0x18
+		::RPG::Client::Prop::ChimeraBattlePuzzleBoard* PNMFAOJNNIC; // 0x20
 		::System::UInt32 AJLJMGEEKOJ; // 0x28
 		::System::UInt32 LEKGODGIMCH; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::ChimeraBattlePlayDestruction* a1, ::RPG::Client::Prop::ChimeraBattlePuzzleBoard* a2, ::System::UInt32 a3, ::System::UInt32 a4)

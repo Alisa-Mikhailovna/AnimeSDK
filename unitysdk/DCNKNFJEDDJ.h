@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define DCNKNFJEDDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xEE0D690)
+#define DCNKNFJEDDJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF876150)
 
-inline static constexpr unsigned int DCNKNFJEDDJ_TypeDefinitionIndex = 57733;
+inline static constexpr unsigned int DCNKNFJEDDJ_TypeDefinitionIndex = 58864;
 
 	class DCNKNFJEDDJ : public ::System::Object
 	{
 	public:
-		::System::Action* FCMCMMPCGHG; // 0x10
-		::System::Action* MKJGNGCLLMF; // 0x18
+		::System::Action* MKJGNGCLLMF; // 0x10
+		::System::Action* FCMCMMPCGHG; // 0x18
 		::System::Void _ctor(::System::Action* a1, ::System::Action* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Action*, ::System::Action*))((::PBYTE)hIl2Cpp + DCNKNFJEDDJ_CTOR_OFFSET))(this, a1, a2);

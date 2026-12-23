@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FinishActionType_TypeDefinitionIndex = 10438;
+	inline static constexpr unsigned int FinishActionType_TypeDefinitionIndex = 10729;
 
 	enum class FinishActionType : ::System::Int32
 	{

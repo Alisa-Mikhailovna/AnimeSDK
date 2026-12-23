@@ -6,24 +6,24 @@ namespace RPG::Client::TAUtils { class RendererMaterials; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xD73DEF0)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xD73C600)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xD73DEE0)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_GET__OWNER_OFFSET UNITYSDK_OFFSET(0xD73DEA0)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_IBJAJHILFCM_OFFSET UNITYSDK_OFFSET(0xD73DE50)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_IMCDNNFMPJK_OFFSET UNITYSDK_OFFSET(0xD73C780)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_JPKHCNDFAEL_OFFSET UNITYSDK_OFFSET(0xD73C660)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_KGGAEAOFICE_OFFSET UNITYSDK_OFFSET(0xD73BE20)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD73BD70)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_LATETICK_OFFSET UNITYSDK_OFFSET(0xD73C720)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_LCHHMLDFFLA_OFFSET UNITYSDK_OFFSET(0xD73C440)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xD73C3F0)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_OIBPOPCFDHA_OFFSET UNITYSDK_OFFSET(0xD73C6C0)
-#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xD73BDD0)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_CCTOR_OFFSET UNITYSDK_OFFSET(0xE0D4EC0)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xE0D35D0)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE0D4EB0)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_GET__OWNER_OFFSET UNITYSDK_OFFSET(0xE0D4E70)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_IBJAJHILFCM_OFFSET UNITYSDK_OFFSET(0xE0D4E20)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_IMCDNNFMPJK_OFFSET UNITYSDK_OFFSET(0xE0D3750)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_JPKHCNDFAEL_OFFSET UNITYSDK_OFFSET(0xE0D3630)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_KGGAEAOFICE_OFFSET UNITYSDK_OFFSET(0xE0D2DF0)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xE0D2D40)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_LATETICK_OFFSET UNITYSDK_OFFSET(0xE0D36F0)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_LCHHMLDFFLA_OFFSET UNITYSDK_OFFSET(0xE0D3410)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xE0D33C0)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_OIBPOPCFDHA_OFFSET UNITYSDK_OFFSET(0xE0D3690)
+#define RPG_CLIENT_EFFECT_VERTEXLITBEHAVIOR_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xE0D2DA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_VertexLitBehavior_TypeDefinitionIndex = 72562;
+	inline static constexpr unsigned int Effect_VertexLitBehavior_TypeDefinitionIndex = 73777;
 
 	class Effect_VertexLitBehavior : public ::RPG::Client::TABehaviorBase
 	{
@@ -31,24 +31,24 @@ namespace RPG::Client
 		::System::Collections::Generic::List_1<::RPG::Client::TAUtils::RendererMaterials*>* OriginMaterials; // 0x38
 		::System::Collections::Generic::List_1<::UnityEngine::Material*>* _MaterialInstances; // 0x40
 		::System::Boolean _IsInMonoEffect; // 0x48
-		static ::System::Int32* StaticGet__SceneLightColorColorShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0xCEC0);
-		}
-
 		static ::System::Int32* StaticGet__PointLightPosRangesShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0xCEC4);
-		}
-
-		static ::System::Int32* StaticGet__PointLightColorsShaderProperty()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0xCEC8);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0x10440);
 		}
 
 		static ::System::Int32* StaticGet__SceneLightPositionShaderProperty()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0xCECC);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0x10444);
+		}
+
+		static ::System::Int32* StaticGet__SceneLightColorColorShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0x10448);
+		}
+
+		static ::System::Int32* StaticGet__PointLightColorsShaderProperty()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "Effect_VertexLitBehavior")->GetStaticField(0x1044C);
 		}
 
 		// static const ::System::Object _POINTLIGHT_MAX_NUM; // 0x0

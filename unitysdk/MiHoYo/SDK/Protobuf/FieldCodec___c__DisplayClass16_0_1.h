@@ -5,7 +5,7 @@ namespace MiHoYo::SDK::Protobuf { template <typename T> class MessageParser_1; }
 
 namespace MiHoYo::SDK::Protobuf
 {
-	inline static constexpr unsigned int FieldCodec___c__DisplayClass16_0_1_TypeDefinitionIndex = 36644;
+	inline static constexpr unsigned int FieldCodec___c__DisplayClass16_0_1_TypeDefinitionIndex = 37402;
 
 	template <typename T>
 	class FieldCodec___c__DisplayClass16_0_1 : public ::System::Object

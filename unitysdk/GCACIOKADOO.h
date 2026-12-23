@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FourRotateVoxelGuideHintBillboardConfig; }
 
-#define GCACIOKADOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC3F570)
+#define GCACIOKADOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAAE4F0)
 
-inline static constexpr unsigned int GCACIOKADOO_TypeDefinitionIndex = 44217;
+inline static constexpr unsigned int GCACIOKADOO_TypeDefinitionIndex = 44875;
 
 	class GCACIOKADOO : public ::System::Object
 	{

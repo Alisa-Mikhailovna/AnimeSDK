@@ -4,18 +4,18 @@
 class KOBALACAPKF;
 namespace System { class Object; }
 
-#define KOBALACAPKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBE7E40)
-#define KOBALACAPKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBE7E80)
-#define KOBALACAPKF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1FBE7E90)
+#define KOBALACAPKF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AC3DD0)
+#define KOBALACAPKF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AC3E10)
+#define KOBALACAPKF___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20AC3E20)
 
-inline static constexpr unsigned int KOBALACAPKF___c_TypeDefinitionIndex = 27516;
+inline static constexpr unsigned int KOBALACAPKF___c_TypeDefinitionIndex = 28234;
 
 	class KOBALACAPKF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E4A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59B0);
 		}
 
 		static ::System::Void _cctor()

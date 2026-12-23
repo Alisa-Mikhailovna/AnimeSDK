@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimGravityWalkBoardConfig; }
 
-#define IEGADJKJLOB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCD060)
+#define IEGADJKJLOB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB40690)
 
-inline static constexpr unsigned int IEGADJKJLOB_TypeDefinitionIndex = 44465;
+inline static constexpr unsigned int IEGADJKJLOB_TypeDefinitionIndex = 45123;
 
 	class IEGADJKJLOB : public ::System::Object
 	{

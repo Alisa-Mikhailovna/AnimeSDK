@@ -9,12 +9,12 @@ class CarFlowIntersectionRule;
 class CarFlowRoad;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LANE_CBHCBKNDPAM_OFFSET UNITYSDK_OFFSET(0xC098310)
-#define LANE_CTOR_OFFSET UNITYSDK_OFFSET(0xC098840)
-#define LANE_DCCOFIEJIAA_OFFSET UNITYSDK_OFFSET(0xC0985C0)
-#define LANE_FDFLDCEFDOE_OFFSET UNITYSDK_OFFSET(0xC098140)
+#define LANE_CBHCBKNDPAM_OFFSET UNITYSDK_OFFSET(0xC84EEA0)
+#define LANE_CTOR_OFFSET UNITYSDK_OFFSET(0xC84F3D0)
+#define LANE_DCCOFIEJIAA_OFFSET UNITYSDK_OFFSET(0xC84F150)
+#define LANE_FDFLDCEFDOE_OFFSET UNITYSDK_OFFSET(0xC84ECD0)
 
-inline static constexpr unsigned int Lane_TypeDefinitionIndex = 48108;
+inline static constexpr unsigned int Lane_TypeDefinitionIndex = 48954;
 
 	class Lane : public ::System::Object
 	{

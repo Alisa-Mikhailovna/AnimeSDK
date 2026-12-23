@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser_NewWindowAction_TypeDefinitionIndex = 40260;
+	inline static constexpr unsigned int Browser_NewWindowAction_TypeDefinitionIndex = 40919;
 
 	enum class Browser_NewWindowAction : ::System::Int32
 	{

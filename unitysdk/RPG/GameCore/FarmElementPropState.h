@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FarmElementPropState_TypeDefinitionIndex = 58356;
+	inline static constexpr unsigned int FarmElementPropState_TypeDefinitionIndex = 59488;
 
 	enum class FarmElementPropState : ::System::Int32
 	{

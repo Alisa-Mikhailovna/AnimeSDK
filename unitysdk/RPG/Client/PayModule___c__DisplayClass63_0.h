@@ -5,18 +5,18 @@
 namespace RPG::Client { class PayModule; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS63_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE4EB890)
-#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS63_0___DOPAYPRODUCT_B__0_OFFSET UNITYSDK_OFFSET(0xE4EBD20)
+#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS63_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA25C0)
+#define RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS63_0___DOPAYPRODUCT_B__0_OFFSET UNITYSDK_OFFSET(0xEEA2A50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PayModule___c__DisplayClass63_0_TypeDefinitionIndex = 68377;
+	inline static constexpr unsigned int PayModule___c__DisplayClass63_0_TypeDefinitionIndex = 69569;
 
 	class PayModule___c__DisplayClass63_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::RPG::Client::PayProductResult>* onGetPayProductResult; // 0x10
-		::RPG::Client::PayModule* __4__this; // 0x18
+		::RPG::Client::PayModule* __4__this; // 0x10
+		::System::Action_1<::RPG::Client::PayProductResult>* onGetPayProductResult; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PAYMODULE___C__DISPLAYCLASS63_0_CTOR_OFFSET))(this);

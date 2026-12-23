@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_FULLBODYIKBONEREFERENCES_EAGCDCPOFEL_OFFSET UNITYSDK_OFFSET(0xF4FE0)
-#define RPG_CLIENT_FULLBODYIKBONEREFERENCES_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xF4FD0)
+#define RPG_CLIENT_FULLBODYIKBONEREFERENCES_EAGCDCPOFEL_OFFSET UNITYSDK_OFFSET(0xFA430)
+#define RPG_CLIENT_FULLBODYIKBONEREFERENCES_KKKIONIDKFA_OFFSET UNITYSDK_OFFSET(0xFA420)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FullBodyIKBoneReferences_TypeDefinitionIndex = 70549;
+	inline static constexpr unsigned int FullBodyIKBoneReferences_TypeDefinitionIndex = 71751;
 
 	struct alignas(8) FullBodyIKBoneReferences
 	{

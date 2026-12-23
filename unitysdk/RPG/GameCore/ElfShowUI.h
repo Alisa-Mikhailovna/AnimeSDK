@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfShowUI; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ELFSHOWUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E876110)
-#define RPG_GAMECORE_ELFSHOWUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E876120)
-#define RPG_GAMECORE_ELFSHOWUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8760E0)
+#define RPG_GAMECORE_ELFSHOWUI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F70B2A0)
+#define RPG_GAMECORE_ELFSHOWUI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F70B2B0)
+#define RPG_GAMECORE_ELFSHOWUI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F70B270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfShowUI_TypeDefinitionIndex = 22127;
+	inline static constexpr unsigned int ElfShowUI_TypeDefinitionIndex = 22774;
 
 	class ElfShowUI : public ::RPG::GameCore::TaskConfig
 	{

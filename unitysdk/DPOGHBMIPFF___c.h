@@ -6,35 +6,35 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define DPOGHBMIPFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x13451250)
-#define DPOGHBMIPFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x13451280)
-#define DPOGHBMIPFF___C__INITIALIZE_B__2_0_OFFSET UNITYSDK_OFFSET(0x13451290)
-#define DPOGHBMIPFF___C__INITIALIZE_B__2_1_OFFSET UNITYSDK_OFFSET(0x134512F0)
-#define DPOGHBMIPFF___C___INITTIMESCALEENTITY_B__5_0_OFFSET UNITYSDK_OFFSET(0x13451350)
+#define DPOGHBMIPFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x144F3370)
+#define DPOGHBMIPFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x144F33A0)
+#define DPOGHBMIPFF___C__INITIALIZE_B__2_0_OFFSET UNITYSDK_OFFSET(0x144F33B0)
+#define DPOGHBMIPFF___C__INITIALIZE_B__2_1_OFFSET UNITYSDK_OFFSET(0x144F3410)
+#define DPOGHBMIPFF___C___INITTIMESCALEENTITY_B__5_0_OFFSET UNITYSDK_OFFSET(0x144F3470)
 
-inline static constexpr unsigned int DPOGHBMIPFF___c_TypeDefinitionIndex = 79501;
+inline static constexpr unsigned int DPOGHBMIPFF___c_TypeDefinitionIndex = 80746;
 
 	class DPOGHBMIPFF___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::DPOGHBMIPFF*>** StaticGet___9__2_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Action_1<::DPOGHBMIPFF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71880);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63F10);
 		}
 
 		static ::System::Action_1<::DPOGHBMIPFF*>** StaticGet___9__2_1()
 		{
-			return (::System::Action_1<::DPOGHBMIPFF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71888);
+			return (::System::Action_1<::DPOGHBMIPFF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63F18);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Action_1<::DPOGHBMIPFF*>** StaticGet___9__2_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71890);
+			return (::System::Action_1<::DPOGHBMIPFF*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63F20);
 		}
 
 		static ::System::Action_2<::DPOGHBMIPFF*, ::System::Int32>** StaticGet___9__5_0()
 		{
-			return (::System::Action_2<::DPOGHBMIPFF*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71898);
+			return (::System::Action_2<::DPOGHBMIPFF*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x63F28);
 		}
 
 		static ::System::Void _cctor()

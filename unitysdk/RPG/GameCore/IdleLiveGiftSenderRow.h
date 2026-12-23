@@ -6,19 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveGiftSenderRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVEGIFTSENDERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E990010)
-#define RPG_GAMECORE_IDLELIVEGIFTSENDERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98FE50)
+#define RPG_GAMECORE_IDLELIVEGIFTSENDERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8699D0)
+#define RPG_GAMECORE_IDLELIVEGIFTSENDERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F869810)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveGiftSenderRow_TypeDefinitionIndex = 11863;
+	inline static constexpr unsigned int IdleLiveGiftSenderRow_TypeDefinitionIndex = 12226;
 
 	class IdleLiveGiftSenderRow : public ::System::Object
 	{
 	public:
 		::System::String* HeadIcon; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::System::UInt32 ID; // 0x28
+		::System::UInt32 ID; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Name; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVEGIFTSENDERROW_CTOR_OFFSET))(this);

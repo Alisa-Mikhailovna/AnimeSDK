@@ -4,12 +4,12 @@
 class GKCNOIGHOPM;
 namespace RPG::Client { class CakeRaceHandbookCatItem; }
 
-#define RPG_CLIENT_CAKERACEHANDBOOKINFO___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD283230)
-#define RPG_CLIENT_CAKERACEHANDBOOKINFO___C__DISPLAYCLASS11_0___SYNCLIST_B__1_OFFSET UNITYSDK_OFFSET(0xD283360)
+#define RPG_CLIENT_CAKERACEHANDBOOKINFO___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDBB9C50)
+#define RPG_CLIENT_CAKERACEHANDBOOKINFO___C__DISPLAYCLASS11_0___SYNCLIST_B__1_OFFSET UNITYSDK_OFFSET(0xDBB9D80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceHandbookInfo___c__DisplayClass11_0_TypeDefinitionIndex = 64486;
+	inline static constexpr unsigned int CakeRaceHandbookInfo___c__DisplayClass11_0_TypeDefinitionIndex = 65668;
 
 	class CakeRaceHandbookInfo___c__DisplayClass11_0 : public ::System::Object
 	{

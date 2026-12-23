@@ -9,9 +9,9 @@ namespace System::Reflection { class MemberInfo; }
 namespace System::Runtime::Serialization::Formatters::Binary { class ParseRecord; }
 namespace System::Runtime::Serialization::Formatters::Binary { class ReadObjectInfo; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_VALUEFIXUP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D4A6AD0)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_VALUEFIXUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D4A6370)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_VALUEFIXUP_FIXUP_OFFSET UNITYSDK_OFFSET(0x1D4A5260)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_VALUEFIXUP_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E2E6050)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_VALUEFIXUP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2E58F0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_VALUEFIXUP_FIXUP_OFFSET UNITYSDK_OFFSET(0x1E2E47B0)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -20,16 +20,16 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class ValueFixup : public ::System::Object
 	{
 	public:
-		::System::Object* memberObject; // 0x10
-		::System::Object* header; // 0x18
-		::System::Array* arrayObj; // 0x20
-		::System::Runtime::Serialization::Formatters::Binary::ReadObjectInfo* objectInfo; // 0x28
-		::System::String* memberName; // 0x30
-		::Il2CppArray<::System::Int32>* indexMap; // 0x38
+		::System::Array* arrayObj; // 0x10
+		::Il2CppArray<::System::Int32>* indexMap; // 0x18
+		::System::Object* memberObject; // 0x20
+		::System::String* memberName; // 0x28
+		::System::Object* header; // 0x30
+		::System::Runtime::Serialization::Formatters::Binary::ReadObjectInfo* objectInfo; // 0x38
 		::System::Runtime::Serialization::Formatters::Binary::ValueFixupEnum valueFixupEnum; // 0x40
 		static ::System::Reflection::MemberInfo** StaticGet_valueInfo()
 		{
-			return (::System::Reflection::MemberInfo**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "ValueFixup")->GetStaticField(0x1D930);
+			return (::System::Reflection::MemberInfo**)UnitySDK::FromName("System.Runtime.Serialization.Formatters.Binary", "ValueFixup")->GetStaticField(0x1EAD0);
 		}
 
 		::System::Void _ctor(::System::Array* a1, ::Il2CppArray<::System::Int32>* a2)

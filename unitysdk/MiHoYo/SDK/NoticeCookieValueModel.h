@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_NOTICECOOKIEVALUEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D03E190)
+#define MIHOYO_SDK_NOTICECOOKIEVALUEMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE79500)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NoticeCookieValueModel_TypeDefinitionIndex = 7567;
+	inline static constexpr unsigned int NoticeCookieValueModel_TypeDefinitionIndex = 7580;
 
 	class NoticeCookieValueModel : public ::System::Object
 	{

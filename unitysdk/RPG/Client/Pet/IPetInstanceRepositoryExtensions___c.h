@@ -5,25 +5,25 @@ namespace RPG::Client::Pet { class IPetInstance; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_PET_IPETINSTANCEREPOSITORYEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE50A300)
-#define RPG_CLIENT_PET_IPETINSTANCEREPOSITORYEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE50A340)
-#define RPG_CLIENT_PET_IPETINSTANCEREPOSITORYEXTENSIONS___C__HASANYBLINDBOXPET_B__3_0_OFFSET UNITYSDK_OFFSET(0xE50A350)
+#define RPG_CLIENT_PET_IPETINSTANCEREPOSITORYEXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEEC1880)
+#define RPG_CLIENT_PET_IPETINSTANCEREPOSITORYEXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEEC18C0)
+#define RPG_CLIENT_PET_IPETINSTANCEREPOSITORYEXTENSIONS___C__HASANYBLINDBOXPET_B__3_0_OFFSET UNITYSDK_OFFSET(0xEEC18D0)
 
 namespace RPG::Client::Pet
 {
-	inline static constexpr unsigned int IPetInstanceRepositoryExtensions___c_TypeDefinitionIndex = 77979;
+	inline static constexpr unsigned int IPetInstanceRepositoryExtensions___c_TypeDefinitionIndex = 79223;
 
 	class IPetInstanceRepositoryExtensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::Pet::IPetInstance*, ::System::Boolean>** StaticGet___9__3_0()
-		{
-			return (::System::Func_2<::RPG::Client::Pet::IPetInstance*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.Pet", "<>c")->GetStaticField(0x27260);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.Pet", "<>c")->GetStaticField(0x27268);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.Pet", "<>c")->GetStaticField(0x2FB60);
+		}
+
+		static ::System::Func_2<::RPG::Client::Pet::IPetInstance*, ::System::Boolean>** StaticGet___9__3_0()
+		{
+			return (::System::Func_2<::RPG::Client::Pet::IPetInstance*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.Pet", "<>c")->GetStaticField(0x2FB68);
 		}
 
 		static ::System::Void _cctor()

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ReinitProperty; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_REINITPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8F8D0)
-#define RPG_GAMECORE_REINITPROPERTY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB8F8E0)
-#define RPG_GAMECORE_REINITPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB8F8A0)
+#define RPG_GAMECORE_REINITPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA67940)
+#define RPG_GAMECORE_REINITPROPERTY_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA67950)
+#define RPG_GAMECORE_REINITPROPERTY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA67910)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ReinitProperty_TypeDefinitionIndex = 24008;
+	inline static constexpr unsigned int ReinitProperty_TypeDefinitionIndex = 24658;
 
 	class ReinitProperty : public ::RPG::GameCore::TaskConfig
 	{

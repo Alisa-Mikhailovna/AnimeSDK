@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LKIOKAFHPOL_CTOR_OFFSET UNITYSDK_OFFSET(0xBFEDD10)
+#define LKIOKAFHPOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7517E0)
 
-inline static constexpr unsigned int LKIOKAFHPOL_TypeDefinitionIndex = 74958;
+inline static constexpr unsigned int LKIOKAFHPOL_TypeDefinitionIndex = 76184;
 
 	class LKIOKAFHPOL : public ::System::Object
 	{

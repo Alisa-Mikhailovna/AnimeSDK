@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyGuessPlayerConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MONOPOLYGUESSPLAYERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABC9B0)
-#define RPG_GAMECORE_MONOPOLYGUESSPLAYERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EABC290)
+#define RPG_GAMECORE_MONOPOLYGUESSPLAYERCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F966F20)
+#define RPG_GAMECORE_MONOPOLYGUESSPLAYERCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F966800)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyGuessPlayerConfigRow_TypeDefinitionIndex = 12138;
+	inline static constexpr unsigned int MonopolyGuessPlayerConfigRow_TypeDefinitionIndex = 12501;
 
 	class MonopolyGuessPlayerConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::System::UInt32 GuessPlayerID; // 0x18
+		::RPG::Client::TextID Name; // 0x18
+		::System::UInt32 GuessPlayerID; // 0x28
 		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID Name; // 0x20
 		::RPG::Client::TextID Desc; // 0x30
 		::System::Void _ctor()
 		{

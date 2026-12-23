@@ -4,18 +4,18 @@
 class CJJHNFICDIM;
 namespace System { class Object; }
 
-#define CJJHNFICDIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3B3020)
-#define CJJHNFICDIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3B3050)
-#define CJJHNFICDIM___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F3B3060)
+#define CJJHNFICDIM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20280740)
+#define CJJHNFICDIM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20280770)
+#define CJJHNFICDIM___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x20280780)
 
-inline static constexpr unsigned int CJJHNFICDIM___c_TypeDefinitionIndex = 28734;
+inline static constexpr unsigned int CJJHNFICDIM___c_TypeDefinitionIndex = 29494;
 
 	class CJJHNFICDIM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12FB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60690);
 		}
 
 		static ::System::Void _cctor()

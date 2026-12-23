@@ -3,7 +3,7 @@
 
 namespace ZXing
 {
-	inline static constexpr unsigned int EncodeHintType_TypeDefinitionIndex = 7010;
+	inline static constexpr unsigned int EncodeHintType_TypeDefinitionIndex = 7023;
 
 	enum class EncodeHintType : ::System::Int32
 	{

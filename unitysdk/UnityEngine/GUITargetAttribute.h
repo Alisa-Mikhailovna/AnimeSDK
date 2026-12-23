@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System { class Type; }
 
-#define UNITYENGINE_GUITARGETATTRIBUTE_GETGUITARGETATTRVALUE_OFFSET UNITYSDK_OFFSET(0x20712CE0)
+#define UNITYENGINE_GUITARGETATTRIBUTE_GETGUITARGETATTRVALUE_OFFSET UNITYSDK_OFFSET(0x21608F90)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int GUITargetAttribute_TypeDefinitionIndex = 5191;
+	inline static constexpr unsigned int GUITargetAttribute_TypeDefinitionIndex = 5203;
 
 	class GUITargetAttribute : public ::System::Attribute
 	{

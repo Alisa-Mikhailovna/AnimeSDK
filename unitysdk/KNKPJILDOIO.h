@@ -4,11 +4,11 @@ class EPCNGNEEMBI;
 namespace RPG::Client { class FightFestChallengeLevelData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KNKPJILDOIO_DILIEFIBNHG_OFFSET UNITYSDK_OFFSET(0xBDDA310)
-#define KNKPJILDOIO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1A8E0)
-#define KNKPJILDOIO_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x1A8F0)
+#define KNKPJILDOIO_DILIEFIBNHG_OFFSET UNITYSDK_OFFSET(0xC4E36C0)
+#define KNKPJILDOIO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1D250)
+#define KNKPJILDOIO_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0x1D260)
 
-inline static constexpr unsigned int KNKPJILDOIO_TypeDefinitionIndex = 65638;
+inline static constexpr unsigned int KNKPJILDOIO_TypeDefinitionIndex = 66826;
 
 	struct alignas(8) KNKPJILDOIO
 	{

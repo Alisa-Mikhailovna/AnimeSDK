@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int IEngineEnvSystem_TypeDefinitionIndex = 38570;
+	inline static constexpr unsigned int IEngineEnvSystem_TypeDefinitionIndex = 39230;
 
 	class IEngineEnvSystem
 	{

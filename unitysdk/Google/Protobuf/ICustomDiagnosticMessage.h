@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int ICustomDiagnosticMessage_TypeDefinitionIndex = 5401;
+	inline static constexpr unsigned int ICustomDiagnosticMessage_TypeDefinitionIndex = 5413;
 
 	class ICustomDiagnosticMessage
 	{

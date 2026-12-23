@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AreaMapShowConfigRow; }
 namespace RPG::GameCore { class ConditionParam; }
 
-#define RPG_GAMECORE_AREAMAPSHOWCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E618830)
-#define RPG_GAMECORE_AREAMAPSHOWCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E6181E0)
+#define RPG_GAMECORE_AREAMAPSHOWCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4B3220)
+#define RPG_GAMECORE_AREAMAPSHOWCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4B2C10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AreaMapShowConfigRow_TypeDefinitionIndex = 14165;
+	inline static constexpr unsigned int AreaMapShowConfigRow_TypeDefinitionIndex = 14531;
 
 	class AreaMapShowConfigRow : public ::System::Object
 	{

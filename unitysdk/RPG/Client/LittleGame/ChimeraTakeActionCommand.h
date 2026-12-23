@@ -4,12 +4,12 @@
 namespace RPG::Client::Prop { class ChimeraBattlePuzzleBoard; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_LITTLEGAME_CHIMERATAKEACTIONCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xDE768F0)
-#define RPG_CLIENT_LITTLEGAME_CHIMERATAKEACTIONCOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xDE765F0)
+#define RPG_CLIENT_LITTLEGAME_CHIMERATAKEACTIONCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xE830300)
+#define RPG_CLIENT_LITTLEGAME_CHIMERATAKEACTIONCOMMAND_EXECUTE_OFFSET UNITYSDK_OFFSET(0xE830000)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ChimeraTakeActionCommand_TypeDefinitionIndex = 78965;
+	inline static constexpr unsigned int ChimeraTakeActionCommand_TypeDefinitionIndex = 80210;
 
 	class ChimeraTakeActionCommand : public ::System::Object
 	{

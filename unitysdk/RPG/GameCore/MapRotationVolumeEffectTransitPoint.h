@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class MapRotationVolumeEffectTransitPoint; }
 
-#define RPG_GAMECORE_MAPROTATIONVOLUMEEFFECTTRANSITPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA4B290)
-#define RPG_GAMECORE_MAPROTATIONVOLUMEEFFECTTRANSITPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA4B1B0)
+#define RPG_GAMECORE_MAPROTATIONVOLUMEEFFECTTRANSITPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F5730)
+#define RPG_GAMECORE_MAPROTATIONVOLUMEEFFECTTRANSITPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F5650)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationVolumeEffectTransitPoint_TypeDefinitionIndex = 22709;
+	inline static constexpr unsigned int MapRotationVolumeEffectTransitPoint_TypeDefinitionIndex = 23356;
 
 	class MapRotationVolumeEffectTransitPoint : public ::RPG::GameCore::JsonConfig
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class AvdMonitorPlayerRun; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_AVDMONITORPLAYERRUN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6536E0)
-#define RPG_GAMECORE_AVDMONITORPLAYERRUN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E6536F0)
-#define RPG_GAMECORE_AVDMONITORPLAYERRUN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E6536B0)
+#define RPG_GAMECORE_AVDMONITORPLAYERRUN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EDF80)
+#define RPG_GAMECORE_AVDMONITORPLAYERRUN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F4EDF90)
+#define RPG_GAMECORE_AVDMONITORPLAYERRUN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4EDF50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvdMonitorPlayerRun_TypeDefinitionIndex = 21368;
+	inline static constexpr unsigned int AvdMonitorPlayerRun_TypeDefinitionIndex = 22015;
 
 	class AvdMonitorPlayerRun : public ::RPG::GameCore::TaskConfig
 	{

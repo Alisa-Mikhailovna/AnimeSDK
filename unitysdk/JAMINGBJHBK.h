@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JAMINGBJHBK_TypeDefinitionIndex = 34393;
+inline static constexpr unsigned int JAMINGBJHBK_TypeDefinitionIndex = 35151;
 
 	enum class JAMINGBJHBK : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int InstanceArrayConfigJsonSyncMode_TypeDefinitionIndex = 72835;
+	inline static constexpr unsigned int InstanceArrayConfigJsonSyncMode_TypeDefinitionIndex = 74050;
 
 	enum class InstanceArrayConfigJsonSyncMode : ::System::Int32
 	{

@@ -8,29 +8,29 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropStateIcon; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPSTATEICON_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EB71690)
-#define RPG_GAMECORE_PROPSTATEICON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB71680)
-#define RPG_GAMECORE_PROPSTATEICON_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB71530)
+#define RPG_GAMECORE_PROPSTATEICON_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA49420)
+#define RPG_GAMECORE_PROPSTATEICON_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA49410)
+#define RPG_GAMECORE_PROPSTATEICON_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA492C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropStateIcon_TypeDefinitionIndex = 12613;
+	inline static constexpr unsigned int PropStateIcon_TypeDefinitionIndex = 12978;
 
 	class PropStateIcon : public ::System::Object
 	{
 	public:
-		::System::String* Color; // 0x10
-		::System::String* TimeRewindState; // 0x18
-		::System::String* AnchorKey; // 0x20
-		::System::UInt32 IconID; // 0x28
-		::RPG::GameCore::PropState State; // 0x2C
-		::System::Boolean ColorInited; // 0x30
+		::System::String* TimeRewindState; // 0x10
+		::System::String* AnchorKey; // 0x18
+		::System::String* Color; // 0x20
+		::RPG::GameCore::PropState State; // 0x28
+		::System::Boolean ColorInited; // 0x2C
 		::System::Byte _padding0[0x3];
-		::UnityEngine::Color ColorResult; // 0x34
+		::UnityEngine::Color ColorResult; // 0x30
+		::System::UInt32 IconID; // 0x40
 		::RPG::GameCore::LevelPropStateIconCategory Category; // 0x44
 		static ::RPG::GameCore::PropStateIcon** StaticGet_INVALID()
 		{
-			return (::RPG::GameCore::PropStateIcon**)UnitySDK::FromName("RPG.GameCore", "PropStateIcon")->GetStaticField(0x58CD0);
+			return (::RPG::GameCore::PropStateIcon**)UnitySDK::FromName("RPG.GameCore", "PropStateIcon")->GetStaticField(0x3D130);
 		}
 
 		::System::Void _ctor()

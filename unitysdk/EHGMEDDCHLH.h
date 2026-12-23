@@ -6,9 +6,9 @@
 #include "unitysdk/System/Nullable_1.h"
 namespace System { class String; }
 
-#define EHGMEDDCHLH_KDPEDNKCMEB_OFFSET UNITYSDK_OFFSET(0x30476E0)
+#define EHGMEDDCHLH_KDPEDNKCMEB_OFFSET UNITYSDK_OFFSET(0x306F8C0)
 
-inline static constexpr unsigned int EHGMEDDCHLH_TypeDefinitionIndex = 58901;
+inline static constexpr unsigned int EHGMEDDCHLH_TypeDefinitionIndex = 60032;
 
 	struct alignas(8) EHGMEDDCHLH
 	{

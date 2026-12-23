@@ -13,51 +13,51 @@ namespace Proto { class StrongChallengeAvatar; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define GFJLCKGPGGN_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1F75E5A0)
-#define GFJLCKGPGGN_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F75E900)
-#define GFJLCKGPGGN_CLONE_OFFSET UNITYSDK_OFFSET(0x1F75E090)
-#define GFJLCKGPGGN_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1F75DF60)
-#define GFJLCKGPGGN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F75DED0)
-#define GFJLCKGPGGN_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1F75E130)
-#define GFJLCKGPGGN_EQUALS_OFFSET UNITYSDK_OFFSET(0x1F75E100)
-#define GFJLCKGPGGN_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1F75E280)
-#define GFJLCKGPGGN_GJOBMJCOBPE_OFFSET UNITYSDK_OFFSET(0x1F75E0E0)
-#define GFJLCKGPGGN_JHEFPOGNBND_OFFSET UNITYSDK_OFFSET(0x1F75E0F0)
-#define GFJLCKGPGGN_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1F75DE90)
-#define GFJLCKGPGGN_KDIDNNCPODN_OFFSET UNITYSDK_OFFSET(0x1F75E0D0)
-#define GFJLCKGPGGN_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1F75E7D0)
-#define GFJLCKGPGGN_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1F75E710)
-#define GFJLCKGPGGN_MJOEMBBMBON_OFFSET UNITYSDK_OFFSET(0x1F75E0C0)
-#define GFJLCKGPGGN_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1F75DEC0)
-#define GFJLCKGPGGN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F75E3D0)
-#define GFJLCKGPGGN_WRITETO_OFFSET UNITYSDK_OFFSET(0x1F75E430)
+#define GFJLCKGPGGN_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x2062F350)
+#define GFJLCKGPGGN_CCTOR_OFFSET UNITYSDK_OFFSET(0x2062F680)
+#define GFJLCKGPGGN_CLONE_OFFSET UNITYSDK_OFFSET(0x2062EE40)
+#define GFJLCKGPGGN_CTOR_1_OFFSET UNITYSDK_OFFSET(0x2062ED10)
+#define GFJLCKGPGGN_CTOR_OFFSET UNITYSDK_OFFSET(0x2062EC80)
+#define GFJLCKGPGGN_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x2062EEE0)
+#define GFJLCKGPGGN_EQUALS_OFFSET UNITYSDK_OFFSET(0x2062EEB0)
+#define GFJLCKGPGGN_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x2062F030)
+#define GFJLCKGPGGN_GJOBMJCOBPE_OFFSET UNITYSDK_OFFSET(0x2062EE80)
+#define GFJLCKGPGGN_JHEFPOGNBND_OFFSET UNITYSDK_OFFSET(0x2062EEA0)
+#define GFJLCKGPGGN_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x2062EC40)
+#define GFJLCKGPGGN_KDIDNNCPODN_OFFSET UNITYSDK_OFFSET(0x2062EE70)
+#define GFJLCKGPGGN_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x2062F540)
+#define GFJLCKGPGGN_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x2062F480)
+#define GFJLCKGPGGN_MJOEMBBMBON_OFFSET UNITYSDK_OFFSET(0x2062EE90)
+#define GFJLCKGPGGN_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x2062EC70)
+#define GFJLCKGPGGN_TOSTRING_OFFSET UNITYSDK_OFFSET(0x2062F180)
+#define GFJLCKGPGGN_WRITETO_OFFSET UNITYSDK_OFFSET(0x2062F1E0)
 
-inline static constexpr unsigned int GFJLCKGPGGN_TypeDefinitionIndex = 35234;
+inline static constexpr unsigned int GFJLCKGPGGN_TypeDefinitionIndex = 35992;
 
 	class GFJLCKGPGGN : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JLFDMJMJDND; // 0x10
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
+		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JLFDMJMJDND; // 0x18
 		::Google::Protobuf::Collections::RepeatedField_1<::Proto::StrongChallengeAvatar*>* CBFGBDBJHID; // 0x20
 		::System::UInt32 HJEGLCJEOKC; // 0x28
-		static ::Google::Protobuf::FieldCodec_1<::Proto::StrongChallengeAvatar*>** StaticGet_DDFODHOFBIP()
+		static ::Google::Protobuf::MessageParser_1<::GFJLCKGPGGN*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::Proto::StrongChallengeAvatar*>**)UnitySDK::FromName("", "GFJLCKGPGGN")->GetStaticField(0xBD00);
+			return (::Google::Protobuf::MessageParser_1<::GFJLCKGPGGN*>**)UnitySDK::FromName("", "GFJLCKGPGGN")->GetStaticField(0x69560);
 		}
 
 		static ::Google::Protobuf::FieldCodec_1<::System::UInt32>** StaticGet_JKBHDLODNOE()
 		{
-			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "GFJLCKGPGGN")->GetStaticField(0xBD08);
+			return (::Google::Protobuf::FieldCodec_1<::System::UInt32>**)UnitySDK::FromName("", "GFJLCKGPGGN")->GetStaticField(0x69568);
 		}
 
-		static ::Google::Protobuf::MessageParser_1<::GFJLCKGPGGN*>** StaticGet_CHLCMCKIGKG()
+		static ::Google::Protobuf::FieldCodec_1<::Proto::StrongChallengeAvatar*>** StaticGet_DDFODHOFBIP()
 		{
-			return (::Google::Protobuf::MessageParser_1<::GFJLCKGPGGN*>**)UnitySDK::FromName("", "GFJLCKGPGGN")->GetStaticField(0xBD10);
+			return (::Google::Protobuf::FieldCodec_1<::Proto::StrongChallengeAvatar*>**)UnitySDK::FromName("", "GFJLCKGPGGN")->GetStaticField(0x69570);
 		}
 
-		// static const ::System::Object IMGDAOEBONP; // 0x0
 		// static const ::System::Object IEIFMNNMINA; // 0x0
+		// static const ::System::Object IMGDAOEBONP; // 0x0
 		// static const ::System::Object CPBPPPJBFGH; // 0x0
 		::System::Void _ctor()
 		{
@@ -89,11 +89,6 @@ inline static constexpr unsigned int GFJLCKGPGGN_TypeDefinitionIndex = 35234;
 			return ((::GFJLCKGPGGN*(*)(::PVOID))((::PBYTE)hIl2Cpp + GFJLCKGPGGN_CLONE_OFFSET))(this);
 		}
 
-		::Google::Protobuf::Collections::RepeatedField_1<::Proto::StrongChallengeAvatar*>* MJOEMBBMBON()
-		{
-			return ((::Google::Protobuf::Collections::RepeatedField_1<::Proto::StrongChallengeAvatar*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + GFJLCKGPGGN_MJOEMBBMBON_OFFSET))(this);
-		}
-
 		::System::UInt32 KDIDNNCPODN()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + GFJLCKGPGGN_KDIDNNCPODN_OFFSET))(this);
@@ -102,6 +97,11 @@ inline static constexpr unsigned int GFJLCKGPGGN_TypeDefinitionIndex = 35234;
 		::System::Void GJOBMJCOBPE(::System::UInt32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + GFJLCKGPGGN_GJOBMJCOBPE_OFFSET))(this, a1);
+		}
+
+		::Google::Protobuf::Collections::RepeatedField_1<::Proto::StrongChallengeAvatar*>* MJOEMBBMBON()
+		{
+			return ((::Google::Protobuf::Collections::RepeatedField_1<::Proto::StrongChallengeAvatar*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + GFJLCKGPGGN_MJOEMBBMBON_OFFSET))(this);
 		}
 
 		::Google::Protobuf::Collections::RepeatedField_1<::System::UInt32>* JHEFPOGNBND()

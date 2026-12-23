@@ -6,17 +6,17 @@ class EEFPHECAIEK;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TaskConfig; }
 
-#define EEFPHECAIEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF47210)
-#define EEFPHECAIEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF47220)
-#define EEFPHECAIEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF471E0)
+#define EEFPHECAIEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDC2070)
+#define EEFPHECAIEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDC2080)
+#define EEFPHECAIEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDC2040)
 
-inline static constexpr unsigned int EEFPHECAIEK_TypeDefinitionIndex = 24583;
+inline static constexpr unsigned int EEFPHECAIEK_TypeDefinitionIndex = 25233;
 
 	class EEFPHECAIEK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::AEDAMOLHMAJ*>* GBNDBGJLDKC; // 0x18
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CABHEAGLNDD; // 0x20
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CABHEAGLNDD; // 0x18
+		::Il2CppArray<::AEDAMOLHMAJ*>* GBNDBGJLDKC; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EEFPHECAIEK_CTOR_OFFSET))(this);

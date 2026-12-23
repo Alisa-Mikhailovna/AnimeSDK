@@ -5,9 +5,9 @@
 class FDHFGKLGEBC;
 class IFBOFKLBBKO;
 
-#define FBLEGIOPMKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D793030)
+#define FBLEGIOPMKG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D6030)
 
-inline static constexpr unsigned int FBLEGIOPMKG_TypeDefinitionIndex = 38172;
+inline static constexpr unsigned int FBLEGIOPMKG_TypeDefinitionIndex = 38832;
 
 	class FBLEGIOPMKG : public ::System::Object
 	{

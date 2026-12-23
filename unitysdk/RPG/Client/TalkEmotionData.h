@@ -4,11 +4,11 @@
 namespace RPG::Client { class TalkEmotionPoseData; }
 namespace System { class String; }
 
-#define RPG_CLIENT_TALKEMOTIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEC47EE0)
+#define RPG_CLIENT_TALKEMOTIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF63FB80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TalkEmotionData_TypeDefinitionIndex = 73108;
+	inline static constexpr unsigned int TalkEmotionData_TypeDefinitionIndex = 74319;
 
 	class TalkEmotionData : public ::System::Object
 	{

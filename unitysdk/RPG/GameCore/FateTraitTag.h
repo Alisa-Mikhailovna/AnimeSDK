@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateTraitTag_TypeDefinitionIndex = 11568;
+	inline static constexpr unsigned int FateTraitTag_TypeDefinitionIndex = 11931;
 
 	enum class FateTraitTag : ::System::Int32
 	{

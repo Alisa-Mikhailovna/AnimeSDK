@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/MaterialProppertySetWay.h"
 #include "unitysdk/System/Object.h"
 
-#define PIJEFEJMFFA_NFECDPGDBMO_OFFSET UNITYSDK_OFFSET(0xCB919A0)
+#define PIJEFEJMFFA_NFECDPGDBMO_OFFSET UNITYSDK_OFFSET(0xD3AEC60)
 
-inline static constexpr unsigned int PIJEFEJMFFA_TypeDefinitionIndex = 71771;
+inline static constexpr unsigned int PIJEFEJMFFA_TypeDefinitionIndex = 72982;
 
 	class PIJEFEJMFFA : public ::System::Object
 	{

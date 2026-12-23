@@ -5,31 +5,31 @@ namespace RPG::Client { class SkillSimpleExtraEffectData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB4E770)
-#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEB4E7B0)
-#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C__GETSIMPLEEXTRAEFFECTDATALIST_B__15_0_OFFSET UNITYSDK_OFFSET(0xEB4E7C0)
-#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C__GETSIMPLEEXTRAEFFECTDATALIST_B__15_1_OFFSET UNITYSDK_OFFSET(0xEB4E8A0)
+#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF506550)
+#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF506590)
+#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C__GETSIMPLEEXTRAEFFECTDATALIST_B__15_0_OFFSET UNITYSDK_OFFSET(0xF5065A0)
+#define RPG_CLIENT_SKILLDETAILINFODIALOGINITPARAM___C__GETSIMPLEEXTRAEFFECTDATALIST_B__15_1_OFFSET UNITYSDK_OFFSET(0xF506680)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkillDetailInfoDialogInitParam___c_TypeDefinitionIndex = 74170;
+	inline static constexpr unsigned int SkillDetailInfoDialogInitParam___c_TypeDefinitionIndex = 75380;
 
 	class SkillDetailInfoDialogInitParam___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::UInt32, ::RPG::Client::SkillSimpleExtraEffectData*>** StaticGet___9__15_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::RPG::Client::SkillSimpleExtraEffectData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73960);
-		}
-
 		static ::System::Func_2<::RPG::Client::SkillSimpleExtraEffectData*, ::System::Boolean>** StaticGet___9__15_1()
 		{
-			return (::System::Func_2<::RPG::Client::SkillSimpleExtraEffectData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73968);
+			return (::System::Func_2<::RPG::Client::SkillSimpleExtraEffectData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE3C0);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::RPG::Client::SkillSimpleExtraEffectData*>** StaticGet___9__15_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::RPG::Client::SkillSimpleExtraEffectData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE3C8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x73970);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE3D0);
 		}
 
 		static ::System::Void _cctor()

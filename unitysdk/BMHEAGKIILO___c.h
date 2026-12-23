@@ -4,18 +4,18 @@
 class BMHEAGKIILO;
 namespace System { class Object; }
 
-#define BMHEAGKIILO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2CC8B0)
-#define BMHEAGKIILO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2CC8F0)
-#define BMHEAGKIILO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F2CC900)
+#define BMHEAGKIILO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20170B90)
+#define BMHEAGKIILO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20170BD0)
+#define BMHEAGKIILO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20170BE0)
 
-inline static constexpr unsigned int BMHEAGKIILO___c_TypeDefinitionIndex = 30571;
+inline static constexpr unsigned int BMHEAGKIILO___c_TypeDefinitionIndex = 31329;
 
 	class BMHEAGKIILO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52020);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x478F0);
 		}
 
 		static ::System::Void _cctor()

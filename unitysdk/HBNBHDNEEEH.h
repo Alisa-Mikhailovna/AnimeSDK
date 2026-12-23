@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 class HBNBHDNEEEH;
 
-#define HBNBHDNEEEH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E066C20)
-#define HBNBHDNEEEH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0669E0)
+#define HBNBHDNEEEH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEEA440)
+#define HBNBHDNEEEH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEEA200)
 
-inline static constexpr unsigned int HBNBHDNEEEH_TypeDefinitionIndex = 11370;
+inline static constexpr unsigned int HBNBHDNEEEH_TypeDefinitionIndex = 11702;
 
 	class HBNBHDNEEEH : public ::System::Object
 	{
 	public:
 		::System::UInt32 LCBCODGENJD; // 0x10
 		::System::UInt32 IBLFDGEHJBK; // 0x14
-		::System::UInt32 PHFMCACHFIJ; // 0x18
-		::System::UInt32 FIGEGOBFPIF; // 0x1C
-		::RPG::Client::TextID OENAMINOLLF; // 0x20
+		::RPG::Client::TextID OENAMINOLLF; // 0x18
+		::System::UInt32 FIGEGOBFPIF; // 0x28
+		::System::UInt32 PHFMCACHFIJ; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HBNBHDNEEEH_CTOR_OFFSET))(this);

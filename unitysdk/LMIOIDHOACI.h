@@ -6,11 +6,11 @@ namespace RPG::GameCore { class GridFightManager; }
 namespace RPG::GameCore { class SetDynamicValueByGridFightCustomProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMIOIDHOACI_CTOR_OFFSET UNITYSDK_OFFSET(0xC0263C0)
-#define LMIOIDHOACI_NJFOGGDKJNE_OFFSET UNITYSDK_OFFSET(0xC0265F0)
-#define LMIOIDHOACI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0264A0)
+#define LMIOIDHOACI_CTOR_OFFSET UNITYSDK_OFFSET(0xC792DD0)
+#define LMIOIDHOACI_NJFOGGDKJNE_OFFSET UNITYSDK_OFFSET(0xC793000)
+#define LMIOIDHOACI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC792EB0)
 
-inline static constexpr unsigned int LMIOIDHOACI_TypeDefinitionIndex = 56625;
+inline static constexpr unsigned int LMIOIDHOACI_TypeDefinitionIndex = 57754;
 
 	class LMIOIDHOACI
 	{

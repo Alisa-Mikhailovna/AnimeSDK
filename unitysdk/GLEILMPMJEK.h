@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapDummyEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GLEILMPMJEK_CTOR_OFFSET UNITYSDK_OFFSET(0x16A31750)
-#define GLEILMPMJEK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x16A31770)
+#define GLEILMPMJEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1754E050)
+#define GLEILMPMJEK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x1754E070)
 
-inline static constexpr unsigned int GLEILMPMJEK_TypeDefinitionIndex = 60464;
+inline static constexpr unsigned int GLEILMPMJEK_TypeDefinitionIndex = 61600;
 
 	class GLEILMPMJEK
 	{

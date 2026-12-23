@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ActivityModulePunkLordConfigRow; }
 
-#define RPG_GAMECORE_ACTIVITYMODULEPUNKLORDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E57AAF0)
-#define RPG_GAMECORE_ACTIVITYMODULEPUNKLORDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E57A9D0)
+#define RPG_GAMECORE_ACTIVITYMODULEPUNKLORDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4154E0)
+#define RPG_GAMECORE_ACTIVITYMODULEPUNKLORDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4153C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityModulePunkLordConfigRow_TypeDefinitionIndex = 12344;
+	inline static constexpr unsigned int ActivityModulePunkLordConfigRow_TypeDefinitionIndex = 12709;
 
 	class ActivityModulePunkLordConfigRow : public ::System::Object
 	{

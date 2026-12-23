@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ECNIGIDPNGJ_InteractType_TypeDefinitionIndex = 70224;
+inline static constexpr unsigned int ECNIGIDPNGJ_InteractType_TypeDefinitionIndex = 71426;
 
 	enum class ECNIGIDPNGJ_InteractType : ::System::Int32
 	{

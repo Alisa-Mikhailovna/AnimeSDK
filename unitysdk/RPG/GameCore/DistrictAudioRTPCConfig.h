@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DistrictAudioRTPCConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_DISTRICTAUDIORTPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8567B0)
-#define RPG_GAMECORE_DISTRICTAUDIORTPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E856560)
+#define RPG_GAMECORE_DISTRICTAUDIORTPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6EB750)
+#define RPG_GAMECORE_DISTRICTAUDIORTPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6EB500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DistrictAudioRTPCConfig_TypeDefinitionIndex = 17430;
+	inline static constexpr unsigned int DistrictAudioRTPCConfig_TypeDefinitionIndex = 18047;
 
 	class DistrictAudioRTPCConfig : public ::RPG::GameCore::JsonConfig
 	{

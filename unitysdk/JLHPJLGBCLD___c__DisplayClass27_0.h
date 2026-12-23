@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Action; }
 
-#define JLHPJLGBCLD___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA764E0)
-#define JLHPJLGBCLD___C__DISPLAYCLASS27_0___ONCE_B__1_OFFSET UNITYSDK_OFFSET(0xBA76AA0)
+#define JLHPJLGBCLD___C__DISPLAYCLASS27_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC1646A0)
+#define JLHPJLGBCLD___C__DISPLAYCLASS27_0___ONCE_B__1_OFFSET UNITYSDK_OFFSET(0xC164C60)
 
-inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass27_0_TypeDefinitionIndex = 77037;
+inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass27_0_TypeDefinitionIndex = 78281;
 
 	class JLHPJLGBCLD___c__DisplayClass27_0 : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/TreeInstance.h"
 namespace HoudiniEngineUnity { class Test_TreeInstance; }
 
-#define HOUDINIENGINEUNITY_TEST_TREEINSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB40620)
-#define HOUDINIENGINEUNITY_TEST_TREEINSTANCE_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB40640)
+#define HOUDINIENGINEUNITY_TEST_TREEINSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D95BC50)
+#define HOUDINIENGINEUNITY_TEST_TREEINSTANCE_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D95BC70)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_TreeInstance_TypeDefinitionIndex = 41732;
+	inline static constexpr unsigned int Test_TreeInstance_TypeDefinitionIndex = 42390;
 
 	class Test_TreeInstance : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int UGCParameters_TypeDefinitionIndex = 7588;
+	inline static constexpr unsigned int UGCParameters_TypeDefinitionIndex = 7603;
 
 	class UGCParameters : public ::System::Object
 	{

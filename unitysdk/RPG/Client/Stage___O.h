@@ -6,14 +6,14 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Stage___O_TypeDefinitionIndex = 71463;
+	inline static constexpr unsigned int Stage___O_TypeDefinitionIndex = 72669;
 
 	class Stage___O : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::KLEFGGIHGMI*>** StaticGet__0___RestoreStreamingResourceForBlock()
 		{
-			return (::System::Action_1<::KLEFGGIHGMI*>**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x9930);
+			return (::System::Action_1<::KLEFGGIHGMI*>**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x12170);
 		}
 
 	};

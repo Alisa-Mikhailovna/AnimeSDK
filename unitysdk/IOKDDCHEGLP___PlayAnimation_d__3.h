@@ -3,20 +3,21 @@
 #include "unitysdk/Cysharp/Threading/Tasks/CompilerServices/AsyncUniTaskMethodBuilder.h"
 #include "unitysdk/Cysharp/Threading/Tasks/UniTask_Awaiter.h"
 class IOKDDCHEGLP;
+class LFFAJPMHLMD;
 namespace System::Runtime::CompilerServices { class IAsyncStateMachine; }
 
-#define IOKDDCHEGLP___PLAYANIMATION_D__3_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x11040)
+#define IOKDDCHEGLP___PLAYANIMATION_D__3_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x12CB0)
 #define IOKDDCHEGLP___PLAYANIMATION_D__3_SETSTATEMACHINE_OFFSET UNITYSDK_OFFSET(0x10B0)
 
-inline static constexpr unsigned int IOKDDCHEGLP___PlayAnimation_d__3_TypeDefinitionIndex = 50808;
+inline static constexpr unsigned int IOKDDCHEGLP___PlayAnimation_d__3_TypeDefinitionIndex = 51716;
 
-	template <typename T1, typename T2, typename T3>
 	struct alignas(8) IOKDDCHEGLP___PlayAnimation_d__3
 	{
-		::IOKDDCHEGLP* __4__this; // 0x10
-		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x18
-		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x28
-		::System::Int32 __1__state; // 0x38
+		::Cysharp::Threading::Tasks::CompilerServices::AsyncUniTaskMethodBuilder __t__builder; // 0x10
+		::IOKDDCHEGLP* __4__this; // 0x20
+		::LFFAJPMHLMD* _subStageStep_5__2; // 0x28
+		::Cysharp::Threading::Tasks::UniTask_Awaiter __u__1; // 0x30
+		::System::Int32 __1__state; // 0x40
 		::System::Void MoveNext()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IOKDDCHEGLP___PLAYANIMATION_D__3_MOVENEXT_OFFSET))(this);

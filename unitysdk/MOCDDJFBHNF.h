@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AddChallengeBossInfoPanelState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MOCDDJFBHNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E39E0)
-#define MOCDDJFBHNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2E3A10)
+#define MOCDDJFBHNF_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7B0C0)
+#define MOCDDJFBHNF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA7B0F0)
 
-inline static constexpr unsigned int MOCDDJFBHNF_TypeDefinitionIndex = 56877;
+inline static constexpr unsigned int MOCDDJFBHNF_TypeDefinitionIndex = 58006;
 
 	class MOCDDJFBHNF
 	{

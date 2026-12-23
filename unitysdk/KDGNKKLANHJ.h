@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimScrollAgentConfig; }
 
-#define KDGNKKLANHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD82D70)
+#define KDGNKKLANHJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8B39E0)
 
-inline static constexpr unsigned int KDGNKKLANHJ_TypeDefinitionIndex = 44347;
+inline static constexpr unsigned int KDGNKKLANHJ_TypeDefinitionIndex = 45005;
 
 	class KDGNKKLANHJ : public ::System::Object
 	{

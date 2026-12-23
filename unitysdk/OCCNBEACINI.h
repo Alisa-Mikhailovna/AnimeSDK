@@ -6,17 +6,17 @@ class OCCNBEACINI;
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define OCCNBEACINI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E457480)
-#define OCCNBEACINI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E457490)
-#define OCCNBEACINI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E457450)
+#define OCCNBEACINI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2EE200)
+#define OCCNBEACINI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2EE210)
+#define OCCNBEACINI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2EE1D0)
 
-inline static constexpr unsigned int OCCNBEACINI_TypeDefinitionIndex = 20247;
+inline static constexpr unsigned int OCCNBEACINI_TypeDefinitionIndex = 20894;
 
 	class OCCNBEACINI : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* OFJMFAAEMAD; // 0x18
-		::System::String* KKJHBCAHFAO; // 0x20
+		::System::String* KKJHBCAHFAO; // 0x18
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* OFJMFAAEMAD; // 0x20
 		::System::Boolean FKDDKHGMEAM; // 0x28
 		::System::Void _ctor()
 		{

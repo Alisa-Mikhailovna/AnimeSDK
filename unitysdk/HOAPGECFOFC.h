@@ -4,18 +4,18 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 class HOAPGECFOFC;
 
-#define HOAPGECFOFC_CTOR_OFFSET UNITYSDK_OFFSET(0x16D4AE80)
-#define HOAPGECFOFC_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0x16D4ADF0)
-#define HOAPGECFOFC_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x16D4AE90)
+#define HOAPGECFOFC_CTOR_OFFSET UNITYSDK_OFFSET(0x1788BEC0)
+#define HOAPGECFOFC_GGBLHEHJBDO_OFFSET UNITYSDK_OFFSET(0x1788BE30)
+#define HOAPGECFOFC_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0x1788BED0)
 
-inline static constexpr unsigned int HOAPGECFOFC_TypeDefinitionIndex = 63948;
+inline static constexpr unsigned int HOAPGECFOFC_TypeDefinitionIndex = 65125;
 
 	class HOAPGECFOFC : public ::System::Object
 	{
 	public:
 		static ::HOAPGECFOFC** StaticGet_FLMODBLFAGD()
 		{
-			return (::HOAPGECFOFC**)UnitySDK::FromName("", "HOAPGECFOFC")->GetStaticField(0x1E970);
+			return (::HOAPGECFOFC**)UnitySDK::FromName("", "HOAPGECFOFC")->GetStaticField(0x8AA0);
 		}
 
 		::System::Void _ctor()

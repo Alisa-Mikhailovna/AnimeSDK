@@ -4,18 +4,18 @@
 class FHHDPFNMPMC;
 namespace System { class Object; }
 
-#define FHHDPFNMPMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6750F0)
-#define FHHDPFNMPMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F675130)
-#define FHHDPFNMPMC___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F675140)
+#define FHHDPFNMPMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20562430)
+#define FHHDPFNMPMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20562470)
+#define FHHDPFNMPMC___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20562480)
 
-inline static constexpr unsigned int FHHDPFNMPMC___c_TypeDefinitionIndex = 27334;
+inline static constexpr unsigned int FHHDPFNMPMC___c_TypeDefinitionIndex = 28052;
 
 	class FHHDPFNMPMC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ED30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x501F0);
 		}
 
 		static ::System::Void _cctor()

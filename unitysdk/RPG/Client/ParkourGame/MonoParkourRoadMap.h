@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOURROADMAP_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D1110)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOURROADMAP_CTOR_OFFSET UNITYSDK_OFFSET(0xEE87ED0)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int MonoParkourRoadMap_TypeDefinitionIndex = 76314;
+	inline static constexpr unsigned int MonoParkourRoadMap_TypeDefinitionIndex = 77558;
 
 	class MonoParkourRoadMap : public ::UnityEngine::MonoBehaviour
 	{

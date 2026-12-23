@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageResourceUnloadPolicy_TypeDefinitionIndex = 71467;
+	inline static constexpr unsigned int StageResourceUnloadPolicy_TypeDefinitionIndex = 72673;
 
 	enum class StageResourceUnloadPolicy : ::System::Int32
 	{

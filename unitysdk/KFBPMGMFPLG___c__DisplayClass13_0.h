@@ -5,11 +5,11 @@ namespace RPG::Client { class LimaoNewsDutyCheckOptionTalkInfo; }
 namespace RPG::Client::LimaoNews { class LimaoNewsEmployeeCheckData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KFBPMGMFPLG___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBC17F90)
-#define KFBPMGMFPLG___C__DISPLAYCLASS13_0__BUILDDISPLAYOPTIONS_B__1_OFFSET UNITYSDK_OFFSET(0xBC1B9F0)
-#define KFBPMGMFPLG___C__DISPLAYCLASS13_0__BUILDDISPLAYOPTIONS_G__ISELIGIBLE_0_OFFSET UNITYSDK_OFFSET(0xBC18470)
+#define KFBPMGMFPLG___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC304540)
+#define KFBPMGMFPLG___C__DISPLAYCLASS13_0__BUILDDISPLAYOPTIONS_B__1_OFFSET UNITYSDK_OFFSET(0xC307FC0)
+#define KFBPMGMFPLG___C__DISPLAYCLASS13_0__BUILDDISPLAYOPTIONS_G__ISELIGIBLE_0_OFFSET UNITYSDK_OFFSET(0xC304A20)
 
-inline static constexpr unsigned int KFBPMGMFPLG___c__DisplayClass13_0_TypeDefinitionIndex = 83091;
+inline static constexpr unsigned int KFBPMGMFPLG___c__DisplayClass13_0_TypeDefinitionIndex = 84999;
 
 	class KFBPMGMFPLG___c__DisplayClass13_0 : public ::System::Object
 	{

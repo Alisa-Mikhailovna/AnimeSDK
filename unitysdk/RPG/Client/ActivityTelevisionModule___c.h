@@ -5,25 +5,25 @@ namespace RPG::Client { class ActivityTelevisionData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF186B0)
-#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF186E0)
-#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE___C___INITMODULERELATEDMISSIONDATA_B__38_0_OFFSET UNITYSDK_OFFSET(0xCF186F0)
+#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD8087B0)
+#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD8087E0)
+#define RPG_CLIENT_ACTIVITYTELEVISIONMODULE___C___INITMODULERELATEDMISSIONDATA_B__38_0_OFFSET UNITYSDK_OFFSET(0xD8087F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityTelevisionModule___c_TypeDefinitionIndex = 63412;
+	inline static constexpr unsigned int ActivityTelevisionModule___c_TypeDefinitionIndex = 64590;
 
 	class ActivityTelevisionModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::ActivityTelevisionData*, ::System::UInt32>** StaticGet___9__38_0()
-		{
-			return (::System::Func_2<::RPG::Client::ActivityTelevisionData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x376A0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x376A8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42580);
+		}
+
+		static ::System::Func_2<::RPG::Client::ActivityTelevisionData*, ::System::UInt32>** StaticGet___9__38_0()
+		{
+			return (::System::Func_2<::RPG::Client::ActivityTelevisionData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x42588);
 		}
 
 		static ::System::Void _cctor()

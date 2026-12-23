@@ -5,16 +5,16 @@
 namespace System { class Action; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KMFDPCOPGGC_CTOR_OFFSET UNITYSDK_OFFSET(0xBD9E510)
-#define KMFDPCOPGGC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBD9E520)
+#define KMFDPCOPGGC_CTOR_OFFSET UNITYSDK_OFFSET(0xC4A1B90)
+#define KMFDPCOPGGC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC4A1BA0)
 
-inline static constexpr unsigned int KMFDPCOPGGC_TypeDefinitionIndex = 63352;
+inline static constexpr unsigned int KMFDPCOPGGC_TypeDefinitionIndex = 64530;
 
 	class KMFDPCOPGGC : public ::System::Object
 	{
 	public:
-		::System::Action* NKHBIAGFFFC; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* GOJCJPGDBCD; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* GOJCJPGDBCD; // 0x10
+		::System::Action* NKHBIAGFFFC; // 0x18
 		::RPG::Client::SwordTrainingPerformanceType DNGFHOEACBI; // 0x20
 		::System::Void _ctor(::RPG::Client::SwordTrainingPerformanceType a1, ::System::Collections::Generic::List_1<::System::UInt32>* a2, ::System::Action* a3)
 		{

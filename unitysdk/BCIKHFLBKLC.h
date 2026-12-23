@@ -4,7 +4,7 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int BCIKHFLBKLC_TypeDefinitionIndex = 42985;
+inline static constexpr unsigned int BCIKHFLBKLC_TypeDefinitionIndex = 43631;
 
 	struct alignas(8) BCIKHFLBKLC
 	{

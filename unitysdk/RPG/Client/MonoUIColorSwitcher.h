@@ -6,13 +6,13 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_MONOUICOLORSWITCHER_CTOR_OFFSET UNITYSDK_OFFSET(0xE2CD960)
-#define RPG_CLIENT_MONOUICOLORSWITCHER_GETCOLORBYSTATE_OFFSET UNITYSDK_OFFSET(0xE2CD350)
-#define RPG_CLIENT_MONOUICOLORSWITCHER_SWITCHCOLORSTATE_OFFSET UNITYSDK_OFFSET(0xE2CD510)
+#define RPG_CLIENT_MONOUICOLORSWITCHER_CTOR_OFFSET UNITYSDK_OFFSET(0xEC827B0)
+#define RPG_CLIENT_MONOUICOLORSWITCHER_GETCOLORBYSTATE_OFFSET UNITYSDK_OFFSET(0xEC821A0)
+#define RPG_CLIENT_MONOUICOLORSWITCHER_SWITCHCOLORSTATE_OFFSET UNITYSDK_OFFSET(0xEC82360)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoUIColorSwitcher_TypeDefinitionIndex = 70927;
+	inline static constexpr unsigned int MonoUIColorSwitcher_TypeDefinitionIndex = 72131;
 
 	class MonoUIColorSwitcher : public ::UnityEngine::MonoBehaviour
 	{

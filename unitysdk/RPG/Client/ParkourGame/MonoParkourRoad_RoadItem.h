@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector2Int.h"
 namespace RPG::Client::ParkourGame { class MonoParkourItem; }
 
-#define RPG_CLIENT_PARKOURGAME_MONOPARKOURROAD_ROADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE4D10E0)
+#define RPG_CLIENT_PARKOURGAME_MONOPARKOURROAD_ROADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xEE87EA0)
 
 namespace RPG::Client::ParkourGame
 {
-	inline static constexpr unsigned int MonoParkourRoad_RoadItem_TypeDefinitionIndex = 76304;
+	inline static constexpr unsigned int MonoParkourRoad_RoadItem_TypeDefinitionIndex = 77548;
 
 	class MonoParkourRoad_RoadItem : public ::System::Object
 	{

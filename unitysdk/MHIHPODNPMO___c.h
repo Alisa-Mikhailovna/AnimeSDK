@@ -6,29 +6,29 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 
-#define MHIHPODNPMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1F7970)
-#define MHIHPODNPMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F79B0)
-#define MHIHPODNPMO___C___LISTENGUIDEHINTLEVELVAR_B__71_0_OFFSET UNITYSDK_OFFSET(0xC1F79F0)
-#define MHIHPODNPMO___C___LISTENLEVELVAR_B__61_0_OFFSET UNITYSDK_OFFSET(0xC1F79C0)
+#define MHIHPODNPMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC9803A0)
+#define MHIHPODNPMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC9803E0)
+#define MHIHPODNPMO___C___LISTENGUIDEHINTLEVELVAR_B__71_0_OFFSET UNITYSDK_OFFSET(0xC980420)
+#define MHIHPODNPMO___C___LISTENLEVELVAR_B__61_0_OFFSET UNITYSDK_OFFSET(0xC9803F0)
 
-inline static constexpr unsigned int MHIHPODNPMO___c_TypeDefinitionIndex = 79111;
+inline static constexpr unsigned int MHIHPODNPMO___c_TypeDefinitionIndex = 80356;
 
 	class MHIHPODNPMO___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_3<::MHIHPODNPMO*, ::System::Int32, ::System::String*>** StaticGet___9__61_0()
 		{
-			return (::System::Action_3<::MHIHPODNPMO*, ::System::Int32, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73400);
-		}
-
-		static ::System::Action_3<::MHIHPODNPMO*, ::System::Int32, ::System::String*>** StaticGet___9__71_0()
-		{
-			return (::System::Action_3<::MHIHPODNPMO*, ::System::Int32, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73408);
+			return (::System::Action_3<::MHIHPODNPMO*, ::System::Int32, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78660);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73410);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78668);
+		}
+
+		static ::System::Action_3<::MHIHPODNPMO*, ::System::Int32, ::System::String*>** StaticGet___9__71_0()
+		{
+			return (::System::Action_3<::MHIHPODNPMO*, ::System::Int32, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78670);
 		}
 
 		static ::System::Void _cctor()

@@ -4,10 +4,10 @@
 class IGPLBKLFLED;
 namespace System { class String; }
 
-#define NKMIDHGFCDI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D64A690)
-#define NKMIDHGFCDI___C__DISPLAYCLASS5_0__ISFILEEXIST_B__0_OFFSET UNITYSDK_OFFSET(0x1D64AD00)
+#define NKMIDHGFCDI___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E48D7C0)
+#define NKMIDHGFCDI___C__DISPLAYCLASS5_0__ISFILEEXIST_B__0_OFFSET UNITYSDK_OFFSET(0x1E48DE30)
 
-inline static constexpr unsigned int NKMIDHGFCDI___c__DisplayClass5_0_TypeDefinitionIndex = 42478;
+inline static constexpr unsigned int NKMIDHGFCDI___c__DisplayClass5_0_TypeDefinitionIndex = 43123;
 
 	class NKMIDHGFCDI___c__DisplayClass5_0 : public ::System::Object
 	{

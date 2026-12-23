@@ -3,14 +3,13 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE8C3460)
-#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_1__BUYGIFT_B__1_OFFSET UNITYSDK_OFFSET(0xE8C3470)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF279970)
+#define RPG_CLIENT_RECHARGESHOPMODULE___C__DISPLAYCLASS34_1__BUYGIFT_B__1_OFFSET UNITYSDK_OFFSET(0xF279980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RechargeShopModule___c__DisplayClass34_1_TypeDefinitionIndex = 68736;
+	inline static constexpr unsigned int RechargeShopModule___c__DisplayClass34_1_TypeDefinitionIndex = 69937;
 
-	template <typename T>
 	class RechargeShopModule___c__DisplayClass34_1 : public ::System::Object
 	{
 	public:

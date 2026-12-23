@@ -4,22 +4,23 @@
 namespace Sirenix::OdinInspector { class PropertyGroupAttribute; }
 namespace System { class String; }
 
-#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x1FF12ED0)
-#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF12E60)
-#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF12DF0)
+#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_COMBINEVALUESWITH_OFFSET UNITYSDK_OFFSET(0x20DE6960)
+#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20DE68F0)
+#define SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20DE6880)
 
 namespace Sirenix::OdinInspector
 {
-	inline static constexpr unsigned int PropertyGroupAttribute_TypeDefinitionIndex = 9981;
+	inline static constexpr unsigned int PropertyGroupAttribute_TypeDefinitionIndex = 10110;
 
 	class PropertyGroupAttribute : public ::System::Attribute
 	{
 	public:
 		::System::String* GroupID; // 0x10
 		::System::String* GroupName; // 0x18
-		::System::Single Order; // 0x20
-		::System::Boolean AnimateVisibility; // 0x24
-		::System::Boolean HideWhenChildrenAreInvisible; // 0x25
+		::System::Boolean HideWhenChildrenAreInvisible; // 0x20
+		::System::Boolean AnimateVisibility; // 0x21
+		::System::Byte _padding0[0x2];
+		::System::Single Order; // 0x24
 		::System::Void _ctor(::System::String* a1, ::System::Single a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Single))((::PBYTE)hIl2Cpp + SIRENIX_ODININSPECTOR_PROPERTYGROUPATTRIBUTE_CTOR_OFFSET))(this, a1, a2);

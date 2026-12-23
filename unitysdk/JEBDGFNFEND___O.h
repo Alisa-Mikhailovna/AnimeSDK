@@ -3,14 +3,14 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-inline static constexpr unsigned int JEBDGFNFEND___O_TypeDefinitionIndex = 24637;
+inline static constexpr unsigned int JEBDGFNFEND___O_TypeDefinitionIndex = 25287;
 
 	class JEBDGFNFEND___O : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet__0___FromJson()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x29F70);
+			return (::System::Object**)UnitySDK::FromName("", "<>O")->GetStaticField(0x2FD90);
 		}
 
 	};

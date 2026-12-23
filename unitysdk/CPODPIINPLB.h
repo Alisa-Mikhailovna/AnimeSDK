@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define CPODPIINPLB_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F1D90)
-#define CPODPIINPLB_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xE8F1CB0)
+#define CPODPIINPLB_CTOR_OFFSET UNITYSDK_OFFSET(0xF30F0E0)
+#define CPODPIINPLB_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0xF30F000)
 
-inline static constexpr unsigned int CPODPIINPLB_TypeDefinitionIndex = 84427;
+inline static constexpr unsigned int CPODPIINPLB_TypeDefinitionIndex = 87099;
 
 	class CPODPIINPLB : public ::System::Object
 	{

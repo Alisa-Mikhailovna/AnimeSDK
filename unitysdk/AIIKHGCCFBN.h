@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define AIIKHGCCFBN_CLEAR_OFFSET UNITYSDK_OFFSET(0xF166840)
-#define AIIKHGCCFBN_CTOR_OFFSET UNITYSDK_OFFSET(0xF1668A0)
+#define AIIKHGCCFBN_CLEAR_OFFSET UNITYSDK_OFFSET(0x12A2D9B0)
+#define AIIKHGCCFBN_CTOR_OFFSET UNITYSDK_OFFSET(0x12A2DA10)
 
-inline static constexpr unsigned int AIIKHGCCFBN_TypeDefinitionIndex = 54664;
+inline static constexpr unsigned int AIIKHGCCFBN_TypeDefinitionIndex = 55793;
 
 	class AIIKHGCCFBN : public ::System::Object
 	{

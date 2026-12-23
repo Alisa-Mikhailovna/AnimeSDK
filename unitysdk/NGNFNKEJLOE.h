@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class FinishFirstPerformance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGNFNKEJLOE_CTOR_OFFSET UNITYSDK_OFFSET(0xC48D1D0)
-#define NGNFNKEJLOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC48D1E0)
-#define NGNFNKEJLOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC48D220)
-#define NGNFNKEJLOE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC48D2D0)
-#define NGNFNKEJLOE_TICK_OFFSET UNITYSDK_OFFSET(0xC48D320)
+#define NGNFNKEJLOE_CTOR_OFFSET UNITYSDK_OFFSET(0xCC36060)
+#define NGNFNKEJLOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCC36070)
+#define NGNFNKEJLOE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC360B0)
+#define NGNFNKEJLOE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCC36160)
+#define NGNFNKEJLOE_TICK_OFFSET UNITYSDK_OFFSET(0xCC361B0)
 
-inline static constexpr unsigned int NGNFNKEJLOE_TypeDefinitionIndex = 60248;
+inline static constexpr unsigned int NGNFNKEJLOE_TypeDefinitionIndex = 61384;
 
 	class NGNFNKEJLOE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::FinishFirstPerformance* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::FinishFirstPerformance* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::FinishFirstPerformance* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::FinishFirstPerformance*))((::PBYTE)hIl2Cpp + NGNFNKEJLOE_CTOR_OFFSET))(this, a1, a2);

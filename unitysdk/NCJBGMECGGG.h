@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class InfiniteWaveSkipTo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NCJBGMECGGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC398BB0)
-#define NCJBGMECGGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC398BE0)
+#define NCJBGMECGGG_CTOR_OFFSET UNITYSDK_OFFSET(0xCB825C0)
+#define NCJBGMECGGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB825F0)
 
-inline static constexpr unsigned int NCJBGMECGGG_TypeDefinitionIndex = 56294;
+inline static constexpr unsigned int NCJBGMECGGG_TypeDefinitionIndex = 57423;
 
 	class NCJBGMECGGG
 	{

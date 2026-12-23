@@ -7,24 +7,24 @@ namespace MiHoYo::SDK { class AccountPlatNative_HoYoSDKPluginUICallback; }
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AccountPlatNative___O_TypeDefinitionIndex = 47121;
+	inline static constexpr unsigned int AccountPlatNative___O_TypeDefinitionIndex = 47950;
 
 	class AccountPlatNative___O : public ::System::Object
 	{
 	public:
-		static ::MiHoYo::SDK::AccountPlatNative_HoYoSDKNativeCallback** StaticGet__2___HoYoSDKInternalCallback()
+		static ::MiHoYo::SDK::AccountPlatNative_HoYoSDKPluginUICallback** StaticGet__1___HoYoSDKInternalPluginUICallback()
 		{
-			return (::MiHoYo::SDK::AccountPlatNative_HoYoSDKNativeCallback**)UnitySDK::FromName("MiHoYo.SDK", "<>O")->GetStaticField(0x170C0);
+			return (::MiHoYo::SDK::AccountPlatNative_HoYoSDKPluginUICallback**)UnitySDK::FromName("MiHoYo.SDK", "<>O")->GetStaticField(0x64B00);
 		}
 
 		static ::MiHoYo::SDK::AccountPlatNative_HoYoSDKNotification** StaticGet__0___HoYoSDKInternalNotification()
 		{
-			return (::MiHoYo::SDK::AccountPlatNative_HoYoSDKNotification**)UnitySDK::FromName("MiHoYo.SDK", "<>O")->GetStaticField(0x170C8);
+			return (::MiHoYo::SDK::AccountPlatNative_HoYoSDKNotification**)UnitySDK::FromName("MiHoYo.SDK", "<>O")->GetStaticField(0x64B08);
 		}
 
-		static ::MiHoYo::SDK::AccountPlatNative_HoYoSDKPluginUICallback** StaticGet__1___HoYoSDKInternalPluginUICallback()
+		static ::MiHoYo::SDK::AccountPlatNative_HoYoSDKNativeCallback** StaticGet__2___HoYoSDKInternalCallback()
 		{
-			return (::MiHoYo::SDK::AccountPlatNative_HoYoSDKPluginUICallback**)UnitySDK::FromName("MiHoYo.SDK", "<>O")->GetStaticField(0x170D0);
+			return (::MiHoYo::SDK::AccountPlatNative_HoYoSDKNativeCallback**)UnitySDK::FromName("MiHoYo.SDK", "<>O")->GetStaticField(0x64B10);
 		}
 
 	};

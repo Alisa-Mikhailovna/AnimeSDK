@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int aiPropertyData_TypeDefinitionIndex = 46850;
+	inline static constexpr unsigned int aiPropertyData_TypeDefinitionIndex = 47678;
 
 	struct alignas(4) aiPropertyData
 	{

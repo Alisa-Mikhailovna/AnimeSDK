@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvTriggerEffectList; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPJECIMAFGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC083290)
-#define LPJECIMAFGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0832C0)
+#define LPJECIMAFGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7F23C0)
+#define LPJECIMAFGM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7F23F0)
 
-inline static constexpr unsigned int LPJECIMAFGM_TypeDefinitionIndex = 53624;
+inline static constexpr unsigned int LPJECIMAFGM_TypeDefinitionIndex = 54737;
 
 	class LPJECIMAFGM
 	{

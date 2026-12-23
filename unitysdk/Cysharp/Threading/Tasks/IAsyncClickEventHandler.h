@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int IAsyncClickEventHandler_TypeDefinitionIndex = 39401;
+	inline static constexpr unsigned int IAsyncClickEventHandler_TypeDefinitionIndex = 40060;
 
 	class IAsyncClickEventHandler
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityIdleLive
 {
-	inline static constexpr unsigned int FailGuide_TypeDefinitionIndex = 77707;
+	inline static constexpr unsigned int FailGuide_TypeDefinitionIndex = 78951;
 
 	class FailGuide
 	{

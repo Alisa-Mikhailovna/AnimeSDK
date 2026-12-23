@@ -16,29 +16,29 @@ namespace RPG::Client::LittleGame::ComicDessert { template <typename T1, typenam
 namespace RPG::Client::LittleGame::ComicDessert { template <typename T> class ISourceAnchorCandidateProvider_1; }
 namespace RPG::Client::LittleGame::ComicDessert { template <typename T> class ITransportEmitPrecondition_1; }
 
-#define FBEOIDJHJMG_CTOR_OFFSET UNITYSDK_OFFSET(0x165ADC00)
-#define FBEOIDJHJMG_GET_PRECONDITION_OFFSET UNITYSDK_OFFSET(0x165ADC80)
-#define FBEOIDJHJMG_GET_SOURCECANDIDATEPROVIDER_OFFSET UNITYSDK_OFFSET(0x165ADC40)
-#define FBEOIDJHJMG_GET_SOURCESELECTOR_OFFSET UNITYSDK_OFFSET(0x165ADC50)
-#define FBEOIDJHJMG_GET_TARGETCANDIDATEPROVIDER_OFFSET UNITYSDK_OFFSET(0x165ADC60)
-#define FBEOIDJHJMG_GET_TARGETSELECTOR_OFFSET UNITYSDK_OFFSET(0x165ADC70)
-#define FBEOIDJHJMG_GHJDJJOKEPE_OFFSET UNITYSDK_OFFSET(0x165AE520)
-#define FBEOIDJHJMG_NFKMMJMFANC_OFFSET UNITYSDK_OFFSET(0x165AE570)
-#define FBEOIDJHJMG_TRYBUILDPLAN_OFFSET UNITYSDK_OFFSET(0x165ADC90)
+#define FBEOIDJHJMG_CTOR_OFFSET UNITYSDK_OFFSET(0x170CAE10)
+#define FBEOIDJHJMG_GET_PRECONDITION_OFFSET UNITYSDK_OFFSET(0x170CAE90)
+#define FBEOIDJHJMG_GET_SOURCECANDIDATEPROVIDER_OFFSET UNITYSDK_OFFSET(0x170CAE50)
+#define FBEOIDJHJMG_GET_SOURCESELECTOR_OFFSET UNITYSDK_OFFSET(0x170CAE60)
+#define FBEOIDJHJMG_GET_TARGETCANDIDATEPROVIDER_OFFSET UNITYSDK_OFFSET(0x170CAE70)
+#define FBEOIDJHJMG_GET_TARGETSELECTOR_OFFSET UNITYSDK_OFFSET(0x170CAE80)
+#define FBEOIDJHJMG_GHJDJJOKEPE_OFFSET UNITYSDK_OFFSET(0x170CB730)
+#define FBEOIDJHJMG_NFKMMJMFANC_OFFSET UNITYSDK_OFFSET(0x170CB780)
+#define FBEOIDJHJMG_TRYBUILDPLAN_OFFSET UNITYSDK_OFFSET(0x170CAEA0)
 
-inline static constexpr unsigned int FBEOIDJHJMG_TypeDefinitionIndex = 80064;
+inline static constexpr unsigned int FBEOIDJHJMG_TypeDefinitionIndex = 81645;
 
 	class FBEOIDJHJMG : public ::System::Object
 	{
 	public:
 		::LPHINGPIEAJ* EDADPGAAKNI; // 0x10
-		::BBPBANMMLMF* GMOJMIHGJHL; // 0x18
+		::RPG::Client::LittleGame::ComicDessert::ISourceAnchorCandidateProvider_1<::KBPCJPHHOPC*>* _SourceCandidateProvider_k__BackingField; // 0x18
 		::HLJNBBHKKMI* PDENFEFCAGN; // 0x20
-		::RPG::Client::LittleGame::ComicDessert::ITransportEmitPrecondition_1<::EAGPPDDBBIM*>* _Precondition_k__BackingField; // 0x28
-		::RPG::Client::LittleGame::ComicDessert::ITargetAnchorSelector_2<::JKOOAIOBGHP*, ::EAGPPDDBBIM*>* _TargetSelector_k__BackingField; // 0x30
-		::RPG::Client::LittleGame::ComicDessert::ISourceAnchorCandidateProvider_1<::KBPCJPHHOPC*>* _SourceCandidateProvider_k__BackingField; // 0x38
-		::RPG::Client::LittleGame::ComicDessert::ISourceAnchorSelector_2<::KBPCJPHHOPC*, ::FEFLMKBBDLO*>* _SourceSelector_k__BackingField; // 0x40
-		::RPG::Client::LittleGame::ComicDessert::ITargetAnchorCandidateProvider_2<::FEFLMKBBDLO*, ::JKOOAIOBGHP*>* _TargetCandidateProvider_k__BackingField; // 0x48
+		::RPG::Client::LittleGame::ComicDessert::ITargetAnchorSelector_2<::JKOOAIOBGHP*, ::EAGPPDDBBIM*>* _TargetSelector_k__BackingField; // 0x28
+		::RPG::Client::LittleGame::ComicDessert::ISourceAnchorSelector_2<::KBPCJPHHOPC*, ::FEFLMKBBDLO*>* _SourceSelector_k__BackingField; // 0x30
+		::RPG::Client::LittleGame::ComicDessert::ITargetAnchorCandidateProvider_2<::FEFLMKBBDLO*, ::JKOOAIOBGHP*>* _TargetCandidateProvider_k__BackingField; // 0x38
+		::BBPBANMMLMF* GMOJMIHGJHL; // 0x40
+		::RPG::Client::LittleGame::ComicDessert::ITransportEmitPrecondition_1<::EAGPPDDBBIM*>* _Precondition_k__BackingField; // 0x48
 		::System::Void _ctor(::HLJNBBHKKMI* a1, ::LPHINGPIEAJ* a2, ::RPG::Client::LittleGame::ComicDessert::ISourceAnchorCandidateProvider_1<::KBPCJPHHOPC*>* a3, ::RPG::Client::LittleGame::ComicDessert::ISourceAnchorSelector_2<::KBPCJPHHOPC*, ::FEFLMKBBDLO*>* a4, ::RPG::Client::LittleGame::ComicDessert::ITargetAnchorCandidateProvider_2<::FEFLMKBBDLO*, ::JKOOAIOBGHP*>* a5, ::RPG::Client::LittleGame::ComicDessert::ITargetAnchorSelector_2<::JKOOAIOBGHP*, ::EAGPPDDBBIM*>* a6, ::RPG::Client::LittleGame::ComicDessert::ITransportEmitPrecondition_1<::EAGPPDDBBIM*>* a7, ::BBPBANMMLMF* a8)
 		{
 			return ((::System::Void(*)(::PVOID, ::HLJNBBHKKMI*, ::LPHINGPIEAJ*, ::RPG::Client::LittleGame::ComicDessert::ISourceAnchorCandidateProvider_1<::KBPCJPHHOPC*>*, ::RPG::Client::LittleGame::ComicDessert::ISourceAnchorSelector_2<::KBPCJPHHOPC*, ::FEFLMKBBDLO*>*, ::RPG::Client::LittleGame::ComicDessert::ITargetAnchorCandidateProvider_2<::FEFLMKBBDLO*, ::JKOOAIOBGHP*>*, ::RPG::Client::LittleGame::ComicDessert::ITargetAnchorSelector_2<::JKOOAIOBGHP*, ::EAGPPDDBBIM*>*, ::RPG::Client::LittleGame::ComicDessert::ITransportEmitPrecondition_1<::EAGPPDDBBIM*>*, ::BBPBANMMLMF*))((::PBYTE)hIl2Cpp + FBEOIDJHJMG_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7, a8);

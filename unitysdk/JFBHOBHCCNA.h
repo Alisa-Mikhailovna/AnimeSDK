@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JFBHOBHCCNA_CTOR_OFFSET UNITYSDK_OFFSET(0xB98F250)
+#define JFBHOBHCCNA_CTOR_OFFSET UNITYSDK_OFFSET(0xC072E60)
 
-inline static constexpr unsigned int JFBHOBHCCNA_TypeDefinitionIndex = 80168;
+inline static constexpr unsigned int JFBHOBHCCNA_TypeDefinitionIndex = 81749;
 
 	class JFBHOBHCCNA : public ::System::Object
 	{

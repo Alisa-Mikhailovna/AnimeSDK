@@ -3,14 +3,14 @@
 namespace Spine { class Attachment; }
 namespace System { class String; }
 
-#define SPINE_SKIN_SKINENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x3E793D0)
-#define SPINE_SKIN_SKINENTRY_GET_ATTACHMENT_OFFSET UNITYSDK_OFFSET(0x94D0)
+#define SPINE_SKIN_SKINENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x3EC7150)
+#define SPINE_SKIN_SKINENTRY_GET_ATTACHMENT_OFFSET UNITYSDK_OFFSET(0x9AD0)
 #define SPINE_SKIN_SKINENTRY_GET_NAME_OFFSET UNITYSDK_OFFSET(0x1D40)
-#define SPINE_SKIN_SKINENTRY_GET_SLOTINDEX_OFFSET UNITYSDK_OFFSET(0xE600)
+#define SPINE_SKIN_SKINENTRY_GET_SLOTINDEX_OFFSET UNITYSDK_OFFSET(0xEC20)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Skin_SkinEntry_TypeDefinitionIndex = 40626;
+	inline static constexpr unsigned int Skin_SkinEntry_TypeDefinitionIndex = 41285;
 
 	struct alignas(8) Skin_SkinEntry
 	{

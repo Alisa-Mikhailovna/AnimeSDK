@@ -3,7 +3,7 @@
 
 namespace RPG::Expression
 {
-	inline static constexpr unsigned int OpCode_TypeDefinitionIndex = 10372;
+	inline static constexpr unsigned int OpCode_TypeDefinitionIndex = 10663;
 
 	enum class OpCode : ::System::Byte
 	{

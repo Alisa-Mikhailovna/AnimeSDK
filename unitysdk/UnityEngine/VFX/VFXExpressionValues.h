@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine::VFX { class VFXExpressionValues; }
 
-#define UNITYENGINE_VFX_VFXEXPRESSIONVALUES_CREATEEXPRESSIONVALUESWRAPPER_OFFSET UNITYSDK_OFFSET(0x2081B0E0)
-#define UNITYENGINE_VFX_VFXEXPRESSIONVALUES_CTOR_OFFSET UNITYSDK_OFFSET(0x2081B0D0)
+#define UNITYENGINE_VFX_VFXEXPRESSIONVALUES_CREATEEXPRESSIONVALUESWRAPPER_OFFSET UNITYSDK_OFFSET(0x21711CC0)
+#define UNITYENGINE_VFX_VFXEXPRESSIONVALUES_CTOR_OFFSET UNITYSDK_OFFSET(0x21711CB0)
 
 namespace UnityEngine::VFX
 {
-	inline static constexpr unsigned int VFXExpressionValues_TypeDefinitionIndex = 6047;
+	inline static constexpr unsigned int VFXExpressionValues_TypeDefinitionIndex = 6060;
 
 	class VFXExpressionValues : public ::System::Object
 	{

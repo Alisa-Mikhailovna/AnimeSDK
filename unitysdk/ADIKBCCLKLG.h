@@ -8,26 +8,25 @@ namespace RPG::Client { class UIController; }
 namespace RPG::GameCore { class ShowEnvBuffDialog; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADIKBCCLKLG_CTOR_OFFSET UNITYSDK_OFFSET(0xB7A5590)
-#define ADIKBCCLKLG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB7A6000)
-#define ADIKBCCLKLG_DOKOMMCBAIH_OFFSET UNITYSDK_OFFSET(0xB7A6400)
-#define ADIKBCCLKLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7A5620)
-#define ADIKBCCLKLG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB7A5FB0)
-#define ADIKBCCLKLG_TICK_OFFSET UNITYSDK_OFFSET(0xB7A60D0)
+#define ADIKBCCLKLG_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF34B0)
+#define ADIKBCCLKLG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBAF3F10)
+#define ADIKBCCLKLG_DOKOMMCBAIH_OFFSET UNITYSDK_OFFSET(0xBAF4310)
+#define ADIKBCCLKLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAF3540)
+#define ADIKBCCLKLG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBAF3EC0)
+#define ADIKBCCLKLG_TICK_OFFSET UNITYSDK_OFFSET(0xBAF3FE0)
 
-inline static constexpr unsigned int ADIKBCCLKLG_TypeDefinitionIndex = 59906;
+inline static constexpr unsigned int ADIKBCCLKLG_TypeDefinitionIndex = 61042;
 
 	class ADIKBCCLKLG : public ::GELIALJDFBL
 	{
 	public:
 		::KFELGAIGHAP* CKMKMCAOLOG; // 0x18
-		::RPG::Client::UIController* CPIIOIPAAKK; // 0x20
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x28
-		::RPG::GameCore::ShowEnvBuffDialog* OFKGLJOAMLD; // 0x30
-		::Il2CppArray<::RPG::GameCore::FixPoint>* NJIDIFMBIOC; // 0x38
-		::System::Boolean PAIHBMIGDIO; // 0x40
-		::System::Byte _padding0[0x7];
-		::RPG::Client::TextID GGEAIODCDFK; // 0x48
+		::RPG::GameCore::ShowEnvBuffDialog* OFKGLJOAMLD; // 0x20
+		::Il2CppArray<::RPG::GameCore::FixPoint>* NJIDIFMBIOC; // 0x28
+		::RPG::Client::UIController* CPIIOIPAAKK; // 0x30
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
+		::RPG::Client::TextID GGEAIODCDFK; // 0x40
+		::System::Boolean PAIHBMIGDIO; // 0x50
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowEnvBuffDialog* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowEnvBuffDialog*))((::PBYTE)hIl2Cpp + ADIKBCCLKLG_CTOR_OFFSET))(this, a1, a2);

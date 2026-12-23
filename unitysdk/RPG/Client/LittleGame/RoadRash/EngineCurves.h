@@ -4,7 +4,7 @@ namespace UnityEngine { class AnimationCurve; }
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int EngineCurves_TypeDefinitionIndex = 43890;
+	inline static constexpr unsigned int EngineCurves_TypeDefinitionIndex = 44548;
 
 	struct alignas(8) EngineCurves
 	{

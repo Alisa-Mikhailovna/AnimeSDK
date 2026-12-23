@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueChestGroupType_TypeDefinitionIndex = 10622;
+	inline static constexpr unsigned int RogueChestGroupType_TypeDefinitionIndex = 10913;
 
 	enum class RogueChestGroupType : ::System::Int32
 	{

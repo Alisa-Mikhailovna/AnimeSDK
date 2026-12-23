@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TurnBasedModifierEvent_TypeDefinitionIndex = 18400;
+	inline static constexpr unsigned int TurnBasedModifierEvent_TypeDefinitionIndex = 19020;
 
 	enum class TurnBasedModifierEvent : ::System::Int32
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class HideSkillDisplayInfo; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIDESKILLDISPLAYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97D050)
-#define RPG_GAMECORE_HIDESKILLDISPLAYINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E97D060)
-#define RPG_GAMECORE_HIDESKILLDISPLAYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97D020)
+#define RPG_GAMECORE_HIDESKILLDISPLAYINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F856A80)
+#define RPG_GAMECORE_HIDESKILLDISPLAYINFO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F856A90)
+#define RPG_GAMECORE_HIDESKILLDISPLAYINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F856A50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HideSkillDisplayInfo_TypeDefinitionIndex = 23244;
+	inline static constexpr unsigned int HideSkillDisplayInfo_TypeDefinitionIndex = 23892;
 
 	class HideSkillDisplayInfo : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class BPGMFAKEGDD;
 
-#define IGCOOMGCLCI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3BB60)
+#define IGCOOMGCLCI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB1460)
 
-inline static constexpr unsigned int IGCOOMGCLCI_TypeDefinitionIndex = 44203;
+inline static constexpr unsigned int IGCOOMGCLCI_TypeDefinitionIndex = 44861;
 
 	class IGCOOMGCLCI : public ::System::Object
 	{

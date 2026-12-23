@@ -7,12 +7,12 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_SCEPTER_CTOR_OFFSET UNITYSDK_OFFSET(0xF04D480)
-#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_SCEPTER_DEEPCLONE_OFFSET UNITYSDK_OFFSET(0xF04D040)
+#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_SCEPTER_CTOR_OFFSET UNITYSDK_OFFSET(0xFA466A0)
+#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_SCEPTER_DEEPCLONE_OFFSET UNITYSDK_OFFSET(0xFA46260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleRogueMagicData_Scepter_TypeDefinitionIndex = 57530;
+	inline static constexpr unsigned int BattleRogueMagicData_Scepter_TypeDefinitionIndex = 58661;
 
 	class BattleRogueMagicData_Scepter : public ::System::Object
 	{

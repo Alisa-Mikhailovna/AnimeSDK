@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int StreamingItemData_StreamingItemDataFlag_TypeDefinitionIndex = 76062;
+	inline static constexpr unsigned int StreamingItemData_StreamingItemDataFlag_TypeDefinitionIndex = 77294;
 
 	enum class StreamingItemData_StreamingItemDataFlag : ::System::Int32
 	{
@@ -15,5 +15,6 @@ namespace RPG::Client::OpenWorld
 		BitIsFastFading = 6,
 		IsFilterByVolume = 7,
 		BitNotLoadForPVS = 8,
+		BitBypassPVS = 9,
 	};
 }

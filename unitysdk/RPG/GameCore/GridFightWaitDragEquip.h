@@ -6,13 +6,13 @@ namespace RPG::GameCore { class GridFightDragOpEquipSelector; }
 namespace RPG::GameCore { class GridFightDragOpRoleSelector; }
 namespace RPG::GameCore { class GridFightWaitDragEquip; }
 
-#define RPG_GAMECORE_GRIDFIGHTWAITDRAGEQUIP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E95D4A0)
-#define RPG_GAMECORE_GRIDFIGHTWAITDRAGEQUIP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E95D4B0)
-#define RPG_GAMECORE_GRIDFIGHTWAITDRAGEQUIP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E95D470)
+#define RPG_GAMECORE_GRIDFIGHTWAITDRAGEQUIP_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8370E0)
+#define RPG_GAMECORE_GRIDFIGHTWAITDRAGEQUIP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F8370F0)
+#define RPG_GAMECORE_GRIDFIGHTWAITDRAGEQUIP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8370B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightWaitDragEquip_TypeDefinitionIndex = 20291;
+	inline static constexpr unsigned int GridFightWaitDragEquip_TypeDefinitionIndex = 20938;
 
 	class GridFightWaitDragEquip : public ::RPG::GameCore::TaskConfig
 	{

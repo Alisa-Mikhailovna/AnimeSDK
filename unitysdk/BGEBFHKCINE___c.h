@@ -4,18 +4,18 @@
 class BGEBFHKCINE;
 namespace System { class Object; }
 
-#define BGEBFHKCINE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFF1DB0)
-#define BGEBFHKCINE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFF1DF0)
-#define BGEBFHKCINE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1EFF1E00)
+#define BGEBFHKCINE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE9B070)
+#define BGEBFHKCINE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE9B0B0)
+#define BGEBFHKCINE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FE9B0C0)
 
-inline static constexpr unsigned int BGEBFHKCINE___c_TypeDefinitionIndex = 27957;
+inline static constexpr unsigned int BGEBFHKCINE___c_TypeDefinitionIndex = 28675;
 
 	class BGEBFHKCINE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44270);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F310);
 		}
 
 		static ::System::Void _cctor()

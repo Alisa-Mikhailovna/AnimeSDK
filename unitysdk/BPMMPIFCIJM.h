@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BPMMPIFCIJM_CTOR_OFFSET UNITYSDK_OFFSET(0xCB4BE90)
-#define BPMMPIFCIJM_TOSTRING_OFFSET UNITYSDK_OFFSET(0xCB4BDE0)
+#define BPMMPIFCIJM_CTOR_OFFSET UNITYSDK_OFFSET(0xD1637E0)
+#define BPMMPIFCIJM_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD163730)
 
-inline static constexpr unsigned int BPMMPIFCIJM_TypeDefinitionIndex = 53115;
+inline static constexpr unsigned int BPMMPIFCIJM_TypeDefinitionIndex = 54227;
 
 	class BPMMPIFCIJM : public ::System::Object
 	{

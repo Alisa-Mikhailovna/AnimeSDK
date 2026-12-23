@@ -4,7 +4,7 @@
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int VersionInfo_TypeDefinitionIndex = 38909;
+	inline static constexpr unsigned int VersionInfo_TypeDefinitionIndex = 39568;
 
 	class VersionInfo : public ::System::Object
 	{

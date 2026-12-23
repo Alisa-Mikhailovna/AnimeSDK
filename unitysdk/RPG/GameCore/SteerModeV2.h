@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SteerModeV2_TypeDefinitionIndex = 25068;
+	inline static constexpr unsigned int SteerModeV2_TypeDefinitionIndex = 25724;
 
 	enum class SteerModeV2 : ::System::Int32
 	{

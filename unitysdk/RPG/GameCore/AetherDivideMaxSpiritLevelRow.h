@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AetherDivideMaxSpiritLevelRow; }
 
-#define RPG_GAMECORE_AETHERDIVIDEMAXSPIRITLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5E4390)
-#define RPG_GAMECORE_AETHERDIVIDEMAXSPIRITLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5E4270)
+#define RPG_GAMECORE_AETHERDIVIDEMAXSPIRITLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4900F0)
+#define RPG_GAMECORE_AETHERDIVIDEMAXSPIRITLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F48FFD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherDivideMaxSpiritLevelRow_TypeDefinitionIndex = 10954;
+	inline static constexpr unsigned int AetherDivideMaxSpiritLevelRow_TypeDefinitionIndex = 11246;
 
 	class AetherDivideMaxSpiritLevelRow : public ::System::Object
 	{

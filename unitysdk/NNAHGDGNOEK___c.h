@@ -4,18 +4,18 @@
 class NNAHGDGNOEK;
 namespace System { class Object; }
 
-#define NNAHGDGNOEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0709A0)
-#define NNAHGDGNOEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0709E0)
-#define NNAHGDGNOEK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F0709F0)
+#define NNAHGDGNOEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF34630)
+#define NNAHGDGNOEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF34670)
+#define NNAHGDGNOEK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF34680)
 
-inline static constexpr unsigned int NNAHGDGNOEK___c_TypeDefinitionIndex = 35856;
+inline static constexpr unsigned int NNAHGDGNOEK___c_TypeDefinitionIndex = 36614;
 
 	class NNAHGDGNOEK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71DB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5B280);
 		}
 
 		static ::System::Void _cctor()

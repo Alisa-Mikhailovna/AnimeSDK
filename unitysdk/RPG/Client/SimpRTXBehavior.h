@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/TABehaviorBase.h"
 
-#define RPG_CLIENT_SIMPRTXBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xEB33C00)
+#define RPG_CLIENT_SIMPRTXBEHAVIOR_CTOR_OFFSET UNITYSDK_OFFSET(0xF4EDD00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpRTXBehavior_TypeDefinitionIndex = 72150;
+	inline static constexpr unsigned int SimpRTXBehavior_TypeDefinitionIndex = 73363;
 
 	class SimpRTXBehavior : public ::RPG::Client::TABehaviorBase
 	{

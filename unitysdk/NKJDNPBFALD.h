@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NKJDNPBFALD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB2F980)
+#define NKJDNPBFALD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E982340)
 
-inline static constexpr unsigned int NKJDNPBFALD_TypeDefinitionIndex = 43158;
+inline static constexpr unsigned int NKJDNPBFALD_TypeDefinitionIndex = 43806;
 
 	class NKJDNPBFALD : public ::System::Object
 	{

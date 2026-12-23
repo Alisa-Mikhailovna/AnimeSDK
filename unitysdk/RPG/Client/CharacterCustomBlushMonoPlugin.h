@@ -4,11 +4,11 @@ namespace RPG::Client { class BlushLockedTransformEntry; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_CHARACTERCUSTOMBLUSHMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD32D010)
+#define RPG_CLIENT_CHARACTERCUSTOMBLUSHMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xDC64760)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CharacterCustomBlushMonoPlugin_TypeDefinitionIndex = 72229;
+	inline static constexpr unsigned int CharacterCustomBlushMonoPlugin_TypeDefinitionIndex = 73442;
 
 	class CharacterCustomBlushMonoPlugin
 	{

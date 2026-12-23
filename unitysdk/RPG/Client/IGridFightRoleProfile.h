@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IGridFightRoleProfile_TypeDefinitionIndex = 66891;
+	inline static constexpr unsigned int IGridFightRoleProfile_TypeDefinitionIndex = 68084;
 
 	class IGridFightRoleProfile
 	{

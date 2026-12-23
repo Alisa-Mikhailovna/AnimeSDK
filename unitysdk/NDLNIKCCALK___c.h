@@ -4,18 +4,18 @@
 class NDLNIKCCALK;
 namespace System { class Object; }
 
-#define NDLNIKCCALK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE2D1B0)
-#define NDLNIKCCALK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE2D1F0)
-#define NDLNIKCCALK___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1FE2D200)
+#define NDLNIKCCALK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D13D40)
+#define NDLNIKCCALK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D13D80)
+#define NDLNIKCCALK___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20D13D90)
 
-inline static constexpr unsigned int NDLNIKCCALK___c_TypeDefinitionIndex = 30499;
+inline static constexpr unsigned int NDLNIKCCALK___c_TypeDefinitionIndex = 31257;
 
 	class NDLNIKCCALK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68910);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x488C0);
 		}
 
 		static ::System::Void _cctor()

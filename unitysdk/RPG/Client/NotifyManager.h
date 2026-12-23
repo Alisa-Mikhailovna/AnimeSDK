@@ -14,146 +14,146 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_NOTIFYMANAGER_ADDALWAYSRSPHANDLER_OFFSET UNITYSDK_OFFSET(0xE46E1E0)
-#define RPG_CLIENT_NOTIFYMANAGER_ADDNOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xE46C8E0)
-#define RPG_CLIENT_NOTIFYMANAGER_ADDRSPHANDLER_OFFSET UNITYSDK_OFFSET(0xE46DF40)
-#define RPG_CLIENT_NOTIFYMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0xE46E620)
-#define RPG_CLIENT_NOTIFYMANAGER_CLEARLUALISTENCOUNT_OFFSET UNITYSDK_OFFSET(0xE46D4C0)
-#define RPG_CLIENT_NOTIFYMANAGER_DESTROY_OFFSET UNITYSDK_OFFSET(0xE46BA50)
-#define RPG_CLIENT_NOTIFYMANAGER_GET_ISDESTROYED_OFFSET UNITYSDK_OFFSET(0xE46B600)
-#define RPG_CLIENT_NOTIFYMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xE46B620)
-#define RPG_CLIENT_NOTIFYMANAGER_NOTIFYPACKET_OFFSET UNITYSDK_OFFSET(0xE46D660)
-#define RPG_CLIENT_NOTIFYMANAGER_NOTIFYTOLUA_OFFSET UNITYSDK_OFFSET(0xE46C640)
-#define RPG_CLIENT_NOTIFYMANAGER_NOTIFY_1_OFFSET UNITYSDK_OFFSET(0xE46D5B0)
-#define RPG_CLIENT_NOTIFYMANAGER_NOTIFY_OFFSET UNITYSDK_OFFSET(0xE45E430)
-#define RPG_CLIENT_NOTIFYMANAGER_ONADDLUANOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xE46CE90)
-#define RPG_CLIENT_NOTIFYMANAGER_ONADDLUAPACKETHANDLER_OFFSET UNITYSDK_OFFSET(0xE46D180)
-#define RPG_CLIENT_NOTIFYMANAGER_ONREMOVELUANOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xE46D000)
-#define RPG_CLIENT_NOTIFYMANAGER_ONREMOVELUAPACKETHANDLER_OFFSET UNITYSDK_OFFSET(0xE46D340)
-#define RPG_CLIENT_NOTIFYMANAGER_REMOVEALWAYSRSPHANDLER_OFFSET UNITYSDK_OFFSET(0xE46E550)
-#define RPG_CLIENT_NOTIFYMANAGER_REMOVEHANDLERS_OFFSET UNITYSDK_OFFSET(0xE46BAE0)
-#define RPG_CLIENT_NOTIFYMANAGER_REMOVENOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xE46CBB0)
-#define RPG_CLIENT_NOTIFYMANAGER_REMOVERSPHANDLER_OFFSET UNITYSDK_OFFSET(0xE46E3B0)
-#define RPG_CLIENT_NOTIFYMANAGER_SET_ISDESTROYED_OFFSET UNITYSDK_OFFSET(0xE46B610)
-#define RPG_CLIENT_NOTIFYMANAGER__GETHANDLERHASHCODE_OFFSET UNITYSDK_OFFSET(0xE46CE10)
-#define RPG_CLIENT_NOTIFYMANAGER__ISPENDINGTOREMOVE_OFFSET UNITYSDK_OFFSET(0xE46C390)
-#define RPG_CLIENT_NOTIFYMANAGER__NOTIFYRSPGROUPLUA_OFFSET UNITYSDK_OFFSET(0xE46DBE0)
-#define RPG_CLIENT_NOTIFYMANAGER__NOTIFYRSPGROUP_OFFSET UNITYSDK_OFFSET(0xE46DA40)
-#define RPG_CLIENT_NOTIFYMANAGER__PROCESSPENDINGNOTIFYHANDLERS_OFFSET UNITYSDK_OFFSET(0xE46C4A0)
-#define RPG_CLIENT_NOTIFYMANAGER__PROCESSPENDINGRSPHANDLERS_OFFSET UNITYSDK_OFFSET(0xE46DE30)
-#define RPG_CLIENT_NOTIFYMANAGER__REMOVENOTIFYHANDLERS_OFFSET UNITYSDK_OFFSET(0xE46BB40)
-#define RPG_CLIENT_NOTIFYMANAGER__REMOVERSPHANDLERS_OFFSET UNITYSDK_OFFSET(0xE46C000)
+#define RPG_CLIENT_NOTIFYMANAGER_ADDALWAYSRSPHANDLER_OFFSET UNITYSDK_OFFSET(0xEE248A0)
+#define RPG_CLIENT_NOTIFYMANAGER_ADDNOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xEE22F80)
+#define RPG_CLIENT_NOTIFYMANAGER_ADDRSPHANDLER_OFFSET UNITYSDK_OFFSET(0xEE24600)
+#define RPG_CLIENT_NOTIFYMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0xEE24CE0)
+#define RPG_CLIENT_NOTIFYMANAGER_CLEARLUALISTENCOUNT_OFFSET UNITYSDK_OFFSET(0xEE23B80)
+#define RPG_CLIENT_NOTIFYMANAGER_DESTROY_OFFSET UNITYSDK_OFFSET(0xEE22100)
+#define RPG_CLIENT_NOTIFYMANAGER_GET_ISDESTROYED_OFFSET UNITYSDK_OFFSET(0xEE21CB0)
+#define RPG_CLIENT_NOTIFYMANAGER_INIT_OFFSET UNITYSDK_OFFSET(0xEE21CD0)
+#define RPG_CLIENT_NOTIFYMANAGER_NOTIFYPACKET_OFFSET UNITYSDK_OFFSET(0xEE23D20)
+#define RPG_CLIENT_NOTIFYMANAGER_NOTIFYTOLUA_OFFSET UNITYSDK_OFFSET(0xEE22CE0)
+#define RPG_CLIENT_NOTIFYMANAGER_NOTIFY_1_OFFSET UNITYSDK_OFFSET(0xEE23C70)
+#define RPG_CLIENT_NOTIFYMANAGER_NOTIFY_OFFSET UNITYSDK_OFFSET(0xEE149C0)
+#define RPG_CLIENT_NOTIFYMANAGER_ONADDLUANOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xEE23530)
+#define RPG_CLIENT_NOTIFYMANAGER_ONADDLUAPACKETHANDLER_OFFSET UNITYSDK_OFFSET(0xEE23820)
+#define RPG_CLIENT_NOTIFYMANAGER_ONREMOVELUANOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xEE236A0)
+#define RPG_CLIENT_NOTIFYMANAGER_ONREMOVELUAPACKETHANDLER_OFFSET UNITYSDK_OFFSET(0xEE239F0)
+#define RPG_CLIENT_NOTIFYMANAGER_REMOVEALWAYSRSPHANDLER_OFFSET UNITYSDK_OFFSET(0xEE24C10)
+#define RPG_CLIENT_NOTIFYMANAGER_REMOVEHANDLERS_OFFSET UNITYSDK_OFFSET(0xEE22180)
+#define RPG_CLIENT_NOTIFYMANAGER_REMOVENOTIFYHANDLER_OFFSET UNITYSDK_OFFSET(0xEE23250)
+#define RPG_CLIENT_NOTIFYMANAGER_REMOVERSPHANDLER_OFFSET UNITYSDK_OFFSET(0xEE24A70)
+#define RPG_CLIENT_NOTIFYMANAGER_SET_ISDESTROYED_OFFSET UNITYSDK_OFFSET(0xEE21CC0)
+#define RPG_CLIENT_NOTIFYMANAGER__GETHANDLERHASHCODE_OFFSET UNITYSDK_OFFSET(0xEE234B0)
+#define RPG_CLIENT_NOTIFYMANAGER__ISPENDINGTOREMOVE_OFFSET UNITYSDK_OFFSET(0xEE22A30)
+#define RPG_CLIENT_NOTIFYMANAGER__NOTIFYRSPGROUPLUA_OFFSET UNITYSDK_OFFSET(0xEE242A0)
+#define RPG_CLIENT_NOTIFYMANAGER__NOTIFYRSPGROUP_OFFSET UNITYSDK_OFFSET(0xEE24100)
+#define RPG_CLIENT_NOTIFYMANAGER__PROCESSPENDINGNOTIFYHANDLERS_OFFSET UNITYSDK_OFFSET(0xEE22B40)
+#define RPG_CLIENT_NOTIFYMANAGER__PROCESSPENDINGRSPHANDLERS_OFFSET UNITYSDK_OFFSET(0xEE244F0)
+#define RPG_CLIENT_NOTIFYMANAGER__REMOVENOTIFYHANDLERS_OFFSET UNITYSDK_OFFSET(0xEE221E0)
+#define RPG_CLIENT_NOTIFYMANAGER__REMOVERSPHANDLERS_OFFSET UNITYSDK_OFFSET(0xEE226A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NotifyManager_TypeDefinitionIndex = 60563;
+	inline static constexpr unsigned int NotifyManager_TypeDefinitionIndex = 61699;
 
 	class NotifyManager : public ::System::Object
 	{
 	public:
-		static ::RPG::Client::RPGProfilerMarker** StaticGet__NotifyCSharpMarker()
+		static ::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>** StaticGet__AlwaysRspHandler()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17710);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__PendingNotifyHandlers()
-		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17718);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet__RetcodeNotifyMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17720);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::RPG::Client::NotifyType>, ::System::Int32>** StaticGet__LuaNotifyListenCounter()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::RPG::Client::NotifyType>, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17728);
-		}
-
-		static ::System::Collections::Generic::HashSet_1<::System::UInt16>** StaticGet__LuaPacketListenRequireRspObject()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt16>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17730);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__PendingRspHandlers()
-		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17738);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet__ProcessPendingRspHandlersMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17740);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet__NotifyMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17748);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::System::UInt16>, ::System::Int32>** StaticGet__LuaPacketListenCounter()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::System::UInt16>, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17750);
-		}
-
-		static ::RPG::Client::RPGProfilerMarker** StaticGet__ShouldBlockErrorRspMarker()
-		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17758);
+			return (::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AA0);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet__NotifyLuaMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17760);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AA8);
 		}
 
-		static ::Il2CppArray<::System::Collections::Generic::Dictionary_2<::RPG::Client::NotifyType, ::System::Collections::Generic::List_1<::RPG::Client::NotifyHandler*>*>*>** StaticGet__NotifyHandlers()
+		static ::RPG::Client::RPGProfilerMarker** StaticGet__NotifyMarker()
 		{
-			return (::Il2CppArray<::System::Collections::Generic::Dictionary_2<::RPG::Client::NotifyType, ::System::Collections::Generic::List_1<::RPG::Client::NotifyHandler*>*>*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17768);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AB0);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>** StaticGet__AlwaysRspHandler()
+		static ::System::Collections::Generic::HashSet_1<::System::UInt16>** StaticGet__LuaPacketListenRequireRspObject()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17770);
-		}
-
-		static ::Il2CppArray<::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>*>** StaticGet__RspHandlers()
-		{
-			return (::Il2CppArray<::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17778);
-		}
-
-		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet__PendingToRemoves()
-		{
-			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17780);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt16>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AB8);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet__NotifyRspGroupMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17788);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AC0);
 		}
 
 		static ::RPG::Client::RPGProfilerMarker** StaticGet__NotifyRspGroupLuaMarker()
 		{
-			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x17790);
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AC8);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet__RetcodeNotifyMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AD0);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet__NotifyCSharpMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AD8);
+		}
+
+		static ::Il2CppArray<::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>*>** StaticGet__RspHandlers()
+		{
+			return (::Il2CppArray<::System::Collections::Generic::Dictionary_2<::System::UInt16, ::System::Collections::Generic::List_1<::RPG::Client::RspHandler*>*>*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AE0);
+		}
+
+		static ::Il2CppArray<::System::Collections::Generic::Dictionary_2<::RPG::Client::NotifyType, ::System::Collections::Generic::List_1<::RPG::Client::NotifyHandler*>*>*>** StaticGet__NotifyHandlers()
+		{
+			return (::Il2CppArray<::System::Collections::Generic::Dictionary_2<::RPG::Client::NotifyType, ::System::Collections::Generic::List_1<::RPG::Client::NotifyHandler*>*>*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AE8);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::RPG::Client::NotifyType>, ::System::Int32>** StaticGet__LuaNotifyListenCounter()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::RPG::Client::NotifyType>, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AF0);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__PendingNotifyHandlers()
+		{
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25AF8);
+		}
+
+		static ::System::Collections::Generic::HashSet_1<::System::Int32>** StaticGet__PendingToRemoves()
+		{
+			return (::System::Collections::Generic::HashSet_1<::System::Int32>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25B00);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::System::UInt16>, ::System::Int32>** StaticGet__LuaPacketListenCounter()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::ValueTuple_2<::RPG::Client::NotifyGroup, ::System::UInt16>, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25B08);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet__ProcessPendingRspHandlersMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25B10);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__PendingRspHandlers()
+		{
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25B18);
+		}
+
+		static ::RPG::Client::RPGProfilerMarker** StaticGet__ShouldBlockErrorRspMarker()
+		{
+			return (::RPG::Client::RPGProfilerMarker**)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x25B20);
 		}
 
 		static ::System::Int32* StaticGet__LockNotifyHandlers()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x4CF0);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x8290);
 		}
 
 		static ::System::Boolean* StaticGet__IsDestroyed_k__BackingField()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x4CF4);
-		}
-
-		static ::Unity::Profiling::ProfilerMarkerWithIntData* StaticGet_NotifyPacketMarker()
-		{
-			return (::Unity::Profiling::ProfilerMarkerWithIntData*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x4CF8);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x8294);
 		}
 
 		static ::System::Int32* StaticGet__LockPacketHandlers()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x4D08);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x8298);
+		}
+
+		static ::Unity::Profiling::ProfilerMarkerWithIntData* StaticGet_NotifyPacketMarker()
+		{
+			return (::Unity::Profiling::ProfilerMarkerWithIntData*)UnitySDK::FromName("RPG.Client", "NotifyManager")->GetStaticField(0x82A0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEntityArtRotation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BNCLLEKGKPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC746AA0)
-#define BNCLLEKGKPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC746AD0)
+#define BNCLLEKGKPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCE36D40)
+#define BNCLLEKGKPJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE36D70)
 
-inline static constexpr unsigned int BNCLLEKGKPJ_TypeDefinitionIndex = 59806;
+inline static constexpr unsigned int BNCLLEKGKPJ_TypeDefinitionIndex = 60940;
 
 	class BNCLLEKGKPJ
 	{

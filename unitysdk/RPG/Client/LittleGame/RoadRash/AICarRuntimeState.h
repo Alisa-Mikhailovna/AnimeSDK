@@ -5,7 +5,7 @@
 
 namespace RPG::Client::LittleGame::RoadRash
 {
-	inline static constexpr unsigned int AICarRuntimeState_TypeDefinitionIndex = 43881;
+	inline static constexpr unsigned int AICarRuntimeState_TypeDefinitionIndex = 44539;
 
 	struct alignas(4) AICarRuntimeState
 	{

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int BMGJBCGCFEA_TypeDefinitionIndex = 82160;
+inline static constexpr unsigned int BMGJBCGCFEA_TypeDefinitionIndex = 84071;
 
 	class BMGJBCGCFEA : public ::System::Object
 	{

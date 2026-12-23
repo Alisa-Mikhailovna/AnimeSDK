@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SubMissionState_TypeDefinitionIndex = 24956;
+	inline static constexpr unsigned int SubMissionState_TypeDefinitionIndex = 25611;
 
 	enum class SubMissionState : ::System::Int32
 	{

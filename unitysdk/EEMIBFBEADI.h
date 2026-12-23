@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareScreenRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EEMIBFBEADI_CTOR_OFFSET UNITYSDK_OFFSET(0x147FF080)
-#define EEMIBFBEADI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x147FF0B0)
+#define EEMIBFBEADI_CTOR_OFFSET UNITYSDK_OFFSET(0x162D7430)
+#define EEMIBFBEADI_EVALUATE_OFFSET UNITYSDK_OFFSET(0x162D7460)
 
-inline static constexpr unsigned int EEMIBFBEADI_TypeDefinitionIndex = 55728;
+inline static constexpr unsigned int EEMIBFBEADI_TypeDefinitionIndex = 56857;
 
 	class EEMIBFBEADI
 	{

@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/RaycastHit.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_GAMECORE_ADVENTURESTATIC___C__DISPLAYCLASS110_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF00D650)
-#define RPG_GAMECORE_ADVENTURESTATIC___C__DISPLAYCLASS110_0__WALLDETECT_B__0_OFFSET UNITYSDK_OFFSET(0xF01D5B0)
+#define RPG_GAMECORE_ADVENTURESTATIC___C__DISPLAYCLASS110_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFA06060)
+#define RPG_GAMECORE_ADVENTURESTATIC___C__DISPLAYCLASS110_0__WALLDETECT_B__0_OFFSET UNITYSDK_OFFSET(0xFA15FE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureStatic___c__DisplayClass110_0_TypeDefinitionIndex = 60299;
+	inline static constexpr unsigned int AdventureStatic___c__DisplayClass110_0_TypeDefinitionIndex = 61435;
 
 	class AdventureStatic___c__DisplayClass110_0 : public ::System::Object
 	{

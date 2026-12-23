@@ -5,10 +5,10 @@ class FJFNJCPHFDM;
 class GAGKMDGBGFL;
 namespace RPG::Client::Promises { class IPromise; }
 
-#define MGFNPLKAALN_CTOR_OFFSET UNITYSDK_OFFSET(0xC1CE4C0)
-#define MGFNPLKAALN_FDLJEEGKKLI_OFFSET UNITYSDK_OFFSET(0xC1CE4D0)
+#define MGFNPLKAALN_CTOR_OFFSET UNITYSDK_OFFSET(0xC952BF0)
+#define MGFNPLKAALN_FDLJEEGKKLI_OFFSET UNITYSDK_OFFSET(0xC952C00)
 
-inline static constexpr unsigned int MGFNPLKAALN_TypeDefinitionIndex = 83001;
+inline static constexpr unsigned int MGFNPLKAALN_TypeDefinitionIndex = 84909;
 
 	class MGFNPLKAALN : public ::System::Object
 	{

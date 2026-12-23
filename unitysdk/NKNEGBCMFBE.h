@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class MonopolyMapConfig; }
 
-#define NKNEGBCMFBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB2F9A0)
+#define NKNEGBCMFBE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E982360)
 
-inline static constexpr unsigned int NKNEGBCMFBE_TypeDefinitionIndex = 43522;
+inline static constexpr unsigned int NKNEGBCMFBE_TypeDefinitionIndex = 44170;
 
 	class NKNEGBCMFBE : public ::System::Object
 	{

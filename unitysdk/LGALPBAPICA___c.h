@@ -4,18 +4,18 @@
 class LGALPBAPICA;
 namespace System { class Object; }
 
-#define LGALPBAPICA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FC68810)
-#define LGALPBAPICA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC68850)
-#define LGALPBAPICA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FC68860)
+#define LGALPBAPICA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20B46FC0)
+#define LGALPBAPICA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20B47000)
+#define LGALPBAPICA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20B47010)
 
-inline static constexpr unsigned int LGALPBAPICA___c_TypeDefinitionIndex = 31426;
+inline static constexpr unsigned int LGALPBAPICA___c_TypeDefinitionIndex = 32184;
 
 	class LGALPBAPICA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31660);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AFE0);
 		}
 
 		static ::System::Void _cctor()

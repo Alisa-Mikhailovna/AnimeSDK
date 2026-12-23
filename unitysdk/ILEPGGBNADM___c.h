@@ -4,18 +4,18 @@
 class ILEPGGBNADM;
 namespace System { class Object; }
 
-#define ILEPGGBNADM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9B33E0)
-#define ILEPGGBNADM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B3420)
-#define ILEPGGBNADM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F9B3430)
+#define ILEPGGBNADM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2088ACE0)
+#define ILEPGGBNADM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2088AD20)
+#define ILEPGGBNADM___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2088AD30)
 
-inline static constexpr unsigned int ILEPGGBNADM___c_TypeDefinitionIndex = 29928;
+inline static constexpr unsigned int ILEPGGBNADM___c_TypeDefinitionIndex = 30688;
 
 	class ILEPGGBNADM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x53650);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3A510);
 		}
 
 		static ::System::Void _cctor()

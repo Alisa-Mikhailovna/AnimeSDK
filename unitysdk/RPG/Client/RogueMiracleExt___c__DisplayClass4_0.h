@@ -4,20 +4,20 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class IRogueMiracleInGame; }
 
-#define RPG_CLIENT_ROGUEMIRACLEEXT___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE9F5E50)
-#define RPG_CLIENT_ROGUEMIRACLEEXT___C__DISPLAYCLASS4_0__GETMIRACLESBYCATEGORY_B__0_OFFSET UNITYSDK_OFFSET(0xE9F5FA0)
-#define RPG_CLIENT_ROGUEMIRACLEEXT___C__DISPLAYCLASS4_0__GETMIRACLESBYCATEGORY_B__1_OFFSET UNITYSDK_OFFSET(0xE9F5FE0)
+#define RPG_CLIENT_ROGUEMIRACLEEXT___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF3B3040)
+#define RPG_CLIENT_ROGUEMIRACLEEXT___C__DISPLAYCLASS4_0__GETMIRACLESBYCATEGORY_B__0_OFFSET UNITYSDK_OFFSET(0xF3B3190)
+#define RPG_CLIENT_ROGUEMIRACLEEXT___C__DISPLAYCLASS4_0__GETMIRACLESBYCATEGORY_B__1_OFFSET UNITYSDK_OFFSET(0xF3B31D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueMiracleExt___c__DisplayClass4_0_TypeDefinitionIndex = 69221;
+	inline static constexpr unsigned int RogueMiracleExt___c__DisplayClass4_0_TypeDefinitionIndex = 70422;
 
 	class RogueMiracleExt___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::System::Int32 unbrokenPriority; // 0x10
+		::RPG::GameCore::RogueMiracleCategory category; // 0x10
 		::System::Int32 brokenPriority; // 0x14
-		::RPG::GameCore::RogueMiracleCategory category; // 0x18
+		::System::Int32 unbrokenPriority; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ROGUEMIRACLEEXT___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

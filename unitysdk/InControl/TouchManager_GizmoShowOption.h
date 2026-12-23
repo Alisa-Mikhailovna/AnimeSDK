@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int TouchManager_GizmoShowOption_TypeDefinitionIndex = 41864;
+	inline static constexpr unsigned int TouchManager_GizmoShowOption_TypeDefinitionIndex = 42522;
 
 	enum class TouchManager_GizmoShowOption : ::System::Int32
 	{

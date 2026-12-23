@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EffectMutexType_TypeDefinitionIndex = 24951;
+	inline static constexpr unsigned int EffectMutexType_TypeDefinitionIndex = 25605;
 
 	enum class EffectMutexType : ::System::Int32
 	{

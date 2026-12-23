@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DMGGALIOHLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF2720)
+#define DMGGALIOHLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA625A0)
 
-inline static constexpr unsigned int DMGGALIOHLJ_TypeDefinitionIndex = 43079;
+inline static constexpr unsigned int DMGGALIOHLJ_TypeDefinitionIndex = 43727;
 
 	class DMGGALIOHLJ : public ::System::Object
 	{

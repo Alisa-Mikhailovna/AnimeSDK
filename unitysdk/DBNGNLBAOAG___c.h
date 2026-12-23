@@ -5,23 +5,23 @@ namespace RPG::Client { class ActivityBenefitV2Round; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define DBNGNLBAOAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB92910)
-#define DBNGNLBAOAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEB92950)
-#define DBNGNLBAOAG___C__ISALLREWARDCLAIMED_B__10_0_OFFSET UNITYSDK_OFFSET(0xEB92960)
+#define DBNGNLBAOAG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF84D710)
+#define DBNGNLBAOAG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF84D750)
+#define DBNGNLBAOAG___C__ISALLREWARDCLAIMED_B__10_0_OFFSET UNITYSDK_OFFSET(0xF84D760)
 
-inline static constexpr unsigned int DBNGNLBAOAG___c_TypeDefinitionIndex = 62794;
+inline static constexpr unsigned int DBNGNLBAOAG___c_TypeDefinitionIndex = 63970;
 
 	class DBNGNLBAOAG___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::ActivityBenefitV2Round*, ::System::Boolean>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::RPG::Client::ActivityBenefitV2Round*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4F1C0);
+			return (::System::Func_2<::RPG::Client::ActivityBenefitV2Round*, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22010);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4F1C8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22018);
 		}
 
 		static ::System::Void _cctor()

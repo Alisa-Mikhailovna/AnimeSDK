@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ArchiveRedDotType_TypeDefinitionIndex = 63824;
+	inline static constexpr unsigned int ArchiveRedDotType_TypeDefinitionIndex = 65001;
 
 	enum class ArchiveRedDotType : ::System::Int32
 	{

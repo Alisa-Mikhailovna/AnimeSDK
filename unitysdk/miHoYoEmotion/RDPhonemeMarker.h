@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace miHoYoEmotion { class RDPhonemeMarker; }
 
-#define MIHOYOEMOTION_RDPHONEMEMARKER_CREATECOPY_OFFSET UNITYSDK_OFFSET(0xB720880)
-#define MIHOYOEMOTION_RDPHONEMEMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xB720860)
+#define MIHOYOEMOTION_RDPHONEMEMARKER_CREATECOPY_OFFSET UNITYSDK_OFFSET(0xBA69820)
+#define MIHOYOEMOTION_RDPHONEMEMARKER_CTOR_OFFSET UNITYSDK_OFFSET(0xBA69800)
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int RDPhonemeMarker_TypeDefinitionIndex = 46998;
+	inline static constexpr unsigned int RDPhonemeMarker_TypeDefinitionIndex = 47827;
 
 	class RDPhonemeMarker : public ::System::Object
 	{

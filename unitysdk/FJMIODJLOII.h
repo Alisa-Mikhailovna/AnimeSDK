@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CLFIGBPHLHI.h"
 
-#define FJMIODJLOII_CTOR_OFFSET UNITYSDK_OFFSET(0x167449D0)
+#define FJMIODJLOII_CTOR_OFFSET UNITYSDK_OFFSET(0x17232A80)
 
-inline static constexpr unsigned int FJMIODJLOII_TypeDefinitionIndex = 75614;
+inline static constexpr unsigned int FJMIODJLOII_TypeDefinitionIndex = 76845;
 
 	class FJMIODJLOII : public ::CLFIGBPHLHI
 	{

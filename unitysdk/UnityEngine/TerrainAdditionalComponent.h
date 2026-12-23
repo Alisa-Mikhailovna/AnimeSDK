@@ -3,12 +3,12 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class ITerrainLayer; }
 
-#define UNITYENGINE_TERRAINADDITIONALCOMPONENT_CTOR_OFFSET UNITYSDK_OFFSET(0x20751510)
-#define UNITYENGINE_TERRAINADDITIONALCOMPONENT_GETACTIVELAYERS_OFFSET UNITYSDK_OFFSET(0x20751440)
+#define UNITYENGINE_TERRAINADDITIONALCOMPONENT_CTOR_OFFSET UNITYSDK_OFFSET(0x216482D0)
+#define UNITYENGINE_TERRAINADDITIONALCOMPONENT_GETACTIVELAYERS_OFFSET UNITYSDK_OFFSET(0x21648200)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TerrainAdditionalComponent_TypeDefinitionIndex = 5333;
+	inline static constexpr unsigned int TerrainAdditionalComponent_TypeDefinitionIndex = 5345;
 
 	class TerrainAdditionalComponent : public ::UnityEngine::MonoBehaviour
 	{

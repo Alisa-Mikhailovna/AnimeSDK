@@ -5,11 +5,11 @@ namespace UnityEngine { class Collider; }
 namespace UnityEngine { class Collision; }
 namespace UnityEngine { class GameObject; }
 
-#define AKTRIGGERCOLLISIONENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x208C7B40)
-#define AKTRIGGERCOLLISIONENTER_ONCOLLISIONENTER_OFFSET UNITYSDK_OFFSET(0x208C7960)
-#define AKTRIGGERCOLLISIONENTER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x208C7A70)
+#define AKTRIGGERCOLLISIONENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x217BE7C0)
+#define AKTRIGGERCOLLISIONENTER_ONCOLLISIONENTER_OFFSET UNITYSDK_OFFSET(0x217BE5E0)
+#define AKTRIGGERCOLLISIONENTER_ONTRIGGERENTER_OFFSET UNITYSDK_OFFSET(0x217BE6F0)
 
-inline static constexpr unsigned int AkTriggerCollisionEnter_TypeDefinitionIndex = 46036;
+inline static constexpr unsigned int AkTriggerCollisionEnter_TypeDefinitionIndex = 46864;
 
 	class AkTriggerCollisionEnter : public ::AkTriggerBase
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class VisionSetConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_VISIONSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEA32A0)
-#define RPG_GAMECORE_VISIONSETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEA31E0)
+#define RPG_GAMECORE_VISIONSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD4D2A0)
+#define RPG_GAMECORE_VISIONSETCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD4D1E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VisionSetConfig_TypeDefinitionIndex = 17596;
+	inline static constexpr unsigned int VisionSetConfig_TypeDefinitionIndex = 18215;
 
 	class VisionSetConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define DCIALJDPCMF_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA8080)
+#define DCIALJDPCMF_CTOR_OFFSET UNITYSDK_OFFSET(0xF867460)
 
-inline static constexpr unsigned int DCIALJDPCMF_TypeDefinitionIndex = 59880;
+inline static constexpr unsigned int DCIALJDPCMF_TypeDefinitionIndex = 61014;
 
 	class DCIALJDPCMF : public ::System::Object
 	{

@@ -5,11 +5,11 @@ class BNPCGCMCEOH;
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_BATTLEALERTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD1586A0)
+#define RPG_CLIENT_BATTLEALERTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xD9F90F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleAlertParam_TypeDefinitionIndex = 75406;
+	inline static constexpr unsigned int BattleAlertParam_TypeDefinitionIndex = 76640;
 
 	class BattleAlertParam : public ::System::Object
 	{

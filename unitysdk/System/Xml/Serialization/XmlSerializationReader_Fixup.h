@@ -5,10 +5,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Xml::Serialization { class XmlSerializationFixupCallback; }
 
-#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_CTOR_OFFSET UNITYSDK_OFFSET(0x201CDFD0)
-#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_GET_CALLBACK_OFFSET UNITYSDK_OFFSET(0x201CE000)
-#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_GET_IDS_OFFSET UNITYSDK_OFFSET(0x201CE010)
-#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_GET_SOURCE_OFFSET UNITYSDK_OFFSET(0x201CE020)
+#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_CTOR_OFFSET UNITYSDK_OFFSET(0x210C9460)
+#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_GET_CALLBACK_OFFSET UNITYSDK_OFFSET(0x210C9490)
+#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_GET_IDS_OFFSET UNITYSDK_OFFSET(0x210C94A0)
+#define SYSTEM_XML_SERIALIZATION_XMLSERIALIZATIONREADER_FIXUP_GET_SOURCE_OFFSET UNITYSDK_OFFSET(0x210C94B0)
 
 namespace System::Xml::Serialization
 {
@@ -17,8 +17,8 @@ namespace System::Xml::Serialization
 	class XmlSerializationReader_Fixup : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* ids; // 0x10
-		::System::Xml::Serialization::XmlSerializationFixupCallback* callback; // 0x18
+		::System::Xml::Serialization::XmlSerializationFixupCallback* callback; // 0x10
+		::Il2CppArray<::System::String*>* ids; // 0x18
 		::System::Object* source; // 0x20
 		::System::Void _ctor(::System::Object* a1, ::System::Xml::Serialization::XmlSerializationFixupCallback* a2, ::System::Int32 a3)
 		{

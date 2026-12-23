@@ -7,20 +7,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueNousDifficultyLevelRow; }
 
-#define RPG_GAMECORE_ROGUENOUSDIFFICULTYLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC345A0)
-#define RPG_GAMECORE_ROGUENOUSDIFFICULTYLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC33E00)
+#define RPG_GAMECORE_ROGUENOUSDIFFICULTYLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FADB7C0)
+#define RPG_GAMECORE_ROGUENOUSDIFFICULTYLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FADB060)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNousDifficultyLevelRow_TypeDefinitionIndex = 15086;
+	inline static constexpr unsigned int RogueNousDifficultyLevelRow_TypeDefinitionIndex = 15454;
 
 	class RogueNousDifficultyLevelRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x10
-		::System::UInt32 Tag; // 0x18
-		::System::UInt32 DifficultyID; // 0x1C
-		::RPG::GameCore::RogueNousDifficultyType DifficultyType; // 0x20
+		::RPG::GameCore::RogueNousDifficultyType DifficultyType; // 0x18
+		::System::UInt32 Tag; // 0x1C
+		::System::UInt32 DifficultyID; // 0x20
 		::System::UInt32 Sort; // 0x24
 		::RPG::Client::TextID DifficultyDesc; // 0x28
 		::System::Void _ctor()

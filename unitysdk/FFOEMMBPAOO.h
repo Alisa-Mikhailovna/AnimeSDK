@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtGridMoveToTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FFOEMMBPAOO_CTOR_OFFSET UNITYSDK_OFFSET(0x1666C350)
-#define FFOEMMBPAOO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1666C380)
+#define FFOEMMBPAOO_CTOR_OFFSET UNITYSDK_OFFSET(0x17196CA0)
+#define FFOEMMBPAOO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17196CD0)
 
-inline static constexpr unsigned int FFOEMMBPAOO_TypeDefinitionIndex = 55340;
+inline static constexpr unsigned int FFOEMMBPAOO_TypeDefinitionIndex = 56469;
 
 	class FFOEMMBPAOO
 	{

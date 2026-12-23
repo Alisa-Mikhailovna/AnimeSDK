@@ -5,19 +5,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PropTriggerEventRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPTRIGGEREVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB73CC0)
-#define RPG_GAMECORE_PROPTRIGGEREVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB73B20)
+#define RPG_GAMECORE_PROPTRIGGEREVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4BAE0)
+#define RPG_GAMECORE_PROPTRIGGEREVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA4B940)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropTriggerEventRow_TypeDefinitionIndex = 14721;
+	inline static constexpr unsigned int PropTriggerEventRow_TypeDefinitionIndex = 15089;
 
 	class PropTriggerEventRow : public ::System::Object
 	{
 	public:
 		::System::String* Name; // 0x10
-		::System::String* JsonPath; // 0x18
-		::System::String* ExitJsonPath; // 0x20
+		::System::String* ExitJsonPath; // 0x18
+		::System::String* JsonPath; // 0x20
 		::System::UInt32 ID; // 0x28
 		::System::Void _ctor()
 		{

@@ -4,18 +4,18 @@
 class GLIBGKGGEJL;
 namespace System { class Object; }
 
-#define GLIBGKGGEJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7B3400)
-#define GLIBGKGGEJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B3440)
-#define GLIBGKGGEJL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7B3450)
+#define GLIBGKGGEJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20684060)
+#define GLIBGKGGEJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206840A0)
+#define GLIBGKGGEJL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x206840B0)
 
-inline static constexpr unsigned int GLIBGKGGEJL___c_TypeDefinitionIndex = 26167;
+inline static constexpr unsigned int GLIBGKGGEJL___c_TypeDefinitionIndex = 26825;
 
 	class GLIBGKGGEJL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16530);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DF10);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class NFEKGEAIMEO;
 namespace System { class Object; }
 
-#define NFEKGEAIMEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE43B30)
-#define NFEKGEAIMEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE43B70)
-#define NFEKGEAIMEO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FE43B80)
+#define NFEKGEAIMEO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20D2A470)
+#define NFEKGEAIMEO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20D2A4B0)
+#define NFEKGEAIMEO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20D2A4C0)
 
-inline static constexpr unsigned int NFEKGEAIMEO___c_TypeDefinitionIndex = 31562;
+inline static constexpr unsigned int NFEKGEAIMEO___c_TypeDefinitionIndex = 32320;
 
 	class NFEKGEAIMEO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69880);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A8E0);
 		}
 
 		static ::System::Void _cctor()

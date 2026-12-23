@@ -3,10 +3,10 @@
 class HPCOJDJAHOG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define PAHCHEMPBMN_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CC770)
-#define PAHCHEMPBMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8CC7A0)
+#define PAHCHEMPBMN_CTOR_OFFSET UNITYSDK_OFFSET(0xD0DB0B0)
+#define PAHCHEMPBMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0DB0E0)
 
-inline static constexpr unsigned int PAHCHEMPBMN_TypeDefinitionIndex = 55050;
+inline static constexpr unsigned int PAHCHEMPBMN_TypeDefinitionIndex = 56179;
 
 	class PAHCHEMPBMN
 	{

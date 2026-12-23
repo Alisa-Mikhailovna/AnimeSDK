@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FABNBEOJOFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC268B0)
+#define FABNBEOJOFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA97260)
 
-inline static constexpr unsigned int FABNBEOJOFD_TypeDefinitionIndex = 44368;
+inline static constexpr unsigned int FABNBEOJOFD_TypeDefinitionIndex = 45026;
 
 	class FABNBEOJOFD : public ::System::Object
 	{

@@ -5,19 +5,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueNousMiscDisplayRow; }
 
-#define RPG_GAMECORE_ROGUENOUSMISCDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC36640)
-#define RPG_GAMECORE_ROGUENOUSMISCDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC364C0)
+#define RPG_GAMECORE_ROGUENOUSMISCDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FADD860)
+#define RPG_GAMECORE_ROGUENOUSMISCDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FADD6E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNousMiscDisplayRow_TypeDefinitionIndex = 15090;
+	inline static constexpr unsigned int RogueNousMiscDisplayRow_TypeDefinitionIndex = 15458;
 
 	class RogueNousMiscDisplayRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 DisplayID; // 0x10
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID DisplayContent; // 0x18
+		::RPG::Client::TextID DisplayContent; // 0x10
+		::System::UInt32 DisplayID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUENOUSMISCDISPLAYROW_CTOR_OFFSET))(this);

@@ -7,22 +7,22 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CNHJODGMHPN_CONFIAMBBBC_OFFSET UNITYSDK_OFFSET(0xE5EB400)
-#define CNHJODGMHPN_CTOR_OFFSET UNITYSDK_OFFSET(0xE5ECB00)
+#define CNHJODGMHPN_CONFIAMBBBC_OFFSET UNITYSDK_OFFSET(0xEFF5950)
+#define CNHJODGMHPN_CTOR_OFFSET UNITYSDK_OFFSET(0xEFF7080)
 
-inline static constexpr unsigned int CNHJODGMHPN_TypeDefinitionIndex = 72608;
+inline static constexpr unsigned int CNHJODGMHPN_TypeDefinitionIndex = 73823;
 
 	class CNHJODGMHPN : public ::BCIAMPIIHPF
 	{
 	public:
 		::System::Collections::Generic::List_1<::RPG::Client::TAUtils::SimpleTransform>* IKJPLHINJMH; // 0x30
-		::System::Collections::Generic::List_1<::UnityEngine::Matrix4x4>* GINMNCLNFCF; // 0x38
-		::System::Collections::Generic::List_1<::System::Single>* GLOIAGHEBML; // 0x40
-		::System::String* EINFJLDMHOA; // 0x48
-		::System::Single FLAKJKCOBPN; // 0x50
-		::CNHJODGMHPN_CustomDataChannel IHGCIPOANNK; // 0x54
-		::System::Single OMKIKAECLDF; // 0x58
-		::System::Single FDODPACHCFE; // 0x5C
+		::System::String* EINFJLDMHOA; // 0x38
+		::System::Collections::Generic::List_1<::UnityEngine::Matrix4x4>* GINMNCLNFCF; // 0x40
+		::System::Collections::Generic::List_1<::System::Single>* GLOIAGHEBML; // 0x48
+		::CNHJODGMHPN_CustomDataChannel IHGCIPOANNK; // 0x50
+		::System::Single FLAKJKCOBPN; // 0x54
+		::System::Single FDODPACHCFE; // 0x58
+		::System::Single OMKIKAECLDF; // 0x5C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CNHJODGMHPN_CTOR_OFFSET))(this);

@@ -4,7 +4,7 @@
 
 namespace RPG::Client::TAUtils
 {
-	inline static constexpr unsigned int CircularBuffer_1_TypeDefinitionIndex = 75761;
+	inline static constexpr unsigned int CircularBuffer_1_TypeDefinitionIndex = 76992;
 
 	template <typename T>
 	class CircularBuffer_1 : public ::System::Object

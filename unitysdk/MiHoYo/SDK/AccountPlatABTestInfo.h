@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MIHOYO_SDK_ACCOUNTPLATABTESTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDB21D0)
+#define MIHOYO_SDK_ACCOUNTPLATABTESTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBCE0F0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AccountPlatABTestInfo_TypeDefinitionIndex = 7913;
+	inline static constexpr unsigned int AccountPlatABTestInfo_TypeDefinitionIndex = 7956;
 
 	class AccountPlatABTestInfo : public ::System::Object
 	{

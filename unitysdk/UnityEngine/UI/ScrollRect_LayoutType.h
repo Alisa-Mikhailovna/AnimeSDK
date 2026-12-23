@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ScrollRect_LayoutType_TypeDefinitionIndex = 6841;
+	inline static constexpr unsigned int ScrollRect_LayoutType_TypeDefinitionIndex = 6854;
 
 	enum class ScrollRect_LayoutType : ::System::Int32
 	{

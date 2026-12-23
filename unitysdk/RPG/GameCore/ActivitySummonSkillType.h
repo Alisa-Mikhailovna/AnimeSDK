@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivitySummonSkillType_TypeDefinitionIndex = 12477;
+	inline static constexpr unsigned int ActivitySummonSkillType_TypeDefinitionIndex = 12842;
 
 	enum class ActivitySummonSkillType : ::System::Int32
 	{

@@ -6,11 +6,11 @@ namespace RPG::Client { class NavMeshObstacleParams; }
 namespace System { class String; }
 namespace UnityEngine::AI { class NavMeshSurface; }
 
-#define RPG_CLIENT_NAVMESHSTATEPARAMSSET_CTOR_OFFSET UNITYSDK_OFFSET(0xE4104C0)
+#define RPG_CLIENT_NAVMESHSTATEPARAMSSET_CTOR_OFFSET UNITYSDK_OFFSET(0xEDC6850)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NavMeshStateParamsSet_TypeDefinitionIndex = 70588;
+	inline static constexpr unsigned int NavMeshStateParamsSet_TypeDefinitionIndex = 71790;
 
 	class NavMeshStateParamsSet : public ::System::Object
 	{

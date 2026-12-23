@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByRaidTargetProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EFLPPFIJIOM_CTOR_OFFSET UNITYSDK_OFFSET(0x1481CEF0)
-#define EFLPPFIJIOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1481D080)
+#define EFLPPFIJIOM_CTOR_OFFSET UNITYSDK_OFFSET(0x162F6220)
+#define EFLPPFIJIOM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162F63B0)
 
-inline static constexpr unsigned int EFLPPFIJIOM_TypeDefinitionIndex = 59804;
+inline static constexpr unsigned int EFLPPFIJIOM_TypeDefinitionIndex = 60938;
 
 	class EFLPPFIJIOM
 	{

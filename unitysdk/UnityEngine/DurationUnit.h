@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int DurationUnit_TypeDefinitionIndex = 5705;
+	inline static constexpr unsigned int DurationUnit_TypeDefinitionIndex = 5718;
 
 	enum class DurationUnit : ::System::Int32
 	{

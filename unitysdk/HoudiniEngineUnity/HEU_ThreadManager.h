@@ -5,29 +5,29 @@ namespace HoudiniEngineUnity { class HEU_ThreadManager; }
 namespace HoudiniEngineUnity { class HEU_ThreadedTask; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_ADDTASK_OFFSET UNITYSDK_OFFSET(0x1CB1A1D0)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x1CB19BA0)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB1A3D0)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1CB19BB0)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1CB19B90)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1CB19BD0)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_REMOVETASK_OFFSET UNITYSDK_OFFSET(0x1CB1A2D0)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1CB19BC0)
-#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1CB19BE0)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_ADDTASK_OFFSET UNITYSDK_OFFSET(0x1D935AC0)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_CREATEINSTANCE_OFFSET UNITYSDK_OFFSET(0x1D935490)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D935CC0)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_FINALIZE_OFFSET UNITYSDK_OFFSET(0x1D9354A0)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x1D935480)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_REGISTER_OFFSET UNITYSDK_OFFSET(0x1D9354C0)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_REMOVETASK_OFFSET UNITYSDK_OFFSET(0x1D935BC0)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_UNREGISTER_OFFSET UNITYSDK_OFFSET(0x1D9354B0)
+#define HOUDINIENGINEUNITY_HEU_THREADMANAGER_UPDATE_OFFSET UNITYSDK_OFFSET(0x1D9354D0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_ThreadManager_TypeDefinitionIndex = 41581;
+	inline static constexpr unsigned int HEU_ThreadManager_TypeDefinitionIndex = 42239;
 
 	class HEU_ThreadManager : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_ThreadedTask*>* _pendingRemove; // 0x10
+		::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_ThreadedTask*>* _tasks; // 0x10
 		::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_ThreadedTask*>* _pendingAdd; // 0x18
-		::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_ThreadedTask*>* _tasks; // 0x20
+		::System::Collections::Generic::List_1<::HoudiniEngineUnity::HEU_ThreadedTask*>* _pendingRemove; // 0x20
 		static ::HoudiniEngineUnity::HEU_ThreadManager** StaticGet__instance()
 		{
-			return (::HoudiniEngineUnity::HEU_ThreadManager**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_ThreadManager")->GetStaticField(0x67950);
+			return (::HoudiniEngineUnity::HEU_ThreadManager**)UnitySDK::FromName("HoudiniEngineUnity", "HEU_ThreadManager")->GetStaticField(0x37CF0);
 		}
 
 		::System::Void _ctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvEnableEntityLinkCable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PKGCBJFMBBO_CTOR_OFFSET UNITYSDK_OFFSET(0xCBE4B50)
-#define PKGCBJFMBBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCBE4B80)
+#define PKGCBJFMBBO_CTOR_OFFSET UNITYSDK_OFFSET(0xD40A260)
+#define PKGCBJFMBBO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD40A290)
 
-inline static constexpr unsigned int PKGCBJFMBBO_TypeDefinitionIndex = 53458;
+inline static constexpr unsigned int PKGCBJFMBBO_TypeDefinitionIndex = 54571;
 
 	class PKGCBJFMBBO
 	{

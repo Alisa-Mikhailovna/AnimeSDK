@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComplexSkillAILinearItem; }
 
-#define RPG_GAMECORE_COMPLEXSKILLAILINEARITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E0DB0)
-#define RPG_GAMECORE_COMPLEXSKILLAILINEARITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7E0B20)
+#define RPG_GAMECORE_COMPLEXSKILLAILINEARITEM_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A0860)
+#define RPG_GAMECORE_COMPLEXSKILLAILINEARITEM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6A05D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComplexSkillAILinearItem_TypeDefinitionIndex = 15714;
+	inline static constexpr unsigned int ComplexSkillAILinearItem_TypeDefinitionIndex = 16084;
 
 	class ComplexSkillAILinearItem : public ::RPG::GameCore::JsonConfig
 	{

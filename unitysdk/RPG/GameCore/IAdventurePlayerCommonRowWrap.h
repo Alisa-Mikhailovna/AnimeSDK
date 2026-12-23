@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IAdventurePlayerCommonRowWrap_TypeDefinitionIndex = 57756;
+	inline static constexpr unsigned int IAdventurePlayerCommonRowWrap_TypeDefinitionIndex = 58887;
 
 	class IAdventurePlayerCommonRowWrap
 	{

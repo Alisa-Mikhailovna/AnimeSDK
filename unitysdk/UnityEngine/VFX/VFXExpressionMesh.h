@@ -4,7 +4,7 @@
 
 namespace UnityEngine::VFX
 {
-	inline static constexpr unsigned int VFXExpressionMesh_TypeDefinitionIndex = 6045;
+	inline static constexpr unsigned int VFXExpressionMesh_TypeDefinitionIndex = 6058;
 
 	class VFXExpressionMesh : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/HoudiniEngineUnity/HAPI_GeoType.h"
 #include "unitysdk/HoudiniEngineUnity/HAPI_GroupType.h"
 
-#define HOUDINIENGINEUNITY_HAPI_GEOINFO_GETGROUPCOUNTBYTYPE_OFFSET UNITYSDK_OFFSET(0x322C260)
+#define HOUDINIENGINEUNITY_HAPI_GEOINFO_GETGROUPCOUNTBYTYPE_OFFSET UNITYSDK_OFFSET(0x3259C60)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_GeoInfo_TypeDefinitionIndex = 41479;
+	inline static constexpr unsigned int HAPI_GeoInfo_TypeDefinitionIndex = 42137;
 
 	struct alignas(4) HAPI_GeoInfo
 	{

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CJADCGNNPON_TypeDefinitionIndex = 82562;
+inline static constexpr unsigned int CJADCGNNPON_TypeDefinitionIndex = 84472;
 
 	class CJADCGNNPON
 	{

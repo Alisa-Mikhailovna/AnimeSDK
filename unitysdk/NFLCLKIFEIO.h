@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class PBGNKMMDBGD;
 
-#define NFLCLKIFEIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D915470)
-#define NFLCLKIFEIO_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1D915480)
+#define NFLCLKIFEIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E758E20)
+#define NFLCLKIFEIO_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1E758E30)
 
-inline static constexpr unsigned int NFLCLKIFEIO_TypeDefinitionIndex = 38366;
+inline static constexpr unsigned int NFLCLKIFEIO_TypeDefinitionIndex = 39026;
 
 	class NFLCLKIFEIO : public ::System::Object
 	{

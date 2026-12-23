@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriWarePS4_AudioPortType_TypeDefinitionIndex = 40897;
+	inline static constexpr unsigned int CriWarePS4_AudioPortType_TypeDefinitionIndex = 41555;
 
 	enum class CriWarePS4_AudioPortType : ::System::Int32
 	{

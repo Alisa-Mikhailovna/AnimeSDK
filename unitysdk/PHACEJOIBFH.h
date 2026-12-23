@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetIsStanceWeakForCurrentHit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PHACEJOIBFH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB204D0)
-#define PHACEJOIBFH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB20500)
+#define PHACEJOIBFH_CTOR_OFFSET UNITYSDK_OFFSET(0xD377940)
+#define PHACEJOIBFH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD377970)
 
-inline static constexpr unsigned int PHACEJOIBFH_TypeDefinitionIndex = 55888;
+inline static constexpr unsigned int PHACEJOIBFH_TypeDefinitionIndex = 57017;
 
 	class PHACEJOIBFH
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPGTools::Timeline::CharacterStoryMove { class StoryMoveSequenceClip; }
 
-#define RPGTOOLS_TIMELINE_CHARACTERSTORYMOVE_NPCSTORYMOVESEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0xF3A7C90)
+#define RPGTOOLS_TIMELINE_CHARACTERSTORYMOVE_NPCSTORYMOVESEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0xFD7C5C0)
 
 namespace RPGTools::Timeline::CharacterStoryMove
 {
-	inline static constexpr unsigned int NPCStoryMoveSequence_TypeDefinitionIndex = 49762;
+	inline static constexpr unsigned int NPCStoryMoveSequence_TypeDefinitionIndex = 50624;
 
 	class NPCStoryMoveSequence : public ::System::Object
 	{

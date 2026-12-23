@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BlushLockedTransformChannel_TypeDefinitionIndex = 72227;
+	inline static constexpr unsigned int BlushLockedTransformChannel_TypeDefinitionIndex = 73440;
 
 	enum class BlushLockedTransformChannel : ::System::Int32
 	{

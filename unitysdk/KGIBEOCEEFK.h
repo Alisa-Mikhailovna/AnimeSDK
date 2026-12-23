@@ -6,10 +6,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Nullable_1.h"
 
-#define KGIBEOCEEFK_CTOR_OFFSET UNITYSDK_OFFSET(0xBC80650)
-#define KGIBEOCEEFK_EFOKNMPOIPE_OFFSET UNITYSDK_OFFSET(0xBC804D0)
+#define KGIBEOCEEFK_CTOR_OFFSET UNITYSDK_OFFSET(0xC36DC20)
+#define KGIBEOCEEFK_EFOKNMPOIPE_OFFSET UNITYSDK_OFFSET(0xC36DAA0)
 
-inline static constexpr unsigned int KGIBEOCEEFK_TypeDefinitionIndex = 55452;
+inline static constexpr unsigned int KGIBEOCEEFK_TypeDefinitionIndex = 56581;
 
 	class KGIBEOCEEFK : public ::KIFCLJJAOFJ
 	{

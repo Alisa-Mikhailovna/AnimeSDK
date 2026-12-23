@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyHealData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FCGOLEGKCMC_CTOR_OFFSET UNITYSDK_OFFSET(0x165D64F0)
-#define FCGOLEGKCMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165D6520)
+#define FCGOLEGKCMC_CTOR_OFFSET UNITYSDK_OFFSET(0x170F41C0)
+#define FCGOLEGKCMC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170F41F0)
 
-inline static constexpr unsigned int FCGOLEGKCMC_TypeDefinitionIndex = 56385;
+inline static constexpr unsigned int FCGOLEGKCMC_TypeDefinitionIndex = 57514;
 
 	class FCGOLEGKCMC
 	{

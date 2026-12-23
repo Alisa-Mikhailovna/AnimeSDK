@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define APLGGFPHJDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA2DB40)
+#define APLGGFPHJDI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E879970)
 
-inline static constexpr unsigned int APLGGFPHJDI_TypeDefinitionIndex = 43255;
+inline static constexpr unsigned int APLGGFPHJDI_TypeDefinitionIndex = 43903;
 
 	class APLGGFPHJDI : public ::System::Object
 	{

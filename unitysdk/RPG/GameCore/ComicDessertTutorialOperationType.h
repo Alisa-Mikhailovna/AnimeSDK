@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertTutorialOperationType_TypeDefinitionIndex = 25033;
+	inline static constexpr unsigned int ComicDessertTutorialOperationType_TypeDefinitionIndex = 25688;
 
 	enum class ComicDessertTutorialOperationType : ::System::Int32
 	{

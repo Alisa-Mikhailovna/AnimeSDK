@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace Cinemachine { class CinemachineVirtualCameraBase; }
 
-#define NKIHMKEFBAL_HECAPMIIOBE_OFFSET UNITYSDK_OFFSET(0xC519D10)
-#define NKIHMKEFBAL_KGNOLLBFAAH_OFFSET UNITYSDK_OFFSET(0xC519A70)
+#define NKIHMKEFBAL_HECAPMIIOBE_OFFSET UNITYSDK_OFFSET(0xCCC85F0)
+#define NKIHMKEFBAL_KGNOLLBFAAH_OFFSET UNITYSDK_OFFSET(0xCCC8350)
 
-inline static constexpr unsigned int NKIHMKEFBAL_TypeDefinitionIndex = 81189;
+inline static constexpr unsigned int NKIHMKEFBAL_TypeDefinitionIndex = 83094;
 
 	class NKIHMKEFBAL : public ::System::Object
 	{

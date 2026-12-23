@@ -6,11 +6,11 @@ class JLPEICPFLMC;
 namespace RPG::Client::ChenLingBattle { class ChenLingBattleGameContext; }
 namespace RPG::Client::ChenLingBattle { class DynamicProgressEffect; }
 
-#define AFPIPFOMCJG_CTOR_OFFSET UNITYSDK_OFFSET(0xD5D9860)
-#define AFPIPFOMCJG_GKMPNELOMAP_OFFSET UNITYSDK_OFFSET(0xD5D91E0)
-#define AFPIPFOMCJG_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xD5D8DB0)
+#define AFPIPFOMCJG_CTOR_OFFSET UNITYSDK_OFFSET(0xDAC3C90)
+#define AFPIPFOMCJG_GKMPNELOMAP_OFFSET UNITYSDK_OFFSET(0xDAC3610)
+#define AFPIPFOMCJG_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xDAC31E0)
 
-inline static constexpr unsigned int AFPIPFOMCJG_TypeDefinitionIndex = 78606;
+inline static constexpr unsigned int AFPIPFOMCJG_TypeDefinitionIndex = 79851;
 
 	class AFPIPFOMCJG : public ::MLKDDLHNNHH
 	{

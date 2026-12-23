@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MCLDPNEJPBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC132D80)
+#define MCLDPNEJPBG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8B1470)
 
-inline static constexpr unsigned int MCLDPNEJPBG_TypeDefinitionIndex = 77969;
+inline static constexpr unsigned int MCLDPNEJPBG_TypeDefinitionIndex = 79213;
 
 	class MCLDPNEJPBG : public ::System::Object
 	{

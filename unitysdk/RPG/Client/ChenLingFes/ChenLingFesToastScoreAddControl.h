@@ -8,14 +8,14 @@ namespace UnityEngine::UI { class ContentSizeFitter; }
 namespace UnityEngine::UI { class HorizontalLayoutGroup; }
 namespace UnityEngine::UI { class Text; }
 
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xD42E1B0)
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xD42E180)
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL__ONBINDVIEWMODEL_OFFSET UNITYSDK_OFFSET(0xD42DD30)
-#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL__ONINITIALIZECOMPONENT_OFFSET UNITYSDK_OFFSET(0xD42DC30)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD1B390)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xDD1B360)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL__ONBINDVIEWMODEL_OFFSET UNITYSDK_OFFSET(0xDD1AF10)
+#define RPG_CLIENT_CHENLINGFES_CHENLINGFESTOASTSCOREADDCONTROL__ONINITIALIZECOMPONENT_OFFSET UNITYSDK_OFFSET(0xDD1AE10)
 
 namespace RPG::Client::ChenLingFes
 {
-	inline static constexpr unsigned int ChenLingFesToastScoreAddControl_TypeDefinitionIndex = 84141;
+	inline static constexpr unsigned int ChenLingFesToastScoreAddControl_TypeDefinitionIndex = 86801;
 
 	class ChenLingFesToastScoreAddControl : public ::RPG::Client::ChenLingFes::ChenLingFesToastItemControl
 	{
@@ -27,7 +27,7 @@ namespace RPG::Client::ChenLingFes
 		::UnityEngine::RectTransform* _ContentRect; // 0x78
 		static ::UnityEngine::Color* StaticGet__NumInitialColor()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client.ChenLingFes", "ChenLingFesToastScoreAddControl")->GetStaticField(0x15700);
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client.ChenLingFes", "ChenLingFesToastScoreAddControl")->GetStaticField(0x5590);
 		}
 
 		// static const ::System::String* PREFAB_PATH; // 0x0

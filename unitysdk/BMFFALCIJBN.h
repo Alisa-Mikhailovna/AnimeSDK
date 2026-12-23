@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RandomSelectMuseumStuff; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BMFFALCIJBN_CTOR_OFFSET UNITYSDK_OFFSET(0xC432E40)
-#define BMFFALCIJBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC432E70)
+#define BMFFALCIJBN_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0C190)
+#define BMFFALCIJBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE0C1C0)
 
-inline static constexpr unsigned int BMFFALCIJBN_TypeDefinitionIndex = 54356;
+inline static constexpr unsigned int BMFFALCIJBN_TypeDefinitionIndex = 55485;
 
 	class BMFFALCIJBN
 	{

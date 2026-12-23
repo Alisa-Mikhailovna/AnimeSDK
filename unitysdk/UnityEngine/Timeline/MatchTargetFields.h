@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Timeline
 {
-	inline static constexpr unsigned int MatchTargetFields_TypeDefinitionIndex = 39705;
+	inline static constexpr unsigned int MatchTargetFields_TypeDefinitionIndex = 40364;
 
 	enum class MatchTargetFields : ::System::Int32
 	{

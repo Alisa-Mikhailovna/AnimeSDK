@@ -7,11 +7,11 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PEGGLPEAHBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E1910)
-#define PEGGLPEAHBI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4E1920)
-#define PEGGLPEAHBI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4E18E0)
+#define PEGGLPEAHBI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F379F70)
+#define PEGGLPEAHBI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F379F80)
+#define PEGGLPEAHBI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F379F40)
 
-inline static constexpr unsigned int PEGGLPEAHBI_TypeDefinitionIndex = 23297;
+inline static constexpr unsigned int PEGGLPEAHBI_TypeDefinitionIndex = 23945;
 
 	class PEGGLPEAHBI : public ::RPG::GameCore::TaskConfig
 	{

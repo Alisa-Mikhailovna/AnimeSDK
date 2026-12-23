@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define HINOKFLJIMG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E0947E0)
-#define HINOKFLJIMG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E094DB0)
-#define HINOKFLJIMG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E094950)
-#define HINOKFLJIMG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E094250)
-#define HINOKFLJIMG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E0944E0)
-#define HINOKFLJIMG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E0949F0)
-#define HINOKFLJIMG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E094A40)
-#define HINOKFLJIMG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E094820)
-#define HINOKFLJIMG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E094480)
-#define HINOKFLJIMG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E094650)
-#define HINOKFLJIMG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E0948B0)
-#define HINOKFLJIMG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E0941D0)
+#define HINOKFLJIMG_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EF298A0)
+#define HINOKFLJIMG_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF29E70)
+#define HINOKFLJIMG_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EF29A10)
+#define HINOKFLJIMG_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EF29310)
+#define HINOKFLJIMG_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EF295A0)
+#define HINOKFLJIMG_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EF29AB0)
+#define HINOKFLJIMG_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EF29B00)
+#define HINOKFLJIMG_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EF298E0)
+#define HINOKFLJIMG_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EF29540)
+#define HINOKFLJIMG_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EF29710)
+#define HINOKFLJIMG_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EF29970)
+#define HINOKFLJIMG_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EF29290)
 
-inline static constexpr unsigned int HINOKFLJIMG_TypeDefinitionIndex = 13502;
+inline static constexpr unsigned int HINOKFLJIMG_TypeDefinitionIndex = 13868;
 
 	class HINOKFLJIMG : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0x16460);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0xA9D0);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0x16468);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0xA9D8);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTreasuryInfoConfigRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTreasuryInfoConfigRow*>**)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0x16470);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightTreasuryInfoConfigRow*>**)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0xA9E0);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0x49A0);
+			return (::System::Byte*)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0x45A0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0x49A1);
+			return (::System::Boolean*)UnitySDK::FromName("", "HINOKFLJIMG")->GetStaticField(0x45A1);
 		}
 
 		static ::System::Void _cctor()

@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ECGCFPKGAKA_CLEAR_OFFSET UNITYSDK_OFFSET(0x13ABD690)
-#define ECGCFPKGAKA_CTOR_OFFSET UNITYSDK_OFFSET(0x13ABD780)
-#define ECGCFPKGAKA_MHBLLKEIDOE_OFFSET UNITYSDK_OFFSET(0x13ABD700)
+#define ECGCFPKGAKA_CLEAR_OFFSET UNITYSDK_OFFSET(0x15226FE0)
+#define ECGCFPKGAKA_CTOR_OFFSET UNITYSDK_OFFSET(0x152270D0)
+#define ECGCFPKGAKA_MHBLLKEIDOE_OFFSET UNITYSDK_OFFSET(0x15227050)
 
-inline static constexpr unsigned int ECGCFPKGAKA_TypeDefinitionIndex = 59047;
+inline static constexpr unsigned int ECGCFPKGAKA_TypeDefinitionIndex = 60179;
 
 	class ECGCFPKGAKA : public ::System::Object
 	{

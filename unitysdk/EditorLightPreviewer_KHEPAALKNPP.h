@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define EDITORLIGHTPREVIEWER_KHEPAALKNPP_CTOR_OFFSET UNITYSDK_OFFSET(0x164F2A50)
+#define EDITORLIGHTPREVIEWER_KHEPAALKNPP_CTOR_OFFSET UNITYSDK_OFFSET(0x16FCC920)
 
-inline static constexpr unsigned int EditorLightPreviewer_KHEPAALKNPP_TypeDefinitionIndex = 48372;
+inline static constexpr unsigned int EditorLightPreviewer_KHEPAALKNPP_TypeDefinitionIndex = 49218;
 
 	class EditorLightPreviewer_KHEPAALKNPP : public ::System::Object
 	{

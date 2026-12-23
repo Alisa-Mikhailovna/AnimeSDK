@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define GEOMETRYEDIT_PRISM___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16AF54D0)
-#define GEOMETRYEDIT_PRISM___C__DISPLAYCLASS36_0__RESETPIVOT_B__0_OFFSET UNITYSDK_OFFSET(0x16AF5560)
+#define GEOMETRYEDIT_PRISM___C__DISPLAYCLASS36_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1761E4F0)
+#define GEOMETRYEDIT_PRISM___C__DISPLAYCLASS36_0__RESETPIVOT_B__0_OFFSET UNITYSDK_OFFSET(0x1761E580)
 
 namespace GeometryEdit
 {
-	inline static constexpr unsigned int Prism___c__DisplayClass36_0_TypeDefinitionIndex = 50263;
+	inline static constexpr unsigned int Prism___c__DisplayClass36_0_TypeDefinitionIndex = 51120;
 
 	class Prism___c__DisplayClass36_0 : public ::System::Object
 	{

@@ -6,13 +6,13 @@ namespace RPG::Client { class GridFightBonfirePendingAction; }
 namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 namespace System { class String; }
 
-#define RPG_CLIENT_GRIDFIGHTBONFIRERESTHEALOPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDA80DE0)
-#define RPG_CLIENT_GRIDFIGHTBONFIRERESTHEALOPTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0xDA84020)
-#define RPG_CLIENT_GRIDFIGHTBONFIRERESTHEALOPTION_GETDESC_OFFSET UNITYSDK_OFFSET(0xDA83F90)
+#define RPG_CLIENT_GRIDFIGHTBONFIRERESTHEALOPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE40BEE0)
+#define RPG_CLIENT_GRIDFIGHTBONFIRERESTHEALOPTION_EXECUTE_OFFSET UNITYSDK_OFFSET(0xE40F120)
+#define RPG_CLIENT_GRIDFIGHTBONFIRERESTHEALOPTION_GETDESC_OFFSET UNITYSDK_OFFSET(0xE40F090)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightBonfireRestHealOption_TypeDefinitionIndex = 65874;
+	inline static constexpr unsigned int GridFightBonfireRestHealOption_TypeDefinitionIndex = 67062;
 
 	class GridFightBonfireRestHealOption : public ::RPG::Client::GridFightBonfireEventOption
 	{

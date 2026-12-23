@@ -12,81 +12,81 @@ namespace System { class String; }
 namespace System { class Type; }
 namespace System { template <typename T> class Func_1; }
 
-#define NEWTONSOFT_JSON_JSONCONVERT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D51CE80)
-#define NEWTONSOFT_JSON_JSONCONVERT_DESERIALIZEOBJECT_3_OFFSET UNITYSDK_OFFSET(0x1D51E0E0)
-#define NEWTONSOFT_JSON_JSONCONVERT_DESERIALIZEOBJECT_OFFSET UNITYSDK_OFFSET(0x1D51E0A0)
-#define NEWTONSOFT_JSON_JSONCONVERT_ENSUREDECIMALPLACE_1_OFFSET UNITYSDK_OFFSET(0x1D51D6B0)
-#define NEWTONSOFT_JSON_JSONCONVERT_ENSUREDECIMALPLACE_OFFSET UNITYSDK_OFFSET(0x1D51D3D0)
-#define NEWTONSOFT_JSON_JSONCONVERT_ENSUREFLOATFORMAT_OFFSET UNITYSDK_OFFSET(0x1D51D4A0)
-#define NEWTONSOFT_JSON_JSONCONVERT_GETDEFAULTSETTINGS_OFFSET UNITYSDK_OFFSET(0x1D51D140)
-#define NEWTONSOFT_JSON_JSONCONVERT_GET_DEFAULTSETTINGS_OFFSET UNITYSDK_OFFSET(0x1D51CE10)
-#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECTINTERNAL_OFFSET UNITYSDK_OFFSET(0x1D51DAD0)
-#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1D51D990)
-#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_2_OFFSET UNITYSDK_OFFSET(0x1D51DA20)
-#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_3_OFFSET UNITYSDK_OFFSET(0x1D51D930)
-#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_4_OFFSET UNITYSDK_OFFSET(0x1D51D9E0)
-#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_5_OFFSET UNITYSDK_OFFSET(0x1D51DE70)
-#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_OFFSET UNITYSDK_OFFSET(0x1D51D8D0)
-#define NEWTONSOFT_JSON_JSONCONVERT_SET_DEFAULTSETTINGS_OFFSET UNITYSDK_OFFSET(0x1D51CE40)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x1D51D1B0)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_2_OFFSET UNITYSDK_OFFSET(0x1D51D340)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_3_OFFSET UNITYSDK_OFFSET(0x1D51D620)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_4_OFFSET UNITYSDK_OFFSET(0x1D51D720)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_5_OFFSET UNITYSDK_OFFSET(0x1D51D2B0)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_6_OFFSET UNITYSDK_OFFSET(0x1D51D7E0)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_7_OFFSET UNITYSDK_OFFSET(0x1D51D820)
-#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1D51D170)
+#define NEWTONSOFT_JSON_JSONCONVERT_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E35BF60)
+#define NEWTONSOFT_JSON_JSONCONVERT_DESERIALIZEOBJECT_3_OFFSET UNITYSDK_OFFSET(0x1E35D250)
+#define NEWTONSOFT_JSON_JSONCONVERT_DESERIALIZEOBJECT_OFFSET UNITYSDK_OFFSET(0x1E35D210)
+#define NEWTONSOFT_JSON_JSONCONVERT_ENSUREDECIMALPLACE_1_OFFSET UNITYSDK_OFFSET(0x1E35C790)
+#define NEWTONSOFT_JSON_JSONCONVERT_ENSUREDECIMALPLACE_OFFSET UNITYSDK_OFFSET(0x1E35C4B0)
+#define NEWTONSOFT_JSON_JSONCONVERT_ENSUREFLOATFORMAT_OFFSET UNITYSDK_OFFSET(0x1E35C580)
+#define NEWTONSOFT_JSON_JSONCONVERT_GETDEFAULTSETTINGS_OFFSET UNITYSDK_OFFSET(0x1E35C220)
+#define NEWTONSOFT_JSON_JSONCONVERT_GET_DEFAULTSETTINGS_OFFSET UNITYSDK_OFFSET(0x1E35BEF0)
+#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECTINTERNAL_OFFSET UNITYSDK_OFFSET(0x1E35CBB0)
+#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1E35CA70)
+#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_2_OFFSET UNITYSDK_OFFSET(0x1E35CB00)
+#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_3_OFFSET UNITYSDK_OFFSET(0x1E35CA10)
+#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_4_OFFSET UNITYSDK_OFFSET(0x1E35CAC0)
+#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_5_OFFSET UNITYSDK_OFFSET(0x1E35CF80)
+#define NEWTONSOFT_JSON_JSONCONVERT_SERIALIZEOBJECT_OFFSET UNITYSDK_OFFSET(0x1E35C9B0)
+#define NEWTONSOFT_JSON_JSONCONVERT_SET_DEFAULTSETTINGS_OFFSET UNITYSDK_OFFSET(0x1E35BF20)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_1_OFFSET UNITYSDK_OFFSET(0x1E35C290)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_2_OFFSET UNITYSDK_OFFSET(0x1E35C420)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_3_OFFSET UNITYSDK_OFFSET(0x1E35C700)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_4_OFFSET UNITYSDK_OFFSET(0x1E35C800)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_5_OFFSET UNITYSDK_OFFSET(0x1E35C390)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_6_OFFSET UNITYSDK_OFFSET(0x1E35C8C0)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_7_OFFSET UNITYSDK_OFFSET(0x1E35C900)
+#define NEWTONSOFT_JSON_JSONCONVERT_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E35C250)
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int JsonConvert_TypeDefinitionIndex = 9626;
+	inline static constexpr unsigned int JsonConvert_TypeDefinitionIndex = 9755;
 
 	class JsonConvert : public ::System::Object
 	{
 	public:
-		static ::System::String** StaticGet_Null()
-		{
-			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAC0);
-		}
-
-		static ::Newtonsoft::Json::JsonSerializerSettings** StaticGet_InitialSerializerSettings()
-		{
-			return (::Newtonsoft::Json::JsonSerializerSettings**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAC8);
-		}
-
 		static ::System::String** StaticGet_True()
 		{
-			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAD0);
-		}
-
-		static ::System::String** StaticGet_NaN()
-		{
-			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAD8);
-		}
-
-		static ::System::Func_1<::Newtonsoft::Json::JsonSerializerSettings*>** StaticGet__DefaultSettings_k__BackingField()
-		{
-			return (::System::Func_1<::Newtonsoft::Json::JsonSerializerSettings*>**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAE0);
-		}
-
-		static ::System::String** StaticGet_False()
-		{
-			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAE8);
+			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA50);
 		}
 
 		static ::System::String** StaticGet_PositiveInfinity()
 		{
-			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAF0);
+			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA58);
+		}
+
+		static ::System::Func_1<::Newtonsoft::Json::JsonSerializerSettings*>** StaticGet__DefaultSettings_k__BackingField()
+		{
+			return (::System::Func_1<::Newtonsoft::Json::JsonSerializerSettings*>**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA60);
+		}
+
+		static ::Newtonsoft::Json::JsonSerializerSettings** StaticGet_InitialSerializerSettings()
+		{
+			return (::Newtonsoft::Json::JsonSerializerSettings**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA68);
 		}
 
 		static ::System::String** StaticGet_Undefined()
 		{
-			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AAF8);
+			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA70);
+		}
+
+		static ::System::String** StaticGet_Null()
+		{
+			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA78);
 		}
 
 		static ::System::String** StaticGet_NegativeInfinity()
 		{
-			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AB00);
+			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA80);
+		}
+
+		static ::System::String** StaticGet_False()
+		{
+			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA88);
+		}
+
+		static ::System::String** StaticGet_NaN()
+		{
+			return (::System::String**)UnitySDK::FromName("Newtonsoft.Json", "JsonConvert")->GetStaticField(0x2AA90);
 		}
 
 		static ::System::Void _cctor()

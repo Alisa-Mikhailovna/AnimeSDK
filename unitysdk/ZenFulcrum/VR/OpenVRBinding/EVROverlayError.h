@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVROverlayError_TypeDefinitionIndex = 40162;
+	inline static constexpr unsigned int EVROverlayError_TypeDefinitionIndex = 40821;
 
 	enum class EVROverlayError : ::System::Int32
 	{

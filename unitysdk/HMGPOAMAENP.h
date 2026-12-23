@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareGraphDynamicFloat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HMGPOAMAENP_CTOR_OFFSET UNITYSDK_OFFSET(0x16D1F170)
-#define HMGPOAMAENP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D1F1A0)
+#define HMGPOAMAENP_CTOR_OFFSET UNITYSDK_OFFSET(0x1785CDC0)
+#define HMGPOAMAENP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1785CDF0)
 
-inline static constexpr unsigned int HMGPOAMAENP_TypeDefinitionIndex = 53671;
+inline static constexpr unsigned int HMGPOAMAENP_TypeDefinitionIndex = 54799;
 
 	class HMGPOAMAENP
 	{

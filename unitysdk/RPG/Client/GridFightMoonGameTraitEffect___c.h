@@ -7,25 +7,25 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTMOONGAMETRAITEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC0B9A0)
-#define RPG_CLIENT_GRIDFIGHTMOONGAMETRAITEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC0B9E0)
-#define RPG_CLIENT_GRIDFIGHTMOONGAMETRAITEFFECT___C__GET_SUBTRAITEFFECTS_B__7_0_OFFSET UNITYSDK_OFFSET(0xDC0B9F0)
+#define RPG_CLIENT_GRIDFIGHTMOONGAMETRAITEFFECT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE52DA10)
+#define RPG_CLIENT_GRIDFIGHTMOONGAMETRAITEFFECT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE52DA50)
+#define RPG_CLIENT_GRIDFIGHTMOONGAMETRAITEFFECT___C__GET_SUBTRAITEFFECTS_B__7_0_OFFSET UNITYSDK_OFFSET(0xE52DA60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightMoonGameTraitEffect___c_TypeDefinitionIndex = 67219;
+	inline static constexpr unsigned int GridFightMoonGameTraitEffect___c_TypeDefinitionIndex = 68411;
 
 	class GridFightMoonGameTraitEffect___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72D00);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x121C0);
 		}
 
 		static ::System::Func_2<::System::Collections::Generic::List_1<::RPG::Client::IGridFightTraitEffect*>*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::IGridFightTraitEffect*>*>** StaticGet___9__7_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::List_1<::RPG::Client::IGridFightTraitEffect*>*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::IGridFightTraitEffect*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72D08);
+			return (::System::Func_2<::System::Collections::Generic::List_1<::RPG::Client::IGridFightTraitEffect*>*, ::System::Collections::Generic::IEnumerable_1<::RPG::Client::IGridFightTraitEffect*>*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x121C8);
 		}
 
 		static ::System::Void _cctor()

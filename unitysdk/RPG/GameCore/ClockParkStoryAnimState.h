@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ClockParkStoryAnimState; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CLOCKPARKSTORYANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7D3DA0)
-#define RPG_GAMECORE_CLOCKPARKSTORYANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7D3C70)
+#define RPG_GAMECORE_CLOCKPARKSTORYANIMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6936D0)
+#define RPG_GAMECORE_CLOCKPARKSTORYANIMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6935A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkStoryAnimState_TypeDefinitionIndex = 16187;
+	inline static constexpr unsigned int ClockParkStoryAnimState_TypeDefinitionIndex = 16557;
 
 	class ClockParkStoryAnimState : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvGameplayTrackNpcEnd; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MMICHHFBBFF_CTOR_OFFSET UNITYSDK_OFFSET(0xC28AFC0)
-#define MMICHHFBBFF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC28AFF0)
+#define MMICHHFBBFF_CTOR_OFFSET UNITYSDK_OFFSET(0xCA1D1E0)
+#define MMICHHFBBFF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA1D210)
 
-inline static constexpr unsigned int MMICHHFBBFF_TypeDefinitionIndex = 53484;
+inline static constexpr unsigned int MMICHHFBBFF_TypeDefinitionIndex = 54597;
 
 	class MMICHHFBBFF
 	{

@@ -4,11 +4,11 @@
 namespace RPG::GameCore { class DynamicValue; }
 namespace System { class Object; }
 
-#define MBEDAKEMPMF_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1DE3A7E0)
-#define MBEDAKEMPMF_CONVERT_OFFSET UNITYSDK_OFFSET(0x1DE3A770)
-#define MBEDAKEMPMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE3A860)
+#define MBEDAKEMPMF_CONVERTBOXED_OFFSET UNITYSDK_OFFSET(0x1ECA21B0)
+#define MBEDAKEMPMF_CONVERT_OFFSET UNITYSDK_OFFSET(0x1ECA2140)
+#define MBEDAKEMPMF_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA2230)
 
-inline static constexpr unsigned int MBEDAKEMPMF_TypeDefinitionIndex = 44979;
+inline static constexpr unsigned int MBEDAKEMPMF_TypeDefinitionIndex = 45702;
 
 	class MBEDAKEMPMF : public ::System::Object
 	{

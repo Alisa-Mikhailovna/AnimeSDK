@@ -6,19 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayerOutfitDetailRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYEROUTFITDETAILROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4F890)
-#define RPG_GAMECORE_PLAYEROUTFITDETAILROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB4F740)
+#define RPG_GAMECORE_PLAYEROUTFITDETAILROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F9E40)
+#define RPG_GAMECORE_PLAYEROUTFITDETAILROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9F9CA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayerOutfitDetailRow_TypeDefinitionIndex = 14666;
+	inline static constexpr unsigned int PlayerOutfitDetailRow_TypeDefinitionIndex = 15032;
 
 	class PlayerOutfitDetailRow : public ::System::Object
 	{
 	public:
-		::System::String* JsonPath; // 0x10
-		::System::UInt32 OutfitID; // 0x18
-		::RPG::GameCore::TargetGenderType TargetGenderType; // 0x1C
+		::System::String* VirtualCameraPath; // 0x10
+		::System::String* JsonPath; // 0x18
+		::RPG::GameCore::TargetGenderType TargetGenderType; // 0x20
+		::System::UInt32 OutfitID; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_PLAYEROUTFITDETAILROW_CTOR_OFFSET))(this);

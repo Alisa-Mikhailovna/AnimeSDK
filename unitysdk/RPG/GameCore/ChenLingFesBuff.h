@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingFesBuff; }
 namespace RPG::GameCore { class ChenLingFesPropertyModifier; }
 
-#define RPG_GAMECORE_CHENLINGFESBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E79D4E0)
-#define RPG_GAMECORE_CHENLINGFESBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E79D2C0)
+#define RPG_GAMECORE_CHENLINGFESBUFF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64C940)
+#define RPG_GAMECORE_CHENLINGFESBUFF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F64C720)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesBuff_TypeDefinitionIndex = 18608;
+	inline static constexpr unsigned int ChenLingFesBuff_TypeDefinitionIndex = 19228;
 
 	class ChenLingFesBuff : public ::RPG::GameCore::JsonConfig
 	{

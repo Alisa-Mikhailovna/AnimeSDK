@@ -5,10 +5,10 @@
 class HCNEFGJCCMB;
 namespace RPG::Client { class RogueKeywordInfo; }
 
-#define MHNMHONBDHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC1FC3E0)
-#define MHNMHONBDHP_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xC1FC3F0)
+#define MHNMHONBDHP_CTOR_OFFSET UNITYSDK_OFFSET(0xC986330)
+#define MHNMHONBDHP_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xC986340)
 
-inline static constexpr unsigned int MHNMHONBDHP_TypeDefinitionIndex = 69033;
+inline static constexpr unsigned int MHNMHONBDHP_TypeDefinitionIndex = 70234;
 
 	class MHNMHONBDHP : public ::PLDEEFFDJFD
 	{

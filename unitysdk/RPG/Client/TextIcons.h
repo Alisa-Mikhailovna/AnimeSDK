@@ -16,31 +16,31 @@ namespace UnityEngine::Pooled { template <typename T> class PooledList_1; }
 namespace UnityEngine::UI { class Text; }
 namespace UnityEngine::UI { class VertexHelper; }
 
-#define RPG_CLIENT_TEXTICONS_BKLBALDEGHK_OFFSET UNITYSDK_OFFSET(0xECBFBE0)
-#define RPG_CLIENT_TEXTICONS_CFGCILKDEEB_OFFSET UNITYSDK_OFFSET(0xECBEE70)
-#define RPG_CLIENT_TEXTICONS_CLEAR_OFFSET UNITYSDK_OFFSET(0xECBB850)
-#define RPG_CLIENT_TEXTICONS_CPGODLFKMEN_OFFSET UNITYSDK_OFFSET(0xECB92A0)
-#define RPG_CLIENT_TEXTICONS_CTOR_OFFSET UNITYSDK_OFFSET(0xECBFDD0)
-#define RPG_CLIENT_TEXTICONS_CULL_OFFSET UNITYSDK_OFFSET(0xECBB790)
-#define RPG_CLIENT_TEXTICONS_FFKJOPELDPP_OFFSET UNITYSDK_OFFSET(0xECBBED0)
-#define RPG_CLIENT_TEXTICONS_GET_ICONS_OFFSET UNITYSDK_OFFSET(0xECB8F40)
-#define RPG_CLIENT_TEXTICONS_GFOGDDEMDKB_OFFSET UNITYSDK_OFFSET(0xECB9EE0)
-#define RPG_CLIENT_TEXTICONS_GJOFAHEIHFK_OFFSET UNITYSDK_OFFSET(0xECBD420)
-#define RPG_CLIENT_TEXTICONS_JENFGEEHAOF_OFFSET UNITYSDK_OFFSET(0xECBB1A0)
-#define RPG_CLIENT_TEXTICONS_OMFCJIEMEDK_OFFSET UNITYSDK_OFFSET(0xECBC260)
-#define RPG_CLIENT_TEXTICONS_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xECB9510)
-#define RPG_CLIENT_TEXTICONS_ONENABLE_OFFSET UNITYSDK_OFFSET(0xECB8FD0)
-#define RPG_CLIENT_TEXTICONS_PHHIBFMOKIM_OFFSET UNITYSDK_OFFSET(0xECBDD30)
-#define RPG_CLIENT_TEXTICONS_SETCLIPRECT_OFFSET UNITYSDK_OFFSET(0xECBB7F0)
-#define RPG_CLIENT_TEXTICONS_SET_ICONS_OFFSET UNITYSDK_OFFSET(0xECB8F80)
-#define RPG_CLIENT_TEXTICONS_UPDATEGEOMETRY_OFFSET UNITYSDK_OFFSET(0xECBA0D0)
-#define RPG_CLIENT_TEXTICONS_UPDATEMATERIAL_OFFSET UNITYSDK_OFFSET(0xECBB560)
-#define RPG_CLIENT_TEXTICONS__BUILDICONATLAS_B__13_0_OFFSET UNITYSDK_OFFSET(0xECBFE10)
-#define RPG_CLIENT_TEXTICONS__BUILDICONATLAS_B__13_1_OFFSET UNITYSDK_OFFSET(0xECBFE60)
+#define RPG_CLIENT_TEXTICONS_BKLBALDEGHK_OFFSET UNITYSDK_OFFSET(0xF6B7C90)
+#define RPG_CLIENT_TEXTICONS_CFGCILKDEEB_OFFSET UNITYSDK_OFFSET(0xF6B6F20)
+#define RPG_CLIENT_TEXTICONS_CLEAR_OFFSET UNITYSDK_OFFSET(0xF6B3900)
+#define RPG_CLIENT_TEXTICONS_CPGODLFKMEN_OFFSET UNITYSDK_OFFSET(0xF6B1350)
+#define RPG_CLIENT_TEXTICONS_CTOR_OFFSET UNITYSDK_OFFSET(0xF6B7E80)
+#define RPG_CLIENT_TEXTICONS_CULL_OFFSET UNITYSDK_OFFSET(0xF6B3840)
+#define RPG_CLIENT_TEXTICONS_FFKJOPELDPP_OFFSET UNITYSDK_OFFSET(0xF6B3F80)
+#define RPG_CLIENT_TEXTICONS_GET_ICONS_OFFSET UNITYSDK_OFFSET(0xF6B0FC0)
+#define RPG_CLIENT_TEXTICONS_GFOGDDEMDKB_OFFSET UNITYSDK_OFFSET(0xF6B1F90)
+#define RPG_CLIENT_TEXTICONS_GJOFAHEIHFK_OFFSET UNITYSDK_OFFSET(0xF6B54D0)
+#define RPG_CLIENT_TEXTICONS_JENFGEEHAOF_OFFSET UNITYSDK_OFFSET(0xF6B3250)
+#define RPG_CLIENT_TEXTICONS_OMFCJIEMEDK_OFFSET UNITYSDK_OFFSET(0xF6B4310)
+#define RPG_CLIENT_TEXTICONS_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xF6B15C0)
+#define RPG_CLIENT_TEXTICONS_ONENABLE_OFFSET UNITYSDK_OFFSET(0xF6B1050)
+#define RPG_CLIENT_TEXTICONS_PHHIBFMOKIM_OFFSET UNITYSDK_OFFSET(0xF6B5DE0)
+#define RPG_CLIENT_TEXTICONS_SETCLIPRECT_OFFSET UNITYSDK_OFFSET(0xF6B38A0)
+#define RPG_CLIENT_TEXTICONS_SET_ICONS_OFFSET UNITYSDK_OFFSET(0xF6B1000)
+#define RPG_CLIENT_TEXTICONS_UPDATEGEOMETRY_OFFSET UNITYSDK_OFFSET(0xF6B2180)
+#define RPG_CLIENT_TEXTICONS_UPDATEMATERIAL_OFFSET UNITYSDK_OFFSET(0xF6B3610)
+#define RPG_CLIENT_TEXTICONS__BUILDICONATLAS_B__13_0_OFFSET UNITYSDK_OFFSET(0xF6B7EC0)
+#define RPG_CLIENT_TEXTICONS__BUILDICONATLAS_B__13_1_OFFSET UNITYSDK_OFFSET(0xF6B7F10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TextIcons_TypeDefinitionIndex = 74758;
+	inline static constexpr unsigned int TextIcons_TypeDefinitionIndex = 75978;
 
 	class TextIcons : public ::UnityEngine::MonoBehaviour
 	{
@@ -57,34 +57,34 @@ namespace RPG::Client
 		::System::Int32 OMAOFBNHCFL; // 0x68
 		::System::Int32 NNIFBDFMHKI; // 0x6C
 		::UnityEngine::Experimental::Rendering::GraphicsFormat DIEDAENPFLG; // 0x70
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::UI::VertexHelper*>** StaticGet_NMGAADNPIOG()
+		static ::UnityEngine::Mesh** StaticGet_MJJPAPGBALA()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::UI::VertexHelper*>**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x25440);
-		}
-
-		static ::Il2CppArray<::UnityEngine::UIVertex>** StaticGet_EKJGCDIEEHB()
-		{
-			return (::Il2CppArray<::UnityEngine::UIVertex>**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x25448);
+			return (::UnityEngine::Mesh**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x29610);
 		}
 
 		static ::UnityEngine::Material** StaticGet_NJPALBPLPIJ()
 		{
-			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x25450);
+			return (::UnityEngine::Material**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x29618);
+		}
+
+		static ::Il2CppArray<::UnityEngine::UIVertex>** StaticGet_EKJGCDIEEHB()
+		{
+			return (::Il2CppArray<::UnityEngine::UIVertex>**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x29620);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::UI::VertexHelper*>** StaticGet_NMGAADNPIOG()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::UI::VertexHelper*>**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x29628);
 		}
 
 		static ::UnityEngine::Texture** StaticGet_CPOFKPJOCEF()
 		{
-			return (::UnityEngine::Texture**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x25458);
-		}
-
-		static ::UnityEngine::Mesh** StaticGet_MJJPAPGBALA()
-		{
-			return (::UnityEngine::Mesh**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x25460);
+			return (::UnityEngine::Texture**)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x29630);
 		}
 
 		static ::System::Int32* StaticGet_AOMGOGBFECA()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x7280);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client", "TextIcons")->GetStaticField(0x8980);
 		}
 
 		// static const ::System::Object LHCKIKNCDPE; // 0x0

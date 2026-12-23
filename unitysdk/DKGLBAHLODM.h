@@ -4,18 +4,18 @@ namespace RPG::GameCore { class DecalPuzzleStart; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define DKGLBAHLODM_CCTOR_OFFSET UNITYSDK_OFFSET(0xFFE1310)
-#define DKGLBAHLODM_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE0CC0)
-#define DKGLBAHLODM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFE0CF0)
+#define DKGLBAHLODM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1104FBD0)
+#define DKGLBAHLODM_CTOR_OFFSET UNITYSDK_OFFSET(0x1104F590)
+#define DKGLBAHLODM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1104F5C0)
 
-inline static constexpr unsigned int DKGLBAHLODM_TypeDefinitionIndex = 53875;
+inline static constexpr unsigned int DKGLBAHLODM_TypeDefinitionIndex = 55003;
 
 	class DKGLBAHLODM
 	{
 	public:
 		static ::System::String** StaticGet_IOHHOGLHHCF()
 		{
-			return (::System::String**)UnitySDK::FromName("", "DKGLBAHLODM")->GetStaticField(0x67FB0);
+			return (::System::String**)UnitySDK::FromName("", "DKGLBAHLODM")->GetStaticField(0x3EB90);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DecalPuzzleStart* a2)

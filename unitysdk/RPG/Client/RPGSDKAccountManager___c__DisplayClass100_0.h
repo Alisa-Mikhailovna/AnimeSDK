@@ -4,12 +4,12 @@
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 namespace System { class String; }
 
-#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS100_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE899510)
-#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS100_0__CHECKISPUSHNOTIFYOPEN_B__0_OFFSET UNITYSDK_OFFSET(0xE8A4610)
+#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS100_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF24F600)
+#define RPG_CLIENT_RPGSDKACCOUNTMANAGER___C__DISPLAYCLASS100_0__CHECKISPUSHNOTIFYOPEN_B__0_OFFSET UNITYSDK_OFFSET(0xF25A6F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGSDKAccountManager___c__DisplayClass100_0_TypeDefinitionIndex = 62474;
+	inline static constexpr unsigned int RPGSDKAccountManager___c__DisplayClass100_0_TypeDefinitionIndex = 63635;
 
 	class RPGSDKAccountManager___c__DisplayClass100_0 : public ::System::Object
 	{

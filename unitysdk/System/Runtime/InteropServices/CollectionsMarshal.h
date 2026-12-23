@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_RUNTIME_INTEROPSERVICES_COLLECTIONSMARSHAL_CCTOR_OFFSET UNITYSDK_OFFSET(0x20940AF0)
+#define SYSTEM_RUNTIME_INTEROPSERVICES_COLLECTIONSMARSHAL_CCTOR_OFFSET UNITYSDK_OFFSET(0x21837A90)
 
 namespace System::Runtime::InteropServices
 {
-	inline static constexpr unsigned int CollectionsMarshal_TypeDefinitionIndex = 6090;
+	inline static constexpr unsigned int CollectionsMarshal_TypeDefinitionIndex = 6103;
 
 	class CollectionsMarshal : public ::System::Object
 	{

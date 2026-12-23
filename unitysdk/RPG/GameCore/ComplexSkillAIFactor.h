@@ -8,12 +8,12 @@ namespace RPG::GameCore { class ComplexSkillAIMapper; }
 namespace RPG::GameCore { class ComplexSkillAIPostProcess; }
 namespace RPG::GameCore { class ComplexSkillAISource; }
 
-#define RPG_GAMECORE_COMPLEXSKILLAIFACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DFDF0)
-#define RPG_GAMECORE_COMPLEXSKILLAIFACTOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DFC90)
+#define RPG_GAMECORE_COMPLEXSKILLAIFACTOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69F8A0)
+#define RPG_GAMECORE_COMPLEXSKILLAIFACTOR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F69F740)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComplexSkillAIFactor_TypeDefinitionIndex = 15722;
+	inline static constexpr unsigned int ComplexSkillAIFactor_TypeDefinitionIndex = 16092;
 
 	class ComplexSkillAIFactor : public ::RPG::GameCore::JsonConfig
 	{

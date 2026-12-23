@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemTriggerEventType_TypeDefinitionIndex = 5279;
+	inline static constexpr unsigned int ParticleSystemTriggerEventType_TypeDefinitionIndex = 5291;
 
 	enum class ParticleSystemTriggerEventType : ::System::Int32
 	{

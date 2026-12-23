@@ -5,25 +5,25 @@ namespace RPG::Client { class ChenLingBattleStageData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_CHENLINGBATTLESTAGEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3D8B50)
-#define RPG_CLIENT_CHENLINGBATTLESTAGEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3D8B90)
-#define RPG_CLIENT_CHENLINGBATTLESTAGEINFO___C__GETFINISHSTAGECOUNT_B__15_0_OFFSET UNITYSDK_OFFSET(0xD3D8BA0)
+#define RPG_CLIENT_CHENLINGBATTLESTAGEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDCC55E0)
+#define RPG_CLIENT_CHENLINGBATTLESTAGEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDCC5620)
+#define RPG_CLIENT_CHENLINGBATTLESTAGEINFO___C__GETFINISHSTAGECOUNT_B__15_0_OFFSET UNITYSDK_OFFSET(0xDCC5630)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingBattleStageInfo___c_TypeDefinitionIndex = 62844;
+	inline static constexpr unsigned int ChenLingBattleStageInfo___c_TypeDefinitionIndex = 64020;
 
 	class ChenLingBattleStageInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69210);
-		}
-
 		static ::System::Func_2<::RPG::Client::ChenLingBattleStageData*, ::System::Boolean>** StaticGet___9__15_0()
 		{
-			return (::System::Func_2<::RPG::Client::ChenLingBattleStageData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x69218);
+			return (::System::Func_2<::RPG::Client::ChenLingBattleStageData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9640);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x9648);
 		}
 
 		static ::System::Void _cctor()

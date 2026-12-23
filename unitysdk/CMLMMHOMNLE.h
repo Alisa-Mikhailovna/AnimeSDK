@@ -3,9 +3,9 @@
 #include "unitysdk/CMLMMHOMNLE_InspectType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define CMLMMHOMNLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EED2350)
+#define CMLMMHOMNLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD876F0)
 
-inline static constexpr unsigned int CMLMMHOMNLE_TypeDefinitionIndex = 25517;
+inline static constexpr unsigned int CMLMMHOMNLE_TypeDefinitionIndex = 26175;
 
 	class CMLMMHOMNLE : public ::System::Attribute
 	{

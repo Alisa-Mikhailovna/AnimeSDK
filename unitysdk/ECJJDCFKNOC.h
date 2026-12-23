@@ -3,10 +3,10 @@
 class AFFPPNMGCMF;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ECJJDCFKNOC_CTOR_OFFSET UNITYSDK_OFFSET(0x13AC3090)
-#define ECJJDCFKNOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13AC30C0)
+#define ECJJDCFKNOC_CTOR_OFFSET UNITYSDK_OFFSET(0x1522CB40)
+#define ECJJDCFKNOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1522CB70)
 
-inline static constexpr unsigned int ECJJDCFKNOC_TypeDefinitionIndex = 55327;
+inline static constexpr unsigned int ECJJDCFKNOC_TypeDefinitionIndex = 56456;
 
 	class ECJJDCFKNOC
 	{

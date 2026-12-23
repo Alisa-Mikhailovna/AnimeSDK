@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HMBIHENJNMJ;
 
-#define IOJFBCMGMCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD50A20)
+#define IOJFBCMGMCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC9A20)
 
-inline static constexpr unsigned int IOJFBCMGMCB_TypeDefinitionIndex = 44212;
+inline static constexpr unsigned int IOJFBCMGMCB_TypeDefinitionIndex = 44870;
 
 	class IOJFBCMGMCB : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class ECONLFPJNAA;
 
-#define HLGMAAPMLLO_CTOR_OFFSET UNITYSDK_OFFSET(0x16CB92F0)
-#define HLGMAAPMLLO_HEPPBBLLBPN_OFFSET UNITYSDK_OFFSET(0x16CB9290)
+#define HLGMAAPMLLO_CTOR_OFFSET UNITYSDK_OFFSET(0x17836600)
+#define HLGMAAPMLLO_HEPPBBLLBPN_OFFSET UNITYSDK_OFFSET(0x178365A0)
 
-inline static constexpr unsigned int HLGMAAPMLLO_TypeDefinitionIndex = 57517;
+inline static constexpr unsigned int HLGMAAPMLLO_TypeDefinitionIndex = 58648;
 
 	class HLGMAAPMLLO : public ::System::Object
 	{

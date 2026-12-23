@@ -4,16 +4,16 @@
 class JIGPGHCDBOE;
 class JLOEANPJEHC;
 
-#define JLOEANPJEHC___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA7CE90)
-#define JLOEANPJEHC___C__DISPLAYCLASS5_0__PERFORM_B__0_OFFSET UNITYSDK_OFFSET(0xBA7D730)
+#define JLOEANPJEHC___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC16C400)
+#define JLOEANPJEHC___C__DISPLAYCLASS5_0__PERFORM_B__0_OFFSET UNITYSDK_OFFSET(0xC16CCA0)
 
-inline static constexpr unsigned int JLOEANPJEHC___c__DisplayClass5_0_TypeDefinitionIndex = 82575;
+inline static constexpr unsigned int JLOEANPJEHC___c__DisplayClass5_0_TypeDefinitionIndex = 84485;
 
 	class JLOEANPJEHC___c__DisplayClass5_0 : public ::System::Object
 	{
 	public:
-		::JIGPGHCDBOE* batch; // 0x10
-		::JLOEANPJEHC* __4__this; // 0x18
+		::JLOEANPJEHC* __4__this; // 0x10
+		::JIGPGHCDBOE* batch; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JLOEANPJEHC___C__DISPLAYCLASS5_0_CTOR_OFFSET))(this);

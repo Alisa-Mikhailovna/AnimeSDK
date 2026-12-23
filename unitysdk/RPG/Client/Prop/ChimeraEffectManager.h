@@ -5,12 +5,12 @@ namespace RPG::Client { class AttachPointMapping; }
 namespace RPG::GameCore { class ChimeraFireEffect; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_PROP_CHIMERAEFFECTMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xE711CA0)
-#define RPG_CLIENT_PROP_CHIMERAEFFECTMANAGER_PLAY_OFFSET UNITYSDK_OFFSET(0xE7117A0)
+#define RPG_CLIENT_PROP_CHIMERAEFFECTMANAGER_CTOR_OFFSET UNITYSDK_OFFSET(0xF0C7C20)
+#define RPG_CLIENT_PROP_CHIMERAEFFECTMANAGER_PLAY_OFFSET UNITYSDK_OFFSET(0xF0C77B0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraEffectManager_TypeDefinitionIndex = 81166;
+	inline static constexpr unsigned int ChimeraEffectManager_TypeDefinitionIndex = 83071;
 
 	class ChimeraEffectManager : public ::UnityEngine::MonoBehaviour
 	{

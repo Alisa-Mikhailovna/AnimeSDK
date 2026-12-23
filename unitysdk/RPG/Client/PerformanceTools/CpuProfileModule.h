@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PerformanceTools
 {
-	inline static constexpr unsigned int CpuProfileModule_TypeDefinitionIndex = 76180;
+	inline static constexpr unsigned int CpuProfileModule_TypeDefinitionIndex = 77412;
 
 	enum class CpuProfileModule : ::System::Int32
 	{

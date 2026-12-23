@@ -3,6 +3,7 @@
 #include "unitysdk/RPG/Client/OpenWorld/VolumeBase.h"
 class FECDLDCCHPN;
 class LJFHKAJPFNE;
+class OJMGONHMBLC;
 namespace RPG::Client { class Stage; }
 namespace RPG::GameCore { class FilterVolumeData; }
 namespace RPG::GameCore { class StageVolumeComponentData; }
@@ -15,40 +16,44 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_CLIENT_OPENWORLD_VOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xE4A61A0)
-#define RPG_CLIENT_OPENWORLD_VOLUME_FROMSTAGECONFIG_1_OFFSET UNITYSDK_OFFSET(0xE4A52E0)
-#define RPG_CLIENT_OPENWORLD_VOLUME_FROMSTAGECONFIG_OFFSET UNITYSDK_OFFSET(0xE4A42E0)
-#define RPG_CLIENT_OPENWORLD_VOLUME_GET_ATTACHREGIONVOLUMEINDEX_OFFSET UNITYSDK_OFFSET(0xE4A6180)
-#define RPG_CLIENT_OPENWORLD_VOLUME_GET_ATTACHREGION_OFFSET UNITYSDK_OFFSET(0xE4A6160)
-#define RPG_CLIENT_OPENWORLD_VOLUME_GET_OWNERSTAGE_OFFSET UNITYSDK_OFFSET(0xE4A6140)
-#define RPG_CLIENT_OPENWORLD_VOLUME_LEGLFLJLHOJ_OFFSET UNITYSDK_OFFSET(0xE4A4860)
-#define RPG_CLIENT_OPENWORLD_VOLUME_LKINOKFJPCL_OFFSET UNITYSDK_OFFSET(0xE4A5910)
-#define RPG_CLIENT_OPENWORLD_VOLUME_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xE4A4F10)
-#define RPG_CLIENT_OPENWORLD_VOLUME_NLCAAMLMPME_OFFSET UNITYSDK_OFFSET(0xE4A4D70)
-#define RPG_CLIENT_OPENWORLD_VOLUME_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xE4A5800)
-#define RPG_CLIENT_OPENWORLD_VOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xE4A5780)
-#define RPG_CLIENT_OPENWORLD_VOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0xE4A56F0)
-#define RPG_CLIENT_OPENWORLD_VOLUME_SET_ATTACHREGIONVOLUMEINDEX_OFFSET UNITYSDK_OFFSET(0xE4A6190)
-#define RPG_CLIENT_OPENWORLD_VOLUME_SET_ATTACHREGION_OFFSET UNITYSDK_OFFSET(0xE4A6170)
-#define RPG_CLIENT_OPENWORLD_VOLUME_SET_OWNERSTAGE_OFFSET UNITYSDK_OFFSET(0xE4A6150)
+#define RPG_CLIENT_OPENWORLD_VOLUME_CTOR_OFFSET UNITYSDK_OFFSET(0xEE5CF80)
+#define RPG_CLIENT_OPENWORLD_VOLUME_FROMSTAGECONFIG_1_OFFSET UNITYSDK_OFFSET(0xEE5C010)
+#define RPG_CLIENT_OPENWORLD_VOLUME_FROMSTAGECONFIG_OFFSET UNITYSDK_OFFSET(0xEE5AFA0)
+#define RPG_CLIENT_OPENWORLD_VOLUME_GET_ATTACHREGIONVOLUMEINDEX_OFFSET UNITYSDK_OFFSET(0xEE5CF60)
+#define RPG_CLIENT_OPENWORLD_VOLUME_GET_ATTACHREGION_OFFSET UNITYSDK_OFFSET(0xEE5CF40)
+#define RPG_CLIENT_OPENWORLD_VOLUME_GET_OWNERMANAGER_OFFSET UNITYSDK_OFFSET(0xEE5C420)
+#define RPG_CLIENT_OPENWORLD_VOLUME_GET_OWNERSTAGE_OFFSET UNITYSDK_OFFSET(0xEE5CF20)
+#define RPG_CLIENT_OPENWORLD_VOLUME_JKCAFLMLFNI_OFFSET UNITYSDK_OFFSET(0xEE5C440)
+#define RPG_CLIENT_OPENWORLD_VOLUME_LEGLFLJLHOJ_OFFSET UNITYSDK_OFFSET(0xEE5B520)
+#define RPG_CLIENT_OPENWORLD_VOLUME_LKINOKFJPCL_OFFSET UNITYSDK_OFFSET(0xEE5C6C0)
+#define RPG_CLIENT_OPENWORLD_VOLUME_LMCEDCHJKFF_OFFSET UNITYSDK_OFFSET(0xEE5BBD0)
+#define RPG_CLIENT_OPENWORLD_VOLUME_NLCAAMLMPME_OFFSET UNITYSDK_OFFSET(0xEE5BA30)
+#define RPG_CLIENT_OPENWORLD_VOLUME_ONDESTROY_OFFSET UNITYSDK_OFFSET(0xEE5C5B0)
+#define RPG_CLIENT_OPENWORLD_VOLUME_ONDISABLE_OFFSET UNITYSDK_OFFSET(0xEE5C500)
+#define RPG_CLIENT_OPENWORLD_VOLUME_ONENABLE_OFFSET UNITYSDK_OFFSET(0xEE5C4A0)
+#define RPG_CLIENT_OPENWORLD_VOLUME_SET_ATTACHREGIONVOLUMEINDEX_OFFSET UNITYSDK_OFFSET(0xEE5CF70)
+#define RPG_CLIENT_OPENWORLD_VOLUME_SET_ATTACHREGION_OFFSET UNITYSDK_OFFSET(0xEE5CF50)
+#define RPG_CLIENT_OPENWORLD_VOLUME_SET_OWNERMANAGER_OFFSET UNITYSDK_OFFSET(0xEE5C430)
+#define RPG_CLIENT_OPENWORLD_VOLUME_SET_OWNERSTAGE_OFFSET UNITYSDK_OFFSET(0xEE5CF30)
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int Volume_TypeDefinitionIndex = 76127;
+	inline static constexpr unsigned int Volume_TypeDefinitionIndex = 77359;
 
 	class Volume : public ::RPG::Client::OpenWorld::VolumeBase
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::GameCore::StageVolumeComponentData*>* StageVolumeComponents; // 0xF0
-		::System::Collections::Generic::List_1<::RPG::GameCore::StreamingBlockVolumeComponentEditorData*>* BlockVolumeList; // 0xF8
-		::System::Collections::Generic::List_1<::FECDLDCCHPN*>* VolumeComponents; // 0x100
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Single>* VolumeToSceneObjectsLodScaleEditor; // 0x108
-		::System::Boolean EMHAACACFOM; // 0x110
+		::OJMGONHMBLC* _OwnerManager_k__BackingField; // 0xF0
+		::System::Collections::Generic::List_1<::RPG::GameCore::StageVolumeComponentData*>* StageVolumeComponents; // 0xF8
+		::System::Collections::Generic::List_1<::RPG::GameCore::StreamingBlockVolumeComponentEditorData*>* BlockVolumeList; // 0x100
+		::System::Collections::Generic::List_1<::FECDLDCCHPN*>* VolumeComponents; // 0x108
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Single>* VolumeToSceneObjectsLodScaleEditor; // 0x110
+		::System::Boolean EMHAACACFOM; // 0x118
 		::System::Byte _padding0[0x7];
-		::RPG::Client::Stage* _OwnerStage_k__BackingField; // 0x118
-		::System::UInt32 _AttachRegion_k__BackingField; // 0x120
-		::System::UInt32 _AttachRegionVolumeIndex_k__BackingField; // 0x124
-		::RPG::GameCore::FilterVolumeData* FilterVolumeData; // 0x128
+		::RPG::Client::Stage* _OwnerStage_k__BackingField; // 0x120
+		::System::UInt32 _AttachRegion_k__BackingField; // 0x128
+		::System::UInt32 _AttachRegionVolumeIndex_k__BackingField; // 0x12C
+		::RPG::GameCore::FilterVolumeData* FilterVolumeData; // 0x130
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_OPENWORLD_VOLUME_CTOR_OFFSET))(this);
@@ -72,6 +77,21 @@ namespace RPG::Client::OpenWorld
 		::System::Void LEGLFLJLHOJ(::Il2CppArray<::RPG::GameCore::StageVolumeComponentData*>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::RPG::GameCore::StageVolumeComponentData*>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_OPENWORLD_VOLUME_LEGLFLJLHOJ_OFFSET))(this, a1);
+		}
+
+		::OJMGONHMBLC* get_OwnerManager()
+		{
+			return ((::OJMGONHMBLC*(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_OPENWORLD_VOLUME_GET_OWNERMANAGER_OFFSET))(this);
+		}
+
+		::System::Void set_OwnerManager(::OJMGONHMBLC* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::OJMGONHMBLC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_OPENWORLD_VOLUME_SET_OWNERMANAGER_OFFSET))(this, a1);
+		}
+
+		::System::Void JKCAFLMLFNI(::OJMGONHMBLC* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::OJMGONHMBLC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_OPENWORLD_VOLUME_JKCAFLMLFNI_OFFSET))(this, a1);
 		}
 
 		::System::Void OnEnable()

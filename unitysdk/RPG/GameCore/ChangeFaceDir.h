@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChangeFaceDir; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_CHANGEFACEDIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1E777F20)
-#define RPG_GAMECORE_CHANGEFACEDIR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E777F60)
-#define RPG_GAMECORE_CHANGEFACEDIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E777EC0)
+#define RPG_GAMECORE_CHANGEFACEDIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1F627060)
+#define RPG_GAMECORE_CHANGEFACEDIR_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6270A0)
+#define RPG_GAMECORE_CHANGEFACEDIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F627000)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChangeFaceDir_TypeDefinitionIndex = 22859;
+	inline static constexpr unsigned int ChangeFaceDir_TypeDefinitionIndex = 23507;
 
 	class ChangeFaceDir : public ::RPG::GameCore::TaskConfig
 	{

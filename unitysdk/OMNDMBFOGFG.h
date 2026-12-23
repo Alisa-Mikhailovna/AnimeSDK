@@ -4,9 +4,9 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OMNDMBFOGFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB5FDE0)
+#define OMNDMBFOGFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9BB370)
 
-inline static constexpr unsigned int OMNDMBFOGFG_TypeDefinitionIndex = 44860;
+inline static constexpr unsigned int OMNDMBFOGFG_TypeDefinitionIndex = 45557;
 
 	class OMNDMBFOGFG : public ::System::Object
 	{

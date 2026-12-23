@@ -4,25 +4,25 @@
 namespace RPG::Client { class ItemData; }
 namespace RPG::Client { class PlayerReturnExtraHcoinItemData; }
 
-#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xE697750)
-#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE697990)
-#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA_GET_REWARDITEMDATA_OFFSET UNITYSDK_OFFSET(0xE697A20)
-#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA__CREATEHCOINITEMDATA_OFFSET UNITYSDK_OFFSET(0xE6979A0)
+#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA_CREATE_OFFSET UNITYSDK_OFFSET(0xF04DA10)
+#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF04DC50)
+#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA_GET_REWARDITEMDATA_OFFSET UNITYSDK_OFFSET(0xF04DCE0)
+#define RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA__CREATEHCOINITEMDATA_OFFSET UNITYSDK_OFFSET(0xF04DC60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlayerReturnExtraHcoinItemData_TypeDefinitionIndex = 63281;
+	inline static constexpr unsigned int PlayerReturnExtraHcoinItemData_TypeDefinitionIndex = 64459;
 
 	class PlayerReturnExtraHcoinItemData : public ::System::Object
 	{
 	public:
 		::RPG::Client::ItemData* _RewardItemData; // 0x10
-		::System::UInt32 RewardID; // 0x18
-		::System::UInt32 CurrentProgressHcoin; // 0x1C
-		::System::Single BeginUIRatio; // 0x20
+		::System::UInt32 ExtraHcoinNum; // 0x18
+		::System::UInt32 HcoinThreshold; // 0x1C
+		::System::UInt32 CurrentProgressHcoin; // 0x20
 		::System::Single ExtraHcoinUIProgressRatio; // 0x24
-		::System::UInt32 HcoinThreshold; // 0x28
-		::System::UInt32 ExtraHcoinNum; // 0x2C
+		::System::Single BeginUIRatio; // 0x28
+		::System::UInt32 RewardID; // 0x2C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PLAYERRETURNEXTRAHCOINITEMDATA_CTOR_OFFSET))(this);

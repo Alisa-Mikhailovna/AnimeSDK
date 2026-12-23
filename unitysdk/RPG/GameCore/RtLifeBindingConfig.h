@@ -8,13 +8,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace SimpleJSON { class JSONNode; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RTLIFEBINDINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC73A70)
-#define RPG_GAMECORE_RTLIFEBINDINGCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1EC73A80)
-#define RPG_GAMECORE_RTLIFEBINDINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC73910)
+#define RPG_GAMECORE_RTLIFEBINDINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1AFE0)
+#define RPG_GAMECORE_RTLIFEBINDINGCONFIG_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1FB1AFF0)
+#define RPG_GAMECORE_RTLIFEBINDINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1AE80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtLifeBindingConfig_TypeDefinitionIndex = 24615;
+	inline static constexpr unsigned int RtLifeBindingConfig_TypeDefinitionIndex = 25265;
 
 	class RtLifeBindingConfig : public ::RPG::GameCore::JsonConfig
 	{

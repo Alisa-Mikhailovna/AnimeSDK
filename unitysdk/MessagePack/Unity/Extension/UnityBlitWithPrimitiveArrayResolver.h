@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace MessagePack::Unity::Extension { class UnityBlitWithPrimitiveArrayResolver; }
 
-#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITWITHPRIMITIVEARRAYRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCECBB0)
-#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITWITHPRIMITIVEARRAYRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCECBA0)
+#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITWITHPRIMITIVEARRAYRESOLVER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB086F0)
+#define MESSAGEPACK_UNITY_EXTENSION_UNITYBLITWITHPRIMITIVEARRAYRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB086E0)
 
 namespace MessagePack::Unity::Extension
 {
-	inline static constexpr unsigned int UnityBlitWithPrimitiveArrayResolver_TypeDefinitionIndex = 10157;
+	inline static constexpr unsigned int UnityBlitWithPrimitiveArrayResolver_TypeDefinitionIndex = 10286;
 
 	class UnityBlitWithPrimitiveArrayResolver : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Unity::Extension::UnityBlitWithPrimitiveArrayResolver** StaticGet_Instance()
 		{
-			return (::MessagePack::Unity::Extension::UnityBlitWithPrimitiveArrayResolver**)UnitySDK::FromName("MessagePack.Unity.Extension", "UnityBlitWithPrimitiveArrayResolver")->GetStaticField(0x730);
+			return (::MessagePack::Unity::Extension::UnityBlitWithPrimitiveArrayResolver**)UnitySDK::FromName("MessagePack.Unity.Extension", "UnityBlitWithPrimitiveArrayResolver")->GetStaticField(0x760);
 		}
 
 		::System::Void _ctor()

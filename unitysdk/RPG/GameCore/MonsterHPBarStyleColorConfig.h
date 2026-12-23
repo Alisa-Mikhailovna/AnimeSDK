@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonsterHPBarStyleColorConfig; }
 namespace RPG::GameCore { class MonsterHPBarStyleColorSetting; }
 
-#define RPG_GAMECORE_MONSTERHPBARSTYLECOLORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD0600)
-#define RPG_GAMECORE_MONSTERHPBARSTYLECOLORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD0520)
+#define RPG_GAMECORE_MONSTERHPBARSTYLECOLORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F97AC50)
+#define RPG_GAMECORE_MONSTERHPBARSTYLECOLORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F97AB70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterHPBarStyleColorConfig_TypeDefinitionIndex = 17322;
+	inline static constexpr unsigned int MonsterHPBarStyleColorConfig_TypeDefinitionIndex = 17939;
 
 	class MonsterHPBarStyleColorConfig : public ::RPG::GameCore::JsonConfig
 	{

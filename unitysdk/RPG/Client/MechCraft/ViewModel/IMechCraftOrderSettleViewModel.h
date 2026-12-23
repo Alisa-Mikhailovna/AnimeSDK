@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int IMechCraftOrderSettleViewModel_TypeDefinitionIndex = 82503;
+	inline static constexpr unsigned int IMechCraftOrderSettleViewModel_TypeDefinitionIndex = 84413;
 
 	class IMechCraftOrderSettleViewModel
 	{

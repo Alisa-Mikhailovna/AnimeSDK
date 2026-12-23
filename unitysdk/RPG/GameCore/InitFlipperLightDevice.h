@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicStringList; }
 namespace RPG::GameCore { class InitFlipperLightDevice; }
 
-#define RPG_GAMECORE_INITFLIPPERLIGHTDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E99B610)
-#define RPG_GAMECORE_INITFLIPPERLIGHTDEVICE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E99B620)
-#define RPG_GAMECORE_INITFLIPPERLIGHTDEVICE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E99B5D0)
+#define RPG_GAMECORE_INITFLIPPERLIGHTDEVICE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F874F90)
+#define RPG_GAMECORE_INITFLIPPERLIGHTDEVICE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F874FA0)
+#define RPG_GAMECORE_INITFLIPPERLIGHTDEVICE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F874F50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InitFlipperLightDevice_TypeDefinitionIndex = 22748;
+	inline static constexpr unsigned int InitFlipperLightDevice_TypeDefinitionIndex = 23395;
 
 	class InitFlipperLightDevice : public ::RPG::GameCore::TaskConfig
 	{

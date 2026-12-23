@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class OFKKIMABHJD;
 
-#define BMPICAPOOFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC742640)
+#define BMPICAPOOFD_CTOR_OFFSET UNITYSDK_OFFSET(0xCE32820)
 
-inline static constexpr unsigned int BMPICAPOOFD_TypeDefinitionIndex = 65487;
+inline static constexpr unsigned int BMPICAPOOFD_TypeDefinitionIndex = 66675;
 
 	class BMPICAPOOFD : public ::System::Object
 	{

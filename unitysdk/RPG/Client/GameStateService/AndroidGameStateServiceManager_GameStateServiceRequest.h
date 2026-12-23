@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_GAMESTATESERVICE_ANDROIDGAMESTATESERVICEMANAGER_GAMESTATESERVICEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0xE590)
+#define RPG_CLIENT_GAMESTATESERVICE_ANDROIDGAMESTATESERVICEMANAGER_GAMESTATESERVICEREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0xEB90)
 
 namespace RPG::Client::GameStateService
 {
-	inline static constexpr unsigned int AndroidGameStateServiceManager_GameStateServiceRequest_TypeDefinitionIndex = 77956;
+	inline static constexpr unsigned int AndroidGameStateServiceManager_GameStateServiceRequest_TypeDefinitionIndex = 79200;
 
 	struct alignas(8) AndroidGameStateServiceManager_GameStateServiceRequest
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class HAFCMNPMFGO;
 
-#define IPOBEBLBPHO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8675F0)
+#define IPOBEBLBPHO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6AA8F0)
 
-inline static constexpr unsigned int IPOBEBLBPHO_TypeDefinitionIndex = 37381;
+inline static constexpr unsigned int IPOBEBLBPHO_TypeDefinitionIndex = 38041;
 
 	class IPOBEBLBPHO : public ::System::Object
 	{

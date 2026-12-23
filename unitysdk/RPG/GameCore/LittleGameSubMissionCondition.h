@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameSubMissionCondition; }
 
-#define RPG_GAMECORE_LITTLEGAMESUBMISSIONCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA29CA0)
-#define RPG_GAMECORE_LITTLEGAMESUBMISSIONCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA29B80)
+#define RPG_GAMECORE_LITTLEGAMESUBMISSIONCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D43D0)
+#define RPG_GAMECORE_LITTLEGAMESUBMISSIONCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D4290)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSubMissionCondition_TypeDefinitionIndex = 19028;
+	inline static constexpr unsigned int LittleGameSubMissionCondition_TypeDefinitionIndex = 19648;
 
 	class LittleGameSubMissionCondition : public ::RPG::GameCore::JsonConfig
 	{

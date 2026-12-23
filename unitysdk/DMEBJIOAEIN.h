@@ -4,10 +4,10 @@
 class NMBCOGABNMC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DMEBJIOAEIN_CTOR_OFFSET UNITYSDK_OFFSET(0x10632A20)
-#define DMEBJIOAEIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10632B00)
+#define DMEBJIOAEIN_CTOR_OFFSET UNITYSDK_OFFSET(0x11699D50)
+#define DMEBJIOAEIN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11699E30)
 
-inline static constexpr unsigned int DMEBJIOAEIN_TypeDefinitionIndex = 56924;
+inline static constexpr unsigned int DMEBJIOAEIN_TypeDefinitionIndex = 58053;
 
 	class DMEBJIOAEIN
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define NGJILGODIOP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF39000)
-#define NGJILGODIOP_GET_STAGESTEPTYPE_OFFSET UNITYSDK_OFFSET(0x1FF39210)
+#define NGJILGODIOP_CTOR_OFFSET UNITYSDK_OFFSET(0x20E28F30)
+#define NGJILGODIOP_GET_STAGESTEPTYPE_OFFSET UNITYSDK_OFFSET(0x20E29140)
 
-inline static constexpr unsigned int NGJILGODIOP_TypeDefinitionIndex = 45293;
+inline static constexpr unsigned int NGJILGODIOP_TypeDefinitionIndex = 46088;
 
 	class NGJILGODIOP : public ::System::Attribute
 	{

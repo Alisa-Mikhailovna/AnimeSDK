@@ -3,15 +3,15 @@
 #include "unitysdk/System/Object.h"
 namespace ZXing::Aztec::Internal { class Token; }
 
-#define ZXING_AZTEC_INTERNAL_TOKEN_ADDBINARYSHIFT_OFFSET UNITYSDK_OFFSET(0x20952C50)
-#define ZXING_AZTEC_INTERNAL_TOKEN_ADD_OFFSET UNITYSDK_OFFSET(0x20952BB0)
-#define ZXING_AZTEC_INTERNAL_TOKEN_CCTOR_OFFSET UNITYSDK_OFFSET(0x20952EB0)
-#define ZXING_AZTEC_INTERNAL_TOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x2094C570)
-#define ZXING_AZTEC_INTERNAL_TOKEN_GET_PREVIOUS_OFFSET UNITYSDK_OFFSET(0x20952EA0)
+#define ZXING_AZTEC_INTERNAL_TOKEN_ADDBINARYSHIFT_OFFSET UNITYSDK_OFFSET(0x21849D10)
+#define ZXING_AZTEC_INTERNAL_TOKEN_ADD_OFFSET UNITYSDK_OFFSET(0x21849C70)
+#define ZXING_AZTEC_INTERNAL_TOKEN_CCTOR_OFFSET UNITYSDK_OFFSET(0x21849F70)
+#define ZXING_AZTEC_INTERNAL_TOKEN_CTOR_OFFSET UNITYSDK_OFFSET(0x21843630)
+#define ZXING_AZTEC_INTERNAL_TOKEN_GET_PREVIOUS_OFFSET UNITYSDK_OFFSET(0x21849F60)
 
 namespace ZXing::Aztec::Internal
 {
-	inline static constexpr unsigned int Token_TypeDefinitionIndex = 7028;
+	inline static constexpr unsigned int Token_TypeDefinitionIndex = 7041;
 
 	class Token : public ::System::Object
 	{
@@ -19,7 +19,7 @@ namespace ZXing::Aztec::Internal
 		::ZXing::Aztec::Internal::Token* previous; // 0x10
 		static ::ZXing::Aztec::Internal::Token** StaticGet_EMPTY()
 		{
-			return (::ZXing::Aztec::Internal::Token**)UnitySDK::FromName("ZXing.Aztec.Internal", "Token")->GetStaticField(0x41250);
+			return (::ZXing::Aztec::Internal::Token**)UnitySDK::FromName("ZXing.Aztec.Internal", "Token")->GetStaticField(0x31290);
 		}
 
 		::System::Void _ctor(::ZXing::Aztec::Internal::Token* a1)

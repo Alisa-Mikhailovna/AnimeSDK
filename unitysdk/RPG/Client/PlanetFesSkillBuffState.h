@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesSkillBuffState_TypeDefinitionIndex = 68569;
+	inline static constexpr unsigned int PlanetFesSkillBuffState_TypeDefinitionIndex = 69761;
 
 	enum class PlanetFesSkillBuffState : ::System::Int32
 	{

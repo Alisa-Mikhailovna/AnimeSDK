@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureDyingStyle_TypeDefinitionIndex = 24947;
+	inline static constexpr unsigned int AdventureDyingStyle_TypeDefinitionIndex = 25601;
 
 	enum class AdventureDyingStyle : ::System::Int32
 	{

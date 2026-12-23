@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GAIJNANMMHK_CTOR_OFFSET UNITYSDK_OFFSET(0x16870810)
-#define GAIJNANMMHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16870840)
+#define GAIJNANMMHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1736F970)
+#define GAIJNANMMHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1736F9A0)
 
-inline static constexpr unsigned int GAIJNANMMHK_TypeDefinitionIndex = 56672;
+inline static constexpr unsigned int GAIJNANMMHK_TypeDefinitionIndex = 57801;
 
 	class GAIJNANMMHK
 	{

@@ -11,85 +11,85 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC8D0D0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC8D110)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__BUILDBINDINGS_B__121_0_OFFSET UNITYSDK_OFFSET(0xDC8D320)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__118_0_OFFSET UNITYSDK_OFFSET(0xDC8D280)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__118_1_OFFSET UNITYSDK_OFFSET(0xDC8D2A0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETENEMYDIFFSPOTLIGHTCONFIGS_B__119_0_OFFSET UNITYSDK_OFFSET(0xDC8D2C0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SHOULDSHOWTRAITLAYERBUFFMARKONBOARD_B__84_0_OFFSET UNITYSDK_OFFSET(0xDC8D250)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SYNCGUIDETRACKS_B__55_1_OFFSET UNITYSDK_OFFSET(0xDC8D1A0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SYNCGUIDETRACKS_B__55_2_OFFSET UNITYSDK_OFFSET(0xDC8D1C0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__TRACK_B__51_0_OFFSET UNITYSDK_OFFSET(0xDC8D180)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C___CLONEGROUPS_B__56_0_OFFSET UNITYSDK_OFFSET(0xDC8D1E0)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C___SYNCTRACKS_B__45_0_OFFSET UNITYSDK_OFFSET(0xDC8D120)
-#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C___SYNCTRACKS_B__45_2_OFFSET UNITYSDK_OFFSET(0xDC8D130)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE62E140)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE62E180)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__BUILDBINDINGS_B__126_0_OFFSET UNITYSDK_OFFSET(0xE62E390)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__123_0_OFFSET UNITYSDK_OFFSET(0xE62E2F0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__123_1_OFFSET UNITYSDK_OFFSET(0xE62E310)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETENEMYDIFFSPOTLIGHTCONFIGS_B__124_0_OFFSET UNITYSDK_OFFSET(0xE62E330)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SHOULDSHOWTRAITLAYERBUFFMARKONBOARD_B__86_0_OFFSET UNITYSDK_OFFSET(0xE62E2C0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SYNCGUIDETRACKS_B__55_1_OFFSET UNITYSDK_OFFSET(0xE62E210)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SYNCGUIDETRACKS_B__55_2_OFFSET UNITYSDK_OFFSET(0xE62E230)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__TRACK_B__51_0_OFFSET UNITYSDK_OFFSET(0xE62E1F0)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C___CLONEGROUPS_B__56_0_OFFSET UNITYSDK_OFFSET(0xE62E250)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C___SYNCTRACKS_B__45_0_OFFSET UNITYSDK_OFFSET(0xE62E190)
+#define RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C___SYNCTRACKS_B__45_2_OFFSET UNITYSDK_OFFSET(0xE62E1A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightSpotLightManager___c_TypeDefinitionIndex = 66963;
+	inline static constexpr unsigned int GridFightSpotLightManager___c_TypeDefinitionIndex = 68156;
 
 	class GridFightSpotLightManager___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>** StaticGet___9__51_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE770);
-		}
-
-		static ::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>** StaticGet___9__118_0()
-		{
-			return (::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE778);
-		}
-
-		static ::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>** StaticGet___9__118_1()
-		{
-			return (::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE780);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>** StaticGet___9__55_2()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE788);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>** StaticGet___9__119_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE790);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE798);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D240);
 		}
 
-		static ::System::Func_2<::ACNDKIFJLJC*, ::System::Boolean>** StaticGet___9__84_0()
+		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>** StaticGet___9__51_0()
 		{
-			return (::System::Func_2<::ACNDKIFJLJC*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE7A0);
-		}
-
-		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::RPG::Client::GridFightSpotLightTrackGroup*>** StaticGet___9__56_0()
-		{
-			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::RPG::Client::GridFightSpotLightTrackGroup*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE7A8);
-		}
-
-		static ::System::Comparison_1<::RPG::Client::GridFightSpotLightTrack*>** StaticGet___9__45_2()
-		{
-			return (::System::Comparison_1<::RPG::Client::GridFightSpotLightTrack*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE7B0);
+			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D248);
 		}
 
 		static ::System::Func_2<::OGEIHMPCFKA*, ::System::Boolean>** StaticGet___9__45_0()
 		{
-			return (::System::Func_2<::OGEIHMPCFKA*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE7B8);
+			return (::System::Func_2<::OGEIHMPCFKA*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D250);
+		}
+
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__126_0()
+		{
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D258);
+		}
+
+		static ::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>** StaticGet___9__123_0()
+		{
+			return (::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D260);
+		}
+
+		static ::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>** StaticGet___9__123_1()
+		{
+			return (::System::Func_2<::ACNDKIFJLJC*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D268);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>** StaticGet___9__124_0()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightSpotLightConfig*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D270);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>** StaticGet___9__55_1()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE7C0);
+			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D278);
 		}
 
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>** StaticGet___9__121_0()
+		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::RPG::Client::GridFightSpotLightTrackGroup*>** StaticGet___9__56_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xE7C8);
+			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrackGroup*, ::RPG::Client::GridFightSpotLightTrackGroup*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D280);
+		}
+
+		static ::System::Func_2<::ACNDKIFJLJC*, ::System::Boolean>** StaticGet___9__86_0()
+		{
+			return (::System::Func_2<::ACNDKIFJLJC*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D288);
+		}
+
+		static ::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>** StaticGet___9__55_2()
+		{
+			return (::System::Func_2<::RPG::Client::GridFightSpotLightTrack*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D290);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::GridFightSpotLightTrack*>** StaticGet___9__45_2()
+		{
+			return (::System::Comparison_1<::RPG::Client::GridFightSpotLightTrack*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1D298);
 		}
 
 		static ::System::Void _cctor()
@@ -132,29 +132,29 @@ namespace RPG::Client
 			return ((::RPG::Client::GridFightSpotLightTrackGroup*(*)(::PVOID, ::RPG::Client::GridFightSpotLightTrackGroup*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C___CLONEGROUPS_B__56_0_OFFSET))(this, a1);
 		}
 
-		::System::Boolean _ShouldShowTraitLayerBuffMarkOnBoard_b__84_0(::ACNDKIFJLJC* a1)
+		::System::Boolean _ShouldShowTraitLayerBuffMarkOnBoard_b__86_0(::ACNDKIFJLJC* a1)
 		{
-			return ((::System::Boolean(*)(::PVOID, ::ACNDKIFJLJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SHOULDSHOWTRAITLAYERBUFFMARKONBOARD_B__84_0_OFFSET))(this, a1);
+			return ((::System::Boolean(*)(::PVOID, ::ACNDKIFJLJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__SHOULDSHOWTRAITLAYERBUFFMARKONBOARD_B__86_0_OFFSET))(this, a1);
 		}
 
-		::System::UInt32 _GetBindings_b__118_0(::ACNDKIFJLJC* a1)
+		::System::UInt32 _GetBindings_b__123_0(::ACNDKIFJLJC* a1)
 		{
-			return ((::System::UInt32(*)(::PVOID, ::ACNDKIFJLJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__118_0_OFFSET))(this, a1);
+			return ((::System::UInt32(*)(::PVOID, ::ACNDKIFJLJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__123_0_OFFSET))(this, a1);
 		}
 
-		::System::UInt32 _GetBindings_b__118_1(::ACNDKIFJLJC* a1)
+		::System::UInt32 _GetBindings_b__123_1(::ACNDKIFJLJC* a1)
 		{
-			return ((::System::UInt32(*)(::PVOID, ::ACNDKIFJLJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__118_1_OFFSET))(this, a1);
+			return ((::System::UInt32(*)(::PVOID, ::ACNDKIFJLJC*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETBINDINGS_B__123_1_OFFSET))(this, a1);
 		}
 
-		::System::UInt32 _GetEnemyDiffSpotLightConfigs_b__119_0(::RPG::Client::GridFightSpotLightConfig* a1)
+		::System::UInt32 _GetEnemyDiffSpotLightConfigs_b__124_0(::RPG::Client::GridFightSpotLightConfig* a1)
 		{
-			return ((::System::UInt32(*)(::PVOID, ::RPG::Client::GridFightSpotLightConfig*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETENEMYDIFFSPOTLIGHTCONFIGS_B__119_0_OFFSET))(this, a1);
+			return ((::System::UInt32(*)(::PVOID, ::RPG::Client::GridFightSpotLightConfig*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__GETENEMYDIFFSPOTLIGHTCONFIGS_B__124_0_OFFSET))(this, a1);
 		}
 
-		::System::UInt32 _BuildBindings_b__121_0(::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32> a1)
+		::System::UInt32 _BuildBindings_b__126_0(::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32> a1)
 		{
-			return ((::System::UInt32(*)(::PVOID, ::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__BUILDBINDINGS_B__121_0_OFFSET))(this, a1);
+			return ((::System::UInt32(*)(::PVOID, ::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::System::UInt32>))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTSPOTLIGHTMANAGER___C__BUILDBINDINGS_B__126_0_OFFSET))(this, a1);
 		}
 
 	};

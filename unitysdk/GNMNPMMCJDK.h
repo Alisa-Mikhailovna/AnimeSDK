@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class ChimeraAbilityPassive; }
 
-#define GNMNPMMCJDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC78860)
+#define GNMNPMMCJDK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE9810)
 
-inline static constexpr unsigned int GNMNPMMCJDK_TypeDefinitionIndex = 42958;
+inline static constexpr unsigned int GNMNPMMCJDK_TypeDefinitionIndex = 43604;
 
 	class GNMNPMMCJDK : public ::System::Object
 	{

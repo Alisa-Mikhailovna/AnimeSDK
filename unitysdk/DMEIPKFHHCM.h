@@ -4,17 +4,17 @@
 class DMEIPKFHHCM;
 class FCOEMCEDLNL;
 
-#define DMEIPKFHHCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF10820)
-#define DMEIPKFHHCM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF10640)
+#define DMEIPKFHHCM_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED8A360)
+#define DMEIPKFHHCM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED8A180)
 
-inline static constexpr unsigned int DMEIPKFHHCM_TypeDefinitionIndex = 14134;
+inline static constexpr unsigned int DMEIPKFHHCM_TypeDefinitionIndex = 14500;
 
 	class DMEIPKFHHCM : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* AKHHKMDFGKC; // 0x10
-		::System::UInt32 KILKOKMKNML; // 0x18
-		::System::UInt32 JDLPMOKEBPD; // 0x1C
+		::System::UInt32 JDLPMOKEBPD; // 0x18
+		::System::UInt32 KILKOKMKNML; // 0x1C
 		::System::Boolean JPGBOENKPLK; // 0x20
 		::System::Void _ctor()
 		{

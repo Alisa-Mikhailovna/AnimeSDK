@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ClientPunkLordShareType_TypeDefinitionIndex = 68690;
+	inline static constexpr unsigned int ClientPunkLordShareType_TypeDefinitionIndex = 69891;
 
 	enum class ClientPunkLordShareType : ::System::Int32
 	{

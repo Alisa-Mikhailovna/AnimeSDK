@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PamAIConstValue; }
 namespace RPG::GameCore { class PamLevelInfo; }
 
-#define RPG_GAMECORE_PAMAICONSTVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB03DB0)
-#define RPG_GAMECORE_PAMAICONSTVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB03A10)
+#define RPG_GAMECORE_PAMAICONSTVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AE380)
+#define RPG_GAMECORE_PAMAICONSTVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9ADFE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PamAIConstValue_TypeDefinitionIndex = 15781;
+	inline static constexpr unsigned int PamAIConstValue_TypeDefinitionIndex = 16151;
 
 	class PamAIConstValue : public ::RPG::GameCore::JsonConfig
 	{

@@ -8,23 +8,23 @@ namespace RPG::Client { class GridFightTraitSubTraitConfig; }
 namespace RPG::GameCore { class GridFightRoleChooseRow; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xDC1A0E0)
-#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_GET_CHOOSEDESC_OFFSET UNITYSDK_OFFSET(0xDC19E50)
-#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_GET_SHOWTRAITS_OFFSET UNITYSDK_OFFSET(0xDC19EC0)
-#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_GET_SUBTRAITCONFIG_OFFSET UNITYSDK_OFFSET(0xDC19E30)
-#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_SET_SUBTRAITCONFIG_OFFSET UNITYSDK_OFFSET(0xDC19E40)
-#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION__GETSHOWTRAITCONFIGS_OFFSET UNITYSDK_OFFSET(0xDC19F10)
+#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_CTOR_OFFSET UNITYSDK_OFFSET(0xE53C310)
+#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_GET_CHOOSEDESC_OFFSET UNITYSDK_OFFSET(0xE53C080)
+#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_GET_SHOWTRAITS_OFFSET UNITYSDK_OFFSET(0xE53C0F0)
+#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_GET_SUBTRAITCONFIG_OFFSET UNITYSDK_OFFSET(0xE53C060)
+#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION_SET_SUBTRAITCONFIG_OFFSET UNITYSDK_OFFSET(0xE53C070)
+#define RPG_CLIENT_GRIDFIGHTPARTNEROPTION__GETSHOWTRAITCONFIGS_OFFSET UNITYSDK_OFFSET(0xE53C140)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPartnerOption_TypeDefinitionIndex = 67260;
+	inline static constexpr unsigned int GridFightPartnerOption_TypeDefinitionIndex = 68452;
 
 	class GridFightPartnerOption : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GridFightRoleChooseRow* _ConfigRow; // 0x10
-		::RPG::Client::GridFightTraitSubTraitConfig* _SubTraitConfig_k__BackingField; // 0x18
-		::RPG::Client::GridFightRole* OptionRole; // 0x20
+		::RPG::Client::GridFightRole* OptionRole; // 0x10
+		::RPG::GameCore::GridFightRoleChooseRow* _ConfigRow; // 0x18
+		::RPG::Client::GridFightTraitSubTraitConfig* _SubTraitConfig_k__BackingField; // 0x20
 		::System::Void _ctor(::RPG::Client::GridFightRole* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::GridFightRole*))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTPARTNEROPTION_CTOR_OFFSET))(this, a1);

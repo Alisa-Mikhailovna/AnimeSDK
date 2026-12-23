@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerSelectionType_TypeDefinitionIndex = 24962;
+	inline static constexpr unsigned int TriggerSelectionType_TypeDefinitionIndex = 25617;
 
 	enum class TriggerSelectionType : ::System::Int32
 	{

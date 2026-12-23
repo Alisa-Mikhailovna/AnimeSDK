@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTextSwitchDisplayType_TypeDefinitionIndex = 67062;
+	inline static constexpr unsigned int GridFightTextSwitchDisplayType_TypeDefinitionIndex = 68254;
 
 	enum class GridFightTextSwitchDisplayType : ::System::Int32
 	{

@@ -4,11 +4,11 @@
 namespace RPG::Client { class PenaconyEndmostChronicleSimpleTalkItemData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PENACONYENDMOSTCHRONICLESIMPLETALKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE4F0C20)
+#define RPG_CLIENT_PENACONYENDMOSTCHRONICLESIMPLETALKDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEEA7950)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PenaconyEndmostChronicleSimpleTalkData_TypeDefinitionIndex = 68039;
+	inline static constexpr unsigned int PenaconyEndmostChronicleSimpleTalkData_TypeDefinitionIndex = 69231;
 
 	class PenaconyEndmostChronicleSimpleTalkData : public ::System::Object
 	{

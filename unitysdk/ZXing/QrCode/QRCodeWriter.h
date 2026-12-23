@@ -9,13 +9,13 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace ZXing::Common { class BitMatrix; }
 namespace ZXing::QrCode::Internal { class QRCode; }
 
-#define ZXING_QRCODE_QRCODEWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x20966B30)
-#define ZXING_QRCODE_QRCODEWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x20994FB0)
-#define ZXING_QRCODE_QRCODEWRITER_RENDERRESULT_OFFSET UNITYSDK_OFFSET(0x20995870)
+#define ZXING_QRCODE_QRCODEWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2185DEE0)
+#define ZXING_QRCODE_QRCODEWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x2188C4F0)
+#define ZXING_QRCODE_QRCODEWRITER_RENDERRESULT_OFFSET UNITYSDK_OFFSET(0x2188CDB0)
 
 namespace ZXing::QrCode
 {
-	inline static constexpr unsigned int QRCodeWriter_TypeDefinitionIndex = 7029;
+	inline static constexpr unsigned int QRCodeWriter_TypeDefinitionIndex = 7042;
 
 	class QRCodeWriter : public ::System::Object
 	{

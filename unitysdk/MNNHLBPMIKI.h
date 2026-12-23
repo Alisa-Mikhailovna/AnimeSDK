@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SetMazePuzzleChallengeProgress; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MNNHLBPMIKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC2D6B40)
-#define MNNHLBPMIKI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC2D6B50)
-#define MNNHLBPMIKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2D6B90)
-#define MNNHLBPMIKI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC2D6F70)
-#define MNNHLBPMIKI_TICK_OFFSET UNITYSDK_OFFSET(0xC2D6FC0)
+#define MNNHLBPMIKI_CTOR_OFFSET UNITYSDK_OFFSET(0xCA6E170)
+#define MNNHLBPMIKI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCA6E180)
+#define MNNHLBPMIKI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA6E1C0)
+#define MNNHLBPMIKI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCA6E560)
+#define MNNHLBPMIKI_TICK_OFFSET UNITYSDK_OFFSET(0xCA6E5B0)
 
-inline static constexpr unsigned int MNNHLBPMIKI_TypeDefinitionIndex = 54405;
+inline static constexpr unsigned int MNNHLBPMIKI_TypeDefinitionIndex = 55534;
 
 	class MNNHLBPMIKI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetMazePuzzleChallengeProgress* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetMazePuzzleChallengeProgress* OFKGLJOAMLD; // 0x20
 		::System::UInt32 DNCPEJNPCBC; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetMazePuzzleChallengeProgress* a2)
 		{

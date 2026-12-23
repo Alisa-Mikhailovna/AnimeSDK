@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IKHOLDALLCL_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E101700)
-#define IKHOLDALLCL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E101CD0)
-#define IKHOLDALLCL_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E101870)
-#define IKHOLDALLCL_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E101170)
-#define IKHOLDALLCL_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E101400)
-#define IKHOLDALLCL_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E101910)
-#define IKHOLDALLCL_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E101960)
-#define IKHOLDALLCL_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E101740)
-#define IKHOLDALLCL_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E1013A0)
-#define IKHOLDALLCL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E101570)
-#define IKHOLDALLCL_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E1017D0)
-#define IKHOLDALLCL_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E1010F0)
+#define IKHOLDALLCL_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1EF8A770)
+#define IKHOLDALLCL_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EF8AD40)
+#define IKHOLDALLCL_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1EF8A8E0)
+#define IKHOLDALLCL_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1EF8A1E0)
+#define IKHOLDALLCL_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1EF8A470)
+#define IKHOLDALLCL_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1EF8A980)
+#define IKHOLDALLCL_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1EF8A9D0)
+#define IKHOLDALLCL_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1EF8A7B0)
+#define IKHOLDALLCL_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1EF8A410)
+#define IKHOLDALLCL_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1EF8A5E0)
+#define IKHOLDALLCL_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1EF8A840)
+#define IKHOLDALLCL_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1EF8A160)
 
-inline static constexpr unsigned int IKHOLDALLCL_TypeDefinitionIndex = 13107;
+inline static constexpr unsigned int IKHOLDALLCL_TypeDefinitionIndex = 13473;
 
 	class IKHOLDALLCL : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraMotionRow*>** StaticGet_EHNHPCGDOIO()
+		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraMotionRow*>**)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0x1BF20);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0xFD50);
 		}
 
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0x1BF28);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0xFD58);
 		}
 
-		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraMotionRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0x1BF30);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0x5B90);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChimeraMotionRow*>**)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0xFD60);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0x5B91);
+			return (::System::Byte*)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0x5840);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "IKHOLDALLCL")->GetStaticField(0x5841);
 		}
 
 		static ::System::Void _cctor()

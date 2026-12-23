@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class ACKABEKCMOH;
-class ACKABEKCMOH_NHGPPEFMBMD;
+class ACKABEKCMOH_JPMOCCEJPNE;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Component; }
 
-#define IGIHJMJPCAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x173BFC70)
-#define IGIHJMJPCAJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x173BF9A0)
-#define IGIHJMJPCAJ_IHOIDNEEMKC_OFFSET UNITYSDK_OFFSET(0x173BF840)
-#define IGIHJMJPCAJ_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0x173BF700)
+#define IGIHJMJPCAJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBD70760)
+#define IGIHJMJPCAJ_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xBD70490)
+#define IGIHJMJPCAJ_IHOIDNEEMKC_OFFSET UNITYSDK_OFFSET(0xBD70300)
+#define IGIHJMJPCAJ_MPFKCHHCIMO_OFFSET UNITYSDK_OFFSET(0xBD701C0)
 
-inline static constexpr unsigned int IGIHJMJPCAJ_TypeDefinitionIndex = 67890;
+inline static constexpr unsigned int IGIHJMJPCAJ_TypeDefinitionIndex = 69082;
 
 	class IGIHJMJPCAJ : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::ACKABEKCMOH*>* KEKLDOLJKBF; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::ACKABEKCMOH*>* EDOMPLHAILA; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::ACKABEKCMOH*>* EDOMPLHAILA; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::ACKABEKCMOH*>* KEKLDOLJKBF; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IGIHJMJPCAJ_CTOR_OFFSET))(this);
@@ -29,9 +29,9 @@ inline static constexpr unsigned int IGIHJMJPCAJ_TypeDefinitionIndex = 67890;
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Component*))((::PBYTE)hIl2Cpp + IGIHJMJPCAJ_MPFKCHHCIMO_OFFSET))(this, a1);
 		}
 
-		::System::Void IHOIDNEEMKC(::System::String* a1, ::ACKABEKCMOH_NHGPPEFMBMD* a2)
+		::System::Void IHOIDNEEMKC(::System::String* a1, ::ACKABEKCMOH_JPMOCCEJPNE* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::String*, ::ACKABEKCMOH_NHGPPEFMBMD*))((::PBYTE)hIl2Cpp + IGIHJMJPCAJ_IHOIDNEEMKC_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::ACKABEKCMOH_JPMOCCEJPNE*))((::PBYTE)hIl2Cpp + IGIHJMJPCAJ_IHOIDNEEMKC_OFFSET))(this, a1, a2);
 		}
 
 		::System::Void HADOHLNHHGB()

@@ -9,19 +9,19 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define EBHNFJFACOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF2F860)
-#define EBHNFJFACOE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DF2F8A0)
-#define EBHNFJFACOE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DF2F800)
+#define EBHNFJFACOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDAA7E0)
+#define EBHNFJFACOE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EDAA820)
+#define EBHNFJFACOE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDAA780)
 
-inline static constexpr unsigned int EBHNFJFACOE_TypeDefinitionIndex = 24106;
+inline static constexpr unsigned int EBHNFJFACOE_TypeDefinitionIndex = 24756;
 
 	class EBHNFJFACOE : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::NILMOLIGDGM* EABKOHGCHFP; // 0x20
-		::RPG::GameCore::DynamicFloat* AADNIFFHHDD; // 0x28
-		::System::String* GFNAPNFFGPJ; // 0x30
+		::RPG::GameCore::DynamicFloat* AADNIFFHHDD; // 0x18
+		::System::String* GFNAPNFFGPJ; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::NILMOLIGDGM* EABKOHGCHFP; // 0x30
 		::RPG::GameCore::CustomizedMonsterStanceBarType NPHAFHNNHEE; // 0x38
 		::System::Void _ctor()
 		{

@@ -4,11 +4,11 @@
 namespace Entitas { class IContext; }
 namespace Entitas { class IEntity; }
 
-#define ENTITAS_CONTEXTSTILLHASRETAINEDENTITIESEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759D720)
+#define ENTITAS_CONTEXTSTILLHASRETAINEDENTITIESEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E971C0)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int ContextStillHasRetainedEntitiesException_TypeDefinitionIndex = 10001;
+	inline static constexpr unsigned int ContextStillHasRetainedEntitiesException_TypeDefinitionIndex = 10130;
 
 	class ContextStillHasRetainedEntitiesException : public ::Entitas::EntitasException
 	{

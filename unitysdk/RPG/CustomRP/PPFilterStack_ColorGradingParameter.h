@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Color.h"
 #include "unitysdk/UnityEngine/Vector4.h"
 
-#define RPG_CUSTOMRP_PPFILTERSTACK_COLORGRADINGPARAMETER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x101720)
-#define RPG_CUSTOMRP_PPFILTERSTACK_COLORGRADINGPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x101710)
+#define RPG_CUSTOMRP_PPFILTERSTACK_COLORGRADINGPARAMETER_CTOR_1_OFFSET UNITYSDK_OFFSET(0x107A10)
+#define RPG_CUSTOMRP_PPFILTERSTACK_COLORGRADINGPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x107A00)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PPFilterStack_ColorGradingParameter_TypeDefinitionIndex = 52940;
+	inline static constexpr unsigned int PPFilterStack_ColorGradingParameter_TypeDefinitionIndex = 54052;
 
 	struct alignas(4) PPFilterStack_ColorGradingParameter
 	{

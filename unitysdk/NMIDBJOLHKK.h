@@ -3,10 +3,10 @@
 class CIDMEPLLPIM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NMIDBJOLHKK_CTOR_OFFSET UNITYSDK_OFFSET(0xC56EDA0)
-#define NMIDBJOLHKK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC56EDD0)
+#define NMIDBJOLHKK_CTOR_OFFSET UNITYSDK_OFFSET(0xCD22E10)
+#define NMIDBJOLHKK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD22E40)
 
-inline static constexpr unsigned int NMIDBJOLHKK_TypeDefinitionIndex = 56709;
+inline static constexpr unsigned int NMIDBJOLHKK_TypeDefinitionIndex = 57838;
 
 	class NMIDBJOLHKK
 	{

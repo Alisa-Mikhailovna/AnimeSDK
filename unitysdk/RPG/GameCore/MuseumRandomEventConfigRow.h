@@ -6,22 +6,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MuseumRandomEventConfigRow; }
 
-#define RPG_GAMECORE_MUSEUMRANDOMEVENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE2B00)
-#define RPG_GAMECORE_MUSEUMRANDOMEVENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAE23C0)
+#define RPG_GAMECORE_MUSEUMRANDOMEVENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F98D0E0)
+#define RPG_GAMECORE_MUSEUMRANDOMEVENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F98C9A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MuseumRandomEventConfigRow_TypeDefinitionIndex = 14403;
+	inline static constexpr unsigned int MuseumRandomEventConfigRow_TypeDefinitionIndex = 14769;
 
 	class MuseumRandomEventConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* EventTypeParameter; // 0x10
 		::Il2CppArray<::System::UInt32>* TriggerTypeParameter; // 0x18
-		::System::UInt32 RandomEventID; // 0x20
-		::RPG::GameCore::MuseumRandomEventType EventType; // 0x24
-		::RPG::Client::TextID EventTitle; // 0x28
-		::RPG::Client::TextID Event; // 0x38
+		::RPG::Client::TextID EventTitle; // 0x20
+		::RPG::Client::TextID Event; // 0x30
+		::System::UInt32 RandomEventID; // 0x40
+		::RPG::GameCore::MuseumRandomEventType EventType; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_MUSEUMRANDOMEVENTCONFIGROW_CTOR_OFFSET))(this);

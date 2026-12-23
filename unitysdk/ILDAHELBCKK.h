@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPamNormalAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILDAHELBCKK_CTOR_OFFSET UNITYSDK_OFFSET(0x1747CDF0)
-#define ILDAHELBCKK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1747CE20)
+#define ILDAHELBCKK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE513D0)
+#define ILDAHELBCKK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE51400)
 
-inline static constexpr unsigned int ILDAHELBCKK_TypeDefinitionIndex = 54322;
+inline static constexpr unsigned int ILDAHELBCKK_TypeDefinitionIndex = 55451;
 
 	class ILDAHELBCKK
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/EnviromentSystemV2Space/EnvConfigType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define GNDMOHDFAGN_CTOR_OFFSET UNITYSDK_OFFSET(0x16A81820)
+#define GNDMOHDFAGN_CTOR_OFFSET UNITYSDK_OFFSET(0x1759EF10)
 
-inline static constexpr unsigned int GNDMOHDFAGN_TypeDefinitionIndex = 50407;
+inline static constexpr unsigned int GNDMOHDFAGN_TypeDefinitionIndex = 51264;
 
 	class GNDMOHDFAGN : public ::System::Attribute
 	{

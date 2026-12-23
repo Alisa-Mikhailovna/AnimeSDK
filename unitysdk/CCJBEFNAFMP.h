@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ModifyFMChannelSourceSignal; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CCJBEFNAFMP_CTOR_OFFSET UNITYSDK_OFFSET(0xCE30B10)
-#define CCJBEFNAFMP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCE30B40)
+#define CCJBEFNAFMP_CTOR_OFFSET UNITYSDK_OFFSET(0xD7ED540)
+#define CCJBEFNAFMP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD7ED570)
 
-inline static constexpr unsigned int CCJBEFNAFMP_TypeDefinitionIndex = 54186;
+inline static constexpr unsigned int CCJBEFNAFMP_TypeDefinitionIndex = 55315;
 
 	class CCJBEFNAFMP
 	{

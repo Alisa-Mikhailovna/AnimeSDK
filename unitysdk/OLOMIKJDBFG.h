@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterAlwaysIdleState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OLOMIKJDBFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC814CD0)
-#define OLOMIKJDBFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC814D00)
+#define OLOMIKJDBFG_CTOR_OFFSET UNITYSDK_OFFSET(0xD011BC0)
+#define OLOMIKJDBFG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD011BF0)
 
-inline static constexpr unsigned int OLOMIKJDBFG_TypeDefinitionIndex = 56549;
+inline static constexpr unsigned int OLOMIKJDBFG_TypeDefinitionIndex = 57678;
 
 	class OLOMIKJDBFG
 	{

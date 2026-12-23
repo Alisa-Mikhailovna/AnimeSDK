@@ -4,9 +4,9 @@
 class EJJAGEEGEKA;
 namespace System { class Action; }
 
-#define LOEGHBCPHJP_CTOR_OFFSET UNITYSDK_OFFSET(0xC05E680)
+#define LOEGHBCPHJP_CTOR_OFFSET UNITYSDK_OFFSET(0xC7CC200)
 
-inline static constexpr unsigned int LOEGHBCPHJP_TypeDefinitionIndex = 74156;
+inline static constexpr unsigned int LOEGHBCPHJP_TypeDefinitionIndex = 75366;
 
 	class LOEGHBCPHJP : public ::System::Object
 	{

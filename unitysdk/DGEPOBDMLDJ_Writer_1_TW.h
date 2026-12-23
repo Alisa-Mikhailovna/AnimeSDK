@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/MulticastDelegate.h"
 
-inline static constexpr unsigned int DGEPOBDMLDJ_Writer_1_TW_TypeDefinitionIndex = 6552;
+inline static constexpr unsigned int DGEPOBDMLDJ_Writer_1_TW_TypeDefinitionIndex = 6565;
 
 	template <typename T>
 	class DGEPOBDMLDJ_Writer_1_TW : public ::System::MulticastDelegate

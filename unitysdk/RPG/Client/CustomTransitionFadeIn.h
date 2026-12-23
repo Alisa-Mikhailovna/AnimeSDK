@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class AnimationClip; }
 
-#define RPG_CLIENT_CUSTOMTRANSITIONFADEIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD557B10)
+#define RPG_CLIENT_CUSTOMTRANSITIONFADEIN_CTOR_OFFSET UNITYSDK_OFFSET(0xDE99380)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CustomTransitionFadeIn_TypeDefinitionIndex = 74909;
+	inline static constexpr unsigned int CustomTransitionFadeIn_TypeDefinitionIndex = 76135;
 
 	class CustomTransitionFadeIn : public ::System::Object
 	{

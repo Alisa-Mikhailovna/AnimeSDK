@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_MONODEBUGSPINEANIMRUNTIMEPREVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE1DDCD0)
+#define RPG_CLIENT_MONODEBUGSPINEANIMRUNTIMEPREVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xEB90F80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoDebugSpineAnimRuntimePreview_TypeDefinitionIndex = 70977;
+	inline static constexpr unsigned int MonoDebugSpineAnimRuntimePreview_TypeDefinitionIndex = 72181;
 
 	class MonoDebugSpineAnimRuntimePreview : public ::UnityEngine::MonoBehaviour
 	{

@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DKICGLIHCMG_CTOR_OFFSET UNITYSDK_OFFSET(0xFFE6660)
-#define DKICGLIHCMG_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xFFE65C0)
+#define DKICGLIHCMG_CTOR_OFFSET UNITYSDK_OFFSET(0x11054F20)
+#define DKICGLIHCMG_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0x11054E80)
 
-inline static constexpr unsigned int DKICGLIHCMG_TypeDefinitionIndex = 63866;
+inline static constexpr unsigned int DKICGLIHCMG_TypeDefinitionIndex = 65043;
 
 	class DKICGLIHCMG : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int ChimeraDuelNodeImplState_TypeDefinitionIndex = 80985;
+	inline static constexpr unsigned int ChimeraDuelNodeImplState_TypeDefinitionIndex = 82890;
 
 	enum class ChimeraDuelNodeImplState : ::System::Int32
 	{

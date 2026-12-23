@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYMECHATRONTABVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xE10C0A0)
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYMECHATRONTABVIEWMODEL_GET_INDEX_OFFSET UNITYSDK_OFFSET(0xE10CE00)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYMECHATRONTABVIEWMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xEABE850)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTDIYMECHATRONTABVIEWMODEL_GET_INDEX_OFFSET UNITYSDK_OFFSET(0xEABF5B0)
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftDiyMechatronTabViewModel_TypeDefinitionIndex = 82389;
+	inline static constexpr unsigned int MechCraftDiyMechatronTabViewModel_TypeDefinitionIndex = 84299;
 
 	class MechCraftDiyMechatronTabViewModel : public ::System::Object
 	{

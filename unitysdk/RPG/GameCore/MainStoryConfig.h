@@ -7,12 +7,12 @@ namespace RPG::GameCore { class WaypointMaterial; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_MAINSTORYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA41860)
-#define RPG_GAMECORE_MAINSTORYCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA415E0)
+#define RPG_GAMECORE_MAINSTORYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8EBCE0)
+#define RPG_GAMECORE_MAINSTORYCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8EBA60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MainStoryConfig_TypeDefinitionIndex = 19152;
+	inline static constexpr unsigned int MainStoryConfig_TypeDefinitionIndex = 19773;
 
 	class MainStoryConfig : public ::RPG::GameCore::JsonConfig
 	{

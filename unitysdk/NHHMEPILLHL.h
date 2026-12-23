@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NHHMEPILLHL_TypeDefinitionIndex = 33731;
+inline static constexpr unsigned int NHHMEPILLHL_TypeDefinitionIndex = 34489;
 
 	enum class NHHMEPILLHL : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_SCOPEDREFATTRIBUTE_A91233E49EB580C7_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD620A0)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_SCOPEDREFATTRIBUTE_A91233E49EB580C7_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7DAF0)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int ScopedRefAttribute_A91233E49EB580C7_TypeDefinitionIndex = 7164;
+	inline static constexpr unsigned int ScopedRefAttribute_A91233E49EB580C7_TypeDefinitionIndex = 7177;
 
 	class ScopedRefAttribute_A91233E49EB580C7 : public ::System::Attribute
 	{

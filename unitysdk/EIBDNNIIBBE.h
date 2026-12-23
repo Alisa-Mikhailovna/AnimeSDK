@@ -6,16 +6,16 @@ class KIEIGGGKJOD;
 class OBJANKHLNGO;
 namespace RPG::Client::FateRin::Card { class IFateRinSystemCardViewModel; }
 
-#define EIBDNNIIBBE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x163FA250)
-#define EIBDNNIIBBE_CTOR_OFFSET UNITYSDK_OFFSET(0x163FA240)
+#define EIBDNNIIBBE_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16EAE9C0)
+#define EIBDNNIIBBE_CTOR_OFFSET UNITYSDK_OFFSET(0x16EAE9B0)
 
-inline static constexpr unsigned int EIBDNNIIBBE_TypeDefinitionIndex = 83938;
+inline static constexpr unsigned int EIBDNNIIBBE_TypeDefinitionIndex = 85865;
 
 	class EIBDNNIIBBE : public ::System::Object
 	{
 	public:
-		::KIEIGGGKJOD* DCJKFEDHKFF; // 0x10
-		::OBJANKHLNGO* GJALMBBNNOF; // 0x18
+		::OBJANKHLNGO* GJALMBBNNOF; // 0x10
+		::KIEIGGGKJOD* DCJKFEDHKFF; // 0x18
 		::System::Void _ctor(::KIEIGGGKJOD* a1, ::OBJANKHLNGO* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::KIEIGGGKJOD*, ::OBJANKHLNGO*))((::PBYTE)hIl2Cpp + EIBDNNIIBBE_CTOR_OFFSET))(this, a1, a2);

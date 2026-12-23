@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleLifeTime_TypeDefinitionIndex = 17068;
+	inline static constexpr unsigned int MarbleLifeTime_TypeDefinitionIndex = 17683;
 
 	enum class MarbleLifeTime : ::System::Int32
 	{

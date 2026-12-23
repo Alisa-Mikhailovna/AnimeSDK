@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IEntityScaledTimeService_1_TypeDefinitionIndex = 43398;
+	inline static constexpr unsigned int IEntityScaledTimeService_1_TypeDefinitionIndex = 44046;
 
 	template <typename T>
 	class IEntityScaledTimeService_1

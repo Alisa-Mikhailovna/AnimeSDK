@@ -6,19 +6,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PunkLordRewardFinishWayRow; }
 
-#define RPG_GAMECORE_PUNKLORDREWARDFINISHWAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB75D70)
-#define RPG_GAMECORE_PUNKLORDREWARDFINISHWAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB75B60)
+#define RPG_GAMECORE_PUNKLORDREWARDFINISHWAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4DBC0)
+#define RPG_GAMECORE_PUNKLORDREWARDFINISHWAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA4D9B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PunkLordRewardFinishWayRow_TypeDefinitionIndex = 12354;
+	inline static constexpr unsigned int PunkLordRewardFinishWayRow_TypeDefinitionIndex = 12719;
 
 	class PunkLordRewardFinishWayRow : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID FinishName; // 0x10
-		::System::UInt32 FinishPoint; // 0x20
-		::System::UInt32 FinishID; // 0x24
+		::System::UInt32 FinishID; // 0x20
+		::System::UInt32 FinishPoint; // 0x24
 		::RPG::GameCore::PunkLordMonsterRare FinishRare; // 0x28
 		::System::Void _ctor()
 		{

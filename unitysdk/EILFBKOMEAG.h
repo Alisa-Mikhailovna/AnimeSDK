@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/AttackDamageType.h"
 #include "unitysdk/System/Object.h"
 
-#define EILFBKOMEAG_FNCNMCEOALF_1_OFFSET UNITYSDK_OFFSET(0x164103E0)
-#define EILFBKOMEAG_FNCNMCEOALF_OFFSET UNITYSDK_OFFSET(0x16410370)
+#define EILFBKOMEAG_FNCNMCEOALF_1_OFFSET UNITYSDK_OFFSET(0x16ECE150)
+#define EILFBKOMEAG_FNCNMCEOALF_OFFSET UNITYSDK_OFFSET(0x16ECE0E0)
 
-inline static constexpr unsigned int EILFBKOMEAG_TypeDefinitionIndex = 84218;
+inline static constexpr unsigned int EILFBKOMEAG_TypeDefinitionIndex = 86891;
 
 	class EILFBKOMEAG : public ::System::Object
 	{

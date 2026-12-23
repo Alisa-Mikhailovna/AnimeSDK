@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeMonsterName; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BCDODIAMEGG_CTOR_OFFSET UNITYSDK_OFFSET(0x1709DCE0)
-#define BCDODIAMEGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1709DD10)
+#define BCDODIAMEGG_CTOR_OFFSET UNITYSDK_OFFSET(0xBB062B0)
+#define BCDODIAMEGG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB062E0)
 
-inline static constexpr unsigned int BCDODIAMEGG_TypeDefinitionIndex = 56099;
+inline static constexpr unsigned int BCDODIAMEGG_TypeDefinitionIndex = 57228;
 
 	class BCDODIAMEGG
 	{

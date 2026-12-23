@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HoyoTagSide_TypeDefinitionIndex = 18477;
+	inline static constexpr unsigned int HoyoTagSide_TypeDefinitionIndex = 19097;
 
 	enum class HoyoTagSide : ::System::Int32
 	{

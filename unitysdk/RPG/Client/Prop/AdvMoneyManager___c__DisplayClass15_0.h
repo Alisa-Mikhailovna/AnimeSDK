@@ -4,18 +4,18 @@
 class FKMJCOHPKCG;
 namespace RPG::Client::Prop { class AdvMoneyManager; }
 
-#define RPG_CLIENT_PROP_ADVMONEYMANAGER___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE6B53F0)
-#define RPG_CLIENT_PROP_ADVMONEYMANAGER___C__DISPLAYCLASS15_0__LOGICTICK_B__0_OFFSET UNITYSDK_OFFSET(0xE6B6C10)
+#define RPG_CLIENT_PROP_ADVMONEYMANAGER___C__DISPLAYCLASS15_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF06C1B0)
+#define RPG_CLIENT_PROP_ADVMONEYMANAGER___C__DISPLAYCLASS15_0__LOGICTICK_B__0_OFFSET UNITYSDK_OFFSET(0xF06DB50)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int AdvMoneyManager___c__DisplayClass15_0_TypeDefinitionIndex = 80927;
+	inline static constexpr unsigned int AdvMoneyManager___c__DisplayClass15_0_TypeDefinitionIndex = 82832;
 
 	class AdvMoneyManager___c__DisplayClass15_0 : public ::System::Object
 	{
 	public:
-		::FKMJCOHPKCG* money; // 0x10
-		::RPG::Client::Prop::AdvMoneyManager* __4__this; // 0x18
+		::RPG::Client::Prop::AdvMoneyManager* __4__this; // 0x10
+		::FKMJCOHPKCG* money; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PROP_ADVMONEYMANAGER___C__DISPLAYCLASS15_0_CTOR_OFFSET))(this);

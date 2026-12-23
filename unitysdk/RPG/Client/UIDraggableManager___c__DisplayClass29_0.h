@@ -5,12 +5,12 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Action_2; }
 namespace XLua { class LuaTable; }
 
-#define RPG_CLIENT_UIDRAGGABLEMANAGER___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE55E80)
-#define RPG_CLIENT_UIDRAGGABLEMANAGER___C__DISPLAYCLASS29_0__LUABINDDRAGENTERCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xEE56B20)
+#define RPG_CLIENT_UIDRAGGABLEMANAGER___C__DISPLAYCLASS29_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF8064A0)
+#define RPG_CLIENT_UIDRAGGABLEMANAGER___C__DISPLAYCLASS29_0__LUABINDDRAGENTERCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xF807190)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIDraggableManager___c__DisplayClass29_0_TypeDefinitionIndex = 71047;
+	inline static constexpr unsigned int UIDraggableManager___c__DisplayClass29_0_TypeDefinitionIndex = 72253;
 
 	class UIDraggableManager___c__DisplayClass29_0 : public ::System::Object
 	{

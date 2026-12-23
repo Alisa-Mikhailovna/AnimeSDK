@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define PNPFAIHJMMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCA00)
+#define PNPFAIHJMMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA16C20)
 
-inline static constexpr unsigned int PNPFAIHJMMI_TypeDefinitionIndex = 43419;
+inline static constexpr unsigned int PNPFAIHJMMI_TypeDefinitionIndex = 44067;
 
 	class PNPFAIHJMMI : public ::System::Object
 	{

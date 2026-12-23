@@ -4,11 +4,11 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define BIGINTEGERLIBRARY_BIGINTEGEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x20945540)
+#define BIGINTEGERLIBRARY_BIGINTEGEREXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x2183C5A0)
 
 namespace BigIntegerLibrary
 {
-	inline static constexpr unsigned int BigIntegerException_TypeDefinitionIndex = 7044;
+	inline static constexpr unsigned int BigIntegerException_TypeDefinitionIndex = 7057;
 
 	class BigIntegerException : public ::System::Exception
 	{

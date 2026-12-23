@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TRFMsgType_TypeDefinitionIndex = 43411;
+	inline static constexpr unsigned int TRFMsgType_TypeDefinitionIndex = 44059;
 
 	enum class TRFMsgType : ::System::Int32
 	{

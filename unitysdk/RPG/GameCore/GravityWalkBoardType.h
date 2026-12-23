@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GravityWalkBoardType_TypeDefinitionIndex = 18729;
+	inline static constexpr unsigned int GravityWalkBoardType_TypeDefinitionIndex = 19349;
 
 	enum class GravityWalkBoardType : ::System::Int32
 	{

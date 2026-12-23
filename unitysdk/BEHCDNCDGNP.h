@@ -5,10 +5,10 @@
 class MKNALGLEBNA;
 namespace RPG::Client { class RogueFormulaInfo; }
 
-#define BEHCDNCDGNP_CTOR_OFFSET UNITYSDK_OFFSET(0xB7D9970)
-#define BEHCDNCDGNP_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xB7D9980)
+#define BEHCDNCDGNP_CTOR_OFFSET UNITYSDK_OFFSET(0xBEF6EA0)
+#define BEHCDNCDGNP_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xBEF6EB0)
 
-inline static constexpr unsigned int BEHCDNCDGNP_TypeDefinitionIndex = 69024;
+inline static constexpr unsigned int BEHCDNCDGNP_TypeDefinitionIndex = 70225;
 
 	class BEHCDNCDGNP : public ::KJNJKIMNDMH
 	{

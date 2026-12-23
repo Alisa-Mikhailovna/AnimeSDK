@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimMiniGameEnterType_TypeDefinitionIndex = 44545;
+	inline static constexpr unsigned int FiveDimMiniGameEnterType_TypeDefinitionIndex = 45203;
 
 	enum class FiveDimMiniGameEnterType : ::System::Int32
 	{

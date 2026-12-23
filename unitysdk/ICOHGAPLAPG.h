@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define ICOHGAPLAPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0D6B20)
+#define ICOHGAPLAPG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF5DC90)
 
-inline static constexpr unsigned int ICOHGAPLAPG_TypeDefinitionIndex = 10828;
+inline static constexpr unsigned int ICOHGAPLAPG_TypeDefinitionIndex = 11118;
 
 	class ICOHGAPLAPG : public ::System::Attribute
 	{

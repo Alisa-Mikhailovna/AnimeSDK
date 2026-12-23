@@ -6,10 +6,10 @@ class AOIOJIPNOAL;
 class FCOEMCEDLNL;
 namespace System { class String; }
 
-#define AOIOJIPNOAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE941C0)
-#define AOIOJIPNOAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DE94080)
+#define AOIOJIPNOAL_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFE340)
+#define AOIOJIPNOAL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECFE200)
 
-inline static constexpr unsigned int AOIOJIPNOAL_TypeDefinitionIndex = 11683;
+inline static constexpr unsigned int AOIOJIPNOAL_TypeDefinitionIndex = 12046;
 
 	class AOIOJIPNOAL : public ::System::Object
 	{

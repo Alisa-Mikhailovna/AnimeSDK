@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimPipePortalConfig; }
 
-#define PDNCJCGIFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB677D0)
+#define PDNCJCGIFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9C2D80)
 
-inline static constexpr unsigned int PDNCJCGIFAJ_TypeDefinitionIndex = 44467;
+inline static constexpr unsigned int PDNCJCGIFAJ_TypeDefinitionIndex = 45125;
 
 	class PDNCJCGIFAJ : public ::System::Object
 	{

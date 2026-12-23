@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ALLAPOFKLMD_CTOR_OFFSET UNITYSDK_OFFSET(0x163DDFB0)
+#define ALLAPOFKLMD_CTOR_OFFSET UNITYSDK_OFFSET(0x17087720)
 
-inline static constexpr unsigned int ALLAPOFKLMD_TypeDefinitionIndex = 84060;
+inline static constexpr unsigned int ALLAPOFKLMD_TypeDefinitionIndex = 86720;
 
 	class ALLAPOFKLMD : public ::System::Object
 	{

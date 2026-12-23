@@ -4,18 +4,18 @@
 class PDAEJKNMBNK;
 namespace System { class Object; }
 
-#define PDAEJKNMBNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1D7710)
-#define PDAEJKNMBNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1D7750)
-#define PDAEJKNMBNK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F1D7760)
+#define PDAEJKNMBNK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2009F720)
+#define PDAEJKNMBNK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2009F760)
+#define PDAEJKNMBNK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2009F770)
 
-inline static constexpr unsigned int PDAEJKNMBNK___c_TypeDefinitionIndex = 31991;
+inline static constexpr unsigned int PDAEJKNMBNK___c_TypeDefinitionIndex = 32749;
 
 	class PDAEJKNMBNK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2E140);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x13120);
 		}
 
 		static ::System::Void _cctor()

@@ -4,18 +4,18 @@
 class EJBPJPEDLJL;
 namespace System { class Object; }
 
-#define EJBPJPEDLJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F593DF0)
-#define EJBPJPEDLJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F593E30)
-#define EJBPJPEDLJL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F593E40)
+#define EJBPJPEDLJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20463D50)
+#define EJBPJPEDLJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20463D90)
+#define EJBPJPEDLJL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20463DA0)
 
-inline static constexpr unsigned int EJBPJPEDLJL___c_TypeDefinitionIndex = 31791;
+inline static constexpr unsigned int EJBPJPEDLJL___c_TypeDefinitionIndex = 32549;
 
 	class EJBPJPEDLJL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x43DD0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37260);
 		}
 
 		static ::System::Void _cctor()

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimLevelAudioConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMLEVELAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8D26B0)
-#define RPG_GAMECORE_FIVEDIMLEVELAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8D24D0)
+#define RPG_GAMECORE_FIVEDIMLEVELAUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F766D10)
+#define RPG_GAMECORE_FIVEDIMLEVELAUDIOCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F766B30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimLevelAudioConfig_TypeDefinitionIndex = 18678;
+	inline static constexpr unsigned int FiveDimLevelAudioConfig_TypeDefinitionIndex = 19298;
 
 	class FiveDimLevelAudioConfig : public ::RPG::GameCore::JsonConfig
 	{

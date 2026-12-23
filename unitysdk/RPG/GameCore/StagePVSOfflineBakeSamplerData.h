@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class StagePVSOfflineBakeSamplerData; }
 namespace RPG::GameCore { class StagePVSOfflineVolumeInfo; }
 
-#define RPG_GAMECORE_STAGEPVSOFFLINEBAKESAMPLERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED23F70)
-#define RPG_GAMECORE_STAGEPVSOFFLINEBAKESAMPLERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED23E00)
+#define RPG_GAMECORE_STAGEPVSOFFLINEBAKESAMPLERDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC6BD60)
+#define RPG_GAMECORE_STAGEPVSOFFLINEBAKESAMPLERDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC6BBF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StagePVSOfflineBakeSamplerData_TypeDefinitionIndex = 19371;
+	inline static constexpr unsigned int StagePVSOfflineBakeSamplerData_TypeDefinitionIndex = 19998;
 
 	class StagePVSOfflineBakeSamplerData : public ::RPG::GameCore::JsonConfig
 	{

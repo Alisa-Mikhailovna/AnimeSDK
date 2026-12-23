@@ -4,18 +4,18 @@
 class GKNIJKHENBF;
 namespace System { class Object; }
 
-#define GKNIJKHENBF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7AD300)
-#define GKNIJKHENBF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7AD330)
-#define GKNIJKHENBF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7AD340)
+#define GKNIJKHENBF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2067DEE0)
+#define GKNIJKHENBF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2067DF10)
+#define GKNIJKHENBF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2067DF20)
 
-inline static constexpr unsigned int GKNIJKHENBF___c_TypeDefinitionIndex = 30480;
+inline static constexpr unsigned int GKNIJKHENBF___c_TypeDefinitionIndex = 31238;
 
 	class GKNIJKHENBF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x15D00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DB10);
 		}
 
 		static ::System::Void _cctor()

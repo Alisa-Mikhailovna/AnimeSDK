@@ -5,25 +5,25 @@ namespace RPG::Client::DiceCombat { class DiceCombatV2PvPTitleData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2UTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD674390)
-#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2UTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD6743D0)
-#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2UTIL___C__GETTITLEFROMNOTIFYBYUID_B__23_1_OFFSET UNITYSDK_OFFSET(0xD6743E0)
+#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2UTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDF1AAC0)
+#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2UTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDF1AB00)
+#define RPG_CLIENT_DICECOMBAT_DICECOMBATV2UTIL___C__GETTITLEFROMNOTIFYBYUID_B__23_1_OFFSET UNITYSDK_OFFSET(0xDF1AB10)
 
 namespace RPG::Client::DiceCombat
 {
-	inline static constexpr unsigned int DiceCombatV2Util___c_TypeDefinitionIndex = 78506;
+	inline static constexpr unsigned int DiceCombatV2Util___c_TypeDefinitionIndex = 79751;
 
 	class DiceCombatV2Util___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::DiceCombat::DiceCombatV2PvPTitleData*, ::System::UInt32>** StaticGet___9__23_1()
 		{
-			return (::System::Func_2<::RPG::Client::DiceCombat::DiceCombatV2PvPTitleData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x29500);
+			return (::System::Func_2<::RPG::Client::DiceCombat::DiceCombatV2PvPTitleData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x2FFC0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x29508);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.DiceCombat", "<>c")->GetStaticField(0x2FFC8);
 		}
 
 		static ::System::Void _cctor()

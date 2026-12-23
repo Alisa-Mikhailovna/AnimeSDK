@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_FATERIN_CHALLENGE_FATERINCHALLENGELEVELINFOVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD921950)
-#define RPG_CLIENT_FATERIN_CHALLENGE_FATERINCHALLENGELEVELINFOVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD921990)
-#define RPG_CLIENT_FATERIN_CHALLENGE_FATERINCHALLENGELEVELINFOVIEWMODEL___C__GETSELECTINGBUFFCOUNT_B__4_0_OFFSET UNITYSDK_OFFSET(0xD9219A0)
+#define RPG_CLIENT_FATERIN_CHALLENGE_FATERINCHALLENGELEVELINFOVIEWMODEL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE266B00)
+#define RPG_CLIENT_FATERIN_CHALLENGE_FATERINCHALLENGELEVELINFOVIEWMODEL___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE266B40)
+#define RPG_CLIENT_FATERIN_CHALLENGE_FATERINCHALLENGELEVELINFOVIEWMODEL___C__GETSELECTINGBUFFCOUNT_B__4_0_OFFSET UNITYSDK_OFFSET(0xE266B50)
 
 namespace RPG::Client::FateRin::Challenge
 {
-	inline static constexpr unsigned int FateRinChallengeLevelInfoViewModel___c_TypeDefinitionIndex = 83812;
+	inline static constexpr unsigned int FateRinChallengeLevelInfoViewModel___c_TypeDefinitionIndex = 85739;
 
 	class FateRinChallengeLevelInfoViewModel___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::System::Boolean, ::System::Boolean>** StaticGet___9__4_0()
 		{
-			return (::System::Func_2<::System::Boolean, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.FateRin.Challenge", "<>c")->GetStaticField(0x5F180);
+			return (::System::Func_2<::System::Boolean, ::System::Boolean>**)UnitySDK::FromName("RPG.Client.FateRin.Challenge", "<>c")->GetStaticField(0x622F0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Challenge", "<>c")->GetStaticField(0x5F188);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.FateRin.Challenge", "<>c")->GetStaticField(0x622F8);
 		}
 
 		static ::System::Void _cctor()

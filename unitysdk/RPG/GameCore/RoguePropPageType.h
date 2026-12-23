@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RoguePropPageType_TypeDefinitionIndex = 25083;
+	inline static constexpr unsigned int RoguePropPageType_TypeDefinitionIndex = 25739;
 
 	enum class RoguePropPageType : ::System::Int32
 	{

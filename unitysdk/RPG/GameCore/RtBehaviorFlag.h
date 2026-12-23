@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBehaviorFlag_TypeDefinitionIndex = 17832;
+	inline static constexpr unsigned int RtBehaviorFlag_TypeDefinitionIndex = 18452;
 
 	enum class RtBehaviorFlag : ::System::Int32
 	{

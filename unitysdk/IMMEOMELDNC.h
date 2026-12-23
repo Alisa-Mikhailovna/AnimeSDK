@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LPHINGPIEAJ;
 
-#define IMMEOMELDNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3EEE0)
+#define IMMEOMELDNC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB4810)
 
-inline static constexpr unsigned int IMMEOMELDNC_TypeDefinitionIndex = 44775;
+inline static constexpr unsigned int IMMEOMELDNC_TypeDefinitionIndex = 45472;
 
 	class IMMEOMELDNC : public ::System::Object
 	{

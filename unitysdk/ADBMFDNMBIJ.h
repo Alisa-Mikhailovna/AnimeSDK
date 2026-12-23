@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define ADBMFDNMBIJ_MCBDMHPPLAH_OFFSET UNITYSDK_OFFSET(0xF260)
+#define ADBMFDNMBIJ_MCBDMHPPLAH_OFFSET UNITYSDK_OFFSET(0xF930)
 
-inline static constexpr unsigned int ADBMFDNMBIJ_TypeDefinitionIndex = 58989;
+inline static constexpr unsigned int ADBMFDNMBIJ_TypeDefinitionIndex = 60120;
 
 	struct alignas(8) ADBMFDNMBIJ
 	{

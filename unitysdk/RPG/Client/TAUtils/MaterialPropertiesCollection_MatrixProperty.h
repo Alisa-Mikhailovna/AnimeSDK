@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_TAUTILS_MATERIALPROPERTIESCOLLECTION_MATRIXPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xEC3AD30)
-#define RPG_CLIENT_TAUTILS_MATERIALPROPERTIESCOLLECTION_MATRIXPROPERTY_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xEC3D6C0)
+#define RPG_CLIENT_TAUTILS_MATERIALPROPERTIESCOLLECTION_MATRIXPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xF6329D0)
+#define RPG_CLIENT_TAUTILS_MATERIALPROPERTIESCOLLECTION_MATRIXPROPERTY_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xF635360)
 
 namespace RPG::Client::TAUtils
 {
-	inline static constexpr unsigned int MaterialPropertiesCollection_MatrixProperty_TypeDefinitionIndex = 75744;
+	inline static constexpr unsigned int MaterialPropertiesCollection_MatrixProperty_TypeDefinitionIndex = 76975;
 
 	class MaterialPropertiesCollection_MatrixProperty
 	{

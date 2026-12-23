@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PhotoGraphFuncBtnType_TypeDefinitionIndex = 25048;
+	inline static constexpr unsigned int PhotoGraphFuncBtnType_TypeDefinitionIndex = 25703;
 
 	enum class PhotoGraphFuncBtnType : ::System::Int32
 	{

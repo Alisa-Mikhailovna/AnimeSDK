@@ -3,7 +3,7 @@
 
 namespace SuperScrollView
 {
-	inline static constexpr unsigned int GridItemArrangeType_TypeDefinitionIndex = 48661;
+	inline static constexpr unsigned int GridItemArrangeType_TypeDefinitionIndex = 49507;
 
 	enum class GridItemArrangeType : ::System::Int32
 	{

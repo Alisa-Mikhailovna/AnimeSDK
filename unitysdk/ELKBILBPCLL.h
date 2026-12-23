@@ -3,15 +3,15 @@
 #include "unitysdk/RPG/Client/VoiceType.h"
 #include "unitysdk/System/Object.h"
 
-#define ELKBILBPCLL_CTOR_OFFSET UNITYSDK_OFFSET(0x1646EBB0)
+#define ELKBILBPCLL_CTOR_OFFSET UNITYSDK_OFFSET(0x16F32600)
 
-inline static constexpr unsigned int ELKBILBPCLL_TypeDefinitionIndex = 62759;
+inline static constexpr unsigned int ELKBILBPCLL_TypeDefinitionIndex = 63935;
 
 	class ELKBILBPCLL : public ::System::Object
 	{
 	public:
-		::System::UInt32 LJMHECKCBKH; // 0x10
-		::RPG::Client::VoiceType KJMPDIHMBGO; // 0x14
+		::RPG::Client::VoiceType KJMPDIHMBGO; // 0x10
+		::System::UInt32 LJMHECKCBKH; // 0x14
 		::System::UInt32 CDAMNNDDJAN; // 0x18
 		::System::Void _ctor()
 		{

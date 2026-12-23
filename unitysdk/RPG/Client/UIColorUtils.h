@@ -9,39 +9,39 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define RPG_CLIENT_UICOLORUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xEDF2DA0)
-#define RPG_CLIENT_UICOLORUTILS_CHANGEPARTICALSTARTCOLOR_OFFSET UNITYSDK_OFFSET(0xEDF2BC0)
-#define RPG_CLIENT_UICOLORUTILS_GETCOLORINROGUETALKTYPE_OFFSET UNITYSDK_OFFSET(0xEDF2C80)
-#define RPG_CLIENT_UICOLORUTILS_GETCOLORWITHORIGINALPHA_OFFSET UNITYSDK_OFFSET(0xEDF23F0)
-#define RPG_CLIENT_UICOLORUTILS_GETCOLOR_OFFSET UNITYSDK_OFFSET(0xEDF22E0)
-#define RPG_CLIENT_UICOLORUTILS_GETHPPERCENTCOLOR_OFFSET UNITYSDK_OFFSET(0xEDF24F0)
-#define RPG_CLIENT_UICOLORUTILS_GETSTRING_OFFSET UNITYSDK_OFFSET(0xEDF2480)
+#define RPG_CLIENT_UICOLORUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0xF7ECFA0)
+#define RPG_CLIENT_UICOLORUTILS_CHANGEPARTICALSTARTCOLOR_OFFSET UNITYSDK_OFFSET(0xF7ECDC0)
+#define RPG_CLIENT_UICOLORUTILS_GETCOLORINROGUETALKTYPE_OFFSET UNITYSDK_OFFSET(0xF7ECE80)
+#define RPG_CLIENT_UICOLORUTILS_GETCOLORWITHORIGINALPHA_OFFSET UNITYSDK_OFFSET(0xF7EC5F0)
+#define RPG_CLIENT_UICOLORUTILS_GETCOLOR_OFFSET UNITYSDK_OFFSET(0xF7EC4E0)
+#define RPG_CLIENT_UICOLORUTILS_GETHPPERCENTCOLOR_OFFSET UNITYSDK_OFFSET(0xF7EC6F0)
+#define RPG_CLIENT_UICOLORUTILS_GETSTRING_OFFSET UNITYSDK_OFFSET(0xF7EC680)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIColorUtils_TypeDefinitionIndex = 75283;
+	inline static constexpr unsigned int UIColorUtils_TypeDefinitionIndex = 76515;
 
 	class UIColorUtils : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_DEFAULT_COLOR()
 		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0x3CEE0);
-		}
-
-		static ::System::Collections::Generic::List_1<::System::Single>** StaticGet__ShowHPColorMax()
-		{
-			return (::System::Collections::Generic::List_1<::System::Single>**)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0x3CEE8);
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0x3B490);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Object*>** StaticGet__ShowHPColor()
 		{
-			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0x3CEF0);
+			return (::System::Collections::Generic::List_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0x3B498);
+		}
+
+		static ::System::Collections::Generic::List_1<::System::Single>** StaticGet__ShowHPColorMax()
+		{
+			return (::System::Collections::Generic::List_1<::System::Single>**)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0x3B4A0);
 		}
 
 		static ::UnityEngine::Color* StaticGet_TRANSPARENT()
 		{
-			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0xD770);
+			return (::UnityEngine::Color*)UnitySDK::FromName("RPG.Client", "UIColorUtils")->GetStaticField(0xDF80);
 		}
 
 		static ::System::Void _cctor()

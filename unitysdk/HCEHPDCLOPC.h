@@ -5,18 +5,18 @@
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Mesh; }
 
-#define HCEHPDCLOPC_CCTOR_OFFSET UNITYSDK_OFFSET(0x16B5AFB0)
-#define HCEHPDCLOPC_GJBPINOJIGD_OFFSET UNITYSDK_OFFSET(0x16B5ACF0)
-#define HCEHPDCLOPC_KMEIIOAGHON_OFFSET UNITYSDK_OFFSET(0x16B5AED0)
+#define HCEHPDCLOPC_CCTOR_OFFSET UNITYSDK_OFFSET(0x176C44C0)
+#define HCEHPDCLOPC_GJBPINOJIGD_OFFSET UNITYSDK_OFFSET(0x176C4200)
+#define HCEHPDCLOPC_KMEIIOAGHON_OFFSET UNITYSDK_OFFSET(0x176C43E0)
 
-inline static constexpr unsigned int HCEHPDCLOPC_TypeDefinitionIndex = 53161;
+inline static constexpr unsigned int HCEHPDCLOPC_TypeDefinitionIndex = 54273;
 
 	class HCEHPDCLOPC : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::PrimitiveType, ::UnityEngine::Mesh*>** StaticGet_KPPFGAPLECI()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::PrimitiveType, ::UnityEngine::Mesh*>**)UnitySDK::FromName("", "HCEHPDCLOPC")->GetStaticField(0x73060);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::PrimitiveType, ::UnityEngine::Mesh*>**)UnitySDK::FromName("", "HCEHPDCLOPC")->GetStaticField(0x77310);
 		}
 
 		static ::System::Void _cctor()

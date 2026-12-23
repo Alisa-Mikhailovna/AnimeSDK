@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Threading/EventWaitHandle.h"
 
-#define SYSTEM_THREADING_AUTORESETEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2C8260)
+#define SYSTEM_THREADING_AUTORESETEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E106AB0)
 
 namespace System::Threading
 {

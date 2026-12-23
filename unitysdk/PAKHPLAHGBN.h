@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PAKHPLAHGBN_TypeDefinitionIndex = 25761;
+inline static constexpr unsigned int PAKHPLAHGBN_TypeDefinitionIndex = 26419;
 
 	enum class PAKHPLAHGBN : ::System::Int32
 	{

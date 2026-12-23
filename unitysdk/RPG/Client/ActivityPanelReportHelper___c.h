@@ -5,25 +5,25 @@ namespace RPG::Client { class ActivityTagData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCEBCA40)
-#define RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCEBCA80)
-#define RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C__REPORTSHOWRESIDENTACTIVITYDETAIL_B__8_0_OFFSET UNITYSDK_OFFSET(0xCEBCA90)
+#define RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD7584E0)
+#define RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD758520)
+#define RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C__REPORTSHOWRESIDENTACTIVITYDETAIL_B__11_0_OFFSET UNITYSDK_OFFSET(0xD758530)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityPanelReportHelper___c_TypeDefinitionIndex = 63120;
+	inline static constexpr unsigned int ActivityPanelReportHelper___c_TypeDefinitionIndex = 64298;
 
 	class ActivityPanelReportHelper___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2EF50);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3D230);
 		}
 
-		static ::System::Func_2<::RPG::Client::ActivityTagData*, ::System::UInt32>** StaticGet___9__8_0()
+		static ::System::Func_2<::RPG::Client::ActivityTagData*, ::System::UInt32>** StaticGet___9__11_0()
 		{
-			return (::System::Func_2<::RPG::Client::ActivityTagData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x2EF58);
+			return (::System::Func_2<::RPG::Client::ActivityTagData*, ::System::UInt32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x3D238);
 		}
 
 		static ::System::Void _cctor()
@@ -36,9 +36,9 @@ namespace RPG::Client
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C_CTOR_OFFSET))(this);
 		}
 
-		::System::UInt32 _ReportShowResidentActivityDetail_b__8_0(::RPG::Client::ActivityTagData* a1)
+		::System::UInt32 _ReportShowResidentActivityDetail_b__11_0(::RPG::Client::ActivityTagData* a1)
 		{
-			return ((::System::UInt32(*)(::PVOID, ::RPG::Client::ActivityTagData*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C__REPORTSHOWRESIDENTACTIVITYDETAIL_B__8_0_OFFSET))(this, a1);
+			return ((::System::UInt32(*)(::PVOID, ::RPG::Client::ActivityTagData*))((::PBYTE)hIl2Cpp + RPG_CLIENT_ACTIVITYPANELREPORTHELPER___C__REPORTSHOWRESIDENTACTIVITYDETAIL_B__11_0_OFFSET))(this, a1);
 		}
 
 	};

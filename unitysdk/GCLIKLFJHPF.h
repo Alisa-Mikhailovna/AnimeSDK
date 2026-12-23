@@ -5,10 +5,10 @@
 namespace RPG::Client { class SwordTrainingStatusChangeInfo; }
 namespace RPG::GameCore { class SwordTrainingEffectRow; }
 
-#define GCLIKLFJHPF_CTOR_OFFSET UNITYSDK_OFFSET(0x168B9C00)
-#define GCLIKLFJHPF_GMJDOFFGEAM_OFFSET UNITYSDK_OFFSET(0x168B9CC0)
+#define GCLIKLFJHPF_CTOR_OFFSET UNITYSDK_OFFSET(0x17401720)
+#define GCLIKLFJHPF_GMJDOFFGEAM_OFFSET UNITYSDK_OFFSET(0x174017E0)
 
-inline static constexpr unsigned int GCLIKLFJHPF_TypeDefinitionIndex = 77354;
+inline static constexpr unsigned int GCLIKLFJHPF_TypeDefinitionIndex = 78598;
 
 	class GCLIKLFJHPF : public ::BNAIELOHEFF
 	{

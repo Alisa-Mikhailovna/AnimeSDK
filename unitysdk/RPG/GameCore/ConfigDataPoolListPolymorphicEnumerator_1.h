@@ -4,7 +4,7 @@ class LELCKJPOPAO;
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigDataPoolListPolymorphicEnumerator_1_TypeDefinitionIndex = 10813;
+	inline static constexpr unsigned int ConfigDataPoolListPolymorphicEnumerator_1_TypeDefinitionIndex = 11104;
 
 	template <typename T>
 	struct alignas(8) ConfigDataPoolListPolymorphicEnumerator_1

@@ -6,10 +6,10 @@ class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleTaskConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define COHADEJAPEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6D30)
-#define COHADEJAPEF_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DBD6E80)
+#define COHADEJAPEF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA444B0)
+#define COHADEJAPEF_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EA44600)
 
-inline static constexpr unsigned int COHADEJAPEF_TypeDefinitionIndex = 44145;
+inline static constexpr unsigned int COHADEJAPEF_TypeDefinitionIndex = 44803;
 
 	class COHADEJAPEF : public ::BKABEBEPPJK
 	{

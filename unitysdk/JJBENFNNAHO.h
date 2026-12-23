@@ -5,20 +5,20 @@ namespace RPG::GameCore { class CharmUseSkill; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJBENFNNAHO_CTOR_OFFSET UNITYSDK_OFFSET(0xBA229E0)
-#define JJBENFNNAHO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBA229F0)
-#define JJBENFNNAHO_IBCBIAKDGMO_OFFSET UNITYSDK_OFFSET(0xBA231A0)
-#define JJBENFNNAHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA22A30)
-#define JJBENFNNAHO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBA23400)
-#define JJBENFNNAHO_TICK_OFFSET UNITYSDK_OFFSET(0xBA23450)
+#define JJBENFNNAHO_CTOR_OFFSET UNITYSDK_OFFSET(0xC10B290)
+#define JJBENFNNAHO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC10B2A0)
+#define JJBENFNNAHO_IBCBIAKDGMO_OFFSET UNITYSDK_OFFSET(0xC10BA50)
+#define JJBENFNNAHO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC10B2E0)
+#define JJBENFNNAHO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC10BCB0)
+#define JJBENFNNAHO_TICK_OFFSET UNITYSDK_OFFSET(0xC10BD00)
 
-inline static constexpr unsigned int JJBENFNNAHO_TypeDefinitionIndex = 56121;
+inline static constexpr unsigned int JJBENFNNAHO_TypeDefinitionIndex = 57250;
 
 	class JJBENFNNAHO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::CharmUseSkill* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::CharmUseSkill* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::CharmUseSkill* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::CharmUseSkill*))((::PBYTE)hIl2Cpp + JJBENFNNAHO_CTOR_OFFSET))(this, a1, a2);

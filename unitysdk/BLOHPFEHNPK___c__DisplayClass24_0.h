@@ -4,10 +4,10 @@
 #include "unitysdk/System/Collections/Generic/KeyValuePair_2.h"
 namespace RPG::Client { class GridFightFormationRole; }
 
-#define BLOHPFEHNPK___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC412E00)
-#define BLOHPFEHNPK___C__DISPLAYCLASS24_0__CONTAINSROLEID_B__0_OFFSET UNITYSDK_OFFSET(0xC413F70)
+#define BLOHPFEHNPK___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCAEF520)
+#define BLOHPFEHNPK___C__DISPLAYCLASS24_0__CONTAINSROLEID_B__0_OFFSET UNITYSDK_OFFSET(0xCAF06D0)
 
-inline static constexpr unsigned int BLOHPFEHNPK___c__DisplayClass24_0_TypeDefinitionIndex = 66224;
+inline static constexpr unsigned int BLOHPFEHNPK___c__DisplayClass24_0_TypeDefinitionIndex = 67412;
 
 	class BLOHPFEHNPK___c__DisplayClass24_0 : public ::System::Object
 	{

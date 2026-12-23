@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueDialogueEventDynamicType_TypeDefinitionIndex = 18087;
+	inline static constexpr unsigned int RogueDialogueEventDynamicType_TypeDefinitionIndex = 18707;
 
 	enum class RogueDialogueEventDynamicType : ::System::Int32
 	{

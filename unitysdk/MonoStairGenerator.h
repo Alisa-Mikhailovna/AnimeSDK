@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOSTAIRGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xC30F4A0)
+#define MONOSTAIRGENERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xCAADB10)
 
-inline static constexpr unsigned int MonoStairGenerator_TypeDefinitionIndex = 48536;
+inline static constexpr unsigned int MonoStairGenerator_TypeDefinitionIndex = 49382;
 
 	class MonoStairGenerator : public ::UnityEngine::MonoBehaviour
 	{

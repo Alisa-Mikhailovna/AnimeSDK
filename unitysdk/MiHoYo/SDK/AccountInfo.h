@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_ACCOUNTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDA9DE0)
+#define MIHOYO_SDK_ACCOUNTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBC5DF0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int AccountInfo_TypeDefinitionIndex = 7574;
+	inline static constexpr unsigned int AccountInfo_TypeDefinitionIndex = 7589;
 
 	class AccountInfo : public ::System::Object
 	{

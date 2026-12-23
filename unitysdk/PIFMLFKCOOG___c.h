@@ -4,18 +4,18 @@
 class PIFMLFKCOOG;
 namespace System { class Object; }
 
-#define PIFMLFKCOOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F216030)
-#define PIFMLFKCOOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F216070)
-#define PIFMLFKCOOG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F216080)
+#define PIFMLFKCOOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200DEEF0)
+#define PIFMLFKCOOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200DEF30)
+#define PIFMLFKCOOG___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x200DEF40)
 
-inline static constexpr unsigned int PIFMLFKCOOG___c_TypeDefinitionIndex = 30034;
+inline static constexpr unsigned int PIFMLFKCOOG___c_TypeDefinitionIndex = 30794;
 
 	class PIFMLFKCOOG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37DE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DA20);
 		}
 
 		static ::System::Void _cctor()

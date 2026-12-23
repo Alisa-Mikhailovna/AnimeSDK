@@ -4,18 +4,18 @@
 class MHMFPLEKOIL;
 namespace System { class Object; }
 
-#define MHMFPLEKOIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD885C0)
-#define MHMFPLEKOIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD88600)
-#define MHMFPLEKOIL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD88610)
+#define MHMFPLEKOIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C6B490)
+#define MHMFPLEKOIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C6B4D0)
+#define MHMFPLEKOIL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C6B4E0)
 
-inline static constexpr unsigned int MHMFPLEKOIL___c_TypeDefinitionIndex = 33020;
+inline static constexpr unsigned int MHMFPLEKOIL___c_TypeDefinitionIndex = 33778;
 
 	class MHMFPLEKOIL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58970);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x373D0);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 class DLDHCDCAEPM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define LMKIIKIPIBE_CTOR_OFFSET UNITYSDK_OFFSET(0xC02AC10)
-#define LMKIIKIPIBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC02AC40)
+#define LMKIIKIPIBE_CTOR_OFFSET UNITYSDK_OFFSET(0xC7976B0)
+#define LMKIIKIPIBE_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7976E0)
 
-inline static constexpr unsigned int LMKIIKIPIBE_TypeDefinitionIndex = 55004;
+inline static constexpr unsigned int LMKIIKIPIBE_TypeDefinitionIndex = 56133;
 
 	class LMKIIKIPIBE
 	{

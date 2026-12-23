@@ -8,28 +8,28 @@ namespace RPG::GameCore { class LevelAnchorParameter; }
 namespace System { class String; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_GAMECORE_ANCHORINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0xF01F3D0)
-#define RPG_GAMECORE_ANCHORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF01F3A0)
-#define RPG_GAMECORE_ANCHORINFO_GETAREAANCHORNAME_OFFSET UNITYSDK_OFFSET(0xF01F440)
-#define RPG_GAMECORE_ANCHORINFO_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xF003730)
-#define RPG_GAMECORE_ANCHORINFO_GET_ROTATION_OFFSET UNITYSDK_OFFSET(0xF0037C0)
-#define RPG_GAMECORE_ANCHORINFO_INITFORCAMERA_OFFSET UNITYSDK_OFFSET(0xF01F3F0)
+#define RPG_GAMECORE_ANCHORINFO_CTOR_1_OFFSET UNITYSDK_OFFSET(0xFA17DC0)
+#define RPG_GAMECORE_ANCHORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFA17D90)
+#define RPG_GAMECORE_ANCHORINFO_GETAREAANCHORNAME_OFFSET UNITYSDK_OFFSET(0xFA17E30)
+#define RPG_GAMECORE_ANCHORINFO_GET_POSITION_OFFSET UNITYSDK_OFFSET(0xF9FC3D0)
+#define RPG_GAMECORE_ANCHORINFO_GET_ROTATION_OFFSET UNITYSDK_OFFSET(0xF9FC480)
+#define RPG_GAMECORE_ANCHORINFO_INITFORCAMERA_OFFSET UNITYSDK_OFFSET(0xFA17DE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnchorInfo_TypeDefinitionIndex = 59075;
+	inline static constexpr unsigned int AnchorInfo_TypeDefinitionIndex = 60207;
 
 	class AnchorInfo : public ::System::Object
 	{
 	public:
-		::System::String* AreaName; // 0x10
-		::UnityEngine::Transform* TransRoot; // 0x18
-		::RPG::GameCore::LevelAnchorParameter* CustomParameter; // 0x20
-		::System::String* Name; // 0x28
-		::System::UInt32 ID; // 0x30
-		::RPG::GameCore::LevelAnchorUsage Usage; // 0x34
-		::UnityEngine::Quaternion _Rotation; // 0x38
-		::UnityEngine::Vector3 _Postion; // 0x48
+		::RPG::GameCore::LevelAnchorParameter* CustomParameter; // 0x10
+		::System::String* Name; // 0x18
+		::UnityEngine::Transform* TransRoot; // 0x20
+		::System::String* AreaName; // 0x28
+		::RPG::GameCore::LevelAnchorUsage Usage; // 0x30
+		::UnityEngine::Vector3 _Postion; // 0x34
+		::System::UInt32 ID; // 0x40
+		::UnityEngine::Quaternion _Rotation; // 0x44
 		::System::Void _ctor(::UnityEngine::Transform* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Transform*))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ANCHORINFO_CTOR_OFFSET))(this, a1);

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureFeatureNormalActiveReason_TypeDefinitionIndex = 58264;
+	inline static constexpr unsigned int AdventureFeatureNormalActiveReason_TypeDefinitionIndex = 59396;
 
 	enum class AdventureFeatureNormalActiveReason : ::System::Int32
 	{

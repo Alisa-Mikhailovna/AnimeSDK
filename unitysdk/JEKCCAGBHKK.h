@@ -8,25 +8,25 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JEKCCAGBHKK_CJPBPKNJKBO_OFFSET UNITYSDK_OFFSET(0xB980F00)
-#define JEKCCAGBHKK_CTOR_OFFSET UNITYSDK_OFFSET(0xB980CC0)
-#define JEKCCAGBHKK_DHCHEEMKLPM_OFFSET UNITYSDK_OFFSET(0xB981860)
-#define JEKCCAGBHKK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB980DD0)
-#define JEKCCAGBHKK_GEEBFEPLEEC_OFFSET UNITYSDK_OFFSET(0xB981200)
-#define JEKCCAGBHKK_HECMALHOJPH_OFFSET UNITYSDK_OFFSET(0xB9815F0)
-#define JEKCCAGBHKK_KKEJBMCDBAO_OFFSET UNITYSDK_OFFSET(0xB981930)
-#define JEKCCAGBHKK_OHBHFKJKNOB_OFFSET UNITYSDK_OFFSET(0xB981080)
-#define JEKCCAGBHKK_PLLALDFCJNC_OFFSET UNITYSDK_OFFSET(0xB981360)
+#define JEKCCAGBHKK_CJPBPKNJKBO_OFFSET UNITYSDK_OFFSET(0xC064D40)
+#define JEKCCAGBHKK_CTOR_OFFSET UNITYSDK_OFFSET(0xC064B00)
+#define JEKCCAGBHKK_DHCHEEMKLPM_OFFSET UNITYSDK_OFFSET(0xC0656A0)
+#define JEKCCAGBHKK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC064C10)
+#define JEKCCAGBHKK_GEEBFEPLEEC_OFFSET UNITYSDK_OFFSET(0xC065040)
+#define JEKCCAGBHKK_HECMALHOJPH_OFFSET UNITYSDK_OFFSET(0xC065430)
+#define JEKCCAGBHKK_KKEJBMCDBAO_OFFSET UNITYSDK_OFFSET(0xC065770)
+#define JEKCCAGBHKK_OHBHFKJKNOB_OFFSET UNITYSDK_OFFSET(0xC064EC0)
+#define JEKCCAGBHKK_PLLALDFCJNC_OFFSET UNITYSDK_OFFSET(0xC0651A0)
 
-inline static constexpr unsigned int JEKCCAGBHKK_TypeDefinitionIndex = 59158;
+inline static constexpr unsigned int JEKCCAGBHKK_TypeDefinitionIndex = 60290;
 
 	class JEKCCAGBHKK : public ::GELIALJDFBL
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* PEKOIBEMINM; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::ILKJANNKCJO*>* EPPMCDAFBEM; // 0x20
-		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* EJFJFNHPJOP; // 0x28
-		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* DLMJNPLGJLG; // 0x30
+		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* EJFJFNHPJOP; // 0x18
+		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* PEKOIBEMINM; // 0x20
+		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* DLMJNPLGJLG; // 0x28
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::ILKJANNKCJO*>* EPPMCDAFBEM; // 0x30
 		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* OAAPOHICNBM; // 0x38
 		::System::Void _ctor()
 		{

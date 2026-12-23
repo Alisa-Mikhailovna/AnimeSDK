@@ -4,29 +4,29 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MFCCHLKCMPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC19FAD0)
-#define MFCCHLKCMPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC19FB10)
-#define MFCCHLKCMPE___C__CONVERTTOBINARYFORMAT_B__1_0_OFFSET UNITYSDK_OFFSET(0xC19FB20)
-#define MFCCHLKCMPE___C__CONVERTTOBINARYFORMAT_B__1_1_OFFSET UNITYSDK_OFFSET(0xC19FB30)
+#define MFCCHLKCMPE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC9226D0)
+#define MFCCHLKCMPE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC922710)
+#define MFCCHLKCMPE___C__CONVERTTOBINARYFORMAT_B__1_0_OFFSET UNITYSDK_OFFSET(0xC922720)
+#define MFCCHLKCMPE___C__CONVERTTOBINARYFORMAT_B__1_1_OFFSET UNITYSDK_OFFSET(0xC922730)
 
-inline static constexpr unsigned int MFCCHLKCMPE___c_TypeDefinitionIndex = 75884;
+inline static constexpr unsigned int MFCCHLKCMPE___c_TypeDefinitionIndex = 77116;
 
 	class MFCCHLKCMPE___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72630);
-		}
-
 		static ::System::Func_2<::System::Int32, ::System::Boolean>** StaticGet___9__1_0()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72638);
+			return (::System::Func_2<::System::Int32, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77FA0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77FA8);
 		}
 
 		static ::System::Func_2<::System::Int32, ::System::Boolean>** StaticGet___9__1_1()
 		{
-			return (::System::Func_2<::System::Int32, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x72640);
+			return (::System::Func_2<::System::Int32, ::System::Boolean>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77FB0);
 		}
 
 		static ::System::Void _cctor()

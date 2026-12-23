@@ -4,18 +4,18 @@
 class DBMILNKFCJP;
 namespace System { class Object; }
 
-#define DBMILNKFCJP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F43AEA0)
-#define DBMILNKFCJP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F43AEE0)
-#define DBMILNKFCJP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F43AEF0)
+#define DBMILNKFCJP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203089A0)
+#define DBMILNKFCJP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203089E0)
+#define DBMILNKFCJP___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x203089F0)
 
-inline static constexpr unsigned int DBMILNKFCJP___c_TypeDefinitionIndex = 31311;
+inline static constexpr unsigned int DBMILNKFCJP___c_TypeDefinitionIndex = 32069;
 
 	class DBMILNKFCJP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x249D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xE590);
 		}
 
 		static ::System::Void _cctor()

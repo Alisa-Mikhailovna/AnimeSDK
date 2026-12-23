@@ -5,21 +5,21 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define ILLGBAOOJNL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD3EAC0)
-#define ILLGBAOOJNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3EB20)
+#define ILLGBAOOJNL_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EBB43F0)
+#define ILLGBAOOJNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB4450)
 
-inline static constexpr unsigned int ILLGBAOOJNL_TypeDefinitionIndex = 43897;
+inline static constexpr unsigned int ILLGBAOOJNL_TypeDefinitionIndex = 44555;
 
 	class ILLGBAOOJNL : public ::System::Object
 	{
 	public:
 		::UnityEngine::AnimationCurve* NLIFDJHPHLP; // 0x10
-		::UnityEngine::Vector3 LJDHGFECMHJ; // 0x18
-		::System::Single GHFHMNDKFNE; // 0x24
+		::RPG::Client::LittleGame::RoadRash::EImpactType IGCHMKBAIDJ; // 0x18
+		::UnityEngine::Vector3 LJDHGFECMHJ; // 0x1C
 		::System::Single HHLNOEILPOJ; // 0x28
 		::System::Single BFPEKOGAALP; // 0x2C
 		::System::Single IEHPFADHJFD; // 0x30
-		::RPG::Client::LittleGame::RoadRash::EImpactType IGCHMKBAIDJ; // 0x34
+		::System::Single GHFHMNDKFNE; // 0x34
 		::System::Single LGNNJDNJPJA; // 0x38
 		::System::Void _ctor()
 		{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CFFBFHILDKK_CCTOR_OFFSET UNITYSDK_OFFSET(0xD37BC10)
+#define CFFBFHILDKK_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD82FE0)
 
-inline static constexpr unsigned int CFFBFHILDKK_TypeDefinitionIndex = 71450;
+inline static constexpr unsigned int CFFBFHILDKK_TypeDefinitionIndex = 72656;
 
 	class CFFBFHILDKK : public ::System::Object
 	{

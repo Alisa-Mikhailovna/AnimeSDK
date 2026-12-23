@@ -10,19 +10,19 @@ namespace RPG::Client { class BaseLobby; }
 namespace RPG::Client::Promises { template <typename T> class IPromise_1; }
 namespace System { template <typename T> class Func_1; }
 
-#define CJGNCPIDGNH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB81F80)
-#define CJGNCPIDGNH___C__DISPLAYCLASS4_0__JOINLOBBY_B__0_OFFSET UNITYSDK_OFFSET(0xDB873B0)
-#define CJGNCPIDGNH___C__DISPLAYCLASS4_0__JOINLOBBY_B__1_OFFSET UNITYSDK_OFFSET(0xDB874D0)
+#define CJGNCPIDGNH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE57FFD0)
+#define CJGNCPIDGNH___C__DISPLAYCLASS4_0__JOINLOBBY_B__0_OFFSET UNITYSDK_OFFSET(0xE585430)
+#define CJGNCPIDGNH___C__DISPLAYCLASS4_0__JOINLOBBY_B__1_OFFSET UNITYSDK_OFFSET(0xE585570)
 
-inline static constexpr unsigned int CJGNCPIDGNH___c__DisplayClass4_0_TypeDefinitionIndex = 83050;
+inline static constexpr unsigned int CJGNCPIDGNH___c__DisplayClass4_0_TypeDefinitionIndex = 84958;
 
 	class CJGNCPIDGNH___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
 		::FMHEHLIFNGJ* extInfo; // 0x10
-		::CJGNCPIDGNH* __4__this; // 0x18
-		::System::Func_1<::RPG::Client::Promises::IPromise_1<::RPG::Client::BaseLobby*>*>* __9__1; // 0x20
-		::MBJOEPEGLII* session; // 0x28
+		::System::Func_1<::RPG::Client::Promises::IPromise_1<::RPG::Client::BaseLobby*>*>* __9__1; // 0x18
+		::MBJOEPEGLII* session; // 0x20
+		::CJGNCPIDGNH* __4__this; // 0x28
 		::System::UInt64 lobbyID; // 0x30
 		::System::Void _ctor()
 		{

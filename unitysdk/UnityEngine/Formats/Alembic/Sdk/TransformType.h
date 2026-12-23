@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int TransformType_TypeDefinitionIndex = 46809;
+	inline static constexpr unsigned int TransformType_TypeDefinitionIndex = 47637;
 
 	enum class TransformType : ::System::Int32
 	{

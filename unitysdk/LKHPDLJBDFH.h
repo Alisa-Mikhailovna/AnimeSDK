@@ -10,39 +10,39 @@ namespace RPG::GameCore { class FreeStyleTriggerGraphInfo; }
 namespace RPG::GameCore { class FreeStyleTriggerGraphTemplateConfig; }
 namespace System { class String; }
 
-#define LKHPDLJBDFH_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFED880)
-#define LKHPDLJBDFH_CFALPACOIGA_OFFSET UNITYSDK_OFFSET(0xBFED4B0)
-#define LKHPDLJBDFH_CNELPPNJOEG_OFFSET UNITYSDK_OFFSET(0xBFED7D0)
-#define LKHPDLJBDFH_GFOCGLHMLMC_OFFSET UNITYSDK_OFFSET(0xBFEC580)
-#define LKHPDLJBDFH_GIOLPDJCKMM_OFFSET UNITYSDK_OFFSET(0xBFED400)
-#define LKHPDLJBDFH_HINAPKNHOJE_OFFSET UNITYSDK_OFFSET(0xBFEC2D0)
-#define LKHPDLJBDFH_HJOLPIEGCEN_OFFSET UNITYSDK_OFFSET(0xBFED730)
-#define LKHPDLJBDFH_LBOJJBOMKDD_OFFSET UNITYSDK_OFFSET(0xBFEC380)
-#define LKHPDLJBDFH_PNBMIDHBPLD_OFFSET UNITYSDK_OFFSET(0xBFEC6F0)
+#define LKHPDLJBDFH_CCTOR_OFFSET UNITYSDK_OFFSET(0xC751350)
+#define LKHPDLJBDFH_CFALPACOIGA_OFFSET UNITYSDK_OFFSET(0xC750FE0)
+#define LKHPDLJBDFH_CNELPPNJOEG_OFFSET UNITYSDK_OFFSET(0xC7512A0)
+#define LKHPDLJBDFH_GFOCGLHMLMC_OFFSET UNITYSDK_OFFSET(0xC750190)
+#define LKHPDLJBDFH_GIOLPDJCKMM_OFFSET UNITYSDK_OFFSET(0xC750F30)
+#define LKHPDLJBDFH_HINAPKNHOJE_OFFSET UNITYSDK_OFFSET(0xC74FF10)
+#define LKHPDLJBDFH_HJOLPIEGCEN_OFFSET UNITYSDK_OFFSET(0xC751230)
+#define LKHPDLJBDFH_LBOJJBOMKDD_OFFSET UNITYSDK_OFFSET(0xC74FFC0)
+#define LKHPDLJBDFH_PNBMIDHBPLD_OFFSET UNITYSDK_OFFSET(0xC750300)
 
-inline static constexpr unsigned int LKHPDLJBDFH_TypeDefinitionIndex = 58498;
+inline static constexpr unsigned int LKHPDLJBDFH_TypeDefinitionIndex = 59629;
 
 	class LKHPDLJBDFH : public ::System::Object
 	{
 	public:
-		static ::RPG::GameCore::FreeStyleCharacterIDMappingConfig** StaticGet_HLGKFCGLCPG()
+		static ::RPG::Client::LRUCache_2<::System::String*, ::RPG::GameCore::FreeStyleTriggerGraphTemplateConfig*>** StaticGet_EOLPHFHNKMI()
 		{
-			return (::RPG::GameCore::FreeStyleCharacterIDMappingConfig**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x685F0);
-		}
-
-		static ::RPG::Client::LRUCache_2<::System::String*, ::FJDDMMEHBLE*>** StaticGet_AOAPMGJGHOC()
-		{
-			return (::RPG::Client::LRUCache_2<::System::String*, ::FJDDMMEHBLE*>**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x685F8);
+			return (::RPG::Client::LRUCache_2<::System::String*, ::RPG::GameCore::FreeStyleTriggerGraphTemplateConfig*>**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x6DB30);
 		}
 
 		static ::System::String** StaticGet_HABAOLGJMBI()
 		{
-			return (::System::String**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x68600);
+			return (::System::String**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x6DB38);
 		}
 
-		static ::RPG::Client::LRUCache_2<::System::String*, ::RPG::GameCore::FreeStyleTriggerGraphTemplateConfig*>** StaticGet_EOLPHFHNKMI()
+		static ::RPG::GameCore::FreeStyleCharacterIDMappingConfig** StaticGet_HLGKFCGLCPG()
 		{
-			return (::RPG::Client::LRUCache_2<::System::String*, ::RPG::GameCore::FreeStyleTriggerGraphTemplateConfig*>**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x68608);
+			return (::RPG::GameCore::FreeStyleCharacterIDMappingConfig**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x6DB40);
+		}
+
+		static ::RPG::Client::LRUCache_2<::System::String*, ::FJDDMMEHBLE*>** StaticGet_AOAPMGJGHOC()
+		{
+			return (::RPG::Client::LRUCache_2<::System::String*, ::FJDDMMEHBLE*>**)UnitySDK::FromName("", "LKHPDLJBDFH")->GetStaticField(0x6DB48);
 		}
 
 		static ::System::Void _cctor()

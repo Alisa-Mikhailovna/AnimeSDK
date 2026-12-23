@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityMarble
 {
-	inline static constexpr unsigned int IMarbleTournamentStage_TypeDefinitionIndex = 78308;
+	inline static constexpr unsigned int IMarbleTournamentStage_TypeDefinitionIndex = 79553;
 
 	class IMarbleTournamentStage
 	{

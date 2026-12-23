@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharaStoryMoveState_TypeDefinitionIndex = 54774;
+	inline static constexpr unsigned int CharaStoryMoveState_TypeDefinitionIndex = 55903;
 
 	enum class CharaStoryMoveState : ::System::Int32
 	{

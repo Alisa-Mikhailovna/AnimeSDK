@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/ScriptableObject.h"
 namespace System { class Object; }
 
-#define IRICLUSTERBUILDER_IRITEXTUREARRAY_CTOR_OFFSET UNITYSDK_OFFSET(0xB861B30)
+#define IRICLUSTERBUILDER_IRITEXTUREARRAY_CTOR_OFFSET UNITYSDK_OFFSET(0xBF36070)
 
 namespace IRIClusterBuilder
 {
-	inline static constexpr unsigned int IRITextureArray_TypeDefinitionIndex = 48781;
+	inline static constexpr unsigned int IRITextureArray_TypeDefinitionIndex = 49630;
 
 	class IRITextureArray : public ::UnityEngine::ScriptableObject
 	{

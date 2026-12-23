@@ -5,19 +5,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotExperimentFilesRow; }
 
-#define RPG_GAMECORE_TAROTEXPERIMENTFILESROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE273D0)
-#define RPG_GAMECORE_TAROTEXPERIMENTFILESROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE27210)
+#define RPG_GAMECORE_TAROTEXPERIMENTFILESROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD1320)
+#define RPG_GAMECORE_TAROTEXPERIMENTFILESROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD1160)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotExperimentFilesRow_TypeDefinitionIndex = 15397;
+	inline static constexpr unsigned int TarotExperimentFilesRow_TypeDefinitionIndex = 15767;
 
 	class TarotExperimentFilesRow : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID Sentence; // 0x10
-		::System::UInt32 VoiceID; // 0x20
-		::System::UInt32 ID; // 0x24
+		::System::UInt32 ID; // 0x10
+		::System::UInt32 VoiceID; // 0x14
+		::RPG::Client::TextID Sentence; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TAROTEXPERIMENTFILESROW_CTOR_OFFSET))(this);

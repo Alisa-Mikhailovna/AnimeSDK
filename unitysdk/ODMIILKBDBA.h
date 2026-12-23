@@ -4,10 +4,10 @@
 #include "unitysdk/AHLEKJMMLBA.h"
 class CAINPBIGHGM;
 
-#define ODMIILKBDBA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC6A3520)
-#define ODMIILKBDBA_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A5180)
+#define ODMIILKBDBA_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCEC1020)
+#define ODMIILKBDBA_CTOR_OFFSET UNITYSDK_OFFSET(0xCEC2C80)
 
-inline static constexpr unsigned int ODMIILKBDBA_TypeDefinitionIndex = 64139;
+inline static constexpr unsigned int ODMIILKBDBA_TypeDefinitionIndex = 65317;
 
 	class ODMIILKBDBA : public ::System::Object
 	{

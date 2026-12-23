@@ -4,18 +4,18 @@
 class IBAGCHAMPEK;
 namespace System { class Object; }
 
-#define IBAGCHAMPEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F90C570)
-#define IBAGCHAMPEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F90C5B0)
-#define IBAGCHAMPEK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F90C5C0)
+#define IBAGCHAMPEK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207FF830)
+#define IBAGCHAMPEK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207FF870)
+#define IBAGCHAMPEK___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x207FF880)
 
-inline static constexpr unsigned int IBAGCHAMPEK___c_TypeDefinitionIndex = 33102;
+inline static constexpr unsigned int IBAGCHAMPEK___c_TypeDefinitionIndex = 33860;
 
 	class IBAGCHAMPEK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x47B70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2A190);
 		}
 
 		static ::System::Void _cctor()

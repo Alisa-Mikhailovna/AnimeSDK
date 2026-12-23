@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int RectSelectMode_TypeDefinitionIndex = 45473;
+	inline static constexpr unsigned int RectSelectMode_TypeDefinitionIndex = 46301;
 
 	enum class RectSelectMode : ::System::Int32
 	{

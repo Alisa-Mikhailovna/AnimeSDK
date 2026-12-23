@@ -4,7 +4,7 @@ namespace System { class Object; }
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int SceneItemHLODStreamingLayer_1_HLODTransitionEnterRequest_TypeDefinitionIndex = 75951;
+	inline static constexpr unsigned int SceneItemHLODStreamingLayer_1_HLODTransitionEnterRequest_TypeDefinitionIndex = 77183;
 
 	template <typename T>
 	struct alignas(8) SceneItemHLODStreamingLayer_1_HLODTransitionEnterRequest

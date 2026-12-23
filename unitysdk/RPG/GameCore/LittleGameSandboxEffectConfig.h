@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameSandboxEffectConfig; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA270F0)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA26F90)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXEFFECTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D15F0)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXEFFECTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D1490)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxEffectConfig_TypeDefinitionIndex = 19107;
+	inline static constexpr unsigned int LittleGameSandboxEffectConfig_TypeDefinitionIndex = 19727;
 
 	class LittleGameSandboxEffectConfig : public ::RPG::GameCore::JsonConfig
 	{

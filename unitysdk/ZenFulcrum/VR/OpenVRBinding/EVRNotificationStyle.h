@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRNotificationStyle_TypeDefinitionIndex = 40189;
+	inline static constexpr unsigned int EVRNotificationStyle_TypeDefinitionIndex = 40848;
 
 	enum class EVRNotificationStyle : ::System::Int32
 	{

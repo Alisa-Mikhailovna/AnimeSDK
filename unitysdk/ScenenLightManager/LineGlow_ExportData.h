@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Color.h"
 namespace System { class String; }
 
-#define SCENENLIGHTMANAGER_LINEGLOW_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF484500)
+#define SCENENLIGHTMANAGER_LINEGLOW_EXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE58D40)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int LineGlow_ExportData_TypeDefinitionIndex = 50184;
+	inline static constexpr unsigned int LineGlow_ExportData_TypeDefinitionIndex = 51041;
 
 	class LineGlow_ExportData : public ::ScenenLightManager::BaseComponentExportData
 	{

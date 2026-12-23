@@ -4,11 +4,11 @@
 namespace UnityEngine { class CanvasGroup; }
 namespace UnityEngine { class RectTransform; }
 
-#define SRDEBUGGER_UI_OTHER_BUGREPORTPOPOVERROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x20010580)
+#define SRDEBUGGER_UI_OTHER_BUGREPORTPOPOVERROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x20F0BAC0)
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int BugReportPopoverRoot_TypeDefinitionIndex = 38925;
+	inline static constexpr unsigned int BugReportPopoverRoot_TypeDefinitionIndex = 39584;
 
 	class BugReportPopoverRoot : public ::SRF::SRMonoBehaviourEx
 	{

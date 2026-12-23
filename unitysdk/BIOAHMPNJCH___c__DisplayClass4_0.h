@@ -5,10 +5,10 @@ class BIOAHMPNJCH;
 namespace RPG::Client { class UIController; }
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 
-#define BIOAHMPNJCH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE57930)
-#define BIOAHMPNJCH___C__DISPLAYCLASS4_0__OPENENTRANCEWINDOWPROMISED_B__0_OFFSET UNITYSDK_OFFSET(0xBE585C0)
+#define BIOAHMPNJCH___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC56EE50)
+#define BIOAHMPNJCH___C__DISPLAYCLASS4_0__OPENENTRANCEWINDOWPROMISED_B__0_OFFSET UNITYSDK_OFFSET(0xC56FAE0)
 
-inline static constexpr unsigned int BIOAHMPNJCH___c__DisplayClass4_0_TypeDefinitionIndex = 84948;
+inline static constexpr unsigned int BIOAHMPNJCH___c__DisplayClass4_0_TypeDefinitionIndex = 87620;
 
 	class BIOAHMPNJCH___c__DisplayClass4_0 : public ::System::Object
 	{

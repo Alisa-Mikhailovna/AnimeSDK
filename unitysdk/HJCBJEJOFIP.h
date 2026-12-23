@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace RPG::Client::LittleGame::ComicDessert { class ComicDessertCoinFlyTargetQuery; }
 
-#define HJCBJEJOFIP_COGDPNNDDAJ_OFFSET UNITYSDK_OFFSET(0x16C53440)
-#define HJCBJEJOFIP_CTOR_OFFSET UNITYSDK_OFFSET(0x16C53430)
+#define HJCBJEJOFIP_COGDPNNDDAJ_OFFSET UNITYSDK_OFFSET(0x177CF320)
+#define HJCBJEJOFIP_CTOR_OFFSET UNITYSDK_OFFSET(0x177CF310)
 
-inline static constexpr unsigned int HJCBJEJOFIP_TypeDefinitionIndex = 79872;
+inline static constexpr unsigned int HJCBJEJOFIP_TypeDefinitionIndex = 81453;
 
 	class HJCBJEJOFIP : public ::System::Object
 	{

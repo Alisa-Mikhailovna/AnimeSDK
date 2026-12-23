@@ -4,20 +4,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class NPCMonsterTrackConfigRow; }
 
-#define RPG_GAMECORE_NPCMONSTERTRACKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEC100)
-#define RPG_GAMECORE_NPCMONSTERTRACKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAEBF40)
+#define RPG_GAMECORE_NPCMONSTERTRACKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9966E0)
+#define RPG_GAMECORE_NPCMONSTERTRACKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F996520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCMonsterTrackConfigRow_TypeDefinitionIndex = 14443;
+	inline static constexpr unsigned int NPCMonsterTrackConfigRow_TypeDefinitionIndex = 14809;
 
 	class NPCMonsterTrackConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Int32>* NPCMonsterMarkList; // 0x10
 		::System::UInt32 SortID; // 0x18
-		::System::UInt32 MapEntranceID; // 0x1C
-		::System::UInt32 ID; // 0x20
+		::System::UInt32 ID; // 0x1C
+		::System::UInt32 MapEntranceID; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_NPCMONSTERTRACKCONFIGROW_CTOR_OFFSET))(this);

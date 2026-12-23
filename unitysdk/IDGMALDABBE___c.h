@@ -4,18 +4,18 @@
 class IDGMALDABBE;
 namespace System { class Object; }
 
-#define IDGMALDABBE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F948B10)
-#define IDGMALDABBE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F948B50)
-#define IDGMALDABBE___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F948B60)
+#define IDGMALDABBE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2081E570)
+#define IDGMALDABBE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2081E5B0)
+#define IDGMALDABBE___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x2081E5C0)
 
-inline static constexpr unsigned int IDGMALDABBE___c_TypeDefinitionIndex = 28144;
+inline static constexpr unsigned int IDGMALDABBE___c_TypeDefinitionIndex = 28862;
 
 	class IDGMALDABBE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D320);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2CA20);
 		}
 
 		static ::System::Void _cctor()

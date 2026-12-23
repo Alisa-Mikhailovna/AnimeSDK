@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KOPCPKCPPIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1D89F320)
+#define KOPCPKCPPIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6E2AC0)
 
-inline static constexpr unsigned int KOPCPKCPPIF_TypeDefinitionIndex = 38183;
+inline static constexpr unsigned int KOPCPKCPPIF_TypeDefinitionIndex = 38843;
 
 	class KOPCPKCPPIF : public ::System::Object
 	{

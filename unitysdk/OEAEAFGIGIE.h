@@ -3,10 +3,10 @@
 #include "unitysdk/BHPMNMMGLHI.h"
 namespace System { class Action; }
 
-#define OEAEAFGIGIE_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A8130)
-#define OEAEAFGIGIE_HPHMJMIANDK_OFFSET UNITYSDK_OFFSET(0xC6A7FD0)
+#define OEAEAFGIGIE_CTOR_OFFSET UNITYSDK_OFFSET(0xCEC5C50)
+#define OEAEAFGIGIE_HPHMJMIANDK_OFFSET UNITYSDK_OFFSET(0xCEC5AF0)
 
-inline static constexpr unsigned int OEAEAFGIGIE_TypeDefinitionIndex = 82144;
+inline static constexpr unsigned int OEAEAFGIGIE_TypeDefinitionIndex = 84055;
 
 	class OEAEAFGIGIE : public ::BHPMNMMGLHI
 	{

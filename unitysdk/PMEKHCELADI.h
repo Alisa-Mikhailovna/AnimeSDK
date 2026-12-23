@@ -10,21 +10,21 @@ namespace System::Collections::Generic { template <typename T> class IEnumerable
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PMEKHCELADI_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xCC47C70)
-#define PMEKHCELADI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC48100)
-#define PMEKHCELADI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xCC475D0)
-#define PMEKHCELADI_KOIMBAMCMJC_OFFSET UNITYSDK_OFFSET(0xCC46FA0)
-#define PMEKHCELADI_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCC46FE0)
-#define PMEKHCELADI_MKJOFNBDCKH_OFFSET UNITYSDK_OFFSET(0xCC47900)
+#define PMEKHCELADI_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0xD472AF0)
+#define PMEKHCELADI_CTOR_OFFSET UNITYSDK_OFFSET(0xD472F80)
+#define PMEKHCELADI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0xD472450)
+#define PMEKHCELADI_KOIMBAMCMJC_OFFSET UNITYSDK_OFFSET(0xD471E20)
+#define PMEKHCELADI_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xD471E60)
+#define PMEKHCELADI_MKJOFNBDCKH_OFFSET UNITYSDK_OFFSET(0xD472780)
 
-inline static constexpr unsigned int PMEKHCELADI_TypeDefinitionIndex = 62790;
+inline static constexpr unsigned int PMEKHCELADI_TypeDefinitionIndex = 63966;
 
 	class PMEKHCELADI : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::RPG::Client::ActivityBenefitV2Round*>* JBMFDPFFBGC; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* JJACEJGDPAK; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::ScheduleTask*>* BMMCEEADIAJ; // 0x20
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::ScheduleTask*>* BMMCEEADIAJ; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* JJACEJGDPAK; // 0x20
 		::System::UInt32 NFLNCFNGOAD; // 0x28
 		::System::Void _ctor()
 		{

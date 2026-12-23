@@ -5,10 +5,10 @@ class LALJPPIKONN;
 namespace RPG::GameCore { class RuntimeGroupInfo; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LALJPPIKONN_CTOR_OFFSET UNITYSDK_OFFSET(0xBE78970)
-#define LALJPPIKONN_IKLDNENPLDN_OFFSET UNITYSDK_OFFSET(0xBE787F0)
+#define LALJPPIKONN_CTOR_OFFSET UNITYSDK_OFFSET(0xC5B0F40)
+#define LALJPPIKONN_IKLDNENPLDN_OFFSET UNITYSDK_OFFSET(0xC5B0DC0)
 
-inline static constexpr unsigned int LALJPPIKONN_TypeDefinitionIndex = 48184;
+inline static constexpr unsigned int LALJPPIKONN_TypeDefinitionIndex = 49030;
 
 	class LALJPPIKONN : public ::System::Object
 	{

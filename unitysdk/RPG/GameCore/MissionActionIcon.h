@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MissionActionIcon; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MISSIONACTIONICON_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA9D630)
-#define RPG_GAMECORE_MISSIONACTIONICON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA9D470)
+#define RPG_GAMECORE_MISSIONACTIONICON_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9478D0)
+#define RPG_GAMECORE_MISSIONACTIONICON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F947710)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionActionIcon_TypeDefinitionIndex = 19151;
+	inline static constexpr unsigned int MissionActionIcon_TypeDefinitionIndex = 19772;
 
 	class MissionActionIcon : public ::RPG::GameCore::JsonConfig
 	{

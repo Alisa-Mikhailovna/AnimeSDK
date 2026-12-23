@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetViewModeEnabled; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EHAKMACGEEA_CTOR_OFFSET UNITYSDK_OFFSET(0x1639BC80)
-#define EHAKMACGEEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1639BCB0)
+#define EHAKMACGEEA_CTOR_OFFSET UNITYSDK_OFFSET(0x16E8A540)
+#define EHAKMACGEEA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E8A570)
 
-inline static constexpr unsigned int EHAKMACGEEA_TypeDefinitionIndex = 59855;
+inline static constexpr unsigned int EHAKMACGEEA_TypeDefinitionIndex = 60989;
 
 	class EHAKMACGEEA
 	{

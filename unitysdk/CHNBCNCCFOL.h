@@ -7,24 +7,25 @@ class CHNBCNCCFOL;
 namespace RPG::Client { class MatchThreeBoard; }
 namespace RPG::Client::LittleGame { class Match3EnergyViewStateBuffer; }
 
-#define CHNBCNCCFOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD8C8F40)
-#define CHNBCNCCFOL_CTOR_OFFSET UNITYSDK_OFFSET(0xD8C9460)
-#define CHNBCNCCFOL_LGAOOKPFIMF_OFFSET UNITYSDK_OFFSET(0xD8C9410)
-#define CHNBCNCCFOL_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xD8C8FD0)
-#define CHNBCNCCFOL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xD8C9060)
+#define CHNBCNCCFOL_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xE2BACC0)
+#define CHNBCNCCFOL_CTOR_OFFSET UNITYSDK_OFFSET(0xE2BB1E0)
+#define CHNBCNCCFOL_LGAOOKPFIMF_OFFSET UNITYSDK_OFFSET(0xE2BB190)
+#define CHNBCNCCFOL_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xE2BAD50)
+#define CHNBCNCCFOL_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xE2BADE0)
 
-inline static constexpr unsigned int CHNBCNCCFOL_TypeDefinitionIndex = 67794;
+inline static constexpr unsigned int CHNBCNCCFOL_TypeDefinitionIndex = 68986;
 
 	class CHNBCNCCFOL : public ::FNIDIOCNBBI
 	{
 	public:
 		::RPG::Client::LittleGame::Match3EnergyViewStateBuffer* HPINJBJLCBB; // 0x28
-		::RPG::Client::LittleGame::Match3::OpponentRole BDPIMPJOJBK; // 0x30
-		::System::UInt32 KLOEJIMMPJM; // 0x34
-		::System::UInt32 JCAEANLAGMB; // 0x38
-		::UnityEngine::Vector2 ICGKFDEILKA; // 0x3C
-		::System::Boolean OBMMJLCPNGA; // 0x44
-		::System::Boolean LLMLOGNFFCD; // 0x45
+		::UnityEngine::Vector2 ICGKFDEILKA; // 0x30
+		::System::UInt32 KLOEJIMMPJM; // 0x38
+		::System::UInt32 JCAEANLAGMB; // 0x3C
+		::System::Boolean LLMLOGNFFCD; // 0x40
+		::System::Boolean OBMMJLCPNGA; // 0x41
+		::System::Byte _padding0[0x2];
+		::RPG::Client::LittleGame::Match3::OpponentRole BDPIMPJOJBK; // 0x44
 		// static const ::System::Object JCENJMALKBB; // 0x0
 		::System::Void _ctor()
 		{

@@ -4,7 +4,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int CodePoint_TypeDefinitionIndex = 45701;
+	inline static constexpr unsigned int CodePoint_TypeDefinitionIndex = 46529;
 
 	class CodePoint : public ::System::Object
 	{

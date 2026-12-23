@@ -3,10 +3,10 @@
 namespace RPG::Client { class ByComparePlanetFesEventProgressLeft; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DPLEFGOCNIN_CTOR_OFFSET UNITYSDK_OFFSET(0x13447EC0)
-#define DPLEFGOCNIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13447EF0)
+#define DPLEFGOCNIN_CTOR_OFFSET UNITYSDK_OFFSET(0x144E9240)
+#define DPLEFGOCNIN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x144E9270)
 
-inline static constexpr unsigned int DPLEFGOCNIN_TypeDefinitionIndex = 59214;
+inline static constexpr unsigned int DPLEFGOCNIN_TypeDefinitionIndex = 60346;
 
 	class DPLEFGOCNIN
 	{

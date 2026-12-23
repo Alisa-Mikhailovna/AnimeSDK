@@ -5,13 +5,13 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_ERAFLIPPERMANAGERDEBUG_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E3670)
-#define RPG_CLIENT_ERAFLIPPERMANAGERDEBUG_HDPMELCDAMA_OFFSET UNITYSDK_OFFSET(0xD7E3660)
-#define RPG_CLIENT_ERAFLIPPERMANAGERDEBUG_NBBEMNGKEFD_OFFSET UNITYSDK_OFFSET(0xD7E35E0)
+#define RPG_CLIENT_ERAFLIPPERMANAGERDEBUG_CTOR_OFFSET UNITYSDK_OFFSET(0xE17AAF0)
+#define RPG_CLIENT_ERAFLIPPERMANAGERDEBUG_HDPMELCDAMA_OFFSET UNITYSDK_OFFSET(0xE17AAE0)
+#define RPG_CLIENT_ERAFLIPPERMANAGERDEBUG_NBBEMNGKEFD_OFFSET UNITYSDK_OFFSET(0xE17AA60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EraFlipperManagerDebug_TypeDefinitionIndex = 61802;
+	inline static constexpr unsigned int EraFlipperManagerDebug_TypeDefinitionIndex = 62956;
 
 	class EraFlipperManagerDebug : public ::UnityEngine::MonoBehaviour
 	{

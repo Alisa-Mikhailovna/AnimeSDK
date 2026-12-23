@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchNextTurnOwnerEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LNJCEKPLOPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC043990)
-#define LNJCEKPLOPD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0439E0)
+#define LNJCEKPLOPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B0F20)
+#define LNJCEKPLOPD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7B0F70)
 
-inline static constexpr unsigned int LNJCEKPLOPD_TypeDefinitionIndex = 60462;
+inline static constexpr unsigned int LNJCEKPLOPD_TypeDefinitionIndex = 61598;
 
 	class LNJCEKPLOPD
 	{

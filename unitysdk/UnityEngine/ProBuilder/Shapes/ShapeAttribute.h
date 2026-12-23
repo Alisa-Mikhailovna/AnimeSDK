@@ -3,11 +3,11 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define UNITYENGINE_PROBUILDER_SHAPES_SHAPEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20532130)
+#define UNITYENGINE_PROBUILDER_SHAPES_SHAPEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x214296E0)
 
 namespace UnityEngine::ProBuilder::Shapes
 {
-	inline static constexpr unsigned int ShapeAttribute_TypeDefinitionIndex = 45543;
+	inline static constexpr unsigned int ShapeAttribute_TypeDefinitionIndex = 46371;
 
 	class ShapeAttribute : public ::System::Attribute
 	{

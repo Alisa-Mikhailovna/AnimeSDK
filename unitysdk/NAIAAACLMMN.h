@@ -3,10 +3,10 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define NAIAAACLMMN_CTOR_OFFSET UNITYSDK_OFFSET(0xC320870)
-#define NAIAAACLMMN_GET_CONFIGTYPE_OFFSET UNITYSDK_OFFSET(0xC320880)
+#define NAIAAACLMMN_CTOR_OFFSET UNITYSDK_OFFSET(0xCABF390)
+#define NAIAAACLMMN_GET_CONFIGTYPE_OFFSET UNITYSDK_OFFSET(0xCABF3A0)
 
-inline static constexpr unsigned int NAIAAACLMMN_TypeDefinitionIndex = 85013;
+inline static constexpr unsigned int NAIAAACLMMN_TypeDefinitionIndex = 88372;
 
 	class NAIAAACLMMN : public ::System::Attribute
 	{

@@ -4,20 +4,20 @@
 namespace MiHoYo::SDK::Protobuf::Reflection { class MethodDescriptorProto; }
 namespace System { class Object; }
 
-#define MIHOYO_SDK_PROTOBUF_REFLECTION_METHODDESCRIPTORPROTO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD94D50)
-#define MIHOYO_SDK_PROTOBUF_REFLECTION_METHODDESCRIPTORPROTO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD94D90)
-#define MIHOYO_SDK_PROTOBUF_REFLECTION_METHODDESCRIPTORPROTO___C___CCTOR_B__49_0_OFFSET UNITYSDK_OFFSET(0x1CD94DA0)
+#define MIHOYO_SDK_PROTOBUF_REFLECTION_METHODDESCRIPTORPROTO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DBB0D80)
+#define MIHOYO_SDK_PROTOBUF_REFLECTION_METHODDESCRIPTORPROTO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBB0DC0)
+#define MIHOYO_SDK_PROTOBUF_REFLECTION_METHODDESCRIPTORPROTO___C___CCTOR_B__49_0_OFFSET UNITYSDK_OFFSET(0x1DBB0DD0)
 
 namespace MiHoYo::SDK::Protobuf::Reflection
 {
-	inline static constexpr unsigned int MethodDescriptorProto___c_TypeDefinitionIndex = 36711;
+	inline static constexpr unsigned int MethodDescriptorProto___c_TypeDefinitionIndex = 37469;
 
 	class MethodDescriptorProto___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Protobuf.Reflection", "<>c")->GetStaticField(0x5E890);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.Protobuf.Reflection", "<>c")->GetStaticField(0x40610);
 		}
 
 		static ::System::Void _cctor()

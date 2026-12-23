@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightTutorialTaskFinishAction_TypeDefinitionIndex = 13775;
+	inline static constexpr unsigned int GridFightTutorialTaskFinishAction_TypeDefinitionIndex = 14141;
 
 	enum class GridFightTutorialTaskFinishAction : ::System::Int32
 	{

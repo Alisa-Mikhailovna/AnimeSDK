@@ -2,26 +2,26 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D98C590)
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_GET_B2_AABB_MARGIN_OFFSET UNITYSDK_OFFSET(0x1D985AF0)
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_GET_B2_HUGE_OFFSET UNITYSDK_OFFSET(0x1D982540)
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_GET_B2_LINEAR_SLOP_OFFSET UNITYSDK_OFFSET(0x1D98C530)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E7CFFC0)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_GET_B2_AABB_MARGIN_OFFSET UNITYSDK_OFFSET(0x1E7C94C0)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_GET_B2_HUGE_OFFSET UNITYSDK_OFFSET(0x1E7C5E90)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2CONSTANTS_GET_B2_LINEAR_SLOP_OFFSET UNITYSDK_OFFSET(0x1E7CFF60)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Constants_TypeDefinitionIndex = 37542;
+	inline static constexpr unsigned int B2Constants_TypeDefinitionIndex = 38202;
 
 	class B2Constants : public ::System::Object
 	{
 	public:
 		static ::System::Single* StaticGet_B2_SPECULATIVE_DISTANCE()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.LittleGameShare.HoyoPhysics.Box2D", "B2Constants")->GetStaticField(0x4FA0);
+			return (::System::Single*)UnitySDK::FromName("RPG.LittleGameShare.HoyoPhysics.Box2D", "B2Constants")->GetStaticField(0x152A0);
 		}
 
 		static ::System::Single* StaticGet_B2_MAX_ROTATION()
 		{
-			return (::System::Single*)UnitySDK::FromName("RPG.LittleGameShare.HoyoPhysics.Box2D", "B2Constants")->GetStaticField(0x4FA4);
+			return (::System::Single*)UnitySDK::FromName("RPG.LittleGameShare.HoyoPhysics.Box2D", "B2Constants")->GetStaticField(0x152A4);
 		}
 
 		// static const ::System::Object B2_MAX_WORKERS; // 0x0

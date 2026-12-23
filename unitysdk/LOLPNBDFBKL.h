@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PlayerForceRush; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LOLPNBDFBKL_CTOR_OFFSET UNITYSDK_OFFSET(0xC06E410)
-#define LOLPNBDFBKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC06E440)
+#define LOLPNBDFBKL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7DC3D0)
+#define LOLPNBDFBKL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7DC400)
 
-inline static constexpr unsigned int LOLPNBDFBKL_TypeDefinitionIndex = 59545;
+inline static constexpr unsigned int LOLPNBDFBKL_TypeDefinitionIndex = 60679;
 
 	class LOLPNBDFBKL
 	{

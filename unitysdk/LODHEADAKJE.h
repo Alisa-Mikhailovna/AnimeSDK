@@ -5,16 +5,16 @@
 class FCOEMCEDLNL;
 class LODHEADAKJE;
 
-#define LODHEADAKJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E31F660)
-#define LODHEADAKJE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E31F530)
+#define LODHEADAKJE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1B0BC0)
+#define LODHEADAKJE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1B0A90)
 
-inline static constexpr unsigned int LODHEADAKJE_TypeDefinitionIndex = 15294;
+inline static constexpr unsigned int LODHEADAKJE_TypeDefinitionIndex = 15664;
 
 	class LODHEADAKJE : public ::System::Object
 	{
 	public:
-		::System::UInt32 DBLDCKODNEN; // 0x10
-		::RPG::GameCore::BattleResultConditionType LOAGIPDPLFM; // 0x14
+		::RPG::GameCore::BattleResultConditionType LOAGIPDPLFM; // 0x10
+		::System::UInt32 DBLDCKODNEN; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LODHEADAKJE_CTOR_OFFSET))(this);

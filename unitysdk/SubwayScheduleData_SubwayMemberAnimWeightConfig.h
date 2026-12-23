@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int SubwayScheduleData_SubwayMemberAnimWeightConfig_TypeDefinitionIndex = 48123;
+inline static constexpr unsigned int SubwayScheduleData_SubwayMemberAnimWeightConfig_TypeDefinitionIndex = 48969;
 
 	struct alignas(8) SubwayScheduleData_SubwayMemberAnimWeightConfig
 	{

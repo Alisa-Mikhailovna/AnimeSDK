@@ -6,21 +6,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class Int16ArrayFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCFEFB0)
-#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCFEBF0)
-#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFEDC0)
-#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCFEC00)
+#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB1AAF0)
+#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB1A730)
+#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB1A900)
+#define MESSAGEPACK_FORMATTERS_INT16ARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB1A740)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int Int16ArrayFormatter_TypeDefinitionIndex = 7457;
+	inline static constexpr unsigned int Int16ArrayFormatter_TypeDefinitionIndex = 7470;
 
 	class Int16ArrayFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::Int16ArrayFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::Int16ArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "Int16ArrayFormatter")->GetStaticField(0x471F0);
+			return (::MessagePack::Formatters::Int16ArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "Int16ArrayFormatter")->GetStaticField(0x347A0);
 		}
 
 		::System::Void _ctor()

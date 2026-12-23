@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleSetFinish; }
 
-#define NPKKNAIHIJP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB38EE0)
-#define NPKKNAIHIJP_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DB38EF0)
+#define NPKKNAIHIJP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98B970)
+#define NPKKNAIHIJP_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E98B980)
 
-inline static constexpr unsigned int NPKKNAIHIJP_TypeDefinitionIndex = 44090;
+inline static constexpr unsigned int NPKKNAIHIJP_TypeDefinitionIndex = 44748;
 
 	class NPKKNAIHIJP : public ::BKABEBEPPJK
 	{

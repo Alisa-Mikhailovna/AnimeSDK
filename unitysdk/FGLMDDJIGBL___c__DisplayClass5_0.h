@@ -5,10 +5,10 @@ class KAKADGHNMFK;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FGLMDDJIGBL___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16689EB0)
-#define FGLMDDJIGBL___C__DISPLAYCLASS5_0___EVALUATEARESELECTIONSEQUAL_B__0_OFFSET UNITYSDK_OFFSET(0x16689EC0)
+#define FGLMDDJIGBL___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x171B7F20)
+#define FGLMDDJIGBL___C__DISPLAYCLASS5_0___EVALUATEARESELECTIONSEQUAL_B__0_OFFSET UNITYSDK_OFFSET(0x171B7F30)
 
-inline static constexpr unsigned int FGLMDDJIGBL___c__DisplayClass5_0_TypeDefinitionIndex = 80311;
+inline static constexpr unsigned int FGLMDDJIGBL___c__DisplayClass5_0_TypeDefinitionIndex = 81892;
 
 	class FGLMDDJIGBL___c__DisplayClass5_0 : public ::System::Object
 	{

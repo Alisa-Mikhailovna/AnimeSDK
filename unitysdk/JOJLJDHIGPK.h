@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ChimeraLockReason.h"
 #include "unitysdk/System/Object.h"
 
-#define JOJLJDHIGPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD793F0)
+#define JOJLJDHIGPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A9D40)
 
-inline static constexpr unsigned int JOJLJDHIGPK_TypeDefinitionIndex = 42966;
+inline static constexpr unsigned int JOJLJDHIGPK_TypeDefinitionIndex = 43612;
 
 	class JOJLJDHIGPK : public ::System::Object
 	{

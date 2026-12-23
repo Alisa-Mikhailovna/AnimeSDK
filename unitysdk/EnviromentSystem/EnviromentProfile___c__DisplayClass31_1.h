@@ -4,14 +4,13 @@
 namespace EnviromentSystem { class EnviroProperty; }
 namespace System { class Object; }
 
-#define ENVIROMENTSYSTEM_ENVIROMENTPROFILE___C__DISPLAYCLASS31_1_CTOR_OFFSET UNITYSDK_OFFSET(0x165414B0)
-#define ENVIROMENTSYSTEM_ENVIROMENTPROFILE___C__DISPLAYCLASS31_1__REGISTERTRANSITIONTARGETFROM_B__0_OFFSET UNITYSDK_OFFSET(0x16546740)
+#define ENVIROMENTSYSTEM_ENVIROMENTPROFILE___C__DISPLAYCLASS31_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1701B6B0)
+#define ENVIROMENTSYSTEM_ENVIROMENTPROFILE___C__DISPLAYCLASS31_1__REGISTERTRANSITIONTARGETFROM_B__0_OFFSET UNITYSDK_OFFSET(0x17020370)
 
 namespace EnviromentSystem
 {
-	inline static constexpr unsigned int EnviromentProfile___c__DisplayClass31_1_TypeDefinitionIndex = 50665;
+	inline static constexpr unsigned int EnviromentProfile___c__DisplayClass31_1_TypeDefinitionIndex = 51522;
 
-	template <typename T>
 	class EnviromentProfile___c__DisplayClass31_1 : public ::System::Object
 	{
 	public:

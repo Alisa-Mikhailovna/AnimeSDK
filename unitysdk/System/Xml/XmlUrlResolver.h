@@ -11,11 +11,11 @@ namespace System::Net::Cache { class RequestCachePolicy; }
 namespace System::Threading::Tasks { template <typename T> class Task_1; }
 namespace System::Xml { class XmlDownloadManager; }
 
-#define SYSTEM_XML_XMLURLRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x20257970)
-#define SYSTEM_XML_XMLURLRESOLVER_GETENTITYASYNC_OFFSET UNITYSDK_OFFSET(0x20257B40)
-#define SYSTEM_XML_XMLURLRESOLVER_GETENTITY_OFFSET UNITYSDK_OFFSET(0x20257980)
-#define SYSTEM_XML_XMLURLRESOLVER_GET_DOWNLOADMANAGER_OFFSET UNITYSDK_OFFSET(0x202578B0)
-#define SYSTEM_XML_XMLURLRESOLVER_RESOLVEURI_OFFSET UNITYSDK_OFFSET(0x20257B30)
+#define SYSTEM_XML_XMLURLRESOLVER_CTOR_OFFSET UNITYSDK_OFFSET(0x21152EA0)
+#define SYSTEM_XML_XMLURLRESOLVER_GETENTITYASYNC_OFFSET UNITYSDK_OFFSET(0x21153070)
+#define SYSTEM_XML_XMLURLRESOLVER_GETENTITY_OFFSET UNITYSDK_OFFSET(0x21152EB0)
+#define SYSTEM_XML_XMLURLRESOLVER_GET_DOWNLOADMANAGER_OFFSET UNITYSDK_OFFSET(0x21152DE0)
+#define SYSTEM_XML_XMLURLRESOLVER_RESOLVEURI_OFFSET UNITYSDK_OFFSET(0x21153060)
 
 namespace System::Xml
 {
@@ -24,12 +24,12 @@ namespace System::Xml
 	class XmlUrlResolver : public ::System::Xml::XmlResolver
 	{
 	public:
-		::System::Net::ICredentials* _credentials; // 0x10
-		::System::Net::IWebProxy* _proxy; // 0x18
+		::System::Net::IWebProxy* _proxy; // 0x10
+		::System::Net::ICredentials* _credentials; // 0x18
 		::System::Net::Cache::RequestCachePolicy* _cachePolicy; // 0x20
 		static ::System::Object** StaticGet_s_DownloadManager()
 		{
-			return (::System::Object**)UnitySDK::FromName("System.Xml", "XmlUrlResolver")->GetStaticField(0x255E0);
+			return (::System::Object**)UnitySDK::FromName("System.Xml", "XmlUrlResolver")->GetStaticField(0x39EF0);
 		}
 
 		::System::Void _ctor()

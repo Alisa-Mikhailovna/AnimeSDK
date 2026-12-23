@@ -10,47 +10,47 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define IDMANGCKPFO_AINKPFDBNGM_OFFSET UNITYSDK_OFFSET(0x16E45C10)
-#define IDMANGCKPFO_ANJLLLINCJE_OFFSET UNITYSDK_OFFSET(0x16E462B0)
-#define IDMANGCKPFO_AOEBIFOKELL_OFFSET UNITYSDK_OFFSET(0x16E45DE0)
-#define IDMANGCKPFO_CTOR_OFFSET UNITYSDK_OFFSET(0x16E45530)
-#define IDMANGCKPFO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16E45720)
-#define IDMANGCKPFO_DKFBHIADJBD_OFFSET UNITYSDK_OFFSET(0x16E459C0)
-#define IDMANGCKPFO_GEPPDMOCODP_OFFSET UNITYSDK_OFFSET(0x16E45B40)
-#define IDMANGCKPFO_GET_ENABLESPECIFICREGIONSTRATEGY_OFFSET UNITYSDK_OFFSET(0x16E45510)
-#define IDMANGCKPFO_IJABIGFGMIK_OFFSET UNITYSDK_OFFSET(0x16E46120)
-#define IDMANGCKPFO_JDNNDNONFFA_OFFSET UNITYSDK_OFFSET(0x16E46380)
-#define IDMANGCKPFO_LCEKDLAMBKH_OFFSET UNITYSDK_OFFSET(0x16E46000)
-#define IDMANGCKPFO_MKAHIPBFFMI_OFFSET UNITYSDK_OFFSET(0x16E466C0)
-#define IDMANGCKPFO_NAFPFFBGKHH_OFFSET UNITYSDK_OFFSET(0x16E46770)
-#define IDMANGCKPFO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x16E45820)
-#define IDMANGCKPFO_SET_ENABLESPECIFICREGIONSTRATEGY_OFFSET UNITYSDK_OFFSET(0x16E45520)
+#define IDMANGCKPFO_AINKPFDBNGM_OFFSET UNITYSDK_OFFSET(0x179CD170)
+#define IDMANGCKPFO_ANJLLLINCJE_OFFSET UNITYSDK_OFFSET(0x179CD790)
+#define IDMANGCKPFO_AOEBIFOKELL_OFFSET UNITYSDK_OFFSET(0x179CD320)
+#define IDMANGCKPFO_CTOR_OFFSET UNITYSDK_OFFSET(0x179CCAC0)
+#define IDMANGCKPFO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x179CCCB0)
+#define IDMANGCKPFO_DKFBHIADJBD_OFFSET UNITYSDK_OFFSET(0x179CCF50)
+#define IDMANGCKPFO_GEPPDMOCODP_OFFSET UNITYSDK_OFFSET(0x179CD0A0)
+#define IDMANGCKPFO_GET_ENABLESPECIFICREGIONSTRATEGY_OFFSET UNITYSDK_OFFSET(0x179CCAA0)
+#define IDMANGCKPFO_IJABIGFGMIK_OFFSET UNITYSDK_OFFSET(0x179CD630)
+#define IDMANGCKPFO_JDNNDNONFFA_OFFSET UNITYSDK_OFFSET(0x179CD860)
+#define IDMANGCKPFO_LCEKDLAMBKH_OFFSET UNITYSDK_OFFSET(0x179CD510)
+#define IDMANGCKPFO_MKAHIPBFFMI_OFFSET UNITYSDK_OFFSET(0x179CDBA0)
+#define IDMANGCKPFO_NAFPFFBGKHH_OFFSET UNITYSDK_OFFSET(0x179CDC50)
+#define IDMANGCKPFO_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0x179CCDB0)
+#define IDMANGCKPFO_SET_ENABLESPECIFICREGIONSTRATEGY_OFFSET UNITYSDK_OFFSET(0x179CCAB0)
 
-inline static constexpr unsigned int IDMANGCKPFO_TypeDefinitionIndex = 62108;
+inline static constexpr unsigned int IDMANGCKPFO_TypeDefinitionIndex = 63269;
 
 	class IDMANGCKPFO : public ::System::Object
 	{
 	public:
-		::System::String* AJAMCHDOGKA; // 0x10
-		::RPG::Client::PerformanceManager* HDPDEGPELBN; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* BELODKMCMBA; // 0x20
-		::System::String* KILNEFGPOPP; // 0x28
-		::System::Collections::Generic::HashSet_1<::System::String*>* IMBCBILBDJE; // 0x30
-		::System::Collections::Generic::HashSet_1<::System::String*>* DCAONJMLMFD; // 0x38
-		::System::Collections::Generic::HashSet_1<::System::UInt32>* DPLKDAELAMF; // 0x40
-		::RPG::GameCore::PerformanceRegionConfig* HMPDKCFLOFJ; // 0x48
-		::System::Boolean ECCDAOFMKJL; // 0x50
-		::System::Boolean ACHFNFCHNBC; // 0x51
-		::System::Boolean ABAMGGLADEB; // 0x52
-		::System::Boolean GCGHEEAJDHF; // 0x53
-		::System::Boolean OPJJIHEMPMN; // 0x54
-		::System::Boolean DNEANHCFEGC; // 0x55
-		::System::Boolean BEJMCPDBCAN; // 0x56
+		::RPG::GameCore::PerformanceRegionConfig* HMPDKCFLOFJ; // 0x10
+		::System::Collections::Generic::HashSet_1<::System::UInt32>* DPLKDAELAMF; // 0x18
+		::RPG::Client::PerformanceManager* HDPDEGPELBN; // 0x20
+		::System::Collections::Generic::HashSet_1<::System::String*>* IMBCBILBDJE; // 0x28
+		::System::Collections::Generic::HashSet_1<::System::String*>* DCAONJMLMFD; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::String*>* BELODKMCMBA; // 0x38
+		::System::String* KILNEFGPOPP; // 0x40
+		::System::String* AJAMCHDOGKA; // 0x48
+		::System::Boolean BEJMCPDBCAN; // 0x50
+		::System::Boolean OPJJIHEMPMN; // 0x51
+		::System::Boolean ECCDAOFMKJL; // 0x52
 		::System::Byte _padding0[0x1];
-		::IDMANGCKPFO_RegionStrategy FAPADHGKAPO; // 0x58
+		::IDMANGCKPFO_RegionStrategy FAPADHGKAPO; // 0x54
+		::System::Boolean GCGHEEAJDHF; // 0x58
+		::System::Boolean DNEANHCFEGC; // 0x59
+		::System::Boolean ABAMGGLADEB; // 0x5A
+		::System::Boolean ACHFNFCHNBC; // 0x5B
 		static ::System::Boolean* StaticGet__EnableSpecificRegionStrategy_k__BackingField()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "IDMANGCKPFO")->GetStaticField(0xD020);
+			return (::System::Boolean*)UnitySDK::FromName("", "IDMANGCKPFO")->GetStaticField(0x7A20);
 		}
 
 		// static const ::System::String* BBINBEOGDCJ; // 0x0

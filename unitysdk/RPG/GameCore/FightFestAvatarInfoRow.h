@@ -6,23 +6,24 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FightFestAvatarInfoRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIGHTFESTAVATARINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8AD8A0)
-#define RPG_GAMECORE_FIGHTFESTAVATARINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E8AD5E0)
+#define RPG_GAMECORE_FIGHTFESTAVATARINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F742640)
+#define RPG_GAMECORE_FIGHTFESTAVATARINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F742380)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FightFestAvatarInfoRow_TypeDefinitionIndex = 13351;
+	inline static constexpr unsigned int FightFestAvatarInfoRow_TypeDefinitionIndex = 13717;
 
 	class FightFestAvatarInfoRow : public ::System::Object
 	{
 	public:
-		::System::String* VSImgPath; // 0x10
-		::System::String* FullFigurePath; // 0x18
-		::System::String* HalfFigurePath; // 0x20
-		::System::String* IconPath; // 0x28
-		::Il2CppArray<::System::Single>* FigureOffset; // 0x30
-		::RPG::Client::TextID AvatarName; // 0x38
-		::System::UInt32 AvatarID; // 0x48
+		::Il2CppArray<::System::Single>* FigureOffset; // 0x10
+		::System::String* IconPath; // 0x18
+		::System::String* VSImgPath; // 0x20
+		::System::String* HalfFigurePath; // 0x28
+		::System::String* FullFigurePath; // 0x30
+		::System::UInt32 AvatarID; // 0x38
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID AvatarName; // 0x40
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_FIGHTFESTAVATARINFOROW_CTOR_OFFSET))(this);

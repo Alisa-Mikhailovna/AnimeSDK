@@ -6,10 +6,10 @@ class FCOEMCEDLNL;
 class HJAFDDGGKOE;
 namespace System { class String; }
 
-#define HJAFDDGGKOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0950D0)
-#define HJAFDDGGKOE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E094F00)
+#define HJAFDDGGKOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF2A190)
+#define HJAFDDGGKOE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF29FC0)
 
-inline static constexpr unsigned int HJAFDDGGKOE_TypeDefinitionIndex = 23292;
+inline static constexpr unsigned int HJAFDDGGKOE_TypeDefinitionIndex = 23940;
 
 	class HJAFDDGGKOE : public ::RPG::GameCore::JsonConfig
 	{

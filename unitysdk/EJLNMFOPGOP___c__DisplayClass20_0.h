@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class EJLNMFOPGOP;
 
-#define EJLNMFOPGOP___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16433740)
-#define EJLNMFOPGOP___C__DISPLAYCLASS20_0__SETUPISSELECTED_B__0_OFFSET UNITYSDK_OFFSET(0x164349E0)
+#define EJLNMFOPGOP___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16EF2090)
+#define EJLNMFOPGOP___C__DISPLAYCLASS20_0__SETUPISSELECTED_B__0_OFFSET UNITYSDK_OFFSET(0x16EF3370)
 
-inline static constexpr unsigned int EJLNMFOPGOP___c__DisplayClass20_0_TypeDefinitionIndex = 73927;
+inline static constexpr unsigned int EJLNMFOPGOP___c__DisplayClass20_0_TypeDefinitionIndex = 75138;
 
 	class EJLNMFOPGOP___c__DisplayClass20_0 : public ::System::Object
 	{

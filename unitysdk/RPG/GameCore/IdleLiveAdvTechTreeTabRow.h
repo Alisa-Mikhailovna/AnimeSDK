@@ -6,21 +6,21 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveAdvTechTreeTabRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVEADVTECHTREETABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98AF40)
-#define RPG_GAMECORE_IDLELIVEADVTECHTREETABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E98AD10)
+#define RPG_GAMECORE_IDLELIVEADVTECHTREETABROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F864900)
+#define RPG_GAMECORE_IDLELIVEADVTECHTREETABROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8646D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveAdvTechTreeTabRow_TypeDefinitionIndex = 11788;
+	inline static constexpr unsigned int IdleLiveAdvTechTreeTabRow_TypeDefinitionIndex = 12151;
 
 	class IdleLiveAdvTechTreeTabRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* RecommendAvatarList; // 0x10
-		::System::String* IconPath; // 0x18
-		::RPG::Client::TextID Name; // 0x20
-		::System::UInt32 ID; // 0x30
-		::System::UInt32 StartPoint; // 0x34
+		::System::String* IconPath; // 0x10
+		::Il2CppArray<::System::UInt32>* RecommendAvatarList; // 0x18
+		::System::UInt32 StartPoint; // 0x20
+		::System::UInt32 ID; // 0x24
+		::RPG::Client::TextID Name; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVEADVTECHTREETABROW_CTOR_OFFSET))(this);

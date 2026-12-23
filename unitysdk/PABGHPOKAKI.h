@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsCurrentSkillAllowMultiTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PABGHPOKAKI_CTOR_OFFSET UNITYSDK_OFFSET(0xC8C5DF0)
-#define PABGHPOKAKI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8C5E20)
+#define PABGHPOKAKI_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D1460)
+#define PABGHPOKAKI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0D1490)
 
-inline static constexpr unsigned int PABGHPOKAKI_TypeDefinitionIndex = 55765;
+inline static constexpr unsigned int PABGHPOKAKI_TypeDefinitionIndex = 56894;
 
 	class PABGHPOKAKI
 	{

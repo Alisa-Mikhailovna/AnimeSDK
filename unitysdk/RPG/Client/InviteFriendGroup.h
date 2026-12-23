@@ -5,13 +5,13 @@
 namespace RPG::Client { class PlayerBriefDisplayData; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define RPG_CLIENT_INVITEFRIENDGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0xDDA9620)
-#define RPG_CLIENT_INVITEFRIENDGROUP_GET_FRIENDLIST_OFFSET UNITYSDK_OFFSET(0xDDA9610)
-#define RPG_CLIENT_INVITEFRIENDGROUP_GET_TITLETEXTID_OFFSET UNITYSDK_OFFSET(0xDDA9600)
+#define RPG_CLIENT_INVITEFRIENDGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0xE74F9A0)
+#define RPG_CLIENT_INVITEFRIENDGROUP_GET_FRIENDLIST_OFFSET UNITYSDK_OFFSET(0xE74F990)
+#define RPG_CLIENT_INVITEFRIENDGROUP_GET_TITLETEXTID_OFFSET UNITYSDK_OFFSET(0xE74F980)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int InviteFriendGroup_TypeDefinitionIndex = 65705;
+	inline static constexpr unsigned int InviteFriendGroup_TypeDefinitionIndex = 66893;
 
 	class InviteFriendGroup : public ::System::Object
 	{

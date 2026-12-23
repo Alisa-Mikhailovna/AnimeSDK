@@ -4,10 +4,10 @@
 #include "unitysdk/BCGLFKMDELO.h"
 class NCINHOOPPNG;
 
-#define CIPGAPCNPGK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xDB682A0)
-#define CIPGAPCNPGK_CTOR_OFFSET UNITYSDK_OFFSET(0xDB68440)
+#define CIPGAPCNPGK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xE5643F0)
+#define CIPGAPCNPGK_CTOR_OFFSET UNITYSDK_OFFSET(0xE564590)
 
-inline static constexpr unsigned int CIPGAPCNPGK_TypeDefinitionIndex = 64034;
+inline static constexpr unsigned int CIPGAPCNPGK_TypeDefinitionIndex = 65211;
 
 	class CIPGAPCNPGK : public ::System::Object
 	{

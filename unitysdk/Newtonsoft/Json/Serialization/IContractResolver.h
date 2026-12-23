@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json::Serialization
 {
-	inline static constexpr unsigned int IContractResolver_TypeDefinitionIndex = 9725;
+	inline static constexpr unsigned int IContractResolver_TypeDefinitionIndex = 9854;
 
 	class IContractResolver
 	{

@@ -5,19 +5,19 @@
 class DNFLPDDLIPA;
 namespace System { class String; }
 
-#define NIPCDIBOMFO_CTOR_OFFSET UNITYSDK_OFFSET(0xC4EA270)
-#define NIPCDIBOMFO_GET_ATTRIBUTELEVEL_OFFSET UNITYSDK_OFFSET(0xC4EA240)
-#define NIPCDIBOMFO_GET_MESHJSONCONFIGPATH_OFFSET UNITYSDK_OFFSET(0xC4EA260)
-#define NIPCDIBOMFO_GET_PARTTYPE_OFFSET UNITYSDK_OFFSET(0xC4EA250)
+#define NIPCDIBOMFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC97470)
+#define NIPCDIBOMFO_GET_ATTRIBUTELEVEL_OFFSET UNITYSDK_OFFSET(0xCC97440)
+#define NIPCDIBOMFO_GET_MESHJSONCONFIGPATH_OFFSET UNITYSDK_OFFSET(0xCC97460)
+#define NIPCDIBOMFO_GET_PARTTYPE_OFFSET UNITYSDK_OFFSET(0xCC97450)
 
-inline static constexpr unsigned int NIPCDIBOMFO_TypeDefinitionIndex = 82908;
+inline static constexpr unsigned int NIPCDIBOMFO_TypeDefinitionIndex = 84816;
 
 	class NIPCDIBOMFO : public ::System::Object
 	{
 	public:
 		::System::String* _MeshJsonConfigPath_k__BackingField; // 0x10
-		::System::UInt32 _AttributeLevel_k__BackingField; // 0x18
-		::RPG::Client::MechCraft::MechCraftPartType _PartType_k__BackingField; // 0x1C
+		::RPG::Client::MechCraft::MechCraftPartType _PartType_k__BackingField; // 0x18
+		::System::UInt32 _AttributeLevel_k__BackingField; // 0x1C
 		::System::Void _ctor(::DNFLPDDLIPA* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::DNFLPDDLIPA*))((::PBYTE)hIl2Cpp + NIPCDIBOMFO_CTOR_OFFSET))(this, a1);

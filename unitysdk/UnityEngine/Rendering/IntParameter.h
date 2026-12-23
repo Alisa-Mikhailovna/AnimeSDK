@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_RENDERING_INTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2055BAA0)
-#define UNITYENGINE_RENDERING_INTPARAMETER_INTERP_OFFSET UNITYSDK_OFFSET(0x20575120)
+#define UNITYENGINE_RENDERING_INTPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x21453070)
+#define UNITYENGINE_RENDERING_INTPARAMETER_INTERP_OFFSET UNITYSDK_OFFSET(0x2146C670)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int IntParameter_TypeDefinitionIndex = 36553;
+	inline static constexpr unsigned int IntParameter_TypeDefinitionIndex = 37311;
 
 	class IntParameter
 	{

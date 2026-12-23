@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/KIDPCOMKMKJ.h"
 
-#define FACGMOEACMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC26B00)
-#define FACGMOEACMI_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1DC268C0)
+#define FACGMOEACMI_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA973D0)
+#define FACGMOEACMI_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x1EA97270)
 
-inline static constexpr unsigned int FACGMOEACMI_TypeDefinitionIndex = 43455;
+inline static constexpr unsigned int FACGMOEACMI_TypeDefinitionIndex = 44103;
 
 	class FACGMOEACMI : public ::KIDPCOMKMKJ
 	{

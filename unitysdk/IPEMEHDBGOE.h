@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FHKIKPOPLPJ.h"
 
-#define IPEMEHDBGOE_CTOR_OFFSET UNITYSDK_OFFSET(0xB853F20)
+#define IPEMEHDBGOE_CTOR_OFFSET UNITYSDK_OFFSET(0xBF27180)
 
-inline static constexpr unsigned int IPEMEHDBGOE_TypeDefinitionIndex = 58544;
+inline static constexpr unsigned int IPEMEHDBGOE_TypeDefinitionIndex = 59675;
 
 	class IPEMEHDBGOE : public ::FHKIKPOPLPJ
 	{

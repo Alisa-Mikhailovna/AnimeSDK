@@ -4,25 +4,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUEENDLESSACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9ABB00)
-#define RPG_CLIENT_ROGUEENDLESSACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9ABB40)
-#define RPG_CLIENT_ROGUEENDLESSACTIVITYDATA___C___HASNEWAREA_B__5_0_OFFSET UNITYSDK_OFFSET(0xE9ABB50)
+#define RPG_CLIENT_ROGUEENDLESSACTIVITYDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF368D50)
+#define RPG_CLIENT_ROGUEENDLESSACTIVITYDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF368D90)
+#define RPG_CLIENT_ROGUEENDLESSACTIVITYDATA___C___HASNEWAREA_B__5_0_OFFSET UNITYSDK_OFFSET(0xF368DA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueEndlessActivityData___c_TypeDefinitionIndex = 63062;
+	inline static constexpr unsigned int RogueEndlessActivityData___c_TypeDefinitionIndex = 64240;
 
 	class RogueEndlessActivityData___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CC90);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CA50);
 		}
 
 		static ::System::Func_2<::System::UInt32, ::System::Boolean>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CC98);
+			return (::System::Func_2<::System::UInt32, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x6CA58);
 		}
 
 		static ::System::Void _cctor()

@@ -2,17 +2,17 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_GRIDFIGHTFAKEREMOVEROLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF3390)
+#define RPG_CLIENT_GRIDFIGHTFAKEREMOVEROLEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE47CC00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightFakeRemoveRoleData_TypeDefinitionIndex = 66846;
+	inline static constexpr unsigned int GridFightFakeRemoveRoleData_TypeDefinitionIndex = 68039;
 
 	class GridFightFakeRemoveRoleData : public ::System::Object
 	{
 	public:
-		::System::UInt32 UID; // 0x10
-		::System::UInt32 PosIndex; // 0x14
+		::System::UInt32 PosIndex; // 0x10
+		::System::UInt32 UID; // 0x14
 		::System::UInt32 TargetPosIndex; // 0x18
 		::System::Void _ctor()
 		{

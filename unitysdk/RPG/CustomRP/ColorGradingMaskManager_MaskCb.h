@@ -2,30 +2,37 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Rendering/CRPMainCameraDesc.h"
+namespace System { class String; }
 namespace UnityEngine { class RenderTexture; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDC6970)
-#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDC5E50)
-#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1DDC5E70)
-#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_GET_KEY_OFFSET UNITYSDK_OFFSET(0x1DDC5E60)
-#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_RELEASEMASKRT_OFFSET UNITYSDK_OFFSET(0x1DDC5DB0)
-#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB__ENSUREMASKRT_OFFSET UNITYSDK_OFFSET(0x1DDC67C0)
+#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC2E550)
+#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2D760)
+#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_EXECUTE_OFFSET UNITYSDK_OFFSET(0x1EC2D780)
+#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_GET_KEY_OFFSET UNITYSDK_OFFSET(0x1EC2D770)
+#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_RELEASEMASKRT_OFFSET UNITYSDK_OFFSET(0x1EC2D6C0)
+#define RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB__ENSUREMASKRT_OFFSET UNITYSDK_OFFSET(0x1EC2E340)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ColorGradingMaskManager_MaskCb_TypeDefinitionIndex = 38697;
+	inline static constexpr unsigned int ColorGradingMaskManager_MaskCb_TypeDefinitionIndex = 39357;
 
 	class ColorGradingMaskManager_MaskCb : public ::System::Object
 	{
 	public:
 		::UnityEngine::RenderTexture* _maskRT; // 0x10
-		static ::System::Int32* StaticGet__outputValID()
+		static ::Il2CppArray<::System::String*>** StaticGet__halfResOutlineKeywords()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "MaskCb")->GetStaticField(0x7DC0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("RPG.CustomRP", "MaskCb")->GetStaticField(0x6E4C0);
 		}
 
-		// static const ::System::Object _halfRes; // 0x0
+		static ::System::Int32* StaticGet__outputValID()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "MaskCb")->GetStaticField(0x15A60);
+		}
+
+		// static const ::System::Object _BodyPass; // 0x0
+		// static const ::System::Object _OutlinePass; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_CTOR_OFFSET))(this);
@@ -46,9 +53,9 @@ namespace RPG::CustomRP
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Rendering::CommandBuffer*, ::UnityEngine::Rendering::CRPMainCameraDesc))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB_EXECUTE_OFFSET))(this, a1, a2);
 		}
 
-		::System::Void _EnsureMaskRT(::System::Int32 a1, ::System::Int32 a2, ::System::Boolean a3)
+		::System::Void _EnsureMaskRT(::System::Int32 a1, ::System::Int32 a2, ::System::Boolean a3, ::System::Boolean a4)
 		{
-			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB__ENSUREMASKRT_OFFSET))(this, a1, a2, a3);
+			return ((::System::Void(*)(::PVOID, ::System::Int32, ::System::Int32, ::System::Boolean, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CUSTOMRP_COLORGRADINGMASKMANAGER_MASKCB__ENSUREMASKRT_OFFSET))(this, a1, a2, a3, a4);
 		}
 
 		::System::Void ReleaseMaskRT()

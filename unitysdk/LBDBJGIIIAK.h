@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsBodyPart; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LBDBJGIIIAK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE8A920)
-#define LBDBJGIIIAK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE8A950)
+#define LBDBJGIIIAK_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C3070)
+#define LBDBJGIIIAK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC5C30A0)
 
-inline static constexpr unsigned int LBDBJGIIIAK_TypeDefinitionIndex = 55804;
+inline static constexpr unsigned int LBDBJGIIIAK_TypeDefinitionIndex = 56933;
 
 	class LBDBJGIIIAK
 	{

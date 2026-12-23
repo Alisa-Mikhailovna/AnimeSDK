@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MainCameraDisableReason_TypeDefinitionIndex = 71564;
+	inline static constexpr unsigned int MainCameraDisableReason_TypeDefinitionIndex = 72770;
 
 	enum class MainCameraDisableReason : ::System::Int32
 	{

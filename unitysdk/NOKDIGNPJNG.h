@@ -7,22 +7,22 @@ namespace RPG::GameCore { class PropPuzzleMissionResetEventListener; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define NOKDIGNPJNG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5DF310)
-#define NOKDIGNPJNG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC5DF3D0)
-#define NOKDIGNPJNG_GLGNJMMMJAF_OFFSET UNITYSDK_OFFSET(0xC5DF790)
-#define NOKDIGNPJNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5DF540)
-#define NOKDIGNPJNG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC5DF600)
-#define NOKDIGNPJNG_TICK_OFFSET UNITYSDK_OFFSET(0xC5DF6C0)
+#define NOKDIGNPJNG_CTOR_OFFSET UNITYSDK_OFFSET(0xCD9BD70)
+#define NOKDIGNPJNG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCD9BE30)
+#define NOKDIGNPJNG_GLGNJMMMJAF_OFFSET UNITYSDK_OFFSET(0xCD9C1F0)
+#define NOKDIGNPJNG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD9BFA0)
+#define NOKDIGNPJNG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCD9C060)
+#define NOKDIGNPJNG_TICK_OFFSET UNITYSDK_OFFSET(0xCD9C120)
 
-inline static constexpr unsigned int NOKDIGNPJNG_TypeDefinitionIndex = 54340;
+inline static constexpr unsigned int NOKDIGNPJNG_TypeDefinitionIndex = 55469;
 
 	class NOKDIGNPJNG : public ::GELIALJDFBL
 	{
 	public:
-		::KDJNAAOFMMJ* KGGDNBBFDDB; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::KFELGAIGHAP* FGFFJBEKHBO; // 0x28
-		::RPG::GameCore::PropPuzzleMissionResetEventListener* OFKGLJOAMLD; // 0x30
+		::RPG::GameCore::PropPuzzleMissionResetEventListener* OFKGLJOAMLD; // 0x18
+		::KFELGAIGHAP* FGFFJBEKHBO; // 0x20
+		::KDJNAAOFMMJ* KGGDNBBFDDB; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::PropPuzzleMissionResetEventListener* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::PropPuzzleMissionResetEventListener*))((::PBYTE)hIl2Cpp + NOKDIGNPJNG_CTOR_OFFSET))(this, a1, a2);

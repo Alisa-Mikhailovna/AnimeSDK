@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/Collider.h"
 namespace UnityEngine { class TerrainData; }
 
-#define UNITYENGINE_TERRAINCOLLIDER_SET_TERRAINDATA_OFFSET UNITYSDK_OFFSET(0x20752980)
+#define UNITYENGINE_TERRAINCOLLIDER_SET_TERRAINDATA_OFFSET UNITYSDK_OFFSET(0x21649740)
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TerrainCollider_TypeDefinitionIndex = 5844;
+	inline static constexpr unsigned int TerrainCollider_TypeDefinitionIndex = 5857;
 
 	class TerrainCollider : public ::UnityEngine::Collider
 	{

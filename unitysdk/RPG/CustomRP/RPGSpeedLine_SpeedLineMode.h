@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGSpeedLine_SpeedLineMode_TypeDefinitionIndex = 38773;
+	inline static constexpr unsigned int RPGSpeedLine_SpeedLineMode_TypeDefinitionIndex = 39433;
 
 	enum class RPGSpeedLine_SpeedLineMode : ::System::Int32
 	{

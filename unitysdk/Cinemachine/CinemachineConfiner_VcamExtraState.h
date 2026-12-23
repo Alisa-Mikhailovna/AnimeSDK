@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CINEMACHINE_CINEMACHINECONFINER_VCAMEXTRASTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x174C23B0)
+#define CINEMACHINE_CINEMACHINECONFINER_VCAMEXTRASTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x17DBC470)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineConfiner_VcamExtraState_TypeDefinitionIndex = 40661;
+	inline static constexpr unsigned int CinemachineConfiner_VcamExtraState_TypeDefinitionIndex = 41320;
 
 	class CinemachineConfiner_VcamExtraState : public ::System::Object
 	{

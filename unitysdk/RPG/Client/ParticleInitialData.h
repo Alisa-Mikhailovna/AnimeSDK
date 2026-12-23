@@ -5,7 +5,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParticleInitialData_TypeDefinitionIndex = 72568;
+	inline static constexpr unsigned int ParticleInitialData_TypeDefinitionIndex = 73783;
 
 	struct alignas(8) ParticleInitialData
 	{

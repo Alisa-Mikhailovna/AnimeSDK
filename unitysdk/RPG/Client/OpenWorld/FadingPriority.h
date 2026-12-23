@@ -3,7 +3,7 @@
 
 namespace RPG::Client::OpenWorld
 {
-	inline static constexpr unsigned int FadingPriority_TypeDefinitionIndex = 76082;
+	inline static constexpr unsigned int FadingPriority_TypeDefinitionIndex = 77314;
 
 	enum class FadingPriority : ::System::Int32
 	{

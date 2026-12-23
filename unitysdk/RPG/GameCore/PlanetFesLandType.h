@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesLandType_TypeDefinitionIndex = 12235;
+	inline static constexpr unsigned int PlanetFesLandType_TypeDefinitionIndex = 12598;
 
 	enum class PlanetFesLandType : ::System::Int32
 	{

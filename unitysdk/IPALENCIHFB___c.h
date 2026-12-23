@@ -4,18 +4,18 @@
 class IPALENCIHFB;
 namespace System { class Object; }
 
-#define IPALENCIHFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F9E59C0)
-#define IPALENCIHFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E5A00)
-#define IPALENCIHFB___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F9E5A10)
+#define IPALENCIHFB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208BE730)
+#define IPALENCIHFB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208BE770)
+#define IPALENCIHFB___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x208BE780)
 
-inline static constexpr unsigned int IPALENCIHFB___c_TypeDefinitionIndex = 27330;
+inline static constexpr unsigned int IPALENCIHFB___c_TypeDefinitionIndex = 28048;
 
 	class IPALENCIHFB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58DE0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3F7B0);
 		}
 
 		static ::System::Void _cctor()

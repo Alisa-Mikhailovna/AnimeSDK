@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RechargeTabType_TypeDefinitionIndex = 14767;
+	inline static constexpr unsigned int RechargeTabType_TypeDefinitionIndex = 15135;
 
 	enum class RechargeTabType : ::System::Int32
 	{

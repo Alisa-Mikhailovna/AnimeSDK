@@ -8,23 +8,23 @@ class LHOKPKHEBIK;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define LHOKPKHEBIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2EEDD0)
-#define LHOKPKHEBIK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2EEDE0)
-#define LHOKPKHEBIK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2EED90)
+#define LHOKPKHEBIK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F17F4C0)
+#define LHOKPKHEBIK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F17F4D0)
+#define LHOKPKHEBIK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F17F480)
 
-inline static constexpr unsigned int LHOKPKHEBIK_TypeDefinitionIndex = 23769;
+inline static constexpr unsigned int LHOKPKHEBIK_TypeDefinitionIndex = 24417;
 
 	class LHOKPKHEBIK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::FormatString ECNKCCNJNPJ; // 0x18
+		::RPG::GameCore::TargetEvaluator* BLEOLOJJFDA; // 0x18
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
-		::RPG::GameCore::TargetEvaluator* BLEOLOJJFDA; // 0x28
-		::System::String* FCGFFNKCLNJ; // 0x30
-		::RPG::MVector3 MPFLMHPNOOB; // 0x38
-		::System::Boolean BGNCHHNAHEJ; // 0x44
+		::System::String* FCGFFNKCLNJ; // 0x28
+		::RPG::GameCore::FormatString ECNKCCNJNPJ; // 0x30
+		::System::Single MOAPMBBKJAK; // 0x38
+		::System::Boolean BGNCHHNAHEJ; // 0x3C
 		::System::Byte _padding0[0x3];
-		::System::Single MOAPMBBKJAK; // 0x48
+		::RPG::MVector3 MPFLMHPNOOB; // 0x40
 		::RPG::MVector3 HAIBFNMDPKE; // 0x4C
 		::System::Void _ctor()
 		{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FDNCLPGAKOA.h"
 
-#define KGFPGIIHMPL_CTOR_OFFSET UNITYSDK_OFFSET(0xBC6EAF0)
+#define KGFPGIIHMPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC35C170)
 
-inline static constexpr unsigned int KGFPGIIHMPL_TypeDefinitionIndex = 55483;
+inline static constexpr unsigned int KGFPGIIHMPL_TypeDefinitionIndex = 56612;
 
 	class KGFPGIIHMPL : public ::FDNCLPGAKOA
 	{

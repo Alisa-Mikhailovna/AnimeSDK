@@ -6,10 +6,10 @@ namespace RPG::GameCore { class MaterialPropertyConfig; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class ParticleSystemForceField; }
 
-#define MHDJGJNGAGA_DCJLCKGOCJM_OFFSET UNITYSDK_OFFSET(0xC1E71B0)
-#define MHDJGJNGAGA_DNHFHGPAHLM_OFFSET UNITYSDK_OFFSET(0xC1E7350)
+#define MHDJGJNGAGA_DCJLCKGOCJM_OFFSET UNITYSDK_OFFSET(0xC96F6D0)
+#define MHDJGJNGAGA_DNHFHGPAHLM_OFFSET UNITYSDK_OFFSET(0xC96F870)
 
-inline static constexpr unsigned int MHDJGJNGAGA_TypeDefinitionIndex = 72110;
+inline static constexpr unsigned int MHDJGJNGAGA_TypeDefinitionIndex = 73323;
 
 	class MHDJGJNGAGA : public ::System::Object
 	{

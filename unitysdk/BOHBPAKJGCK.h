@@ -3,17 +3,18 @@
 #include "unitysdk/System/Object.h"
 class BOHBPAKJGCK;
 
-#define BOHBPAKJGCK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC7712D0)
-#define BOHBPAKJGCK_CTOR_OFFSET UNITYSDK_OFFSET(0xC771380)
+#define BOHBPAKJGCK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD141E80)
+#define BOHBPAKJGCK_CTOR_OFFSET UNITYSDK_OFFSET(0xD141F30)
 
-inline static constexpr unsigned int BOHBPAKJGCK_TypeDefinitionIndex = 82179;
+inline static constexpr unsigned int BOHBPAKJGCK_TypeDefinitionIndex = 84090;
 
 	class BOHBPAKJGCK : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Int32>* JJJNPLOLJGE; // 0x10
-		::System::Int32 NJGKCPOOHDM; // 0x18
-		::System::Boolean DHHGLHOOCMA; // 0x1C
+		::System::Boolean DHHGLHOOCMA; // 0x18
+		::System::Byte _padding0[0x3];
+		::System::Int32 NJGKCPOOHDM; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BOHBPAKJGCK_CTOR_OFFSET))(this);

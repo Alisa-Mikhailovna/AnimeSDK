@@ -3,7 +3,7 @@
 
 namespace RPG::Client::CompilerFramework
 {
-	inline static constexpr unsigned int LocationKind_TypeDefinitionIndex = 42590;
+	inline static constexpr unsigned int LocationKind_TypeDefinitionIndex = 43235;
 
 	enum class LocationKind : ::System::Int32
 	{

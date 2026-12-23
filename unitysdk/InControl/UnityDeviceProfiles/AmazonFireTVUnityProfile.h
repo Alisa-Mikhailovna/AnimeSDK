@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_UNITYDEVICEPROFILES_AMAZONFIRETVUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC117E0)
-#define INCONTROL_UNITYDEVICEPROFILES_AMAZONFIRETVUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CC10550)
+#define INCONTROL_UNITYDEVICEPROFILES_AMAZONFIRETVUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA2D290)
+#define INCONTROL_UNITYDEVICEPROFILES_AMAZONFIRETVUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DA2C000)
 
 namespace InControl::UnityDeviceProfiles
 {
-	inline static constexpr unsigned int AmazonFireTVUnityProfile_TypeDefinitionIndex = 41900;
+	inline static constexpr unsigned int AmazonFireTVUnityProfile_TypeDefinitionIndex = 42558;
 
 	class AmazonFireTVUnityProfile : public ::InControl::InputDeviceProfile
 	{

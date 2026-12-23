@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/Client/CharacterMotionParamData.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_RTCHARACTERANIMINFOBAKER_CTOR_OFFSET UNITYSDK_OFFSET(0xEAD8D20)
+#define RPG_CLIENT_RTCHARACTERANIMINFOBAKER_CTOR_OFFSET UNITYSDK_OFFSET(0xF495BF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RtCharacterAnimInfoBaker_TypeDefinitionIndex = 75369;
+	inline static constexpr unsigned int RtCharacterAnimInfoBaker_TypeDefinitionIndex = 76603;
 
 	class RtCharacterAnimInfoBaker : public ::UnityEngine::MonoBehaviour
 	{

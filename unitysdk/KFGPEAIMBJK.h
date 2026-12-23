@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class KFGPEAIMBJK;
 namespace System { class String; }
 
-#define KFGPEAIMBJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E27D520)
-#define KFGPEAIMBJK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E27D420)
+#define KFGPEAIMBJK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F10B7B0)
+#define KFGPEAIMBJK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F10B6B0)
 
-inline static constexpr unsigned int KFGPEAIMBJK_TypeDefinitionIndex = 11459;
+inline static constexpr unsigned int KFGPEAIMBJK_TypeDefinitionIndex = 11822;
 
 	class KFGPEAIMBJK : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareSwitchMascotPickupCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EADMLLDCALG_CTOR_OFFSET UNITYSDK_OFFSET(0x13463D10)
-#define EADMLLDCALG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x13463D40)
+#define EADMLLDCALG_CTOR_OFFSET UNITYSDK_OFFSET(0x14AFD9B0)
+#define EADMLLDCALG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x14AFD9E0)
 
-inline static constexpr unsigned int EADMLLDCALG_TypeDefinitionIndex = 59215;
+inline static constexpr unsigned int EADMLLDCALG_TypeDefinitionIndex = 60347;
 
 	class EADMLLDCALG
 	{

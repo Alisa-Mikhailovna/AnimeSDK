@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DownsampleType_TypeDefinitionIndex = 38467;
+	inline static constexpr unsigned int DownsampleType_TypeDefinitionIndex = 39127;
 
 	enum class DownsampleType : ::System::Int32
 	{

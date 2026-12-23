@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class DisableCharacterVO; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DGLBJHLOHNC_CTOR_OFFSET UNITYSDK_OFFSET(0xF422A10)
-#define DGLBJHLOHNC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF422A20)
-#define DGLBJHLOHNC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF422A60)
-#define DGLBJHLOHNC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF422E60)
-#define DGLBJHLOHNC_TICK_OFFSET UNITYSDK_OFFSET(0xF422EB0)
+#define DGLBJHLOHNC_CTOR_OFFSET UNITYSDK_OFFSET(0x10368AD0)
+#define DGLBJHLOHNC_DISPOSE_OFFSET UNITYSDK_OFFSET(0x10368AE0)
+#define DGLBJHLOHNC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10368B20)
+#define DGLBJHLOHNC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x10368F50)
+#define DGLBJHLOHNC_TICK_OFFSET UNITYSDK_OFFSET(0x10368FA0)
 
-inline static constexpr unsigned int DGLBJHLOHNC_TypeDefinitionIndex = 56176;
+inline static constexpr unsigned int DGLBJHLOHNC_TypeDefinitionIndex = 57305;
 
 	class DGLBJHLOHNC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::DisableCharacterVO* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::DisableCharacterVO* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::DisableCharacterVO* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::DisableCharacterVO*))((::PBYTE)hIl2Cpp + DGLBJHLOHNC_CTOR_OFFSET))(this, a1, a2);

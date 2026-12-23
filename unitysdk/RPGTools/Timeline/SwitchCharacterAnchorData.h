@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_SWITCHCHARACTERANCHORDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF465800)
+#define RPGTOOLS_TIMELINE_SWITCHCHARACTERANCHORDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDF9B60)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int SwitchCharacterAnchorData_TypeDefinitionIndex = 49406;
+	inline static constexpr unsigned int SwitchCharacterAnchorData_TypeDefinitionIndex = 50266;
 
 	class SwitchCharacterAnchorData : public ::System::Object
 	{

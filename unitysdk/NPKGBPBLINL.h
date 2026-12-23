@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class GLAKFODMCPH;
 
-#define NPKGBPBLINL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB38ED0)
+#define NPKGBPBLINL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E98B960)
 
-inline static constexpr unsigned int NPKGBPBLINL_TypeDefinitionIndex = 44736;
+inline static constexpr unsigned int NPKGBPBLINL_TypeDefinitionIndex = 45433;
 
 	class NPKGBPBLINL : public ::System::Object
 	{

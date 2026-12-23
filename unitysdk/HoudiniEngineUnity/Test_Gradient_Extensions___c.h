@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class Gradient; }
 
-#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB39DF0)
-#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB39E30)
-#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1CB39E40)
-#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CB39E80)
+#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D955420)
+#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D955460)
+#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D955470)
+#define HOUDINIENGINEUNITY_TEST_GRADIENT_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D9554B0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Gradient_Extensions___c_TypeDefinitionIndex = 41722;
+	inline static constexpr unsigned int Test_Gradient_Extensions___c_TypeDefinitionIndex = 42380;
 
 	class Test_Gradient_Extensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Converter_2<::UnityEngine::Gradient*, ::HoudiniEngineUnity::Test_Gradient*>** StaticGet___9__2_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68BD0);
+			return (::System::Converter_2<::UnityEngine::Gradient*, ::HoudiniEngineUnity::Test_Gradient*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x397F0);
 		}
 
 		static ::System::Converter_2<::UnityEngine::Gradient*, ::HoudiniEngineUnity::Test_Gradient*>** StaticGet___9__1_0()
 		{
-			return (::System::Converter_2<::UnityEngine::Gradient*, ::HoudiniEngineUnity::Test_Gradient*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68BD8);
+			return (::System::Converter_2<::UnityEngine::Gradient*, ::HoudiniEngineUnity::Test_Gradient*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x397F8);
 		}
 
-		static ::System::Converter_2<::UnityEngine::Gradient*, ::HoudiniEngineUnity::Test_Gradient*>** StaticGet___9__2_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Converter_2<::UnityEngine::Gradient*, ::HoudiniEngineUnity::Test_Gradient*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68BE0);
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39800);
 		}
 
 		static ::System::Void _cctor()

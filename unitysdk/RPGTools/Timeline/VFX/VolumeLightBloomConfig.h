@@ -6,11 +6,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_VFX_VOLUMELIGHTBLOOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF476F50)
+#define RPGTOOLS_TIMELINE_VFX_VOLUMELIGHTBLOOMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4B6C0)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int VolumeLightBloomConfig_TypeDefinitionIndex = 49738;
+	inline static constexpr unsigned int VolumeLightBloomConfig_TypeDefinitionIndex = 50600;
 
 	class VolumeLightBloomConfig : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RogueWolfGunRandomCase; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDIKJAFEPCO_CTOR_OFFSET UNITYSDK_OFFSET(0x168D4E90)
-#define GDIKJAFEPCO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168D4EC0)
+#define GDIKJAFEPCO_CTOR_OFFSET UNITYSDK_OFFSET(0x17423890)
+#define GDIKJAFEPCO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174238C0)
 
-inline static constexpr unsigned int GDIKJAFEPCO_TypeDefinitionIndex = 59754;
+inline static constexpr unsigned int GDIKJAFEPCO_TypeDefinitionIndex = 60888;
 
 	class GDIKJAFEPCO
 	{

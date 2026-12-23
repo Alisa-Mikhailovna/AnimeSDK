@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/SRF/SRMonoBehaviourEx.h"
 
-#define SRDEBUGGER_SRDEBUGGERINIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFECE00)
+#define SRDEBUGGER_SRDEBUGGERINIT_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE82D0)
 
 namespace SRDebugger
 {
-	inline static constexpr unsigned int SRDebuggerInit_TypeDefinitionIndex = 38885;
+	inline static constexpr unsigned int SRDebuggerInit_TypeDefinitionIndex = 39544;
 
 	class SRDebuggerInit : public ::SRF::SRMonoBehaviourEx
 	{

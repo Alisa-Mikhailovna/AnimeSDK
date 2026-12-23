@@ -4,18 +4,18 @@
 class DPIEGEGHMDP;
 namespace System { class Object; }
 
-#define DPIEGEGHMDP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4EFBE0)
-#define DPIEGEGHMDP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4EFC20)
-#define DPIEGEGHMDP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F4EFC30)
+#define DPIEGEGHMDP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203BE9B0)
+#define DPIEGEGHMDP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203BE9F0)
+#define DPIEGEGHMDP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x203BEA00)
 
-inline static constexpr unsigned int DPIEGEGHMDP___c_TypeDefinitionIndex = 31465;
+inline static constexpr unsigned int DPIEGEGHMDP___c_TypeDefinitionIndex = 32223;
 
 	class DPIEGEGHMDP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x40E70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26580);
 		}
 
 		static ::System::Void _cctor()

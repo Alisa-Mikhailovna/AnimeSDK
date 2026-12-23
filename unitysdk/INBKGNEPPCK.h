@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/PlayVideoQTEStage.h"
 #include "unitysdk/System/Object.h"
 
-#define INBKGNEPPCK_CTOR_OFFSET UNITYSDK_OFFSET(0xB8160D0)
-#define INBKGNEPPCK_GET_STAGE_OFFSET UNITYSDK_OFFSET(0xB8160E0)
+#define INBKGNEPPCK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE9EC10)
+#define INBKGNEPPCK_GET_STAGE_OFFSET UNITYSDK_OFFSET(0xBE9EC20)
 
-inline static constexpr unsigned int INBKGNEPPCK_TypeDefinitionIndex = 74951;
+inline static constexpr unsigned int INBKGNEPPCK_TypeDefinitionIndex = 76177;
 
 	class INBKGNEPPCK : public ::System::Object
 	{

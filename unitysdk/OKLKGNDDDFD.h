@@ -3,10 +3,10 @@
 #include "unitysdk/HBIAKFCLCIG.h"
 #include "unitysdk/CAHKKMIFGGB.h"
 
-#define OKLKGNDDDFD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7E8B80)
-#define OKLKGNDDDFD_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xC7E8B20)
+#define OKLKGNDDDFD_CTOR_OFFSET UNITYSDK_OFFSET(0xCFE26C0)
+#define OKLKGNDDDFD_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0xCFE2660)
 
-inline static constexpr unsigned int OKLKGNDDDFD_TypeDefinitionIndex = 66498;
+inline static constexpr unsigned int OKLKGNDDDFD_TypeDefinitionIndex = 67690;
 
 	class OKLKGNDDDFD : public ::HBIAKFCLCIG
 	{

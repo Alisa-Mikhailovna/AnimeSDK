@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define UNITYENGINE_RENDERING_ANIMATIONCURVEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x20556BE0)
+#define UNITYENGINE_RENDERING_ANIMATIONCURVEPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x2144E1B0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int AnimationCurveParameter_TypeDefinitionIndex = 36587;
+	inline static constexpr unsigned int AnimationCurveParameter_TypeDefinitionIndex = 37345;
 
 	class AnimationCurveParameter
 	{

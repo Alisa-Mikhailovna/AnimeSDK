@@ -9,19 +9,19 @@ namespace System { class Type; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PNJKHPMDMBP_AFNNJDNFAGA_OFFSET UNITYSDK_OFFSET(0xCC6D850)
-#define PNJKHPMDMBP_CBDGOGAJJAA_OFFSET UNITYSDK_OFFSET(0xCC6D610)
-#define PNJKHPMDMBP_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC6E9F0)
-#define PNJKHPMDMBP_LNJBKCCGMJC_OFFSET UNITYSDK_OFFSET(0xCC6E0D0)
+#define PNJKHPMDMBP_AFNNJDNFAGA_OFFSET UNITYSDK_OFFSET(0xD498D70)
+#define PNJKHPMDMBP_CBDGOGAJJAA_OFFSET UNITYSDK_OFFSET(0xD498B30)
+#define PNJKHPMDMBP_CCTOR_OFFSET UNITYSDK_OFFSET(0xD499F10)
+#define PNJKHPMDMBP_LNJBKCCGMJC_OFFSET UNITYSDK_OFFSET(0xD4995F0)
 
-inline static constexpr unsigned int PNJKHPMDMBP_TypeDefinitionIndex = 56826;
+inline static constexpr unsigned int PNJKHPMDMBP_TypeDefinitionIndex = 57955;
 
 	class PNJKHPMDMBP : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>** StaticGet_FHAECKKMCCN()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "PNJKHPMDMBP")->GetStaticField(0x739C0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Type*, ::System::Object*>**)UnitySDK::FromName("", "PNJKHPMDMBP")->GetStaticField(0xF340);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRScreenshotPropertyFilenames_TypeDefinitionIndex = 40168;
+	inline static constexpr unsigned int EVRScreenshotPropertyFilenames_TypeDefinitionIndex = 40827;
 
 	enum class EVRScreenshotPropertyFilenames : ::System::Int32
 	{

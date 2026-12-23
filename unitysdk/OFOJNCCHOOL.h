@@ -3,10 +3,10 @@
 class HENDHKHIIHD;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OFOJNCCHOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC706F10)
-#define OFOJNCCHOOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC706F40)
+#define OFOJNCCHOOL_CTOR_OFFSET UNITYSDK_OFFSET(0xCF2C2A0)
+#define OFOJNCCHOOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF2C2D0)
 
-inline static constexpr unsigned int OFOJNCCHOOL_TypeDefinitionIndex = 59763;
+inline static constexpr unsigned int OFOJNCCHOOL_TypeDefinitionIndex = 60897;
 
 	class OFOJNCCHOOL
 	{

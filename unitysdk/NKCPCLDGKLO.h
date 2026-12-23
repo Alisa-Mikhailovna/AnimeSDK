@@ -7,20 +7,20 @@ namespace RPG::GameCore { class LoopMoveObject; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerLoopScene; }
 
-#define NKCPCLDGKLO_CCANEFGICGG_OFFSET UNITYSDK_OFFSET(0xC514770)
-#define NKCPCLDGKLO_CTOR_OFFSET UNITYSDK_OFFSET(0xC5142B0)
-#define NKCPCLDGKLO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC5142C0)
-#define NKCPCLDGKLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC514300)
-#define NKCPCLDGKLO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC514BC0)
-#define NKCPCLDGKLO_TICK_OFFSET UNITYSDK_OFFSET(0xC514C10)
+#define NKCPCLDGKLO_CCANEFGICGG_OFFSET UNITYSDK_OFFSET(0xCCC2870)
+#define NKCPCLDGKLO_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC23C0)
+#define NKCPCLDGKLO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCCC23D0)
+#define NKCPCLDGKLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCCC2410)
+#define NKCPCLDGKLO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCCC2CC0)
+#define NKCPCLDGKLO_TICK_OFFSET UNITYSDK_OFFSET(0xCCC2D10)
 
-inline static constexpr unsigned int NKCPCLDGKLO_TypeDefinitionIndex = 60059;
+inline static constexpr unsigned int NKCPCLDGKLO_TypeDefinitionIndex = 61195;
 
 	class NKCPCLDGKLO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TriggerLoopScene* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TriggerLoopScene* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerLoopScene* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerLoopScene*))((::PBYTE)hIl2Cpp + NKCPCLDGKLO_CTOR_OFFSET))(this, a1, a2);

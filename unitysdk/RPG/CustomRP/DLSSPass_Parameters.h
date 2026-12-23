@@ -4,7 +4,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int DLSSPass_Parameters_TypeDefinitionIndex = 38483;
+	inline static constexpr unsigned int DLSSPass_Parameters_TypeDefinitionIndex = 39143;
 
 	struct alignas(4) DLSSPass_Parameters
 	{

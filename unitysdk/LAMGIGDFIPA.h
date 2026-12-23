@@ -5,10 +5,10 @@ namespace RPG::Client { class LuaSystem; }
 namespace RPG::Client { class LuaUIController; }
 namespace System { class Object; }
 
-#define LAMGIGDFIPA_AKCIMDNCGDO_OFFSET UNITYSDK_OFFSET(0xBE79420)
-#define LAMGIGDFIPA_JLGNNDPPHNC_OFFSET UNITYSDK_OFFSET(0xBE78E90)
+#define LAMGIGDFIPA_AKCIMDNCGDO_OFFSET UNITYSDK_OFFSET(0xC5B19F0)
+#define LAMGIGDFIPA_JLGNNDPPHNC_OFFSET UNITYSDK_OFFSET(0xC5B1460)
 
-inline static constexpr unsigned int LAMGIGDFIPA_TypeDefinitionIndex = 83819;
+inline static constexpr unsigned int LAMGIGDFIPA_TypeDefinitionIndex = 85746;
 
 	class LAMGIGDFIPA : public ::System::Object
 	{

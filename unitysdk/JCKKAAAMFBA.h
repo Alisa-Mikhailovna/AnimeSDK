@@ -10,19 +10,19 @@ namespace RPG::Client::FateRin::Battle { class FateRinPrepareBattleViewModel; }
 namespace RPG::Client::FateRin::HouguMap { class FateRinHouguMapFight; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define JCKKAAAMFBA_BCIGDPFHEAL_OFFSET UNITYSDK_OFFSET(0xB8DB920)
-#define JCKKAAAMFBA_CTOR_OFFSET UNITYSDK_OFFSET(0xB8DB700)
-#define JCKKAAAMFBA_KLMNJNNIKOK_OFFSET UNITYSDK_OFFSET(0xB8DB830)
+#define JCKKAAAMFBA_BCIGDPFHEAL_OFFSET UNITYSDK_OFFSET(0xBFB99D0)
+#define JCKKAAAMFBA_CTOR_OFFSET UNITYSDK_OFFSET(0xBFB97B0)
+#define JCKKAAAMFBA_KLMNJNNIKOK_OFFSET UNITYSDK_OFFSET(0xBFB98E0)
 
-inline static constexpr unsigned int JCKKAAAMFBA_TypeDefinitionIndex = 83762;
+inline static constexpr unsigned int JCKKAAAMFBA_TypeDefinitionIndex = 85689;
 
 	class JCKKAAAMFBA : public ::System::Object
 	{
 	public:
-		::ELDKPCBCIIO* DBHBDBIFCNF; // 0x10
-		::EBEHJBOGLII* CGFKNIOKJAH; // 0x18
-		::MAMLJFHHHBN* GCNNDHCLBPI; // 0x20
-		::HPOCHBIJIHH* PODJBLOPDAK; // 0x28
+		::MAMLJFHHHBN* GCNNDHCLBPI; // 0x10
+		::HPOCHBIJIHH* PODJBLOPDAK; // 0x18
+		::ELDKPCBCIIO* DBHBDBIFCNF; // 0x20
+		::EBEHJBOGLII* CGFKNIOKJAH; // 0x28
 		::DEGELHCLDJB* JNBGEJAAMEG; // 0x30
 		::System::Void _ctor(::MAMLJFHHHBN* a1, ::EBEHJBOGLII* a2, ::HPOCHBIJIHH* a3, ::DEGELHCLDJB* a4, ::ELDKPCBCIIO* a5)
 		{

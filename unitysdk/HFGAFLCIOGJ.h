@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareScepterMainUnitEffectTag; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFGAFLCIOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16BC0590)
-#define HFGAFLCIOGJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16BC05C0)
+#define HFGAFLCIOGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17732E20)
+#define HFGAFLCIOGJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17732E50)
 
-inline static constexpr unsigned int HFGAFLCIOGJ_TypeDefinitionIndex = 56061;
+inline static constexpr unsigned int HFGAFLCIOGJ_TypeDefinitionIndex = 57190;
 
 	class HFGAFLCIOGJ
 	{

@@ -3,10 +3,10 @@
 class ILPFGMCKLMH;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGFIBMPKMGO_CTOR_OFFSET UNITYSDK_OFFSET(0xC480AB0)
-#define NGFIBMPKMGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC480AE0)
+#define NGFIBMPKMGO_CTOR_OFFSET UNITYSDK_OFFSET(0xCC28130)
+#define NGFIBMPKMGO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC28160)
 
-inline static constexpr unsigned int NGFIBMPKMGO_TypeDefinitionIndex = 59691;
+inline static constexpr unsigned int NGFIBMPKMGO_TypeDefinitionIndex = 60825;
 
 	class NGFIBMPKMGO
 	{

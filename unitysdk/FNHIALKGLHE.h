@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ForbidBattleConditionOnStart; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNHIALKGLHE_CTOR_OFFSET UNITYSDK_OFFSET(0x167E3E20)
-#define FNHIALKGLHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167E3E50)
+#define FNHIALKGLHE_CTOR_OFFSET UNITYSDK_OFFSET(0x172DCB20)
+#define FNHIALKGLHE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172DCB50)
 
-inline static constexpr unsigned int FNHIALKGLHE_TypeDefinitionIndex = 59364;
+inline static constexpr unsigned int FNHIALKGLHE_TypeDefinitionIndex = 60498;
 
 	class FNHIALKGLHE
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdaptEntityPosition; }
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADAPTENTITYPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E594A90)
-#define RPG_GAMECORE_ADAPTENTITYPOSITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E594AD0)
-#define RPG_GAMECORE_ADAPTENTITYPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E594A30)
+#define RPG_GAMECORE_ADAPTENTITYPOSITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42F4D0)
+#define RPG_GAMECORE_ADAPTENTITYPOSITION_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F42F510)
+#define RPG_GAMECORE_ADAPTENTITYPOSITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F42F470)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdaptEntityPosition_TypeDefinitionIndex = 20502;
+	inline static constexpr unsigned int AdaptEntityPosition_TypeDefinitionIndex = 21149;
 
 	class AdaptEntityPosition : public ::RPG::GameCore::TaskConfig
 	{

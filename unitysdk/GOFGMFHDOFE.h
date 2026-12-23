@@ -5,10 +5,10 @@
 namespace Entitas { class IInitializeSystem; }
 namespace Entitas { class ISystem; }
 
-#define GOFGMFHDOFE_CTOR_OFFSET UNITYSDK_OFFSET(0x16AB4320)
-#define GOFGMFHDOFE_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x16AB43F0)
+#define GOFGMFHDOFE_CTOR_OFFSET UNITYSDK_OFFSET(0x175D5790)
+#define GOFGMFHDOFE_INITIALIZE_OFFSET UNITYSDK_OFFSET(0x175D5860)
 
-inline static constexpr unsigned int GOFGMFHDOFE_TypeDefinitionIndex = 79104;
+inline static constexpr unsigned int GOFGMFHDOFE_TypeDefinitionIndex = 80349;
 
 	class GOFGMFHDOFE : public ::System::Object
 	{

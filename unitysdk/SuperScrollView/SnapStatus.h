@@ -3,7 +3,7 @@
 
 namespace SuperScrollView
 {
-	inline static constexpr unsigned int SnapStatus_TypeDefinitionIndex = 48658;
+	inline static constexpr unsigned int SnapStatus_TypeDefinitionIndex = 49504;
 
 	enum class SnapStatus : ::System::Int32
 	{

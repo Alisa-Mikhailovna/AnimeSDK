@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CUSTOMRP_CRPRENDERERDATA_CRPTEXTURERESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDAF2E0)
+#define RPG_CUSTOMRP_CRPRENDERERDATA_CRPTEXTURERESOURCES_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC15AA0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CRPRendererData_CRPTextureResources_TypeDefinitionIndex = 38793;
+	inline static constexpr unsigned int CRPRendererData_CRPTextureResources_TypeDefinitionIndex = 39453;
 
 	class CRPRendererData_CRPTextureResources : public ::System::Object
 	{

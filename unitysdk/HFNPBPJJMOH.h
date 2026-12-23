@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckModifierCallBackIsInfected; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HFNPBPJJMOH_CTOR_OFFSET UNITYSDK_OFFSET(0x16BD42E0)
-#define HFNPBPJJMOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16BD4310)
+#define HFNPBPJJMOH_CTOR_OFFSET UNITYSDK_OFFSET(0x17748450)
+#define HFNPBPJJMOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17748480)
 
-inline static constexpr unsigned int HFNPBPJJMOH_TypeDefinitionIndex = 55668;
+inline static constexpr unsigned int HFNPBPJJMOH_TypeDefinitionIndex = 56797;
 
 	class HFNPBPJJMOH
 	{

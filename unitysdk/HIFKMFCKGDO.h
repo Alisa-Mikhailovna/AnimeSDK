@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HIFKMFCKGDO_CTOR_OFFSET UNITYSDK_OFFSET(0x16C31C40)
+#define HIFKMFCKGDO_CTOR_OFFSET UNITYSDK_OFFSET(0x177AA200)
 
-inline static constexpr unsigned int HIFKMFCKGDO_TypeDefinitionIndex = 74483;
+inline static constexpr unsigned int HIFKMFCKGDO_TypeDefinitionIndex = 75694;
 
 	class HIFKMFCKGDO : public ::System::Object
 	{

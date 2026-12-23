@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MusicRhythmNoteTemplateConfig; }
 
-#define RPG_GAMECORE_MUSICRHYTHMNOTETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE7960)
-#define RPG_GAMECORE_MUSICRHYTHMNOTETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAE7920)
+#define RPG_GAMECORE_MUSICRHYTHMNOTETEMPLATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F991EC0)
+#define RPG_GAMECORE_MUSICRHYTHMNOTETEMPLATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F991E80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MusicRhythmNoteTemplateConfig_TypeDefinitionIndex = 17137;
+	inline static constexpr unsigned int MusicRhythmNoteTemplateConfig_TypeDefinitionIndex = 17752;
 
 	class MusicRhythmNoteTemplateConfig : public ::RPG::GameCore::JsonConfig
 	{

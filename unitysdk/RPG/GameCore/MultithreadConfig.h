@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MultithreadConfig; }
 namespace RPG::GameCore { class ThreadTaskConfig; }
 
-#define RPG_GAMECORE_MULTITHREADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD9FE0)
-#define RPG_GAMECORE_MULTITHREADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAD9F20)
+#define RPG_GAMECORE_MULTITHREADCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9845C0)
+#define RPG_GAMECORE_MULTITHREADCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F984500)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MultithreadConfig_TypeDefinitionIndex = 24862;
+	inline static constexpr unsigned int MultithreadConfig_TypeDefinitionIndex = 25514;
 
 	class MultithreadConfig : public ::RPG::GameCore::JsonConfig
 	{

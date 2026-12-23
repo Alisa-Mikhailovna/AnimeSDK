@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetBossPluralityHP; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SETBOSSPLURALITYHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECAB1B0)
-#define RPG_GAMECORE_SETBOSSPLURALITYHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECAB240)
-#define RPG_GAMECORE_SETBOSSPLURALITYHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECAB100)
+#define RPG_GAMECORE_SETBOSSPLURALITYHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB527D0)
+#define RPG_GAMECORE_SETBOSSPLURALITYHP_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB52860)
+#define RPG_GAMECORE_SETBOSSPLURALITYHP_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB52720)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetBossPluralityHP_TypeDefinitionIndex = 23365;
+	inline static constexpr unsigned int SetBossPluralityHP_TypeDefinitionIndex = 24013;
 
 	class SetBossPluralityHP : public ::RPG::GameCore::TaskConfig
 	{

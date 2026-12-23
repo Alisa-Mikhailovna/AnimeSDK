@@ -4,16 +4,16 @@
 class FCOEMCEDLNL;
 class HPMCJCPNJEB;
 
-#define HPMCJCPNJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0C9460)
-#define HPMCJCPNJEB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0C9330)
+#define HPMCJCPNJEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF4F650)
+#define HPMCJCPNJEB_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF4F520)
 
-inline static constexpr unsigned int HPMCJCPNJEB_TypeDefinitionIndex = 11313;
+inline static constexpr unsigned int HPMCJCPNJEB_TypeDefinitionIndex = 11645;
 
 	class HPMCJCPNJEB : public ::System::Object
 	{
 	public:
-		::System::Single JLLFPNIFOMB; // 0x10
-		::System::Single JOACOBOICAF; // 0x14
+		::System::Single JOACOBOICAF; // 0x10
+		::System::Single JLLFPNIFOMB; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPMCJCPNJEB_CTOR_OFFSET))(this);

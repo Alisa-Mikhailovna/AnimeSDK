@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define PKMAGNAPJFK_CTOR_OFFSET UNITYSDK_OFFSET(0xCC15100)
-#define PKMAGNAPJFK_FILLRSPCMDIDSTO_OFFSET UNITYSDK_OFFSET(0xCC15120)
-#define PKMAGNAPJFK__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0xCC151A0)
+#define PKMAGNAPJFK_CTOR_OFFSET UNITYSDK_OFFSET(0xD43AA10)
+#define PKMAGNAPJFK_FILLRSPCMDIDSTO_OFFSET UNITYSDK_OFFSET(0xD43AA30)
+#define PKMAGNAPJFK__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0xD43AAB0)
 
-inline static constexpr unsigned int PKMAGNAPJFK_TypeDefinitionIndex = 61176;
+inline static constexpr unsigned int PKMAGNAPJFK_TypeDefinitionIndex = 62313;
 
 	class PKMAGNAPJFK : public ::RPG::Client::SyncCheckItemBase
 	{

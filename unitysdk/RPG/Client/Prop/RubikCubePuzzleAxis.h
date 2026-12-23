@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RubikCubePuzzleAxis_TypeDefinitionIndex = 81600;
+	inline static constexpr unsigned int RubikCubePuzzleAxis_TypeDefinitionIndex = 83505;
 
 	enum class RubikCubePuzzleAxis : ::System::Int32
 	{

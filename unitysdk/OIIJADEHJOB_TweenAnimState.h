@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OIIJADEHJOB_TweenAnimState_TypeDefinitionIndex = 73717;
+inline static constexpr unsigned int OIIJADEHJOB_TweenAnimState_TypeDefinitionIndex = 74928;
 
 	enum class OIIJADEHJOB_TweenAnimState : ::System::Int32
 	{

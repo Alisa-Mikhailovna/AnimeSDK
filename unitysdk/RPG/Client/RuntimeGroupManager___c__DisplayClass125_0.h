@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MapNpcDef; }
 
-#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS125_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEAEAF80)
-#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS125_0__REMOVELOCALLEGACYNPC_B__0_OFFSET UNITYSDK_OFFSET(0xEAEE500)
+#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS125_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A6F90)
+#define RPG_CLIENT_RUNTIMEGROUPMANAGER___C__DISPLAYCLASS125_0__REMOVELOCALLEGACYNPC_B__0_OFFSET UNITYSDK_OFFSET(0xF4AA4B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RuntimeGroupManager___c__DisplayClass125_0_TypeDefinitionIndex = 63482;
+	inline static constexpr unsigned int RuntimeGroupManager___c__DisplayClass125_0_TypeDefinitionIndex = 64660;
 
 	class RuntimeGroupManager___c__DisplayClass125_0 : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class IFPAJBFOHLN;
 namespace System { class Object; }
 
-#define IFPAJBFOHLN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F968460)
-#define IFPAJBFOHLN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9684A0)
-#define IFPAJBFOHLN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F9684B0)
+#define IFPAJBFOHLN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2083DE90)
+#define IFPAJBFOHLN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2083DED0)
+#define IFPAJBFOHLN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2083DEE0)
 
-inline static constexpr unsigned int IFPAJBFOHLN___c_TypeDefinitionIndex = 30026;
+inline static constexpr unsigned int IFPAJBFOHLN___c_TypeDefinitionIndex = 30786;
 
 	class IFPAJBFOHLN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x488A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30F60);
 		}
 
 		static ::System::Void _cctor()

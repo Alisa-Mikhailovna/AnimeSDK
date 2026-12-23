@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf::WellKnownTypes
 {
-	inline static constexpr unsigned int Field_Types_Cardinality_TypeDefinitionIndex = 5453;
+	inline static constexpr unsigned int Field_Types_Cardinality_TypeDefinitionIndex = 5465;
 
 	enum class Field_Types_Cardinality : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG
 {
-	inline static constexpr unsigned int AutoReleaseReferenceState_TypeDefinitionIndex = 5624;
+	inline static constexpr unsigned int AutoReleaseReferenceState_TypeDefinitionIndex = 5636;
 
 	enum class AutoReleaseReferenceState : ::System::Int32
 	{

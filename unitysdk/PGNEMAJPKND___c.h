@@ -4,18 +4,18 @@
 class PGNEMAJPKND;
 namespace System { class Object; }
 
-#define PGNEMAJPKND___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F203F00)
-#define PGNEMAJPKND___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F203F40)
-#define PGNEMAJPKND___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F203F50)
+#define PGNEMAJPKND___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200CC1B0)
+#define PGNEMAJPKND___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200CC1F0)
+#define PGNEMAJPKND___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x200CC200)
 
-inline static constexpr unsigned int PGNEMAJPKND___c_TypeDefinitionIndex = 32506;
+inline static constexpr unsigned int PGNEMAJPKND___c_TypeDefinitionIndex = 33264;
 
 	class PGNEMAJPKND___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x34BF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B950);
 		}
 
 		static ::System::Void _cctor()

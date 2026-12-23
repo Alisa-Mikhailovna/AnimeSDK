@@ -4,18 +4,18 @@
 class JMHHBMNIJJB;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define IBPFCFONKDO_CCTOR_OFFSET UNITYSDK_OFFSET(0x16DF2E20)
-#define IBPFCFONKDO_ONBOPPDBBKK_OFFSET UNITYSDK_OFFSET(0x16DF2A30)
-#define IBPFCFONKDO_PNMOACAMJLH_OFFSET UNITYSDK_OFFSET(0x16DF2BB0)
+#define IBPFCFONKDO_CCTOR_OFFSET UNITYSDK_OFFSET(0x17936F80)
+#define IBPFCFONKDO_ONBOPPDBBKK_OFFSET UNITYSDK_OFFSET(0x17936B90)
+#define IBPFCFONKDO_PNMOACAMJLH_OFFSET UNITYSDK_OFFSET(0x17936D10)
 
-inline static constexpr unsigned int IBPFCFONKDO_TypeDefinitionIndex = 79859;
+inline static constexpr unsigned int IBPFCFONKDO_TypeDefinitionIndex = 81440;
 
 	class IBPFCFONKDO : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::HashSet_1<::System::UInt32>** StaticGet_EJGOBHAICFK()
 		{
-			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)UnitySDK::FromName("", "IBPFCFONKDO")->GetStaticField(0x32410);
+			return (::System::Collections::Generic::HashSet_1<::System::UInt32>**)UnitySDK::FromName("", "IBPFCFONKDO")->GetStaticField(0x19EF0);
 		}
 
 		static ::System::Void _cctor()

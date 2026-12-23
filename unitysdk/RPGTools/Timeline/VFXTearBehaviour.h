@@ -9,16 +9,16 @@ namespace RPGTools::Timeline { class VFXTearClip; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_CCTOR_OFFSET UNITYSDK_OFFSET(0xF477EA0)
-#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xF477E90)
-#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_GET_CLIP_OFFSET UNITYSDK_OFFSET(0xF477250)
-#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_ONBEHAVIOURPAUSE_OFFSET UNITYSDK_OFFSET(0xF477CB0)
-#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xF477270)
-#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_SET_CLIP_OFFSET UNITYSDK_OFFSET(0xF477260)
+#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_CCTOR_OFFSET UNITYSDK_OFFSET(0xFE4C640)
+#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4C630)
+#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_GET_CLIP_OFFSET UNITYSDK_OFFSET(0xFE4B9F0)
+#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_ONBEHAVIOURPAUSE_OFFSET UNITYSDK_OFFSET(0xFE4C450)
+#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_ONBEHAVIOURPLAY_OFFSET UNITYSDK_OFFSET(0xFE4BA10)
+#define RPGTOOLS_TIMELINE_VFXTEARBEHAVIOUR_SET_CLIP_OFFSET UNITYSDK_OFFSET(0xFE4BA00)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int VFXTearBehaviour_TypeDefinitionIndex = 49110;
+	inline static constexpr unsigned int VFXTearBehaviour_TypeDefinitionIndex = 49963;
 
 	class VFXTearBehaviour : public ::UnityEngine::Playables::PlayableBehaviour
 	{
@@ -28,34 +28,34 @@ namespace RPGTools::Timeline
 		::RPGTools::Timeline::VFXTearBehaviour_GOHHEPNCHLM* _RightEye; // 0x20
 		::RPGTools::Timeline::VFXTearBehaviour_LEDNKJNPNMD* _LeftFace; // 0x28
 		::RPGTools::Timeline::VFXTearBehaviour_LEDNKJNPNMD* _RightFace; // 0x30
-		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_EyeTearStateToAnimatorState()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0xFD70);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_FaceTearStateToAnimatorState()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0xFD78);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x13260);
 		}
 
-		static ::System::Int32* StaticGet_AnimParam_FaceTearState()
+		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>** StaticGet_EyeTearStateToAnimatorState()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x3350);
-		}
-
-		static ::System::Int32* StaticGet_AnimParam_TransSpeed()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x3354);
-		}
-
-		static ::System::Int32* StaticGet_AnimParam_LoopSpeed()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x3358);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Int32>**)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x13268);
 		}
 
 		static ::System::Int32* StaticGet_AnimParam_EyeTearState()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x335C);
+			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x5FC0);
+		}
+
+		static ::System::Int32* StaticGet_AnimParam_TransSpeed()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x5FC4);
+		}
+
+		static ::System::Int32* StaticGet_AnimParam_LoopSpeed()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x5FC8);
+		}
+
+		static ::System::Int32* StaticGet_AnimParam_FaceTearState()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPGTools.Timeline", "VFXTearBehaviour")->GetStaticField(0x5FCC);
 		}
 
 		// static const ::System::String* LeftEyeTearPath; // 0x0

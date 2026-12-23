@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeSkillUIDisplay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OAEGLCDAOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xC61C810)
-#define OAEGLCDAOOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC61C840)
+#define OAEGLCDAOOB_CTOR_OFFSET UNITYSDK_OFFSET(0xCDDF5B0)
+#define OAEGLCDAOOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCDDF5E0)
 
-inline static constexpr unsigned int OAEGLCDAOOB_TypeDefinitionIndex = 56102;
+inline static constexpr unsigned int OAEGLCDAOOB_TypeDefinitionIndex = 57231;
 
 	class OAEGLCDAOOB
 	{

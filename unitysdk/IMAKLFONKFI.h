@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowMainPageHint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMAKLFONKFI_CTOR_OFFSET UNITYSDK_OFFSET(0xB7FD0E0)
-#define IMAKLFONKFI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB7FD0F0)
-#define IMAKLFONKFI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7FD130)
-#define IMAKLFONKFI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB7FD190)
-#define IMAKLFONKFI_TICK_OFFSET UNITYSDK_OFFSET(0xB7FD1E0)
+#define IMAKLFONKFI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE81610)
+#define IMAKLFONKFI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE81620)
+#define IMAKLFONKFI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE81660)
+#define IMAKLFONKFI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBE816C0)
+#define IMAKLFONKFI_TICK_OFFSET UNITYSDK_OFFSET(0xBE81710)
 
-inline static constexpr unsigned int IMAKLFONKFI_TypeDefinitionIndex = 59936;
+inline static constexpr unsigned int IMAKLFONKFI_TypeDefinitionIndex = 61072;
 
 	class IMAKLFONKFI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::ShowMainPageHint* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::ShowMainPageHint* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowMainPageHint* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowMainPageHint*))((::PBYTE)hIl2Cpp + IMAKLFONKFI_CTOR_OFFSET))(this, a1, a2);

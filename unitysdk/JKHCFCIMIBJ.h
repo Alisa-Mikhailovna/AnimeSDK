@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/ElationEchoPointUIType.h"
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int JKHCFCIMIBJ_TypeDefinitionIndex = 56886;
+inline static constexpr unsigned int JKHCFCIMIBJ_TypeDefinitionIndex = 58015;
 
 	struct alignas(8) JKHCFCIMIBJ
 	{

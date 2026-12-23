@@ -4,18 +4,18 @@
 class JINIOBBNJPF;
 namespace System { class Object; }
 
-#define JINIOBBNJPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA814A0)
-#define JINIOBBNJPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA814E0)
-#define JINIOBBNJPF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FA814F0)
+#define JINIOBBNJPF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2095BFE0)
+#define JINIOBBNJPF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2095C020)
+#define JINIOBBNJPF___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2095C030)
 
-inline static constexpr unsigned int JINIOBBNJPF___c_TypeDefinitionIndex = 33372;
+inline static constexpr unsigned int JINIOBBNJPF___c_TypeDefinitionIndex = 34130;
 
 	class JINIOBBNJPF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4C920);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4CCA0);
 		}
 
 		static ::System::Void _cctor()

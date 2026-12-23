@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleResultProcess_RestartOption_TypeDefinitionIndex = 62372;
+	inline static constexpr unsigned int BattleResultProcess_RestartOption_TypeDefinitionIndex = 63533;
 
 	enum class BattleResultProcess_RestartOption : ::System::Int32
 	{

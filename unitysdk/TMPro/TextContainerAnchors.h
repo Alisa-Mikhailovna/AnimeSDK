@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int TextContainerAnchors_TypeDefinitionIndex = 45770;
+	inline static constexpr unsigned int TextContainerAnchors_TypeDefinitionIndex = 46598;
 
 	enum class TextContainerAnchors : ::System::Int32
 	{

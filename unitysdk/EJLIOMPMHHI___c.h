@@ -10,53 +10,53 @@ namespace System { template <typename T1, typename T2> class Action_2; }
 namespace System { template <typename T1, typename T2> class Tuple_2; }
 namespace System { template <typename T> class Action_1; }
 
-#define EJLIOMPMHHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16431C10)
-#define EJLIOMPMHHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16431C40)
-#define EJLIOMPMHHI___C__ADDBLOCKHPATCH_B__13_2_OFFSET UNITYSDK_OFFSET(0x16431DA0)
-#define EJLIOMPMHHI___C__ADDBLOCKHPATCH_B__13_3_OFFSET UNITYSDK_OFFSET(0x16431E40)
-#define EJLIOMPMHHI___C__ADDCLEAR_B__11_0_OFFSET UNITYSDK_OFFSET(0x16431D30)
-#define EJLIOMPMHHI___C__ADDPREVERIFY_B__10_2_OFFSET UNITYSDK_OFFSET(0x16431CC0)
-#define EJLIOMPMHHI___C__ADDUNPACK_B__14_2_OFFSET UNITYSDK_OFFSET(0x16431EA0)
-#define EJLIOMPMHHI___C__ADDVERIFY_B__9_2_OFFSET UNITYSDK_OFFSET(0x16431C50)
+#define EJLIOMPMHHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16EF0600)
+#define EJLIOMPMHHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16EF0630)
+#define EJLIOMPMHHI___C__ADDBLOCKHPATCH_B__13_2_OFFSET UNITYSDK_OFFSET(0x16EF0790)
+#define EJLIOMPMHHI___C__ADDBLOCKHPATCH_B__13_3_OFFSET UNITYSDK_OFFSET(0x16EF0830)
+#define EJLIOMPMHHI___C__ADDCLEAR_B__11_0_OFFSET UNITYSDK_OFFSET(0x16EF0720)
+#define EJLIOMPMHHI___C__ADDPREVERIFY_B__10_2_OFFSET UNITYSDK_OFFSET(0x16EF06B0)
+#define EJLIOMPMHHI___C__ADDUNPACK_B__14_2_OFFSET UNITYSDK_OFFSET(0x16EF0890)
+#define EJLIOMPMHHI___C__ADDVERIFY_B__9_2_OFFSET UNITYSDK_OFFSET(0x16EF0640)
 
-inline static constexpr unsigned int EJLIOMPMHHI___c_TypeDefinitionIndex = 60839;
+inline static constexpr unsigned int EJLIOMPMHHI___c_TypeDefinitionIndex = 61976;
 
 	class EJLIOMPMHHI___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__9_2()
-		{
-			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE00);
-		}
-
-		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__10_2()
-		{
-			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE08);
-		}
-
 		static ::System::Action_2<::KGPCBBIOGLB*, ::System::Tuple_2<::System::String*, ::System::Boolean>*>** StaticGet___9__11_0()
 		{
-			return (::System::Action_2<::KGPCBBIOGLB*, ::System::Tuple_2<::System::String*, ::System::Boolean>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE10);
+			return (::System::Action_2<::KGPCBBIOGLB*, ::System::Tuple_2<::System::String*, ::System::Boolean>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78950);
 		}
 
-		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__13_2()
+		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__9_2()
 		{
-			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE18);
-		}
-
-		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__14_2()
-		{
-			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE20);
+			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78958);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE28);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78960);
 		}
 
 		static ::System::Action_1<::HGCEOEHGPPE*>** StaticGet___9__13_3()
 		{
-			return (::System::Action_1<::HGCEOEHGPPE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1DE30);
+			return (::System::Action_1<::HGCEOEHGPPE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78968);
+		}
+
+		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__14_2()
+		{
+			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78970);
+		}
+
+		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__10_2()
+		{
+			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78978);
+		}
+
+		static ::System::Action_1<::HIAMBDKHMIJ*>** StaticGet___9__13_2()
+		{
+			return (::System::Action_1<::HIAMBDKHMIJ*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78980);
 		}
 
 		static ::System::Void _cctor()

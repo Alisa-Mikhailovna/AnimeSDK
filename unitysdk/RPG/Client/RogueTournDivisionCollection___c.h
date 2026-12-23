@@ -5,25 +5,25 @@ namespace RPG::Client { class RogueTournDivisionData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_ROGUETOURNDIVISIONCOLLECTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA4EAF0)
-#define RPG_CLIENT_ROGUETOURNDIVISIONCOLLECTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA4EB20)
-#define RPG_CLIENT_ROGUETOURNDIVISIONCOLLECTION___C___GENERATEDIVISIONINFO_B__6_0_OFFSET UNITYSDK_OFFSET(0xEA4EB30)
+#define RPG_CLIENT_ROGUETOURNDIVISIONCOLLECTION___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF40BC10)
+#define RPG_CLIENT_ROGUETOURNDIVISIONCOLLECTION___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF40BC40)
+#define RPG_CLIENT_ROGUETOURNDIVISIONCOLLECTION___C___GENERATEDIVISIONINFO_B__6_0_OFFSET UNITYSDK_OFFSET(0xF40BC50)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournDivisionCollection___c_TypeDefinitionIndex = 69537;
+	inline static constexpr unsigned int RogueTournDivisionCollection___c_TypeDefinitionIndex = 70738;
 
 	class RogueTournDivisionCollection___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71AB0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76BB0);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::RogueTournDivisionData*>** StaticGet___9__6_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::RogueTournDivisionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x71AB8);
+			return (::System::Comparison_1<::RPG::Client::RogueTournDivisionData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x76BB8);
 		}
 
 		static ::System::Void _cctor()

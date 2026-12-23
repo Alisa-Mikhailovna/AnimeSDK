@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PerformanceReplay_SetGroupProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LLEMCBPHBMG_CTOR_OFFSET UNITYSDK_OFFSET(0xC004360)
-#define LLEMCBPHBMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC004390)
+#define LLEMCBPHBMG_CTOR_OFFSET UNITYSDK_OFFSET(0xC76D1A0)
+#define LLEMCBPHBMG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC76D1D0)
 
-inline static constexpr unsigned int LLEMCBPHBMG_TypeDefinitionIndex = 59508;
+inline static constexpr unsigned int LLEMCBPHBMG_TypeDefinitionIndex = 60642;
 
 	class LLEMCBPHBMG
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RecordOperation; }
 namespace RPG::GameCore { class TutorialOperationRecord; }
 
-#define RPG_GAMECORE_TUTORIALOPERATIONRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE7FF30)
-#define RPG_GAMECORE_TUTORIALOPERATIONRECORD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE7FE40)
+#define RPG_GAMECORE_TUTORIALOPERATIONRECORD_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD29EB0)
+#define RPG_GAMECORE_TUTORIALOPERATIONRECORD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD29DC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialOperationRecord_TypeDefinitionIndex = 18367;
+	inline static constexpr unsigned int TutorialOperationRecord_TypeDefinitionIndex = 18987;
 
 	class TutorialOperationRecord : public ::RPG::GameCore::JsonConfig
 	{

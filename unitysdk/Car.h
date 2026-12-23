@@ -5,9 +5,9 @@ class CarFlowRoadMapPosition;
 class CarStateParam;
 namespace UnityEngine { class GameObject; }
 
-#define CAR_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F34C0)
+#define CAR_CTOR_OFFSET UNITYSDK_OFFSET(0xF3107F0)
 
-inline static constexpr unsigned int Car_TypeDefinitionIndex = 48103;
+inline static constexpr unsigned int Car_TypeDefinitionIndex = 48949;
 
 	class Car : public ::System::Object
 	{

@@ -4,18 +4,18 @@
 class MNFPIBFOIEF;
 namespace System { class Object; }
 
-#define MNFPIBFOIEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDCF590)
-#define MNFPIBFOIEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDCF5D0)
-#define MNFPIBFOIEF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FDCF5E0)
+#define MNFPIBFOIEF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20CB3FF0)
+#define MNFPIBFOIEF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20CB4030)
+#define MNFPIBFOIEF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20CB4040)
 
-inline static constexpr unsigned int MNFPIBFOIEF___c_TypeDefinitionIndex = 30954;
+inline static constexpr unsigned int MNFPIBFOIEF___c_TypeDefinitionIndex = 31712;
 
 	class MNFPIBFOIEF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5F450);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E630);
 		}
 
 		static ::System::Void _cctor()

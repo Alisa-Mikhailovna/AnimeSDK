@@ -4,11 +4,11 @@
 namespace RPG::Client { class SilverWolfImgPath; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_SILVERWOLFSHOOTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEB2EA50)
+#define RPG_CLIENT_SILVERWOLFSHOOTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4E8B80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SilverWolfShootData_TypeDefinitionIndex = 69906;
+	inline static constexpr unsigned int SilverWolfShootData_TypeDefinitionIndex = 71108;
 
 	class SilverWolfShootData : public ::RPG::Client::SilverWolfBaseMissionData
 	{

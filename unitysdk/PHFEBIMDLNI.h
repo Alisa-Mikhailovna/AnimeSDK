@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class IJFIHJJPHNA;
 
-#define PHFEBIMDLNI_CTOR_OFFSET UNITYSDK_OFFSET(0x1D94EC90)
+#define PHFEBIMDLNI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7926B0)
 
-inline static constexpr unsigned int PHFEBIMDLNI_TypeDefinitionIndex = 37470;
+inline static constexpr unsigned int PHFEBIMDLNI_TypeDefinitionIndex = 38130;
 
 	class PHFEBIMDLNI : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtInsertActionPhase_TypeDefinitionIndex = 55276;
+	inline static constexpr unsigned int RtInsertActionPhase_TypeDefinitionIndex = 56405;
 
 	enum class RtInsertActionPhase : ::System::Int32
 	{

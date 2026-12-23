@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ShowBattleUIInTimeline; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PEBLEPNPDPD_CTOR_OFFSET UNITYSDK_OFFSET(0xC9394A0)
-#define PEBLEPNPDPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9394D0)
+#define PEBLEPNPDPD_CTOR_OFFSET UNITYSDK_OFFSET(0xD187E90)
+#define PEBLEPNPDPD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD187EC0)
 
-inline static constexpr unsigned int PEBLEPNPDPD_TypeDefinitionIndex = 59878;
+inline static constexpr unsigned int PEBLEPNPDPD_TypeDefinitionIndex = 61012;
 
 	class PEBLEPNPDPD
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BPSortType_TypeDefinitionIndex = 25191;
+	inline static constexpr unsigned int BPSortType_TypeDefinitionIndex = 25848;
 
 	enum class BPSortType : ::System::Int32
 	{

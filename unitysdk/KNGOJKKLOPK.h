@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class PetMarbleSetFaceEmotion; }
 
-#define KNGOJKKLOPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB5BB0)
-#define KNGOJKKLOPK_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DAB5BC0)
+#define KNGOJKKLOPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E905D90)
+#define KNGOJKKLOPK_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E905DA0)
 
-inline static constexpr unsigned int KNGOJKKLOPK_TypeDefinitionIndex = 44084;
+inline static constexpr unsigned int KNGOJKKLOPK_TypeDefinitionIndex = 44742;
 
 	class KNGOJKKLOPK : public ::BKABEBEPPJK
 	{

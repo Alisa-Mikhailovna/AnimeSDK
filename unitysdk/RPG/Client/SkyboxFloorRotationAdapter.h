@@ -4,13 +4,13 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_SKYBOXFLOORROTATIONADAPTER_AWAKE_OFFSET UNITYSDK_OFFSET(0xEB53F30)
-#define RPG_CLIENT_SKYBOXFLOORROTATIONADAPTER_CTOR_OFFSET UNITYSDK_OFFSET(0xEB54150)
-#define RPG_CLIENT_SKYBOXFLOORROTATIONADAPTER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xEB53FD0)
+#define RPG_CLIENT_SKYBOXFLOORROTATIONADAPTER_AWAKE_OFFSET UNITYSDK_OFFSET(0xF50BD70)
+#define RPG_CLIENT_SKYBOXFLOORROTATIONADAPTER_CTOR_OFFSET UNITYSDK_OFFSET(0xF50BF90)
+#define RPG_CLIENT_SKYBOXFLOORROTATIONADAPTER_LATEUPDATE_OFFSET UNITYSDK_OFFSET(0xF50BE10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SkyboxFloorRotationAdapter_TypeDefinitionIndex = 75104;
+	inline static constexpr unsigned int SkyboxFloorRotationAdapter_TypeDefinitionIndex = 76331;
 
 	class SkyboxFloorRotationAdapter : public ::UnityEngine::MonoBehaviour
 	{

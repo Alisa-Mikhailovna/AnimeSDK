@@ -6,12 +6,12 @@ namespace Entitas { template <typename T> class ICollector_1; }
 namespace Entitas { template <typename T> class IContext_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IMAKAMGGBKA_CTOR_OFFSET UNITYSDK_OFFSET(0xB7FCCA0)
-#define IMAKAMGGBKA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xB7FCEC0)
-#define IMAKAMGGBKA_FILTER_OFFSET UNITYSDK_OFFSET(0xB7FCE10)
-#define IMAKAMGGBKA_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xB7FCCF0)
+#define IMAKAMGGBKA_CTOR_OFFSET UNITYSDK_OFFSET(0xBE811C0)
+#define IMAKAMGGBKA_EXECUTE_OFFSET UNITYSDK_OFFSET(0xBE813E0)
+#define IMAKAMGGBKA_FILTER_OFFSET UNITYSDK_OFFSET(0xBE81330)
+#define IMAKAMGGBKA_GETTRIGGER_OFFSET UNITYSDK_OFFSET(0xBE81210)
 
-inline static constexpr unsigned int IMAKAMGGBKA_TypeDefinitionIndex = 79979;
+inline static constexpr unsigned int IMAKAMGGBKA_TypeDefinitionIndex = 81560;
 
 	class IMAKAMGGBKA
 	{

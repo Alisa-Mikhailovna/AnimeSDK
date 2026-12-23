@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::ActivityHipplen { class ActivityHipplenWorkData; }
 
-#define EICGHABDLPM_FDKIMLGCCNK_OFFSET UNITYSDK_OFFSET(0x163FB310)
+#define EICGHABDLPM_FDKIMLGCCNK_OFFSET UNITYSDK_OFFSET(0x16EAFA60)
 
-inline static constexpr unsigned int EICGHABDLPM_TypeDefinitionIndex = 77937;
+inline static constexpr unsigned int EICGHABDLPM_TypeDefinitionIndex = 79181;
 
 	class EICGHABDLPM : public ::System::Object
 	{

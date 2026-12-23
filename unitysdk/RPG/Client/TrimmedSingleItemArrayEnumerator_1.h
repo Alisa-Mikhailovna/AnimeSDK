@@ -5,7 +5,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrimmedSingleItemArrayEnumerator_1_TypeDefinitionIndex = 36264;
+	inline static constexpr unsigned int TrimmedSingleItemArrayEnumerator_1_TypeDefinitionIndex = 37022;
 
 	template <typename T>
 	class TrimmedSingleItemArrayEnumerator_1 : public ::System::Object

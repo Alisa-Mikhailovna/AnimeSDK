@@ -4,18 +4,18 @@
 namespace RPG::GameCore { class GameEntity; }
 namespace System { class Object; }
 
-#define GCDKKPDHNEI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1689F600)
-#define GCDKKPDHNEI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1689F630)
-#define GCDKKPDHNEI___C___CCTOR_B__37_0_OFFSET UNITYSDK_OFFSET(0x1689F640)
+#define GCDKKPDHNEI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x173E56F0)
+#define GCDKKPDHNEI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x173E5720)
+#define GCDKKPDHNEI___C___CCTOR_B__37_0_OFFSET UNITYSDK_OFFSET(0x173E5730)
 
-inline static constexpr unsigned int GCDKKPDHNEI___c_TypeDefinitionIndex = 61785;
+inline static constexpr unsigned int GCDKKPDHNEI___c_TypeDefinitionIndex = 62939;
 
 	class GCDKKPDHNEI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5CD30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52990);
 		}
 
 		static ::System::Void _cctor()

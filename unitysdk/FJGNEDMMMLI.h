@@ -3,10 +3,10 @@
 #include "unitysdk/MFLJIEBFMOF.h"
 namespace System { class String; }
 
-#define FJGNEDMMMLI_CTOR_OFFSET UNITYSDK_OFFSET(0x166EA930)
-#define FJGNEDMMMLI_GET_IMAGEPATH_OFFSET UNITYSDK_OFFSET(0x166EA920)
+#define FJGNEDMMMLI_CTOR_OFFSET UNITYSDK_OFFSET(0x1721C660)
+#define FJGNEDMMMLI_GET_IMAGEPATH_OFFSET UNITYSDK_OFFSET(0x1721C650)
 
-inline static constexpr unsigned int FJGNEDMMMLI_TypeDefinitionIndex = 70883;
+inline static constexpr unsigned int FJGNEDMMMLI_TypeDefinitionIndex = 72086;
 
 	class FJGNEDMMMLI : public ::MFLJIEBFMOF
 	{

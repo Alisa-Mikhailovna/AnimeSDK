@@ -4,12 +4,12 @@
 namespace System { class String; }
 namespace UnityEngine::UI { class Text; }
 
-#define MONODEBUGUI_CTOR_OFFSET UNITYSDK_OFFSET(0xC30D690)
-#define MONODEBUGUI_GET_FPSTEXT_OFFSET UNITYSDK_OFFSET(0xC30D2C0)
-#define MONODEBUGUI_START_OFFSET UNITYSDK_OFFSET(0xC30D300)
-#define MONODEBUGUI_UPDATE_OFFSET UNITYSDK_OFFSET(0xC30D4E0)
+#define MONODEBUGUI_CTOR_OFFSET UNITYSDK_OFFSET(0xCAABD20)
+#define MONODEBUGUI_GET_FPSTEXT_OFFSET UNITYSDK_OFFSET(0xCAAB920)
+#define MONODEBUGUI_START_OFFSET UNITYSDK_OFFSET(0xCAAB960)
+#define MONODEBUGUI_UPDATE_OFFSET UNITYSDK_OFFSET(0xCAABB70)
 
-inline static constexpr unsigned int MonoDebugUI_TypeDefinitionIndex = 48608;
+inline static constexpr unsigned int MonoDebugUI_TypeDefinitionIndex = 49454;
 
 	class MonoDebugUI : public ::UnityEngine::MonoBehaviour
 	{

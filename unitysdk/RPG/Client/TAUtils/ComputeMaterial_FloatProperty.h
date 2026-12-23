@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_TAUTILS_COMPUTEMATERIAL_FLOATPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xEC3A080)
+#define RPG_CLIENT_TAUTILS_COMPUTEMATERIAL_FLOATPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xF631D20)
 
 namespace RPG::Client::TAUtils
 {
-	inline static constexpr unsigned int ComputeMaterial_FloatProperty_TypeDefinitionIndex = 75734;
+	inline static constexpr unsigned int ComputeMaterial_FloatProperty_TypeDefinitionIndex = 76965;
 
 	class ComputeMaterial_FloatProperty : public ::System::Object
 	{

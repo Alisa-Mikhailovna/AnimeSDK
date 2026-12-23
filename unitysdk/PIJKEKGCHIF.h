@@ -7,23 +7,23 @@ namespace RPG::GameCore { class StartEffectAim; }
 namespace RPG::GameCore { class TaskContext; }
 namespace UnityEngine { class Transform; }
 
-#define PIJKEKGCHIF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB92010)
-#define PIJKEKGCHIF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB92020)
-#define PIJKEKGCHIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB92060)
-#define PIJKEKGCHIF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB92520)
-#define PIJKEKGCHIF_TICK_OFFSET UNITYSDK_OFFSET(0xCB92570)
+#define PIJKEKGCHIF_CTOR_OFFSET UNITYSDK_OFFSET(0xD3AF2E0)
+#define PIJKEKGCHIF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD3AF2F0)
+#define PIJKEKGCHIF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD3AF330)
+#define PIJKEKGCHIF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xD3AF7E0)
+#define PIJKEKGCHIF_TICK_OFFSET UNITYSDK_OFFSET(0xD3AF830)
 
-inline static constexpr unsigned int PIJKEKGCHIF_TypeDefinitionIndex = 56859;
+inline static constexpr unsigned int PIJKEKGCHIF_TypeDefinitionIndex = 57988;
 
 	class PIJKEKGCHIF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::StartEffectAim* OFKGLJOAMLD; // 0x18
+		::UnityEngine::Transform* LPEOHKHOLEP; // 0x18
 		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::UnityEngine::Transform* LPEOHKHOLEP; // 0x28
+		::RPG::GameCore::StartEffectAim* OFKGLJOAMLD; // 0x28
 		::NEOCEOCDEAF* BICMFAKJPCI; // 0x30
-		::UnityEngine::Quaternion MGFPKGIOKEN; // 0x38
-		::UnityEngine::Quaternion KHDDKPNOAMK; // 0x48
+		::UnityEngine::Quaternion KHDDKPNOAMK; // 0x38
+		::UnityEngine::Quaternion MGFPKGIOKEN; // 0x48
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::StartEffectAim* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::StartEffectAim*))((::PBYTE)hIl2Cpp + PIJKEKGCHIF_CTOR_OFFSET))(this, a1, a2);

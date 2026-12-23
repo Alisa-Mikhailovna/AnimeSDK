@@ -6,10 +6,10 @@ class JBPIHNMIAPO;
 namespace RPG::GameCore { class OrbitMoveRange; }
 namespace System { class String; }
 
-#define JBPIHNMIAPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2026B0)
-#define JBPIHNMIAPO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E202560)
+#define JBPIHNMIAPO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F08F8A0)
+#define JBPIHNMIAPO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F08F750)
 
-inline static constexpr unsigned int JBPIHNMIAPO_TypeDefinitionIndex = 23295;
+inline static constexpr unsigned int JBPIHNMIAPO_TypeDefinitionIndex = 23943;
 
 	class JBPIHNMIAPO : public ::RPG::GameCore::JsonConfig
 	{

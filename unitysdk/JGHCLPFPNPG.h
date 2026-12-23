@@ -3,10 +3,10 @@
 class LCDMLIEHLOE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JGHCLPFPNPG_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B4770)
-#define JGHCLPFPNPG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9B47A0)
+#define JGHCLPFPNPG_CTOR_OFFSET UNITYSDK_OFFSET(0xC098AA0)
+#define JGHCLPFPNPG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC098AD0)
 
-inline static constexpr unsigned int JGHCLPFPNPG_TypeDefinitionIndex = 55336;
+inline static constexpr unsigned int JGHCLPFPNPG_TypeDefinitionIndex = 56465;
 
 	class JGHCLPFPNPG
 	{

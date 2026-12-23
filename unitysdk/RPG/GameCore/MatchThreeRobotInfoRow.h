@@ -6,19 +6,19 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MatchThreeRobotInfoRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MATCHTHREEROBOTINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA742E0)
-#define RPG_GAMECORE_MATCHTHREEROBOTINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA740D0)
+#define RPG_GAMECORE_MATCHTHREEROBOTINFOROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F91E740)
+#define RPG_GAMECORE_MATCHTHREEROBOTINFOROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F91E530)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MatchThreeRobotInfoRow_TypeDefinitionIndex = 11976;
+	inline static constexpr unsigned int MatchThreeRobotInfoRow_TypeDefinitionIndex = 12339;
 
 	class MatchThreeRobotInfoRow : public ::System::Object
 	{
 	public:
 		::System::String* HeadIcon; // 0x10
-		::System::UInt32 RobotID; // 0x18
-		::System::UInt32 Level; // 0x1C
+		::System::UInt32 Level; // 0x18
+		::System::UInt32 RobotID; // 0x1C
 		::RPG::Client::TextID Name; // 0x20
 		::System::Void _ctor()
 		{

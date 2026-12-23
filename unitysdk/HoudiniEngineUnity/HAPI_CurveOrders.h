@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_CurveOrders_TypeDefinitionIndex = 41449;
+	inline static constexpr unsigned int HAPI_CurveOrders_TypeDefinitionIndex = 42107;
 
 	enum class HAPI_CurveOrders : ::System::Int32
 	{

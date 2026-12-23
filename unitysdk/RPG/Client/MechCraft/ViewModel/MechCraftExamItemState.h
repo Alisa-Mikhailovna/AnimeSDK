@@ -3,7 +3,7 @@
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftExamItemState_TypeDefinitionIndex = 82419;
+	inline static constexpr unsigned int MechCraftExamItemState_TypeDefinitionIndex = 84329;
 
 	enum class MechCraftExamItemState : ::System::Int32
 	{

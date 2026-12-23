@@ -3,10 +3,10 @@
 #include "unitysdk/UnityEngine/Rendering/CullMode.h"
 #include "unitysdk/UnityEngine/Rendering/RasterState.h"
 
-#define SERIALIZEDRASTERSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x106D00)
-#define SERIALIZEDRASTERSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x106D90)
+#define SERIALIZEDRASTERSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x10CC10)
+#define SERIALIZEDRASTERSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x10CCA0)
 
-inline static constexpr unsigned int SerializedRasterState_TypeDefinitionIndex = 48445;
+inline static constexpr unsigned int SerializedRasterState_TypeDefinitionIndex = 49291;
 
 	struct alignas(4) SerializedRasterState
 	{

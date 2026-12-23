@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByPreShowStanceBreak; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HNIFOJJIOLN_CTOR_OFFSET UNITYSDK_OFFSET(0x16D37AB0)
-#define HNIFOJJIOLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D37B90)
+#define HNIFOJJIOLN_CTOR_OFFSET UNITYSDK_OFFSET(0x17876930)
+#define HNIFOJJIOLN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17876A10)
 
-inline static constexpr unsigned int HNIFOJJIOLN_TypeDefinitionIndex = 55874;
+inline static constexpr unsigned int HNIFOJJIOLN_TypeDefinitionIndex = 57003;
 
 	class HNIFOJJIOLN
 	{

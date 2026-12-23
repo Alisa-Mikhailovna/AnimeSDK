@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class GameObject; }
 
-#define GAMEPLAYWAVERENDERER_WAVEOBJECTENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x16AF30C0)
+#define GAMEPLAYWAVERENDERER_WAVEOBJECTENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1761C0E0)
 
-inline static constexpr unsigned int GameplayWaveRenderer_WaveObjectEntry_TypeDefinitionIndex = 48343;
+inline static constexpr unsigned int GameplayWaveRenderer_WaveObjectEntry_TypeDefinitionIndex = 49189;
 
 	class GameplayWaveRenderer_WaveObjectEntry : public ::System::Object
 	{

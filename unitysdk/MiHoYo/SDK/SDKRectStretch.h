@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SDKRectStretch_TypeDefinitionIndex = 8015;
+	inline static constexpr unsigned int SDKRectStretch_TypeDefinitionIndex = 8058;
 
 	enum class SDKRectStretch : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int PixAirEquipItemChangeType_TypeDefinitionIndex = 82047;
+	inline static constexpr unsigned int PixAirEquipItemChangeType_TypeDefinitionIndex = 83958;
 
 	enum class PixAirEquipItemChangeType : ::System::Int32
 	{

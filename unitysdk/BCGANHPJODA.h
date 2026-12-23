@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define BCGANHPJODA_CTOR_OFFSET UNITYSDK_OFFSET(0x1709F550)
-#define BCGANHPJODA_INITINTERNAL_OFFSET UNITYSDK_OFFSET(0x1709F410)
+#define BCGANHPJODA_CTOR_OFFSET UNITYSDK_OFFSET(0xBB07B20)
+#define BCGANHPJODA_INITINTERNAL_OFFSET UNITYSDK_OFFSET(0xBB079E0)
 
-inline static constexpr unsigned int BCGANHPJODA_TypeDefinitionIndex = 71693;
+inline static constexpr unsigned int BCGANHPJODA_TypeDefinitionIndex = 72904;
 
 	class BCGANHPJODA
 	{

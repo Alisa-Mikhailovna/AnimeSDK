@@ -4,18 +4,18 @@
 class LMOAEPFPCAP;
 namespace System { class Object; }
 
-#define LMOAEPFPCAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCD14E0)
-#define LMOAEPFPCAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD1520)
-#define LMOAEPFPCAP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FCD1530)
+#define LMOAEPFPCAP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BB10C0)
+#define LMOAEPFPCAP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BB1100)
+#define LMOAEPFPCAP___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20BB1110)
 
-inline static constexpr unsigned int LMOAEPFPCAP___c_TypeDefinitionIndex = 28191;
+inline static constexpr unsigned int LMOAEPFPCAP___c_TypeDefinitionIndex = 28909;
 
 	class LMOAEPFPCAP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41C30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x264F0);
 		}
 
 		static ::System::Void _cctor()

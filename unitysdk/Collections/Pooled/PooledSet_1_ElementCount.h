@@ -3,7 +3,7 @@
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int PooledSet_1_ElementCount_TypeDefinitionIndex = 5130;
+	inline static constexpr unsigned int PooledSet_1_ElementCount_TypeDefinitionIndex = 5142;
 
 	template <typename T>
 	struct alignas(4) PooledSet_1_ElementCount

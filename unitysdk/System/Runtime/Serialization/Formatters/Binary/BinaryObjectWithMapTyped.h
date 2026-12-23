@@ -8,11 +8,11 @@ namespace System { class String; }
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryParser; }
 namespace System::Runtime::Serialization::Formatters::Binary { class __BinaryWriter; }
 
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1D49D580)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_CTOR_OFFSET UNITYSDK_OFFSET(0x1D49D570)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_READ_OFFSET UNITYSDK_OFFSET(0x1D49DB20)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_SET_OFFSET UNITYSDK_OFFSET(0x1D49D590)
-#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_WRITE_OFFSET UNITYSDK_OFFSET(0x1D49D5D0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E2DCB00)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2DCAF0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_READ_OFFSET UNITYSDK_OFFSET(0x1E2DD0A0)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_SET_OFFSET UNITYSDK_OFFSET(0x1E2DCB10)
+#define SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_WRITE_OFFSET UNITYSDK_OFFSET(0x1E2DCB50)
 
 namespace System::Runtime::Serialization::Formatters::Binary
 {
@@ -21,15 +21,15 @@ namespace System::Runtime::Serialization::Formatters::Binary
 	class BinaryObjectWithMapTyped : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Object*>* typeInformationA; // 0x10
-		::System::String* name; // 0x18
-		::Il2CppArray<::System::Int32>* memberAssemIds; // 0x20
-		::Il2CppArray<::System::String*>* memberNames; // 0x28
-		::Il2CppArray<::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum>* binaryTypeEnumA; // 0x30
-		::System::Int32 numMembers; // 0x38
-		::System::Int32 objectId; // 0x3C
-		::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum; // 0x40
-		::System::Int32 assemId; // 0x44
+		::Il2CppArray<::System::String*>* memberNames; // 0x10
+		::Il2CppArray<::System::Runtime::Serialization::Formatters::Binary::BinaryTypeEnum>* binaryTypeEnumA; // 0x18
+		::System::String* name; // 0x20
+		::Il2CppArray<::System::Object*>* typeInformationA; // 0x28
+		::Il2CppArray<::System::Int32>* memberAssemIds; // 0x30
+		::System::Runtime::Serialization::Formatters::Binary::BinaryHeaderEnum binaryHeaderEnum; // 0x38
+		::System::Int32 assemId; // 0x3C
+		::System::Int32 objectId; // 0x40
+		::System::Int32 numMembers; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SYSTEM_RUNTIME_SERIALIZATION_FORMATTERS_BINARY_BINARYOBJECTWITHMAPTYPED_CTOR_OFFSET))(this);

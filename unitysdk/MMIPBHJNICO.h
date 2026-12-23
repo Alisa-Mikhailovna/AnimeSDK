@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TimeRewindControllerInteract; }
 
-#define MMIPBHJNICO_CTOR_OFFSET UNITYSDK_OFFSET(0xC28F480)
-#define MMIPBHJNICO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC28F4B0)
+#define MMIPBHJNICO_CTOR_OFFSET UNITYSDK_OFFSET(0xCA21700)
+#define MMIPBHJNICO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA21730)
 
-inline static constexpr unsigned int MMIPBHJNICO_TypeDefinitionIndex = 54560;
+inline static constexpr unsigned int MMIPBHJNICO_TypeDefinitionIndex = 55689;
 
 	class MMIPBHJNICO
 	{

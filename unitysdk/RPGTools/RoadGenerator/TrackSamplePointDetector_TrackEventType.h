@@ -3,7 +3,7 @@
 
 namespace RPGTools::RoadGenerator
 {
-	inline static constexpr unsigned int TrackSamplePointDetector_TrackEventType_TypeDefinitionIndex = 49925;
+	inline static constexpr unsigned int TrackSamplePointDetector_TrackEventType_TypeDefinitionIndex = 50787;
 
 	enum class TrackSamplePointDetector_TrackEventType : ::System::Int32
 	{

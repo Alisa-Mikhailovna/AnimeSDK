@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/Client/LittleGame/BossPhase.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_LITTLEGAME_ACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBBCD90)
+#define RPG_CLIENT_LITTLEGAME_ACTIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA170E0)
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ActionConfig_TypeDefinitionIndex = 43304;
+	inline static constexpr unsigned int ActionConfig_TypeDefinitionIndex = 43952;
 
 	class ActionConfig : public ::System::Object
 	{

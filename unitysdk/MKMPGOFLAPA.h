@@ -13,57 +13,57 @@ namespace Google::Protobuf::Reflection { class MessageDescriptor; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MKMPGOFLAPA_BIOOHPIHADO_OFFSET UNITYSDK_OFFSET(0x1FDAD250)
-#define MKMPGOFLAPA_BMDGCNADLKC_OFFSET UNITYSDK_OFFSET(0x1FDAD210)
-#define MKMPGOFLAPA_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x1FDAD6A0)
-#define MKMPGOFLAPA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FDADA80)
-#define MKMPGOFLAPA_CLCNPIJOIBL_OFFSET UNITYSDK_OFFSET(0x1FDAD260)
-#define MKMPGOFLAPA_CLONE_OFFSET UNITYSDK_OFFSET(0x1FDAD1D0)
-#define MKMPGOFLAPA_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FDAD120)
-#define MKMPGOFLAPA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FDAD0E0)
-#define MKMPGOFLAPA_EEBLEFFIHBP_OFFSET UNITYSDK_OFFSET(0x1FDAD200)
-#define MKMPGOFLAPA_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x1FDAD2C0)
-#define MKMPGOFLAPA_EQUALS_OFFSET UNITYSDK_OFFSET(0x1FDAD290)
-#define MKMPGOFLAPA_FAEKBILGPCO_OFFSET UNITYSDK_OFFSET(0x1FDAD280)
-#define MKMPGOFLAPA_FLBBKCLCCNN_OFFSET UNITYSDK_OFFSET(0x1FDAD220)
-#define MKMPGOFLAPA_FMMFNNOAAEK_OFFSET UNITYSDK_OFFSET(0x1FDAD240)
-#define MKMPGOFLAPA_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1FDAD370)
-#define MKMPGOFLAPA_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x1FDAD0A0)
-#define MKMPGOFLAPA_KMGGNNGDLCO_OFFSET UNITYSDK_OFFSET(0x1FDAD230)
-#define MKMPGOFLAPA_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x1FDAD980)
-#define MKMPGOFLAPA_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x1FDAD8B0)
-#define MKMPGOFLAPA_OAPIGKOIMJL_OFFSET UNITYSDK_OFFSET(0x1FDAD270)
-#define MKMPGOFLAPA_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x1FDAD0D0)
-#define MKMPGOFLAPA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1FDAD3F0)
-#define MKMPGOFLAPA_WRITETO_OFFSET UNITYSDK_OFFSET(0x1FDAD450)
+#define MKMPGOFLAPA_BIOOHPIHADO_OFFSET UNITYSDK_OFFSET(0x20C90960)
+#define MKMPGOFLAPA_BMDGCNADLKC_OFFSET UNITYSDK_OFFSET(0x20C90990)
+#define MKMPGOFLAPA_CALCULATESIZE_OFFSET UNITYSDK_OFFSET(0x20C90DB0)
+#define MKMPGOFLAPA_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C91180)
+#define MKMPGOFLAPA_CLCNPIJOIBL_OFFSET UNITYSDK_OFFSET(0x20C90970)
+#define MKMPGOFLAPA_CLONE_OFFSET UNITYSDK_OFFSET(0x20C908F0)
+#define MKMPGOFLAPA_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20C90850)
+#define MKMPGOFLAPA_CTOR_OFFSET UNITYSDK_OFFSET(0x20C90810)
+#define MKMPGOFLAPA_EEBLEFFIHBP_OFFSET UNITYSDK_OFFSET(0x20C90980)
+#define MKMPGOFLAPA_EQUALS_1_OFFSET UNITYSDK_OFFSET(0x20C909E0)
+#define MKMPGOFLAPA_EQUALS_OFFSET UNITYSDK_OFFSET(0x20C909B0)
+#define MKMPGOFLAPA_FAEKBILGPCO_OFFSET UNITYSDK_OFFSET(0x20C90950)
+#define MKMPGOFLAPA_FLBBKCLCCNN_OFFSET UNITYSDK_OFFSET(0x20C909A0)
+#define MKMPGOFLAPA_FMMFNNOAAEK_OFFSET UNITYSDK_OFFSET(0x20C90930)
+#define MKMPGOFLAPA_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x20C90A90)
+#define MKMPGOFLAPA_JJGHOBBFNJD_OFFSET UNITYSDK_OFFSET(0x20C907D0)
+#define MKMPGOFLAPA_KMGGNNGDLCO_OFFSET UNITYSDK_OFFSET(0x20C90920)
+#define MKMPGOFLAPA_MERGEFROM_1_OFFSET UNITYSDK_OFFSET(0x20C91080)
+#define MKMPGOFLAPA_MERGEFROM_OFFSET UNITYSDK_OFFSET(0x20C90FB0)
+#define MKMPGOFLAPA_OAPIGKOIMJL_OFFSET UNITYSDK_OFFSET(0x20C90940)
+#define MKMPGOFLAPA_PB__GOOGLE_PROTOBUF_IMESSAGE_GET_DESCRIPTOR_OFFSET UNITYSDK_OFFSET(0x20C90800)
+#define MKMPGOFLAPA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x20C90B10)
+#define MKMPGOFLAPA_WRITETO_OFFSET UNITYSDK_OFFSET(0x20C90B70)
 
-inline static constexpr unsigned int MKMPGOFLAPA_TypeDefinitionIndex = 33321;
+inline static constexpr unsigned int MKMPGOFLAPA_TypeDefinitionIndex = 34079;
 
 	class MKMPGOFLAPA : public ::System::Object
 	{
 	public:
-		::Google::Protobuf::Collections::RepeatedField_1<::CAGELADNAOL*>* BOODOGENLJC; // 0x10
-		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x18
-		::System::UInt32 NAEACGPKNNH; // 0x20
-		::System::Boolean CCNIHPKICOK; // 0x24
+		::Google::Protobuf::UnknownFieldSet* DHHIJOGAOFI; // 0x10
+		::Google::Protobuf::Collections::RepeatedField_1<::CAGELADNAOL*>* BOODOGENLJC; // 0x18
+		::System::Boolean CCNIHPKICOK; // 0x20
 		::System::Byte _padding0[0x3];
-		::System::UInt32 PLKGEBACJMA; // 0x28
-		::System::UInt32 MGPCOLIAECE; // 0x2C
-		static ::Google::Protobuf::FieldCodec_1<::CAGELADNAOL*>** StaticGet_JIOPMDOLJGA()
-		{
-			return (::Google::Protobuf::FieldCodec_1<::CAGELADNAOL*>**)UnitySDK::FromName("", "MKMPGOFLAPA")->GetStaticField(0x5BF50);
-		}
-
+		::System::UInt32 PLKGEBACJMA; // 0x24
+		::System::UInt32 MGPCOLIAECE; // 0x28
+		::System::UInt32 NAEACGPKNNH; // 0x2C
 		static ::Google::Protobuf::MessageParser_1<::MKMPGOFLAPA*>** StaticGet_CHLCMCKIGKG()
 		{
-			return (::Google::Protobuf::MessageParser_1<::MKMPGOFLAPA*>**)UnitySDK::FromName("", "MKMPGOFLAPA")->GetStaticField(0x5BF58);
+			return (::Google::Protobuf::MessageParser_1<::MKMPGOFLAPA*>**)UnitySDK::FromName("", "MKMPGOFLAPA")->GetStaticField(0x3B0A0);
 		}
 
+		static ::Google::Protobuf::FieldCodec_1<::CAGELADNAOL*>** StaticGet_JIOPMDOLJGA()
+		{
+			return (::Google::Protobuf::FieldCodec_1<::CAGELADNAOL*>**)UnitySDK::FromName("", "MKMPGOFLAPA")->GetStaticField(0x3B0A8);
+		}
+
+		// static const ::System::Object KOAPPFHOOEJ; // 0x0
+		// static const ::System::Object PLDKENJLKME; // 0x0
+		// static const ::System::Object BOGFCKKNGJB; // 0x0
 		// static const ::System::Object OEAKKPCOOJF; // 0x0
 		// static const ::System::Object PADIHFGJFIP; // 0x0
-		// static const ::System::Object KOAPPFHOOEJ; // 0x0
-		// static const ::System::Object BOGFCKKNGJB; // 0x0
-		// static const ::System::Object PLDKENJLKME; // 0x0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_CTOR_OFFSET))(this);
@@ -94,6 +94,36 @@ inline static constexpr unsigned int MKMPGOFLAPA_TypeDefinitionIndex = 33321;
 			return ((::MKMPGOFLAPA*(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_CLONE_OFFSET))(this);
 		}
 
+		::System::Boolean KMGGNNGDLCO()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_KMGGNNGDLCO_OFFSET))(this);
+		}
+
+		::System::Void FMMFNNOAAEK(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_FMMFNNOAAEK_OFFSET))(this, a1);
+		}
+
+		::System::UInt32 OAPIGKOIMJL()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_OAPIGKOIMJL_OFFSET))(this);
+		}
+
+		::System::Void FAEKBILGPCO(::System::UInt32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_FAEKBILGPCO_OFFSET))(this, a1);
+		}
+
+		::System::UInt32 BIOOHPIHADO()
+		{
+			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_BIOOHPIHADO_OFFSET))(this);
+		}
+
+		::System::Void CLCNPIJOIBL(::System::UInt32 a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_CLCNPIJOIBL_OFFSET))(this, a1);
+		}
+
 		::System::UInt32 EEBLEFFIHBP()
 		{
 			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_EEBLEFFIHBP_OFFSET))(this);
@@ -107,36 +137,6 @@ inline static constexpr unsigned int MKMPGOFLAPA_TypeDefinitionIndex = 33321;
 		::Google::Protobuf::Collections::RepeatedField_1<::CAGELADNAOL*>* FLBBKCLCCNN()
 		{
 			return ((::Google::Protobuf::Collections::RepeatedField_1<::CAGELADNAOL*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_FLBBKCLCCNN_OFFSET))(this);
-		}
-
-		::System::Boolean KMGGNNGDLCO()
-		{
-			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_KMGGNNGDLCO_OFFSET))(this);
-		}
-
-		::System::Void FMMFNNOAAEK(::System::Boolean a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_FMMFNNOAAEK_OFFSET))(this, a1);
-		}
-
-		::System::UInt32 BIOOHPIHADO()
-		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_BIOOHPIHADO_OFFSET))(this);
-		}
-
-		::System::Void CLCNPIJOIBL(::System::UInt32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_CLCNPIJOIBL_OFFSET))(this, a1);
-		}
-
-		::System::UInt32 OAPIGKOIMJL()
-		{
-			return ((::System::UInt32(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_OAPIGKOIMJL_OFFSET))(this);
-		}
-
-		::System::Void FAEKBILGPCO(::System::UInt32 a1)
-		{
-			return ((::System::Void(*)(::PVOID, ::System::UInt32))((::PBYTE)hIl2Cpp + MKMPGOFLAPA_FAEKBILGPCO_OFFSET))(this, a1);
 		}
 
 		::System::Boolean Equals(::System::Object* a1)

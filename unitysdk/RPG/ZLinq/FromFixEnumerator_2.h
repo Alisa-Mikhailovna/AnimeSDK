@@ -4,7 +4,7 @@
 
 namespace RPG::ZLinq
 {
-	inline static constexpr unsigned int FromFixEnumerator_2_TypeDefinitionIndex = 10370;
+	inline static constexpr unsigned int FromFixEnumerator_2_TypeDefinitionIndex = 10661;
 
 	template <typename T1, typename T2>
 	struct alignas(8) FromFixEnumerator_2

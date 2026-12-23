@@ -4,7 +4,7 @@
 namespace System::Runtime::Remoting::Messaging { class IMessage; }
 namespace System::Runtime::Remoting::Messaging { class IMessageSink; }
 
-#define SYSTEM_RUNTIME_REMOTING_CHANNELS_ASYNCREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x1D456B50)
+#define SYSTEM_RUNTIME_REMOTING_CHANNELS_ASYNCREQUEST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E296200)
 
 namespace System::Runtime::Remoting::Channels
 {

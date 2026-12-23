@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtByIsSkillUsing; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BOEGLNNBNOC_CTOR_OFFSET UNITYSDK_OFFSET(0xC76F690)
-#define BOEGLNNBNOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC76F6C0)
+#define BOEGLNNBNOC_CTOR_OFFSET UNITYSDK_OFFSET(0xD13F090)
+#define BOEGLNNBNOC_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD13F0C0)
 
-inline static constexpr unsigned int BOEGLNNBNOC_TypeDefinitionIndex = 55089;
+inline static constexpr unsigned int BOEGLNNBNOC_TypeDefinitionIndex = 56218;
 
 	class BOEGLNNBNOC
 	{

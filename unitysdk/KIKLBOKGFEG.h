@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PropRuntimeReplaceArtPrefab; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KIKLBOKGFEG_CTOR_OFFSET UNITYSDK_OFFSET(0xBCC8B30)
-#define KIKLBOKGFEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCC8B60)
+#define KIKLBOKGFEG_CTOR_OFFSET UNITYSDK_OFFSET(0xC3BEAA0)
+#define KIKLBOKGFEG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3BEAD0)
 
-inline static constexpr unsigned int KIKLBOKGFEG_TypeDefinitionIndex = 59601;
+inline static constexpr unsigned int KIKLBOKGFEG_TypeDefinitionIndex = 60735;
 
 	class KIKLBOKGFEG
 	{

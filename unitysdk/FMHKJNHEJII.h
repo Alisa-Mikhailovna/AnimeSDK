@@ -9,24 +9,24 @@ class NGNJJJDFFKF;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FMHKJNHEJII_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x167C9600)
-#define FMHKJNHEJII_CTOR_OFFSET UNITYSDK_OFFSET(0x167CA1D0)
-#define FMHKJNHEJII_FCDOGEAHNFM_OFFSET UNITYSDK_OFFSET(0x167CA050)
-#define FMHKJNHEJII_HBDDPBAJJJI_OFFSET UNITYSDK_OFFSET(0x167CA150)
-#define FMHKJNHEJII_KHBMJJKJLGO_OFFSET UNITYSDK_OFFSET(0x167C9670)
-#define FMHKJNHEJII_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x167C9450)
-#define FMHKJNHEJII_NDPNAEDIBOC_OFFSET UNITYSDK_OFFSET(0x167C95C0)
+#define FMHKJNHEJII_ABKBOGIGAEH_OFFSET UNITYSDK_OFFSET(0x172BF960)
+#define FMHKJNHEJII_CTOR_OFFSET UNITYSDK_OFFSET(0x172C0530)
+#define FMHKJNHEJII_FCDOGEAHNFM_OFFSET UNITYSDK_OFFSET(0x172C03B0)
+#define FMHKJNHEJII_HBDDPBAJJJI_OFFSET UNITYSDK_OFFSET(0x172C04B0)
+#define FMHKJNHEJII_KHBMJJKJLGO_OFFSET UNITYSDK_OFFSET(0x172BF9D0)
+#define FMHKJNHEJII_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x172BF7B0)
+#define FMHKJNHEJII_NDPNAEDIBOC_OFFSET UNITYSDK_OFFSET(0x172BF920)
 
-inline static constexpr unsigned int FMHKJNHEJII_TypeDefinitionIndex = 50614;
+inline static constexpr unsigned int FMHKJNHEJII_TypeDefinitionIndex = 51471;
 
 	class FMHKJNHEJII : public ::System::Object
 	{
 	public:
-		::NGNJJJDFFKF* PKKKBFMCDBG; // 0x10
-		::Il2CppArray<::UnityEngine::Color32>* JHHALJMJCJB; // 0x18
-		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector4>* LBGOPGBNMEO; // 0x20
-		::System::Collections::Generic::List_1<::UnityEngine::Vector4>* DAGOGJIHEPF; // 0x28
-		::Il2CppArray<::UnityEngine::Color32>* CKJEOJCEHIC; // 0x30
+		::System::Collections::Generic::Dictionary_2<::System::Int32, ::UnityEngine::Vector4>* LBGOPGBNMEO; // 0x10
+		::System::Collections::Generic::List_1<::UnityEngine::Vector4>* DAGOGJIHEPF; // 0x18
+		::Il2CppArray<::UnityEngine::Color32>* CKJEOJCEHIC; // 0x20
+		::NGNJJJDFFKF* PKKKBFMCDBG; // 0x28
+		::Il2CppArray<::UnityEngine::Color32>* JHHALJMJCJB; // 0x30
 		::System::Boolean GIPHDPLKAIM; // 0x38
 		::System::Boolean BBJHDLLJBIL; // 0x39
 		::System::Void _ctor()

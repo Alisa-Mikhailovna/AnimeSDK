@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TrackPhotoShotTargetResult_TypeDefinitionIndex = 62300;
+	inline static constexpr unsigned int TrackPhotoShotTargetResult_TypeDefinitionIndex = 63461;
 
 	enum class TrackPhotoShotTargetResult : ::System::Int32
 	{

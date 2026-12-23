@@ -9,12 +9,12 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class VCameraNormalConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_VCAMERANORMALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE91DC0)
-#define RPG_GAMECORE_VCAMERANORMALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE8DC10)
+#define RPG_GAMECORE_VCAMERANORMALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD3BDF0)
+#define RPG_GAMECORE_VCAMERANORMALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD37B80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int VCameraNormalConfig_TypeDefinitionIndex = 16570;
+	inline static constexpr unsigned int VCameraNormalConfig_TypeDefinitionIndex = 17001;
 
 	class VCameraNormalConfig : public ::RPG::GameCore::JsonConfig
 	{

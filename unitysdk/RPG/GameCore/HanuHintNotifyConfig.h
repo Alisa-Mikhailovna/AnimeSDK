@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HanuHintNotifyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HANUHINTNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E968070)
-#define RPG_GAMECORE_HANUHINTNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E967FA0)
+#define RPG_GAMECORE_HANUHINTNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F841CA0)
+#define RPG_GAMECORE_HANUHINTNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F841BD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HanuHintNotifyConfig_TypeDefinitionIndex = 17135;
+	inline static constexpr unsigned int HanuHintNotifyConfig_TypeDefinitionIndex = 17750;
 
 	class HanuHintNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

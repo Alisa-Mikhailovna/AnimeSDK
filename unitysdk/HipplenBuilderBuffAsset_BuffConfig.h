@@ -6,9 +6,9 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HIPPLENBUILDERBUFFASSET_BUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D87620)
+#define HIPPLENBUILDERBUFFASSET_BUFFCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x178C99F0)
 
-inline static constexpr unsigned int HipplenBuilderBuffAsset_BuffConfig_TypeDefinitionIndex = 48256;
+inline static constexpr unsigned int HipplenBuilderBuffAsset_BuffConfig_TypeDefinitionIndex = 49102;
 
 	class HipplenBuilderBuffAsset_BuffConfig : public ::System::Object
 	{

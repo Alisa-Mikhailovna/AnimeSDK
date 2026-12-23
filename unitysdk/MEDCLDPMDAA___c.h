@@ -5,23 +5,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define MEDCLDPMDAA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC16DBB0)
-#define MEDCLDPMDAA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC16DBF0)
-#define MEDCLDPMDAA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC16DC00)
+#define MEDCLDPMDAA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8F00B0)
+#define MEDCLDPMDAA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F00F0)
+#define MEDCLDPMDAA___C___CTOR_B__0_0_OFFSET UNITYSDK_OFFSET(0xC8F0100)
 
-inline static constexpr unsigned int MEDCLDPMDAA___c_TypeDefinitionIndex = 75583;
+inline static constexpr unsigned int MEDCLDPMDAA___c_TypeDefinitionIndex = 76817;
 
 	class MEDCLDPMDAA___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::Boolean, ::System::String*>** StaticGet___9__0_0()
-		{
-			return (::System::Func_2<::System::Boolean, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71AF0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x71AF8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77CD0);
+		}
+
+		static ::System::Func_2<::System::Boolean, ::System::String*>** StaticGet___9__0_0()
+		{
+			return (::System::Func_2<::System::Boolean, ::System::String*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x77CD8);
 		}
 
 		static ::System::Void _cctor()

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_READONLYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x2042AE20)
+#define UNITYENGINE_FORMATS_ALEMBIC_IMPORTER_READONLYATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x21322380)
 
 namespace UnityEngine::Formats::Alembic::Importer
 {
-	inline static constexpr unsigned int ReadOnlyAttribute_TypeDefinitionIndex = 46917;
+	inline static constexpr unsigned int ReadOnlyAttribute_TypeDefinitionIndex = 47745;
 
 	class ReadOnlyAttribute : public ::UnityEngine::PropertyAttribute
 	{

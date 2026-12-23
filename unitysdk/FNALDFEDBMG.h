@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/NodeGraphDisplayType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define FNALDFEDBMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFE5B70)
+#define FNALDFEDBMG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE64E60)
 
-inline static constexpr unsigned int FNALDFEDBMG_TypeDefinitionIndex = 10829;
+inline static constexpr unsigned int FNALDFEDBMG_TypeDefinitionIndex = 11119;
 
 	class FNALDFEDBMG : public ::System::Attribute
 	{

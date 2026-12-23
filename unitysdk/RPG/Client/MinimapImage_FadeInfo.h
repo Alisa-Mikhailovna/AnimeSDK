@@ -4,7 +4,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MinimapImage_FadeInfo_TypeDefinitionIndex = 74653;
+	inline static constexpr unsigned int MinimapImage_FadeInfo_TypeDefinitionIndex = 75867;
 
 	struct alignas(4) MinimapImage_FadeInfo
 	{

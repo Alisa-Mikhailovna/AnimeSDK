@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define ICHCKGNHKPF_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
-#define ICHCKGNHKPF_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3055BE0)
+#define ICHCKGNHKPF_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define ICHCKGNHKPF_TOSTRING_OFFSET UNITYSDK_OFFSET(0x307F9C0)
 
-inline static constexpr unsigned int ICHCKGNHKPF_TypeDefinitionIndex = 69140;
+inline static constexpr unsigned int ICHCKGNHKPF_TypeDefinitionIndex = 70341;
 
 	struct alignas(4) ICHCKGNHKPF
 	{

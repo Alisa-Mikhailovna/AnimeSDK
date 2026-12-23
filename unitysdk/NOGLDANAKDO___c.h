@@ -4,18 +4,18 @@
 class NOGLDANAKDO;
 namespace System { class Object; }
 
-#define NOGLDANAKDO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F07E6E0)
-#define NOGLDANAKDO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F07E720)
-#define NOGLDANAKDO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F07E730)
+#define NOGLDANAKDO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF41D10)
+#define NOGLDANAKDO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF41D50)
+#define NOGLDANAKDO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FF41D60)
 
-inline static constexpr unsigned int NOGLDANAKDO___c_TypeDefinitionIndex = 30460;
+inline static constexpr unsigned int NOGLDANAKDO___c_TypeDefinitionIndex = 31218;
 
 	class NOGLDANAKDO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x726A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ED20);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionChapterType_TypeDefinitionIndex = 14310;
+	inline static constexpr unsigned int MissionChapterType_TypeDefinitionIndex = 14676;
 
 	enum class MissionChapterType : ::System::Int32
 	{

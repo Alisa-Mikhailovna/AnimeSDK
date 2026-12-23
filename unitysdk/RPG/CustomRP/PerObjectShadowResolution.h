@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int PerObjectShadowResolution_TypeDefinitionIndex = 38474;
+	inline static constexpr unsigned int PerObjectShadowResolution_TypeDefinitionIndex = 39134;
 
 	enum class PerObjectShadowResolution : ::System::Int32
 	{

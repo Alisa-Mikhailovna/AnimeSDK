@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define NOMOKAFFKFE_KGAFHLGGNHJ_OFFSET UNITYSDK_OFFSET(0x27710)
+#define NOMOKAFFKFE_KGAFHLGGNHJ_OFFSET UNITYSDK_OFFSET(0x2B960)
 
-inline static constexpr unsigned int NOMOKAFFKFE_TypeDefinitionIndex = 57447;
+inline static constexpr unsigned int NOMOKAFFKFE_TypeDefinitionIndex = 58579;
 
 	struct alignas(4) NOMOKAFFKFE
 	{

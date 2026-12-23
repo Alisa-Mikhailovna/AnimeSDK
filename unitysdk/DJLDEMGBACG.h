@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetFloorCustomFloatV2; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DJLDEMGBACG_CTOR_OFFSET UNITYSDK_OFFSET(0xFFBAF40)
-#define DJLDEMGBACG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFFBAF70)
+#define DJLDEMGBACG_CTOR_OFFSET UNITYSDK_OFFSET(0x11028900)
+#define DJLDEMGBACG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x11028930)
 
-inline static constexpr unsigned int DJLDEMGBACG_TypeDefinitionIndex = 54395;
+inline static constexpr unsigned int DJLDEMGBACG_TypeDefinitionIndex = 55524;
 
 	class DJLDEMGBACG
 	{

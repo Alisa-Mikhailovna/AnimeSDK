@@ -5,11 +5,11 @@ class NDPFOOJIAIJ;
 namespace RPG::Client { class GridFightTrait; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define MBHLMKKALIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC0C0EB0)
-#define MBHLMKKALIG_GDGIANNMOKP_OFFSET UNITYSDK_OFFSET(0xC0C14B0)
-#define MBHLMKKALIG_JODCDEFKKOM_OFFSET UNITYSDK_OFFSET(0xC0C0EC0)
+#define MBHLMKKALIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC883BE0)
+#define MBHLMKKALIG_GDGIANNMOKP_OFFSET UNITYSDK_OFFSET(0xC8841E0)
+#define MBHLMKKALIG_JODCDEFKKOM_OFFSET UNITYSDK_OFFSET(0xC883BF0)
 
-inline static constexpr unsigned int MBHLMKKALIG_TypeDefinitionIndex = 67354;
+inline static constexpr unsigned int MBHLMKKALIG_TypeDefinitionIndex = 68546;
 
 	class MBHLMKKALIG : public ::System::Object
 	{

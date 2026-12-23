@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define PACHHKCNDNG_AHMCGDLMMLM_OFFSET UNITYSDK_OFFSET(0xC8C7840)
-#define PACHHKCNDNG_JLPDLBCBJNN_OFFSET UNITYSDK_OFFSET(0xC8C79B0)
+#define PACHHKCNDNG_AHMCGDLMMLM_OFFSET UNITYSDK_OFFSET(0xD0D2EB0)
+#define PACHHKCNDNG_JLPDLBCBJNN_OFFSET UNITYSDK_OFFSET(0xD0D3020)
 
-inline static constexpr unsigned int PACHHKCNDNG_TypeDefinitionIndex = 53821;
+inline static constexpr unsigned int PACHHKCNDNG_TypeDefinitionIndex = 54949;
 
 	class PACHHKCNDNG : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvLogisticsRobotTriggerLoad; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AHDMCEKJBBN_CTOR_OFFSET UNITYSDK_OFFSET(0xF13BEB0)
-#define AHDMCEKJBBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF13BEE0)
+#define AHDMCEKJBBN_CTOR_OFFSET UNITYSDK_OFFSET(0xF583440)
+#define AHDMCEKJBBN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF583470)
 
-inline static constexpr unsigned int AHDMCEKJBBN_TypeDefinitionIndex = 53501;
+inline static constexpr unsigned int AHDMCEKJBBN_TypeDefinitionIndex = 54614;
 
 	class AHDMCEKJBBN
 	{

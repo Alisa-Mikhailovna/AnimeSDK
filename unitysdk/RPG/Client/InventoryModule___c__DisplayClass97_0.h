@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ConvertibleItemData; }
 
-#define RPG_CLIENT_INVENTORYMODULE___C__DISPLAYCLASS97_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDD9B600)
-#define RPG_CLIENT_INVENTORYMODULE___C__DISPLAYCLASS97_0__GETCONVERTIBLEITEMDATABYITEMSUBTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xDDA6FD0)
+#define RPG_CLIENT_INVENTORYMODULE___C__DISPLAYCLASS97_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7412A0)
+#define RPG_CLIENT_INVENTORYMODULE___C__DISPLAYCLASS97_0__GETCONVERTIBLEITEMDATABYITEMSUBTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xE74D370)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int InventoryModule___c__DisplayClass97_0_TypeDefinitionIndex = 67615;
+	inline static constexpr unsigned int InventoryModule___c__DisplayClass97_0_TypeDefinitionIndex = 68807;
 
 	class InventoryModule___c__DisplayClass97_0 : public ::System::Object
 	{

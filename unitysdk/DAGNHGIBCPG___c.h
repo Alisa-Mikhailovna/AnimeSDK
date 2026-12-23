@@ -4,18 +4,18 @@
 class DAGNHGIBCPG;
 namespace System { class Object; }
 
-#define DAGNHGIBCPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F42B4E0)
-#define DAGNHGIBCPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42B510)
-#define DAGNHGIBCPG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F42B520)
+#define DAGNHGIBCPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202F8F90)
+#define DAGNHGIBCPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202F8FC0)
+#define DAGNHGIBCPG___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x202F8FD0)
 
-inline static constexpr unsigned int DAGNHGIBCPG___c_TypeDefinitionIndex = 28429;
+inline static constexpr unsigned int DAGNHGIBCPG___c_TypeDefinitionIndex = 29147;
 
 	class DAGNHGIBCPG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F860);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xC7A0);
 		}
 
 		static ::System::Void _cctor()

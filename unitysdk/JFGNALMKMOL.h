@@ -6,24 +6,24 @@ namespace RPG::Client { class LuaUIController; }
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerFightFestLineupInMission; }
 
-#define JFGNALMKMOL_CTOR_OFFSET UNITYSDK_OFFSET(0xB995DD0)
-#define JFGNALMKMOL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xB995ED0)
-#define JFGNALMKMOL_JNIKOAEAEHB_OFFSET UNITYSDK_OFFSET(0xB996440)
-#define JFGNALMKMOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB996030)
-#define JFGNALMKMOL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xB996290)
-#define JFGNALMKMOL_TICK_OFFSET UNITYSDK_OFFSET(0xB996370)
+#define JFGNALMKMOL_CTOR_OFFSET UNITYSDK_OFFSET(0xC079B80)
+#define JFGNALMKMOL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC079C80)
+#define JFGNALMKMOL_JNIKOAEAEHB_OFFSET UNITYSDK_OFFSET(0xC07A1F0)
+#define JFGNALMKMOL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC079DE0)
+#define JFGNALMKMOL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC07A040)
+#define JFGNALMKMOL_TICK_OFFSET UNITYSDK_OFFSET(0xC07A120)
 
-inline static constexpr unsigned int JFGNALMKMOL_TypeDefinitionIndex = 60054;
+inline static constexpr unsigned int JFGNALMKMOL_TypeDefinitionIndex = 61190;
 
 	class JFGNALMKMOL : public ::GELIALJDFBL
 	{
 	public:
-		::KFELGAIGHAP* JKDMEHBMIPO; // 0x18
-		::RPG::GameCore::TriggerFightFestLineupInMission* OFKGLJOAMLD; // 0x20
-		::KFELGAIGHAP* IKNPCLDDCDI; // 0x28
-		::KFELGAIGHAP* IFHIKLDHEKK; // 0x30
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x38
-		::RPG::Client::LuaUIController* OGOFNHAGOPO; // 0x40
+		::KFELGAIGHAP* IFHIKLDHEKK; // 0x18
+		::RPG::Client::LuaUIController* OGOFNHAGOPO; // 0x20
+		::KFELGAIGHAP* JKDMEHBMIPO; // 0x28
+		::KFELGAIGHAP* IKNPCLDDCDI; // 0x30
+		::RPG::GameCore::TriggerFightFestLineupInMission* OFKGLJOAMLD; // 0x38
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x40
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerFightFestLineupInMission* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerFightFestLineupInMission*))((::PBYTE)hIl2Cpp + JFGNALMKMOL_CTOR_OFFSET))(this, a1, a2);

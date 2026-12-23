@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HKOJMGEMDNN_CTOR_OFFSET UNITYSDK_OFFSET(0x16CA9260)
+#define HKOJMGEMDNN_CTOR_OFFSET UNITYSDK_OFFSET(0x178264C0)
 
-inline static constexpr unsigned int HKOJMGEMDNN_TypeDefinitionIndex = 57286;
+inline static constexpr unsigned int HKOJMGEMDNN_TypeDefinitionIndex = 58416;
 
 	class HKOJMGEMDNN : public ::System::Object
 	{

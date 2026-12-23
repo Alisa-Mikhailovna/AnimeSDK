@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetRogueTournFloorType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GKLKBLAJCOB_CTOR_OFFSET UNITYSDK_OFFSET(0x169DE480)
-#define GKLKBLAJCOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169DE4B0)
+#define GKLKBLAJCOB_CTOR_OFFSET UNITYSDK_OFFSET(0x1753FC70)
+#define GKLKBLAJCOB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1753FCA0)
 
-inline static constexpr unsigned int GKLKBLAJCOB_TypeDefinitionIndex = 56663;
+inline static constexpr unsigned int GKLKBLAJCOB_TypeDefinitionIndex = 57792;
 
 	class GKLKBLAJCOB
 	{

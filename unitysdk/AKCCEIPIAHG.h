@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class ColliderConfig; }
 namespace UnityEngine { class Collider; }
 
-#define AKCCEIPIAHG_ELDFJHFKAFP_OFFSET UNITYSDK_OFFSET(0x12DB1660)
-#define AKCCEIPIAHG_IMOKMCCOCEP_OFFSET UNITYSDK_OFFSET(0x12DB1420)
+#define AKCCEIPIAHG_ELDFJHFKAFP_OFFSET UNITYSDK_OFFSET(0x16D21460)
+#define AKCCEIPIAHG_IMOKMCCOCEP_OFFSET UNITYSDK_OFFSET(0x16D21220)
 
-inline static constexpr unsigned int AKCCEIPIAHG_TypeDefinitionIndex = 58421;
+inline static constexpr unsigned int AKCCEIPIAHG_TypeDefinitionIndex = 59552;
 
 	class AKCCEIPIAHG : public ::System::Object
 	{

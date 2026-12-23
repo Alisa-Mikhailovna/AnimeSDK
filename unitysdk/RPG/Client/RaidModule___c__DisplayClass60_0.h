@@ -5,12 +5,12 @@
 namespace RPG::Client { class RaidModule; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS60_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE8B5130)
-#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS60_0__STARTRAID_B__0_OFFSET UNITYSDK_OFFSET(0xE8B5140)
+#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS60_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF2661E0)
+#define RPG_CLIENT_RAIDMODULE___C__DISPLAYCLASS60_0__STARTRAID_B__0_OFFSET UNITYSDK_OFFSET(0xF26B5A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RaidModule___c__DisplayClass60_0_TypeDefinitionIndex = 68711;
+	inline static constexpr unsigned int RaidModule___c__DisplayClass60_0_TypeDefinitionIndex = 69912;
 
 	class RaidModule___c__DisplayClass60_0 : public ::System::Object
 	{
@@ -18,10 +18,10 @@ namespace RPG::Client
 		::System::Collections::Generic::List_1<::System::UInt32>* avatarIDList; // 0x10
 		::RPG::Client::RaidModule* __4__this; // 0x18
 		::System::UInt32 propEntityID; // 0x20
-		::System::Boolean useSave; // 0x24
-		::System::Byte _padding0[0x3];
+		::System::UInt32 worldLevel; // 0x24
 		::RPG::GameCore::RaidConfigType raidType; // 0x28
-		::System::UInt32 worldLevel; // 0x2C
+		::System::Boolean useSave; // 0x2C
+		::System::Byte _padding0[0x3];
 		::System::UInt32 raidID; // 0x30
 		::System::Void _ctor()
 		{

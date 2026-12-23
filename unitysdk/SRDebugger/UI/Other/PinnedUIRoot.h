@@ -9,11 +9,11 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class RectTransform; }
 namespace UnityEngine::UI { class VerticalLayoutGroup; }
 
-#define SRDEBUGGER_UI_OTHER_PINNEDUIROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x20013690)
+#define SRDEBUGGER_UI_OTHER_PINNEDUIROOT_CTOR_OFFSET UNITYSDK_OFFSET(0x20F0ECA0)
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int PinnedUIRoot_TypeDefinitionIndex = 38938;
+	inline static constexpr unsigned int PinnedUIRoot_TypeDefinitionIndex = 39597;
 
 	class PinnedUIRoot : public ::SRF::SRMonoBehaviourEx
 	{

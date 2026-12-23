@@ -6,19 +6,19 @@
 class LEEEMFAEDLN;
 namespace System { class String; }
 
-#define IJMOLBPFENE_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0x17441AD0)
-#define IJMOLBPFENE_CTOR_OFFSET UNITYSDK_OFFSET(0x174419D0)
-#define IJMOLBPFENE_EIPJNDDBOGL_OFFSET UNITYSDK_OFFSET(0x17441BE0)
-#define IJMOLBPFENE_OOPJCBAIKMA_OFFSET UNITYSDK_OFFSET(0x17441CB0)
+#define IJMOLBPFENE_AKJABINEGDJ_OFFSET UNITYSDK_OFFSET(0xBE0E490)
+#define IJMOLBPFENE_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0E390)
+#define IJMOLBPFENE_EIPJNDDBOGL_OFFSET UNITYSDK_OFFSET(0xBE0E5A0)
+#define IJMOLBPFENE_OOPJCBAIKMA_OFFSET UNITYSDK_OFFSET(0xBE0E670)
 
-inline static constexpr unsigned int IJMOLBPFENE_TypeDefinitionIndex = 83428;
+inline static constexpr unsigned int IJMOLBPFENE_TypeDefinitionIndex = 85355;
 
 	class IJMOLBPFENE : public ::System::Object
 	{
 	public:
 		::System::String* LDNLKDCNEBJ; // 0x10
-		::UnityEngine::Vector3 ILKFLOGDICE; // 0x18
-		::System::Single HBDJCFFDGDD; // 0x24
+		::System::Single HBDJCFFDGDD; // 0x18
+		::UnityEngine::Vector3 ILKFLOGDICE; // 0x1C
 		::System::Void _ctor(::UnityEngine::Vector3 a1, ::System::Single a2, ::System::String* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::UnityEngine::Vector3, ::System::Single, ::System::String*))((::PBYTE)hIl2Cpp + IJMOLBPFENE_CTOR_OFFSET))(this, a1, a2, a3);

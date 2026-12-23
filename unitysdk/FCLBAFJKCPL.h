@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FCLBAFJKCPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D794960)
+#define FCLBAFJKCPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5D7960)
 
-inline static constexpr unsigned int FCLBAFJKCPL_TypeDefinitionIndex = 37366;
+inline static constexpr unsigned int FCLBAFJKCPL_TypeDefinitionIndex = 38026;
 
 	class FCLBAFJKCPL : public ::System::Object
 	{

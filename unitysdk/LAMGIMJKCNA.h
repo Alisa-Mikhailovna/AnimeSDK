@@ -3,7 +3,7 @@
 #include "unitysdk/Dest/Math/IntersectionTypes.h"
 #include "unitysdk/RPG/MVector2.h"
 
-inline static constexpr unsigned int LAMGIMJKCNA_TypeDefinitionIndex = 6227;
+inline static constexpr unsigned int LAMGIMJKCNA_TypeDefinitionIndex = 6240;
 
 	struct alignas(4) LAMGIMJKCNA
 	{

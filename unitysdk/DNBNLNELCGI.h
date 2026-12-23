@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvLerpGatheredSpeedToZero; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNBNLNELCGI_CTOR_OFFSET UNITYSDK_OFFSET(0x126D1E10)
-#define DNBNLNELCGI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x126D1E40)
+#define DNBNLNELCGI_CTOR_OFFSET UNITYSDK_OFFSET(0x137E3CD0)
+#define DNBNLNELCGI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x137E3D00)
 
-inline static constexpr unsigned int DNBNLNELCGI_TypeDefinitionIndex = 59115;
+inline static constexpr unsigned int DNBNLNELCGI_TypeDefinitionIndex = 60247;
 
 	class DNBNLNELCGI
 	{

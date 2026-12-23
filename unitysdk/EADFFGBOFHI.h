@@ -8,28 +8,28 @@
 namespace UnityEngine { class AnimationCurve; }
 namespace UnityEngine { class Texture; }
 
-#define EADFFGBOFHI_CTOR_OFFSET UNITYSDK_OFFSET(0x13461EF0)
-#define EADFFGBOFHI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x13461F60)
-#define EADFFGBOFHI_MFCOINKALKA_OFFSET UNITYSDK_OFFSET(0x13461F10)
+#define EADFFGBOFHI_CTOR_OFFSET UNITYSDK_OFFSET(0x14AFBBB0)
+#define EADFFGBOFHI_HADOHLNHHGB_OFFSET UNITYSDK_OFFSET(0x14AFBC20)
+#define EADFFGBOFHI_MFCOINKALKA_OFFSET UNITYSDK_OFFSET(0x14AFBBD0)
 
-inline static constexpr unsigned int EADFFGBOFHI_TypeDefinitionIndex = 72124;
+inline static constexpr unsigned int EADFFGBOFHI_TypeDefinitionIndex = 73337;
 
 	class EADFFGBOFHI : public ::BEAIJJCDJHO
 	{
 	public:
-		::UnityEngine::Texture* LHBMPPDMFKC; // 0x20
-		::UnityEngine::AnimationCurve* NLIFDJHPHLP; // 0x28
-		::System::Single HKHPEFCDPGP; // 0x30
-		::System::Single FEKBJFJOCLF; // 0x34
-		::System::Single GKBAJIBGNPK; // 0x38
-		::System::Single CCAOGMEFNLB; // 0x3C
-		::System::Single CAFPEJDDMNC; // 0x40
-		::RPG::CustomRP::ColorGradingGradual EJLHCINGODM; // 0x44
-		::System::Single ALJFIPDOIIB; // 0x48
-		::System::Single FABKKJMEAPO; // 0x4C
-		::System::Single EJOCALJIDPB; // 0x50
-		::System::Single BJKPDKKNIOJ; // 0x54
-		::System::Single CNBDOCBLIDP; // 0x58
+		::UnityEngine::AnimationCurve* NLIFDJHPHLP; // 0x20
+		::UnityEngine::Texture* LHBMPPDMFKC; // 0x28
+		::System::Single CCAOGMEFNLB; // 0x30
+		::System::Single FABKKJMEAPO; // 0x34
+		::System::Single BJKPDKKNIOJ; // 0x38
+		::System::Single EJOCALJIDPB; // 0x3C
+		::System::Single ALJFIPDOIIB; // 0x40
+		::System::Single CAFPEJDDMNC; // 0x44
+		::System::Single FEKBJFJOCLF; // 0x48
+		::RPG::CustomRP::ColorGradingGradual EJLHCINGODM; // 0x4C
+		::System::Single CNBDOCBLIDP; // 0x50
+		::System::Single HKHPEFCDPGP; // 0x54
+		::System::Single GKBAJIBGNPK; // 0x58
 		::System::Void _ctor(::RPG::GameCore::PPEffectFilterPriorityGroup a1, ::RPG::GameCore::PPEffectFilterPriority a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::PPEffectFilterPriorityGroup, ::RPG::GameCore::PPEffectFilterPriority))((::PBYTE)hIl2Cpp + EADFFGBOFHI_CTOR_OFFSET))(this, a1, a2);

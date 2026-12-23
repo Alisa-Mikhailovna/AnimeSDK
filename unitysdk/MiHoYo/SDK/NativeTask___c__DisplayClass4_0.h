@@ -5,19 +5,19 @@ namespace MiHoYo::SDK { class NativeTask; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_NATIVETASK___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D02DC20)
-#define MIHOYO_SDK_NATIVETASK___C__DISPLAYCLASS4_0__NATIVEINVOKE_B__0_OFFSET UNITYSDK_OFFSET(0x1D02E000)
+#define MIHOYO_SDK_NATIVETASK___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE68950)
+#define MIHOYO_SDK_NATIVETASK___C__DISPLAYCLASS4_0__NATIVEINVOKE_B__0_OFFSET UNITYSDK_OFFSET(0x1DE68D30)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NativeTask___c__DisplayClass4_0_TypeDefinitionIndex = 7998;
+	inline static constexpr unsigned int NativeTask___c__DisplayClass4_0_TypeDefinitionIndex = 8041;
 
 	class NativeTask___c__DisplayClass4_0 : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::String*>* callback; // 0x10
+		::MiHoYo::SDK::NativeTask* __4__this; // 0x10
 		::System::String* funcName; // 0x18
-		::MiHoYo::SDK::NativeTask* __4__this; // 0x20
+		::System::Action_1<::System::String*>* callback; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MIHOYO_SDK_NATIVETASK___C__DISPLAYCLASS4_0_CTOR_OFFSET))(this);

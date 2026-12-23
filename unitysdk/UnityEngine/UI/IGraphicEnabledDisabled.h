@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int IGraphicEnabledDisabled_TypeDefinitionIndex = 6735;
+	inline static constexpr unsigned int IGraphicEnabledDisabled_TypeDefinitionIndex = 6748;
 
 	class IGraphicEnabledDisabled
 	{

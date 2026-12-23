@@ -4,9 +4,9 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PENOBFOHNMM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBAA8C0)
+#define PENOBFOHNMM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA04950)
 
-inline static constexpr unsigned int PENOBFOHNMM_TypeDefinitionIndex = 43952;
+inline static constexpr unsigned int PENOBFOHNMM_TypeDefinitionIndex = 44610;
 
 	class PENOBFOHNMM : public ::System::Object
 	{

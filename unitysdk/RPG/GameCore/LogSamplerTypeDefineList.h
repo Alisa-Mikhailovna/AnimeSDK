@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LogSamplerTypeDefine; }
 namespace RPG::GameCore { class LogSamplerTypeDefineList; }
 
-#define RPG_GAMECORE_LOGSAMPLERTYPEDEFINELIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA36820)
-#define RPG_GAMECORE_LOGSAMPLERTYPEDEFINELIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA36730)
+#define RPG_GAMECORE_LOGSAMPLERTYPEDEFINELIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E0D30)
+#define RPG_GAMECORE_LOGSAMPLERTYPEDEFINELIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E0C40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LogSamplerTypeDefineList_TypeDefinitionIndex = 18323;
+	inline static constexpr unsigned int LogSamplerTypeDefineList_TypeDefinitionIndex = 18943;
 
 	class LogSamplerTypeDefineList : public ::RPG::GameCore::JsonConfig
 	{

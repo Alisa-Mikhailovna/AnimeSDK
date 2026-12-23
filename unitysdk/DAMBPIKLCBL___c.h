@@ -4,18 +4,18 @@
 class DAMBPIKLCBL;
 namespace System { class Object; }
 
-#define DAMBPIKLCBL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F42CF30)
-#define DAMBPIKLCBL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F42CF70)
-#define DAMBPIKLCBL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F42CF80)
+#define DAMBPIKLCBL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202FA9E0)
+#define DAMBPIKLCBL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202FAA20)
+#define DAMBPIKLCBL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x202FAA30)
 
-inline static constexpr unsigned int DAMBPIKLCBL___c_TypeDefinitionIndex = 29584;
+inline static constexpr unsigned int DAMBPIKLCBL___c_TypeDefinitionIndex = 30344;
 
 	class DAMBPIKLCBL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F990);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xCBA0);
 		}
 
 		static ::System::Void _cctor()

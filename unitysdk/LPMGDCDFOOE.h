@@ -5,18 +5,18 @@ class FCOEMCEDLNL;
 class LPMGDCDFOOE;
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define LPMGDCDFOOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E32B4E0)
-#define LPMGDCDFOOE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E32B4F0)
-#define LPMGDCDFOOE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E32B4B0)
+#define LPMGDCDFOOE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1BCA40)
+#define LPMGDCDFOOE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F1BCA50)
+#define LPMGDCDFOOE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1BCA10)
 
-inline static constexpr unsigned int LPMGDCDFOOE_TypeDefinitionIndex = 22904;
+inline static constexpr unsigned int LPMGDCDFOOE_TypeDefinitionIndex = 23552;
 
 	class LPMGDCDFOOE : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::TargetEvaluator* KNDOLFNGPIJ; // 0x18
-		::System::Boolean PGLPJMGJNMO; // 0x20
-		::System::Boolean ICHFIJBCNKB; // 0x21
+		::System::Boolean ICHFIJBCNKB; // 0x20
+		::System::Boolean PGLPJMGJNMO; // 0x21
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LPMGDCDFOOE_CTOR_OFFSET))(this);

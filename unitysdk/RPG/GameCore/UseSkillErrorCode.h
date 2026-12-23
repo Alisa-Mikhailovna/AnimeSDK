@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UseSkillErrorCode_TypeDefinitionIndex = 25233;
+	inline static constexpr unsigned int UseSkillErrorCode_TypeDefinitionIndex = 25890;
 
 	enum class UseSkillErrorCode : ::System::Int32
 	{

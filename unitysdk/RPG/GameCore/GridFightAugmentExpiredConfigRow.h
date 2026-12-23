@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightAugmentExpiredConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTAUGMENTEXPIREDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E930090)
-#define RPG_GAMECORE_GRIDFIGHTAUGMENTEXPIREDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E92FF20)
+#define RPG_GAMECORE_GRIDFIGHTAUGMENTEXPIREDCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C02A0)
+#define RPG_GAMECORE_GRIDFIGHTAUGMENTEXPIREDCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C0130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightAugmentExpiredConfigRow_TypeDefinitionIndex = 13481;
+	inline static constexpr unsigned int GridFightAugmentExpiredConfigRow_TypeDefinitionIndex = 13847;
 
 	class GridFightAugmentExpiredConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 AugmentID; // 0x10
+		::System::UInt32 SubSeasonID; // 0x10
 		::System::UInt32 SeasonID; // 0x14
-		::System::UInt32 SubSeasonID; // 0x18
+		::System::UInt32 AugmentID; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTAUGMENTEXPIREDCONFIGROW_CTOR_OFFSET))(this);

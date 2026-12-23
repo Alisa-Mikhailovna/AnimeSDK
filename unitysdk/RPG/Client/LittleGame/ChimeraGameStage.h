@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int ChimeraGameStage_TypeDefinitionIndex = 42964;
+	inline static constexpr unsigned int ChimeraGameStage_TypeDefinitionIndex = 43610;
 
 	enum class ChimeraGameStage : ::System::Int32
 	{

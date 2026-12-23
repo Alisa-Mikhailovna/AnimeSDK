@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LightConeCustomPositionsConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_LIGHTCONECUSTOMPOSITIONSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA10E30)
-#define RPG_GAMECORE_LIGHTCONECUSTOMPOSITIONSCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA10D30)
+#define RPG_GAMECORE_LIGHTCONECUSTOMPOSITIONSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BA660)
+#define RPG_GAMECORE_LIGHTCONECUSTOMPOSITIONSCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8BA560)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LightConeCustomPositionsConfig_TypeDefinitionIndex = 17660;
+	inline static constexpr unsigned int LightConeCustomPositionsConfig_TypeDefinitionIndex = 18280;
 
 	class LightConeCustomPositionsConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 class NNMNLEFGMOC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FOCKHIEMMPF_CTOR_OFFSET UNITYSDK_OFFSET(0x16813240)
-#define FOCKHIEMMPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16813270)
+#define FOCKHIEMMPF_CTOR_OFFSET UNITYSDK_OFFSET(0x1730F1C0)
+#define FOCKHIEMMPF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1730F1F0)
 
-inline static constexpr unsigned int FOCKHIEMMPF_TypeDefinitionIndex = 56232;
+inline static constexpr unsigned int FOCKHIEMMPF_TypeDefinitionIndex = 57361;
 
 	class FOCKHIEMMPF
 	{

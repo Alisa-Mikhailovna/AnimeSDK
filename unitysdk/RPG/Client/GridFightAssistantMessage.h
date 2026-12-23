@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_GRIDFIGHTASSISTANTMESSAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xDA60250)
+#define RPG_CLIENT_GRIDFIGHTASSISTANTMESSAGE_CTOR_OFFSET UNITYSDK_OFFSET(0xE3EB1A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightAssistantMessage_TypeDefinitionIndex = 65814;
+	inline static constexpr unsigned int GridFightAssistantMessage_TypeDefinitionIndex = 67002;
 
 	class GridFightAssistantMessage : public ::System::Object
 	{

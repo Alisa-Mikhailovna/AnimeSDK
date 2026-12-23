@@ -5,11 +5,11 @@ class NNOEKGEAEOG;
 namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightItemFrameInfo; }
 
-#define NNOEKGEAEOG_ABGHHBNCNLL_OFFSET UNITYSDK_OFFSET(0xC5C38E0)
-#define NNOEKGEAEOG_CCTOR_OFFSET UNITYSDK_OFFSET(0xC5C3930)
-#define NNOEKGEAEOG_CTOR_OFFSET UNITYSDK_OFFSET(0xC5C38D0)
+#define NNOEKGEAEOG_ABGHHBNCNLL_OFFSET UNITYSDK_OFFSET(0xCD7F7E0)
+#define NNOEKGEAEOG_CCTOR_OFFSET UNITYSDK_OFFSET(0xCD7F830)
+#define NNOEKGEAEOG_CTOR_OFFSET UNITYSDK_OFFSET(0xCD7F7D0)
 
-inline static constexpr unsigned int NNOEKGEAEOG_TypeDefinitionIndex = 66547;
+inline static constexpr unsigned int NNOEKGEAEOG_TypeDefinitionIndex = 67739;
 
 	class NNOEKGEAEOG : public ::System::Object
 	{
@@ -17,7 +17,7 @@ inline static constexpr unsigned int NNOEKGEAEOG_TypeDefinitionIndex = 66547;
 		::RPG::Client::GridFightItemFrameInfo* MBLBEDPLDFL; // 0x10
 		static ::NNOEKGEAEOG** StaticGet_HAHAHMDEPLC()
 		{
-			return (::NNOEKGEAEOG**)UnitySDK::FromName("", "NNOEKGEAEOG")->GetStaticField(0x11CD0);
+			return (::NNOEKGEAEOG**)UnitySDK::FromName("", "NNOEKGEAEOG")->GetStaticField(0x20040);
 		}
 
 		::System::Void _ctor(::RPG::Client::GridFightItemFrameInfo* a1)

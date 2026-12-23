@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetLockStance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JHHOMJOLDNO_CTOR_OFFSET UNITYSDK_OFFSET(0xB9D3B80)
-#define JHHOMJOLDNO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9D3BB0)
+#define JHHOMJOLDNO_CTOR_OFFSET UNITYSDK_OFFSET(0xC0BAB90)
+#define JHHOMJOLDNO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0BABC0)
 
-inline static constexpr unsigned int JHHOMJOLDNO_TypeDefinitionIndex = 56330;
+inline static constexpr unsigned int JHHOMJOLDNO_TypeDefinitionIndex = 57459;
 
 	class JHHOMJOLDNO
 	{

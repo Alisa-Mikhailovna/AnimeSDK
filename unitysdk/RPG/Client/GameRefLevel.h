@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GameRefLevel_TypeDefinitionIndex = 66297;
+	inline static constexpr unsigned int GameRefLevel_TypeDefinitionIndex = 67485;
 
 	enum class GameRefLevel : ::System::Int32
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define LKIGGCKOJGN_INBMMHFFHEC_OFFSET UNITYSDK_OFFSET(0xBFED910)
+#define LKIGGCKOJGN_INBMMHFFHEC_OFFSET UNITYSDK_OFFSET(0xC7513E0)
 
-inline static constexpr unsigned int LKIGGCKOJGN_TypeDefinitionIndex = 61399;
+inline static constexpr unsigned int LKIGGCKOJGN_TypeDefinitionIndex = 62553;
 
 	class LKIGGCKOJGN : public ::System::Object
 	{

@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AddStreamingSource; }
 namespace RPG::GameCore { class StoryAdditionStreamingCenter; }
 
-#define RPG_GAMECORE_ADDSTREAMINGSOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E59BA30)
-#define RPG_GAMECORE_ADDSTREAMINGSOURCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E59BA40)
-#define RPG_GAMECORE_ADDSTREAMINGSOURCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E59BA00)
+#define RPG_GAMECORE_ADDSTREAMINGSOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4364E0)
+#define RPG_GAMECORE_ADDSTREAMINGSOURCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F4364F0)
+#define RPG_GAMECORE_ADDSTREAMINGSOURCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4364B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AddStreamingSource_TypeDefinitionIndex = 21584;
+	inline static constexpr unsigned int AddStreamingSource_TypeDefinitionIndex = 22231;
 
 	class AddStreamingSource : public ::RPG::GameCore::TaskConfig
 	{

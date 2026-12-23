@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/ChimeraSettleCommandBase.h"
 
-#define RPG_CLIENT_CHIMERASETTLETOARRANGEMENTCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xD4BD560)
-#define RPG_CLIENT_CHIMERASETTLETOARRANGEMENTCOMMAND__EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0xD4C0660)
+#define RPG_CLIENT_CHIMERASETTLETOARRANGEMENTCOMMAND_CTOR_OFFSET UNITYSDK_OFFSET(0xDDF6840)
+#define RPG_CLIENT_CHIMERASETTLETOARRANGEMENTCOMMAND__EXECUTEIMPL_OFFSET UNITYSDK_OFFSET(0xDDFA600)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChimeraSettleToArrangementCommand_TypeDefinitionIndex = 64898;
+	inline static constexpr unsigned int ChimeraSettleToArrangementCommand_TypeDefinitionIndex = 66082;
 
 	class ChimeraSettleToArrangementCommand : public ::RPG::Client::ChimeraSettleCommandBase
 	{

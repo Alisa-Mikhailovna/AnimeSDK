@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define KNBLHLMJDOF_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E2A9E00)
-#define KNBLHLMJDOF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E2AA3D0)
-#define KNBLHLMJDOF_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E2A9F70)
-#define KNBLHLMJDOF_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E2A9870)
-#define KNBLHLMJDOF_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E2A9B00)
-#define KNBLHLMJDOF_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E2AA010)
-#define KNBLHLMJDOF_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E2AA060)
-#define KNBLHLMJDOF_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E2A9E40)
-#define KNBLHLMJDOF_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E2A9AA0)
-#define KNBLHLMJDOF_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E2A9C70)
-#define KNBLHLMJDOF_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E2A9ED0)
-#define KNBLHLMJDOF_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E2A97F0)
+#define KNBLHLMJDOF_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F13A030)
+#define KNBLHLMJDOF_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F13A600)
+#define KNBLHLMJDOF_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F13A1A0)
+#define KNBLHLMJDOF_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F139AA0)
+#define KNBLHLMJDOF_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F139D30)
+#define KNBLHLMJDOF_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F13A240)
+#define KNBLHLMJDOF_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F13A290)
+#define KNBLHLMJDOF_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F13A070)
+#define KNBLHLMJDOF_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F139CD0)
+#define KNBLHLMJDOF_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F139EA0)
+#define KNBLHLMJDOF_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F13A100)
+#define KNBLHLMJDOF_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F139A20)
 
-inline static constexpr unsigned int KNBLHLMJDOF_TypeDefinitionIndex = 13284;
+inline static constexpr unsigned int KNBLHLMJDOF_TypeDefinitionIndex = 13650;
 
 	class KNBLHLMJDOF : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
-		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0x30490);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::DrinkMakerCheersCommentRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::DrinkMakerCheersCommentRow*>**)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0x30498);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::DrinkMakerCheersCommentRow*>**)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0x3C150);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0x304A0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0x3C158);
+		}
+
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		{
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0x3C160);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0xA300);
+			return (::System::Boolean*)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0xE090);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0xA301);
+			return (::System::Byte*)UnitySDK::FromName("", "KNBLHLMJDOF")->GetStaticField(0xE091);
 		}
 
 		static ::System::Void _cctor()

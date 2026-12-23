@@ -4,12 +4,12 @@
 namespace RPG::Client { class CustomTransitionFadeOut; }
 namespace System { class String; }
 
-#define RPG_CLIENT_RPGFADEANIMATION___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE8831A0)
-#define RPG_CLIENT_RPGFADEANIMATION___C__DISPLAYCLASS4_0__GETANIMTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xE8832F0)
+#define RPG_CLIENT_RPGFADEANIMATION___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF238E40)
+#define RPG_CLIENT_RPGFADEANIMATION___C__DISPLAYCLASS4_0__GETANIMTYPE_B__0_OFFSET UNITYSDK_OFFSET(0xF238F90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGFadeAnimation___c__DisplayClass4_0_TypeDefinitionIndex = 74908;
+	inline static constexpr unsigned int RPGFadeAnimation___c__DisplayClass4_0_TypeDefinitionIndex = 76134;
 
 	class RPGFadeAnimation___c__DisplayClass4_0 : public ::System::Object
 	{

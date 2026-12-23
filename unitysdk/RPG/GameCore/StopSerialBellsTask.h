@@ -4,21 +4,21 @@
 namespace RPG::GameCore { class StopSerialBells; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define RPG_GAMECORE_STOPSERIALBELLSTASK_CTOR_OFFSET UNITYSDK_OFFSET(0xF27E7C0)
-#define RPG_GAMECORE_STOPSERIALBELLSTASK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF27E7D0)
-#define RPG_GAMECORE_STOPSERIALBELLSTASK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF27E810)
-#define RPG_GAMECORE_STOPSERIALBELLSTASK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF27E870)
-#define RPG_GAMECORE_STOPSERIALBELLSTASK_TICK_OFFSET UNITYSDK_OFFSET(0xF27E8C0)
+#define RPG_GAMECORE_STOPSERIALBELLSTASK_CTOR_OFFSET UNITYSDK_OFFSET(0xFC45140)
+#define RPG_GAMECORE_STOPSERIALBELLSTASK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFC45150)
+#define RPG_GAMECORE_STOPSERIALBELLSTASK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFC45190)
+#define RPG_GAMECORE_STOPSERIALBELLSTASK_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xFC451F0)
+#define RPG_GAMECORE_STOPSERIALBELLSTASK_TICK_OFFSET UNITYSDK_OFFSET(0xFC45240)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StopSerialBellsTask_TypeDefinitionIndex = 60004;
+	inline static constexpr unsigned int StopSerialBellsTask_TypeDefinitionIndex = 61140;
 
 	class StopSerialBellsTask : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::StopSerialBells* _ConfigRef; // 0x18
-		::RPG::GameCore::TaskContext* _TaskContext; // 0x20
+		::RPG::GameCore::TaskContext* _TaskContext; // 0x18
+		::RPG::GameCore::StopSerialBells* _ConfigRef; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::StopSerialBells* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::StopSerialBells*))((::PBYTE)hIl2Cpp + RPG_GAMECORE_STOPSERIALBELLSTASK_CTOR_OFFSET))(this, a1, a2);

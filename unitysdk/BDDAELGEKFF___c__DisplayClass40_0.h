@@ -4,10 +4,10 @@
 class ODGPPIHLOFF;
 namespace RPG { template <typename T> class PoolList_1; }
 
-#define BDDAELGEKFF___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0x170B76B0)
-#define BDDAELGEKFF___C__DISPLAYCLASS40_0__SUBMITSTACK_B__0_OFFSET UNITYSDK_OFFSET(0x170B8C70)
+#define BDDAELGEKFF___C__DISPLAYCLASS40_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBB21BF0)
+#define BDDAELGEKFF___C__DISPLAYCLASS40_0__SUBMITSTACK_B__0_OFFSET UNITYSDK_OFFSET(0xBB231B0)
 
-inline static constexpr unsigned int BDDAELGEKFF___c__DisplayClass40_0_TypeDefinitionIndex = 50523;
+inline static constexpr unsigned int BDDAELGEKFF___c__DisplayClass40_0_TypeDefinitionIndex = 51380;
 
 	class BDDAELGEKFF___c__DisplayClass40_0 : public ::System::Object
 	{

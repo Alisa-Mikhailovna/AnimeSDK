@@ -6,9 +6,9 @@ class PassAndKeywords;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define WARMUPSHADERVARIANT_CTOR_OFFSET UNITYSDK_OFFSET(0xF50DEB0)
+#define WARMUPSHADERVARIANT_CTOR_OFFSET UNITYSDK_OFFSET(0xFEE5840)
 
-inline static constexpr unsigned int WarmupShaderVariant_TypeDefinitionIndex = 48459;
+inline static constexpr unsigned int WarmupShaderVariant_TypeDefinitionIndex = 49305;
 
 	class WarmupShaderVariant : public ::System::Object
 	{

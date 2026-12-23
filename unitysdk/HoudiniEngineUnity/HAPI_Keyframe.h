@@ -5,7 +5,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HAPI_Keyframe_TypeDefinitionIndex = 41485;
+	inline static constexpr unsigned int HAPI_Keyframe_TypeDefinitionIndex = 42143;
 
 	struct alignas(4) HAPI_Keyframe
 	{

@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int GEDKNEFIADK_TypeDefinitionIndex = 54707;
+inline static constexpr unsigned int GEDKNEFIADK_TypeDefinitionIndex = 55836;
 
 	struct alignas(4) GEDKNEFIADK
 	{

@@ -12,23 +12,24 @@ namespace System::IO { class TextReader; }
 namespace System::IO { class TextWriter; }
 namespace System::Text { class Encoding; }
 
-#define SYSTEM_CONSOLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D31B840)
-#define SYSTEM_CONSOLE_DOCONSOLECANCELEVENT_OFFSET UNITYSDK_OFFSET(0x1D31CA40)
-#define SYSTEM_CONSOLE_GET_ERROR_OFFSET UNITYSDK_OFFSET(0x1D31C310)
-#define SYSTEM_CONSOLE_GET_INPUTENCODING_OFFSET UNITYSDK_OFFSET(0x1D31C790)
-#define SYSTEM_CONSOLE_GET_OUTPUTENCODING_OFFSET UNITYSDK_OFFSET(0x1D31C7C0)
-#define SYSTEM_CONSOLE_GET_OUT_OFFSET UNITYSDK_OFFSET(0x1D31C340)
-#define SYSTEM_CONSOLE_OPENSTANDARDERROR_OFFSET UNITYSDK_OFFSET(0x1D31C2C0)
-#define SYSTEM_CONSOLE_OPENSTANDARDINPUT_OFFSET UNITYSDK_OFFSET(0x1D31C220)
-#define SYSTEM_CONSOLE_OPENSTANDARDOUTPUT_OFFSET UNITYSDK_OFFSET(0x1D31C270)
-#define SYSTEM_CONSOLE_OPEN_OFFSET UNITYSDK_OFFSET(0x1D31C370)
-#define SYSTEM_CONSOLE_READKEY_1_OFFSET UNITYSDK_OFFSET(0x1D31C860)
-#define SYSTEM_CONSOLE_READKEY_OFFSET UNITYSDK_OFFSET(0x1D31C7F0)
-#define SYSTEM_CONSOLE_SETOUT_OFFSET UNITYSDK_OFFSET(0x1D31C470)
-#define SYSTEM_CONSOLE_SETUPSTREAMS_OFFSET UNITYSDK_OFFSET(0x1D31BA90)
-#define SYSTEM_CONSOLE_WRITELINE_1_OFFSET UNITYSDK_OFFSET(0x1D31C6A0)
-#define SYSTEM_CONSOLE_WRITELINE_OFFSET UNITYSDK_OFFSET(0x1D31C5D0)
-#define SYSTEM_CONSOLE_WRITE_OFFSET UNITYSDK_OFFSET(0x1D31C500)
+#define SYSTEM_CONSOLE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E159DB0)
+#define SYSTEM_CONSOLE_DOCONSOLECANCELEVENT_OFFSET UNITYSDK_OFFSET(0x1E15B080)
+#define SYSTEM_CONSOLE_GET_ERROR_OFFSET UNITYSDK_OFFSET(0x1E15A880)
+#define SYSTEM_CONSOLE_GET_INPUTENCODING_OFFSET UNITYSDK_OFFSET(0x1E15ADD0)
+#define SYSTEM_CONSOLE_GET_OUTPUTENCODING_OFFSET UNITYSDK_OFFSET(0x1E15AE00)
+#define SYSTEM_CONSOLE_GET_OUT_OFFSET UNITYSDK_OFFSET(0x1E15A8B0)
+#define SYSTEM_CONSOLE_OPENSTANDARDERROR_OFFSET UNITYSDK_OFFSET(0x1E15A830)
+#define SYSTEM_CONSOLE_OPENSTANDARDINPUT_OFFSET UNITYSDK_OFFSET(0x1E15A790)
+#define SYSTEM_CONSOLE_OPENSTANDARDOUTPUT_OFFSET UNITYSDK_OFFSET(0x1E15A7E0)
+#define SYSTEM_CONSOLE_OPEN_OFFSET UNITYSDK_OFFSET(0x1E15A8E0)
+#define SYSTEM_CONSOLE_READKEY_1_OFFSET UNITYSDK_OFFSET(0x1E15AEA0)
+#define SYSTEM_CONSOLE_READKEY_OFFSET UNITYSDK_OFFSET(0x1E15AE30)
+#define SYSTEM_CONSOLE_SETOUT_OFFSET UNITYSDK_OFFSET(0x1E15A9E0)
+#define SYSTEM_CONSOLE_SETUPSTREAMS_OFFSET UNITYSDK_OFFSET(0x1E15A000)
+#define SYSTEM_CONSOLE_WRITELINE_1_OFFSET UNITYSDK_OFFSET(0x1E15AC10)
+#define SYSTEM_CONSOLE_WRITELINE_2_OFFSET UNITYSDK_OFFSET(0x1E15ACE0)
+#define SYSTEM_CONSOLE_WRITELINE_OFFSET UNITYSDK_OFFSET(0x1E15AB40)
+#define SYSTEM_CONSOLE_WRITE_OFFSET UNITYSDK_OFFSET(0x1E15AA70)
 
 namespace System
 {
@@ -39,37 +40,37 @@ namespace System
 	public:
 		static ::System::Text::Encoding** StaticGet_outputEncoding()
 		{
-			return (::System::Text::Encoding**)UnitySDK::FromName("System", "Console")->GetStaticField(0xCC50);
-		}
-
-		static ::System::IO::TextWriter** StaticGet_stdout()
-		{
-			return (::System::IO::TextWriter**)UnitySDK::FromName("System", "Console")->GetStaticField(0xCC58);
-		}
-
-		static ::System::Console_InternalCancelHandler** StaticGet_cancel_handler()
-		{
-			return (::System::Console_InternalCancelHandler**)UnitySDK::FromName("System", "Console")->GetStaticField(0xCC60);
+			return (::System::Text::Encoding**)UnitySDK::FromName("System", "Console")->GetStaticField(0x5140);
 		}
 
 		static ::System::IO::TextWriter** StaticGet_stderr()
 		{
-			return (::System::IO::TextWriter**)UnitySDK::FromName("System", "Console")->GetStaticField(0xCC68);
+			return (::System::IO::TextWriter**)UnitySDK::FromName("System", "Console")->GetStaticField(0x5148);
 		}
 
 		static ::System::Text::Encoding** StaticGet_inputEncoding()
 		{
-			return (::System::Text::Encoding**)UnitySDK::FromName("System", "Console")->GetStaticField(0xCC70);
-		}
-
-		static ::System::ConsoleCancelEventHandler** StaticGet_cancel_event()
-		{
-			return (::System::ConsoleCancelEventHandler**)UnitySDK::FromName("System", "Console")->GetStaticField(0xCC78);
+			return (::System::Text::Encoding**)UnitySDK::FromName("System", "Console")->GetStaticField(0x5150);
 		}
 
 		static ::System::IO::TextReader** StaticGet_stdin()
 		{
-			return (::System::IO::TextReader**)UnitySDK::FromName("System", "Console")->GetStaticField(0xCC80);
+			return (::System::IO::TextReader**)UnitySDK::FromName("System", "Console")->GetStaticField(0x5158);
+		}
+
+		static ::System::Console_InternalCancelHandler** StaticGet_cancel_handler()
+		{
+			return (::System::Console_InternalCancelHandler**)UnitySDK::FromName("System", "Console")->GetStaticField(0x5160);
+		}
+
+		static ::System::ConsoleCancelEventHandler** StaticGet_cancel_event()
+		{
+			return (::System::ConsoleCancelEventHandler**)UnitySDK::FromName("System", "Console")->GetStaticField(0x5168);
+		}
+
+		static ::System::IO::TextWriter** StaticGet_stdout()
+		{
+			return (::System::IO::TextWriter**)UnitySDK::FromName("System", "Console")->GetStaticField(0x5170);
 		}
 
 		static ::System::Void _cctor()
@@ -122,14 +123,19 @@ namespace System
 			return ((::System::Void(*)(::System::String*, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_CONSOLE_WRITE_OFFSET))(a1, a2);
 		}
 
-		static ::System::Void WriteLine(::System::String* a1)
+		static ::System::Void WriteLine(::System::Object* a1)
 		{
-			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_CONSOLE_WRITELINE_OFFSET))(a1);
+			return ((::System::Void(*)(::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_CONSOLE_WRITELINE_OFFSET))(a1);
 		}
 
-		static ::System::Void WriteLine_1(::System::String* a1, ::System::Object* a2, ::System::Object* a3, ::System::Object* a4)
+		static ::System::Void WriteLine_1(::System::String* a1)
 		{
-			return ((::System::Void(*)(::System::String*, ::System::Object*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_CONSOLE_WRITELINE_1_OFFSET))(a1, a2, a3, a4);
+			return ((::System::Void(*)(::System::String*))((::PBYTE)hIl2Cpp + SYSTEM_CONSOLE_WRITELINE_1_OFFSET))(a1);
+		}
+
+		static ::System::Void WriteLine_2(::System::String* a1, ::System::Object* a2, ::System::Object* a3, ::System::Object* a4)
+		{
+			return ((::System::Void(*)(::System::String*, ::System::Object*, ::System::Object*, ::System::Object*))((::PBYTE)hIl2Cpp + SYSTEM_CONSOLE_WRITELINE_2_OFFSET))(a1, a2, a3, a4);
 		}
 
 		static ::System::Text::Encoding* get_InputEncoding()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimLadderConfig; }
 
-#define IPMOGHMLJLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD50FD0)
+#define IPMOGHMLJLP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBC9FE0)
 
-inline static constexpr unsigned int IPMOGHMLJLP_TypeDefinitionIndex = 44430;
+inline static constexpr unsigned int IPMOGHMLJLP_TypeDefinitionIndex = 45088;
 
 	class IPMOGHMLJLP : public ::System::Object
 	{

@@ -5,25 +5,25 @@ namespace RPG::GameCore { class GridFightShowRightCutIn; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 
-#define EEMGOCKGANE_CCTOR_OFFSET UNITYSDK_OFFSET(0x147FF020)
-#define EEMGOCKGANE_CTOR_OFFSET UNITYSDK_OFFSET(0x147FE6D0)
-#define EEMGOCKGANE_DEKKHNOCEHA_OFFSET UNITYSDK_OFFSET(0x147FED80)
-#define EEMGOCKGANE_EFNPMGMIGGE_OFFSET UNITYSDK_OFFSET(0x147FEFC0)
-#define EEMGOCKGANE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x147FE700)
+#define EEMGOCKGANE_CCTOR_OFFSET UNITYSDK_OFFSET(0x162D73D0)
+#define EEMGOCKGANE_CTOR_OFFSET UNITYSDK_OFFSET(0x162D6A90)
+#define EEMGOCKGANE_DEKKHNOCEHA_OFFSET UNITYSDK_OFFSET(0x162D7130)
+#define EEMGOCKGANE_EFNPMGMIGGE_OFFSET UNITYSDK_OFFSET(0x162D7370)
+#define EEMGOCKGANE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162D6AC0)
 
-inline static constexpr unsigned int EEMGOCKGANE_TypeDefinitionIndex = 59394;
+inline static constexpr unsigned int EEMGOCKGANE_TypeDefinitionIndex = 60528;
 
 	class EEMGOCKGANE
 	{
 	public:
 		static ::System::String** StaticGet_FEILIECHKAE()
 		{
-			return (::System::String**)UnitySDK::FromName("", "EEMGOCKGANE")->GetStaticField(0x73680);
+			return (::System::String**)UnitySDK::FromName("", "EEMGOCKGANE")->GetStaticField(0x6D560);
 		}
 
 		static ::System::String** StaticGet_CHAFDLBIFPA()
 		{
-			return (::System::String**)UnitySDK::FromName("", "EEMGOCKGANE")->GetStaticField(0x73688);
+			return (::System::String**)UnitySDK::FromName("", "EEMGOCKGANE")->GetStaticField(0x6D568);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::GridFightShowRightCutIn* a2)

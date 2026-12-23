@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCasterAliveOrLimbo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PFECBAEKKDH_CTOR_OFFSET UNITYSDK_OFFSET(0xCAED650)
-#define PFECBAEKKDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCAED680)
+#define PFECBAEKKDH_CTOR_OFFSET UNITYSDK_OFFSET(0xD33E790)
+#define PFECBAEKKDH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD33E7C0)
 
-inline static constexpr unsigned int PFECBAEKKDH_TypeDefinitionIndex = 56051;
+inline static constexpr unsigned int PFECBAEKKDH_TypeDefinitionIndex = 57180;
 
 	class PFECBAEKKDH
 	{

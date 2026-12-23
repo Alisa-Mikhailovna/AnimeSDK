@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CeilingType_TypeDefinitionIndex = 13425;
+	inline static constexpr unsigned int CeilingType_TypeDefinitionIndex = 13791;
 
 	enum class CeilingType : ::System::Int32
 	{

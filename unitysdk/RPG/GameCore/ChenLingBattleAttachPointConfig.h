@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingBattleAttachPointConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEATTACHPOINTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E793150)
-#define RPG_GAMECORE_CHENLINGBATTLEATTACHPOINTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E792FD0)
+#define RPG_GAMECORE_CHENLINGBATTLEATTACHPOINTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F641DA0)
+#define RPG_GAMECORE_CHENLINGBATTLEATTACHPOINTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F641C20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleAttachPointConfig_TypeDefinitionIndex = 15871;
+	inline static constexpr unsigned int ChenLingBattleAttachPointConfig_TypeDefinitionIndex = 16241;
 
 	class ChenLingBattleAttachPointConfig : public ::RPG::GameCore::JsonConfig
 	{

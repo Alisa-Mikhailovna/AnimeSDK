@@ -8,41 +8,41 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define HAILIPBNAJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D7DC240)
-#define HAILIPBNAJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7DC280)
-#define HAILIPBNAJL___C___CALCDICESCOREBYAILEVEL_B__37_0_OFFSET UNITYSDK_OFFSET(0x1D7DC290)
-#define HAILIPBNAJL___C___CALCSELECTEDDICESCORE_B__38_0_OFFSET UNITYSDK_OFFSET(0x1D7DC310)
-#define HAILIPBNAJL___C___CALCSELECTEDDICESCORE_B__38_1_OFFSET UNITYSDK_OFFSET(0x1D7DC3D0)
-#define HAILIPBNAJL___C___GETDICECONTENTWEIGHTLISTMAP_B__41_0_OFFSET UNITYSDK_OFFSET(0x1D7DC490)
+#define HAILIPBNAJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E61F380)
+#define HAILIPBNAJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1E61F3C0)
+#define HAILIPBNAJL___C___CALCDICESCOREBYAILEVEL_B__37_0_OFFSET UNITYSDK_OFFSET(0x1E61F3D0)
+#define HAILIPBNAJL___C___CALCSELECTEDDICESCORE_B__38_0_OFFSET UNITYSDK_OFFSET(0x1E61F450)
+#define HAILIPBNAJL___C___CALCSELECTEDDICESCORE_B__38_1_OFFSET UNITYSDK_OFFSET(0x1E61F510)
+#define HAILIPBNAJL___C___GETDICECONTENTWEIGHTLISTMAP_B__41_0_OFFSET UNITYSDK_OFFSET(0x1E61F5D0)
 
-inline static constexpr unsigned int HAILIPBNAJL___c_TypeDefinitionIndex = 37337;
+inline static constexpr unsigned int HAILIPBNAJL___c_TypeDefinitionIndex = 37997;
 
 	class HAILIPBNAJL___c : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::System::ValueTuple_2<::PHEHGMEOKMB*, ::System::UInt64>>** StaticGet___9__37_0()
 		{
-			return (::System::Comparison_1<::System::ValueTuple_2<::PHEHGMEOKMB*, ::System::UInt64>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AA90);
-		}
-
-		static ::System::Func_2<::System::UInt32, ::System::Int64>** StaticGet___9__41_0()
-		{
-			return (::System::Func_2<::System::UInt32, ::System::Int64>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AA98);
-		}
-
-		static ::System::Func_2<::System::Single, ::RPG::GameCore::FixPoint>** StaticGet___9__38_1()
-		{
-			return (::System::Func_2<::System::Single, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AAA0);
+			return (::System::Comparison_1<::System::ValueTuple_2<::PHEHGMEOKMB*, ::System::UInt64>>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x523A0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AAA8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x523A8);
+		}
+
+		static ::System::Func_2<::System::UInt32, ::System::Int64>** StaticGet___9__41_0()
+		{
+			return (::System::Func_2<::System::UInt32, ::System::Int64>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x523B0);
+		}
+
+		static ::System::Func_2<::System::Single, ::RPG::GameCore::FixPoint>** StaticGet___9__38_1()
+		{
+			return (::System::Func_2<::System::Single, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x523B8);
 		}
 
 		static ::System::Func_2<::System::Single, ::RPG::GameCore::FixPoint>** StaticGet___9__38_0()
 		{
-			return (::System::Func_2<::System::Single, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6AAB0);
+			return (::System::Func_2<::System::Single, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x523C0);
 		}
 
 		static ::System::Void _cctor()

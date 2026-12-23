@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/IAJLELNJPEA.h"
 
-#define IBKBNLCFCGF_CTOR_OFFSET UNITYSDK_OFFSET(0x16DE76C0)
-#define IBKBNLCFCGF_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x16DE76D0)
+#define IBKBNLCFCGF_CTOR_OFFSET UNITYSDK_OFFSET(0x1792B560)
+#define IBKBNLCFCGF_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1792B570)
 
-inline static constexpr unsigned int IBKBNLCFCGF_TypeDefinitionIndex = 77173;
+inline static constexpr unsigned int IBKBNLCFCGF_TypeDefinitionIndex = 78417;
 
 	class IBKBNLCFCGF : public ::IAJLELNJPEA
 	{

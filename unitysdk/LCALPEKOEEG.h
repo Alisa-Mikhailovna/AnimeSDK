@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LCALPEKOEEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB9220)
+#define LCALPEKOEEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E909430)
 
-inline static constexpr unsigned int LCALPEKOEEG_TypeDefinitionIndex = 43080;
+inline static constexpr unsigned int LCALPEKOEEG_TypeDefinitionIndex = 43728;
 
 	class LCALPEKOEEG : public ::System::Object
 	{

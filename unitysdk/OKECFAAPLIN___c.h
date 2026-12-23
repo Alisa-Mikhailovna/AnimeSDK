@@ -4,18 +4,18 @@
 class OKECFAAPLIN;
 namespace System { class Object; }
 
-#define OKECFAAPLIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F13B170)
-#define OKECFAAPLIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F13B1B0)
-#define OKECFAAPLIN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F13B1C0)
+#define OKECFAAPLIN___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20002740)
+#define OKECFAAPLIN___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20002780)
+#define OKECFAAPLIN___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20002790)
 
-inline static constexpr unsigned int OKECFAAPLIN___c_TypeDefinitionIndex = 34789;
+inline static constexpr unsigned int OKECFAAPLIN___c_TypeDefinitionIndex = 35547;
 
 	class OKECFAAPLIN___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1C880);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E2D0);
 		}
 
 		static ::System::Void _cctor()

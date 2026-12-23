@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MusicVisualization_BeatEffectElementLightSimple_ControlType_TypeDefinitionIndex = 72793;
+	inline static constexpr unsigned int MusicVisualization_BeatEffectElementLightSimple_ControlType_TypeDefinitionIndex = 74008;
 
 	enum class MusicVisualization_BeatEffectElementLightSimple_ControlType : ::System::Int32
 	{

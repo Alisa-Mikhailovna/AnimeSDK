@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetModifierEffectVisible; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBDLHCJPJHC_CTOR_OFFSET UNITYSDK_OFFSET(0x165AD2A0)
-#define FBDLHCJPJHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165AD2D0)
+#define FBDLHCJPJHC_CTOR_OFFSET UNITYSDK_OFFSET(0x170CA4B0)
+#define FBDLHCJPJHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170CA4E0)
 
-inline static constexpr unsigned int FBDLHCJPJHC_TypeDefinitionIndex = 56727;
+inline static constexpr unsigned int FBDLHCJPJHC_TypeDefinitionIndex = 57856;
 
 	class FBDLHCJPJHC
 	{

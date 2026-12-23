@@ -5,25 +5,25 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define EZYSLICE_TRIANGULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB58A580)
-#define EZYSLICE_TRIANGULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB58A5C0)
-#define EZYSLICE_TRIANGULATOR___C__MONOTONECHAIN_B__2_0_OFFSET UNITYSDK_OFFSET(0xB58A5D0)
+#define EZYSLICE_TRIANGULATOR___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8C15E0)
+#define EZYSLICE_TRIANGULATOR___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C1620)
+#define EZYSLICE_TRIANGULATOR___C__MONOTONECHAIN_B__2_0_OFFSET UNITYSDK_OFFSET(0xB8C1630)
 
 namespace EzySlice
 {
-	inline static constexpr unsigned int Triangulator___c_TypeDefinitionIndex = 48032;
+	inline static constexpr unsigned int Triangulator___c_TypeDefinitionIndex = 48878;
 
 	class Triangulator___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("EzySlice", "<>c")->GetStaticField(0x15210);
-		}
-
 		static ::System::Comparison_1<::System::Object*>** StaticGet___9__2_0()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("EzySlice", "<>c")->GetStaticField(0x15218);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("EzySlice", "<>c")->GetStaticField(0x63890);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("EzySlice", "<>c")->GetStaticField(0x63898);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int TRFTwoState_TypeDefinitionIndex = 43408;
+	inline static constexpr unsigned int TRFTwoState_TypeDefinitionIndex = 44056;
 
 	enum class TRFTwoState : ::System::Int32
 	{

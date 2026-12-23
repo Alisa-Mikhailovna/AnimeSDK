@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class AnimationCurve; }
 
-#define CURVEEULERANGLE_CTOR_OFFSET UNITYSDK_OFFSET(0xE91BC40)
+#define CURVEEULERANGLE_CTOR_OFFSET UNITYSDK_OFFSET(0xF5A2EF0)
 
-inline static constexpr unsigned int CurveEulerAngle_TypeDefinitionIndex = 48293;
+inline static constexpr unsigned int CurveEulerAngle_TypeDefinitionIndex = 49139;
 
 	class CurveEulerAngle : public ::System::Object
 	{

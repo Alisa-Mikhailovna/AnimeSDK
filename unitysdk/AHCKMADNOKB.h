@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class DialogueConditionRow; }
 
-#define AHCKMADNOKB_JONOPHJFBDI_OFFSET UNITYSDK_OFFSET(0xF139BB0)
+#define AHCKMADNOKB_JONOPHJFBDI_OFFSET UNITYSDK_OFFSET(0xF5810F0)
 
-inline static constexpr unsigned int AHCKMADNOKB_TypeDefinitionIndex = 57718;
+inline static constexpr unsigned int AHCKMADNOKB_TypeDefinitionIndex = 58849;
 
 	class AHCKMADNOKB : public ::System::Object
 	{

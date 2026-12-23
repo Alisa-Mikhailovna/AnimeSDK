@@ -3,18 +3,18 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGSHADERWARMUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE273C0)
-#define RPGSHADERWARMUTILS_ISENABLESHADERMEMTESTCONFIG_OFFSET UNITYSDK_OFFSET(0x1DE27120)
-#define RPGSHADERWARMUTILS_SWITCHSHADERMEMTESTFILE_OFFSET UNITYSDK_OFFSET(0x1DE27210)
+#define RPGSHADERWARMUTILS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC8ED90)
+#define RPGSHADERWARMUTILS_ISENABLESHADERMEMTESTCONFIG_OFFSET UNITYSDK_OFFSET(0x1EC8EAF0)
+#define RPGSHADERWARMUTILS_SWITCHSHADERMEMTESTFILE_OFFSET UNITYSDK_OFFSET(0x1EC8EBE0)
 
-inline static constexpr unsigned int RPGShaderWarmUtils_TypeDefinitionIndex = 38409;
+inline static constexpr unsigned int RPGShaderWarmUtils_TypeDefinitionIndex = 39069;
 
 	class RPGShaderWarmUtils : public ::System::Object
 	{
 	public:
 		static ::System::String** StaticGet_swCapsFilePath()
 		{
-			return (::System::String**)UnitySDK::FromName("", "RPGShaderWarmUtils")->GetStaticField(0x300C0);
+			return (::System::String**)UnitySDK::FromName("", "RPGShaderWarmUtils")->GetStaticField(0x8000);
 		}
 
 		static ::System::Void _cctor()

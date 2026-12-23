@@ -3,10 +3,10 @@
 class CNICIOEOIKB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define JCHKLOCPFHC_CTOR_OFFSET UNITYSDK_OFFSET(0xB8D7390)
-#define JCHKLOCPFHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8D73C0)
+#define JCHKLOCPFHC_CTOR_OFFSET UNITYSDK_OFFSET(0xBFB4ED0)
+#define JCHKLOCPFHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFB4F00)
 
-inline static constexpr unsigned int JCHKLOCPFHC_TypeDefinitionIndex = 53983;
+inline static constexpr unsigned int JCHKLOCPFHC_TypeDefinitionIndex = 55112;
 
 	class JCHKLOCPFHC
 	{

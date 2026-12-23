@@ -4,9 +4,9 @@
 #include "unitysdk/DNFDBKCPBNM.h"
 #include "unitysdk/OIPMNNAHIFP.h"
 
-#define GDINDBDFAOO_IKJLFOGCMKM_OFFSET UNITYSDK_OFFSET(0x168D5000)
+#define GDINDBDFAOO_IKJLFOGCMKM_OFFSET UNITYSDK_OFFSET(0x17423A00)
 
-inline static constexpr unsigned int GDINDBDFAOO_TypeDefinitionIndex = 63997;
+inline static constexpr unsigned int GDINDBDFAOO_TypeDefinitionIndex = 65174;
 
 	class GDINDBDFAOO : public ::System::Object
 	{

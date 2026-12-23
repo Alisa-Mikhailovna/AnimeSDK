@@ -12,7 +12,7 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 
 namespace Entitas
 {
-	inline static constexpr unsigned int Context_1___c_TypeDefinitionIndex = 9995;
+	inline static constexpr unsigned int Context_1___c_TypeDefinitionIndex = 10124;
 
 	template <typename T>
 	class Context_1___c : public ::System::Object

@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMiracleDisplayRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEMIRACLEDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC255E0)
-#define RPG_GAMECORE_ROGUEMIRACLEDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC24ED0)
+#define RPG_GAMECORE_ROGUEMIRACLEDISPLAYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FACC7C0)
+#define RPG_GAMECORE_ROGUEMIRACLEDISPLAYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FACC0B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMiracleDisplayRow_TypeDefinitionIndex = 14853;
+	inline static constexpr unsigned int RogueMiracleDisplayRow_TypeDefinitionIndex = 15221;
 
 	class RogueMiracleDisplayRow : public ::System::Object
 	{
 	public:
-		::System::String* MiracleFigureIconPath; // 0x10
-		::System::String* MiracleIconPath; // 0x18
-		::RPG::Client::TextID MiracleName; // 0x20
-		::RPG::Client::TextID MiracleBGDesc; // 0x30
+		::System::String* MiracleIconPath; // 0x10
+		::System::String* MiracleFigureIconPath; // 0x18
+		::RPG::Client::TextID MiracleBGDesc; // 0x20
+		::RPG::Client::TextID MiracleName; // 0x30
 		::System::UInt32 MiracleDisplayID; // 0x40
 		::System::Void _ctor()
 		{

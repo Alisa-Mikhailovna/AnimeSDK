@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Quaternion.h"
 namespace RPG::GameCore { class FormationData; }
 
-#define CCGELMMFAJH_EMKGIBPKKNK_OFFSET UNITYSDK_OFFSET(0xCE2D0A0)
-#define CCGELMMFAJH_KNHALNMOJGL_OFFSET UNITYSDK_OFFSET(0xCE2CC60)
+#define CCGELMMFAJH_EMKGIBPKKNK_OFFSET UNITYSDK_OFFSET(0xD7E7400)
+#define CCGELMMFAJH_KNHALNMOJGL_OFFSET UNITYSDK_OFFSET(0xD7E6FC0)
 
-inline static constexpr unsigned int CCGELMMFAJH_TypeDefinitionIndex = 60579;
+inline static constexpr unsigned int CCGELMMFAJH_TypeDefinitionIndex = 61715;
 
 	class CCGELMMFAJH : public ::System::Object
 	{

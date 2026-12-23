@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LittleGame::RoadRash { class RoadRashAbilityValueModifer; }
 
-#define CGBECAKCLFD___C__DISPLAYCLASS157_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD62F7C0)
-#define CGBECAKCLFD___C__DISPLAYCLASS157_0__REMOVESLAMTARGETSPEEDCLAMP_B__0_OFFSET UNITYSDK_OFFSET(0xD632A20)
+#define CGBECAKCLFD___C__DISPLAYCLASS157_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE021DE0)
+#define CGBECAKCLFD___C__DISPLAYCLASS157_0__REMOVESLAMTARGETSPEEDCLAMP_B__0_OFFSET UNITYSDK_OFFSET(0xE025070)
 
-inline static constexpr unsigned int CGBECAKCLFD___c__DisplayClass157_0_TypeDefinitionIndex = 78245;
+inline static constexpr unsigned int CGBECAKCLFD___c__DisplayClass157_0_TypeDefinitionIndex = 79490;
 
 	class CGBECAKCLFD___c__DisplayClass157_0 : public ::System::Object
 	{

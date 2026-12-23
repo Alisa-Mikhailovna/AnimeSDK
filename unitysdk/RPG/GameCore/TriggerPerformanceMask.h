@@ -7,12 +7,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TriggerPerformanceMask; }
 
-#define RPG_GAMECORE_TRIGGERPERFORMANCEMASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE6BC50)
-#define RPG_GAMECORE_TRIGGERPERFORMANCEMASK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE6B910)
+#define RPG_GAMECORE_TRIGGERPERFORMANCEMASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD15A10)
+#define RPG_GAMECORE_TRIGGERPERFORMANCEMASK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD156D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerPerformanceMask_TypeDefinitionIndex = 20635;
+	inline static constexpr unsigned int TriggerPerformanceMask_TypeDefinitionIndex = 21282;
 
 	class TriggerPerformanceMask : public ::RPG::GameCore::JsonConfig
 	{

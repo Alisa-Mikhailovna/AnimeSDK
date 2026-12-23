@@ -4,13 +4,13 @@
 namespace HoudiniEngineUnity { class Test_Terrain; }
 namespace UnityEngine { class Terrain; }
 
-#define HOUDINIENGINEUNITY_TEST_TERRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB3E080)
-#define HOUDINIENGINEUNITY_TEST_TERRAIN_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1CB3E0B0)
-#define HOUDINIENGINEUNITY_TEST_TERRAIN_ISNULL_OFFSET UNITYSDK_OFFSET(0x1CB3E090)
+#define HOUDINIENGINEUNITY_TEST_TERRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9596B0)
+#define HOUDINIENGINEUNITY_TEST_TERRAIN_ISEQUIVALENTTO_OFFSET UNITYSDK_OFFSET(0x1D9596E0)
+#define HOUDINIENGINEUNITY_TEST_TERRAIN_ISNULL_OFFSET UNITYSDK_OFFSET(0x1D9596C0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Terrain_TypeDefinitionIndex = 41738;
+	inline static constexpr unsigned int Test_Terrain_TypeDefinitionIndex = 42396;
 
 	class Test_Terrain : public ::System::Object
 	{

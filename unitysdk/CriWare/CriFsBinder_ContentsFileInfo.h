@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define CRIWARE_CRIFSBINDER_CONTENTSFILEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3060100)
+#define CRIWARE_CRIFSBINDER_CONTENTSFILEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x3088800)
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriFsBinder_ContentsFileInfo_TypeDefinitionIndex = 41079;
+	inline static constexpr unsigned int CriFsBinder_ContentsFileInfo_TypeDefinitionIndex = 41737;
 
 	struct alignas(8) CriFsBinder_ContentsFileInfo
 	{

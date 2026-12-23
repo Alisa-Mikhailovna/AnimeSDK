@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RtTargetMapSkillCastPos; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EODKLLDFPAP_CTOR_OFFSET UNITYSDK_OFFSET(0x164CE8C0)
-#define EODKLLDFPAP_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x164CE8E0)
+#define EODKLLDFPAP_CTOR_OFFSET UNITYSDK_OFFSET(0x16F97930)
+#define EODKLLDFPAP_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x16F97950)
 
-inline static constexpr unsigned int EODKLLDFPAP_TypeDefinitionIndex = 54969;
+inline static constexpr unsigned int EODKLLDFPAP_TypeDefinitionIndex = 56098;
 
 	class EODKLLDFPAP
 	{

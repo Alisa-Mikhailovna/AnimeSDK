@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AvatarLinkRow; }
 
-#define RPG_GAMECORE_AVATARLINKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E638DF0)
-#define RPG_GAMECORE_AVATARLINKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E638CD0)
+#define RPG_GAMECORE_AVATARLINKROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D35D0)
+#define RPG_GAMECORE_AVATARLINKROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4D34B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarLinkRow_TypeDefinitionIndex = 12869;
+	inline static constexpr unsigned int AvatarLinkRow_TypeDefinitionIndex = 13232;
 
 	class AvatarLinkRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 LinkAvatar; // 0x10
-		::System::UInt32 AvatarID; // 0x14
+		::System::UInt32 AvatarID; // 0x10
+		::System::UInt32 LinkAvatar; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_AVATARLINKROW_CTOR_OFFSET))(this);

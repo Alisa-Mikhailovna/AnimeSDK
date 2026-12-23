@@ -4,12 +4,12 @@
 namespace RPG::Client { class MonoEmoBlendShapesController; }
 namespace System { class String; }
 
-#define RPG_CLIENT_EMOBLENDSHAPEPARAMBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xD7AC640)
-#define RPG_CLIENT_EMOBLENDSHAPEPARAMBASE_GET_BLENDSHAPENAMES_OFFSET UNITYSDK_OFFSET(0xD7AC650)
+#define RPG_CLIENT_EMOBLENDSHAPEPARAMBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xE143640)
+#define RPG_CLIENT_EMOBLENDSHAPEPARAMBASE_GET_BLENDSHAPENAMES_OFFSET UNITYSDK_OFFSET(0xE143650)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EmoBlendShapeParamBase_TypeDefinitionIndex = 73131;
+	inline static constexpr unsigned int EmoBlendShapeParamBase_TypeDefinitionIndex = 74342;
 
 	class EmoBlendShapeParamBase : public ::System::Object
 	{

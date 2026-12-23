@@ -3,10 +3,10 @@
 class JFJOPDOIKKC;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILFMJGCAJLI_CTOR_OFFSET UNITYSDK_OFFSET(0x174863F0)
-#define ILFMJGCAJLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17486420)
+#define ILFMJGCAJLI_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5A810)
+#define ILFMJGCAJLI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE5A840)
 
-inline static constexpr unsigned int ILFMJGCAJLI_TypeDefinitionIndex = 55104;
+inline static constexpr unsigned int ILFMJGCAJLI_TypeDefinitionIndex = 56233;
 
 	class ILFMJGCAJLI
 	{

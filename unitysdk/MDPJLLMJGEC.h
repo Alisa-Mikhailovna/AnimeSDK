@@ -7,10 +7,10 @@ class FCOEMCEDLNL;
 class MDPJLLMJGEC;
 namespace System { class String; }
 
-#define MDPJLLMJGEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E34BF40)
-#define MDPJLLMJGEC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E34BD30)
+#define MDPJLLMJGEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1DF020)
+#define MDPJLLMJGEC_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1DEE10)
 
-inline static constexpr unsigned int MDPJLLMJGEC_TypeDefinitionIndex = 15552;
+inline static constexpr unsigned int MDPJLLMJGEC_TypeDefinitionIndex = 15922;
 
 	class MDPJLLMJGEC : public ::System::Object
 	{

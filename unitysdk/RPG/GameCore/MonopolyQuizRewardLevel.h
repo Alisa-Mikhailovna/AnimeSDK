@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyQuizRewardLevel_TypeDefinitionIndex = 12115;
+	inline static constexpr unsigned int MonopolyQuizRewardLevel_TypeDefinitionIndex = 12478;
 
 	enum class MonopolyQuizRewardLevel : ::System::Int32
 	{

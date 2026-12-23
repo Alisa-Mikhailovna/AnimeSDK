@@ -5,11 +5,11 @@
 #include "unitysdk/RPG/Client/CmdLineRPGQualitySettingsBoolWrapper.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CMDLINEQUALITYSETTINGSMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEF1190)
+#define RPG_CLIENT_CMDLINEQUALITYSETTINGSMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x20DC0470)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CmdLineQualitySettingsModel_TypeDefinitionIndex = 36134;
+	inline static constexpr unsigned int CmdLineQualitySettingsModel_TypeDefinitionIndex = 36892;
 
 	class CmdLineQualitySettingsModel : public ::System::Object
 	{
@@ -24,12 +24,13 @@ namespace RPG::Client
 		::RPG::Client::CmdLineGraphicsQuality CharacterQuality; // 0x28
 		::RPG::Client::CmdLineGraphicsQuality EnvDetailQuality; // 0x2C
 		::RPG::Client::CmdLineGraphicsQuality ReflectionQuality; // 0x30
-		::RPG::Client::CmdLineGraphicsQuality SFXQuality; // 0x34
-		::RPG::Client::CmdLineGraphicsQuality BloomQuality; // 0x38
-		::RPG::Client::CmdLineAntialiasingMode AAMode; // 0x3C
-		::System::Int32 MasterTextureLimit; // 0x40
-		::RPG::Client::CmdLineRPGQualitySettingsBoolWrapper EnableSelfShadow; // 0x44
-		::RPG::Client::CmdLineGraphicsQuality DlssQuality; // 0x48
+		::RPG::Client::CmdLineGraphicsQuality RTXQuality; // 0x34
+		::RPG::Client::CmdLineGraphicsQuality SFXQuality; // 0x38
+		::RPG::Client::CmdLineGraphicsQuality BloomQuality; // 0x3C
+		::RPG::Client::CmdLineAntialiasingMode AAMode; // 0x40
+		::System::Int32 MasterTextureLimit; // 0x44
+		::RPG::Client::CmdLineRPGQualitySettingsBoolWrapper EnableSelfShadow; // 0x48
+		::RPG::Client::CmdLineGraphicsQuality DlssQuality; // 0x4C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_CMDLINEQUALITYSETTINGSMODEL_CTOR_OFFSET))(this);

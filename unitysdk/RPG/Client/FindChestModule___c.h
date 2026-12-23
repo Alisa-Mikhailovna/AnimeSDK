@@ -5,25 +5,25 @@ namespace RPG::Client { class FindChestData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_FINDCHESTMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD988000)
-#define RPG_CLIENT_FINDCHESTMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD988030)
-#define RPG_CLIENT_FINDCHESTMODULE___C__GETSORTEDFINDCHESTDATALIST_B__9_0_OFFSET UNITYSDK_OFFSET(0xD988040)
+#define RPG_CLIENT_FINDCHESTMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE312720)
+#define RPG_CLIENT_FINDCHESTMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE312750)
+#define RPG_CLIENT_FINDCHESTMODULE___C__GETSORTEDFINDCHESTDATALIST_B__9_0_OFFSET UNITYSDK_OFFSET(0xE312760)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FindChestModule___c_TypeDefinitionIndex = 65646;
+	inline static constexpr unsigned int FindChestModule___c_TypeDefinitionIndex = 66834;
 
 	class FindChestModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::FindChestData*>** StaticGet___9__9_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::FindChestData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67190);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x67198);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68E50);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::FindChestData*>** StaticGet___9__9_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::FindChestData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x68E58);
 		}
 
 		static ::System::Void _cctor()

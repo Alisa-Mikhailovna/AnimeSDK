@@ -3,7 +3,7 @@
 
 namespace AstraFX::Fireworks
 {
-	inline static constexpr unsigned int RibbonPatternChannel_TypeDefinitionIndex = 50100;
+	inline static constexpr unsigned int RibbonPatternChannel_TypeDefinitionIndex = 50963;
 
 	enum class RibbonPatternChannel : ::System::Int32
 	{

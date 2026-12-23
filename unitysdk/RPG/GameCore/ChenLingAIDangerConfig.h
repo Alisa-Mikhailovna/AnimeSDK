@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingAIDangerConfig; }
 
-#define RPG_GAMECORE_CHENLINGAIDANGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78E740)
-#define RPG_GAMECORE_CHENLINGAIDANGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E78E560)
+#define RPG_GAMECORE_CHENLINGAIDANGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63D390)
+#define RPG_GAMECORE_CHENLINGAIDANGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63D1B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingAIDangerConfig_TypeDefinitionIndex = 15854;
+	inline static constexpr unsigned int ChenLingAIDangerConfig_TypeDefinitionIndex = 16224;
 
 	class ChenLingAIDangerConfig : public ::RPG::GameCore::JsonConfig
 	{

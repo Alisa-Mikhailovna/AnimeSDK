@@ -4,11 +4,11 @@
 namespace RPG::Client { class RPGQualitySettingsConsole; }
 namespace RPG::Client { class RPGQualitySettingsPreset; }
 
-#define RPG_CLIENT_RPGQUALITYSETTINGSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE88FD20)
+#define RPG_CLIENT_RPGQUALITYSETTINGSDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF245E00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RPGQualitySettingsData_TypeDefinitionIndex = 69890;
+	inline static constexpr unsigned int RPGQualitySettingsData_TypeDefinitionIndex = 71092;
 
 	class RPGQualitySettingsData : public ::UnityEngine::ScriptableObject
 	{

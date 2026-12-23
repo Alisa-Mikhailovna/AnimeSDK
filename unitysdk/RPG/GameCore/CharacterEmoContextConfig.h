@@ -6,12 +6,12 @@ namespace RPG::GameCore { class CharacterEmoConfig; }
 namespace RPG::GameCore { class CharacterEmoContextConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTEREMOCONTEXTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E781690)
-#define RPG_GAMECORE_CHARACTEREMOCONTEXTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7805C0)
+#define RPG_GAMECORE_CHARACTEREMOCONTEXTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6300C0)
+#define RPG_GAMECORE_CHARACTEREMOCONTEXTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F62F1E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterEmoContextConfig_TypeDefinitionIndex = 16678;
+	inline static constexpr unsigned int CharacterEmoContextConfig_TypeDefinitionIndex = 17113;
 
 	class CharacterEmoContextConfig : public ::RPG::GameCore::JsonConfig
 	{

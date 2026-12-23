@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define FLBFBLDLINO_CTOR_OFFSET UNITYSDK_OFFSET(0x16798AE0)
+#define FLBFBLDLINO_CTOR_OFFSET UNITYSDK_OFFSET(0x17288D10)
 
-inline static constexpr unsigned int FLBFBLDLINO_TypeDefinitionIndex = 49081;
+inline static constexpr unsigned int FLBFBLDLINO_TypeDefinitionIndex = 49934;
 
 	class FLBFBLDLINO : public ::UnityEngine::Playables::PlayableBehaviour
 	{

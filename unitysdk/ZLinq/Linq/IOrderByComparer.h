@@ -3,7 +3,7 @@
 
 namespace ZLinq::Linq
 {
-	inline static constexpr unsigned int IOrderByComparer_TypeDefinitionIndex = 6131;
+	inline static constexpr unsigned int IOrderByComparer_TypeDefinitionIndex = 6144;
 
 	class IOrderByComparer
 	{

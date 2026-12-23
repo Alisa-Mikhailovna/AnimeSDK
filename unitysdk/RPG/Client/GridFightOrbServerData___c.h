@@ -7,37 +7,37 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC168C0)
-#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC16900)
-#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C__GETORBCOUNTBYTYPE_B__11_1_OFFSET UNITYSDK_OFFSET(0xDC16910)
-#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C__GET_ORBLISTWITHOUTBATTLERESULT_B__24_0_OFFSET UNITYSDK_OFFSET(0xDC169A0)
-#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C___GETORBLIST_B__14_0_OFFSET UNITYSDK_OFFSET(0xDC16960)
+#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE538400)
+#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE538440)
+#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C__GETORBCOUNTBYTYPE_B__11_1_OFFSET UNITYSDK_OFFSET(0xE538450)
+#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C__GET_ORBLISTWITHOUTBATTLERESULT_B__24_0_OFFSET UNITYSDK_OFFSET(0xE5384E0)
+#define RPG_CLIENT_GRIDFIGHTORBSERVERDATA___C___GETORBLIST_B__14_0_OFFSET UNITYSDK_OFFSET(0xE5384A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightOrbServerData___c_TypeDefinitionIndex = 65912;
+	inline static constexpr unsigned int GridFightOrbServerData___c_TypeDefinitionIndex = 67100;
 
 	class GridFightOrbServerData___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
+		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::GridFightOrbEntityData*>, ::System::Int32>** StaticGet___9__11_1()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72DE0);
+			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::GridFightOrbEntityData*>, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12850);
 		}
 
-		static ::System::Comparison_1<::RPG::Client::GridFightOrbEntityData*>** StaticGet___9__14_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Comparison_1<::RPG::Client::GridFightOrbEntityData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72DE8);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12858);
 		}
 
 		static ::System::Func_2<::RPG::Client::GridFightOrbEntityData*, ::System::Boolean>** StaticGet___9__24_0()
 		{
-			return (::System::Func_2<::RPG::Client::GridFightOrbEntityData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72DF0);
+			return (::System::Func_2<::RPG::Client::GridFightOrbEntityData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12860);
 		}
 
-		static ::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::GridFightOrbEntityData*>, ::System::Int32>** StaticGet___9__11_1()
+		static ::System::Comparison_1<::RPG::Client::GridFightOrbEntityData*>** StaticGet___9__14_0()
 		{
-			return (::System::Func_2<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::Client::GridFightOrbEntityData*>, ::System::Int32>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72DF8);
+			return (::System::Comparison_1<::RPG::Client::GridFightOrbEntityData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x12868);
 		}
 
 		static ::System::Void _cctor()

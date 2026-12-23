@@ -6,31 +6,31 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine::Networking { class UnityWebRequest; }
 
-#define MIHOYO_SDK_NETUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D030380)
-#define MIHOYO_SDK_NETUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0303B0)
-#define MIHOYO_SDK_NETUTIL___C__HTTPGET_B__10_0_OFFSET UNITYSDK_OFFSET(0x1D0303D0)
-#define MIHOYO_SDK_NETUTIL___C__HTTPGET_B__9_0_OFFSET UNITYSDK_OFFSET(0x1D0303C0)
+#define MIHOYO_SDK_NETUTIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE6B0B0)
+#define MIHOYO_SDK_NETUTIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE6B0E0)
+#define MIHOYO_SDK_NETUTIL___C__HTTPGET_B__10_0_OFFSET UNITYSDK_OFFSET(0x1DE6B100)
+#define MIHOYO_SDK_NETUTIL___C__HTTPGET_B__9_0_OFFSET UNITYSDK_OFFSET(0x1DE6B0F0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int NetUtil___c_TypeDefinitionIndex = 8196;
+	inline static constexpr unsigned int NetUtil___c_TypeDefinitionIndex = 8241;
 
 	class NetUtil___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::System::String*, ::UnityEngine::Networking::UnityWebRequest*>** StaticGet___9__9_0()
-		{
-			return (::System::Func_2<::System::String*, ::UnityEngine::Networking::UnityWebRequest*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xA7F0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xA7F8);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x4CE50);
 		}
 
 		static ::System::Func_2<::System::String*, ::UnityEngine::Networking::UnityWebRequest*>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::System::String*, ::UnityEngine::Networking::UnityWebRequest*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0xA800);
+			return (::System::Func_2<::System::String*, ::UnityEngine::Networking::UnityWebRequest*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x4CE58);
+		}
+
+		static ::System::Func_2<::System::String*, ::UnityEngine::Networking::UnityWebRequest*>** StaticGet___9__9_0()
+		{
+			return (::System::Func_2<::System::String*, ::UnityEngine::Networking::UnityWebRequest*>**)UnitySDK::FromName("MiHoYo.SDK", "<>c")->GetStaticField(0x4CE60);
 		}
 
 		static ::System::Void _cctor()

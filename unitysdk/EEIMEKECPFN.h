@@ -5,18 +5,18 @@
 #include "unitysdk/System/Object.h"
 class CICNAOMJPGD;
 
-#define EEIMEKECPFN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x147EEDA0)
-#define EEIMEKECPFN_CCTOR_OFFSET UNITYSDK_OFFSET(0x147EF000)
-#define EEIMEKECPFN_CTOR_OFFSET UNITYSDK_OFFSET(0x147EEFF0)
+#define EEIMEKECPFN_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x15D3EC40)
+#define EEIMEKECPFN_CCTOR_OFFSET UNITYSDK_OFFSET(0x15D3EED0)
+#define EEIMEKECPFN_CTOR_OFFSET UNITYSDK_OFFSET(0x15D3EEC0)
 
-inline static constexpr unsigned int EEIMEKECPFN_TypeDefinitionIndex = 61751;
+inline static constexpr unsigned int EEIMEKECPFN_TypeDefinitionIndex = 62905;
 
 	class EEIMEKECPFN : public ::System::Object
 	{
 	public:
 		static ::CICNAOMJPGD** StaticGet_PGFADOJCHJM()
 		{
-			return (::CICNAOMJPGD**)UnitySDK::FromName("", "EEIMEKECPFN")->GetStaticField(0x73600);
+			return (::CICNAOMJPGD**)UnitySDK::FromName("", "EEIMEKECPFN")->GetStaticField(0x6CCE0);
 		}
 
 		::System::Void _ctor()

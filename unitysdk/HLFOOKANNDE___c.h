@@ -4,18 +4,18 @@
 class HLFOOKANNDE;
 namespace System { class Object; }
 
-#define HLFOOKANNDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8BA670)
-#define HLFOOKANNDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8BA6B0)
-#define HLFOOKANNDE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F8BA6C0)
+#define HLFOOKANNDE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20790250)
+#define HLFOOKANNDE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20790290)
+#define HLFOOKANNDE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x207902A0)
 
-inline static constexpr unsigned int HLFOOKANNDE___c_TypeDefinitionIndex = 25969;
+inline static constexpr unsigned int HLFOOKANNDE___c_TypeDefinitionIndex = 26627;
 
 	class HLFOOKANNDE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x38080);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x22640);
 		}
 
 		static ::System::Void _cctor()

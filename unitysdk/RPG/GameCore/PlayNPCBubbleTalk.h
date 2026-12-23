@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BubbleTalkInfo; }
 namespace RPG::GameCore { class PlayNPCBubbleTalk; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYNPCBUBBLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB47F90)
-#define RPG_GAMECORE_PLAYNPCBUBBLETALK_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1EB47FB0)
-#define RPG_GAMECORE_PLAYNPCBUBBLETALK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB47F40)
+#define RPG_GAMECORE_PLAYNPCBUBBLETALK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F24F0)
+#define RPG_GAMECORE_PLAYNPCBUBBLETALK_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F9F2510)
+#define RPG_GAMECORE_PLAYNPCBUBBLETALK_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9F24A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayNPCBubbleTalk_TypeDefinitionIndex = 20740;
+	inline static constexpr unsigned int PlayNPCBubbleTalk_TypeDefinitionIndex = 21387;
 
 	class PlayNPCBubbleTalk : public ::RPG::GameCore::TaskConfig
 	{

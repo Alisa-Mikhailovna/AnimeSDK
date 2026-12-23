@@ -5,7 +5,7 @@ namespace RPG::GameCore { class HoyoTag; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropTagIndexer_1_TypeDefinitionIndex = 59041;
+	inline static constexpr unsigned int PropTagIndexer_1_TypeDefinitionIndex = 60173;
 
 	template <typename T>
 	class PropTagIndexer_1 : public ::System::Object

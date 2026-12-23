@@ -6,13 +6,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class UniversalHotFixBaseTask; }
 namespace RPG::GameCore { class UniversalHotFixTaskConfig; }
 
-#define RPG_GAMECORE_UNIVERSALHOTFIXBASETASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE89020)
-#define RPG_GAMECORE_UNIVERSALHOTFIXBASETASK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE89030)
-#define RPG_GAMECORE_UNIVERSALHOTFIXBASETASK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE88E00)
+#define RPG_GAMECORE_UNIVERSALHOTFIXBASETASK_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD32F90)
+#define RPG_GAMECORE_UNIVERSALHOTFIXBASETASK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD32FA0)
+#define RPG_GAMECORE_UNIVERSALHOTFIXBASETASK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD32D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UniversalHotFixBaseTask_TypeDefinitionIndex = 23798;
+	inline static constexpr unsigned int UniversalHotFixBaseTask_TypeDefinitionIndex = 24448;
 
 	class UniversalHotFixBaseTask : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SkillReadyDisplayOption_TypeDefinitionIndex = 18351;
+	inline static constexpr unsigned int SkillReadyDisplayOption_TypeDefinitionIndex = 18971;
 
 	enum class SkillReadyDisplayOption : ::System::UInt16
 	{

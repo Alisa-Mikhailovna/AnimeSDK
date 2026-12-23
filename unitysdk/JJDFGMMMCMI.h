@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JJDFGMMMCMI_TypeDefinitionIndex = 29706;
+inline static constexpr unsigned int JJDFGMMMCMI_TypeDefinitionIndex = 30466;
 
 	enum class JJDFGMMMCMI : ::System::Int32
 	{

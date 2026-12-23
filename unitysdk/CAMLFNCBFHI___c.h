@@ -4,18 +4,18 @@
 class CAMLFNCBFHI;
 namespace System { class Object; }
 
-#define CAMLFNCBFHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3223A0)
-#define CAMLFNCBFHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3223E0)
-#define CAMLFNCBFHI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3223F0)
+#define CAMLFNCBFHI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x201EF8F0)
+#define CAMLFNCBFHI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x201EF930)
+#define CAMLFNCBFHI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x201EF940)
 
-inline static constexpr unsigned int CAMLFNCBFHI___c_TypeDefinitionIndex = 28278;
+inline static constexpr unsigned int CAMLFNCBFHI___c_TypeDefinitionIndex = 28996;
 
 	class CAMLFNCBFHI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58C90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4E1B0);
 		}
 
 		static ::System::Void _cctor()

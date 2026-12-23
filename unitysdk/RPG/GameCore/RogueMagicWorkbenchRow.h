@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueMagicWorkbenchRow; }
 
-#define RPG_GAMECORE_ROGUEMAGICWORKBENCHROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC22040)
-#define RPG_GAMECORE_ROGUEMAGICWORKBENCHROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC21F00)
+#define RPG_GAMECORE_ROGUEMAGICWORKBENCHROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC9220)
+#define RPG_GAMECORE_ROGUEMAGICWORKBENCHROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAC90E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueMagicWorkbenchRow_TypeDefinitionIndex = 15026;
+	inline static constexpr unsigned int RogueMagicWorkbenchRow_TypeDefinitionIndex = 15394;
 
 	class RogueMagicWorkbenchRow : public ::System::Object
 	{

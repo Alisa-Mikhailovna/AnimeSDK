@@ -5,35 +5,35 @@ namespace RPG::AvatarSystem { class IAvatar; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define EOOMOGCAAPH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x164DF630)
-#define EOOMOGCAAPH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x164DF660)
-#define EOOMOGCAAPH___C__ORDERBYDAMAGETYPE_B__5_0_OFFSET UNITYSDK_OFFSET(0x164DF670)
-#define EOOMOGCAAPH___C__PREFERHIGHERRARITY_B__7_0_OFFSET UNITYSDK_OFFSET(0x164DF6E0)
-#define EOOMOGCAAPH___C__PREFERLATERRELEASED_B__6_0_OFFSET UNITYSDK_OFFSET(0x164DF680)
+#define EOOMOGCAAPH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16FB5200)
+#define EOOMOGCAAPH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16FB5230)
+#define EOOMOGCAAPH___C__ORDERBYDAMAGETYPE_B__5_0_OFFSET UNITYSDK_OFFSET(0x16FB5240)
+#define EOOMOGCAAPH___C__PREFERHIGHERRARITY_B__7_0_OFFSET UNITYSDK_OFFSET(0x16FB52B0)
+#define EOOMOGCAAPH___C__PREFERLATERRELEASED_B__6_0_OFFSET UNITYSDK_OFFSET(0x16FB5250)
 
-inline static constexpr unsigned int EOOMOGCAAPH___c_TypeDefinitionIndex = 64240;
+inline static constexpr unsigned int EOOMOGCAAPH___c_TypeDefinitionIndex = 65418;
 
 	class EOOMOGCAAPH___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>** StaticGet___9__7_0()
+		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>** StaticGet___9__6_0()
 		{
-			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32940);
+			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xBCB0);
 		}
 
 		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>** StaticGet___9__5_0()
 		{
-			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32948);
-		}
-
-		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>** StaticGet___9__6_0()
-		{
-			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32950);
+			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xBCB8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32958);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xBCC0);
+		}
+
+		static ::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>** StaticGet___9__7_0()
+		{
+			return (::System::Func_2<::RPG::AvatarSystem::IAvatar*, ::System::Int32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0xBCC8);
 		}
 
 		static ::System::Void _cctor()

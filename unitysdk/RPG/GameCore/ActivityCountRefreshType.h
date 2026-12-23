@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActivityCountRefreshType_TypeDefinitionIndex = 11526;
+	inline static constexpr unsigned int ActivityCountRefreshType_TypeDefinitionIndex = 11889;
 
 	enum class ActivityCountRefreshType : ::System::Int32
 	{

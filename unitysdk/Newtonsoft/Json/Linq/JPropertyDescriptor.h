@@ -3,11 +3,11 @@
 #include "unitysdk/System/ComponentModel/PropertyDescriptor.h"
 namespace System { class Type; }
 
-#define NEWTONSOFT_JSON_LINQ_JPROPERTYDESCRIPTOR_GET_PROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x1D547990)
+#define NEWTONSOFT_JSON_LINQ_JPROPERTYDESCRIPTOR_GET_PROPERTYTYPE_OFFSET UNITYSDK_OFFSET(0x1E386B20)
 
 namespace Newtonsoft::Json::Linq
 {
-	inline static constexpr unsigned int JPropertyDescriptor_TypeDefinitionIndex = 9760;
+	inline static constexpr unsigned int JPropertyDescriptor_TypeDefinitionIndex = 9889;
 
 	class JPropertyDescriptor : public ::System::ComponentModel::PropertyDescriptor
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GoodsClass; }
 
-#define RPG_GAMECORE_GOODSCLASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E92A490)
-#define RPG_GAMECORE_GOODSCLASS_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E92A3A0)
+#define RPG_GAMECORE_GOODSCLASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7BAB30)
+#define RPG_GAMECORE_GOODSCLASS_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7BAA40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GoodsClass_TypeDefinitionIndex = 12687;
+	inline static constexpr unsigned int GoodsClass_TypeDefinitionIndex = 13052;
 
 	class GoodsClass : public ::System::Object
 	{

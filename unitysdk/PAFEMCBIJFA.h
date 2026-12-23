@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCheckFloorCustomBoolV2; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PAFEMCBIJFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC8C9D40)
-#define PAFEMCBIJFA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC8C9D70)
+#define PAFEMCBIJFA_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D6990)
+#define PAFEMCBIJFA_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD0D69C0)
 
-inline static constexpr unsigned int PAFEMCBIJFA_TypeDefinitionIndex = 53657;
+inline static constexpr unsigned int PAFEMCBIJFA_TypeDefinitionIndex = 54785;
 
 	class PAFEMCBIJFA
 	{

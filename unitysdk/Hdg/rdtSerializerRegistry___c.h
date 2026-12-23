@@ -5,79 +5,79 @@ namespace Hdg { class rdtSerializerRegistry; }
 namespace Hdg { class rdtSerializerRegistry_ConvertObjectDelegate; }
 namespace System { class Object; }
 
-#define HDG_RDTSERIALIZERREGISTRY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB5AAB00)
-#define HDG_RDTSERIALIZERREGISTRY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB5AAB30)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_0_OFFSET UNITYSDK_OFFSET(0xB5AAB40)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_1_OFFSET UNITYSDK_OFFSET(0xB5AAC10)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_2_OFFSET UNITYSDK_OFFSET(0xB5AACE0)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_3_OFFSET UNITYSDK_OFFSET(0xB5AADA0)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_4_OFFSET UNITYSDK_OFFSET(0xB5AAE60)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_5_OFFSET UNITYSDK_OFFSET(0xB5AAF20)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_6_OFFSET UNITYSDK_OFFSET(0xB5AAFF0)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_7_OFFSET UNITYSDK_OFFSET(0xB5AB0B0)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_8_OFFSET UNITYSDK_OFFSET(0xB5AB230)
-#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_9_OFFSET UNITYSDK_OFFSET(0xB5AB320)
+#define HDG_RDTSERIALIZERREGISTRY___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xB8E1A40)
+#define HDG_RDTSERIALIZERREGISTRY___C_CTOR_OFFSET UNITYSDK_OFFSET(0xB8E1A70)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_0_OFFSET UNITYSDK_OFFSET(0xB8E1A80)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_1_OFFSET UNITYSDK_OFFSET(0xB8E1B50)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_2_OFFSET UNITYSDK_OFFSET(0xB8E1C20)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_3_OFFSET UNITYSDK_OFFSET(0xB8E1CE0)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_4_OFFSET UNITYSDK_OFFSET(0xB8E1DA0)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_5_OFFSET UNITYSDK_OFFSET(0xB8E1E60)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_6_OFFSET UNITYSDK_OFFSET(0xB8E1F30)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_7_OFFSET UNITYSDK_OFFSET(0xB8E1FF0)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_8_OFFSET UNITYSDK_OFFSET(0xB8E2160)
+#define HDG_RDTSERIALIZERREGISTRY___C___CTOR_B__11_9_OFFSET UNITYSDK_OFFSET(0xB8E2250)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int rdtSerializerRegistry___c_TypeDefinitionIndex = 47997;
+	inline static constexpr unsigned int rdtSerializerRegistry___c_TypeDefinitionIndex = 48843;
 
 	class rdtSerializerRegistry___c : public ::System::Object
 	{
 	public:
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_4()
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_9()
 		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16560);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_6()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16568);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_3()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16570);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_1()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16578);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_8()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16580);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_0()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16588);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_7()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16590);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_5()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x16598);
-		}
-
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_2()
-		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x165A0);
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64460);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x165A8);
+			return (::System::Object**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64468);
 		}
 
-		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_9()
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_2()
 		{
-			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x165B0);
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64470);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_6()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64478);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_5()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64480);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_1()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64488);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_0()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64490);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_4()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x64498);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_3()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x644A0);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_8()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x644A8);
+		}
+
+		static ::Hdg::rdtSerializerRegistry_ConvertObjectDelegate** StaticGet___9__11_7()
+		{
+			return (::Hdg::rdtSerializerRegistry_ConvertObjectDelegate**)UnitySDK::FromName("Hdg", "<>c")->GetStaticField(0x644B0);
 		}
 
 		static ::System::Void _cctor()

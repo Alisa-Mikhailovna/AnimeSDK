@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityPropertyChangeReason_TypeDefinitionIndex = 10491;
+	inline static constexpr unsigned int AbilityPropertyChangeReason_TypeDefinitionIndex = 10782;
 
 	enum class AbilityPropertyChangeReason : ::System::Int32
 	{

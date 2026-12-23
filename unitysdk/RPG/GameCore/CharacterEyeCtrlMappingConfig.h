@@ -7,12 +7,12 @@ namespace RPG::GameCore { class CharacterEyeCtrlMappingConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_CHARACTEREYECTRLMAPPINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E782060)
-#define RPG_GAMECORE_CHARACTEREYECTRLMAPPINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E781F80)
+#define RPG_GAMECORE_CHARACTEREYECTRLMAPPINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F630A90)
+#define RPG_GAMECORE_CHARACTEREYECTRLMAPPINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6309B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterEyeCtrlMappingConfig_TypeDefinitionIndex = 17617;
+	inline static constexpr unsigned int CharacterEyeCtrlMappingConfig_TypeDefinitionIndex = 18237;
 
 	class CharacterEyeCtrlMappingConfig : public ::RPG::GameCore::JsonConfig
 	{

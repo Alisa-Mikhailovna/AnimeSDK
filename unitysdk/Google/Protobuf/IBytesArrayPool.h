@@ -3,7 +3,7 @@
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int IBytesArrayPool_TypeDefinitionIndex = 5399;
+	inline static constexpr unsigned int IBytesArrayPool_TypeDefinitionIndex = 5411;
 
 	class IBytesArrayPool
 	{

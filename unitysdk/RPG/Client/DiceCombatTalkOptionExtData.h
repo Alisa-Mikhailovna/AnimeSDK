@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_DICECOMBATTALKOPTIONEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD688C80)
+#define RPG_CLIENT_DICECOMBATTALKOPTIONEXTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xDF30180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DiceCombatTalkOptionExtData_TypeDefinitionIndex = 69986;
+	inline static constexpr unsigned int DiceCombatTalkOptionExtData_TypeDefinitionIndex = 71188;
 
 	class DiceCombatTalkOptionExtData : public ::System::Object
 	{

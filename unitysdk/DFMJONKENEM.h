@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class GKLHNHFCDBL_AEGLMCLGDJA;
+class GKLHNHFCDBL_GECEPDCMFFO;
 namespace RPG::Client { class RogueTournBuildRefHttpDataItem; }
 
-#define DFMJONKENEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF19B3A0)
-#define DFMJONKENEM_FNCNMCEOALF_OFFSET UNITYSDK_OFFSET(0xF19AFC0)
-#define DFMJONKENEM_GGLPLMALONK_OFFSET UNITYSDK_OFFSET(0xF19B330)
+#define DFMJONKENEM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE27E90)
+#define DFMJONKENEM_FNCNMCEOALF_OFFSET UNITYSDK_OFFSET(0xFE27AB0)
+#define DFMJONKENEM_GGLPLMALONK_OFFSET UNITYSDK_OFFSET(0xFE27E20)
 
-inline static constexpr unsigned int DFMJONKENEM_TypeDefinitionIndex = 69454;
+inline static constexpr unsigned int DFMJONKENEM_TypeDefinitionIndex = 70655;
 
 	class DFMJONKENEM : public ::System::Object
 	{
@@ -18,9 +18,9 @@ inline static constexpr unsigned int DFMJONKENEM_TypeDefinitionIndex = 69454;
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DFMJONKENEM_CTOR_OFFSET))(this);
 		}
 
-		::RPG::Client::RogueTournBuildRefHttpDataItem* FNCNMCEOALF(::GKLHNHFCDBL_AEGLMCLGDJA* a1)
+		::RPG::Client::RogueTournBuildRefHttpDataItem* FNCNMCEOALF(::GKLHNHFCDBL_GECEPDCMFFO* a1)
 		{
-			return ((::RPG::Client::RogueTournBuildRefHttpDataItem*(*)(::PVOID, ::GKLHNHFCDBL_AEGLMCLGDJA*))((::PBYTE)hIl2Cpp + DFMJONKENEM_FNCNMCEOALF_OFFSET))(this, a1);
+			return ((::RPG::Client::RogueTournBuildRefHttpDataItem*(*)(::PVOID, ::GKLHNHFCDBL_GECEPDCMFFO*))((::PBYTE)hIl2Cpp + DFMJONKENEM_FNCNMCEOALF_OFFSET))(this, a1);
 		}
 
 		::System::Void GGLPLMALONK(::System::UInt32 a1, ::System::UInt32 a2, ::System::UInt32 a3)

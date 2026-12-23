@@ -5,25 +5,25 @@ namespace RPG::Client { class RogueTournPersonaGameStyleGiftData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEA9FE10)
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEA9FE40)
-#define RPG_CLIENT_ROGUETOURNPERSONASTYLEINFO___C__GETGIFTSFORMENU_B__8_0_OFFSET UNITYSDK_OFFSET(0xEA9FE50)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEINFO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF45CD00)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEINFO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF45CD30)
+#define RPG_CLIENT_ROGUETOURNPERSONASTYLEINFO___C__GETGIFTSFORMENU_B__8_0_OFFSET UNITYSDK_OFFSET(0xF45CD40)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournPersonaStyleInfo___c_TypeDefinitionIndex = 69704;
+	inline static constexpr unsigned int RogueTournPersonaStyleInfo___c_TypeDefinitionIndex = 70905;
 
 	class RogueTournPersonaStyleInfo___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::Client::RogueTournPersonaGameStyleGiftData*, ::System::Boolean>** StaticGet___9__8_0()
-		{
-			return (::System::Func_2<::RPG::Client::RogueTournPersonaGameStyleGiftData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72990);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x72998);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x77300);
+		}
+
+		static ::System::Func_2<::RPG::Client::RogueTournPersonaGameStyleGiftData*, ::System::Boolean>** StaticGet___9__8_0()
+		{
+			return (::System::Func_2<::RPG::Client::RogueTournPersonaGameStyleGiftData*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x77308);
 		}
 
 		static ::System::Void _cctor()

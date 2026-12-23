@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelPerformanceHideType_TypeDefinitionIndex = 17357;
+	inline static constexpr unsigned int LevelPerformanceHideType_TypeDefinitionIndex = 17974;
 
 	enum class LevelPerformanceHideType : ::System::UInt16
 	{

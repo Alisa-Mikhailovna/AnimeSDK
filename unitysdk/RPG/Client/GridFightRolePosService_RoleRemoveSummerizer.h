@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/GridFightUpdateSummarizer.h"
 
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_ROLEREMOVESUMMERIZER_CTOR_OFFSET UNITYSDK_OFFSET(0xDC538A0)
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_ROLEREMOVESUMMERIZER_UPDATEREMOVEROLE_OFFSET UNITYSDK_OFFSET(0xDC53840)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_ROLEREMOVESUMMERIZER_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F3B50)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_ROLEREMOVESUMMERIZER_UPDATEREMOVEROLE_OFFSET UNITYSDK_OFFSET(0xE5F3AF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRolePosService_RoleRemoveSummerizer_TypeDefinitionIndex = 66407;
+	inline static constexpr unsigned int GridFightRolePosService_RoleRemoveSummerizer_TypeDefinitionIndex = 67595;
 
 	class GridFightRolePosService_RoleRemoveSummerizer : public ::RPG::Client::GridFightUpdateSummarizer
 	{

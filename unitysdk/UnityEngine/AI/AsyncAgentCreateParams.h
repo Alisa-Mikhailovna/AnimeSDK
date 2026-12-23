@@ -5,7 +5,7 @@
 
 namespace UnityEngine::AI
 {
-	inline static constexpr unsigned int AsyncAgentCreateParams_TypeDefinitionIndex = 5673;
+	inline static constexpr unsigned int AsyncAgentCreateParams_TypeDefinitionIndex = 5686;
 
 	struct alignas(4) AsyncAgentCreateParams
 	{

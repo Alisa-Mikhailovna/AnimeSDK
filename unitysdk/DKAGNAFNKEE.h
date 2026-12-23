@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class IMEFEGGEMIJ;
 
-#define DKAGNAFNKEE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEF820)
-#define DKAGNAFNKEE_LPOMBDLDBAF_OFFSET UNITYSDK_OFFSET(0x1DBEF780)
+#define DKAGNAFNKEE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA5F640)
+#define DKAGNAFNKEE_LPOMBDLDBAF_OFFSET UNITYSDK_OFFSET(0x1EA5F5A0)
 
-inline static constexpr unsigned int DKAGNAFNKEE_TypeDefinitionIndex = 43053;
+inline static constexpr unsigned int DKAGNAFNKEE_TypeDefinitionIndex = 43699;
 
 	class DKAGNAFNKEE : public ::System::Object
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::MechCraft::ViewModel { class MechCraftTalentPointPhaseViewModel; }
 
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTTALENTPOINTPHASEVIEWMODEL_FACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0xE115A50)
-#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTTALENTPOINTPHASEVIEWMODEL_FACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xE115B00)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTTALENTPOINTPHASEVIEWMODEL_FACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0xEAC81E0)
+#define RPG_CLIENT_MECHCRAFT_VIEWMODEL_MECHCRAFTTALENTPOINTPHASEVIEWMODEL_FACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xEAC8290)
 
 namespace RPG::Client::MechCraft::ViewModel
 {
-	inline static constexpr unsigned int MechCraftTalentPointPhaseViewModel_Factory_TypeDefinitionIndex = 82543;
+	inline static constexpr unsigned int MechCraftTalentPointPhaseViewModel_Factory_TypeDefinitionIndex = 84453;
 
 	class MechCraftTalentPointPhaseViewModel_Factory : public ::System::Object
 	{

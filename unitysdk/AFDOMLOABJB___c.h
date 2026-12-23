@@ -4,18 +4,18 @@
 class AFDOMLOABJB;
 namespace System { class Object; }
 
-#define AFDOMLOABJB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3D0B70)
-#define AFDOMLOABJB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3D0BB0)
-#define AFDOMLOABJB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F3D0BC0)
+#define AFDOMLOABJB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2029AF80)
+#define AFDOMLOABJB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2029AFC0)
+#define AFDOMLOABJB___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2029AFD0)
 
-inline static constexpr unsigned int AFDOMLOABJB___c_TypeDefinitionIndex = 33042;
+inline static constexpr unsigned int AFDOMLOABJB___c_TypeDefinitionIndex = 33800;
 
 	class AFDOMLOABJB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3A8C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26C60);
 		}
 
 		static ::System::Void _cctor()

@@ -6,21 +6,21 @@ namespace RPG::Client::Promises { class Promise; }
 namespace RPG::GameCore { class SetFlipperLightDeviceFollowPlayer; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GHHJPHAOIPM_CTOR_OFFSET UNITYSDK_OFFSET(0x1695BBA0)
-#define GHHJPHAOIPM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1695BEF0)
-#define GHHJPHAOIPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1695BC20)
-#define GHHJPHAOIPM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1695BF30)
-#define GHHJPHAOIPM_TICK_OFFSET UNITYSDK_OFFSET(0x1695C030)
+#define GHHJPHAOIPM_CTOR_OFFSET UNITYSDK_OFFSET(0x174B01D0)
+#define GHHJPHAOIPM_DISPOSE_OFFSET UNITYSDK_OFFSET(0x174B0520)
+#define GHHJPHAOIPM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x174B0250)
+#define GHHJPHAOIPM_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x174B0560)
+#define GHHJPHAOIPM_TICK_OFFSET UNITYSDK_OFFSET(0x174B0660)
 
-inline static constexpr unsigned int GHHJPHAOIPM_TypeDefinitionIndex = 53916;
+inline static constexpr unsigned int GHHJPHAOIPM_TypeDefinitionIndex = 55045;
 
 	class GHHJPHAOIPM : public ::GELIALJDFBL
 	{
 	public:
 		::RPG::Client::Promises::Promise* BCFFALPHNMN; // 0x18
-		::KFELGAIGHAP* KKFFHMEJAPL; // 0x20
-		::RPG::GameCore::SetFlipperLightDeviceFollowPlayer* OFKGLJOAMLD; // 0x28
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x30
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::KFELGAIGHAP* KKFFHMEJAPL; // 0x28
+		::RPG::GameCore::SetFlipperLightDeviceFollowPlayer* OFKGLJOAMLD; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetFlipperLightDeviceFollowPlayer* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetFlipperLightDeviceFollowPlayer*))((::PBYTE)hIl2Cpp + GHHJPHAOIPM_CTOR_OFFSET))(this, a1, a2);

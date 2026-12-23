@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class SimpleTalkTargetBehavior; }
 
-#define RPG_CLIENT_SIMPLETALKTARGETBEHAVIORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xEB36690)
+#define RPG_CLIENT_SIMPLETALKTARGETBEHAVIORINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF4EE450)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpleTalkTargetBehaviorInfo_TypeDefinitionIndex = 62133;
+	inline static constexpr unsigned int SimpleTalkTargetBehaviorInfo_TypeDefinitionIndex = 63294;
 
 	class SimpleTalkTargetBehaviorInfo : public ::System::Object
 	{

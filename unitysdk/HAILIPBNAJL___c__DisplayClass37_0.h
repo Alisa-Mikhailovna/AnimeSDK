@@ -9,20 +9,20 @@ class PHEHGMEOKMB;
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HAILIPBNAJL___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7DAED0)
-#define HAILIPBNAJL___C__DISPLAYCLASS37_0___CALCDICESCOREBYAILEVEL_B__1_OFFSET UNITYSDK_OFFSET(0x1D7DCA80)
+#define HAILIPBNAJL___C__DISPLAYCLASS37_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E61E030)
+#define HAILIPBNAJL___C__DISPLAYCLASS37_0___CALCDICESCOREBYAILEVEL_B__1_OFFSET UNITYSDK_OFFSET(0x1E61FBC0)
 
-inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass37_0_TypeDefinitionIndex = 37343;
+inline static constexpr unsigned int HAILIPBNAJL___c__DisplayClass37_0_TypeDefinitionIndex = 38003;
 
 	class HAILIPBNAJL___c__DisplayClass37_0 : public ::System::Object
 	{
 	public:
 		::OKCLMKOCLKL* context; // 0x10
-		::System::Collections::Generic::List_1<::System::ValueTuple_2<::PHEHGMEOKMB*, ::System::UInt64>>* CalcedDiceIndexScoreList; // 0x18
-		::MOCPBOFGDCP* scoreCalcContext; // 0x20
-		::System::Collections::Generic::List_1<::System::Int32>* selectedDiceContentIDList; // 0x28
-		::System::Action_1<::System::UInt64>* __9__1; // 0x30
-		::HAILIPBNAJL* __4__this; // 0x38
+		::MOCPBOFGDCP* scoreCalcContext; // 0x18
+		::System::Action_1<::System::UInt64>* __9__1; // 0x20
+		::System::Collections::Generic::List_1<::System::ValueTuple_2<::PHEHGMEOKMB*, ::System::UInt64>>* CalcedDiceIndexScoreList; // 0x28
+		::HAILIPBNAJL* __4__this; // 0x30
+		::System::Collections::Generic::List_1<::System::Int32>* selectedDiceContentIDList; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HAILIPBNAJL___C__DISPLAYCLASS37_0_CTOR_OFFSET))(this);

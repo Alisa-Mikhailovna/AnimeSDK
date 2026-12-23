@@ -4,7 +4,7 @@
 
 namespace MiHoYo::SDK::PluginUI
 {
-	inline static constexpr unsigned int PluginUIConstants_ToastElements_TypeDefinitionIndex = 9186;
+	inline static constexpr unsigned int PluginUIConstants_ToastElements_TypeDefinitionIndex = 9305;
 
 	class PluginUIConstants_ToastElements : public ::System::Object
 	{

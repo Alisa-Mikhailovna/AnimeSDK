@@ -3,7 +3,7 @@
 
 namespace Newtonsoft::Json
 {
-	inline static constexpr unsigned int NullValueHandling_TypeDefinitionIndex = 9630;
+	inline static constexpr unsigned int NullValueHandling_TypeDefinitionIndex = 9759;
 
 	enum class NullValueHandling : ::System::Int32
 	{

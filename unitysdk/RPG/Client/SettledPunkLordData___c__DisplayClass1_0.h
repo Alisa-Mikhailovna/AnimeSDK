@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class BGFNFLBFBPC;
 
-#define RPG_CLIENT_SETTLEDPUNKLORDDATA___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEB1FE70)
-#define RPG_CLIENT_SETTLEDPUNKLORDDATA___C__DISPLAYCLASS1_0__SYNCSETTLEDRECORDINFO_B__0_OFFSET UNITYSDK_OFFSET(0xEB20320)
+#define RPG_CLIENT_SETTLEDPUNKLORDDATA___C__DISPLAYCLASS1_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF4D9FD0)
+#define RPG_CLIENT_SETTLEDPUNKLORDDATA___C__DISPLAYCLASS1_0__SYNCSETTLEDRECORDINFO_B__0_OFFSET UNITYSDK_OFFSET(0xF4DA450)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SettledPunkLordData___c__DisplayClass1_0_TypeDefinitionIndex = 68683;
+	inline static constexpr unsigned int SettledPunkLordData___c__DisplayClass1_0_TypeDefinitionIndex = 69884;
 
 	class SettledPunkLordData___c__DisplayClass1_0 : public ::System::Object
 	{

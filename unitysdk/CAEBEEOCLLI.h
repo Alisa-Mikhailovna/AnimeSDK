@@ -7,10 +7,10 @@ namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudCardAreaViewMode
 namespace RPG::Client::FateRin::Battle { class IFateRinBattleHudInputBrain; }
 namespace RPG::Client::FateRin::Battle { class IFateRinCardHitTestService; }
 
-#define CAEBEEOCLLI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCB60570)
-#define CAEBEEOCLLI_CTOR_OFFSET UNITYSDK_OFFSET(0xCB604F0)
+#define CAEBEEOCLLI_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xD521810)
+#define CAEBEEOCLLI_CTOR_OFFSET UNITYSDK_OFFSET(0xD521790)
 
-inline static constexpr unsigned int CAEBEEOCLLI_TypeDefinitionIndex = 83702;
+inline static constexpr unsigned int CAEBEEOCLLI_TypeDefinitionIndex = 85629;
 
 	class CAEBEEOCLLI : public ::System::Object
 	{

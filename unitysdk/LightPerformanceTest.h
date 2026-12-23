@@ -7,12 +7,12 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine::UI { class Text; }
 
-#define LIGHTPERFORMANCETEST_CTOR_OFFSET UNITYSDK_OFFSET(0xC099900)
-#define LIGHTPERFORMANCETEST_PFINPHBBPBP_OFFSET UNITYSDK_OFFSET(0xC099090)
-#define LIGHTPERFORMANCETEST_START_OFFSET UNITYSDK_OFFSET(0xC098BB0)
-#define LIGHTPERFORMANCETEST_UPDATE_OFFSET UNITYSDK_OFFSET(0xC099870)
+#define LIGHTPERFORMANCETEST_CTOR_OFFSET UNITYSDK_OFFSET(0xC850540)
+#define LIGHTPERFORMANCETEST_PFINPHBBPBP_OFFSET UNITYSDK_OFFSET(0xC84FCD0)
+#define LIGHTPERFORMANCETEST_START_OFFSET UNITYSDK_OFFSET(0xC84F7F0)
+#define LIGHTPERFORMANCETEST_UPDATE_OFFSET UNITYSDK_OFFSET(0xC8504B0)
 
-inline static constexpr unsigned int LightPerformanceTest_TypeDefinitionIndex = 48349;
+inline static constexpr unsigned int LightPerformanceTest_TypeDefinitionIndex = 49195;
 
 	class LightPerformanceTest : public ::UnityEngine::MonoBehaviour
 	{

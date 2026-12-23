@@ -7,25 +7,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ComicDessertLevelRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COMICDESSERTLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DD110)
-#define RPG_GAMECORE_COMICDESSERTLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7DCE00)
+#define RPG_GAMECORE_COMICDESSERTLEVELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69CBC0)
+#define RPG_GAMECORE_COMICDESSERTLEVELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F69C8B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ComicDessertLevelRow_TypeDefinitionIndex = 11223;
+	inline static constexpr unsigned int ComicDessertLevelRow_TypeDefinitionIndex = 11555;
 
 	class ComicDessertLevelRow : public ::System::Object
 	{
 	public:
 		::System::String* LevelConfigPath; // 0x10
 		::Il2CppArray<::RPG::GameCore::SpecialGuestType>* SpecialGuestIDList; // 0x18
-		::System::UInt32 ID; // 0x20
-		::RPG::GameCore::ExtraLevelResultType ExtraLevelResultType; // 0x24
-		::System::UInt32 RequiredCustomerCount; // 0x28
-		::System::UInt32 RequiredCoin; // 0x2C
-		::System::UInt32 TalkGroupID; // 0x30
-		::System::UInt32 ExtraLevelResultID; // 0x34
-		::System::UInt32 InstructionID; // 0x38
+		::System::UInt32 RequiredCoin; // 0x20
+		::System::UInt32 ExtraLevelResultID; // 0x24
+		::System::UInt32 ID; // 0x28
+		::System::UInt32 RequiredCustomerCount; // 0x2C
+		::System::UInt32 InstructionID; // 0x30
+		::RPG::GameCore::ExtraLevelResultType ExtraLevelResultType; // 0x34
+		::System::UInt32 TalkGroupID; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_COMICDESSERTLEVELROW_CTOR_OFFSET))(this);

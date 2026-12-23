@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPartialFlipDeviceState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GBBBLEPACEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1687B720)
-#define GBBBLEPACEC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1687B750)
+#define GBBBLEPACEC_CTOR_OFFSET UNITYSDK_OFFSET(0x1737BB00)
+#define GBBBLEPACEC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1737BB30)
 
-inline static constexpr unsigned int GBBBLEPACEC_TypeDefinitionIndex = 53902;
+inline static constexpr unsigned int GBBBLEPACEC_TypeDefinitionIndex = 55031;
 
 	class GBBBLEPACEC
 	{

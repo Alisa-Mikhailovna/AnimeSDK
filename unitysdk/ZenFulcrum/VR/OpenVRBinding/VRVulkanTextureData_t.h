@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int VRVulkanTextureData_t_TypeDefinitionIndex = 40209;
+	inline static constexpr unsigned int VRVulkanTextureData_t_TypeDefinitionIndex = 40868;
 
 	struct alignas(4) VRVulkanTextureData_t
 	{

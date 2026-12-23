@@ -4,18 +4,18 @@
 class CIDKLLMAIGP;
 namespace System { class Object; }
 
-#define CIDKLLMAIGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3A0070)
-#define CIDKLLMAIGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3A00B0)
-#define CIDKLLMAIGP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F3A00C0)
+#define CIDKLLMAIGP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2026D710)
+#define CIDKLLMAIGP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2026D750)
+#define CIDKLLMAIGP___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2026D760)
 
-inline static constexpr unsigned int CIDKLLMAIGP___c_TypeDefinitionIndex = 28328;
+inline static constexpr unsigned int CIDKLLMAIGP___c_TypeDefinitionIndex = 29046;
 
 	class CIDKLLMAIGP___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10D00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5ED70);
 		}
 
 		static ::System::Void _cctor()

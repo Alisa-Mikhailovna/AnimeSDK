@@ -8,143 +8,143 @@ namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 namespace UnityEngine { class Transform; }
 
-#define JDLGAODEILH_BPIIOOFIDJC_OFFSET UNITYSDK_OFFSET(0xB91C4E0)
-#define JDLGAODEILH_CCTOR_OFFSET UNITYSDK_OFFSET(0xB91BD60)
-#define JDLGAODEILH_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xB91C7B0)
-#define JDLGAODEILH_CLHDLMHCIGF_OFFSET UNITYSDK_OFFSET(0xB91C890)
-#define JDLGAODEILH_CTOR_OFFSET UNITYSDK_OFFSET(0xB91E7A0)
-#define JDLGAODEILH_EJDFCNLIAJC_OFFSET UNITYSDK_OFFSET(0xB91BEE0)
-#define JDLGAODEILH_ELKMGLNHEJF_OFFSET UNITYSDK_OFFSET(0xB91C5B0)
-#define JDLGAODEILH_HBOHKIPCHHE_OFFSET UNITYSDK_OFFSET(0xB91D1D0)
-#define JDLGAODEILH_HKLFPDJACPF_OFFSET UNITYSDK_OFFSET(0xB91C830)
-#define JDLGAODEILH_HPJPMHKDIJF_OFFSET UNITYSDK_OFFSET(0xB91E0A0)
-#define JDLGAODEILH_JJINILFDJOF_OFFSET UNITYSDK_OFFSET(0xB91D440)
-#define JDLGAODEILH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xB91C520)
-#define JDLGAODEILH_LAPPMCNADCD_OFFSET UNITYSDK_OFFSET(0xB91D480)
-#define JDLGAODEILH_LLKIJKEANDP_OFFSET UNITYSDK_OFFSET(0xB91BF30)
-#define JDLGAODEILH_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xB91C720)
-#define JDLGAODEILH_NEDELEMLCBG_OFFSET UNITYSDK_OFFSET(0xB91C3C0)
-#define JDLGAODEILH_OCFJELBEKEK_OFFSET UNITYSDK_OFFSET(0xB91DB30)
-#define JDLGAODEILH_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xB91C620)
-#define JDLGAODEILH_PONNLAGFLIP_OFFSET UNITYSDK_OFFSET(0xB91C400)
-#define JDLGAODEILH_TICK_OFFSET UNITYSDK_OFFSET(0xB91C6C0)
+#define JDLGAODEILH_BPIIOOFIDJC_OFFSET UNITYSDK_OFFSET(0xBFFDE40)
+#define JDLGAODEILH_CCTOR_OFFSET UNITYSDK_OFFSET(0xBFFD6C0)
+#define JDLGAODEILH_CGEJMGFOLMP_OFFSET UNITYSDK_OFFSET(0xBFFE380)
+#define JDLGAODEILH_CLHDLMHCIGF_OFFSET UNITYSDK_OFFSET(0xBFFE4A0)
+#define JDLGAODEILH_CTOR_OFFSET UNITYSDK_OFFSET(0xBFFF860)
+#define JDLGAODEILH_EJDFCNLIAJC_OFFSET UNITYSDK_OFFSET(0xBFFD840)
+#define JDLGAODEILH_ELKMGLNHEJF_OFFSET UNITYSDK_OFFSET(0xBFFDF10)
+#define JDLGAODEILH_HBOHKIPCHHE_OFFSET UNITYSDK_OFFSET(0xBFFE080)
+#define JDLGAODEILH_HKLFPDJACPF_OFFSET UNITYSDK_OFFSET(0xBFFE400)
+#define JDLGAODEILH_HPJPMHKDIJF_OFFSET UNITYSDK_OFFSET(0xBFFEAB0)
+#define JDLGAODEILH_JJINILFDJOF_OFFSET UNITYSDK_OFFSET(0xBFFE460)
+#define JDLGAODEILH_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBFFDE80)
+#define JDLGAODEILH_LAPPMCNADCD_OFFSET UNITYSDK_OFFSET(0xBFFF1B0)
+#define JDLGAODEILH_LLKIJKEANDP_OFFSET UNITYSDK_OFFSET(0xBFFD890)
+#define JDLGAODEILH_MFCDKJIHDEH_OFFSET UNITYSDK_OFFSET(0xBFFE2F0)
+#define JDLGAODEILH_NEDELEMLCBG_OFFSET UNITYSDK_OFFSET(0xBFFDD20)
+#define JDLGAODEILH_OCFJELBEKEK_OFFSET UNITYSDK_OFFSET(0xBFFE540)
+#define JDLGAODEILH_PCNAKDOLCCD_OFFSET UNITYSDK_OFFSET(0xBFFDF80)
+#define JDLGAODEILH_PONNLAGFLIP_OFFSET UNITYSDK_OFFSET(0xBFFDD60)
+#define JDLGAODEILH_TICK_OFFSET UNITYSDK_OFFSET(0xBFFE020)
 
-inline static constexpr unsigned int JDLGAODEILH_TypeDefinitionIndex = 72761;
+inline static constexpr unsigned int JDLGAODEILH_TypeDefinitionIndex = 73976;
 
 	class JDLGAODEILH : public ::RPG::Client::TABehaviorBase
 	{
 	public:
-		::UnityEngine::Transform* BFJOMBDJAGH; // 0x38
-		::Il2CppArray<::UnityEngine::Renderer*>* MOECGMPCECP; // 0x40
-		::UnityEngine::Transform* FINIFMOAEMK; // 0x48
-		::UnityEngine::Material* ILKIEOPBAGE; // 0x50
+		::UnityEngine::Transform* FINIFMOAEMK; // 0x38
+		::UnityEngine::Transform* BFJOMBDJAGH; // 0x40
+		::UnityEngine::Material* ILKIEOPBAGE; // 0x48
+		::Il2CppArray<::UnityEngine::Renderer*>* MOECGMPCECP; // 0x50
 		::UnityEngine::MaterialPropertyBlock* IDGFNFGGDOL; // 0x58
 		::System::Single MALJJHBHMHG; // 0x60
 		::System::Single FHPCBOEPEKP; // 0x64
-		::System::Single CJCINIAFACG; // 0x68
-		::System::Boolean ACAPCHBDIBF; // 0x6C
-		::System::Boolean HEBPLACLNGC; // 0x6D
+		::System::Boolean HEBPLACLNGC; // 0x68
+		::System::Boolean ACAPCHBDIBF; // 0x69
 		::System::Byte _padding0[0x2];
-		::System::Single JKCALEMLIEE; // 0x70
+		::System::Single JKCALEMLIEE; // 0x6C
+		::System::Single CJCINIAFACG; // 0x70
 		::UnityEngine::Vector3 JIKBAIHEDIK; // 0x74
 		static ::UnityEngine::Material** StaticGet_ANCBLNADNKF()
 		{
-			return (::UnityEngine::Material**)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x67150);
-		}
-
-		static ::System::Int32* StaticGet_GHGIJLMGPHE()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A60);
-		}
-
-		static ::System::Int32* StaticGet_IKEBJGBKEFJ()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A64);
-		}
-
-		static ::System::Int32* StaticGet_LFGDDPEIELP()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A68);
-		}
-
-		static ::System::Int32* StaticGet_GIHHBHAJPGG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A6C);
-		}
-
-		static ::System::Int32* StaticGet_ALPDOFBNEON()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A70);
-		}
-
-		static ::System::Int32* StaticGet_OOEPKNMIEPM()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A74);
-		}
-
-		static ::System::Int32* StaticGet_GAPPGFFPNAG()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A78);
-		}
-
-		static ::System::Int32* StaticGet_FAIDGANDEJF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A7C);
-		}
-
-		static ::System::Int32* StaticGet_EHBPJJNEKFF()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A80);
-		}
-
-		static ::System::Int32* StaticGet_ICLIACKBCGK()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A84);
-		}
-
-		static ::System::Int32* StaticGet_MCPHJDHDMLE()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A88);
+			return (::UnityEngine::Material**)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x78920);
 		}
 
 		static ::System::Int32* StaticGet_LGKPCJBHFMB()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A8C);
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16730);
 		}
 
-		static ::System::Int32* StaticGet_EMAICDBDNNB()
+		static ::System::Int32* StaticGet_GIHHBHAJPGG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A90);
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16734);
 		}
 
-		static ::System::Int32* StaticGet_OANIFFAPPED()
+		static ::System::Int32* StaticGet_IKEBJGBKEFJ()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A94);
-		}
-
-		static ::System::Int32* StaticGet_HKMIOIEJKJD()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A98);
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16738);
 		}
 
 		static ::System::Int32* StaticGet_GFFMELBCGJL()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14A9C);
-		}
-
-		static ::System::Int32* StaticGet_EEJDJNCLILA()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14AA0);
-		}
-
-		static ::System::Int32* StaticGet_OAMALOGFAAH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14AA4);
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x1673C);
 		}
 
 		static ::System::Int32* StaticGet_IOIIJGDFLIF()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x14AA8);
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16740);
+		}
+
+		static ::System::Int32* StaticGet_EEJDJNCLILA()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16744);
+		}
+
+		static ::System::Int32* StaticGet_MCPHJDHDMLE()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16748);
+		}
+
+		static ::System::Int32* StaticGet_ICLIACKBCGK()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x1674C);
+		}
+
+		static ::System::Int32* StaticGet_OANIFFAPPED()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16750);
+		}
+
+		static ::System::Int32* StaticGet_HKMIOIEJKJD()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16754);
+		}
+
+		static ::System::Int32* StaticGet_GHGIJLMGPHE()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16758);
+		}
+
+		static ::System::Int32* StaticGet_LFGDDPEIELP()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x1675C);
+		}
+
+		static ::System::Int32* StaticGet_EMAICDBDNNB()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16760);
+		}
+
+		static ::System::Int32* StaticGet_OAMALOGFAAH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16764);
+		}
+
+		static ::System::Int32* StaticGet_GAPPGFFPNAG()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16768);
+		}
+
+		static ::System::Int32* StaticGet_OOEPKNMIEPM()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x1676C);
+		}
+
+		static ::System::Int32* StaticGet_FAIDGANDEJF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16770);
+		}
+
+		static ::System::Int32* StaticGet_EHBPJJNEKFF()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16774);
+		}
+
+		static ::System::Int32* StaticGet_ALPDOFBNEON()
+		{
+			return (::System::Int32*)UnitySDK::FromName("", "JDLGAODEILH")->GetStaticField(0x16778);
 		}
 
 		static ::System::Void _cctor()

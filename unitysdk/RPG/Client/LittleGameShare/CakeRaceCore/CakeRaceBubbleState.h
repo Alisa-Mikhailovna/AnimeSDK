@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::CakeRaceCore
 {
-	inline static constexpr unsigned int CakeRaceBubbleState_TypeDefinitionIndex = 38162;
+	inline static constexpr unsigned int CakeRaceBubbleState_TypeDefinitionIndex = 38822;
 
 	enum class CakeRaceBubbleState : ::System::Int32
 	{

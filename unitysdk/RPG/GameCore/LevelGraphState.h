@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGraphState_TypeDefinitionIndex = 59081;
+	inline static constexpr unsigned int LevelGraphState_TypeDefinitionIndex = 60213;
 
 	enum class LevelGraphState : ::System::Int32
 	{

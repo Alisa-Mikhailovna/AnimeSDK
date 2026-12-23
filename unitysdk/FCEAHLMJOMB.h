@@ -5,19 +5,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class WaveMonsterMaxCount; }
 
-#define FCEAHLMJOMB_CTOR_OFFSET UNITYSDK_OFFSET(0x165CF220)
-#define FCEAHLMJOMB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x165CF2D0)
-#define FCEAHLMJOMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165CF310)
-#define FCEAHLMJOMB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x165CF700)
-#define FCEAHLMJOMB_TICK_OFFSET UNITYSDK_OFFSET(0x165CF750)
+#define FCEAHLMJOMB_CTOR_OFFSET UNITYSDK_OFFSET(0x170ECCD0)
+#define FCEAHLMJOMB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x170ECD80)
+#define FCEAHLMJOMB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170ECDC0)
+#define FCEAHLMJOMB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x170ED1B0)
+#define FCEAHLMJOMB_TICK_OFFSET UNITYSDK_OFFSET(0x170ED200)
 
-inline static constexpr unsigned int FCEAHLMJOMB_TypeDefinitionIndex = 60221;
+inline static constexpr unsigned int FCEAHLMJOMB_TypeDefinitionIndex = 61357;
 
 	class FCEAHLMJOMB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::WaveMonsterMaxCount* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::WaveMonsterMaxCount* OFKGLJOAMLD; // 0x20
 		::RPG::GameCore::StringHash DIJHOMCLPEG; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::WaveMonsterMaxCount* a2)
 		{

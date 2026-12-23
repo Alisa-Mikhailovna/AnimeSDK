@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class ReduceStanceRatio; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_REDUCESTANCERATIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB8DF10)
-#define RPG_GAMECORE_REDUCESTANCERATIO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB8DF20)
-#define RPG_GAMECORE_REDUCESTANCERATIO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB8DED0)
+#define RPG_GAMECORE_REDUCESTANCERATIO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA65F80)
+#define RPG_GAMECORE_REDUCESTANCERATIO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA65F90)
+#define RPG_GAMECORE_REDUCESTANCERATIO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA65F40)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ReduceStanceRatio_TypeDefinitionIndex = 24012;
+	inline static constexpr unsigned int ReduceStanceRatio_TypeDefinitionIndex = 24662;
 
 	class ReduceStanceRatio : public ::RPG::GameCore::TaskConfig
 	{

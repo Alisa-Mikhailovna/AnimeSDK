@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EBLNJDHJONO_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1DF31690)
+#define EBLNJDHJONO_AFKMOKOLLPC_OFFSET UNITYSDK_OFFSET(0x1EDAC750)
 
-inline static constexpr unsigned int EBLNJDHJONO_TypeDefinitionIndex = 10717;
+inline static constexpr unsigned int EBLNJDHJONO_TypeDefinitionIndex = 11008;
 
 	class EBLNJDHJONO : public ::System::Object
 	{

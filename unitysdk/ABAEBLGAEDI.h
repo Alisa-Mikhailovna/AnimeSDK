@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define ABAEBLGAEDI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D5AF470)
-#define ABAEBLGAEDI_FGDKCJPMBEG_OFFSET UNITYSDK_OFFSET(0x1D5AEE40)
-#define ABAEBLGAEDI_JCOHKDCAOLF_OFFSET UNITYSDK_OFFSET(0x1D5AF390)
-#define ABAEBLGAEDI_PDHDOHAIJKD_OFFSET UNITYSDK_OFFSET(0x1D5AED30)
+#define ABAEBLGAEDI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3F2520)
+#define ABAEBLGAEDI_FGDKCJPMBEG_OFFSET UNITYSDK_OFFSET(0x1E3F1EF0)
+#define ABAEBLGAEDI_JCOHKDCAOLF_OFFSET UNITYSDK_OFFSET(0x1E3F2440)
+#define ABAEBLGAEDI_PDHDOHAIJKD_OFFSET UNITYSDK_OFFSET(0x1E3F1DE0)
 
-inline static constexpr unsigned int ABAEBLGAEDI_TypeDefinitionIndex = 42491;
+inline static constexpr unsigned int ABAEBLGAEDI_TypeDefinitionIndex = 43136;
 
 	class ABAEBLGAEDI : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::UInt32>** StaticGet_OEAPCKKBJHG()
 		{
-			return (::Il2CppArray<::System::UInt32>**)UnitySDK::FromName("", "ABAEBLGAEDI")->GetStaticField(0x6D4F0);
+			return (::Il2CppArray<::System::UInt32>**)UnitySDK::FromName("", "ABAEBLGAEDI")->GetStaticField(0x44850);
 		}
 
 		// static const ::System::Object MPEKOHMJBPB; // 0x0

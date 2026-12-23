@@ -4,9 +4,9 @@
 namespace Sofa { class BaseSofaUI3DWindow; }
 namespace Sofa { class BaseSofaWindow; }
 
-#define MLDCHIAKLOC_NNFCCNGKPBI_OFFSET UNITYSDK_OFFSET(0xC262260)
+#define MLDCHIAKLOC_NNFCCNGKPBI_OFFSET UNITYSDK_OFFSET(0xC9F3E30)
 
-inline static constexpr unsigned int MLDCHIAKLOC_TypeDefinitionIndex = 75108;
+inline static constexpr unsigned int MLDCHIAKLOC_TypeDefinitionIndex = 76335;
 
 	class MLDCHIAKLOC : public ::System::Object
 	{

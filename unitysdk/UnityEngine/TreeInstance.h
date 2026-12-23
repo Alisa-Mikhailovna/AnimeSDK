@@ -5,7 +5,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int TreeInstance_TypeDefinitionIndex = 5337;
+	inline static constexpr unsigned int TreeInstance_TypeDefinitionIndex = 5349;
 
 	struct alignas(4) TreeInstance
 	{

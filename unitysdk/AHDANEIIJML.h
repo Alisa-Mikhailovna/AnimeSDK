@@ -4,23 +4,22 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-#define AHDANEIIJML_CTOR_OFFSET UNITYSDK_OFFSET(0xF13A2C0)
-#define AHDANEIIJML_GET_DESC_OFFSET UNITYSDK_OFFSET(0xF13A260)
-#define AHDANEIIJML_GET_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xF13A2A0)
-#define AHDANEIIJML_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xF13A280)
-#define AHDANEIIJML_SET_DESC_OFFSET UNITYSDK_OFFSET(0xF13A270)
-#define AHDANEIIJML_SET_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xF13A2B0)
-#define AHDANEIIJML_SET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xF13A290)
+#define AHDANEIIJML_CTOR_OFFSET UNITYSDK_OFFSET(0xF581800)
+#define AHDANEIIJML_GET_DESC_OFFSET UNITYSDK_OFFSET(0xF5817A0)
+#define AHDANEIIJML_GET_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xF5817E0)
+#define AHDANEIIJML_GET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xF5817C0)
+#define AHDANEIIJML_SET_DESC_OFFSET UNITYSDK_OFFSET(0xF5817B0)
+#define AHDANEIIJML_SET_ISUNLOCKED_OFFSET UNITYSDK_OFFSET(0xF5817F0)
+#define AHDANEIIJML_SET_PARAMLIST_OFFSET UNITYSDK_OFFSET(0xF5817D0)
 
-inline static constexpr unsigned int AHDANEIIJML_TypeDefinitionIndex = 82550;
+inline static constexpr unsigned int AHDANEIIJML_TypeDefinitionIndex = 84460;
 
 	class AHDANEIIJML : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Object*>* _ParamList_k__BackingField; // 0x10
-		::System::Boolean _IsUnlocked_k__BackingField; // 0x18
-		::System::Byte _padding0[0x7];
-		::RPG::Client::TextID _Desc_k__BackingField; // 0x20
+		::RPG::Client::TextID _Desc_k__BackingField; // 0x18
+		::System::Boolean _IsUnlocked_k__BackingField; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AHDANEIIJML_CTOR_OFFSET))(this);

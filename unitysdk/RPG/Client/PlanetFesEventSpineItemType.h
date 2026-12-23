@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesEventSpineItemType_TypeDefinitionIndex = 68417;
+	inline static constexpr unsigned int PlanetFesEventSpineItemType_TypeDefinitionIndex = 69609;
 
 	enum class PlanetFesEventSpineItemType : ::System::Int32
 	{

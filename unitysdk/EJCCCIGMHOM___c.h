@@ -4,18 +4,18 @@
 class EJCCCIGMHOM;
 namespace System { class Object; }
 
-#define EJCCCIGMHOM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F595020)
-#define EJCCCIGMHOM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F595060)
-#define EJCCCIGMHOM___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F595070)
+#define EJCCCIGMHOM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20464F90)
+#define EJCCCIGMHOM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20464FD0)
+#define EJCCCIGMHOM___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20464FE0)
 
-inline static constexpr unsigned int EJCCCIGMHOM___c_TypeDefinitionIndex = 28959;
+inline static constexpr unsigned int EJCCCIGMHOM___c_TypeDefinitionIndex = 29719;
 
 	class EJCCCIGMHOM___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44120);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x373B0);
 		}
 
 		static ::System::Void _cctor()

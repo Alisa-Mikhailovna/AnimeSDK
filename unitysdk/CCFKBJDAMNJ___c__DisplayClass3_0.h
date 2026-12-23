@@ -5,10 +5,10 @@ class CCFKBJDAMNJ;
 class FKHNFMFIKGL;
 namespace RPG::Client::Promises { class IPromise; }
 
-#define CCFKBJDAMNJ___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE2BFA0)
-#define CCFKBJDAMNJ___C__DISPLAYCLASS3_0__RESETFIRSTSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0xCE2C9B0)
+#define CCFKBJDAMNJ___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7E6300)
+#define CCFKBJDAMNJ___C__DISPLAYCLASS3_0__RESETFIRSTSTAGE_B__0_OFFSET UNITYSDK_OFFSET(0xD7E6D10)
 
-inline static constexpr unsigned int CCFKBJDAMNJ___c__DisplayClass3_0_TypeDefinitionIndex = 84866;
+inline static constexpr unsigned int CCFKBJDAMNJ___c__DisplayClass3_0_TypeDefinitionIndex = 87538;
 
 	class CCFKBJDAMNJ___c__DisplayClass3_0 : public ::System::Object
 	{

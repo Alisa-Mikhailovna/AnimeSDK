@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ResetPhotoGraphTargets; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGIFIMNJMIB_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE9FF0)
-#define HGIFIMNJMIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BEA020)
+#define HGIFIMNJMIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1775E230)
+#define HGIFIMNJMIB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1775E260)
 
-inline static constexpr unsigned int HGIFIMNJMIB_TypeDefinitionIndex = 54369;
+inline static constexpr unsigned int HGIFIMNJMIB_TypeDefinitionIndex = 55498;
 
 	class HGIFIMNJMIB
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/MiHoYo/SDK/SwitchBaseConfig.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_PROTOCOLNATIVETASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D1442D0)
+#define MIHOYO_SDK_PROTOCOLNATIVETASKCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF8DDA0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ProtocolNativeTaskConfig_TypeDefinitionIndex = 7936;
+	inline static constexpr unsigned int ProtocolNativeTaskConfig_TypeDefinitionIndex = 7979;
 
 	class ProtocolNativeTaskConfig : public ::MiHoYo::SDK::SwitchBaseConfig
 	{

@@ -5,10 +5,10 @@
 class OPEJFIDCNPO;
 namespace RPG::GameCore { class ComplexSkillAISourceValueOverflow; }
 
-#define BOPMDMPEDAG_BDABKMEMACN_OFFSET UNITYSDK_OFFSET(0xCB3B500)
-#define BOPMDMPEDAG_OEEOKDNDKCI_OFFSET UNITYSDK_OFFSET(0xCB3B800)
+#define BOPMDMPEDAG_BDABKMEMACN_OFFSET UNITYSDK_OFFSET(0xD14FD00)
+#define BOPMDMPEDAG_OEEOKDNDKCI_OFFSET UNITYSDK_OFFSET(0xD150000)
 
-inline static constexpr unsigned int BOPMDMPEDAG_TypeDefinitionIndex = 55523;
+inline static constexpr unsigned int BOPMDMPEDAG_TypeDefinitionIndex = 56652;
 
 	class BOPMDMPEDAG : public ::System::Object
 	{

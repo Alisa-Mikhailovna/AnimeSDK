@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TimeRewindTargetType_TypeDefinitionIndex = 62189;
+	inline static constexpr unsigned int TimeRewindTargetType_TypeDefinitionIndex = 63350;
 
 	enum class TimeRewindTargetType : ::System::Int32
 	{

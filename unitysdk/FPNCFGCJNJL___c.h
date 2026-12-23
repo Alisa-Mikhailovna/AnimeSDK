@@ -2,39 +2,39 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 class DFCDIIJKIJC;
-class FPNCFGCJNJL_EEGAKEAECHN;
+class FPNCFGCJNJL_JNNKHGNIIII;
 namespace System { class Object; }
 namespace UnityEngine { class Component; }
 
-#define FPNCFGCJNJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16854A20)
-#define FPNCFGCJNJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16854A50)
-#define FPNCFGCJNJL___C__LOADPROCESSORS_B__6_0_OFFSET UNITYSDK_OFFSET(0x16854A60)
-#define FPNCFGCJNJL___C__LOADPROCESSORS_B__6_1_OFFSET UNITYSDK_OFFSET(0x16854AD0)
-#define FPNCFGCJNJL___C__LOADPROCESSORS_B__6_2_OFFSET UNITYSDK_OFFSET(0x16854B50)
+#define FPNCFGCJNJL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17353A70)
+#define FPNCFGCJNJL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17353AA0)
+#define FPNCFGCJNJL___C__LOADPROCESSORS_B__6_0_OFFSET UNITYSDK_OFFSET(0x17353AB0)
+#define FPNCFGCJNJL___C__LOADPROCESSORS_B__6_1_OFFSET UNITYSDK_OFFSET(0x17353B20)
+#define FPNCFGCJNJL___C__LOADPROCESSORS_B__6_2_OFFSET UNITYSDK_OFFSET(0x17353BA0)
 
-inline static constexpr unsigned int FPNCFGCJNJL___c_TypeDefinitionIndex = 50161;
+inline static constexpr unsigned int FPNCFGCJNJL___c_TypeDefinitionIndex = 51018;
 
 	class FPNCFGCJNJL___c : public ::System::Object
 	{
 	public:
-		static ::FPNCFGCJNJL_EEGAKEAECHN** StaticGet___9__6_1()
-		{
-			return (::FPNCFGCJNJL_EEGAKEAECHN**)UnitySDK::FromName("", "<>c")->GetStaticField(0x587D0);
-		}
-
-		static ::FPNCFGCJNJL_EEGAKEAECHN** StaticGet___9__6_2()
-		{
-			return (::FPNCFGCJNJL_EEGAKEAECHN**)UnitySDK::FromName("", "<>c")->GetStaticField(0x587D8);
-		}
-
-		static ::FPNCFGCJNJL_EEGAKEAECHN** StaticGet___9__6_0()
-		{
-			return (::FPNCFGCJNJL_EEGAKEAECHN**)UnitySDK::FromName("", "<>c")->GetStaticField(0x587E0);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x587E8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D1B0);
+		}
+
+		static ::FPNCFGCJNJL_JNNKHGNIIII** StaticGet___9__6_0()
+		{
+			return (::FPNCFGCJNJL_JNNKHGNIIII**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D1B8);
+		}
+
+		static ::FPNCFGCJNJL_JNNKHGNIIII** StaticGet___9__6_1()
+		{
+			return (::FPNCFGCJNJL_JNNKHGNIIII**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D1C0);
+		}
+
+		static ::FPNCFGCJNJL_JNNKHGNIIII** StaticGet___9__6_2()
+		{
+			return (::FPNCFGCJNJL_JNNKHGNIIII**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D1C8);
 		}
 
 		static ::System::Void _cctor()

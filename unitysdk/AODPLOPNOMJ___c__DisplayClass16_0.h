@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class AODPLOPNOMJ;
 
-#define AODPLOPNOMJ___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0x167207C0)
-#define AODPLOPNOMJ___C__DISPLAYCLASS16_0___PLAYFATEFADE_B__0_OFFSET UNITYSDK_OFFSET(0x16720D80)
+#define AODPLOPNOMJ___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0x173906B0)
+#define AODPLOPNOMJ___C__DISPLAYCLASS16_0___PLAYFATEFADE_B__0_OFFSET UNITYSDK_OFFSET(0x17390C70)
 
-inline static constexpr unsigned int AODPLOPNOMJ___c__DisplayClass16_0_TypeDefinitionIndex = 74300;
+inline static constexpr unsigned int AODPLOPNOMJ___c__DisplayClass16_0_TypeDefinitionIndex = 75510;
 
 	class AODPLOPNOMJ___c__DisplayClass16_0 : public ::System::Object
 	{

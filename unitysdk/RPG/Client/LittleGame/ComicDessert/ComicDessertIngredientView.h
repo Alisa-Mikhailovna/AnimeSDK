@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/ComicDessertView.h"
 
-#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTINGREDIENTVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xDE89790)
+#define RPG_CLIENT_LITTLEGAME_COMICDESSERT_COMICDESSERTINGREDIENTVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE843230)
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ComicDessertIngredientView_TypeDefinitionIndex = 80089;
+	inline static constexpr unsigned int ComicDessertIngredientView_TypeDefinitionIndex = 81670;
 
 	class ComicDessertIngredientView : public ::RPG::Client::LittleGame::ComicDessert::ComicDessertView
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParameterCondition_TypeDefinitionIndex = 72569;
+	inline static constexpr unsigned int ParameterCondition_TypeDefinitionIndex = 73784;
 
 	struct alignas(4) ParameterCondition
 	{

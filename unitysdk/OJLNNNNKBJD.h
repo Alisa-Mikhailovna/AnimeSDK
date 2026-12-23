@@ -4,11 +4,11 @@
 namespace RPG::Client { class GridFightRole; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OJLNNNNKBJD_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B5E30)
-#define OJLNNNNKBJD_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0xC7B5CE0)
-#define OJLNNNNKBJD_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xC7B5D90)
+#define OJLNNNNKBJD_CTOR_OFFSET UNITYSDK_OFFSET(0xCFABFD0)
+#define OJLNNNNKBJD_LDAMHBBILAD_OFFSET UNITYSDK_OFFSET(0xCFABE80)
+#define OJLNNNNKBJD_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xCFABF30)
 
-inline static constexpr unsigned int OJLNNNNKBJD_TypeDefinitionIndex = 66876;
+inline static constexpr unsigned int OJLNNNNKBJD_TypeDefinitionIndex = 68069;
 
 	class OJLNNNNKBJD : public ::System::Object
 	{

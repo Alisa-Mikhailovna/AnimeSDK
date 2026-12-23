@@ -7,19 +7,19 @@ namespace RPG::Client::Pet { class IPetInstance; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define IALFNMFNEJB_CTOR_OFFSET UNITYSDK_OFFSET(0x16DC3260)
-#define IALFNMFNEJB_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0x16DC37A0)
-#define IALFNMFNEJB_FBPGMELOEKN_OFFSET UNITYSDK_OFFSET(0x16DC36B0)
-#define IALFNMFNEJB_FJDONKCCMCM_OFFSET UNITYSDK_OFFSET(0x16DC3EB0)
-#define IALFNMFNEJB_IFHBHIHHFBM_OFFSET UNITYSDK_OFFSET(0x16DC35A0)
+#define IALFNMFNEJB_CTOR_OFFSET UNITYSDK_OFFSET(0x17906410)
+#define IALFNMFNEJB_DFACNDFPDHK_OFFSET UNITYSDK_OFFSET(0x17906950)
+#define IALFNMFNEJB_FBPGMELOEKN_OFFSET UNITYSDK_OFFSET(0x17906860)
+#define IALFNMFNEJB_FJDONKCCMCM_OFFSET UNITYSDK_OFFSET(0x17907060)
+#define IALFNMFNEJB_IFHBHIHHFBM_OFFSET UNITYSDK_OFFSET(0x17906750)
 
-inline static constexpr unsigned int IALFNMFNEJB_TypeDefinitionIndex = 77232;
+inline static constexpr unsigned int IALFNMFNEJB_TypeDefinitionIndex = 78476;
 
 	class IALFNMFNEJB : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::Pet::BlindBox::BlindBoxPetKind, ::System::Boolean>* KNCDOAKBFJH; // 0x10
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::Pet::BlindBox::BlindBoxPetKind, ::System::UInt32>* KCKKPNGFKGO; // 0x18
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::Pet::BlindBox::BlindBoxPetKind, ::System::UInt32>* KCKKPNGFKGO; // 0x10
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::Pet::BlindBox::BlindBoxPetKind, ::System::Boolean>* KNCDOAKBFJH; // 0x18
 		::System::UInt32 NPOOJAEMDLJ; // 0x20
 		::System::Void _ctor(::System::UInt32 a1)
 		{

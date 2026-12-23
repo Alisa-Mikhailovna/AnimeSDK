@@ -4,18 +4,18 @@
 class PNCNGIAMLCA;
 namespace System { class Object; }
 
-#define PNCNGIAMLCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F264D50)
-#define PNCNGIAMLCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F264D80)
-#define PNCNGIAMLCA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F264D90)
+#define PNCNGIAMLCA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2012DC60)
+#define PNCNGIAMLCA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2012DC90)
+#define PNCNGIAMLCA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x2012DCA0)
 
-inline static constexpr unsigned int PNCNGIAMLCA___c_TypeDefinitionIndex = 28183;
+inline static constexpr unsigned int PNCNGIAMLCA___c_TypeDefinitionIndex = 28901;
 
 	class PNCNGIAMLCA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x416C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x26810);
 		}
 
 		static ::System::Void _cctor()

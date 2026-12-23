@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class ECNEEKNHIOE;
 
-#define LDMBNFAMCOI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBED39D0)
-#define LDMBNFAMCOI___C__DISPLAYCLASS4_0__GETENEMY_B__0_OFFSET UNITYSDK_OFFSET(0xBED3C70)
+#define LDMBNFAMCOI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC620B00)
+#define LDMBNFAMCOI___C__DISPLAYCLASS4_0__GETENEMY_B__0_OFFSET UNITYSDK_OFFSET(0xC620DA0)
 
-inline static constexpr unsigned int LDMBNFAMCOI___c__DisplayClass4_0_TypeDefinitionIndex = 83784;
+inline static constexpr unsigned int LDMBNFAMCOI___c__DisplayClass4_0_TypeDefinitionIndex = 85711;
 
 	class LDMBNFAMCOI___c__DisplayClass4_0 : public ::System::Object
 	{

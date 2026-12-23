@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define RPG_CLIENT_RELICMODULE___C__DISPLAYCLASS110_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE8E9660)
-#define RPG_CLIENT_RELICMODULE___C__DISPLAYCLASS110_0__OPENRELICSMARTSUITDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xE8E9B50)
+#define RPG_CLIENT_RELICMODULE___C__DISPLAYCLASS110_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF2A0C00)
+#define RPG_CLIENT_RELICMODULE___C__DISPLAYCLASS110_0__OPENRELICSMARTSUITDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xF2A34A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RelicModule___c__DisplayClass110_0_TypeDefinitionIndex = 68800;
+	inline static constexpr unsigned int RelicModule___c__DisplayClass110_0_TypeDefinitionIndex = 70001;
 
 	class RelicModule___c__DisplayClass110_0 : public ::System::Object
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetGlobalShaderProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GJLIAPKPAHK_CTOR_OFFSET UNITYSDK_OFFSET(0x169A9090)
-#define GJLIAPKPAHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x169A90C0)
+#define GJLIAPKPAHK_CTOR_OFFSET UNITYSDK_OFFSET(0x17502CE0)
+#define GJLIAPKPAHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17502D10)
 
-inline static constexpr unsigned int GJLIAPKPAHK_TypeDefinitionIndex = 56698;
+inline static constexpr unsigned int GJLIAPKPAHK_TypeDefinitionIndex = 57827;
 
 	class GJLIAPKPAHK
 	{

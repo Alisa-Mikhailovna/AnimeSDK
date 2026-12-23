@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define COJIPMEBGHG_CTOR_OFFSET UNITYSDK_OFFSET(0xE604DD0)
+#define COJIPMEBGHG_CTOR_OFFSET UNITYSDK_OFFSET(0xF00F780)
 
-inline static constexpr unsigned int COJIPMEBGHG_TypeDefinitionIndex = 73146;
+inline static constexpr unsigned int COJIPMEBGHG_TypeDefinitionIndex = 74357;
 
 	class COJIPMEBGHG : public ::System::Object
 	{

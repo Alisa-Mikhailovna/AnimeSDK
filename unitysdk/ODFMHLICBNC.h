@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ODFMHLICBNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC698A30)
-#define ODFMHLICBNC_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC698960)
+#define ODFMHLICBNC_CTOR_OFFSET UNITYSDK_OFFSET(0xCEB5ED0)
+#define ODFMHLICBNC_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xCEB5E00)
 
-inline static constexpr unsigned int ODFMHLICBNC_TypeDefinitionIndex = 63860;
+inline static constexpr unsigned int ODFMHLICBNC_TypeDefinitionIndex = 65037;
 
 	class ODFMHLICBNC : public ::System::Object
 	{

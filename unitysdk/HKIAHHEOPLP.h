@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchPropFarmElement; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HKIAHHEOPLP_CTOR_OFFSET UNITYSDK_OFFSET(0x16C9A8D0)
-#define HKIAHHEOPLP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16C9A940)
+#define HKIAHHEOPLP_CTOR_OFFSET UNITYSDK_OFFSET(0x17816980)
+#define HKIAHHEOPLP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x178169F0)
 
-inline static constexpr unsigned int HKIAHHEOPLP_TypeDefinitionIndex = 60494;
+inline static constexpr unsigned int HKIAHHEOPLP_TypeDefinitionIndex = 61630;
 
 	class HKIAHHEOPLP
 	{

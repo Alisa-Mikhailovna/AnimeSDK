@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FourRotateVoxelLevelTargetProgressConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FOURROTATEVOXELLEVELTARGETPROGRESSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FA5E0)
-#define RPG_GAMECORE_FOURROTATEVOXELLEVELTARGETPROGRESSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FA410)
+#define RPG_GAMECORE_FOURROTATEVOXELLEVELTARGETPROGRESSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F78FE40)
+#define RPG_GAMECORE_FOURROTATEVOXELLEVELTARGETPROGRESSCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F78FC50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FourRotateVoxelLevelTargetProgressConfig_TypeDefinitionIndex = 16914;
+	inline static constexpr unsigned int FourRotateVoxelLevelTargetProgressConfig_TypeDefinitionIndex = 17529;
 
 	class FourRotateVoxelLevelTargetProgressConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CharacterLeaveStage; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERLEAVESTAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E783380)
-#define RPG_GAMECORE_CHARACTERLEAVESTAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E783390)
-#define RPG_GAMECORE_CHARACTERLEAVESTAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E783340)
+#define RPG_GAMECORE_CHARACTERLEAVESTAGE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F631DB0)
+#define RPG_GAMECORE_CHARACTERLEAVESTAGE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F631DC0)
+#define RPG_GAMECORE_CHARACTERLEAVESTAGE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F631D70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterLeaveStage_TypeDefinitionIndex = 23169;
+	inline static constexpr unsigned int CharacterLeaveStage_TypeDefinitionIndex = 23817;
 
 	class CharacterLeaveStage : public ::RPG::GameCore::TaskConfig
 	{

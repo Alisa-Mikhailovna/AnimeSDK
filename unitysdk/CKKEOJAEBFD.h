@@ -11,22 +11,22 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CKKEOJAEBFD_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xE09AE10)
-#define CKKEOJAEBFD_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0xE09AC10)
-#define CKKEOJAEBFD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xE09A5E0)
-#define CKKEOJAEBFD_CTOR_OFFSET UNITYSDK_OFFSET(0xE09A690)
-#define CKKEOJAEBFD_FHFMMFPGNOF_1_OFFSET UNITYSDK_OFFSET(0xE09A6D0)
-#define CKKEOJAEBFD_FHFMMFPGNOF_OFFSET UNITYSDK_OFFSET(0xE09ACC0)
-#define CKKEOJAEBFD_OKPLPEELPBC_OFFSET UNITYSDK_OFFSET(0xE09B090)
+#define CKKEOJAEBFD_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xEAA97D0)
+#define CKKEOJAEBFD_BPLPBPMEODA_1_OFFSET UNITYSDK_OFFSET(0xEAA95D0)
+#define CKKEOJAEBFD_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xEAA8FA0)
+#define CKKEOJAEBFD_CTOR_OFFSET UNITYSDK_OFFSET(0xEAA9050)
+#define CKKEOJAEBFD_FHFMMFPGNOF_1_OFFSET UNITYSDK_OFFSET(0xEAA9090)
+#define CKKEOJAEBFD_FHFMMFPGNOF_OFFSET UNITYSDK_OFFSET(0xEAA9680)
+#define CKKEOJAEBFD_OKPLPEELPBC_OFFSET UNITYSDK_OFFSET(0xEAA9A50)
 
-inline static constexpr unsigned int CKKEOJAEBFD_TypeDefinitionIndex = 76745;
+inline static constexpr unsigned int CKKEOJAEBFD_TypeDefinitionIndex = 77989;
 
 	class CKKEOJAEBFD : public ::System::Object
 	{
 	public:
 		::RPG::Client::NavMap::IMapDataSource* PBDGDLLLHMA; // 0x10
-		::System::Collections::Generic::List_1<::NHLGPCOOCMA*>* GGGKAACPPJF; // 0x18
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::NavMap::NavNodeConditionParamType, ::System::Object*>* ILDKEOAMPAO; // 0x20
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::NavMap::NavNodeConditionParamType, ::System::Object*>* ILDKEOAMPAO; // 0x18
+		::System::Collections::Generic::List_1<::NHLGPCOOCMA*>* GGGKAACPPJF; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CKKEOJAEBFD_CTOR_OFFSET))(this);

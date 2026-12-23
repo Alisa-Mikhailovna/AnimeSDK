@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleStateTemplatePreviewConfig; }
 
-#define RPG_GAMECORE_FREESTYLESTATETEMPLATEPREVIEWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FF320)
-#define RPG_GAMECORE_FREESTYLESTATETEMPLATEPREVIEWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FF2E0)
+#define RPG_GAMECORE_FREESTYLESTATETEMPLATEPREVIEWCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F794C10)
+#define RPG_GAMECORE_FREESTYLESTATETEMPLATEPREVIEWCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F794BD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleStateTemplatePreviewConfig_TypeDefinitionIndex = 16479;
+	inline static constexpr unsigned int FreeStyleStateTemplatePreviewConfig_TypeDefinitionIndex = 16910;
 
 	class FreeStyleStateTemplatePreviewConfig : public ::RPG::GameCore::JsonConfig
 	{

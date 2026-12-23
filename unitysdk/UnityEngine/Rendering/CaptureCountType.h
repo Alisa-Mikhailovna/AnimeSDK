@@ -3,7 +3,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int CaptureCountType_TypeDefinitionIndex = 38455;
+	inline static constexpr unsigned int CaptureCountType_TypeDefinitionIndex = 39115;
 
 	enum class CaptureCountType : ::System::Int32
 	{

@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchRelationGroupMember; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JGOFNAFOGAB_CTOR_OFFSET UNITYSDK_OFFSET(0xB9C58F0)
-#define JGOFNAFOGAB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB9C5940)
+#define JGOFNAFOGAB_CTOR_OFFSET UNITYSDK_OFFSET(0xC0AB4F0)
+#define JGOFNAFOGAB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC0AB560)
 
-inline static constexpr unsigned int JGOFNAFOGAB_TypeDefinitionIndex = 60437;
+inline static constexpr unsigned int JGOFNAFOGAB_TypeDefinitionIndex = 61573;
 
 	class JGOFNAFOGAB
 	{

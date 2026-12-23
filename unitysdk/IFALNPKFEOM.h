@@ -8,27 +8,27 @@ namespace RPG::Client { class MatchThreeGameOpponent; }
 namespace RPG::GameCore::Match3 { class FightConfig; }
 namespace RPG::GameCore::Match3 { class Match3Config; }
 
-#define IFALNPKFEOM_LJFFILMDLLL_OFFSET UNITYSDK_OFFSET(0x16E77240)
-#define IFALNPKFEOM_OKHJCHBPDKI_OFFSET UNITYSDK_OFFSET(0x16E77300)
+#define IFALNPKFEOM_LJFFILMDLLL_OFFSET UNITYSDK_OFFSET(0x17A049E0)
+#define IFALNPKFEOM_OKHJCHBPDKI_OFFSET UNITYSDK_OFFSET(0x17A04AA0)
 
-inline static constexpr unsigned int IFALNPKFEOM_TypeDefinitionIndex = 78892;
+inline static constexpr unsigned int IFALNPKFEOM_TypeDefinitionIndex = 80137;
 
 	class IFALNPKFEOM : public ::System::Object
 	{
 	public:
-		static ::RPG::GameCore::Match3::Match3Config** StaticGet_ENNPOOOINPG()
-		{
-			return (::RPG::GameCore::Match3::Match3Config**)UnitySDK::FromName("", "IFALNPKFEOM")->GetStaticField(0x10770);
-		}
-
 		static ::RPG::GameCore::Match3::FightConfig** StaticGet_CEPDAKAHPEJ()
 		{
-			return (::RPG::GameCore::Match3::FightConfig**)UnitySDK::FromName("", "IFALNPKFEOM")->GetStaticField(0x10778);
+			return (::RPG::GameCore::Match3::FightConfig**)UnitySDK::FromName("", "IFALNPKFEOM")->GetStaticField(0x626F0);
+		}
+
+		static ::RPG::GameCore::Match3::Match3Config** StaticGet_ENNPOOOINPG()
+		{
+			return (::RPG::GameCore::Match3::Match3Config**)UnitySDK::FromName("", "IFALNPKFEOM")->GetStaticField(0x626F8);
 		}
 
 		static ::System::Boolean* StaticGet_ALJBHFLECLB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "IFALNPKFEOM")->GetStaticField(0x3540);
+			return (::System::Boolean*)UnitySDK::FromName("", "IFALNPKFEOM")->GetStaticField(0x14790);
 		}
 
 		// static const ::System::String* JBGNAPEPFIC; // 0x0

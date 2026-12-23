@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SpecialGuestType_TypeDefinitionIndex = 11216;
+	inline static constexpr unsigned int SpecialGuestType_TypeDefinitionIndex = 11548;
 
 	enum class SpecialGuestType : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class KEJANPDMOIL;
 namespace System { class Object; }
 
-#define KEJANPDMOIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB22CE0)
-#define KEJANPDMOIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB22D20)
-#define KEJANPDMOIL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FB22D30)
+#define KEJANPDMOIL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209FDBB0)
+#define KEJANPDMOIL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209FDBF0)
+#define KEJANPDMOIL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x209FDC00)
 
-inline static constexpr unsigned int KEJANPDMOIL___c_TypeDefinitionIndex = 35061;
+inline static constexpr unsigned int KEJANPDMOIL___c_TypeDefinitionIndex = 35819;
 
 	class KEJANPDMOIL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xA480);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x60D40);
 		}
 
 		static ::System::Void _cctor()

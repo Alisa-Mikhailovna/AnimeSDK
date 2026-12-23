@@ -4,10 +4,10 @@
 class KICHJEFBCIH;
 namespace RPG::GameCore { class FiveDimDashOrbConfig; }
 
-#define MLFECPOBGHM_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DAEDE90)
-#define MLFECPOBGHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAEDEF0)
+#define MLFECPOBGHM_CLEAR_OFFSET UNITYSDK_OFFSET(0x1E93EB10)
+#define MLFECPOBGHM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93EB70)
 
-inline static constexpr unsigned int MLFECPOBGHM_TypeDefinitionIndex = 44492;
+inline static constexpr unsigned int MLFECPOBGHM_TypeDefinitionIndex = 45150;
 
 	class MLFECPOBGHM : public ::System::Object
 	{

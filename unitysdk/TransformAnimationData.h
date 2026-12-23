@@ -6,10 +6,10 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define TRANSFORMANIMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF4F9800)
-#define TRANSFORMANIMATIONDATA_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xF4F97B0)
+#define TRANSFORMANIMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFED11D0)
+#define TRANSFORMANIMATIONDATA_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xFED1180)
 
-inline static constexpr unsigned int TransformAnimationData_TypeDefinitionIndex = 48172;
+inline static constexpr unsigned int TransformAnimationData_TypeDefinitionIndex = 49018;
 
 	class TransformAnimationData : public ::UnityEngine::ScriptableObject
 	{

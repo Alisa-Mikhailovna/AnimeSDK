@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetOverrideColliderCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FJCDBLNLEEL_CTOR_OFFSET UNITYSDK_OFFSET(0x166DF250)
-#define FJCDBLNLEEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x166DF280)
+#define FJCDBLNLEEL_CTOR_OFFSET UNITYSDK_OFFSET(0x17210FD0)
+#define FJCDBLNLEEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17211000)
 
-inline static constexpr unsigned int FJCDBLNLEEL_TypeDefinitionIndex = 56750;
+inline static constexpr unsigned int FJCDBLNLEEL_TypeDefinitionIndex = 57879;
 
 	class FJCDBLNLEEL
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class ExpeditionBattleBuff; }
 
-#define NEEDINKCEHF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC3E3800)
-#define NEEDINKCEHF_CTOR_OFFSET UNITYSDK_OFFSET(0xC3E39E0)
+#define NEEDINKCEHF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xCBD5C90)
+#define NEEDINKCEHF_CTOR_OFFSET UNITYSDK_OFFSET(0xCBD5E70)
 
-inline static constexpr unsigned int NEEDINKCEHF_TypeDefinitionIndex = 65304;
+inline static constexpr unsigned int NEEDINKCEHF_TypeDefinitionIndex = 66488;
 
 	class NEEDINKCEHF : public ::System::Object
 	{

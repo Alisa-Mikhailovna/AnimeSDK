@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleFaction_TypeDefinitionIndex = 16989;
+	inline static constexpr unsigned int MarbleFaction_TypeDefinitionIndex = 17604;
 
 	enum class MarbleFaction : ::System::Int32
 	{

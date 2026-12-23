@@ -4,7 +4,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int MdbAsset_TypeDefinitionIndex = 5805;
+	inline static constexpr unsigned int MdbAsset_TypeDefinitionIndex = 5818;
 
 	class MdbAsset : public ::UnityEngine::Object
 	{

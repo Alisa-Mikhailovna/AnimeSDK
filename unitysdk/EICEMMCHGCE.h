@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetSelector; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EICEMMCHGCE_CTOR_OFFSET UNITYSDK_OFFSET(0x163FB070)
-#define EICEMMCHGCE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x163FB0E0)
+#define EICEMMCHGCE_CTOR_OFFSET UNITYSDK_OFFSET(0x16EAF7E0)
+#define EICEMMCHGCE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16EAF830)
 
-inline static constexpr unsigned int EICEMMCHGCE_TypeDefinitionIndex = 60478;
+inline static constexpr unsigned int EICEMMCHGCE_TypeDefinitionIndex = 61614;
 
 	class EICEMMCHGCE
 	{

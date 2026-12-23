@@ -4,18 +4,18 @@
 class ECCKHOLLPPC;
 namespace System { class Object; }
 
-#define ECCKHOLLPPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F549F30)
-#define ECCKHOLLPPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F549F70)
-#define ECCKHOLLPPC___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F549F80)
+#define ECCKHOLLPPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204197C0)
+#define ECCKHOLLPPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20419800)
+#define ECCKHOLLPPC___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20419810)
 
-inline static constexpr unsigned int ECCKHOLLPPC___c_TypeDefinitionIndex = 25678;
+inline static constexpr unsigned int ECCKHOLLPPC___c_TypeDefinitionIndex = 26336;
 
 	class ECCKHOLLPPC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4D710);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2C810);
 		}
 
 		static ::System::Void _cctor()

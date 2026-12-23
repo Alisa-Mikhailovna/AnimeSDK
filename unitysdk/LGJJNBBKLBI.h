@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvSetHoyoGroupNpcAnimSpeedRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LGJJNBBKLBI_CTOR_OFFSET UNITYSDK_OFFSET(0xBF30D30)
-#define LGJJNBBKLBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF30D60)
+#define LGJJNBBKLBI_CTOR_OFFSET UNITYSDK_OFFSET(0xC68E3B0)
+#define LGJJNBBKLBI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC68E3E0)
 
-inline static constexpr unsigned int LGJJNBBKLBI_TypeDefinitionIndex = 53601;
+inline static constexpr unsigned int LGJJNBBKLBI_TypeDefinitionIndex = 54714;
 
 	class LGJJNBBKLBI
 	{

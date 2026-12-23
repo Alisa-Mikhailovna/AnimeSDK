@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareMonsterPhase; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LJEFFJPJAOH_CTOR_OFFSET UNITYSDK_OFFSET(0xBF7CC60)
-#define LJEFFJPJAOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBF7CC90)
+#define LJEFFJPJAOH_CTOR_OFFSET UNITYSDK_OFFSET(0xC6DD450)
+#define LJEFFJPJAOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC6DD480)
 
-inline static constexpr unsigned int LJEFFJPJAOH_TypeDefinitionIndex = 55714;
+inline static constexpr unsigned int LJEFFJPJAOH_TypeDefinitionIndex = 56843;
 
 	class LJEFFJPJAOH
 	{

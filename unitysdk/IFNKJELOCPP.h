@@ -4,11 +4,11 @@ namespace RPG::GameCore { class ByCheckTargetHPCanBeDamage; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFNKJELOCPP_CTOR_OFFSET UNITYSDK_OFFSET(0x16E96410)
-#define IFNKJELOCPP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16E96440)
-#define IFNKJELOCPP_FDBKADBMLDH_OFFSET UNITYSDK_OFFSET(0x16E96630)
+#define IFNKJELOCPP_CTOR_OFFSET UNITYSDK_OFFSET(0x17A268B0)
+#define IFNKJELOCPP_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17A268E0)
+#define IFNKJELOCPP_FDBKADBMLDH_OFFSET UNITYSDK_OFFSET(0x17A26AD0)
 
-inline static constexpr unsigned int IFNKJELOCPP_TypeDefinitionIndex = 55674;
+inline static constexpr unsigned int IFNKJELOCPP_TypeDefinitionIndex = 56803;
 
 	class IFNKJELOCPP
 	{

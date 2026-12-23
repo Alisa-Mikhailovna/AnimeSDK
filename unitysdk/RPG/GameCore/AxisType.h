@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AxisType_TypeDefinitionIndex = 15808;
+	inline static constexpr unsigned int AxisType_TypeDefinitionIndex = 16178;
 
 	enum class AxisType : ::System::Int32
 	{

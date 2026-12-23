@@ -5,25 +5,25 @@ class OEJKAOKHPPL;
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_GRIDFIGHTSTAGENODE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDC98580)
-#define RPG_CLIENT_GRIDFIGHTSTAGENODE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDC985C0)
-#define RPG_CLIENT_GRIDFIGHTSTAGENODE___C__GET_PETPALID_B__130_0_OFFSET UNITYSDK_OFFSET(0xDC985D0)
+#define RPG_CLIENT_GRIDFIGHTSTAGENODE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE639960)
+#define RPG_CLIENT_GRIDFIGHTSTAGENODE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE6399A0)
+#define RPG_CLIENT_GRIDFIGHTSTAGENODE___C__GET_PETPALID_B__130_0_OFFSET UNITYSDK_OFFSET(0xE6399B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightStageNode___c_TypeDefinitionIndex = 67005;
+	inline static constexpr unsigned int GridFightStageNode___c_TypeDefinitionIndex = 68197;
 
 	class GridFightStageNode___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEFF0);
-		}
-
 		static ::System::Func_2<::OEJKAOKHPPL*, ::System::Boolean>** StaticGet___9__130_0()
 		{
-			return (::System::Func_2<::OEJKAOKHPPL*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0xEFF8);
+			return (::System::Func_2<::OEJKAOKHPPL*, ::System::Boolean>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E920);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1E928);
 		}
 
 		static ::System::Void _cctor()

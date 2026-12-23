@@ -3,10 +3,10 @@
 #include "unitysdk/RPG/Client/MockAnimator.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define JPJBFIGDLGG_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF0600)
-#define JPJBFIGDLGG_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xBAF05B0)
+#define JPJBFIGDLGG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E1E80)
+#define JPJBFIGDLGG_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0xC1E1E30)
 
-inline static constexpr unsigned int JPJBFIGDLGG_TypeDefinitionIndex = 78838;
+inline static constexpr unsigned int JPJBFIGDLGG_TypeDefinitionIndex = 80083;
 
 	class JPJBFIGDLGG : public ::RPG::Client::MockAnimator
 	{

@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LHKCEAHDMDF_TypeDefinitionIndex = 35085;
+inline static constexpr unsigned int LHKCEAHDMDF_TypeDefinitionIndex = 35843;
 
 	enum class LHKCEAHDMDF : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		LHDGOGDBNFH = 1559,
-		OGOGLCKKCEK = 1571,
-		CHIGHHKJHHH = 1574,
-		ADLEAFAAFKB = 1505,
-		LOFDPKHCHEA = 1531,
-		BEBCIIPDOEK = 1587,
-		HJEDLPLFIKL = 1519,
+		ADLEAFAAFKB = 1573,
+		LHDGOGDBNFH = 1507,
+		OGOGLCKKCEK = 1533,
+		BEBCIIPDOEK = 1542,
+		LOFDPKHCHEA = 1596,
+		HJEDLPLFIKL = 1554,
+		CHIGHHKJHHH = 1583,
 	};

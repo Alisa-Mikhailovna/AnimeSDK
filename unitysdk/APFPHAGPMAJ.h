@@ -7,19 +7,19 @@ namespace RPG::Client { class MonoEffect; }
 namespace RPG::GameCore { class GameEntity; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define APFPHAGPMAJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x16A09F90)
-#define APFPHAGPMAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16A0A040)
-#define APFPHAGPMAJ_DCCILJIBPNK_OFFSET UNITYSDK_OFFSET(0x16A09A50)
-#define APFPHAGPMAJ_IFAECDEFCHA_OFFSET UNITYSDK_OFFSET(0x16A09BB0)
-#define APFPHAGPMAJ_MFCFABPGFGB_OFFSET UNITYSDK_OFFSET(0x16A09D30)
+#define APFPHAGPMAJ_CLEAR_OFFSET UNITYSDK_OFFSET(0x1768CBF0)
+#define APFPHAGPMAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1768CCA0)
+#define APFPHAGPMAJ_DCCILJIBPNK_OFFSET UNITYSDK_OFFSET(0x1768C6B0)
+#define APFPHAGPMAJ_IFAECDEFCHA_OFFSET UNITYSDK_OFFSET(0x1768C810)
+#define APFPHAGPMAJ_MFCFABPGFGB_OFFSET UNITYSDK_OFFSET(0x1768C990)
 
-inline static constexpr unsigned int APFPHAGPMAJ_TypeDefinitionIndex = 71733;
+inline static constexpr unsigned int APFPHAGPMAJ_TypeDefinitionIndex = 72944;
 
 	class APFPHAGPMAJ : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x10
-		::System::Collections::Generic::List_1<::RPG::Client::MonoEffect*>* MAHNOPJIPCB; // 0x18
+		::System::Collections::Generic::List_1<::RPG::Client::MonoEffect*>* MAHNOPJIPCB; // 0x10
+		::RPG::GameCore::GameEntity* GGKGFABFGFE; // 0x18
 		::System::Collections::Generic::List_1<::RPG::Client::CharacterShaderPropertyTransition*>* AFNHAJCMJAJ; // 0x20
 		::System::Void _ctor()
 		{

@@ -6,7 +6,7 @@ namespace UnityEngine { class MonoBehaviour; }
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int ActionEntry_TypeDefinitionIndex = 38686;
+	inline static constexpr unsigned int ActionEntry_TypeDefinitionIndex = 39346;
 
 	struct alignas(8) ActionEntry
 	{

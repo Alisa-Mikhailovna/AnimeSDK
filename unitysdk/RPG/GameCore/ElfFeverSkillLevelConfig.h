@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ElfFeverSkillLevelConfig; }
 
-#define RPG_GAMECORE_ELFFEVERSKILLLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E873C50)
-#define RPG_GAMECORE_ELFFEVERSKILLLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E873AE0)
+#define RPG_GAMECORE_ELFFEVERSKILLLEVELCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F708DE0)
+#define RPG_GAMECORE_ELFFEVERSKILLLEVELCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F708C70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfFeverSkillLevelConfig_TypeDefinitionIndex = 18621;
+	inline static constexpr unsigned int ElfFeverSkillLevelConfig_TypeDefinitionIndex = 19241;
 
 	class ElfFeverSkillLevelConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int FrameCapture_CaptureFeature_TypeDefinitionIndex = 38541;
+	inline static constexpr unsigned int FrameCapture_CaptureFeature_TypeDefinitionIndex = 39201;
 
 	enum class FrameCapture_CaptureFeature : ::System::Int32
 	{

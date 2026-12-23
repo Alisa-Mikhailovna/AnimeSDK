@@ -4,18 +4,18 @@
 class GANGPOOHAKI;
 namespace System { class Object; }
 
-#define GANGPOOHAKI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F713110)
-#define GANGPOOHAKI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F713150)
-#define GANGPOOHAKI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F713160)
+#define GANGPOOHAKI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205E4BD0)
+#define GANGPOOHAKI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205E4C10)
+#define GANGPOOHAKI___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x205E4C20)
 
-inline static constexpr unsigned int GANGPOOHAKI___c_TypeDefinitionIndex = 32624;
+inline static constexpr unsigned int GANGPOOHAKI___c_TypeDefinitionIndex = 33382;
 
 	class GANGPOOHAKI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54FB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x616B0);
 		}
 
 		static ::System::Void _cctor()

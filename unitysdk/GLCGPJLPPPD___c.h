@@ -4,18 +4,18 @@
 class GLCGPJLPPPD;
 namespace System { class Object; }
 
-#define GLCGPJLPPPD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7B0760)
-#define GLCGPJLPPPD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7B0790)
-#define GLCGPJLPPPD___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F7B07A0)
+#define GLCGPJLPPPD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20681300)
+#define GLCGPJLPPPD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20681330)
+#define GLCGPJLPPPD___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20681340)
 
-inline static constexpr unsigned int GLCGPJLPPPD___c_TypeDefinitionIndex = 33002;
+inline static constexpr unsigned int GLCGPJLPPPD___c_TypeDefinitionIndex = 33760;
 
 	class GLCGPJLPPPD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x16300);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6DD90);
 		}
 
 		static ::System::Void _cctor()

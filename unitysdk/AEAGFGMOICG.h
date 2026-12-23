@@ -7,16 +7,16 @@ class IJFIHJJPHNA;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AEAGFGMOICG_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0x1D702F90)
-#define AEAGFGMOICG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D702FF0)
+#define AEAGFGMOICG_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0x1E545E90)
+#define AEAGFGMOICG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E545EF0)
 
-inline static constexpr unsigned int AEAGFGMOICG_TypeDefinitionIndex = 37126;
+inline static constexpr unsigned int AEAGFGMOICG_TypeDefinitionIndex = 37786;
 
 	class AEAGFGMOICG : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::IJFIHJJPHNA*>* GEGKCAOLMOH; // 0x10
-		::System::Collections::Generic::Dictionary_2<::GLPPDCIBMIH*, ::System::UInt32>* DLGGCFAGLAL; // 0x18
+		::System::Collections::Generic::Dictionary_2<::GLPPDCIBMIH*, ::System::UInt32>* DLGGCFAGLAL; // 0x10
+		::System::Collections::Generic::List_1<::IJFIHJJPHNA*>* GEGKCAOLMOH; // 0x18
 		::System::Int32 GACGNFFJOAH; // 0x20
 		::System::Void _ctor()
 		{

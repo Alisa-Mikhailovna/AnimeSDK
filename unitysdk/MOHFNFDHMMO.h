@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MOHFNFDHMMO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2EB0F0)
+#define MOHFNFDHMMO_CTOR_OFFSET UNITYSDK_OFFSET(0xCA87B20)
 
-inline static constexpr unsigned int MOHFNFDHMMO_TypeDefinitionIndex = 50402;
+inline static constexpr unsigned int MOHFNFDHMMO_TypeDefinitionIndex = 51259;
 
 	class MOHFNFDHMMO : public ::System::Attribute
 	{

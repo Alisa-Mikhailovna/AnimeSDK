@@ -10,20 +10,20 @@ class FEFLMKBBDLO;
 class KBPCJPHHOPC;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define HNGANEEGFBA_CTOR_OFFSET UNITYSDK_OFFSET(0x16D33FD0)
-#define HNGANEEGFBA_ICJNPIILHLD_OFFSET UNITYSDK_OFFSET(0x16D346D0)
-#define HNGANEEGFBA_MONHOPCPKCA_OFFSET UNITYSDK_OFFSET(0x16D343F0)
-#define HNGANEEGFBA_MPLICILLKKD_OFFSET UNITYSDK_OFFSET(0x16D34390)
-#define HNGANEEGFBA_TRYSELECT_OFFSET UNITYSDK_OFFSET(0x16D33FF0)
+#define HNGANEEGFBA_CTOR_OFFSET UNITYSDK_OFFSET(0x17872CE0)
+#define HNGANEEGFBA_ICJNPIILHLD_OFFSET UNITYSDK_OFFSET(0x178733E0)
+#define HNGANEEGFBA_MONHOPCPKCA_OFFSET UNITYSDK_OFFSET(0x17873100)
+#define HNGANEEGFBA_MPLICILLKKD_OFFSET UNITYSDK_OFFSET(0x178730A0)
+#define HNGANEEGFBA_TRYSELECT_OFFSET UNITYSDK_OFFSET(0x17872D00)
 
-inline static constexpr unsigned int HNGANEEGFBA_TypeDefinitionIndex = 80071;
+inline static constexpr unsigned int HNGANEEGFBA_TypeDefinitionIndex = 81652;
 
 	class HNGANEEGFBA : public ::System::Object
 	{
 	public:
 		::RPG::Client::LittleGame::ComicDessert::AnchorType DNBLDHMFBEI; // 0x10
-		::System::Boolean IKPOBGPBLNJ; // 0x14
-		::System::Boolean AEJIDHGCIKN; // 0x15
+		::System::Boolean AEJIDHGCIKN; // 0x14
+		::System::Boolean IKPOBGPBLNJ; // 0x15
 		::System::Byte _padding0[0x2];
 		::RPG::Client::LittleGame::ComicDessert::SourceStrategy NBHJNGJIIEA; // 0x18
 		::System::Void _ctor(::RPG::Client::LittleGame::ComicDessert::SourceStrategy a1, ::RPG::Client::LittleGame::ComicDessert::AnchorType a2, ::System::Boolean a3, ::System::Boolean a4)

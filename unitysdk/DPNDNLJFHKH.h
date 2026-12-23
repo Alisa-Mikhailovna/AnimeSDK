@@ -9,17 +9,17 @@ class POKKCEHMFMJ;
 namespace RPG::GameCore { class SpecialAvatarRow; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DPNDNLJFHKH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x1344D3C0)
-#define DPNDNLJFHKH_CTOR_OFFSET UNITYSDK_OFFSET(0x1344D330)
-#define DPNDNLJFHKH_NBLLBHEEDNK_OFFSET UNITYSDK_OFFSET(0x1344D570)
+#define DPNDNLJFHKH_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x144EF5C0)
+#define DPNDNLJFHKH_CTOR_OFFSET UNITYSDK_OFFSET(0x144EF530)
+#define DPNDNLJFHKH_NBLLBHEEDNK_OFFSET UNITYSDK_OFFSET(0x144EF770)
 
-inline static constexpr unsigned int DPNDNLJFHKH_TypeDefinitionIndex = 64265;
+inline static constexpr unsigned int DPNDNLJFHKH_TypeDefinitionIndex = 65443;
 
 	class DPNDNLJFHKH : public ::System::Object
 	{
 	public:
-		::POKKCEHMFMJ* LBNAGLIGKIO; // 0x10
-		::JCMDOLKLKEL* ONGDFCGGFDM; // 0x18
+		::JCMDOLKLKEL* ONGDFCGGFDM; // 0x10
+		::POKKCEHMFMJ* LBNAGLIGKIO; // 0x18
 		::System::Void _ctor(::JCMDOLKLKEL* a1, ::POKKCEHMFMJ* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::JCMDOLKLKEL*, ::POKKCEHMFMJ*))((::PBYTE)hIl2Cpp + DPNDNLJFHKH_CTOR_OFFSET))(this, a1, a2);

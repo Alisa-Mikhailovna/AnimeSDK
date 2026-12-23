@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class HideEntityForCurrentCamera; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CPGOFMGPFLO_CTOR_OFFSET UNITYSDK_OFFSET(0xE621C80)
-#define CPGOFMGPFLO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE621C90)
-#define CPGOFMGPFLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE621CD0)
-#define CPGOFMGPFLO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xE621DD0)
-#define CPGOFMGPFLO_TICK_OFFSET UNITYSDK_OFFSET(0xE621E20)
+#define CPGOFMGPFLO_CTOR_OFFSET UNITYSDK_OFFSET(0xF3044F0)
+#define CPGOFMGPFLO_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF304500)
+#define CPGOFMGPFLO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF304540)
+#define CPGOFMGPFLO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF304640)
+#define CPGOFMGPFLO_TICK_OFFSET UNITYSDK_OFFSET(0xF304690)
 
-inline static constexpr unsigned int CPGOFMGPFLO_TypeDefinitionIndex = 56271;
+inline static constexpr unsigned int CPGOFMGPFLO_TypeDefinitionIndex = 57400;
 
 	class CPGOFMGPFLO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::HideEntityForCurrentCamera* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::HideEntityForCurrentCamera* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::HideEntityForCurrentCamera* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::HideEntityForCurrentCamera*))((::PBYTE)hIl2Cpp + CPGOFMGPFLO_CTOR_OFFSET))(this, a1, a2);

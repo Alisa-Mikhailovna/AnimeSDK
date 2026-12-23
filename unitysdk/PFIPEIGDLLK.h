@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PFIPEIGDLLK_TypeDefinitionIndex = 25760;
+inline static constexpr unsigned int PFIPEIGDLLK_TypeDefinitionIndex = 26418;
 
 	enum class PFIPEIGDLLK : ::System::Int32
 	{

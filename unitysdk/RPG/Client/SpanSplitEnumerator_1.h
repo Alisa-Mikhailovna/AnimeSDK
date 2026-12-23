@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SpanSplitEnumerator_1_TypeDefinitionIndex = 6572;
+	inline static constexpr unsigned int SpanSplitEnumerator_1_TypeDefinitionIndex = 6585;
 
 	template <typename T>
 	struct alignas(8) SpanSplitEnumerator_1

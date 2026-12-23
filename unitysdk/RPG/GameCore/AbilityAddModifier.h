@@ -6,21 +6,21 @@ namespace RPG::GameCore { class AbilityAddModifier; }
 namespace RPG::GameCore { class BaseModifierInstance; }
 namespace RPG::GameCore { class GameEntity; }
 
-#define RPG_GAMECORE_ABILITYADDMODIFIER_CLEAR_OFFSET UNITYSDK_OFFSET(0xEF6D530)
-#define RPG_GAMECORE_ABILITYADDMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6D620)
-#define RPG_GAMECORE_ABILITYADDMODIFIER_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xEF6D5D0)
-#define RPG_GAMECORE_ABILITYADDMODIFIER_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xEF6D580)
-#define RPG_GAMECORE_ABILITYADDMODIFIER_INIT_OFFSET UNITYSDK_OFFSET(0xEF6D4D0)
+#define RPG_GAMECORE_ABILITYADDMODIFIER_CLEAR_OFFSET UNITYSDK_OFFSET(0xF9649B0)
+#define RPG_GAMECORE_ABILITYADDMODIFIER_CTOR_OFFSET UNITYSDK_OFFSET(0xF964AA0)
+#define RPG_GAMECORE_ABILITYADDMODIFIER_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xF964A50)
+#define RPG_GAMECORE_ABILITYADDMODIFIER_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xF964A00)
+#define RPG_GAMECORE_ABILITYADDMODIFIER_INIT_OFFSET UNITYSDK_OFFSET(0xF964950)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AbilityAddModifier_TypeDefinitionIndex = 57809;
+	inline static constexpr unsigned int AbilityAddModifier_TypeDefinitionIndex = 58940;
 
 	class AbilityAddModifier : public ::CMPGEAFHHDC
 	{
 	public:
-		::RPG::GameCore::BaseModifierInstance* ModifierInstance; // 0x18
-		::RPG::GameCore::GameEntity* ModifierOwnerEntity; // 0x20
+		::RPG::GameCore::GameEntity* ModifierOwnerEntity; // 0x18
+		::RPG::GameCore::BaseModifierInstance* ModifierInstance; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ABILITYADDMODIFIER_CTOR_OFFSET))(this);

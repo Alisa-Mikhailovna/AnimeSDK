@@ -7,10 +7,10 @@ namespace RPG::Client::FateRin::Logging { class ILogger; }
 namespace RPG::Client::FateRin::Logging { class ILoggerFactory; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DPJOLHBKFAJ_ANBOIIDGNGC_OFFSET UNITYSDK_OFFSET(0x13444360)
-#define DPJOLHBKFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x13444010)
+#define DPJOLHBKFAJ_ANBOIIDGNGC_OFFSET UNITYSDK_OFFSET(0x144E22D0)
+#define DPJOLHBKFAJ_CTOR_OFFSET UNITYSDK_OFFSET(0x144E1F80)
 
-inline static constexpr unsigned int DPJOLHBKFAJ_TypeDefinitionIndex = 83872;
+inline static constexpr unsigned int DPJOLHBKFAJ_TypeDefinitionIndex = 85799;
 
 	class DPJOLHBKFAJ : public ::System::Object
 	{

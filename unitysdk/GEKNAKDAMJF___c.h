@@ -4,18 +4,18 @@
 class GEKNAKDAMJF;
 namespace System { class Object; }
 
-#define GEKNAKDAMJF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F74AE60)
-#define GEKNAKDAMJF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F74AEA0)
-#define GEKNAKDAMJF___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1F74AEB0)
+#define GEKNAKDAMJF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2061BBC0)
+#define GEKNAKDAMJF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2061BC00)
+#define GEKNAKDAMJF___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x2061BC10)
 
-inline static constexpr unsigned int GEKNAKDAMJF___c_TypeDefinitionIndex = 27497;
+inline static constexpr unsigned int GEKNAKDAMJF___c_TypeDefinitionIndex = 28215;
 
 	class GEKNAKDAMJF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x93C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x68330);
 		}
 
 		static ::System::Void _cctor()

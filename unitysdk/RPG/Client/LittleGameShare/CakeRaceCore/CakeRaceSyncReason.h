@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare::CakeRaceCore
 {
-	inline static constexpr unsigned int CakeRaceSyncReason_TypeDefinitionIndex = 38147;
+	inline static constexpr unsigned int CakeRaceSyncReason_TypeDefinitionIndex = 38807;
 
 	enum class CakeRaceSyncReason : ::System::Int32
 	{

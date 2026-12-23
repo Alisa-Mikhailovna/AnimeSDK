@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareItemNum; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CJLEDJDKMAO_CTOR_OFFSET UNITYSDK_OFFSET(0xE086DE0)
-#define CJLEDJDKMAO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE086E10)
+#define CJLEDJDKMAO_CTOR_OFFSET UNITYSDK_OFFSET(0xEA93120)
+#define CJLEDJDKMAO_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEA93150)
 
-inline static constexpr unsigned int CJLEDJDKMAO_TypeDefinitionIndex = 53682;
+inline static constexpr unsigned int CJLEDJDKMAO_TypeDefinitionIndex = 54810;
 
 	class CJLEDJDKMAO
 	{

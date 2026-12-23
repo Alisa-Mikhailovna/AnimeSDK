@@ -4,10 +4,10 @@
 class POIDGGOOMHO;
 namespace RPG::GameCore { class GameEntity; }
 
-#define POIDGGOOMHO___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCC9D900)
-#define POIDGGOOMHO___C__DISPLAYCLASS32_0___SHOW_B__0_OFFSET UNITYSDK_OFFSET(0xCC9E880)
+#define POIDGGOOMHO___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD4C9720)
+#define POIDGGOOMHO___C__DISPLAYCLASS32_0___SHOW_B__0_OFFSET UNITYSDK_OFFSET(0xD4CA6A0)
 
-inline static constexpr unsigned int POIDGGOOMHO___c__DisplayClass32_0_TypeDefinitionIndex = 83015;
+inline static constexpr unsigned int POIDGGOOMHO___c__DisplayClass32_0_TypeDefinitionIndex = 84923;
 
 	class POIDGGOOMHO___c__DisplayClass32_0 : public ::System::Object
 	{

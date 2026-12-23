@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class MissionCustomValue; }
 
-#define RPGTOOLS_TIMELINE_QTEMISSIONCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xF40BCA0)
+#define RPGTOOLS_TIMELINE_QTEMISSIONCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE19F0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int QTEMissionCustomValue_TypeDefinitionIndex = 49303;
+	inline static constexpr unsigned int QTEMissionCustomValue_TypeDefinitionIndex = 50163;
 
 	class QTEMissionCustomValue : public ::System::Object
 	{

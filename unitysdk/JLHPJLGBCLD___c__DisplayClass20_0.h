@@ -5,16 +5,16 @@
 class JLHPJLGBCLD;
 namespace RPG::Client::Promises { class Promise; }
 
-#define JLHPJLGBCLD___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBA75EB0)
-#define JLHPJLGBCLD___C__DISPLAYCLASS20_0___RELEASESANDBOX_B__0_OFFSET UNITYSDK_OFFSET(0xBA767A0)
+#define JLHPJLGBCLD___C__DISPLAYCLASS20_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC164070)
+#define JLHPJLGBCLD___C__DISPLAYCLASS20_0___RELEASESANDBOX_B__0_OFFSET UNITYSDK_OFFSET(0xC164960)
 
-inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass20_0_TypeDefinitionIndex = 77034;
+inline static constexpr unsigned int JLHPJLGBCLD___c__DisplayClass20_0_TypeDefinitionIndex = 78278;
 
 	class JLHPJLGBCLD___c__DisplayClass20_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::Promises::Promise* exitingPromise; // 0x10
-		::JLHPJLGBCLD* __4__this; // 0x18
+		::JLHPJLGBCLD* __4__this; // 0x10
+		::RPG::Client::Promises::Promise* exitingPromise; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JLHPJLGBCLD___C__DISPLAYCLASS20_0_CTOR_OFFSET))(this);

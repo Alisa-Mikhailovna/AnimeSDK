@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomExCategory_ReactType_TypeDefinitionIndex = 40958;
+	inline static constexpr unsigned int CriAtomExCategory_ReactType_TypeDefinitionIndex = 41616;
 
 	enum class CriAtomExCategory_ReactType : ::System::Int32
 	{

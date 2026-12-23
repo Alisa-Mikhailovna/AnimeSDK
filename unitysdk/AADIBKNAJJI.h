@@ -6,21 +6,21 @@ class DCCEKONOPCK;
 class IEODIJJGAGM;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AADIBKNAJJI_CTOR_OFFSET UNITYSDK_OFFSET(0xB7228B0)
-#define AADIBKNAJJI_GET_MASTER_OFFSET UNITYSDK_OFFSET(0xB722890)
-#define AADIBKNAJJI_GET_SERVANT_OFFSET UNITYSDK_OFFSET(0xB7228A0)
-#define AADIBKNAJJI_GET_TEAMHEALTH_OFFSET UNITYSDK_OFFSET(0xB722870)
-#define AADIBKNAJJI_GET_TEAMSTATUSES_OFFSET UNITYSDK_OFFSET(0xB722880)
+#define AADIBKNAJJI_CTOR_OFFSET UNITYSDK_OFFSET(0xBA6B8E0)
+#define AADIBKNAJJI_GET_MASTER_OFFSET UNITYSDK_OFFSET(0xBA6B8C0)
+#define AADIBKNAJJI_GET_SERVANT_OFFSET UNITYSDK_OFFSET(0xBA6B8D0)
+#define AADIBKNAJJI_GET_TEAMHEALTH_OFFSET UNITYSDK_OFFSET(0xBA6B8A0)
+#define AADIBKNAJJI_GET_TEAMSTATUSES_OFFSET UNITYSDK_OFFSET(0xBA6B8B0)
 
-inline static constexpr unsigned int AADIBKNAJJI_TypeDefinitionIndex = 83601;
+inline static constexpr unsigned int AADIBKNAJJI_TypeDefinitionIndex = 85528;
 
 	class AADIBKNAJJI : public ::System::Object
 	{
 	public:
-		::DCCEKONOPCK* _TeamHealth_k__BackingField; // 0x10
-		::IEODIJJGAGM* _Servant_k__BackingField; // 0x18
-		::IEODIJJGAGM* _Master_k__BackingField; // 0x20
-		::System::Collections::Generic::List_1<::AOFHFKPKKJI*>* _TeamStatuses_k__BackingField; // 0x28
+		::IEODIJJGAGM* _Master_k__BackingField; // 0x10
+		::System::Collections::Generic::List_1<::AOFHFKPKKJI*>* _TeamStatuses_k__BackingField; // 0x18
+		::DCCEKONOPCK* _TeamHealth_k__BackingField; // 0x20
+		::IEODIJJGAGM* _Servant_k__BackingField; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + AADIBKNAJJI_CTOR_OFFSET))(this);

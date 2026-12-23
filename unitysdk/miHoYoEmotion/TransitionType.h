@@ -3,7 +3,7 @@
 
 namespace miHoYoEmotion
 {
-	inline static constexpr unsigned int TransitionType_TypeDefinitionIndex = 46989;
+	inline static constexpr unsigned int TransitionType_TypeDefinitionIndex = 47818;
 
 	enum class TransitionType : ::System::Int32
 	{

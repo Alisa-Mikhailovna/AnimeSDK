@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraTalkCondition; }
 
-#define RPG_GAMECORE_CHIMERATALKCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BEDA0)
-#define RPG_GAMECORE_CHIMERATALKCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7BEC50)
+#define RPG_GAMECORE_CHIMERATALKCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66DA60)
+#define RPG_GAMECORE_CHIMERATALKCONDITION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F66D910)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraTalkCondition_TypeDefinitionIndex = 16010;
+	inline static constexpr unsigned int ChimeraTalkCondition_TypeDefinitionIndex = 16380;
 
 	class ChimeraTalkCondition : public ::RPG::GameCore::JsonConfig
 	{

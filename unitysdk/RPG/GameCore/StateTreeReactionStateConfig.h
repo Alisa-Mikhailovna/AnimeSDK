@@ -6,13 +6,13 @@ namespace RPG::GameCore { class PredicateConfig; }
 namespace RPG::GameCore { class StateTreeReactionStateConfig; }
 namespace RPG::GameCore { class StateTreeTransitionConfig; }
 
-#define RPG_GAMECORE_STATETREEREACTIONSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED30BA0)
-#define RPG_GAMECORE_STATETREEREACTIONSTATECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED30BB0)
-#define RPG_GAMECORE_STATETREEREACTIONSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED30B70)
+#define RPG_GAMECORE_STATETREEREACTIONSTATECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC796F0)
+#define RPG_GAMECORE_STATETREEREACTIONSTATECONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC79700)
+#define RPG_GAMECORE_STATETREEREACTIONSTATECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC796C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StateTreeReactionStateConfig_TypeDefinitionIndex = 15658;
+	inline static constexpr unsigned int StateTreeReactionStateConfig_TypeDefinitionIndex = 16028;
 
 	class StateTreeReactionStateConfig : public ::RPG::GameCore::StateTreeStateBaseConfig
 	{

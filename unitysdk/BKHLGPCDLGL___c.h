@@ -4,18 +4,18 @@
 class BKHLGPCDLGL;
 namespace System { class Object; }
 
-#define BKHLGPCDLGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F17BB50)
-#define BKHLGPCDLGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F17BB90)
-#define BKHLGPCDLGL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F17BBA0)
+#define BKHLGPCDLGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20022C30)
+#define BKHLGPCDLGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20022C70)
+#define BKHLGPCDLGL___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20022C80)
 
-inline static constexpr unsigned int BKHLGPCDLGL___c_TypeDefinitionIndex = 26722;
+inline static constexpr unsigned int BKHLGPCDLGL___c_TypeDefinitionIndex = 27380;
 
 	class BKHLGPCDLGL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4DC30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x44A00);
 		}
 
 		static ::System::Void _cctor()

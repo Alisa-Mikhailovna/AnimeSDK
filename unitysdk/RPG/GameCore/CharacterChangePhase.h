@@ -7,13 +7,13 @@ namespace RPG::GameCore { class CharacterPhaseAnimConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHARACTERCHANGEPHASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E77C170)
-#define RPG_GAMECORE_CHARACTERCHANGEPHASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E77C180)
-#define RPG_GAMECORE_CHARACTERCHANGEPHASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E77C130)
+#define RPG_GAMECORE_CHARACTERCHANGEPHASE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F62AD90)
+#define RPG_GAMECORE_CHARACTERCHANGEPHASE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F62ADA0)
+#define RPG_GAMECORE_CHARACTERCHANGEPHASE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F62AD50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterChangePhase_TypeDefinitionIndex = 22888;
+	inline static constexpr unsigned int CharacterChangePhase_TypeDefinitionIndex = 23536;
 
 	class CharacterChangePhase : public ::RPG::GameCore::TaskConfig
 	{

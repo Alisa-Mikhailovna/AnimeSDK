@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildSeason_TypeDefinitionIndex = 11449;
+	inline static constexpr unsigned int EvolveBuildSeason_TypeDefinitionIndex = 11812;
 
 	enum class EvolveBuildSeason : ::System::Int32
 	{

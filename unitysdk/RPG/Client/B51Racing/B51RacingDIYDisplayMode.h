@@ -3,7 +3,7 @@
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingDIYDisplayMode_TypeDefinitionIndex = 84779;
+	inline static constexpr unsigned int B51RacingDIYDisplayMode_TypeDefinitionIndex = 87451;
 
 	enum class B51RacingDIYDisplayMode : ::System::Int32
 	{

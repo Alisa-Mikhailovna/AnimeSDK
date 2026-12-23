@@ -6,13 +6,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace RPG::GameCore { class WaitGroupEvent; }
 
-#define RPG_GAMECORE_WAITGROUPEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAC330)
-#define RPG_GAMECORE_WAITGROUPEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAC340)
-#define RPG_GAMECORE_WAITGROUPEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAC2F0)
+#define RPG_GAMECORE_WAITGROUPEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD562A0)
+#define RPG_GAMECORE_WAITGROUPEVENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD562B0)
+#define RPG_GAMECORE_WAITGROUPEVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD56260)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WaitGroupEvent_TypeDefinitionIndex = 21540;
+	inline static constexpr unsigned int WaitGroupEvent_TypeDefinitionIndex = 22187;
 
 	class WaitGroupEvent : public ::RPG::GameCore::AdvWaitingEventBase
 	{

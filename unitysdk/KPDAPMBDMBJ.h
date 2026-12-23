@@ -6,19 +6,19 @@ namespace System { template <typename T> class Action_1; }
 namespace System { template <typename T> class Func_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KPDAPMBDMBJ_AALCFBOGFKP_OFFSET UNITYSDK_OFFSET(0xBE07530)
-#define KPDAPMBDMBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBE073B0)
-#define KPDAPMBDMBJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE076F0)
-#define KPDAPMBDMBJ_EGFCFCBHJJP_OFFSET UNITYSDK_OFFSET(0xBE07420)
+#define KPDAPMBDMBJ_AALCFBOGFKP_OFFSET UNITYSDK_OFFSET(0xC51D2C0)
+#define KPDAPMBDMBJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC51D140)
+#define KPDAPMBDMBJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC51D480)
+#define KPDAPMBDMBJ_EGFCFCBHJJP_OFFSET UNITYSDK_OFFSET(0xC51D1B0)
 
-inline static constexpr unsigned int KPDAPMBDMBJ_TypeDefinitionIndex = 61898;
+inline static constexpr unsigned int KPDAPMBDMBJ_TypeDefinitionIndex = 63055;
 
 	class KPDAPMBDMBJ : public ::System::Object
 	{
 	public:
-		::System::Action_1<::System::Single>* EEFHKHPMOJL; // 0x10
-		::System::Func_1<::System::Single>* HIBGPIHFIEL; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* MEEPDDMNLCH; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* MEEPDDMNLCH; // 0x10
+		::System::Action_1<::System::Single>* EEFHKHPMOJL; // 0x18
+		::System::Func_1<::System::Single>* HIBGPIHFIEL; // 0x20
 		::System::Single HFPNGJJFDPJ; // 0x28
 		::System::Boolean JFKEGGGMDJG; // 0x2C
 		::System::Void _ctor(::System::Func_1<::System::Single>* a1, ::System::Action_1<::System::Single>* a2)

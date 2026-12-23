@@ -6,25 +6,25 @@ namespace System { class String; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace UnityEngine { class GUIContent; }
 
-#define UNITYENGINE_RENDERING_DEBUGUI_BITFIELD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2056E400)
-#define UNITYENGINE_RENDERING_DEBUGUI_BITFIELD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2056E440)
-#define UNITYENGINE_RENDERING_DEBUGUI_BITFIELD___C__SET_ENUMTYPE_B__10_0_OFFSET UNITYSDK_OFFSET(0x2056E450)
+#define UNITYENGINE_RENDERING_DEBUGUI_BITFIELD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x21465980)
+#define UNITYENGINE_RENDERING_DEBUGUI_BITFIELD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x214659C0)
+#define UNITYENGINE_RENDERING_DEBUGUI_BITFIELD___C__SET_ENUMTYPE_B__10_0_OFFSET UNITYSDK_OFFSET(0x214659D0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_BitField___c_TypeDefinitionIndex = 36466;
+	inline static constexpr unsigned int DebugUI_BitField___c_TypeDefinitionIndex = 37224;
 
 	class DebugUI_BitField___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x5A340);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x3B240);
 		}
 
 		static ::System::Func_2<::System::String*, ::UnityEngine::GUIContent*>** StaticGet___9__10_0()
 		{
-			return (::System::Func_2<::System::String*, ::UnityEngine::GUIContent*>**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x5A348);
+			return (::System::Func_2<::System::String*, ::UnityEngine::GUIContent*>**)UnitySDK::FromName("UnityEngine.Rendering", "<>c")->GetStaticField(0x3B248);
 		}
 
 		static ::System::Void _cctor()

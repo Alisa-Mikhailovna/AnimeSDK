@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdjoinType_TypeDefinitionIndex = 25277;
+	inline static constexpr unsigned int AdjoinType_TypeDefinitionIndex = 25934;
 
 	enum class AdjoinType : ::System::UInt16
 	{

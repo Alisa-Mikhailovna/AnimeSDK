@@ -4,9 +4,9 @@
 class LIGHCKCMMAD;
 class NLJMEMAMJLC;
 
-#define MLDENEFOJHG_EDGIMFLNFEB_OFFSET UNITYSDK_OFFSET(0xC262300)
+#define MLDENEFOJHG_EDGIMFLNFEB_OFFSET UNITYSDK_OFFSET(0xC9F3ED0)
 
-inline static constexpr unsigned int MLDENEFOJHG_TypeDefinitionIndex = 50776;
+inline static constexpr unsigned int MLDENEFOJHG_TypeDefinitionIndex = 51639;
 
 	class MLDENEFOJHG : public ::System::Object
 	{

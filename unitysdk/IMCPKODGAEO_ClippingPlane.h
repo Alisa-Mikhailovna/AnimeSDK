@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IMCPKODGAEO_ClippingPlane_TypeDefinitionIndex = 50072;
+inline static constexpr unsigned int IMCPKODGAEO_ClippingPlane_TypeDefinitionIndex = 50936;
 
 	enum class IMCPKODGAEO_ClippingPlane : ::System::Int32
 	{

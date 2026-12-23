@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IBookletView_TypeDefinitionIndex = 74533;
+	inline static constexpr unsigned int IBookletView_TypeDefinitionIndex = 75744;
 
 	class IBookletView
 	{

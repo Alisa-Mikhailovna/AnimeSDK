@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EntityLoadState_TypeDefinitionIndex = 59033;
+	inline static constexpr unsigned int EntityLoadState_TypeDefinitionIndex = 60165;
 
 	enum class EntityLoadState : ::System::Int32
 	{

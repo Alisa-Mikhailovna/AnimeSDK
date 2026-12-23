@@ -5,11 +5,11 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TextJoinConfigRow; }
 namespace System { class String; }
 
-#define EBHOMMNKHFK_CTOR_OFFSET UNITYSDK_OFFSET(0x13AA9DF0)
-#define EBHOMMNKHFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13AA9E20)
-#define EBHOMMNKHFK_PIDNBEOPJGJ_OFFSET UNITYSDK_OFFSET(0x13AA9FB0)
+#define EBHOMMNKHFK_CTOR_OFFSET UNITYSDK_OFFSET(0x14B31AC0)
+#define EBHOMMNKHFK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x14B31AF0)
+#define EBHOMMNKHFK_PIDNBEOPJGJ_OFFSET UNITYSDK_OFFSET(0x14B31C80)
 
-inline static constexpr unsigned int EBHOMMNKHFK_TypeDefinitionIndex = 59509;
+inline static constexpr unsigned int EBHOMMNKHFK_TypeDefinitionIndex = 60643;
 
 	class EBHOMMNKHFK
 	{

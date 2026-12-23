@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class AAEKKFIJFDL;
 
-#define CNNGAKJDMPN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DBD6CA0)
-#define CNNGAKJDMPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6D00)
+#define CNNGAKJDMPN_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EA44420)
+#define CNNGAKJDMPN_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA44480)
 
-inline static constexpr unsigned int CNNGAKJDMPN_TypeDefinitionIndex = 44317;
+inline static constexpr unsigned int CNNGAKJDMPN_TypeDefinitionIndex = 44975;
 
 	class CNNGAKJDMPN : public ::System::Object
 	{

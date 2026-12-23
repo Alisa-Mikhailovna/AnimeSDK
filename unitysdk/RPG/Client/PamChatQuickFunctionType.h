@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PamChatQuickFunctionType_TypeDefinitionIndex = 64724;
+	inline static constexpr unsigned int PamChatQuickFunctionType_TypeDefinitionIndex = 65908;
 
 	enum class PamChatQuickFunctionType : ::System::Int32
 	{

@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Formats::Alembic::Sdk
 {
-	inline static constexpr unsigned int PinnedListImpl_TypeDefinitionIndex = 46873;
+	inline static constexpr unsigned int PinnedListImpl_TypeDefinitionIndex = 47701;
 
 	class PinnedListImpl : public ::System::Object
 	{

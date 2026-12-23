@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class FeatureSwitchModule; }
 
-#define BEIKEPBIGDB_CTOR_OFFSET UNITYSDK_OFFSET(0xB7DBAD0)
-#define BEIKEPBIGDB_EMMPCNEIFGM_OFFSET UNITYSDK_OFFSET(0xB7DBB50)
+#define BEIKEPBIGDB_CTOR_OFFSET UNITYSDK_OFFSET(0xBEFABF0)
+#define BEIKEPBIGDB_EMMPCNEIFGM_OFFSET UNITYSDK_OFFSET(0xBEFAC70)
 
-inline static constexpr unsigned int BEIKEPBIGDB_TypeDefinitionIndex = 77247;
+inline static constexpr unsigned int BEIKEPBIGDB_TypeDefinitionIndex = 78491;
 
 	class BEIKEPBIGDB : public ::System::Object
 	{

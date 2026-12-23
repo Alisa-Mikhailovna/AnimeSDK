@@ -4,10 +4,10 @@
 class LJGNPJOPBAE;
 namespace System { class String; }
 
-#define BHPJFILKGPM_FDIIGGIMENM_OFFSET UNITYSDK_OFFSET(0xBE26E40)
-#define BHPJFILKGPM_HOJIJCAPDAJ_OFFSET UNITYSDK_OFFSET(0xBE26DA0)
+#define BHPJFILKGPM_FDIIGGIMENM_OFFSET UNITYSDK_OFFSET(0xC53DCA0)
+#define BHPJFILKGPM_HOJIJCAPDAJ_OFFSET UNITYSDK_OFFSET(0xC53DC00)
 
-inline static constexpr unsigned int BHPJFILKGPM_TypeDefinitionIndex = 62281;
+inline static constexpr unsigned int BHPJFILKGPM_TypeDefinitionIndex = 63442;
 
 	class BHPJFILKGPM : public ::System::Object
 	{

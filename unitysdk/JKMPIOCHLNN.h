@@ -7,60 +7,60 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace UnityEngine::Events { class UnityEvent; }
 namespace UnityEngine::UI { class Button; }
 
-#define JKMPIOCHLNN_BBCLHMBBDDA_OFFSET UNITYSDK_OFFSET(0xBA4CA50)
-#define JKMPIOCHLNN_CCTOR_OFFSET UNITYSDK_OFFSET(0xBA4D1D0)
-#define JKMPIOCHLNN_FKEOIGHNDEP_OFFSET UNITYSDK_OFFSET(0xBA4D160)
-#define JKMPIOCHLNN_FOOMGMGEJBN_OFFSET UNITYSDK_OFFSET(0xBA4D010)
-#define JKMPIOCHLNN_JCBKKDMJPHD_OFFSET UNITYSDK_OFFSET(0xBA4D110)
-#define JKMPIOCHLNN_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0xBA4C8C0)
-#define JKMPIOCHLNN_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBA4CC20)
-#define JKMPIOCHLNN_KKJABIJMMNG_OFFSET UNITYSDK_OFFSET(0xBA4D0C0)
-#define JKMPIOCHLNN_NDCBHOKPKHG_OFFSET UNITYSDK_OFFSET(0xBA4CC80)
-#define JKMPIOCHLNN_NKBDPMEPDHK_OFFSET UNITYSDK_OFFSET(0xBA4D070)
+#define JKMPIOCHLNN_BBCLHMBBDDA_OFFSET UNITYSDK_OFFSET(0xC139CB0)
+#define JKMPIOCHLNN_CCTOR_OFFSET UNITYSDK_OFFSET(0xC13A430)
+#define JKMPIOCHLNN_FKEOIGHNDEP_OFFSET UNITYSDK_OFFSET(0xC13A3C0)
+#define JKMPIOCHLNN_FOOMGMGEJBN_OFFSET UNITYSDK_OFFSET(0xC13A270)
+#define JKMPIOCHLNN_JCBKKDMJPHD_OFFSET UNITYSDK_OFFSET(0xC13A370)
+#define JKMPIOCHLNN_JDEKJLHMPLG_OFFSET UNITYSDK_OFFSET(0xC139B20)
+#define JKMPIOCHLNN_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC139E80)
+#define JKMPIOCHLNN_KKJABIJMMNG_OFFSET UNITYSDK_OFFSET(0xC13A320)
+#define JKMPIOCHLNN_NDCBHOKPKHG_OFFSET UNITYSDK_OFFSET(0xC139EE0)
+#define JKMPIOCHLNN_NKBDPMEPDHK_OFFSET UNITYSDK_OFFSET(0xC13A2D0)
 
-inline static constexpr unsigned int JKMPIOCHLNN_TypeDefinitionIndex = 75141;
+inline static constexpr unsigned int JKMPIOCHLNN_TypeDefinitionIndex = 76368;
 
 	class JKMPIOCHLNN : public ::System::Object
 	{
 	public:
+		static ::System::Action_1<::System::Object*>** StaticGet_GHACEDJLKFF()
+		{
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x69B0);
+		}
+
 		static ::System::Object** StaticGet_CMFBJEAHBLM()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x11EA0);
+			return (::System::Object**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x69B8);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>** StaticGet_JPDDKGFEDFB()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x11EA8);
-		}
-
-		static ::System::Action_1<::System::Object*>** StaticGet_GHACEDJLKFF()
-		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x11EB0);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Single>**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x69C0);
 		}
 
 		static ::System::Action_1<::System::Object*>** StaticGet_LGLFKGDOMCK()
 		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x11EB8);
-		}
-
-		static ::System::Boolean* StaticGet_CDOGMMJCHPC()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3AA0);
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x69C8);
 		}
 
 		static ::System::Boolean* StaticGet_MACBJGNIKGE()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3AA1);
+			return (::System::Boolean*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3970);
 		}
 
-		static ::System::Single* StaticGet_KCAHMHDHFMI()
+		static ::System::Boolean* StaticGet_CDOGMMJCHPC()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3AA4);
+			return (::System::Boolean*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3971);
 		}
 
 		static ::System::Int32* StaticGet_CHJGEKMGMAG()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3AA8);
+			return (::System::Int32*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3974);
+		}
+
+		static ::System::Single* StaticGet_KCAHMHDHFMI()
+		{
+			return (::System::Single*)UnitySDK::FromName("", "JKMPIOCHLNN")->GetStaticField(0x3978);
 		}
 
 		static ::System::Void _cctor()

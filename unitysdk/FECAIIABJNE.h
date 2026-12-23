@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsElfRestaurantRecipeCooked; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FECAIIABJNE_CTOR_OFFSET UNITYSDK_OFFSET(0x165FE6B0)
-#define FECAIIABJNE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x165FE6F0)
+#define FECAIIABJNE_CTOR_OFFSET UNITYSDK_OFFSET(0x17125010)
+#define FECAIIABJNE_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17125050)
 
-inline static constexpr unsigned int FECAIIABJNE_TypeDefinitionIndex = 55819;
+inline static constexpr unsigned int FECAIIABJNE_TypeDefinitionIndex = 56948;
 
 	class FECAIIABJNE
 	{

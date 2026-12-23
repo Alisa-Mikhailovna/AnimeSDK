@@ -6,23 +6,23 @@ namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PABKMCIOHDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC8C6470)
-#define PABKMCIOHDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC8C64B0)
-#define PABKMCIOHDM___C__UPDATEASSOCIATEFINISHCONDITIONMISSION_B__0_0_OFFSET UNITYSDK_OFFSET(0xC8C64C0)
+#define PABKMCIOHDM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD0D1AE0)
+#define PABKMCIOHDM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D1B20)
+#define PABKMCIOHDM___C__UPDATEASSOCIATEFINISHCONDITIONMISSION_B__0_0_OFFSET UNITYSDK_OFFSET(0xD0D1B30)
 
-inline static constexpr unsigned int PABKMCIOHDM___c_TypeDefinitionIndex = 57717;
+inline static constexpr unsigned int PABKMCIOHDM___c_TypeDefinitionIndex = 58848;
 
 	class PABKMCIOHDM___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::SubMissionData*>*>** StaticGet___9__0_0()
 		{
-			return (::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::SubMissionData*>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E600);
+			return (::System::Action_1<::System::Collections::Generic::List_1<::RPG::Client::SubMissionData*>*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76FA0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5E608);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x76FA8);
 		}
 
 		static ::System::Void _cctor()

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFD73C0)
-#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS76_0__FINDANDAPPLYSEPARATORSLOTS_B__0_OFFSET UNITYSDK_OFFSET(0x1FFD7C00)
+#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS76_0_CTOR_OFFSET UNITYSDK_OFFSET(0x20ED28B0)
+#define SPINE_UNITY_SKELETONRENDERER___C__DISPLAYCLASS76_0__FINDANDAPPLYSEPARATORSLOTS_B__0_OFFSET UNITYSDK_OFFSET(0x20ED30F0)
 
 namespace Spine::Unity
 {
-	inline static constexpr unsigned int SkeletonRenderer___c__DisplayClass76_0_TypeDefinitionIndex = 46124;
+	inline static constexpr unsigned int SkeletonRenderer___c__DisplayClass76_0_TypeDefinitionIndex = 46952;
 
 	class SkeletonRenderer___c__DisplayClass76_0 : public ::System::Object
 	{

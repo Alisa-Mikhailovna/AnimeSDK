@@ -2,21 +2,21 @@
 #include "unitysdk/unitysdk.h"
 namespace System { template <typename T> class Func_1; }
 
-#define UNITYENGINE_RENDERING_DEBUGUI_FLOATFIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x20570F60)
-#define UNITYENGINE_RENDERING_DEBUGUI_FLOATFIELD_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x20570F10)
+#define UNITYENGINE_RENDERING_DEBUGUI_FLOATFIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x214684E0)
+#define UNITYENGINE_RENDERING_DEBUGUI_FLOATFIELD_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x21468490)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_FloatField_TypeDefinitionIndex = 36461;
+	inline static constexpr unsigned int DebugUI_FloatField_TypeDefinitionIndex = 37219;
 
 	class DebugUI_FloatField
 	{
 	public:
 		::System::Func_1<::System::Single>* max; // 0x50
 		::System::Func_1<::System::Single>* min; // 0x58
-		::System::Single incStepMult; // 0x60
-		::System::Single incStep; // 0x64
-		::System::Int32 decimals; // 0x68
+		::System::Single incStep; // 0x60
+		::System::Int32 decimals; // 0x64
+		::System::Single incStepMult; // 0x68
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + UNITYENGINE_RENDERING_DEBUGUI_FLOATFIELD_CTOR_OFFSET))(this);

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_NATIVEINTEGERATTRIBUTE_C4CFE148E99962BC_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD61FF0)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_NATIVEINTEGERATTRIBUTE_C4CFE148E99962BC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7DA40)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int NativeIntegerAttribute_C4CFE148E99962BC_TypeDefinitionIndex = 7163;
+	inline static constexpr unsigned int NativeIntegerAttribute_C4CFE148E99962BC_TypeDefinitionIndex = 7176;
 
 	class NativeIntegerAttribute_C4CFE148E99962BC : public ::System::Attribute
 	{

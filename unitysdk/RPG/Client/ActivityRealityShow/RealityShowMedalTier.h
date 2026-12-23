@@ -3,7 +3,7 @@
 
 namespace RPG::Client::ActivityRealityShow
 {
-	inline static constexpr unsigned int RealityShowMedalTier_TypeDefinitionIndex = 84852;
+	inline static constexpr unsigned int RealityShowMedalTier_TypeDefinitionIndex = 87524;
 
 	enum class RealityShowMedalTier : ::System::Int32
 	{

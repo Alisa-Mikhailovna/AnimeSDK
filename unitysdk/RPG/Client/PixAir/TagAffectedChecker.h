@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/GameCore/PixAirEquipTag.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PIXAIR_TAGAFFECTEDCHECKER_CHECK_OFFSET UNITYSDK_OFFSET(0xE5C5470)
-#define RPG_CLIENT_PIXAIR_TAGAFFECTEDCHECKER_CTOR_OFFSET UNITYSDK_OFFSET(0xE5C5440)
+#define RPG_CLIENT_PIXAIR_TAGAFFECTEDCHECKER_CHECK_OFFSET UNITYSDK_OFFSET(0xEF7C7F0)
+#define RPG_CLIENT_PIXAIR_TAGAFFECTEDCHECKER_CTOR_OFFSET UNITYSDK_OFFSET(0xEF7C7C0)
 
 namespace RPG::Client::PixAir
 {
-	inline static constexpr unsigned int TagAffectedChecker_TypeDefinitionIndex = 82087;
+	inline static constexpr unsigned int TagAffectedChecker_TypeDefinitionIndex = 83998;
 
 	class TagAffectedChecker : public ::System::Object
 	{

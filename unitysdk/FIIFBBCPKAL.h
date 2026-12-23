@@ -2,16 +2,16 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FIIFBBCPKAL_CTOR_OFFSET UNITYSDK_OFFSET(0x166CB260)
+#define FIIFBBCPKAL_CTOR_OFFSET UNITYSDK_OFFSET(0x171FC820)
 
-inline static constexpr unsigned int FIIFBBCPKAL_TypeDefinitionIndex = 59185;
+inline static constexpr unsigned int FIIFBBCPKAL_TypeDefinitionIndex = 60317;
 
 	class FIIFBBCPKAL : public ::System::Object
 	{
 	public:
-		::System::UInt32 OJOFCAECDHC; // 0x10
-		::System::UInt32 CGLEPDDLJDE; // 0x14
-		::System::UInt32 GLMMBFGFMHB; // 0x18
+		::System::UInt32 CGLEPDDLJDE; // 0x10
+		::System::UInt32 GLMMBFGFMHB; // 0x14
+		::System::UInt32 OJOFCAECDHC; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FIIFBBCPKAL_CTOR_OFFSET))(this);

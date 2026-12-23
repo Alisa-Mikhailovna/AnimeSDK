@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int TargetStrategy_TypeDefinitionIndex = 79801;
+	inline static constexpr unsigned int TargetStrategy_TypeDefinitionIndex = 81382;
 
 	enum class TargetStrategy : ::System::Int32
 	{

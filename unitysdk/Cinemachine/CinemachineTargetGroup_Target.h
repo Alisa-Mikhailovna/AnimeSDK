@@ -4,7 +4,7 @@ namespace UnityEngine { class Transform; }
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineTargetGroup_Target_TypeDefinitionIndex = 40689;
+	inline static constexpr unsigned int CinemachineTargetGroup_Target_TypeDefinitionIndex = 41348;
 
 	struct alignas(8) CinemachineTargetGroup_Target
 	{

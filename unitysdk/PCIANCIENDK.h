@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TakePhoto; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PCIANCIENDK_CTOR_OFFSET UNITYSDK_OFFSET(0xC905970)
-#define PCIANCIENDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9059A0)
+#define PCIANCIENDK_CTOR_OFFSET UNITYSDK_OFFSET(0xD1165B0)
+#define PCIANCIENDK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD1165E0)
 
-inline static constexpr unsigned int PCIANCIENDK_TypeDefinitionIndex = 54489;
+inline static constexpr unsigned int PCIANCIENDK_TypeDefinitionIndex = 55618;
 
 	class PCIANCIENDK
 	{

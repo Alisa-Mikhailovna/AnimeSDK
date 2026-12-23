@@ -3,10 +3,10 @@
 class EJHJKIIHLLE;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FNONDHFBEMN_CTOR_OFFSET UNITYSDK_OFFSET(0x168047A0)
-#define FNONDHFBEMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x168047D0)
+#define FNONDHFBEMN_CTOR_OFFSET UNITYSDK_OFFSET(0x17300720)
+#define FNONDHFBEMN_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17300750)
 
-inline static constexpr unsigned int FNONDHFBEMN_TypeDefinitionIndex = 54089;
+inline static constexpr unsigned int FNONDHFBEMN_TypeDefinitionIndex = 55218;
 
 	class FNONDHFBEMN
 	{

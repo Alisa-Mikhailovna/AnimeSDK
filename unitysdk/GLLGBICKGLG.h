@@ -8,10 +8,10 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class SkillData; }
 namespace RPG::GameCore { class TeamFormationComponent; }
 
-#define GLLGBICKGLG_DPNCMDJEPMJ_OFFSET UNITYSDK_OFFSET(0x30525C0)
-#define GLLGBICKGLG_EHFLDBMLBPM_OFFSET UNITYSDK_OFFSET(0x16A3EC70)
+#define GLLGBICKGLG_DPNCMDJEPMJ_OFFSET UNITYSDK_OFFSET(0x307B7D0)
+#define GLLGBICKGLG_EHFLDBMLBPM_OFFSET UNITYSDK_OFFSET(0x1755B790)
 
-inline static constexpr unsigned int GLLGBICKGLG_TypeDefinitionIndex = 58950;
+inline static constexpr unsigned int GLLGBICKGLG_TypeDefinitionIndex = 60081;
 
 	struct alignas(8) GLLGBICKGLG
 	{

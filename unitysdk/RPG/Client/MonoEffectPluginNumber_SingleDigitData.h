@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_MONOEFFECTPLUGINNUMBER_SINGLEDIGITDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xE254B00)
+#define RPG_CLIENT_MONOEFFECTPLUGINNUMBER_SINGLEDIGITDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xEC092F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectPluginNumber_SingleDigitData_TypeDefinitionIndex = 72050;
+	inline static constexpr unsigned int MonoEffectPluginNumber_SingleDigitData_TypeDefinitionIndex = 73263;
 
 	class MonoEffectPluginNumber_SingleDigitData : public ::System::Object
 	{

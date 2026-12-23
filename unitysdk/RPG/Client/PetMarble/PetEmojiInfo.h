@@ -4,7 +4,7 @@ namespace System { class String; }
 
 namespace RPG::Client::PetMarble
 {
-	inline static constexpr unsigned int PetEmojiInfo_TypeDefinitionIndex = 76839;
+	inline static constexpr unsigned int PetEmojiInfo_TypeDefinitionIndex = 78083;
 
 	struct alignas(8) PetEmojiInfo
 	{

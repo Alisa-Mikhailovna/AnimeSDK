@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define PFFMOOLAIHJ_CLEAR_OFFSET UNITYSDK_OFFSET(0xCAEFF40)
-#define PFFMOOLAIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCAEFFA0)
+#define PFFMOOLAIHJ_CLEAR_OFFSET UNITYSDK_OFFSET(0xD341080)
+#define PFFMOOLAIHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD3410E0)
 
-inline static constexpr unsigned int PFFMOOLAIHJ_TypeDefinitionIndex = 58947;
+inline static constexpr unsigned int PFFMOOLAIHJ_TypeDefinitionIndex = 60078;
 
 	class PFFMOOLAIHJ : public ::System::Object
 	{

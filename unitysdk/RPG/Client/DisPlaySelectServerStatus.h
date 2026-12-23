@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DisPlaySelectServerStatus_TypeDefinitionIndex = 71345;
+	inline static constexpr unsigned int DisPlaySelectServerStatus_TypeDefinitionIndex = 72551;
 
 	enum class DisPlaySelectServerStatus : ::System::Int32
 	{

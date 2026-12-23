@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleSetDead; }
 
-#define FODNFLLJKIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC35540)
-#define FODNFLLJKIB_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DC35550)
+#define FODNFLLJKIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA5780)
+#define FODNFLLJKIB_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1EAA5790)
 
-inline static constexpr unsigned int FODNFLLJKIB_TypeDefinitionIndex = 44096;
+inline static constexpr unsigned int FODNFLLJKIB_TypeDefinitionIndex = 44754;
 
 	class FODNFLLJKIB : public ::BKABEBEPPJK
 	{

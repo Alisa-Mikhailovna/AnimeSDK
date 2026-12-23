@@ -5,12 +5,12 @@ namespace RPG::Client { class NewsTickerItem; }
 namespace System { template <typename T1, typename T2, typename T3> class Action_3; }
 namespace XLua { class LuaTable; }
 
-#define RPG_CLIENT_NEWSTICKER___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE46A1B0)
-#define RPG_CLIENT_NEWSTICKER___C__DISPLAYCLASS12_0__SETSETUPITEMCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xE46A810)
+#define RPG_CLIENT_NEWSTICKER___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE207C0)
+#define RPG_CLIENT_NEWSTICKER___C__DISPLAYCLASS12_0__SETSETUPITEMCALLBACK_B__0_OFFSET UNITYSDK_OFFSET(0xEE20EC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NewsTicker___c__DisplayClass12_0_TypeDefinitionIndex = 70947;
+	inline static constexpr unsigned int NewsTicker___c__DisplayClass12_0_TypeDefinitionIndex = 72151;
 
 	class NewsTicker___c__DisplayClass12_0 : public ::System::Object
 	{

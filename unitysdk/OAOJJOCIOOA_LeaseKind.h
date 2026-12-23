@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OAOJJOCIOOA_LeaseKind_TypeDefinitionIndex = 61927;
+inline static constexpr unsigned int OAOJJOCIOOA_LeaseKind_TypeDefinitionIndex = 63088;
 
 	enum class OAOJJOCIOOA_LeaseKind : ::System::Int32
 	{

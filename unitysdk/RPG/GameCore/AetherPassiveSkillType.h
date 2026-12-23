@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherPassiveSkillType_TypeDefinitionIndex = 10918;
+	inline static constexpr unsigned int AetherPassiveSkillType_TypeDefinitionIndex = 11210;
 
 	enum class AetherPassiveSkillType : ::System::Int32
 	{

@@ -4,21 +4,21 @@ class DEEGAJPPPBG;
 namespace RPG::GameCore { class ST_Side_MuteVision; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LPPMNFFLANH_CTOR_OFFSET UNITYSDK_OFFSET(0xC097BC0)
-#define LPPMNFFLANH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC097C80)
-#define LPPMNFFLANH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC097D20)
-#define LPPMNFFLANH_PFINFACFMKI_OFFSET UNITYSDK_OFFSET(0xC097D70)
-#define LPPMNFFLANH_TICK_OFFSET UNITYSDK_OFFSET(0xC097E30)
+#define LPPMNFFLANH_CTOR_OFFSET UNITYSDK_OFFSET(0xC84E750)
+#define LPPMNFFLANH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC84E810)
+#define LPPMNFFLANH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC84E8B0)
+#define LPPMNFFLANH_PFINFACFMKI_OFFSET UNITYSDK_OFFSET(0xC84E900)
+#define LPPMNFFLANH_TICK_OFFSET UNITYSDK_OFFSET(0xC84E9C0)
 
-inline static constexpr unsigned int LPPMNFFLANH_TypeDefinitionIndex = 53346;
+inline static constexpr unsigned int LPPMNFFLANH_TypeDefinitionIndex = 54459;
 
 	class LPPMNFFLANH
 	{
 	public:
 		::DEEGAJPPPBG* HLGFDFNJILI; // 0x28
 		::System::Single PGMIOKKLHIE; // 0x30
-		::System::Boolean JJKCNLBCNHN; // 0x34
-		::System::Boolean PNPLGMGKDBP; // 0x35
+		::System::Boolean PNPLGMGKDBP; // 0x34
+		::System::Boolean JJKCNLBCNHN; // 0x35
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ST_Side_MuteVision* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ST_Side_MuteVision*))((::PBYTE)hIl2Cpp + LPPMNFFLANH_CTOR_OFFSET))(this, a1, a2);

@@ -4,9 +4,9 @@
 #include "unitysdk/DGMNKINFKFH.h"
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define NKHLLOIKMPG_ENNCBNEGGNK_OFFSET UNITYSDK_OFFSET(0xC518E60)
+#define NKHLLOIKMPG_ENNCBNEGGNK_OFFSET UNITYSDK_OFFSET(0xCCC7740)
 
-inline static constexpr unsigned int NKHLLOIKMPG_TypeDefinitionIndex = 63994;
+inline static constexpr unsigned int NKHLLOIKMPG_TypeDefinitionIndex = 65171;
 
 	class NKHLLOIKMPG : public ::System::Object
 	{

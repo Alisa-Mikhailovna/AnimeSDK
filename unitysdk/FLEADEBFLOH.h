@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsStageFirstWave; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FLEADEBFLOH_CTOR_OFFSET UNITYSDK_OFFSET(0x1679CB00)
-#define FLEADEBFLOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1679CB30)
+#define FLEADEBFLOH_CTOR_OFFSET UNITYSDK_OFFSET(0x1728CD40)
+#define FLEADEBFLOH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1728CD70)
 
-inline static constexpr unsigned int FLEADEBFLOH_TypeDefinitionIndex = 55852;
+inline static constexpr unsigned int FLEADEBFLOH_TypeDefinitionIndex = 56981;
 
 	class FLEADEBFLOH
 	{

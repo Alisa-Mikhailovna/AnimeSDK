@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define RPG_CLIENT_PROP_ISOMETRICVIEWPUZZLEITEM_GBNNNKDFKDP_CTOR_OFFSET UNITYSDK_OFFSET(0xE766E40)
+#define RPG_CLIENT_PROP_ISOMETRICVIEWPUZZLEITEM_GBNNNKDFKDP_CTOR_OFFSET UNITYSDK_OFFSET(0xF11CE00)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int IsometricViewPuzzleItem_GBNNNKDFKDP_TypeDefinitionIndex = 81381;
+	inline static constexpr unsigned int IsometricViewPuzzleItem_GBNNNKDFKDP_TypeDefinitionIndex = 83286;
 
 	class IsometricViewPuzzleItem_GBNNNKDFKDP : public ::UnityEngine::PropertyAttribute
 	{

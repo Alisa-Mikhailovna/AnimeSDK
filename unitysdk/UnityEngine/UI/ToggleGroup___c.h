@@ -6,31 +6,31 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Predicate_1; }
 namespace UnityEngine::UI { class Toggle; }
 
-#define UNITYENGINE_UI_TOGGLEGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2080FDD0)
-#define UNITYENGINE_UI_TOGGLEGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2080FE10)
-#define UNITYENGINE_UI_TOGGLEGROUP___C__ACTIVETOGGLES_B__13_0_OFFSET UNITYSDK_OFFSET(0x2080FE40)
-#define UNITYENGINE_UI_TOGGLEGROUP___C__ANYTOGGLESON_B__12_0_OFFSET UNITYSDK_OFFSET(0x2080FE20)
+#define UNITYENGINE_UI_TOGGLEGROUP___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x21706980)
+#define UNITYENGINE_UI_TOGGLEGROUP___C_CTOR_OFFSET UNITYSDK_OFFSET(0x217069C0)
+#define UNITYENGINE_UI_TOGGLEGROUP___C__ACTIVETOGGLES_B__13_0_OFFSET UNITYSDK_OFFSET(0x217069F0)
+#define UNITYENGINE_UI_TOGGLEGROUP___C__ANYTOGGLESON_B__12_0_OFFSET UNITYSDK_OFFSET(0x217069D0)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int ToggleGroup___c_TypeDefinitionIndex = 6881;
+	inline static constexpr unsigned int ToggleGroup___c_TypeDefinitionIndex = 6894;
 
 	class ToggleGroup___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::UnityEngine::UI::Toggle*, ::System::Boolean>** StaticGet___9__13_0()
-		{
-			return (::System::Func_2<::UnityEngine::UI::Toggle*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3F660);
-		}
-
 		static ::System::Predicate_1<::UnityEngine::UI::Toggle*>** StaticGet___9__12_0()
 		{
-			return (::System::Predicate_1<::UnityEngine::UI::Toggle*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3F668);
+			return (::System::Predicate_1<::UnityEngine::UI::Toggle*>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x306A0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x3F670);
+			return (::System::Object**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x306A8);
+		}
+
+		static ::System::Func_2<::UnityEngine::UI::Toggle*, ::System::Boolean>** StaticGet___9__13_0()
+		{
+			return (::System::Func_2<::UnityEngine::UI::Toggle*, ::System::Boolean>**)UnitySDK::FromName("UnityEngine.UI", "<>c")->GetStaticField(0x306B0);
 		}
 
 		static ::System::Void _cctor()

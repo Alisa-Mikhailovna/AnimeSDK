@@ -3,7 +3,7 @@
 
 namespace SharpJson
 {
-	inline static constexpr unsigned int Lexer_Token_TypeDefinitionIndex = 40520;
+	inline static constexpr unsigned int Lexer_Token_TypeDefinitionIndex = 41179;
 
 	enum class Lexer_Token : ::System::Int32
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LevelGroupEditorDefaultConfigCollection; }
 
-#define RPG_GAMECORE_LEVELGROUPEDITORDEFAULTCONFIGCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F2D70)
-#define RPG_GAMECORE_LEVELGROUPEDITORDEFAULTCONFIGCOLLECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9F2D30)
+#define RPG_GAMECORE_LEVELGROUPEDITORDEFAULTCONFIGCOLLECTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1F89CE10)
+#define RPG_GAMECORE_LEVELGROUPEDITORDEFAULTCONFIGCOLLECTION_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F89CDD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupEditorDefaultConfigCollection_TypeDefinitionIndex = 17583;
+	inline static constexpr unsigned int LevelGroupEditorDefaultConfigCollection_TypeDefinitionIndex = 18202;
 
 	class LevelGroupEditorDefaultConfigCollection : public ::RPG::GameCore::JsonConfig
 	{

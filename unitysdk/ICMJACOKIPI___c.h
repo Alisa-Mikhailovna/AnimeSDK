@@ -4,18 +4,18 @@
 class ICMJACOKIPI;
 namespace System { class Object; }
 
-#define ICMJACOKIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F941A80)
-#define ICMJACOKIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F941AC0)
-#define ICMJACOKIPI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x1F941AD0)
+#define ICMJACOKIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x208174E0)
+#define ICMJACOKIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20817520)
+#define ICMJACOKIPI___C___CCTOR_B__38_0_OFFSET UNITYSDK_OFFSET(0x20817530)
 
-inline static constexpr unsigned int ICMJACOKIPI___c_TypeDefinitionIndex = 27514;
+inline static constexpr unsigned int ICMJACOKIPI___c_TypeDefinitionIndex = 28232;
 
 	class ICMJACOKIPI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BED0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B9D0);
 		}
 
 		static ::System::Void _cctor()

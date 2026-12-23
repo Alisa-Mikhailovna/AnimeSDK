@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPGTOOLS_TIMELINE_VFX_EYEPROTECTIONPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x1068F0)
+#define RPGTOOLS_TIMELINE_VFX_EYEPROTECTIONPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10C800)
 
 namespace RPGTools::Timeline::VFX
 {
-	inline static constexpr unsigned int EyeProtectionParameter_TypeDefinitionIndex = 49744;
+	inline static constexpr unsigned int EyeProtectionParameter_TypeDefinitionIndex = 50606;
 
 	struct alignas(4) EyeProtectionParameter
 	{

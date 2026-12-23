@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ManikinPetPositionsConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_MANIKINPETPOSITIONSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA43860)
-#define RPG_GAMECORE_MANIKINPETPOSITIONSCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EA43620)
+#define RPG_GAMECORE_MANIKINPETPOSITIONSCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8EDD50)
+#define RPG_GAMECORE_MANIKINPETPOSITIONSCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8EDB10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ManikinPetPositionsConfig_TypeDefinitionIndex = 17647;
+	inline static constexpr unsigned int ManikinPetPositionsConfig_TypeDefinitionIndex = 18267;
 
 	class ManikinPetPositionsConfig : public ::RPG::GameCore::JsonConfig
 	{

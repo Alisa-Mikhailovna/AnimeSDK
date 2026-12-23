@@ -7,32 +7,32 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CPNDGBNKKKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xE8F1480)
-#define CPNDGBNKKKM_CTOR_OFFSET UNITYSDK_OFFSET(0xE8F0DE0)
-#define CPNDGBNKKKM_GNCGLMBGBDH_OFFSET UNITYSDK_OFFSET(0xE8F0EB0)
-#define CPNDGBNKKKM_KGBGKEMKADL_OFFSET UNITYSDK_OFFSET(0xE8F1330)
-#define CPNDGBNKKKM_NCKIFFDLFAE_OFFSET UNITYSDK_OFFSET(0xE8F1130)
-#define CPNDGBNKKKM_OGNGLOJNHGI_OFFSET UNITYSDK_OFFSET(0xE8F0DF0)
-#define CPNDGBNKKKM_OPDACCJMBGL_OFFSET UNITYSDK_OFFSET(0xE8F11F0)
+#define CPNDGBNKKKM_CCTOR_OFFSET UNITYSDK_OFFSET(0xF30E790)
+#define CPNDGBNKKKM_CTOR_OFFSET UNITYSDK_OFFSET(0xF30E0F0)
+#define CPNDGBNKKKM_GNCGLMBGBDH_OFFSET UNITYSDK_OFFSET(0xF30E1C0)
+#define CPNDGBNKKKM_KGBGKEMKADL_OFFSET UNITYSDK_OFFSET(0xF30E640)
+#define CPNDGBNKKKM_NCKIFFDLFAE_OFFSET UNITYSDK_OFFSET(0xF30E440)
+#define CPNDGBNKKKM_OGNGLOJNHGI_OFFSET UNITYSDK_OFFSET(0xF30E100)
+#define CPNDGBNKKKM_OPDACCJMBGL_OFFSET UNITYSDK_OFFSET(0xF30E500)
 
-inline static constexpr unsigned int CPNDGBNKKKM_TypeDefinitionIndex = 62622;
+inline static constexpr unsigned int CPNDGBNKKKM_TypeDefinitionIndex = 63783;
 
 	class CPNDGBNKKKM : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::MCMAHDJBBGN*>** StaticGet_LABLHLDFIGH()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MCMAHDJBBGN*>**)UnitySDK::FromName("", "CPNDGBNKKKM")->GetStaticField(0x408D0);
-		}
-
 		static ::System::Collections::Generic::List_1<::MCMAHDJBBGN*>** StaticGet_JJDMDOLNOJP()
 		{
-			return (::System::Collections::Generic::List_1<::MCMAHDJBBGN*>**)UnitySDK::FromName("", "CPNDGBNKKKM")->GetStaticField(0x408D8);
+			return (::System::Collections::Generic::List_1<::MCMAHDJBBGN*>**)UnitySDK::FromName("", "CPNDGBNKKKM")->GetStaticField(0x1A1B0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::MCMAHDJBBGN*>** StaticGet_LABLHLDFIGH()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::MCMAHDJBBGN*>**)UnitySDK::FromName("", "CPNDGBNKKKM")->GetStaticField(0x1A1B8);
 		}
 
 		static ::System::Boolean* StaticGet_LGNPEGOKKPO()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "CPNDGBNKKKM")->GetStaticField(0xDD40);
+			return (::System::Boolean*)UnitySDK::FromName("", "CPNDGBNKKKM")->GetStaticField(0x6740);
 		}
 
 		::System::Void _ctor()

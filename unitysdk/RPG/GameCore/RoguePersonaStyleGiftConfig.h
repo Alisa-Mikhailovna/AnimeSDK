@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RoguePersonaStyleGiftConfig; }
 
-#define RPG_GAMECORE_ROGUEPERSONASTYLEGIFTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3E5E0)
-#define RPG_GAMECORE_ROGUEPERSONASTYLEGIFTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC3E5A0)
+#define RPG_GAMECORE_ROGUEPERSONASTYLEGIFTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE57C0)
+#define RPG_GAMECORE_ROGUEPERSONASTYLEGIFTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAE5780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RoguePersonaStyleGiftConfig_TypeDefinitionIndex = 18174;
+	inline static constexpr unsigned int RoguePersonaStyleGiftConfig_TypeDefinitionIndex = 18794;
 
 	class RoguePersonaStyleGiftConfig : public ::RPG::GameCore::JsonConfig
 	{

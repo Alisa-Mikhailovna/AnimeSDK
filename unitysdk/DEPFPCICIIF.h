@@ -7,12 +7,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IReadOnlyDictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define DEPFPCICIIF_AMIMGMIPDBP_OFFSET UNITYSDK_OFFSET(0xF182250)
-#define DEPFPCICIIF_CTOR_OFFSET UNITYSDK_OFFSET(0xF181AE0)
-#define DEPFPCICIIF_DMLJIFPIDNF_OFFSET UNITYSDK_OFFSET(0xF181DC0)
-#define DEPFPCICIIF_JDDOLBNGDAO_OFFSET UNITYSDK_OFFSET(0xF181AF0)
+#define DEPFPCICIIF_AMIMGMIPDBP_OFFSET UNITYSDK_OFFSET(0xFE0D9D0)
+#define DEPFPCICIIF_CTOR_OFFSET UNITYSDK_OFFSET(0xFE0D260)
+#define DEPFPCICIIF_DMLJIFPIDNF_OFFSET UNITYSDK_OFFSET(0xFE0D540)
+#define DEPFPCICIIF_JDDOLBNGDAO_OFFSET UNITYSDK_OFFSET(0xFE0D270)
 
-inline static constexpr unsigned int DEPFPCICIIF_TypeDefinitionIndex = 67074;
+inline static constexpr unsigned int DEPFPCICIIF_TypeDefinitionIndex = 68266;
 
 	class DEPFPCICIIF : public ::System::Object
 	{

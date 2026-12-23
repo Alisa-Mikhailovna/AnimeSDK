@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/EnviromentSystemV2Space/CancelFadingReason.h"
 
-#define EPDNPCNJMDF_CTOR_OFFSET UNITYSDK_OFFSET(0x164E4600)
-#define EPDNPCNJMDF_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0x164E4660)
+#define EPDNPCNJMDF_CTOR_OFFSET UNITYSDK_OFFSET(0x16FBA460)
+#define EPDNPCNJMDF_HKKFFCBJOKM_OFFSET UNITYSDK_OFFSET(0x16FBA4C0)
 
-inline static constexpr unsigned int EPDNPCNJMDF_TypeDefinitionIndex = 50494;
+inline static constexpr unsigned int EPDNPCNJMDF_TypeDefinitionIndex = 51351;
 
 	class EPDNPCNJMDF
 	{

@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CallBack; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_CALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E767000)
-#define RPG_GAMECORE_CALLBACK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E767010)
-#define RPG_GAMECORE_CALLBACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E766FD0)
+#define RPG_GAMECORE_CALLBACK_CTOR_OFFSET UNITYSDK_OFFSET(0x1F615C60)
+#define RPG_GAMECORE_CALLBACK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F615C70)
+#define RPG_GAMECORE_CALLBACK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F615C30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CallBack_TypeDefinitionIndex = 22077;
+	inline static constexpr unsigned int CallBack_TypeDefinitionIndex = 22724;
 
 	class CallBack : public ::RPG::GameCore::TaskConfig
 	{

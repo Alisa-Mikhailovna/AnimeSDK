@@ -15,20 +15,20 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class MonoBehaviour; }
 
-#define FOPMCFANCBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC358C0)
+#define FOPMCFANCBP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA5AF0)
 
-inline static constexpr unsigned int FOPMCFANCBP_TypeDefinitionIndex = 44165;
+inline static constexpr unsigned int FOPMCFANCBP_TypeDefinitionIndex = 44823;
 
 	class FOPMCFANCBP : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::DNFFEFPKDPC*>* FGOAELOIAPF; // 0x10
-		::System::Collections::Generic::Dictionary_2<::INMMPMDELKE*, ::System::Tuple_2<::System::Collections::Generic::List_1<::DNFFEFPKDPC*>*, ::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord, ::DNFFEFPKDPC*>*>*>* HAJCDLBPHNG; // 0x18
-		::System::Collections::Generic::Dictionary_2<::INMMPMDELKE*, ::System::Collections::Generic::HashSet_1<::DNFFEFPKDPC*>*>* MABIPJBKNMA; // 0x20
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::MonoBehaviour*, ::System::Tuple_4<::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Quaternion>*>* DPDBKFOMMNK; // 0x28
-		::System::Collections::Generic::Dictionary_2<::UnityEngine::MonoBehaviour*, ::DNFFEFPKDPC*>* BPHFHKHKIBN; // 0x30
-		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* MKBGMKJPLIM; // 0x38
-		::UnityEngine::Material* FBNAJJMOPMB; // 0x40
+		::UnityEngine::Material* FBNAJJMOPMB; // 0x10
+		::System::Collections::Generic::Dictionary_2<::INMMPMDELKE*, ::System::Collections::Generic::HashSet_1<::DNFFEFPKDPC*>*>* MABIPJBKNMA; // 0x18
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::MonoBehaviour*, ::DNFFEFPKDPC*>* BPHFHKHKIBN; // 0x20
+		::System::Collections::Generic::Dictionary_2<::INMMPMDELKE*, ::System::Tuple_2<::System::Collections::Generic::List_1<::DNFFEFPKDPC*>*, ::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord, ::DNFFEFPKDPC*>*>*>* HAJCDLBPHNG; // 0x28
+		::System::Collections::Generic::List_1<::UnityEngine::GameObject*>* MKBGMKJPLIM; // 0x30
+		::System::Collections::Generic::List_1<::DNFFEFPKDPC*>* FGOAELOIAPF; // 0x38
+		::System::Collections::Generic::Dictionary_2<::UnityEngine::MonoBehaviour*, ::System::Tuple_4<::UnityEngine::Vector3, ::UnityEngine::Vector3, ::UnityEngine::Quaternion, ::UnityEngine::Quaternion>*>* DPDBKFOMMNK; // 0x40
 		::System::Int32 OAKEIHCLENN; // 0x48
 		::System::Void _ctor()
 		{

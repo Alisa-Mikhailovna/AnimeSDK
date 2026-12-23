@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BattlePostureConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BATTLEPOSTURECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E675CD0)
-#define RPG_GAMECORE_BATTLEPOSTURECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E675A90)
+#define RPG_GAMECORE_BATTLEPOSTURECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F524720)
+#define RPG_GAMECORE_BATTLEPOSTURECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F5244E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattlePostureConfig_TypeDefinitionIndex = 17785;
+	inline static constexpr unsigned int BattlePostureConfig_TypeDefinitionIndex = 18405;
 
 	class BattlePostureConfig : public ::RPG::GameCore::JsonConfig
 	{

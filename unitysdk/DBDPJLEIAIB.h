@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/GameModeParamNotifyType.h"
 #include "unitysdk/System/Object.h"
 
-#define DBDPJLEIAIB_CLEAR_OFFSET UNITYSDK_OFFSET(0xEB7F270)
-#define DBDPJLEIAIB_CTOR_OFFSET UNITYSDK_OFFSET(0xEB7F2B0)
+#define DBDPJLEIAIB_CLEAR_OFFSET UNITYSDK_OFFSET(0xF5CCDB0)
+#define DBDPJLEIAIB_CTOR_OFFSET UNITYSDK_OFFSET(0xF5CCDF0)
 
-inline static constexpr unsigned int DBDPJLEIAIB_TypeDefinitionIndex = 56417;
+inline static constexpr unsigned int DBDPJLEIAIB_TypeDefinitionIndex = 57546;
 
 	class DBDPJLEIAIB : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::Client { class LockTargetConfigList; }
 
-#define RPG_CLIENT_LOCKTARGETCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1E537E30)
-#define RPG_CLIENT_LOCKTARGETCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E537D70)
+#define RPG_CLIENT_LOCKTARGETCONFIGLIST_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3D26D0)
+#define RPG_CLIENT_LOCKTARGETCONFIGLIST_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3D2610)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int LockTargetConfigList_TypeDefinitionIndex = 10191;
+	inline static constexpr unsigned int LockTargetConfigList_TypeDefinitionIndex = 10482;
 
 	class LockTargetConfigList : public ::RPG::GameCore::JsonConfig
 	{

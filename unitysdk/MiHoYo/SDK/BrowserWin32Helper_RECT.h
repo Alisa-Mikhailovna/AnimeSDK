@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int BrowserWin32Helper_RECT_TypeDefinitionIndex = 47638;
+	inline static constexpr unsigned int BrowserWin32Helper_RECT_TypeDefinitionIndex = 48475;
 
 	struct alignas(4) BrowserWin32Helper_RECT
 	{

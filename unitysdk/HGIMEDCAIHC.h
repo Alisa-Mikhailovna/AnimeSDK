@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FateRinBattleHudAreaType.h"
 
-#define HGIMEDCAIHC_CTOR_OFFSET UNITYSDK_OFFSET(0x23280)
+#define HGIMEDCAIHC_CTOR_OFFSET UNITYSDK_OFFSET(0x173B0)
 
-inline static constexpr unsigned int HGIMEDCAIHC_TypeDefinitionIndex = 83356;
+inline static constexpr unsigned int HGIMEDCAIHC_TypeDefinitionIndex = 85283;
 
 	struct alignas(4) HGIMEDCAIHC
 	{

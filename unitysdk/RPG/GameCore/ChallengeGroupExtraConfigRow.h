@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChallengeGroupExtraConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHALLENGEGROUPEXTRACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E771170)
-#define RPG_GAMECORE_CHALLENGEGROUPEXTRACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E770B80)
+#define RPG_GAMECORE_CHALLENGEGROUPEXTRACONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F61FD90)
+#define RPG_GAMECORE_CHALLENGEGROUPEXTRACONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F61F7A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeGroupExtraConfigRow_TypeDefinitionIndex = 13035;
+	inline static constexpr unsigned int ChallengeGroupExtraConfigRow_TypeDefinitionIndex = 13401;
 
 	class ChallengeGroupExtraConfigRow : public ::System::Object
 	{

@@ -8,40 +8,40 @@ namespace Spine { class TextureRegion; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define SPINE_SEQUENCE_APPLY_OFFSET UNITYSDK_OFFSET(0x1FF57330)
-#define SPINE_SEQUENCE_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF60D40)
-#define SPINE_SEQUENCE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1FF56D10)
-#define SPINE_SEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF60BF0)
-#define SPINE_SEQUENCE_GETPATH_OFFSET UNITYSDK_OFFSET(0x1FF4E6E0)
-#define SPINE_SEQUENCE_GET_DIGITS_OFFSET UNITYSDK_OFFSET(0x1FF60B90)
-#define SPINE_SEQUENCE_GET_ID_OFFSET UNITYSDK_OFFSET(0x1FF60BE0)
-#define SPINE_SEQUENCE_GET_REGIONS_OFFSET UNITYSDK_OFFSET(0x1FF60BD0)
-#define SPINE_SEQUENCE_GET_SETUPINDEX_OFFSET UNITYSDK_OFFSET(0x1FF60BB0)
-#define SPINE_SEQUENCE_GET_START_OFFSET UNITYSDK_OFFSET(0x1FF60B70)
-#define SPINE_SEQUENCE_SET_DIGITS_OFFSET UNITYSDK_OFFSET(0x1FF60BA0)
-#define SPINE_SEQUENCE_SET_SETUPINDEX_OFFSET UNITYSDK_OFFSET(0x1FF60BC0)
-#define SPINE_SEQUENCE_SET_START_OFFSET UNITYSDK_OFFSET(0x1FF60B80)
+#define SPINE_SEQUENCE_APPLY_OFFSET UNITYSDK_OFFSET(0x20E51C80)
+#define SPINE_SEQUENCE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20E5B780)
+#define SPINE_SEQUENCE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20E51650)
+#define SPINE_SEQUENCE_CTOR_OFFSET UNITYSDK_OFFSET(0x20E5B630)
+#define SPINE_SEQUENCE_GETPATH_OFFSET UNITYSDK_OFFSET(0x20E48F60)
+#define SPINE_SEQUENCE_GET_DIGITS_OFFSET UNITYSDK_OFFSET(0x20E5B5D0)
+#define SPINE_SEQUENCE_GET_ID_OFFSET UNITYSDK_OFFSET(0x20E5B620)
+#define SPINE_SEQUENCE_GET_REGIONS_OFFSET UNITYSDK_OFFSET(0x20E5B610)
+#define SPINE_SEQUENCE_GET_SETUPINDEX_OFFSET UNITYSDK_OFFSET(0x20E5B5F0)
+#define SPINE_SEQUENCE_GET_START_OFFSET UNITYSDK_OFFSET(0x20E5B5B0)
+#define SPINE_SEQUENCE_SET_DIGITS_OFFSET UNITYSDK_OFFSET(0x20E5B5E0)
+#define SPINE_SEQUENCE_SET_SETUPINDEX_OFFSET UNITYSDK_OFFSET(0x20E5B600)
+#define SPINE_SEQUENCE_SET_START_OFFSET UNITYSDK_OFFSET(0x20E5B5C0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int Sequence_TypeDefinitionIndex = 40589;
+	inline static constexpr unsigned int Sequence_TypeDefinitionIndex = 41248;
 
 	class Sequence : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::Spine::TextureRegion*>* regions; // 0x10
-		::System::Int32 digits; // 0x18
-		::System::Int32 setupIndex; // 0x1C
-		::System::Int32 start; // 0x20
-		::System::Int32 id; // 0x24
+		::System::Int32 id; // 0x18
+		::System::Int32 start; // 0x1C
+		::System::Int32 setupIndex; // 0x20
+		::System::Int32 digits; // 0x24
 		static ::System::Object** StaticGet_nextIdLock()
 		{
-			return (::System::Object**)UnitySDK::FromName("Spine", "Sequence")->GetStaticField(0x50180);
+			return (::System::Object**)UnitySDK::FromName("Spine", "Sequence")->GetStaticField(0x1E6C0);
 		}
 
 		static ::System::Int32* StaticGet_nextID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Spine", "Sequence")->GetStaticField(0xFE60);
+			return (::System::Int32*)UnitySDK::FromName("Spine", "Sequence")->GetStaticField(0x7860);
 		}
 
 		::System::Void _ctor(::System::Int32 a1)

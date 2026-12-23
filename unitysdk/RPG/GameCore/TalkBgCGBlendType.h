@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TalkBgCGBlendType_TypeDefinitionIndex = 25307;
+	inline static constexpr unsigned int TalkBgCGBlendType_TypeDefinitionIndex = 25964;
 
 	enum class TalkBgCGBlendType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Pet
 {
-	inline static constexpr unsigned int PetLineupShape_TypeDefinitionIndex = 78015;
+	inline static constexpr unsigned int PetLineupShape_TypeDefinitionIndex = 79259;
 
 	enum class PetLineupShape : ::System::Int32
 	{

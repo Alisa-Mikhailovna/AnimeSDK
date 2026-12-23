@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAdvEffectBGCurve; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JJEMFIDCMIH_CTOR_OFFSET UNITYSDK_OFFSET(0xBA25D50)
-#define JJEMFIDCMIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA25D80)
+#define JJEMFIDCMIH_CTOR_OFFSET UNITYSDK_OFFSET(0xC10E620)
+#define JJEMFIDCMIH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC10E650)
 
-inline static constexpr unsigned int JJEMFIDCMIH_TypeDefinitionIndex = 56524;
+inline static constexpr unsigned int JJEMFIDCMIH_TypeDefinitionIndex = 57653;
 
 	class JJEMFIDCMIH
 	{

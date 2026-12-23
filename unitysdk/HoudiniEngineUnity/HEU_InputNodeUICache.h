@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOUDINIENGINEUNITY_HEU_INPUTNODEUICACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CACCDB0)
+#define HOUDINIENGINEUNITY_HEU_INPUTNODEUICACHE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8E8750)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_InputNodeUICache_TypeDefinitionIndex = 41384;
+	inline static constexpr unsigned int HEU_InputNodeUICache_TypeDefinitionIndex = 42042;
 
 	class HEU_InputNodeUICache : public ::System::Object
 	{

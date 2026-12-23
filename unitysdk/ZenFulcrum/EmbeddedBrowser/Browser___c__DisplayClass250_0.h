@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace ZenFulcrum::EmbeddedBrowser { class Browser; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS250_0_CTOR_OFFSET UNITYSDK_OFFSET(0x208F4D70)
-#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS250_0__CB_READYFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x208F8320)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS250_0_CTOR_OFFSET UNITYSDK_OFFSET(0x217EB740)
+#define ZENFULCRUM_EMBEDDEDBROWSER_BROWSER___C__DISPLAYCLASS250_0__CB_READYFUNC_B__0_OFFSET UNITYSDK_OFFSET(0x217EECF0)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int Browser___c__DisplayClass250_0_TypeDefinitionIndex = 40291;
+	inline static constexpr unsigned int Browser___c__DisplayClass250_0_TypeDefinitionIndex = 40950;
 
 	class Browser___c__DisplayClass250_0 : public ::System::Object
 	{

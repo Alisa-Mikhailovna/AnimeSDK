@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/FMIHMGNLBPN.h"
 
-#define GAPHKOJMCGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16878CF0)
-#define GAPHKOJMCGJ_FHAAHMEJMCI_OFFSET UNITYSDK_OFFSET(0x16878A80)
+#define GAPHKOJMCGJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17379030)
+#define GAPHKOJMCGJ_FHAAHMEJMCI_OFFSET UNITYSDK_OFFSET(0x17378DB0)
 
-inline static constexpr unsigned int GAPHKOJMCGJ_TypeDefinitionIndex = 68454;
+inline static constexpr unsigned int GAPHKOJMCGJ_TypeDefinitionIndex = 69646;
 
 	class GAPHKOJMCGJ : public ::FMIHMGNLBPN
 	{

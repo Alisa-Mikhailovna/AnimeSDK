@@ -4,17 +4,17 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_GRIDFIGHTTEAM_ROLEGROWUPSUMMARIZER_GROWUPPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xDCAD730)
+#define RPG_CLIENT_GRIDFIGHTTEAM_ROLEGROWUPSUMMARIZER_GROWUPPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xE64EEB0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightTeam_RoleGrowupSummarizer_GrowupParam_TypeDefinitionIndex = 66857;
+	inline static constexpr unsigned int GridFightTeam_RoleGrowupSummarizer_GrowupParam_TypeDefinitionIndex = 68050;
 
 	class GridFightTeam_RoleGrowupSummarizer_GrowupParam : public ::System::Object
 	{
 	public:
-		::System::String* ValueName; // 0x10
-		::System::Collections::Generic::List_1<::System::UInt32>* LevelIntervals; // 0x18
+		::System::Collections::Generic::List_1<::System::UInt32>* LevelIntervals; // 0x10
+		::System::String* ValueName; // 0x18
 		::System::UInt32 RoleID; // 0x20
 		::System::Void _ctor()
 		{

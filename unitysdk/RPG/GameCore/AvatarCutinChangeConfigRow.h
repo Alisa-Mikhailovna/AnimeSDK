@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AvatarCutinChangeConfigRow; }
 namespace RPG::GameCore { class ConditionParam; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AVATARCUTINCHANGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62DE00)
-#define RPG_GAMECORE_AVATARCUTINCHANGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E62DC70)
+#define RPG_GAMECORE_AVATARCUTINCHANGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C87B0)
+#define RPG_GAMECORE_AVATARCUTINCHANGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4C8620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarCutinChangeConfigRow_TypeDefinitionIndex = 12795;
+	inline static constexpr unsigned int AvatarCutinChangeConfigRow_TypeDefinitionIndex = 13157;
 
 	class AvatarCutinChangeConfigRow : public ::System::Object
 	{

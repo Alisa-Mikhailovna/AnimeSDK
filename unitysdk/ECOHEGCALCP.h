@@ -4,15 +4,15 @@
 class AJDCLALCDLJ;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ECOHEGCALCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBF6B40)
+#define ECOHEGCALCP_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA66A10)
 
-inline static constexpr unsigned int ECOHEGCALCP_TypeDefinitionIndex = 44687;
+inline static constexpr unsigned int ECOHEGCALCP_TypeDefinitionIndex = 45384;
 
 	class ECOHEGCALCP : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::AJDCLALCDLJ*>* DMMIBAMEFEI; // 0x10
-		::System::Collections::Generic::List_1<::AJDCLALCDLJ*>* AAANMGOBCAE; // 0x18
+		::System::Collections::Generic::List_1<::AJDCLALCDLJ*>* AAANMGOBCAE; // 0x10
+		::System::Collections::Generic::List_1<::AJDCLALCDLJ*>* DMMIBAMEFEI; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ECOHEGCALCP_CTOR_OFFSET))(this);

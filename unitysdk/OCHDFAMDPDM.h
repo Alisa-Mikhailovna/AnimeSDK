@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace RPG::GameCore { class GameEntity; }
 
-inline static constexpr unsigned int OCHDFAMDPDM_TypeDefinitionIndex = 61416;
+inline static constexpr unsigned int OCHDFAMDPDM_TypeDefinitionIndex = 62570;
 
 	struct alignas(8) OCHDFAMDPDM
 	{

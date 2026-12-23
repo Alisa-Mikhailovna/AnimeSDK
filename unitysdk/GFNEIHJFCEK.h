@@ -8,26 +8,27 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define GFNEIHJFCEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E019230)
-#define GFNEIHJFCEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E019240)
-#define GFNEIHJFCEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E019200)
+#define GFNEIHJFCEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE9A7F0)
+#define GFNEIHJFCEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE9A800)
+#define GFNEIHJFCEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE9A7C0)
 
-inline static constexpr unsigned int GFNEIHJFCEK_TypeDefinitionIndex = 23554;
+inline static constexpr unsigned int GFNEIHJFCEK_TypeDefinitionIndex = 24202;
 
 	class GFNEIHJFCEK : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* ECNKCCNJNPJ; // 0x18
+		::RPG::GameCore::DynamicFloat* JNBLBDLALGE; // 0x18
 		::RPG::GameCore::DynamicFloat* KKHMOJLEPFP; // 0x20
-		::RPG::GameCore::DynamicFloat* JNBLBDLALGE; // 0x28
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x30
-		::RPG::GameCore::DynamicFloat* HHBJNOFIPBF; // 0x38
-		::RPG::GameCore::DynamicFloat* JGNLDDCGADA; // 0x40
-		::RPG::GameCore::DynamicFloat* ADGJCGAHHJG; // 0x48
-		::RPG::MVector3 OMDDHOJDHKH; // 0x50
-		::System::Boolean BIADECNNCJA; // 0x5C
-		::System::Boolean FPIJPODLMJH; // 0x5D
-		::System::Boolean ENNJNFLANBI; // 0x5E
+		::RPG::GameCore::DynamicFloat* ADGJCGAHHJG; // 0x28
+		::System::String* ECNKCCNJNPJ; // 0x30
+		::RPG::GameCore::DynamicFloat* JGNLDDCGADA; // 0x38
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x40
+		::RPG::GameCore::DynamicFloat* HHBJNOFIPBF; // 0x48
+		::System::Boolean ENNJNFLANBI; // 0x50
+		::System::Boolean FPIJPODLMJH; // 0x51
+		::System::Boolean BIADECNNCJA; // 0x52
+		::System::Byte _padding0[0x1];
+		::RPG::MVector3 OMDDHOJDHKH; // 0x54
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GFNEIHJFCEK_CTOR_OFFSET))(this);

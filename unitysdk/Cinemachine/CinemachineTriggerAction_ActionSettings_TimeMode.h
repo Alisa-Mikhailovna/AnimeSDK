@@ -3,7 +3,7 @@
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineTriggerAction_ActionSettings_TimeMode_TypeDefinitionIndex = 40790;
+	inline static constexpr unsigned int CinemachineTriggerAction_ActionSettings_TimeMode_TypeDefinitionIndex = 41449;
 
 	enum class CinemachineTriggerAction_ActionSettings_TimeMode : ::System::Int32
 	{

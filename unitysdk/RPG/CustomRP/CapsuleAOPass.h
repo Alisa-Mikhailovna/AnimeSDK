@@ -10,31 +10,31 @@ namespace UnityEngine { class ComputeShader; }
 namespace UnityEngine { class Texture2D; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define RPG_CUSTOMRP_CAPSULEAOPASS_BUFFERDISPOSE_OFFSET UNITYSDK_OFFSET(0x1DDA0980)
-#define RPG_CUSTOMRP_CAPSULEAOPASS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DDB47A0)
-#define RPG_CUSTOMRP_CAPSULEAOPASS_COMPUTEHIZLEVEL_OFFSET UNITYSDK_OFFSET(0x1DDB4770)
-#define RPG_CUSTOMRP_CAPSULEAOPASS_CREATERES_OFFSET UNITYSDK_OFFSET(0x1DDA7900)
-#define RPG_CUSTOMRP_CAPSULEAOPASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD9B360)
-#define RPG_CUSTOMRP_CAPSULEAOPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1DDA83C0)
-#define RPG_CUSTOMRP_CAPSULEAOPASS_GETHIZTEXSIZE_OFFSET UNITYSDK_OFFSET(0x1DDB4570)
-#define RPG_CUSTOMRP_CAPSULEAOPASS_INNEREXCUTE_OFFSET UNITYSDK_OFFSET(0x1DDA79F0)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_BUFFERDISPOSE_OFFSET UNITYSDK_OFFSET(0x1EC07180)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC1AF60)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_COMPUTEHIZLEVEL_OFFSET UNITYSDK_OFFSET(0x1EC1AF30)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_CREATERES_OFFSET UNITYSDK_OFFSET(0x1EC0E080)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC01B90)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_FRAMECLEANUP_OFFSET UNITYSDK_OFFSET(0x1EC0EB40)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_GETHIZTEXSIZE_OFFSET UNITYSDK_OFFSET(0x1EC1AD30)
+#define RPG_CUSTOMRP_CAPSULEAOPASS_INNEREXCUTE_OFFSET UNITYSDK_OFFSET(0x1EC0E170)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CapsuleAOPass_TypeDefinitionIndex = 38479;
+	inline static constexpr unsigned int CapsuleAOPass_TypeDefinitionIndex = 39139;
 
 	class CapsuleAOPass : public ::System::Object
 	{
 	public:
-		::UnityEngine::ComputeBuffer* _DynamicOccluderBuffer; // 0x10
-		::UnityEngine::Texture2D* capsuleBakeTex; // 0x18
+		::UnityEngine::Texture2D* capsuleBakeTex; // 0x10
+		::UnityEngine::ComputeBuffer* _DynamicOccluderBuffer; // 0x18
 		::UnityEngine::ComputeBuffer* _OccluderListBufferRW; // 0x20
 		::UnityEngine::ComputeShader* cs_CapsuleAO; // 0x28
-		::UnityEngine::RenderTextureDescriptor _CapsuleCoutDesc; // 0x30
-		::System::Int32 _OccluderListLookupTextureRW; // 0x60
+		::System::Int32 _OccluderListLookupTextureRW; // 0x30
+		::UnityEngine::RenderTextureDescriptor _CapsuleCoutDesc; // 0x34
 		static ::System::Int32* StaticGet__CapsuleMainCount()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CapsuleAOPass")->GetStaticField(0x7B60);
+			return (::System::Int32*)UnitySDK::FromName("RPG.CustomRP", "CapsuleAOPass")->GetStaticField(0x158E0);
 		}
 
 		// static const ::System::String* _Tag; // 0x0

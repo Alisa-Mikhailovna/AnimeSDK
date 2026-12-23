@@ -6,10 +6,10 @@ class LOJIKMHLCBL;
 class OINNEGOFKAA;
 namespace RPG::AvatarSystem { class IAvatar; }
 
-#define NJIFALNCFJO_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F3A60)
-#define NJIFALNCFJO_OFCKIACAHCD_OFFSET UNITYSDK_OFFSET(0xC4F3AE0)
+#define NJIFALNCFJO_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA1630)
+#define NJIFALNCFJO_OFCKIACAHCD_OFFSET UNITYSDK_OFFSET(0xCCA16B0)
 
-inline static constexpr unsigned int NJIFALNCFJO_TypeDefinitionIndex = 63964;
+inline static constexpr unsigned int NJIFALNCFJO_TypeDefinitionIndex = 65141;
 
 	class NJIFALNCFJO : public ::System::Object
 	{

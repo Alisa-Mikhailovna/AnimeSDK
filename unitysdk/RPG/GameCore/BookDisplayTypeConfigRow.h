@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class BookDisplayTypeConfigRow; }
 
-#define RPG_GAMECORE_BOOKDISPLAYTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E680E10)
-#define RPG_GAMECORE_BOOKDISPLAYTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E680D20)
+#define RPG_GAMECORE_BOOKDISPLAYTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F52F8A0)
+#define RPG_GAMECORE_BOOKDISPLAYTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F52F7B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BookDisplayTypeConfigRow_TypeDefinitionIndex = 12973;
+	inline static constexpr unsigned int BookDisplayTypeConfigRow_TypeDefinitionIndex = 13339;
 
 	class BookDisplayTypeConfigRow : public ::System::Object
 	{

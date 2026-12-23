@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UIElements
 {
-	inline static constexpr unsigned int DispatchMode_TypeDefinitionIndex = 5878;
+	inline static constexpr unsigned int DispatchMode_TypeDefinitionIndex = 5891;
 
 	enum class DispatchMode : ::System::Int32
 	{

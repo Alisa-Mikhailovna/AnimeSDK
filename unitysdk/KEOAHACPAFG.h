@@ -6,28 +6,28 @@
 class KAKADGHNMFK;
 namespace RPG::GameCore { class ChimeraDuelChimeraPresetRow; }
 
-#define KEOAHACPAFG_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1DA6A780)
-#define KEOAHACPAFG_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1DA6A870)
-#define KEOAHACPAFG_CTOR_3_OFFSET UNITYSDK_OFFSET(0x1DA6AA10)
-#define KEOAHACPAFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA6A730)
+#define KEOAHACPAFG_CTOR_1_OFFSET UNITYSDK_OFFSET(0x1E8BA1D0)
+#define KEOAHACPAFG_CTOR_2_OFFSET UNITYSDK_OFFSET(0x1E8BA2C0)
+#define KEOAHACPAFG_CTOR_3_OFFSET UNITYSDK_OFFSET(0x1E8BA470)
+#define KEOAHACPAFG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8BA180)
 
-inline static constexpr unsigned int KEOAHACPAFG_TypeDefinitionIndex = 42951;
+inline static constexpr unsigned int KEOAHACPAFG_TypeDefinitionIndex = 43597;
 
 	class KEOAHACPAFG : public ::System::Object
 	{
 	public:
-		::System::Int32 NJNLHLCLOJA; // 0x10
-		::System::Nullable_1<::System::Int32> FNIAIOLFNPC; // 0x14
-		::System::Nullable_1<::System::Int32> NJBJDEBPCLN; // 0x1C
-		::System::UInt32 BPHEJFJENJK; // 0x24
-		::RPG::GameCore::ChimeraDuelTeamType JCDIEKGKCPP; // 0x28
-		::System::UInt32 PJNNPOKJEFD; // 0x2C
-		::System::Int32 KEINOBNBHDO; // 0x30
-		::System::Int32 MGHNBDDCEKK; // 0x34
-		::System::UInt32 PHFMCACHFIJ; // 0x38
+		::RPG::GameCore::ChimeraDuelTeamType JCDIEKGKCPP; // 0x10
+		::System::UInt32 PJNNPOKJEFD; // 0x14
+		::System::Int32 NJNLHLCLOJA; // 0x18
+		::System::Int32 KEINOBNBHDO; // 0x1C
+		::System::UInt32 BPHEJFJENJK; // 0x20
+		::System::UInt32 PHFMCACHFIJ; // 0x24
+		::System::Int32 MGHNBDDCEKK; // 0x28
+		::System::Nullable_1<::System::Int32> FNIAIOLFNPC; // 0x2C
+		::System::Nullable_1<::System::Int32> NJBJDEBPCLN; // 0x34
 		static ::System::Int32* StaticGet_IEPCJGJDIDM()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "KEOAHACPAFG")->GetStaticField(0xEB70);
+			return (::System::Int32*)UnitySDK::FromName("", "KEOAHACPAFG")->GetStaticField(0x7AB0);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::ChimeraDuelChimeraPresetRow* a1, ::RPG::GameCore::ChimeraDuelTeamType a2)

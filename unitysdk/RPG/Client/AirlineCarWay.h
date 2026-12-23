@@ -4,12 +4,12 @@
 namespace RPG::Client { class AirlineVariableSpeedRange; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_AIRLINECARWAY_AWAKE_OFFSET UNITYSDK_OFFSET(0xCF98D20)
-#define RPG_CLIENT_AIRLINECARWAY_CTOR_OFFSET UNITYSDK_OFFSET(0xCF99030)
+#define RPG_CLIENT_AIRLINECARWAY_AWAKE_OFFSET UNITYSDK_OFFSET(0xD8889C0)
+#define RPG_CLIENT_AIRLINECARWAY_CTOR_OFFSET UNITYSDK_OFFSET(0xD888CF0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AirlineCarWay_TypeDefinitionIndex = 61087;
+	inline static constexpr unsigned int AirlineCarWay_TypeDefinitionIndex = 62224;
 
 	class AirlineCarWay : public ::RPG::Client::Airline
 	{

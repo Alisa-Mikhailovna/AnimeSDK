@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterMotionMode_TypeDefinitionIndex = 10453;
+	inline static constexpr unsigned int CharacterMotionMode_TypeDefinitionIndex = 10744;
 
 	enum class CharacterMotionMode : ::System::Int32
 	{

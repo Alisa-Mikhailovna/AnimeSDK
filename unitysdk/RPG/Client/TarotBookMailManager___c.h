@@ -5,25 +5,25 @@ namespace RPG::Client { class TarotMailData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_TAROTBOOKMAILMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEC5DEB0)
-#define RPG_CLIENT_TAROTBOOKMAILMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEC5DEF0)
-#define RPG_CLIENT_TAROTBOOKMAILMANAGER___C__MARKSEENANDGETALLDATA_B__9_0_OFFSET UNITYSDK_OFFSET(0xEC5DF00)
+#define RPG_CLIENT_TAROTBOOKMAILMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF6564C0)
+#define RPG_CLIENT_TAROTBOOKMAILMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF656500)
+#define RPG_CLIENT_TAROTBOOKMAILMANAGER___C__MARKSEENANDGETALLDATA_B__9_0_OFFSET UNITYSDK_OFFSET(0xF656510)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TarotBookMailManager___c_TypeDefinitionIndex = 69994;
+	inline static constexpr unsigned int TarotBookMailManager___c_TypeDefinitionIndex = 71196;
 
 	class TarotBookMailManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1A0E0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21980);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::TarotMailData*>** StaticGet___9__9_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::TarotMailData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x1A0E8);
+			return (::System::Comparison_1<::RPG::Client::TarotMailData*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x21988);
 		}
 
 		static ::System::Void _cctor()

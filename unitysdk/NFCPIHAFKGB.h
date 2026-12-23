@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define NFCPIHAFKGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB182F0)
+#define NFCPIHAFKGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E96AA60)
 
-inline static constexpr unsigned int NFCPIHAFKGB_TypeDefinitionIndex = 43087;
+inline static constexpr unsigned int NFCPIHAFKGB_TypeDefinitionIndex = 43735;
 
 	class NFCPIHAFKGB : public ::System::Object
 	{

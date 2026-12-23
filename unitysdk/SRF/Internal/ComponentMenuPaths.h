@@ -4,7 +4,7 @@
 
 namespace SRF::Internal
 {
-	inline static constexpr unsigned int ComponentMenuPaths_TypeDefinitionIndex = 36362;
+	inline static constexpr unsigned int ComponentMenuPaths_TypeDefinitionIndex = 37120;
 
 	class ComponentMenuPaths : public ::System::Object
 	{

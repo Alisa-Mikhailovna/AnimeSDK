@@ -4,18 +4,18 @@
 class DIIPGEODELO;
 namespace System { class Object; }
 
-#define DIIPGEODELO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F49B720)
-#define DIIPGEODELO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F49B760)
-#define DIIPGEODELO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F49B770)
+#define DIIPGEODELO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20369410)
+#define DIIPGEODELO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20369450)
+#define DIIPGEODELO___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20369460)
 
-inline static constexpr unsigned int DIIPGEODELO___c_TypeDefinitionIndex = 35412;
+inline static constexpr unsigned int DIIPGEODELO___c_TypeDefinitionIndex = 36170;
 
 	class DIIPGEODELO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x321D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1CEA0);
 		}
 
 		static ::System::Void _cctor()

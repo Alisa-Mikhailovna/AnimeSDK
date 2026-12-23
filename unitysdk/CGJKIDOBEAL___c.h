@@ -4,18 +4,18 @@
 class CGJKIDOBEAL;
 namespace System { class Object; }
 
-#define CGJKIDOBEAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3789E0)
-#define CGJKIDOBEAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F378A10)
-#define CGJKIDOBEAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F378A20)
+#define CGJKIDOBEAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20246110)
+#define CGJKIDOBEAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20246140)
+#define CGJKIDOBEAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20246150)
 
-inline static constexpr unsigned int CGJKIDOBEAL___c_TypeDefinitionIndex = 27555;
+inline static constexpr unsigned int CGJKIDOBEAL___c_TypeDefinitionIndex = 28273;
 
 	class CGJKIDOBEAL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xBC90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x59340);
 		}
 
 		static ::System::Void _cctor()

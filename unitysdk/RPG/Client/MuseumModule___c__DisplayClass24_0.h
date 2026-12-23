@@ -6,12 +6,12 @@ namespace RPG::Client { class MuseumModule; }
 namespace RPG::Client::Promises { class Promise; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE397AE0)
-#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS24_0___REFRESHPHASEUNLOCKMISSIONDATA_B__0_OFFSET UNITYSDK_OFFSET(0xE397AF0)
+#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS24_0_CTOR_OFFSET UNITYSDK_OFFSET(0xED0B990)
+#define RPG_CLIENT_MUSEUMMODULE___C__DISPLAYCLASS24_0___REFRESHPHASEUNLOCKMISSIONDATA_B__0_OFFSET UNITYSDK_OFFSET(0xED0B9A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MuseumModule___c__DisplayClass24_0_TypeDefinitionIndex = 68274;
+	inline static constexpr unsigned int MuseumModule___c__DisplayClass24_0_TypeDefinitionIndex = 69466;
 
 	class MuseumModule___c__DisplayClass24_0 : public ::System::Object
 	{

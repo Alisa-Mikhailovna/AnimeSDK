@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class MainMissionData; }
 
-#define AELMFEJLHNA_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B4510)
-#define AELMFEJLHNA_HDILBJHMBMF_OFFSET UNITYSDK_OFFSET(0xD5B4310)
+#define AELMFEJLHNA_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8E9E0)
+#define AELMFEJLHNA_HDILBJHMBMF_OFFSET UNITYSDK_OFFSET(0xDA8E7E0)
 
-inline static constexpr unsigned int AELMFEJLHNA_TypeDefinitionIndex = 68119;
+inline static constexpr unsigned int AELMFEJLHNA_TypeDefinitionIndex = 69311;
 
 	class AELMFEJLHNA : public ::System::Object
 	{

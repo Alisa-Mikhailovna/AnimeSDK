@@ -5,40 +5,41 @@
 class AHMEMALAOCA;
 class BILEBDDBEOK;
 
-#define BILEBDDBEOK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBE483A0)
-#define BILEBDDBEOK_CCTOR_OFFSET UNITYSDK_OFFSET(0xBE48960)
-#define BILEBDDBEOK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE484D0)
-#define BILEBDDBEOK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBE484E0)
-#define BILEBDDBEOK_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xBE48530)
-#define BILEBDDBEOK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xBE48810)
+#define BILEBDDBEOK_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC55F590)
+#define BILEBDDBEOK_CCTOR_OFFSET UNITYSDK_OFFSET(0xC55FB50)
+#define BILEBDDBEOK_CTOR_OFFSET UNITYSDK_OFFSET(0xC55F6C0)
+#define BILEBDDBEOK_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC55F6D0)
+#define BILEBDDBEOK_JLANKNHFKCN_OFFSET UNITYSDK_OFFSET(0xC55F720)
+#define BILEBDDBEOK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0xC55FA00)
 
-inline static constexpr unsigned int BILEBDDBEOK_TypeDefinitionIndex = 58629;
+inline static constexpr unsigned int BILEBDDBEOK_TypeDefinitionIndex = 59760;
 
 	class BILEBDDBEOK : public ::System::Object
 	{
 	public:
 		::AHMEMALAOCA* FLMODBLFAGD; // 0x10
-		::System::Single HODIMDPEHIL; // 0x18
-		::System::Boolean BFHMIPCLJOB; // 0x1C
-		::System::Boolean EOELDCMAMHD; // 0x1D
+		::System::Boolean EOELDCMAMHD; // 0x18
+		::System::Boolean BFHMIPCLJOB; // 0x19
+		::System::Byte _padding0[0x2];
+		::System::Single HODIMDPEHIL; // 0x1C
 		static ::System::UInt32* StaticGet_KAMCGDKHALB()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x159E0);
+			return (::System::UInt32*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x137E0);
 		}
 
 		static ::System::UInt32* StaticGet_NNBBEIBIKLJ()
 		{
-			return (::System::UInt32*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x159E4);
-		}
-
-		static ::System::UInt32* StaticGet_KGNMCNMGCND()
-		{
-			return (::System::UInt32*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x159E8);
+			return (::System::UInt32*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x137E4);
 		}
 
 		static ::System::Single* StaticGet_BEILIKPDFFG()
 		{
-			return (::System::Single*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x159EC);
+			return (::System::Single*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x137E8);
+		}
+
+		static ::System::UInt32* StaticGet_KGNMCNMGCND()
+		{
+			return (::System::UInt32*)UnitySDK::FromName("", "BILEBDDBEOK")->GetStaticField(0x137EC);
 		}
 
 		::System::Void _ctor(::AHMEMALAOCA* a1)

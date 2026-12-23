@@ -3,10 +3,10 @@
 namespace RPG::Client { class FateGameData; }
 namespace System { class String; }
 
-#define BOKOBKPEBAP_CTOR_OFFSET UNITYSDK_OFFSET(0xCB32D70)
-#define BOKOBKPEBAP_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xCB32B50)
+#define BOKOBKPEBAP_CTOR_OFFSET UNITYSDK_OFFSET(0xD145CD0)
+#define BOKOBKPEBAP_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xD145AB0)
 
-inline static constexpr unsigned int BOKOBKPEBAP_TypeDefinitionIndex = 65441;
+inline static constexpr unsigned int BOKOBKPEBAP_TypeDefinitionIndex = 66629;
 
 	class BOKOBKPEBAP
 	{

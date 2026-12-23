@@ -5,9 +5,9 @@
 #include "unitysdk/RPG/Client/PerformanceTools/CpuProfileUploadState.h"
 namespace System { class String; }
 
-#define DLEBPCGAJGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xA5D040)
+#define DLEBPCGAJGJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD29370)
 
-inline static constexpr unsigned int DLEBPCGAJGJ_TypeDefinitionIndex = 76184;
+inline static constexpr unsigned int DLEBPCGAJGJ_TypeDefinitionIndex = 77416;
 
 	struct alignas(8) DLEBPCGAJGJ
 	{

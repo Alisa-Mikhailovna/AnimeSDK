@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class MonopolyRaiseConfigRow; }
 
-#define RPG_GAMECORE_MONOPOLYRAISECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAC5690)
-#define RPG_GAMECORE_MONOPOLYRAISECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAC5030)
+#define RPG_GAMECORE_MONOPOLYRAISECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F96FB40)
+#define RPG_GAMECORE_MONOPOLYRAISECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F96F4E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonopolyRaiseConfigRow_TypeDefinitionIndex = 12128;
+	inline static constexpr unsigned int MonopolyRaiseConfigRow_TypeDefinitionIndex = 12491;
 
 	class MonopolyRaiseConfigRow : public ::System::Object
 	{

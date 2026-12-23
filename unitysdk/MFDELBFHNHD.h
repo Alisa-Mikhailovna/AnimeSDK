@@ -1,19 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class DMGLFMNEJGL;
 class NPECKAJCCAH;
+namespace RPG::Client { class ITextProcessorContextProvider; }
 namespace System { class Object; }
 namespace System { class String; }
 
-#define MFDELBFHNHD_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xC1A2F30)
-#define MFDELBFHNHD_CLEAR_OFFSET UNITYSDK_OFFSET(0xC1A2CC0)
-#define MFDELBFHNHD_CTOR_OFFSET UNITYSDK_OFFSET(0xC1A3100)
-#define MFDELBFHNHD_DPDBNHLHEDH_OFFSET UNITYSDK_OFFSET(0xC1A2E60)
-#define MFDELBFHNHD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC1A2C60)
-#define MFDELBFHNHD_PBCGCKBCGFJ_OFFSET UNITYSDK_OFFSET(0xC1A2D10)
+#define MFDELBFHNHD_BEJAJNEFHIB_OFFSET UNITYSDK_OFFSET(0xC925B30)
+#define MFDELBFHNHD_CLEAR_OFFSET UNITYSDK_OFFSET(0xC9258C0)
+#define MFDELBFHNHD_CTOR_OFFSET UNITYSDK_OFFSET(0xC925D00)
+#define MFDELBFHNHD_DPDBNHLHEDH_OFFSET UNITYSDK_OFFSET(0xC925A60)
+#define MFDELBFHNHD_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC925860)
+#define MFDELBFHNHD_PBCGCKBCGFJ_OFFSET UNITYSDK_OFFSET(0xC925910)
 
-inline static constexpr unsigned int MFDELBFHNHD_TypeDefinitionIndex = 75518;
+inline static constexpr unsigned int MFDELBFHNHD_TypeDefinitionIndex = 76752;
 
 	class MFDELBFHNHD : public ::System::Object
 	{
@@ -45,9 +45,9 @@ inline static constexpr unsigned int MFDELBFHNHD_TypeDefinitionIndex = 75518;
 			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + MFDELBFHNHD_DPDBNHLHEDH_OFFSET))(this);
 		}
 
-		::System::Object* BEJAJNEFHIB(::System::String* a1, ::System::String* a2, ::DMGLFMNEJGL* a3)
+		::System::Object* BEJAJNEFHIB(::System::String* a1, ::System::String* a2, ::RPG::Client::ITextProcessorContextProvider* a3)
 		{
-			return ((::System::Object*(*)(::PVOID, ::System::String*, ::System::String*, ::DMGLFMNEJGL*))((::PBYTE)hIl2Cpp + MFDELBFHNHD_BEJAJNEFHIB_OFFSET))(this, a1, a2, a3);
+			return ((::System::Object*(*)(::PVOID, ::System::String*, ::System::String*, ::RPG::Client::ITextProcessorContextProvider*))((::PBYTE)hIl2Cpp + MFDELBFHNHD_BEJAJNEFHIB_OFFSET))(this, a1, a2, a3);
 		}
 
 	};

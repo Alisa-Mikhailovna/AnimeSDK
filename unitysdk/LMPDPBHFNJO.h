@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LMPDPBHFNJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAC8530)
+#define LMPDPBHFNJO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9186A0)
 
-inline static constexpr unsigned int LMPDPBHFNJO_TypeDefinitionIndex = 43521;
+inline static constexpr unsigned int LMPDPBHFNJO_TypeDefinitionIndex = 44169;
 
 	class LMPDPBHFNJO : public ::System::Object
 	{

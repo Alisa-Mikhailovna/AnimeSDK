@@ -4,11 +4,11 @@
 class PMOJJIAKPPG;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define GBDIKBFIMIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1687FAC0)
-#define GBDIKBFIMIM_GET_DAY_OFFSET UNITYSDK_OFFSET(0x1687FAD0)
-#define GBDIKBFIMIM_GET_ENTRIES_OFFSET UNITYSDK_OFFSET(0x1687FAE0)
+#define GBDIKBFIMIM_CTOR_OFFSET UNITYSDK_OFFSET(0x1737FE40)
+#define GBDIKBFIMIM_GET_DAY_OFFSET UNITYSDK_OFFSET(0x1737FE50)
+#define GBDIKBFIMIM_GET_ENTRIES_OFFSET UNITYSDK_OFFSET(0x1737FE60)
 
-inline static constexpr unsigned int GBDIKBFIMIM_TypeDefinitionIndex = 83846;
+inline static constexpr unsigned int GBDIKBFIMIM_TypeDefinitionIndex = 85773;
 
 	class GBDIKBFIMIM : public ::System::Object
 	{

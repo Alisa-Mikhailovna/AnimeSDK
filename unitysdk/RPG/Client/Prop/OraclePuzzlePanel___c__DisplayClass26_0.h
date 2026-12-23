@@ -4,18 +4,18 @@
 namespace RPG::Client::Prop { class OraclePuzzlePanel; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_PROP_ORACLEPUZZLEPANEL___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7B9A60)
-#define RPG_CLIENT_PROP_ORACLEPUZZLEPANEL___C__DISPLAYCLASS26_0__PLAYSELECTEDITEMHELPERHINTPERFORM_B__0_OFFSET UNITYSDK_OFFSET(0xE7B9B00)
+#define RPG_CLIENT_PROP_ORACLEPUZZLEPANEL___C__DISPLAYCLASS26_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF16F1E0)
+#define RPG_CLIENT_PROP_ORACLEPUZZLEPANEL___C__DISPLAYCLASS26_0__PLAYSELECTEDITEMHELPERHINTPERFORM_B__0_OFFSET UNITYSDK_OFFSET(0xF16F280)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int OraclePuzzlePanel___c__DisplayClass26_0_TypeDefinitionIndex = 81475;
+	inline static constexpr unsigned int OraclePuzzlePanel___c__DisplayClass26_0_TypeDefinitionIndex = 83380;
 
 	class OraclePuzzlePanel___c__DisplayClass26_0 : public ::System::Object
 	{
 	public:
-		::System::Action* OnPerformDone; // 0x10
-		::RPG::Client::Prop::OraclePuzzlePanel* __4__this; // 0x18
+		::RPG::Client::Prop::OraclePuzzlePanel* __4__this; // 0x10
+		::System::Action* OnPerformDone; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PROP_ORACLEPUZZLEPANEL___C__DISPLAYCLASS26_0_CTOR_OFFSET))(this);

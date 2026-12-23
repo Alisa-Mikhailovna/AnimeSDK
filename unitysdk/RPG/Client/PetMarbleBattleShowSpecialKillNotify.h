@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/Client/PetMarbleBattleSpecialKillType.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_PETMARBLEBATTLESHOWSPECIALKILLNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xE5419F0)
+#define RPG_CLIENT_PETMARBLEBATTLESHOWSPECIALKILLNOTIFY_CTOR_OFFSET UNITYSDK_OFFSET(0xEEF8ED0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PetMarbleBattleShowSpecialKillNotify_TypeDefinitionIndex = 67760;
+	inline static constexpr unsigned int PetMarbleBattleShowSpecialKillNotify_TypeDefinitionIndex = 68952;
 
 	class PetMarbleBattleShowSpecialKillNotify : public ::System::Object
 	{

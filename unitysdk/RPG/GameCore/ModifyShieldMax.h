@@ -9,13 +9,13 @@ namespace RPG::GameCore { class ModifyShieldMax; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODIFYSHIELDMAX_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB3A10)
-#define RPG_GAMECORE_MODIFYSHIELDMAX_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB3A20)
-#define RPG_GAMECORE_MODIFYSHIELDMAX_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB39D0)
+#define RPG_GAMECORE_MODIFYSHIELDMAX_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95DFC0)
+#define RPG_GAMECORE_MODIFYSHIELDMAX_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95DFD0)
+#define RPG_GAMECORE_MODIFYSHIELDMAX_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95DF80)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifyShieldMax_TypeDefinitionIndex = 23548;
+	inline static constexpr unsigned int ModifyShieldMax_TypeDefinitionIndex = 24196;
 
 	class ModifyShieldMax : public ::RPG::GameCore::TaskConfig
 	{

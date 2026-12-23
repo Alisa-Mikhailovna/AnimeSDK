@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TransitType_TypeDefinitionIndex = 36256;
+	inline static constexpr unsigned int TransitType_TypeDefinitionIndex = 37014;
 
 	enum class TransitType : ::System::Int32
 	{

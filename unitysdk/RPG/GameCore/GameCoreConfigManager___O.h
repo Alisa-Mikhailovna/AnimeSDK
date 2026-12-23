@@ -6,19 +6,19 @@ namespace System { template <typename T> class Action_1; }
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GameCoreConfigManager___O_TypeDefinitionIndex = 57727;
+	inline static constexpr unsigned int GameCoreConfigManager___O_TypeDefinitionIndex = 58858;
 
 	class GameCoreConfigManager___O : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet__1____OnConfigsLoadFinished()
-		{
-			return (::System::Action**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6D070);
-		}
-
 		static ::System::Action_1<::System::Single>** StaticGet__0____OnConfigLoadingProgressChanged()
 		{
-			return (::System::Action_1<::System::Single>**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6D078);
+			return (::System::Action_1<::System::Single>**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6BBD0);
+		}
+
+		static ::System::Action** StaticGet__1____OnConfigsLoadFinished()
+		{
+			return (::System::Action**)UnitySDK::FromName("RPG.GameCore", "<>O")->GetStaticField(0x6BBD8);
 		}
 
 	};

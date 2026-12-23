@@ -4,10 +4,10 @@ class CEGJADNLKED;
 namespace RPG::GameCore { class ST_ByHasBornSmartObject; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NDCIECGIIBH_CTOR_OFFSET UNITYSDK_OFFSET(0xC3A9290)
-#define NDCIECGIIBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3A9350)
+#define NDCIECGIIBH_CTOR_OFFSET UNITYSDK_OFFSET(0xCB97230)
+#define NDCIECGIIBH_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCB972F0)
 
-inline static constexpr unsigned int NDCIECGIIBH_TypeDefinitionIndex = 53300;
+inline static constexpr unsigned int NDCIECGIIBH_TypeDefinitionIndex = 54413;
 
 	class NDCIECGIIBH
 	{

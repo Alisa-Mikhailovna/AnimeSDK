@@ -6,17 +6,17 @@ class LGHLMBMEOOJ;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define LGHLMBMEOOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E2E7120)
-#define LGHLMBMEOOJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E2E7130)
-#define LGHLMBMEOOJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E2E70F0)
+#define LGHLMBMEOOJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1F177680)
+#define LGHLMBMEOOJ_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F177690)
+#define LGHLMBMEOOJ_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F177650)
 
-inline static constexpr unsigned int LGHLMBMEOOJ_TypeDefinitionIndex = 24601;
+inline static constexpr unsigned int LGHLMBMEOOJ_TypeDefinitionIndex = 25251;
 
 	class LGHLMBMEOOJ : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CFINKMFANFE; // 0x18
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CFINKMFANFE; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LGHLMBMEOOJ_CTOR_OFFSET))(this);

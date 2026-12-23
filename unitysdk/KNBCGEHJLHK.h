@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetSortByValueEvaluator; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define KNBCGEHJLHK_CTOR_OFFSET UNITYSDK_OFFSET(0xBDC5380)
-#define KNBCGEHJLHK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xBDC53A0)
+#define KNBCGEHJLHK_CTOR_OFFSET UNITYSDK_OFFSET(0xC4CDD60)
+#define KNBCGEHJLHK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC4CDD80)
 
-inline static constexpr unsigned int KNBCGEHJLHK_TypeDefinitionIndex = 60440;
+inline static constexpr unsigned int KNBCGEHJLHK_TypeDefinitionIndex = 61576;
 
 	class KNBCGEHJLHK
 	{

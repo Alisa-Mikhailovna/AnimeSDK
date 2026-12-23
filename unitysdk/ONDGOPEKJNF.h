@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ONDGOPEKJNF_CTOR_OFFSET UNITYSDK_OFFSET(0xC84D340)
+#define ONDGOPEKJNF_CTOR_OFFSET UNITYSDK_OFFSET(0xD050C10)
 
-inline static constexpr unsigned int ONDGOPEKJNF_TypeDefinitionIndex = 82974;
+inline static constexpr unsigned int ONDGOPEKJNF_TypeDefinitionIndex = 84882;
 
 	class ONDGOPEKJNF : public ::System::Object
 	{

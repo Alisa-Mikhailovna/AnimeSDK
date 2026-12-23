@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 class CLFIGBPHLHI;
 
-#define RPG_CLIENT_MOTIONS_MONOMONTIONINSPECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xE313150)
+#define RPG_CLIENT_MOTIONS_MONOMONTIONINSPECTOR_CTOR_OFFSET UNITYSDK_OFFSET(0xECC7E20)
 
 namespace RPG::Client::Motions
 {
-	inline static constexpr unsigned int MonoMontionInspector_TypeDefinitionIndex = 75615;
+	inline static constexpr unsigned int MonoMontionInspector_TypeDefinitionIndex = 76846;
 
 	class MonoMontionInspector : public ::UnityEngine::MonoBehaviour
 	{

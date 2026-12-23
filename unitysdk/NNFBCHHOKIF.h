@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByPropShowInfoId; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNFBCHHOKIF_CTOR_OFFSET UNITYSDK_OFFSET(0xC58EBA0)
-#define NNFBCHHOKIF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC58EBD0)
+#define NNFBCHHOKIF_CTOR_OFFSET UNITYSDK_OFFSET(0xCD46890)
+#define NNFBCHHOKIF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCD468C0)
 
-inline static constexpr unsigned int NNFBCHHOKIF_TypeDefinitionIndex = 55640;
+inline static constexpr unsigned int NNFBCHHOKIF_TypeDefinitionIndex = 56769;
 
 	class NNFBCHHOKIF
 	{

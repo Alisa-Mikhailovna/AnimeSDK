@@ -3,10 +3,10 @@
 #include "unitysdk/EHDCFBBIJIM.h"
 namespace System { class String; }
 
-#define NABHGBNKEAP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3159E0)
-#define NABHGBNKEAP_GAGLFGLKEOJ_OFFSET UNITYSDK_OFFSET(0xC3158E0)
+#define NABHGBNKEAP_CTOR_OFFSET UNITYSDK_OFFSET(0xCAB4070)
+#define NABHGBNKEAP_GAGLFGLKEOJ_OFFSET UNITYSDK_OFFSET(0xCAB3F70)
 
-inline static constexpr unsigned int NABHGBNKEAP_TypeDefinitionIndex = 80292;
+inline static constexpr unsigned int NABHGBNKEAP_TypeDefinitionIndex = 81873;
 
 	class NABHGBNKEAP : public ::EHDCFBBIJIM
 	{

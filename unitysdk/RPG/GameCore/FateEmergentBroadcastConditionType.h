@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateEmergentBroadcastConditionType_TypeDefinitionIndex = 11546;
+	inline static constexpr unsigned int FateEmergentBroadcastConditionType_TypeDefinitionIndex = 11909;
 
 	enum class FateEmergentBroadcastConditionType : ::System::Int32
 	{

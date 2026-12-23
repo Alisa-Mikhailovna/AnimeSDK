@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class QAAdventurePlayerRow; }
 namespace RPG::GameCore { class QATestDataConfig; }
 
-#define RPG_GAMECORE_QATESTDATACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB76AB0)
-#define RPG_GAMECORE_QATESTDATACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB769C0)
+#define RPG_GAMECORE_QATESTDATACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA4E8D0)
+#define RPG_GAMECORE_QATESTDATACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA4E7E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QATestDataConfig_TypeDefinitionIndex = 19252;
+	inline static constexpr unsigned int QATestDataConfig_TypeDefinitionIndex = 19873;
 
 	class QATestDataConfig : public ::RPG::GameCore::JsonConfig
 	{

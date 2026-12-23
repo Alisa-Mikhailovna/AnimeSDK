@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/DHCNDENHLGO.h"
 
-#define OIEEAAFAOON_CTOR_OFFSET UNITYSDK_OFFSET(0xC736090)
+#define OIEEAAFAOON_CTOR_OFFSET UNITYSDK_OFFSET(0xCF64BA0)
 
-inline static constexpr unsigned int OIEEAAFAOON_TypeDefinitionIndex = 84225;
+inline static constexpr unsigned int OIEEAAFAOON_TypeDefinitionIndex = 86898;
 
 	class OIEEAAFAOON : public ::DHCNDENHLGO
 	{

@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define LJGNPJOPBAE_CLEAR_OFFSET UNITYSDK_OFFSET(0xBFB4A90)
-#define LJGNPJOPBAE_CTOR_OFFSET UNITYSDK_OFFSET(0xBFB4AF0)
+#define LJGNPJOPBAE_CLEAR_OFFSET UNITYSDK_OFFSET(0xC715840)
+#define LJGNPJOPBAE_CTOR_OFFSET UNITYSDK_OFFSET(0xC7158A0)
 
-inline static constexpr unsigned int LJGNPJOPBAE_TypeDefinitionIndex = 62278;
+inline static constexpr unsigned int LJGNPJOPBAE_TypeDefinitionIndex = 63439;
 
 	class LJGNPJOPBAE : public ::System::Object
 	{

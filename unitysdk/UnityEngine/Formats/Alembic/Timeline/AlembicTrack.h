@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Timeline/TrackAsset.h"
 
-#define UNITYENGINE_FORMATS_ALEMBIC_TIMELINE_ALEMBICTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x204308A0)
+#define UNITYENGINE_FORMATS_ALEMBIC_TIMELINE_ALEMBICTRACK_CTOR_OFFSET UNITYSDK_OFFSET(0x21327E00)
 
 namespace UnityEngine::Formats::Alembic::Timeline
 {
-	inline static constexpr unsigned int AlembicTrack_TypeDefinitionIndex = 46783;
+	inline static constexpr unsigned int AlembicTrack_TypeDefinitionIndex = 47611;
 
 	class AlembicTrack : public ::UnityEngine::Timeline::TrackAsset
 	{

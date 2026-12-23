@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateBuffSlotType_TypeDefinitionIndex = 11532;
+	inline static constexpr unsigned int FateBuffSlotType_TypeDefinitionIndex = 11895;
 
 	enum class FateBuffSlotType : ::System::Int32
 	{

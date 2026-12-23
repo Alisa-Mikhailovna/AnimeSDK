@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define NFHMCNOBCMC_EXTRAEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xC46E380)
+#define NFHMCNOBCMC_EXTRAEXPORTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xCC14C10)
 
-inline static constexpr unsigned int NFHMCNOBCMC_ExtraExportData_TypeDefinitionIndex = 50085;
+inline static constexpr unsigned int NFHMCNOBCMC_ExtraExportData_TypeDefinitionIndex = 50949;
 
 	class NFHMCNOBCMC_ExtraExportData : public ::System::Object
 	{

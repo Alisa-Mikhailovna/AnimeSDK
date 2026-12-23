@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore::Match3 { class BirdPieceTypeWeightConfig; }
 
-#define BOMFGKDLHIB___C__DISPLAYCLASS130_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA526D0)
-#define BOMFGKDLHIB___C__DISPLAYCLASS130_0___GETPIECETYPEWEIGHT_B__0_OFFSET UNITYSDK_OFFSET(0x1DA5C420)
+#define BOMFGKDLHIB___C__DISPLAYCLASS130_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA2F810)
+#define BOMFGKDLHIB___C__DISPLAYCLASS130_0___GETPIECETYPEWEIGHT_B__0_OFFSET UNITYSDK_OFFSET(0x1EA2F820)
 
-inline static constexpr unsigned int BOMFGKDLHIB___c__DisplayClass130_0_TypeDefinitionIndex = 44019;
+inline static constexpr unsigned int BOMFGKDLHIB___c__DisplayClass130_0_TypeDefinitionIndex = 44677;
 
 	class BOMFGKDLHIB___c__DisplayClass130_0 : public ::System::Object
 	{

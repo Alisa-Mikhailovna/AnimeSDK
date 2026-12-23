@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TutorialRestoreType_TypeDefinitionIndex = 15610;
+	inline static constexpr unsigned int TutorialRestoreType_TypeDefinitionIndex = 15980;
 
 	enum class TutorialRestoreType : ::System::Int32
 	{

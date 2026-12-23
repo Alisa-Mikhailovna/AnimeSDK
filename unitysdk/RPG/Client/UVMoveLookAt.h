@@ -5,13 +5,13 @@
 namespace RPG::Client { class UVMoveLookAtSolver; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_UVMOVELOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0xEEC8710)
-#define RPG_CLIENT_UVMOVELOOKAT_RESET_OFFSET UNITYSDK_OFFSET(0xEEC8590)
-#define RPG_CLIENT_UVMOVELOOKAT_SOLVE_OFFSET UNITYSDK_OFFSET(0xEEC81E0)
+#define RPG_CLIENT_UVMOVELOOKAT_CTOR_OFFSET UNITYSDK_OFFSET(0xF8BC9A0)
+#define RPG_CLIENT_UVMOVELOOKAT_RESET_OFFSET UNITYSDK_OFFSET(0xF8BC840)
+#define RPG_CLIENT_UVMOVELOOKAT_SOLVE_OFFSET UNITYSDK_OFFSET(0xF8BC4C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UVMoveLookAt_TypeDefinitionIndex = 72242;
+	inline static constexpr unsigned int UVMoveLookAt_TypeDefinitionIndex = 73455;
 
 	class UVMoveLookAt : public ::UnityEngine::MonoBehaviour
 	{

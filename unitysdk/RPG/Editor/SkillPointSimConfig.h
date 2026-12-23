@@ -6,12 +6,12 @@
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPG_EDITOR_SKILLPOINTSIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6CEB0)
-#define RPG_EDITOR_SKILLPOINTSIMCONFIG_GET_CONTENTTITLE_OFFSET UNITYSDK_OFFSET(0xEF6CF20)
+#define RPG_EDITOR_SKILLPOINTSIMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF964330)
+#define RPG_EDITOR_SKILLPOINTSIMCONFIG_GET_CONTENTTITLE_OFFSET UNITYSDK_OFFSET(0xF9643A0)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int SkillPointSimConfig_TypeDefinitionIndex = 53149;
+	inline static constexpr unsigned int SkillPointSimConfig_TypeDefinitionIndex = 54261;
 
 	class SkillPointSimConfig : public ::System::Object
 	{

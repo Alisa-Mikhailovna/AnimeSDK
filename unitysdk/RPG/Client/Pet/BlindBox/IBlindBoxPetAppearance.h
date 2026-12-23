@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Pet::BlindBox
 {
-	inline static constexpr unsigned int IBlindBoxPetAppearance_TypeDefinitionIndex = 78068;
+	inline static constexpr unsigned int IBlindBoxPetAppearance_TypeDefinitionIndex = 79313;
 
 	class IBlindBoxPetAppearance
 	{

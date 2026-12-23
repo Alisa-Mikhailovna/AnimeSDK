@@ -6,10 +6,10 @@ class LMLFPLOLDIA;
 namespace RPG::GameCore { class GameWorld; }
 namespace System { class Action; }
 
-#define HFOABBGAABG_GOPCNJKMHGJ_OFFSET UNITYSDK_OFFSET(0x16BD4A70)
-#define HFOABBGAABG_JGBDDOKIMAI_OFFSET UNITYSDK_OFFSET(0x16BD4A20)
+#define HFOABBGAABG_GOPCNJKMHGJ_OFFSET UNITYSDK_OFFSET(0x17748BE0)
+#define HFOABBGAABG_JGBDDOKIMAI_OFFSET UNITYSDK_OFFSET(0x17748B90)
 
-inline static constexpr unsigned int HFOABBGAABG_TypeDefinitionIndex = 55295;
+inline static constexpr unsigned int HFOABBGAABG_TypeDefinitionIndex = 56424;
 
 	class HFOABBGAABG : public ::System::Object
 	{

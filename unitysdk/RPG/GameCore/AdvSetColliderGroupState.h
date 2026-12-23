@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvSetColliderGroupState; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVSETCOLLIDERGROUPSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BE3C0)
-#define RPG_GAMECORE_ADVSETCOLLIDERGROUPSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BE3D0)
-#define RPG_GAMECORE_ADVSETCOLLIDERGROUPSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BE390)
+#define RPG_GAMECORE_ADVSETCOLLIDERGROUPSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F469EA0)
+#define RPG_GAMECORE_ADVSETCOLLIDERGROUPSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F469EB0)
+#define RPG_GAMECORE_ADVSETCOLLIDERGROUPSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F469E70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvSetColliderGroupState_TypeDefinitionIndex = 20868;
+	inline static constexpr unsigned int AdvSetColliderGroupState_TypeDefinitionIndex = 21515;
 
 	class AdvSetColliderGroupState : public ::RPG::GameCore::TaskConfig
 	{

@@ -8,10 +8,10 @@ namespace RPG::Client::OpenWorld { class StreamingItemData; }
 namespace RPG::GameCore { class BlockNodeConfig; }
 namespace System { class String; }
 
-#define IKAFMLLAPNK_CTOR_OFFSET UNITYSDK_OFFSET(0x174541E0)
-#define IKAFMLLAPNK_GETAPPLYSTREAMINGLAYER_OFFSET UNITYSDK_OFFSET(0x17454220)
+#define IKAFMLLAPNK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE248B0)
+#define IKAFMLLAPNK_GETAPPLYSTREAMINGLAYER_OFFSET UNITYSDK_OFFSET(0xBE248F0)
 
-inline static constexpr unsigned int IKAFMLLAPNK_TypeDefinitionIndex = 76024;
+inline static constexpr unsigned int IKAFMLLAPNK_TypeDefinitionIndex = 77256;
 
 	class IKAFMLLAPNK : public ::GDKHHPPIFBC
 	{

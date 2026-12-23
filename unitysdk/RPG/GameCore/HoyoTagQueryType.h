@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HoyoTagQueryType_TypeDefinitionIndex = 24994;
+	inline static constexpr unsigned int HoyoTagQueryType_TypeDefinitionIndex = 25649;
 
 	enum class HoyoTagQueryType : ::System::Int32
 	{

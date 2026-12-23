@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimCustomScreenTransferStyle_TypeDefinitionIndex = 18672;
+	inline static constexpr unsigned int FiveDimCustomScreenTransferStyle_TypeDefinitionIndex = 19292;
 
 	enum class FiveDimCustomScreenTransferStyle : ::System::Int32
 	{

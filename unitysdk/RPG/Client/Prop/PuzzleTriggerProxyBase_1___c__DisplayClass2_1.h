@@ -6,7 +6,7 @@ namespace System { class Object; }
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PuzzleTriggerProxyBase_1___c__DisplayClass2_1_TypeDefinitionIndex = 81658;
+	inline static constexpr unsigned int PuzzleTriggerProxyBase_1___c__DisplayClass2_1_TypeDefinitionIndex = 83563;
 
 	template <typename T>
 	class PuzzleTriggerProxyBase_1___c__DisplayClass2_1 : public ::System::Object

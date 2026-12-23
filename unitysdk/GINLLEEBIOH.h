@@ -8,11 +8,11 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GINLLEEBIOH_CTOR_OFFSET UNITYSDK_OFFSET(0x169826F0)
-#define GINLLEEBIOH_LLOMGNOIIBF_OFFSET UNITYSDK_OFFSET(0x169825F0)
-#define GINLLEEBIOH_NODPBIKOJCF_OFFSET UNITYSDK_OFFSET(0x16982630)
+#define GINLLEEBIOH_CTOR_OFFSET UNITYSDK_OFFSET(0x174DC210)
+#define GINLLEEBIOH_LLOMGNOIIBF_OFFSET UNITYSDK_OFFSET(0x174DC110)
+#define GINLLEEBIOH_NODPBIKOJCF_OFFSET UNITYSDK_OFFSET(0x174DC150)
 
-inline static constexpr unsigned int GINLLEEBIOH_TypeDefinitionIndex = 81088;
+inline static constexpr unsigned int GINLLEEBIOH_TypeDefinitionIndex = 82993;
 
 	class GINLLEEBIOH : public ::PKEJBHFMHCB
 	{

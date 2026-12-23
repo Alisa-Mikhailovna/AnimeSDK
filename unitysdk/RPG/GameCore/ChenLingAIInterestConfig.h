@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingAIInterestConfig; }
 
-#define RPG_GAMECORE_CHENLINGAIINTERESTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78E8A0)
-#define RPG_GAMECORE_CHENLINGAIINTERESTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E78E750)
+#define RPG_GAMECORE_CHENLINGAIINTERESTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F63D4F0)
+#define RPG_GAMECORE_CHENLINGAIINTERESTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F63D3A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingAIInterestConfig_TypeDefinitionIndex = 15853;
+	inline static constexpr unsigned int ChenLingAIInterestConfig_TypeDefinitionIndex = 16223;
 
 	class ChenLingAIInterestConfig : public ::RPG::GameCore::JsonConfig
 	{

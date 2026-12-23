@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 namespace System { template <typename T> class Func_1; }
 
-#define UNITYENGINE_RENDERING_DEBUGUI_INTFIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x205712A0)
-#define UNITYENGINE_RENDERING_DEBUGUI_INTFIELD_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x20571250)
+#define UNITYENGINE_RENDERING_DEBUGUI_INTFIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x21468820)
+#define UNITYENGINE_RENDERING_DEBUGUI_INTFIELD_VALIDATEVALUE_OFFSET UNITYSDK_OFFSET(0x214687D0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_IntField_TypeDefinitionIndex = 36459;
+	inline static constexpr unsigned int DebugUI_IntField_TypeDefinitionIndex = 37217;
 
 	class DebugUI_IntField
 	{

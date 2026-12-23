@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Playables/PlayableBehaviour.h"
 
-#define MJAKNKNBFAC_CTOR_OFFSET UNITYSDK_OFFSET(0xC218330)
+#define MJAKNKNBFAC_CTOR_OFFSET UNITYSDK_OFFSET(0xC9A6820)
 
-inline static constexpr unsigned int MJAKNKNBFAC_TypeDefinitionIndex = 48989;
+inline static constexpr unsigned int MJAKNKNBFAC_TypeDefinitionIndex = 49838;
 
 	class MJAKNKNBFAC : public ::UnityEngine::Playables::PlayableBehaviour
 	{

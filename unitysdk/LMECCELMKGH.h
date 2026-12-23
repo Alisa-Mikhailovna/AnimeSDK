@@ -6,22 +6,22 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LMECCELMKGH_ADLCFKNCGCE_OFFSET UNITYSDK_OFFSET(0xC01BCD0)
-#define LMECCELMKGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC01B950)
-#define LMECCELMKGH_DDCNPPLPGNH_OFFSET UNITYSDK_OFFSET(0xC01BF50)
-#define LMECCELMKGH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC01BE30)
-#define LMECCELMKGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC01B960)
-#define LMECCELMKGH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC01BDE0)
-#define LMECCELMKGH_TICK_OFFSET UNITYSDK_OFFSET(0xC01BEF0)
+#define LMECCELMKGH_ADLCFKNCGCE_OFFSET UNITYSDK_OFFSET(0xC7862B0)
+#define LMECCELMKGH_CTOR_OFFSET UNITYSDK_OFFSET(0xC785F30)
+#define LMECCELMKGH_DDCNPPLPGNH_OFFSET UNITYSDK_OFFSET(0xC786530)
+#define LMECCELMKGH_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC786410)
+#define LMECCELMKGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC785F40)
+#define LMECCELMKGH_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC7863C0)
+#define LMECCELMKGH_TICK_OFFSET UNITYSDK_OFFSET(0xC7864D0)
 
-inline static constexpr unsigned int LMECCELMKGH_TypeDefinitionIndex = 59625;
+inline static constexpr unsigned int LMECCELMKGH_TypeDefinitionIndex = 60759;
 
 	class LMECCELMKGH : public ::GELIALJDFBL
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::UInt32>* NINPFFIMKLJ; // 0x18
+		::RPG::GameCore::QuestGetReward* IGHAHBNLIJA; // 0x18
 		::RPG::GameCore::TaskContext* EEFMDEHLLFI; // 0x20
-		::RPG::GameCore::QuestGetReward* IGHAHBNLIJA; // 0x28
+		::System::Collections::Generic::List_1<::System::UInt32>* NINPFFIMKLJ; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::QuestGetReward* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::QuestGetReward*))((::PBYTE)hIl2Cpp + LMECCELMKGH_CTOR_OFFSET))(this, a1, a2);

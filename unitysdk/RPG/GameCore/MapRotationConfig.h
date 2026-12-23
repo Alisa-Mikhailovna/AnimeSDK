@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MapRotationConfig; }
 namespace RPG::GameCore { class RotatableRegion; }
 
-#define RPG_GAMECORE_MAPROTATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA49BF0)
-#define RPG_GAMECORE_MAPROTATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA49B30)
+#define RPG_GAMECORE_MAPROTATIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F4090)
+#define RPG_GAMECORE_MAPROTATIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8F3FD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MapRotationConfig_TypeDefinitionIndex = 17194;
+	inline static constexpr unsigned int MapRotationConfig_TypeDefinitionIndex = 17809;
 
 	class MapRotationConfig : public ::RPG::GameCore::JsonConfig
 	{

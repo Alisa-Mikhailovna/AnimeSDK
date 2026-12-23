@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLing
 {
-	inline static constexpr unsigned int ChenLingTriggerType_TypeDefinitionIndex = 44846;
+	inline static constexpr unsigned int ChenLingTriggerType_TypeDefinitionIndex = 45543;
 
 	enum class ChenLingTriggerType : ::System::Int32
 	{

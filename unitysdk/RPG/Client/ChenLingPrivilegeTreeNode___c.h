@@ -5,31 +5,31 @@ namespace RPG::Client { class ChenLingPrivilegeTreeNode; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD440C80)
-#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD440CC0)
-#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C__ADDCHILD_B__2_0_OFFSET UNITYSDK_OFFSET(0xD440D20)
-#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C__ADDPARENT_B__1_0_OFFSET UNITYSDK_OFFSET(0xD440CD0)
+#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xDD2DE70)
+#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xDD2DEB0)
+#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C__ADDCHILD_B__2_0_OFFSET UNITYSDK_OFFSET(0xDD2DF10)
+#define RPG_CLIENT_CHENLINGPRIVILEGETREENODE___C__ADDPARENT_B__1_0_OFFSET UNITYSDK_OFFSET(0xDD2DEC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ChenLingPrivilegeTreeNode___c_TypeDefinitionIndex = 62831;
+	inline static constexpr unsigned int ChenLingPrivilegeTreeNode___c_TypeDefinitionIndex = 64007;
 
 	class ChenLingPrivilegeTreeNode___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x99A0);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x10000);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::ChenLingPrivilegeTreeNode*>** StaticGet___9__1_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ChenLingPrivilegeTreeNode*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x99A8);
+			return (::System::Comparison_1<::RPG::Client::ChenLingPrivilegeTreeNode*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x10008);
 		}
 
 		static ::System::Comparison_1<::RPG::Client::ChenLingPrivilegeTreeNode*>** StaticGet___9__2_0()
 		{
-			return (::System::Comparison_1<::RPG::Client::ChenLingPrivilegeTreeNode*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x99B0);
+			return (::System::Comparison_1<::RPG::Client::ChenLingPrivilegeTreeNode*>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x10010);
 		}
 
 		static ::System::Void _cctor()

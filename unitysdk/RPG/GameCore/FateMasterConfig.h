@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FateMasterConfig; }
 namespace RPG::GameCore { class FateTextDynamicParamConfig; }
 
-#define RPG_GAMECORE_FATEMASTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A78D0)
-#define RPG_GAMECORE_FATEMASTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8A7820)
+#define RPG_GAMECORE_FATEMASTERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F73C6A0)
+#define RPG_GAMECORE_FATEMASTERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F73C5F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateMasterConfig_TypeDefinitionIndex = 16786;
+	inline static constexpr unsigned int FateMasterConfig_TypeDefinitionIndex = 17401;
 
 	class FateMasterConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetHudType_TypeDefinitionIndex = 58973;
+	inline static constexpr unsigned int TargetHudType_TypeDefinitionIndex = 60104;
 
 	enum class TargetHudType : ::System::Int32
 	{

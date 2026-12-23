@@ -4,18 +4,18 @@
 class FIOHLMBJJDB;
 namespace System { class Object; }
 
-#define FIOHLMBJJDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6A3810)
-#define FIOHLMBJJDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A3850)
-#define FIOHLMBJJDB___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F6A3860)
+#define FIOHLMBJJDB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20574B80)
+#define FIOHLMBJJDB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20574BC0)
+#define FIOHLMBJJDB___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20574BD0)
 
-inline static constexpr unsigned int FIOHLMBJJDB___c_TypeDefinitionIndex = 28645;
+inline static constexpr unsigned int FIOHLMBJJDB___c_TypeDefinitionIndex = 29405;
 
 	class FIOHLMBJJDB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45CF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52250);
 		}
 
 		static ::System::Void _cctor()

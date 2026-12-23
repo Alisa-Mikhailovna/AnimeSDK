@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 class HNAMMBJPEDF;
 namespace RPG::GameCore { class IdleLiveSpineAnimTriggerRow; }
 
-#define RPG_GAMECORE_IDLELIVESPINEANIMTRIGGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9935C0)
-#define RPG_GAMECORE_IDLELIVESPINEANIMTRIGGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E993470)
+#define RPG_GAMECORE_IDLELIVESPINEANIMTRIGGERROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86CF80)
+#define RPG_GAMECORE_IDLELIVESPINEANIMTRIGGERROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86CE30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveSpineAnimTriggerRow_TypeDefinitionIndex = 11871;
+	inline static constexpr unsigned int IdleLiveSpineAnimTriggerRow_TypeDefinitionIndex = 12234;
 
 	class IdleLiveSpineAnimTriggerRow : public ::System::Object
 	{

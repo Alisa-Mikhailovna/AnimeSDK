@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightHandBookItemStatus_TypeDefinitionIndex = 66456;
+	inline static constexpr unsigned int GridFightHandBookItemStatus_TypeDefinitionIndex = 67646;
 
 	enum class GridFightHandBookItemStatus : ::System::Int32
 	{

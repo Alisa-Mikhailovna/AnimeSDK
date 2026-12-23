@@ -4,9 +4,9 @@
 namespace RPG::Client::LittleGame { class MovieBossConfig; }
 namespace RPG::Client::LittleGame { class MovieGameLevelConfig; }
 
-#define MOVIEGAMEASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC30FF90)
+#define MOVIEGAMEASSETCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAE600)
 
-inline static constexpr unsigned int MovieGameAssetConfig_TypeDefinitionIndex = 48176;
+inline static constexpr unsigned int MovieGameAssetConfig_TypeDefinitionIndex = 49022;
 
 	class MovieGameAssetConfig : public ::UnityEngine::ScriptableObject
 	{

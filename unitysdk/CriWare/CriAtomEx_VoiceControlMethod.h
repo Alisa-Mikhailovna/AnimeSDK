@@ -3,7 +3,7 @@
 
 namespace CriWare
 {
-	inline static constexpr unsigned int CriAtomEx_VoiceControlMethod_TypeDefinitionIndex = 40930;
+	inline static constexpr unsigned int CriAtomEx_VoiceControlMethod_TypeDefinitionIndex = 41588;
 
 	enum class CriAtomEx_VoiceControlMethod : ::System::Int32
 	{

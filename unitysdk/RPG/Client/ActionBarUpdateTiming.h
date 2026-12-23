@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActionBarUpdateTiming_TypeDefinitionIndex = 73278;
+	inline static constexpr unsigned int ActionBarUpdateTiming_TypeDefinitionIndex = 74489;
 
 	enum class ActionBarUpdateTiming : ::System::Int32
 	{

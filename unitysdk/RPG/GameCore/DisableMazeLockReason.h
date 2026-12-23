@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DisableMazeLockReason_TypeDefinitionIndex = 58883;
+	inline static constexpr unsigned int DisableMazeLockReason_TypeDefinitionIndex = 60014;
 
 	enum class DisableMazeLockReason : ::System::Int32
 	{

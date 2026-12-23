@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEffectListForUI; }
 
-#define NJFACPGCIHH_CTOR_OFFSET UNITYSDK_OFFSET(0xC4F0DE0)
+#define NJFACPGCIHH_CTOR_OFFSET UNITYSDK_OFFSET(0xCC9E930)
 
-inline static constexpr unsigned int NJFACPGCIHH_TypeDefinitionIndex = 56931;
+inline static constexpr unsigned int NJFACPGCIHH_TypeDefinitionIndex = 58060;
 
 	class NJFACPGCIHH : public ::BBFMBHHONDO
 	{

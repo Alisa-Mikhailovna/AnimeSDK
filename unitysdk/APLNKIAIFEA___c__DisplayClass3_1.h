@@ -1,20 +1,19 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/APLNKIAIFEA_MOODJBCCCPC.h"
+#include "unitysdk/APLNKIAIFEA_KFAIOCOJFEL.h"
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { class IPromise; }
 namespace System { class Object; }
 
-#define APLNKIAIFEA___C__DISPLAYCLASS3_1_CTOR_OFFSET UNITYSDK_OFFSET(0x16A15370)
-#define APLNKIAIFEA___C__DISPLAYCLASS3_1__DEVELOPCARASYNC_B__1_OFFSET UNITYSDK_OFFSET(0x16A15380)
+#define APLNKIAIFEA___C__DISPLAYCLASS3_1_CTOR_OFFSET UNITYSDK_OFFSET(0x1769AB40)
+#define APLNKIAIFEA___C__DISPLAYCLASS3_1__DEVELOPCARASYNC_B__1_OFFSET UNITYSDK_OFFSET(0x1769AB50)
 
-inline static constexpr unsigned int APLNKIAIFEA___c__DisplayClass3_1_TypeDefinitionIndex = 84594;
+inline static constexpr unsigned int APLNKIAIFEA___c__DisplayClass3_1_TypeDefinitionIndex = 87266;
 
-	template <typename T>
 	class APLNKIAIFEA___c__DisplayClass3_1 : public ::System::Object
 	{
 	public:
-		::APLNKIAIFEA_MOODJBCCCPC syncResult; // 0x10
+		::APLNKIAIFEA_KFAIOCOJFEL syncResult; // 0x10
 		::System::Object* CS___8__locals1; // 0x20
 		::System::UInt32 oldPartID; // 0x28
 		::System::UInt32 newPartID; // 0x2C

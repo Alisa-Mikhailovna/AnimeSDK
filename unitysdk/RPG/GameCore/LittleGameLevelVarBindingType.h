@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameLevelVarBindingType_TypeDefinitionIndex = 19054;
+	inline static constexpr unsigned int LittleGameLevelVarBindingType_TypeDefinitionIndex = 19674;
 
 	enum class LittleGameLevelVarBindingType : ::System::Int32
 	{

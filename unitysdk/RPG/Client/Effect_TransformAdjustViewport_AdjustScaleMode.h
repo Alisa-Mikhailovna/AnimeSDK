@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_TransformAdjustViewport_AdjustScaleMode_TypeDefinitionIndex = 72547;
+	inline static constexpr unsigned int Effect_TransformAdjustViewport_AdjustScaleMode_TypeDefinitionIndex = 73762;
 
 	enum class Effect_TransformAdjustViewport_AdjustScaleMode : ::System::Int32
 	{

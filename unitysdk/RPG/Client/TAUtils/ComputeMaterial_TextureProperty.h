@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Texture; }
 
-#define RPG_CLIENT_TAUTILS_COMPUTEMATERIAL_TEXTUREPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xEC3A090)
+#define RPG_CLIENT_TAUTILS_COMPUTEMATERIAL_TEXTUREPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xF631D30)
 
 namespace RPG::Client::TAUtils
 {
-	inline static constexpr unsigned int ComputeMaterial_TextureProperty_TypeDefinitionIndex = 75736;
+	inline static constexpr unsigned int ComputeMaterial_TextureProperty_TypeDefinitionIndex = 76967;
 
 	class ComputeMaterial_TextureProperty : public ::System::Object
 	{

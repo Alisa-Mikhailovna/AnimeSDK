@@ -7,7 +7,7 @@ namespace System { class String; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MovementStoppedRootMotionBakedData_TypeDefinitionIndex = 70766;
+	inline static constexpr unsigned int MovementStoppedRootMotionBakedData_TypeDefinitionIndex = 71968;
 
 	struct alignas(8) MovementStoppedRootMotionBakedData
 	{

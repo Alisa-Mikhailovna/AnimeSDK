@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ElfTakeOutState_TypeDefinitionIndex = 18668;
+	inline static constexpr unsigned int ElfTakeOutState_TypeDefinitionIndex = 19288;
 
 	enum class ElfTakeOutState : ::System::Int32
 	{

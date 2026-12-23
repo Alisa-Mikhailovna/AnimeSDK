@@ -3,10 +3,10 @@
 #include "unitysdk/SerializedRenderTargetBlendState.h"
 #include "unitysdk/UnityEngine/Rendering/BlendState.h"
 
-#define SERIALIZEDBLENDSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x106BC0)
-#define SERIALIZEDBLENDSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x106BD0)
+#define SERIALIZEDBLENDSTATE_ICGKFDEILKA_OFFSET UNITYSDK_OFFSET(0x10CAD0)
+#define SERIALIZEDBLENDSTATE_OLCHHDKKPLI_OFFSET UNITYSDK_OFFSET(0x10CAE0)
 
-inline static constexpr unsigned int SerializedBlendState_TypeDefinitionIndex = 48444;
+inline static constexpr unsigned int SerializedBlendState_TypeDefinitionIndex = 49290;
 
 	struct alignas(4) SerializedBlendState
 	{

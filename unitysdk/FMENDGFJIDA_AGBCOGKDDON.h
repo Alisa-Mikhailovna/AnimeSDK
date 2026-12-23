@@ -1,0 +1,103 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/System/Object.h"
+class CGGDNLBFDLL;
+class FMENDGFJIDA;
+class GLJKFCBLBBM;
+namespace System { class String; }
+namespace System { class Type; }
+namespace UnityEngine { class Object; }
+
+#define FMENDGFJIDA_AGBCOGKDDON_ADD_ONLOADED_OFFSET UNITYSDK_OFFSET(0x172B8D00)
+#define FMENDGFJIDA_AGBCOGKDDON_CKIGCLJKBAO_OFFSET UNITYSDK_OFFSET(0x172B8B10)
+#define FMENDGFJIDA_AGBCOGKDDON_CTOR_OFFSET UNITYSDK_OFFSET(0x172B85B0)
+#define FMENDGFJIDA_AGBCOGKDDON_EBCALPMCMIK_OFFSET UNITYSDK_OFFSET(0x172B8960)
+#define FMENDGFJIDA_AGBCOGKDDON_GET_ASSETNAME_OFFSET UNITYSDK_OFFSET(0x172B8B90)
+#define FMENDGFJIDA_AGBCOGKDDON_GET_ASSETTYPE_OFFSET UNITYSDK_OFFSET(0x172B8CF0)
+#define FMENDGFJIDA_AGBCOGKDDON_GET_OWNER_OFFSET UNITYSDK_OFFSET(0x172B8CE0)
+#define FMENDGFJIDA_AGBCOGKDDON_HEAAGNPLGME_OFFSET UNITYSDK_OFFSET(0x172B8F00)
+#define FMENDGFJIDA_AGBCOGKDDON_KAOLPGACCID_OFFSET UNITYSDK_OFFSET(0x172B7E50)
+#define FMENDGFJIDA_AGBCOGKDDON_NJEEJOMKFNL_OFFSET UNITYSDK_OFFSET(0x172B89A0)
+#define FMENDGFJIDA_AGBCOGKDDON_NPAFMEBNFOB_OFFSET UNITYSDK_OFFSET(0x172B8670)
+#define FMENDGFJIDA_AGBCOGKDDON_OPFNIIGKGMG_OFFSET UNITYSDK_OFFSET(0x172B8EC0)
+#define FMENDGFJIDA_AGBCOGKDDON_REMOVE_ONLOADED_OFFSET UNITYSDK_OFFSET(0x172B8E20)
+
+inline static constexpr unsigned int FMENDGFJIDA_AGBCOGKDDON_TypeDefinitionIndex = 51749;
+
+	class FMENDGFJIDA_AGBCOGKDDON : public ::System::Object
+	{
+	public:
+		::FMENDGFJIDA* _Owner_k__BackingField; // 0x10
+		::UnityEngine::Object* JFKLENKPKPL; // 0x18
+		::System::Type* _AssetType_k__BackingField; // 0x20
+		::CGGDNLBFDLL* JEBAIOBMCIC; // 0x28
+		::GLJKFCBLBBM* JFDEFNAKFDM; // 0x30
+		::System::Int32 LGDJNHMIPOG; // 0x38
+		::System::Boolean JCFNKHEADNC; // 0x3C
+		::System::Boolean JCCMFDDCMOK; // 0x3D
+		::System::Void _ctor(::FMENDGFJIDA* a1, ::System::Int32 a2, ::System::Type* a3, ::GLJKFCBLBBM* a4)
+		{
+			return ((::System::Void(*)(::PVOID, ::FMENDGFJIDA*, ::System::Int32, ::System::Type*, ::GLJKFCBLBBM*))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_CTOR_OFFSET))(this, a1, a2, a3, a4);
+		}
+
+		::System::String* get_AssetName()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_GET_ASSETNAME_OFFSET))(this);
+		}
+
+		::FMENDGFJIDA* get_Owner()
+		{
+			return ((::FMENDGFJIDA*(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_GET_OWNER_OFFSET))(this);
+		}
+
+		::System::Int32 NJEEJOMKFNL()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_NJEEJOMKFNL_OFFSET))(this);
+		}
+
+		::System::Type* get_AssetType()
+		{
+			return ((::System::Type*(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_GET_ASSETTYPE_OFFSET))(this);
+		}
+
+		::GLJKFCBLBBM* CKIGCLJKBAO()
+		{
+			return ((::GLJKFCBLBBM*(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_CKIGCLJKBAO_OFFSET))(this);
+		}
+
+		::System::Boolean EBCALPMCMIK()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_EBCALPMCMIK_OFFSET))(this);
+		}
+
+		::System::Void add_OnLoaded(::CGGDNLBFDLL* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::CGGDNLBFDLL*))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_ADD_ONLOADED_OFFSET))(this, a1);
+		}
+
+		::System::Void remove_OnLoaded(::CGGDNLBFDLL* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::CGGDNLBFDLL*))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_REMOVE_ONLOADED_OFFSET))(this, a1);
+		}
+
+		::UnityEngine::Object* OPFNIIGKGMG()
+		{
+			return ((::UnityEngine::Object*(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_OPFNIIGKGMG_OFFSET))(this);
+		}
+
+		::System::Void NPAFMEBNFOB()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_NPAFMEBNFOB_OFFSET))(this);
+		}
+
+		::System::Void KAOLPGACCID()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_KAOLPGACCID_OFFSET))(this);
+		}
+
+		::System::Void HEAAGNPLGME(::GLJKFCBLBBM* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::GLJKFCBLBBM*))((::PBYTE)hIl2Cpp + FMENDGFJIDA_AGBCOGKDDON_HEAAGNPLGME_OFFSET))(this, a1);
+		}
+
+	};

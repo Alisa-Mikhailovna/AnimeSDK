@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define AGALPCLOLOG_CPGOKIHOPMH_OFFSET UNITYSDK_OFFSET(0xD5DB2A0)
+#define AGALPCLOLOG_CPGOKIHOPMH_OFFSET UNITYSDK_OFFSET(0xDAC56E0)
 
-inline static constexpr unsigned int AGALPCLOLOG_TypeDefinitionIndex = 64143;
+inline static constexpr unsigned int AGALPCLOLOG_TypeDefinitionIndex = 65321;
 
 	class AGALPCLOLOG : public ::System::Object
 	{

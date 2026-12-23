@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class LGAGHNJOKHI;
 
-#define NGBJPEDILBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB1C130)
+#define NGBJPEDILBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E96E900)
 
-inline static constexpr unsigned int NGBJPEDILBD_TypeDefinitionIndex = 44172;
+inline static constexpr unsigned int NGBJPEDILBD_TypeDefinitionIndex = 44830;
 
 	class NGBJPEDILBD : public ::System::Object
 	{

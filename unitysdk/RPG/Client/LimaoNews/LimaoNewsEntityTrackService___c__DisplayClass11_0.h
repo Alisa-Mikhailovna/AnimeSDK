@@ -4,12 +4,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::LimaoNews { class LimaoNewsEntityTrackService; }
 
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDDDD2B0)
-#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS11_0___REMOVEBILLBOARDINFO_B__0_OFFSET UNITYSDK_OFFSET(0xDDDD850)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS11_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE7825E0)
+#define RPG_CLIENT_LIMAONEWS_LIMAONEWSENTITYTRACKSERVICE___C__DISPLAYCLASS11_0___REMOVEBILLBOARDINFO_B__0_OFFSET UNITYSDK_OFFSET(0xE782B80)
 
 namespace RPG::Client::LimaoNews
 {
-	inline static constexpr unsigned int LimaoNewsEntityTrackService___c__DisplayClass11_0_TypeDefinitionIndex = 83096;
+	inline static constexpr unsigned int LimaoNewsEntityTrackService___c__DisplayClass11_0_TypeDefinitionIndex = 85004;
 
 	class LimaoNewsEntityTrackService___c__DisplayClass11_0 : public ::System::Object
 	{

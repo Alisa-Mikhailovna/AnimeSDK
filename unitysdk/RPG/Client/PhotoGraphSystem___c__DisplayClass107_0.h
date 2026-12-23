@@ -6,18 +6,18 @@ namespace RPG::Client { class PhotoGraphSystem; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C__DISPLAYCLASS107_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE564EF0)
-#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C__DISPLAYCLASS107_0___NOTIFYSHOTNONPOSTPROCESS_B__0_OFFSET UNITYSDK_OFFSET(0xE5697B0)
+#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C__DISPLAYCLASS107_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEF1C1F0)
+#define RPG_CLIENT_PHOTOGRAPHSYSTEM___C__DISPLAYCLASS107_0___NOTIFYSHOTNONPOSTPROCESS_B__0_OFFSET UNITYSDK_OFFSET(0xEF20970)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PhotoGraphSystem___c__DisplayClass107_0_TypeDefinitionIndex = 62295;
+	inline static constexpr unsigned int PhotoGraphSystem___c__DisplayClass107_0_TypeDefinitionIndex = 63456;
 
 	class PhotoGraphSystem___c__DisplayClass107_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::PhotoGraphSystem* __4__this; // 0x10
-		::System::Collections::Generic::List_1<::System::Object*>* targetAimList; // 0x18
+		::System::Collections::Generic::List_1<::System::Object*>* targetAimList; // 0x10
+		::RPG::Client::PhotoGraphSystem* __4__this; // 0x18
 		::DJMHAAOPPOP* pEnvSystem; // 0x20
 		::System::Void _ctor()
 		{

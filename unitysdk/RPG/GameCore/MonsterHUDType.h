@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MonsterHUDType_TypeDefinitionIndex = 25125;
+	inline static constexpr unsigned int MonsterHUDType_TypeDefinitionIndex = 25782;
 
 	enum class MonsterHUDType : ::System::Int32
 	{

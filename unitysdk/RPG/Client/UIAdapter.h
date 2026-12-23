@@ -8,45 +8,45 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class SortedList_2; }
 
-#define RPG_CLIENT_UIADAPTER_CCTOR_OFFSET UNITYSDK_OFFSET(0xEDD86E0)
-#define RPG_CLIENT_UIADAPTER_DORELOADCONFIG_OFFSET UNITYSDK_OFFSET(0xEDD8440)
-#define RPG_CLIENT_UIADAPTER_GETDEFAULTUIOPERATIONCONFIGS_OFFSET UNITYSDK_OFFSET(0xEDD8510)
-#define RPG_CLIENT_UIADAPTER_LOADCONFIG_OFFSET UNITYSDK_OFFSET(0xEDD7DD0)
-#define RPG_CLIENT_UIADAPTER_RELOADCONFIG_OFFSET UNITYSDK_OFFSET(0xEDD8360)
-#define RPG_CLIENT_UIADAPTER_UNLOADCONFIG_OFFSET UNITYSDK_OFFSET(0xEDD82E0)
-#define RPG_CLIENT_UIADAPTER__GETOPERATIONCONFIG_OFFSET UNITYSDK_OFFSET(0xEDD8570)
-#define RPG_CLIENT_UIADAPTER__LOADADAPTIVECONFIG_OFFSET UNITYSDK_OFFSET(0xEDD8180)
+#define RPG_CLIENT_UIADAPTER_CCTOR_OFFSET UNITYSDK_OFFSET(0xF7D27E0)
+#define RPG_CLIENT_UIADAPTER_DORELOADCONFIG_OFFSET UNITYSDK_OFFSET(0xF7D2550)
+#define RPG_CLIENT_UIADAPTER_GETDEFAULTUIOPERATIONCONFIGS_OFFSET UNITYSDK_OFFSET(0xF7D2610)
+#define RPG_CLIENT_UIADAPTER_LOADCONFIG_OFFSET UNITYSDK_OFFSET(0xF7D1F20)
+#define RPG_CLIENT_UIADAPTER_RELOADCONFIG_OFFSET UNITYSDK_OFFSET(0xF7D2470)
+#define RPG_CLIENT_UIADAPTER_UNLOADCONFIG_OFFSET UNITYSDK_OFFSET(0xF7D2400)
+#define RPG_CLIENT_UIADAPTER__GETOPERATIONCONFIG_OFFSET UNITYSDK_OFFSET(0xF7D2670)
+#define RPG_CLIENT_UIADAPTER__LOADADAPTIVECONFIG_OFFSET UNITYSDK_OFFSET(0xF7D22D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIAdapter_TypeDefinitionIndex = 61358;
+	inline static constexpr unsigned int UIAdapter_TypeDefinitionIndex = 62495;
 
 	class UIAdapter : public ::System::Object
 	{
 	public:
 		static ::RPG::GameCore::UIOperationConfig** StaticGet__DefaultUIOperationConfig()
 		{
-			return (::RPG::GameCore::UIOperationConfig**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3CA50);
-		}
-
-		static ::System::Collections::Generic::SortedList_2<::RPG::GameCore::UIAdaptiveDeviceType, ::System::String*>** StaticGet__AdaptiveConfigPaths()
-		{
-			return (::System::Collections::Generic::SortedList_2<::RPG::GameCore::UIAdaptiveDeviceType, ::System::String*>**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3CA58);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::UIOperationConfig*>** StaticGet__PrefabUIOperationConfigDict()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::UIOperationConfig*>**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3CA60);
-		}
-
-		static ::System::String** StaticGet__AdaptiveConfigPath()
-		{
-			return (::System::String**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3CA68);
+			return (::RPG::GameCore::UIOperationConfig**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3A7B0);
 		}
 
 		static ::RPG::GameCore::UIAdaptiveConfig** StaticGet__AdaptiveConfig()
 		{
-			return (::RPG::GameCore::UIAdaptiveConfig**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3CA70);
+			return (::RPG::GameCore::UIAdaptiveConfig**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3A7B8);
+		}
+
+		static ::System::Collections::Generic::SortedList_2<::RPG::GameCore::UIAdaptiveDeviceType, ::System::String*>** StaticGet__AdaptiveConfigPaths()
+		{
+			return (::System::Collections::Generic::SortedList_2<::RPG::GameCore::UIAdaptiveDeviceType, ::System::String*>**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3A7C0);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::UIOperationConfig*>** StaticGet__PrefabUIOperationConfigDict()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::UIOperationConfig*>**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3A7C8);
+		}
+
+		static ::System::String** StaticGet__AdaptiveConfigPath()
+		{
+			return (::System::String**)UnitySDK::FromName("RPG.Client", "UIAdapter")->GetStaticField(0x3A7D0);
 		}
 
 		static ::System::Void _cctor()

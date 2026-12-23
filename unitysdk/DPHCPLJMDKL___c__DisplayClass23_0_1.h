@@ -5,7 +5,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int DPHCPLJMDKL___c__DisplayClass23_0_1_TypeDefinitionIndex = 61314;
+inline static constexpr unsigned int DPHCPLJMDKL___c__DisplayClass23_0_1_TypeDefinitionIndex = 62451;
 
 	template <typename T>
 	class DPHCPLJMDKL___c__DisplayClass23_0_1 : public ::System::Object

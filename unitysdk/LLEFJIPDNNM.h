@@ -3,10 +3,10 @@
 namespace RPG::Client { class PlanetFesAvatarMoveTo; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LLEFJIPDNNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC0040C0)
-#define LLEFJIPDNNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC0040F0)
+#define LLEFJIPDNNM_CTOR_OFFSET UNITYSDK_OFFSET(0xC76CC50)
+#define LLEFJIPDNNM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC76CC80)
 
-inline static constexpr unsigned int LLEFJIPDNNM_TypeDefinitionIndex = 59513;
+inline static constexpr unsigned int LLEFJIPDNNM_TypeDefinitionIndex = 60647;
 
 	class LLEFJIPDNNM
 	{

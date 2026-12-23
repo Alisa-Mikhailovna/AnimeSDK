@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/InControl/InputDeviceProfile.h"
 
-#define INCONTROL_UNITYDEVICEPROFILES_FLAREPLAYANDROIDUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1CC36460)
-#define INCONTROL_UNITYDEVICEPROFILES_FLAREPLAYANDROIDUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1CC35340)
+#define INCONTROL_UNITYDEVICEPROFILES_FLAREPLAYANDROIDUNITYPROFILE_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA51F10)
+#define INCONTROL_UNITYDEVICEPROFILES_FLAREPLAYANDROIDUNITYPROFILE_DEFINE_OFFSET UNITYSDK_OFFSET(0x1DA50DF0)
 
 namespace InControl::UnityDeviceProfiles
 {
-	inline static constexpr unsigned int FlarePlayAndroidUnityProfile_TypeDefinitionIndex = 41931;
+	inline static constexpr unsigned int FlarePlayAndroidUnityProfile_TypeDefinitionIndex = 42589;
 
 	class FlarePlayAndroidUnityProfile : public ::InControl::InputDeviceProfile
 	{

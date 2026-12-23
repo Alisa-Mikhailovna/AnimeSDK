@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MRMusicCompositionMode_TypeDefinitionIndex = 61776;
+	inline static constexpr unsigned int MRMusicCompositionMode_TypeDefinitionIndex = 62930;
 
 	enum class MRMusicCompositionMode : ::System::Int32
 	{

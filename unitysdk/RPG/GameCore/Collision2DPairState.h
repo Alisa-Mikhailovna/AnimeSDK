@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int Collision2DPairState_TypeDefinitionIndex = 54839;
+	inline static constexpr unsigned int Collision2DPairState_TypeDefinitionIndex = 55968;
 
 	enum class Collision2DPairState : ::System::Int32
 	{

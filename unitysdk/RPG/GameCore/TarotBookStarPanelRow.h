@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotBookStarPanelRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_TAROTBOOKSTARPANELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE26F40)
-#define RPG_GAMECORE_TAROTBOOKSTARPANELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE26E40)
+#define RPG_GAMECORE_TAROTBOOKSTARPANELROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCD0E90)
+#define RPG_GAMECORE_TAROTBOOKSTARPANELROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCD0D90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotBookStarPanelRow_TypeDefinitionIndex = 15396;
+	inline static constexpr unsigned int TarotBookStarPanelRow_TypeDefinitionIndex = 15766;
 
 	class TarotBookStarPanelRow : public ::System::Object
 	{

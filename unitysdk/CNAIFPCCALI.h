@@ -4,10 +4,10 @@
 #include "unitysdk/System/Object.h"
 class JCMJBMIKIFO;
 
-#define CNAIFPCCALI_CTOR_OFFSET UNITYSDK_OFFSET(0xE389930)
-#define CNAIFPCCALI_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0xE389870)
+#define CNAIFPCCALI_CTOR_OFFSET UNITYSDK_OFFSET(0xEFE95F0)
+#define CNAIFPCCALI_LHLALAKKKKJ_OFFSET UNITYSDK_OFFSET(0xEFE9530)
 
-inline static constexpr unsigned int CNAIFPCCALI_TypeDefinitionIndex = 82870;
+inline static constexpr unsigned int CNAIFPCCALI_TypeDefinitionIndex = 84778;
 
 	class CNAIFPCCALI : public ::System::Object
 	{

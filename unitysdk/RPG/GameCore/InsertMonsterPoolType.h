@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InsertMonsterPoolType_TypeDefinitionIndex = 25210;
+	inline static constexpr unsigned int InsertMonsterPoolType_TypeDefinitionIndex = 25867;
 
 	enum class InsertMonsterPoolType : ::System::Int32
 	{

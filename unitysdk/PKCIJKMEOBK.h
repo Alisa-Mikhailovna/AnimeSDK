@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapSkillTarget; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PKCIJKMEOBK_CTOR_OFFSET UNITYSDK_OFFSET(0xCBDC0A0)
-#define PKCIJKMEOBK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCBDC0C0)
+#define PKCIJKMEOBK_CTOR_OFFSET UNITYSDK_OFFSET(0xD3FA120)
+#define PKCIJKMEOBK_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xD3FA140)
 
-inline static constexpr unsigned int PKCIJKMEOBK_TypeDefinitionIndex = 60522;
+inline static constexpr unsigned int PKCIJKMEOBK_TypeDefinitionIndex = 61658;
 
 	class PKCIJKMEOBK
 	{

@@ -6,17 +6,17 @@ namespace UnityEngine::UI { class Button; }
 namespace UnityEngine::UI { class Image; }
 namespace UnityEngine::UI { class Text; }
 
-#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_AWAKE_OFFSET UNITYSDK_OFFSET(0x1D1928C0)
-#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D194B50)
-#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_GETKEY_OFFSET UNITYSDK_OFFSET(0x1D194A00)
-#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_ONDELETEACCOUNT_OFFSET UNITYSDK_OFFSET(0x1D194A90)
-#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1D1949A0)
-#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_PARSEACCOUNTINFO_OFFSET UNITYSDK_OFFSET(0x1D1937B0)
-#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_START_OFFSET UNITYSDK_OFFSET(0x1D1937A0)
+#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_AWAKE_OFFSET UNITYSDK_OFFSET(0x1DFDD960)
+#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFDFDE0)
+#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_GETKEY_OFFSET UNITYSDK_OFFSET(0x1DFDFC90)
+#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_ONDELETEACCOUNT_OFFSET UNITYSDK_OFFSET(0x1DFDFD20)
+#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_ONDISABLE_OFFSET UNITYSDK_OFFSET(0x1DFDFC30)
+#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_PARSEACCOUNTINFO_OFFSET UNITYSDK_OFFSET(0x1DFDE9A0)
+#define MIHOYO_SDK_UI_INTERNAL_OS_OVERSEAACCOUNTLISTDROPDOWNITEMHANDLER_START_OFFSET UNITYSDK_OFFSET(0x1DFDE990)
 
 namespace MiHoYo::SDK::UI::Internal::OS
 {
-	inline static constexpr unsigned int OverseaAccountListDropdownItemHandler_TypeDefinitionIndex = 8439;
+	inline static constexpr unsigned int OverseaAccountListDropdownItemHandler_TypeDefinitionIndex = 8502;
 
 	class OverseaAccountListDropdownItemHandler : public ::UnityEngine::MonoBehaviour
 	{
@@ -30,12 +30,13 @@ namespace MiHoYo::SDK::UI::Internal::OS
 		::UnityEngine::UI::Image* facebookIcon; // 0x48
 		::UnityEngine::UI::Image* googleIcon; // 0x50
 		::UnityEngine::UI::Image* twitterIcon; // 0x58
-		::UnityEngine::UI::Image* itemBackgournd; // 0x60
-		::UnityEngine::UI::Image* buttonBackgournd; // 0x68
-		::UnityEngine::UI::Button* deleteButton; // 0x70
-		::UnityEngine::UI::Text* buttonText; // 0x78
-		::UnityEngine::UI::Image* icon; // 0x80
-		::System::String* type; // 0x88
+		::UnityEngine::UI::Image* discordIcon; // 0x60
+		::UnityEngine::UI::Image* itemBackgournd; // 0x68
+		::UnityEngine::UI::Image* buttonBackgournd; // 0x70
+		::UnityEngine::UI::Button* deleteButton; // 0x78
+		::UnityEngine::UI::Text* buttonText; // 0x80
+		::UnityEngine::UI::Image* icon; // 0x88
+		::System::String* type; // 0x90
 		// static const ::System::String* UserNamePath; // 0x0
 		// static const ::System::String* loginTimePath; // 0x0
 		// static const ::System::String* emailIconPath; // 0x0
@@ -44,6 +45,7 @@ namespace MiHoYo::SDK::UI::Internal::OS
 		// static const ::System::String* facebookIconPath; // 0x0
 		// static const ::System::String* googleIconPath; // 0x0
 		// static const ::System::String* twitterIconPath; // 0x0
+		// static const ::System::String* discordIconPath; // 0x0
 		// static const ::System::String* itemTextPath; // 0x0
 		// static const ::System::String* splitVertical; // 0x0
 		// static const ::System::String* MidContent; // 0x0

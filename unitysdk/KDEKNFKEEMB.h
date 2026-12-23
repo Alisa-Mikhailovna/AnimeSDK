@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/FloorInstanceType.h"
 
-#define KDEKNFKEEMB_FOEBLLFDCIH_OFFSET UNITYSDK_OFFSET(0x18340)
+#define KDEKNFKEEMB_FOEBLLFDCIH_OFFSET UNITYSDK_OFFSET(0x1AAA0)
 
-inline static constexpr unsigned int KDEKNFKEEMB_TypeDefinitionIndex = 63501;
+inline static constexpr unsigned int KDEKNFKEEMB_TypeDefinitionIndex = 64679;
 
 	struct alignas(4) KDEKNFKEEMB
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/GameCore/TutorialB51RacingGameButtonType.h"
 
-#define NAALNIKAJDP_CTOR_OFFSET UNITYSDK_OFFSET(0x23280)
+#define NAALNIKAJDP_CTOR_OFFSET UNITYSDK_OFFSET(0x173B0)
 
-inline static constexpr unsigned int NAALNIKAJDP_TypeDefinitionIndex = 60081;
+inline static constexpr unsigned int NAALNIKAJDP_TypeDefinitionIndex = 61217;
 
 	struct alignas(4) NAALNIKAJDP
 	{

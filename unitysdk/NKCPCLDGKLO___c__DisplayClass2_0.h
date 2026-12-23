@@ -4,10 +4,10 @@
 class NKCPCLDGKLO;
 namespace RPG::Client { class AdventurePhase; }
 
-#define NKCPCLDGKLO___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC514760)
-#define NKCPCLDGKLO___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xC514C70)
+#define NKCPCLDGKLO___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCCC2860)
+#define NKCPCLDGKLO___C__DISPLAYCLASS2_0__ONTASKBEGIN_B__0_OFFSET UNITYSDK_OFFSET(0xCCC2D70)
 
-inline static constexpr unsigned int NKCPCLDGKLO___c__DisplayClass2_0_TypeDefinitionIndex = 60060;
+inline static constexpr unsigned int NKCPCLDGKLO___c__DisplayClass2_0_TypeDefinitionIndex = 61196;
 
 	class NKCPCLDGKLO___c__DisplayClass2_0 : public ::System::Object
 	{

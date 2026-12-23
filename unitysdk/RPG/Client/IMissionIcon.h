@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IMissionIcon_TypeDefinitionIndex = 64350;
+	inline static constexpr unsigned int IMissionIcon_TypeDefinitionIndex = 65528;
 
 	class IMissionIcon
 	{

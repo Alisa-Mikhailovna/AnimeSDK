@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareTeamFormationWidth; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LDNFOBFGJIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBED40D0)
-#define LDNFOBFGJIB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBED4100)
+#define LDNFOBFGJIB_CTOR_OFFSET UNITYSDK_OFFSET(0xC621200)
+#define LDNFOBFGJIB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC621230)
 
-inline static constexpr unsigned int LDNFOBFGJIB_TypeDefinitionIndex = 55748;
+inline static constexpr unsigned int LDNFOBFGJIB_TypeDefinitionIndex = 56877;
 
 	class LDNFOBFGJIB
 	{

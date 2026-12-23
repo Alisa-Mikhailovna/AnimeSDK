@@ -5,12 +5,12 @@ class BJIKNDKJDLG;
 namespace RPG::Client::ActivityRealityShow { class RealityShowFriendRankTabViewModel; }
 namespace RPG::Client::ActivityRealityShow { class RealityShowFriendRankViewModel; }
 
-#define RPG_CLIENT_ACTIVITYREALITYSHOW_REALITYSHOWFRIENDRANKVIEWMODEL___C__DISPLAYCLASS51_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCEEFCB0)
-#define RPG_CLIENT_ACTIVITYREALITYSHOW_REALITYSHOWFRIENDRANKVIEWMODEL___C__DISPLAYCLASS51_0___REQUESTRANKBOARDS_B__0_OFFSET UNITYSDK_OFFSET(0xCEF0AD0)
+#define RPG_CLIENT_ACTIVITYREALITYSHOW_REALITYSHOWFRIENDRANKVIEWMODEL___C__DISPLAYCLASS51_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD78B520)
+#define RPG_CLIENT_ACTIVITYREALITYSHOW_REALITYSHOWFRIENDRANKVIEWMODEL___C__DISPLAYCLASS51_0___REQUESTRANKBOARDS_B__0_OFFSET UNITYSDK_OFFSET(0xD78C340)
 
 namespace RPG::Client::ActivityRealityShow
 {
-	inline static constexpr unsigned int RealityShowFriendRankViewModel___c__DisplayClass51_0_TypeDefinitionIndex = 84922;
+	inline static constexpr unsigned int RealityShowFriendRankViewModel___c__DisplayClass51_0_TypeDefinitionIndex = 87594;
 
 	class RealityShowFriendRankViewModel___c__DisplayClass51_0 : public ::System::Object
 	{

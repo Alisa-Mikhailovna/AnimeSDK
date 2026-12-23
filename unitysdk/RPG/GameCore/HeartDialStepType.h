@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeartDialStepType_TypeDefinitionIndex = 10530;
+	inline static constexpr unsigned int HeartDialStepType_TypeDefinitionIndex = 10821;
 
 	enum class HeartDialStepType : ::System::Int32
 	{

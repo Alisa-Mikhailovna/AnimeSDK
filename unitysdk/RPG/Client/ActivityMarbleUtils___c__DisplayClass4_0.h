@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::ActivityMarble { class MarblePVPManager; }
 
-#define RPG_CLIENT_ACTIVITYMARBLEUTILS___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCE97470)
-#define RPG_CLIENT_ACTIVITYMARBLEUTILS___C__DISPLAYCLASS4_0__OPENMARBLEMATCHPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xCE99500)
+#define RPG_CLIENT_ACTIVITYMARBLEUTILS___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD7309B0)
+#define RPG_CLIENT_ACTIVITYMARBLEUTILS___C__DISPLAYCLASS4_0__OPENMARBLEMATCHPAGE_B__0_OFFSET UNITYSDK_OFFSET(0xD733A00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityMarbleUtils___c__DisplayClass4_0_TypeDefinitionIndex = 67730;
+	inline static constexpr unsigned int ActivityMarbleUtils___c__DisplayClass4_0_TypeDefinitionIndex = 68922;
 
 	class ActivityMarbleUtils___c__DisplayClass4_0 : public ::System::Object
 	{

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/PropertyAttribute.h"
 
-#define PBKHHIMACFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F63A0)
+#define PBKHHIMACFL_CTOR_OFFSET UNITYSDK_OFFSET(0xD105390)
 
-inline static constexpr unsigned int PBKHHIMACFL_TypeDefinitionIndex = 50066;
+inline static constexpr unsigned int PBKHHIMACFL_TypeDefinitionIndex = 50930;
 
 	class PBKHHIMACFL : public ::UnityEngine::PropertyAttribute
 	{

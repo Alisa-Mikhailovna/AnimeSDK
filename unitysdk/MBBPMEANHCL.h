@@ -5,17 +5,17 @@
 class FCOEMCEDLNL;
 class MBBPMEANHCL;
 
-#define MBBPMEANHCL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3322F0)
-#define MBBPMEANHCL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E332160)
+#define MBBPMEANHCL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1C39A0)
+#define MBBPMEANHCL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1C3810)
 
-inline static constexpr unsigned int MBBPMEANHCL_TypeDefinitionIndex = 12031;
+inline static constexpr unsigned int MBBPMEANHCL_TypeDefinitionIndex = 12394;
 
 	class MBBPMEANHCL : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Int32>* PBLPLDJKPEI; // 0x10
-		::System::UInt32 PHFMCACHFIJ; // 0x18
-		::OGANCPOAIIP GMPGDEINODK; // 0x1C
+		::OGANCPOAIIP GMPGDEINODK; // 0x18
+		::System::UInt32 PHFMCACHFIJ; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MBBPMEANHCL_CTOR_OFFSET))(this);

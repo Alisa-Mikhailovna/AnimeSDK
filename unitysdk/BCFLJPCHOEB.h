@@ -7,19 +7,19 @@ class INMMPMDELKE;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BCFLJPCHOEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA32800)
+#define BCFLJPCHOEB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8800A0)
 
-inline static constexpr unsigned int BCFLJPCHOEB_TypeDefinitionIndex = 44196;
+inline static constexpr unsigned int BCFLJPCHOEB_TypeDefinitionIndex = 44854;
 
 	class BCFLJPCHOEB : public ::System::Object
 	{
 	public:
-		::INMMPMDELKE* MMEAAFMGGEM; // 0x10
+		::INMMPMDELKE* ILKNBHCIGKE; // 0x10
 		::INMMPMDELKE* BFCGOELLNIP; // 0x18
-		::INMMPMDELKE* HELHNOEDHCM; // 0x20
-		::INMMPMDELKE* IJDAJGKLAKH; // 0x28
-		::INMMPMDELKE* ILKNBHCIGKE; // 0x30
-		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord, ::System::Collections::Generic::List_1<::DNFFEFPKDPC*>*>* KMBLPGHILHN; // 0x38
+		::System::Collections::Generic::Dictionary_2<::RPG::Client::LittleGame::FourRotateVoxel::FourRotateVoxelGameViewCoord, ::System::Collections::Generic::List_1<::DNFFEFPKDPC*>*>* KMBLPGHILHN; // 0x20
+		::INMMPMDELKE* MMEAAFMGGEM; // 0x28
+		::INMMPMDELKE* HELHNOEDHCM; // 0x30
+		::INMMPMDELKE* IJDAJGKLAKH; // 0x38
 		::System::Boolean KAFIFBPDJEJ; // 0x40
 		::System::Void _ctor()
 		{

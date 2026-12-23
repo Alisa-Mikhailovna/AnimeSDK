@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AnimationZone; }
 namespace RPG::GameCore { class AnimatorClipZoneDescConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ANIMATORCLIPZONEDESCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E614C40)
-#define RPG_GAMECORE_ANIMATORCLIPZONEDESCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E614AF0)
+#define RPG_GAMECORE_ANIMATORCLIPZONEDESCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AF670)
+#define RPG_GAMECORE_ANIMATORCLIPZONEDESCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4AF520)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimatorClipZoneDescConfig_TypeDefinitionIndex = 16492;
+	inline static constexpr unsigned int AnimatorClipZoneDescConfig_TypeDefinitionIndex = 16923;
 
 	class AnimatorClipZoneDescConfig : public ::RPG::GameCore::JsonConfig
 	{

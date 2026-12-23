@@ -7,23 +7,23 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightForgeConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTFORGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E93CE10)
-#define RPG_GAMECORE_GRIDFIGHTFORGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E93CAE0)
+#define RPG_GAMECORE_GRIDFIGHTFORGECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7CD020)
+#define RPG_GAMECORE_GRIDFIGHTFORGECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7CCCF0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightForgeConfigRow_TypeDefinitionIndex = 13525;
+	inline static constexpr unsigned int GridFightForgeConfigRow_TypeDefinitionIndex = 13891;
 
 	class GridFightForgeConfigRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* ParamList; // 0x10
 		::RPG::GameCore::GridFightForgeFuncType FuncType; // 0x18
-		::System::UInt32 ID; // 0x1C
+		::RPG::GameCore::GridFightEquipCategory EquipCategory; // 0x1C
 		::RPG::Client::TextID ForgeDesc; // 0x20
-		::RPG::GameCore::GridFightEquipCategory EquipCategory; // 0x30
-		::System::UInt32 EquipNum; // 0x34
-		::RPG::Client::TextID ForgeTypeDesc; // 0x38
+		::RPG::Client::TextID ForgeTypeDesc; // 0x30
+		::System::UInt32 EquipNum; // 0x40
+		::System::UInt32 ID; // 0x44
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTFORGECONFIGROW_CTOR_OFFSET))(this);

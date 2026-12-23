@@ -6,26 +6,26 @@ namespace RPG::Client { class GridFightRolePosService; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0xDC53170)
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_GETLINKPOINTBYUID_OFFSET UNITYSDK_OFFSET(0xDC53770)
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_GETTRANSFORMBYUID_OFFSET UNITYSDK_OFFSET(0xDC534A0)
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xDC52FC0)
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_REMOVEUID_OFFSET UNITYSDK_OFFSET(0xDC53400)
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_SETLINKPOINTBYUID_OFFSET UNITYSDK_OFFSET(0xDC53570)
-#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_SETTRANSFORMBYUID_OFFSET UNITYSDK_OFFSET(0xDC53270)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_CTOR_OFFSET UNITYSDK_OFFSET(0xE5F3420)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_GETLINKPOINTBYUID_OFFSET UNITYSDK_OFFSET(0xE5F3A20)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_GETTRANSFORMBYUID_OFFSET UNITYSDK_OFFSET(0xE5F3750)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xE5F3270)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_REMOVEUID_OFFSET UNITYSDK_OFFSET(0xE5F36B0)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_SETLINKPOINTBYUID_OFFSET UNITYSDK_OFFSET(0xE5F3820)
+#define RPG_CLIENT_GRIDFIGHTROLEPOSSERVICE_SETTRANSFORMBYUID_OFFSET UNITYSDK_OFFSET(0xE5F3520)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightRolePosService_TypeDefinitionIndex = 66406;
+	inline static constexpr unsigned int GridFightRolePosService_TypeDefinitionIndex = 67594;
 
 	class GridFightRolePosService : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnityEngine::Transform*>* _LinkPointByUID; // 0x10
-		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::GridFightMemberTransformInfo*>* _TransByUID; // 0x18
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::RPG::Client::GridFightMemberTransformInfo*>* _TransByUID; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::UInt32, ::UnityEngine::Transform*>* _LinkPointByUID; // 0x18
 		static ::RPG::Client::GridFightRolePosService** StaticGet__Instance()
 		{
-			return (::RPG::Client::GridFightRolePosService**)UnitySDK::FromName("RPG.Client", "GridFightRolePosService")->GetStaticField(0xAB90);
+			return (::RPG::Client::GridFightRolePosService**)UnitySDK::FromName("RPG.Client", "GridFightRolePosService")->GetStaticField(0x1A240);
 		}
 
 		::System::Void _ctor()

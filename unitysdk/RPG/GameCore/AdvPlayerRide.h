@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvPlayerRide; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_ADVPLAYERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5BA950)
-#define RPG_GAMECORE_ADVPLAYERRIDE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5BA990)
-#define RPG_GAMECORE_ADVPLAYERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5BA8F0)
+#define RPG_GAMECORE_ADVPLAYERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F466430)
+#define RPG_GAMECORE_ADVPLAYERRIDE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F466470)
+#define RPG_GAMECORE_ADVPLAYERRIDE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4663D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvPlayerRide_TypeDefinitionIndex = 21370;
+	inline static constexpr unsigned int AdvPlayerRide_TypeDefinitionIndex = 22017;
 
 	class AdvPlayerRide : public ::RPG::GameCore::TaskConfig
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class QteCatchGhostSendNotify; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HGDIHDCCOKO_CTOR_OFFSET UNITYSDK_OFFSET(0x16BDDCE0)
-#define HGDIHDCCOKO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16BDDCF0)
-#define HGDIHDCCOKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BDDD30)
-#define HGDIHDCCOKO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16BDDE90)
-#define HGDIHDCCOKO_TICK_OFFSET UNITYSDK_OFFSET(0x16BDDEE0)
+#define HGDIHDCCOKO_CTOR_OFFSET UNITYSDK_OFFSET(0x17751E10)
+#define HGDIHDCCOKO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17751E20)
+#define HGDIHDCCOKO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17751E60)
+#define HGDIHDCCOKO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17751FC0)
+#define HGDIHDCCOKO_TICK_OFFSET UNITYSDK_OFFSET(0x17752010)
 
-inline static constexpr unsigned int HGDIHDCCOKO_TypeDefinitionIndex = 54354;
+inline static constexpr unsigned int HGDIHDCCOKO_TypeDefinitionIndex = 55483;
 
 	class HGDIHDCCOKO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::QteCatchGhostSendNotify* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::QteCatchGhostSendNotify* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::QteCatchGhostSendNotify* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::QteCatchGhostSendNotify*))((::PBYTE)hIl2Cpp + HGDIHDCCOKO_CTOR_OFFSET))(this, a1, a2);

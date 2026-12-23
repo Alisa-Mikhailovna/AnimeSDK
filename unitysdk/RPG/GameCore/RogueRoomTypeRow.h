@@ -6,25 +6,25 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueRoomTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEROOMTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3FC10)
-#define RPG_GAMECORE_ROGUEROOMTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC3F360)
+#define RPG_GAMECORE_ROGUEROOMTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAE6DF0)
+#define RPG_GAMECORE_ROGUEROOMTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAE6540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueRoomTypeRow_TypeDefinitionIndex = 14871;
+	inline static constexpr unsigned int RogueRoomTypeRow_TypeDefinitionIndex = 15239;
 
 	class RogueRoomTypeRow : public ::System::Object
 	{
 	public:
 		::System::String* RoomIconEffect; // 0x10
 		::System::String* RogueRoomTypeIcon; // 0x18
-		::RPG::Client::TextID RoomTypeDescTextmapID2; // 0x20
-		::RPG::Client::TextID RogueRoomTypeTextmapID; // 0x30
-		::RPG::Client::TextID RoomTypeDescTextmapID; // 0x40
-		::System::Boolean IsSuper; // 0x50
-		::System::Boolean MapShowType; // 0x51
+		::System::UInt32 RogueRoomType; // 0x20
+		::System::Boolean MapShowType; // 0x24
+		::System::Boolean IsSuper; // 0x25
 		::System::Byte _padding0[0x2];
-		::System::UInt32 RogueRoomType; // 0x54
+		::RPG::Client::TextID RoomTypeDescTextmapID; // 0x28
+		::RPG::Client::TextID RogueRoomTypeTextmapID; // 0x38
+		::RPG::Client::TextID RoomTypeDescTextmapID2; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEROOMTYPEROW_CTOR_OFFSET))(this);

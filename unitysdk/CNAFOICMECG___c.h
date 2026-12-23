@@ -4,18 +4,18 @@
 class CNAFOICMECG;
 namespace System { class Object; }
 
-#define CNAFOICMECG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3FE2B0)
-#define CNAFOICMECG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3FE2F0)
-#define CNAFOICMECG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F3FE300)
+#define CNAFOICMECG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202CBB20)
+#define CNAFOICMECG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202CBB60)
+#define CNAFOICMECG___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x202CBB70)
 
-inline static constexpr unsigned int CNAFOICMECG___c_TypeDefinitionIndex = 28558;
+inline static constexpr unsigned int CNAFOICMECG___c_TypeDefinitionIndex = 29318;
 
 	class CNAFOICMECG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A130);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5D50);
 		}
 
 		static ::System::Void _cctor()

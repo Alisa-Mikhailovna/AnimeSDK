@@ -6,24 +6,24 @@ namespace RPG::GameCore { class PropDynamicResConfigItem; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define LLHOJONPAPM_FMHKLHAKMKO_OFFSET UNITYSDK_OFFSET(0xC00E5C0)
-#define LLHOJONPAPM_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xC00E290)
-#define LLHOJONPAPM_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xC00E490)
-#define LLHOJONPAPM_MLEGKIDDPAJ_OFFSET UNITYSDK_OFFSET(0xC00E4E0)
+#define LLHOJONPAPM_FMHKLHAKMKO_OFFSET UNITYSDK_OFFSET(0xC7773E0)
+#define LLHOJONPAPM_HCFINLKPIHL_OFFSET UNITYSDK_OFFSET(0xC7770F0)
+#define LLHOJONPAPM_IGBFHCJEHNK_OFFSET UNITYSDK_OFFSET(0xC7772B0)
+#define LLHOJONPAPM_MLEGKIDDPAJ_OFFSET UNITYSDK_OFFSET(0xC777300)
 
-inline static constexpr unsigned int LLHOJONPAPM_TypeDefinitionIndex = 75420;
+inline static constexpr unsigned int LLHOJONPAPM_TypeDefinitionIndex = 76654;
 
 	class LLHOJONPAPM : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::PropDynamicResConfigItem*>** StaticGet_NIHIACHKEDD()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::PropDynamicResConfigItem*>**)UnitySDK::FromName("", "LLHOJONPAPM")->GetStaticField(0x69390);
+			return (::System::Collections::Generic::Dictionary_2<::System::String*, ::RPG::GameCore::PropDynamicResConfigItem*>**)UnitySDK::FromName("", "LLHOJONPAPM")->GetStaticField(0x6E480);
 		}
 
 		static ::RPG::GameCore::PropDynamicResConfig** StaticGet_IGHAHBNLIJA()
 		{
-			return (::RPG::GameCore::PropDynamicResConfig**)UnitySDK::FromName("", "LLHOJONPAPM")->GetStaticField(0x69398);
+			return (::RPG::GameCore::PropDynamicResConfig**)UnitySDK::FromName("", "LLHOJONPAPM")->GetStaticField(0x6E488);
 		}
 
 		static ::System::Void HCFINLKPIHL()

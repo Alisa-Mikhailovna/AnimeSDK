@@ -4,18 +4,18 @@
 class DABIFJNADLI;
 namespace System { class Object; }
 
-#define DABIFJNADLI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F423070)
-#define DABIFJNADLI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4230A0)
-#define DABIFJNADLI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F4230B0)
+#define DABIFJNADLI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202F0A70)
+#define DABIFJNADLI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202F0AA0)
+#define DABIFJNADLI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x202F0AB0)
 
-inline static constexpr unsigned int DABIFJNADLI___c_TypeDefinitionIndex = 32944;
+inline static constexpr unsigned int DABIFJNADLI___c_TypeDefinitionIndex = 33702;
 
 	class DABIFJNADLI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1EC40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB070);
 		}
 
 		static ::System::Void _cctor()

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class JIPBOGKHKBE;
 
-#define DCGEODAEEKF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xEBA4180)
+#define DCGEODAEEKF_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xF862320)
 
-inline static constexpr unsigned int DCGEODAEEKF_TypeDefinitionIndex = 80841;
+inline static constexpr unsigned int DCGEODAEEKF_TypeDefinitionIndex = 82422;
 
 	class DCGEODAEEKF : public ::System::Object
 	{

@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class AetherDivideQuestTypeRow; }
 
-#define RPG_GAMECORE_AETHERDIVIDEQUESTTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5F8660)
-#define RPG_GAMECORE_AETHERDIVIDEQUESTTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E5F80E0)
+#define RPG_GAMECORE_AETHERDIVIDEQUESTTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F493140)
+#define RPG_GAMECORE_AETHERDIVIDEQUESTTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F492BC0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AetherDivideQuestTypeRow_TypeDefinitionIndex = 10948;
+	inline static constexpr unsigned int AetherDivideQuestTypeRow_TypeDefinitionIndex = 11240;
 
 	class AetherDivideQuestTypeRow : public ::System::Object
 	{

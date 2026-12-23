@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SummonMonsterUsage_TypeDefinitionIndex = 25110;
+	inline static constexpr unsigned int SummonMonsterUsage_TypeDefinitionIndex = 25767;
 
 	enum class SummonMonsterUsage : ::System::Int32
 	{

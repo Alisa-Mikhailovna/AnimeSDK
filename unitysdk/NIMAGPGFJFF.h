@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NIMAGPGFJFF_TypeDefinitionIndex = 62103;
+inline static constexpr unsigned int NIMAGPGFJFF_TypeDefinitionIndex = 63264;
 
 	class NIMAGPGFJFF
 	{

@@ -4,18 +4,18 @@
 class DLNANAEDDEE;
 namespace System { class Object; }
 
-#define DLNANAEDDEE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4C4ED0)
-#define DLNANAEDDEE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C4F00)
-#define DLNANAEDDEE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F4C4F10)
+#define DLNANAEDDEE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20393C70)
+#define DLNANAEDDEE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20393CA0)
+#define DLNANAEDDEE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20393CB0)
 
-inline static constexpr unsigned int DLNANAEDDEE___c_TypeDefinitionIndex = 34092;
+inline static constexpr unsigned int DLNANAEDDEE___c_TypeDefinitionIndex = 34850;
 
 	class DLNANAEDDEE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39B90);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x21820);
 		}
 
 		static ::System::Void _cctor()

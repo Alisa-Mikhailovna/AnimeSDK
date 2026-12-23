@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define KAFLLAALPMO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD79F00)
+#define KAFLLAALPMO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8AA870)
 
-inline static constexpr unsigned int KAFLLAALPMO_TypeDefinitionIndex = 43081;
+inline static constexpr unsigned int KAFLLAALPMO_TypeDefinitionIndex = 43729;
 
 	class KAFLLAALPMO : public ::System::Object
 	{

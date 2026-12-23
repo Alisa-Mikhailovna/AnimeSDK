@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BFHGEENHOLP_LuaObjectType_TypeDefinitionIndex = 71433;
+inline static constexpr unsigned int BFHGEENHOLP_LuaObjectType_TypeDefinitionIndex = 72639;
 
 	enum class BFHGEENHOLP_LuaObjectType : ::System::Int32
 	{

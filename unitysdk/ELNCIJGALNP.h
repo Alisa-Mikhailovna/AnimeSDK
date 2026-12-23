@@ -5,51 +5,51 @@ class COPMGEHDGNP;
 class HNJNCGPBEJB;
 class MNBCPGLOMIE;
 class OBJANKHLNGO;
-class PEKFHPMIPDD;
 namespace RPG::AvatarSystem { class IAvatar; }
 namespace RPG::Client::ActivityFinalityBattle::Level { class FinalityBattleMazeBuffItem; }
 namespace Sofa::Core { class SimpleCommand; }
+namespace Sofa::Core { template <typename T> class SimpleCommand_1; }
 namespace System { class Action; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ELNCIJGALNP_ADD_ONREFRESH_OFFSET UNITYSDK_OFFSET(0x16472FB0)
-#define ELNCIJGALNP_CDPLPLCHGJE_OFFSET UNITYSDK_OFFSET(0x16472F00)
-#define ELNCIJGALNP_CTOR_OFFSET UNITYSDK_OFFSET(0x16472C30)
-#define ELNCIJGALNP_DABLLOOBBGA_OFFSET UNITYSDK_OFFSET(0x16473090)
-#define ELNCIJGALNP_DDANNDHNEOI_OFFSET UNITYSDK_OFFSET(0x16473200)
-#define ELNCIJGALNP_EFPHPFCKCIH_OFFSET UNITYSDK_OFFSET(0x16472E70)
-#define ELNCIJGALNP_GET_AVATARFEVERDESC_OFFSET UNITYSDK_OFFSET(0x16473300)
-#define ELNCIJGALNP_GET_CLICKBUFF_OFFSET UNITYSDK_OFFSET(0x16472F90)
-#define ELNCIJGALNP_GET_CLICKCLOSE_OFFSET UNITYSDK_OFFSET(0x16472F70)
-#define ELNCIJGALNP_GET_CURRENTBUFF_OFFSET UNITYSDK_OFFSET(0x164731E0)
-#define ELNCIJGALNP_GET_LEADERAVATAR_OFFSET UNITYSDK_OFFSET(0x16473070)
-#define ELNCIJGALNP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16472D30)
-#define ELNCIJGALNP_MOBDJIMPDCF_OFFSET UNITYSDK_OFFSET(0x16473190)
-#define ELNCIJGALNP_REMOVE_ONREFRESH_OFFSET UNITYSDK_OFFSET(0x16473010)
-#define ELNCIJGALNP_SET_AVATARFEVERDESC_OFFSET UNITYSDK_OFFSET(0x16473310)
-#define ELNCIJGALNP_SET_CLICKBUFF_OFFSET UNITYSDK_OFFSET(0x16472FA0)
-#define ELNCIJGALNP_SET_CLICKCLOSE_OFFSET UNITYSDK_OFFSET(0x16472F80)
-#define ELNCIJGALNP_SET_CURRENTBUFF_OFFSET UNITYSDK_OFFSET(0x164731F0)
-#define ELNCIJGALNP_SET_LEADERAVATAR_OFFSET UNITYSDK_OFFSET(0x16473080)
+#define ELNCIJGALNP_ADD_ONREFRESH_OFFSET UNITYSDK_OFFSET(0x16F36A60)
+#define ELNCIJGALNP_CDPLPLCHGJE_OFFSET UNITYSDK_OFFSET(0x16F369B0)
+#define ELNCIJGALNP_CTOR_OFFSET UNITYSDK_OFFSET(0x16F366E0)
+#define ELNCIJGALNP_DABLLOOBBGA_OFFSET UNITYSDK_OFFSET(0x16F36B40)
+#define ELNCIJGALNP_DDANNDHNEOI_OFFSET UNITYSDK_OFFSET(0x16F36CB0)
+#define ELNCIJGALNP_EFPHPFCKCIH_OFFSET UNITYSDK_OFFSET(0x16F36920)
+#define ELNCIJGALNP_GET_AVATARFEVERDESC_OFFSET UNITYSDK_OFFSET(0x16F36DB0)
+#define ELNCIJGALNP_GET_CLICKBUFF_OFFSET UNITYSDK_OFFSET(0x16F36A40)
+#define ELNCIJGALNP_GET_CLICKCLOSE_OFFSET UNITYSDK_OFFSET(0x16F36A20)
+#define ELNCIJGALNP_GET_CURRENTBUFF_OFFSET UNITYSDK_OFFSET(0x16F36C90)
+#define ELNCIJGALNP_GET_LEADERAVATAR_OFFSET UNITYSDK_OFFSET(0x16F36B20)
+#define ELNCIJGALNP_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16F367E0)
+#define ELNCIJGALNP_MOBDJIMPDCF_OFFSET UNITYSDK_OFFSET(0x16F36C40)
+#define ELNCIJGALNP_REMOVE_ONREFRESH_OFFSET UNITYSDK_OFFSET(0x16F36AC0)
+#define ELNCIJGALNP_SET_AVATARFEVERDESC_OFFSET UNITYSDK_OFFSET(0x16F36DC0)
+#define ELNCIJGALNP_SET_CLICKBUFF_OFFSET UNITYSDK_OFFSET(0x16F36A50)
+#define ELNCIJGALNP_SET_CLICKCLOSE_OFFSET UNITYSDK_OFFSET(0x16F36A30)
+#define ELNCIJGALNP_SET_CURRENTBUFF_OFFSET UNITYSDK_OFFSET(0x16F36CA0)
+#define ELNCIJGALNP_SET_LEADERAVATAR_OFFSET UNITYSDK_OFFSET(0x16F36B30)
 
-inline static constexpr unsigned int ELNCIJGALNP_TypeDefinitionIndex = 84963;
+inline static constexpr unsigned int ELNCIJGALNP_TypeDefinitionIndex = 87635;
 
 	class ELNCIJGALNP : public ::RPG::Client::FateRin::BaseViewModel
 	{
 	public:
-		::Sofa::Core::SimpleCommand* _ClickClose_k__BackingField; // 0x20
-		::PEKFHPMIPDD* _ClickBuff_k__BackingField; // 0x28
-		::HNJNCGPBEJB* ADJNOFMEIKM; // 0x30
-		::System::Collections::Generic::List_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem*>* NKHCILGCGHE; // 0x38
-		::RPG::AvatarSystem::IAvatar* _LeaderAvatar_k__BackingField; // 0x40
-		::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem* _CurrentBuff_k__BackingField; // 0x48
-		::System::Action* OnRefresh; // 0x50
-		::COPMGEHDGNP* LBNAGLIGKIO; // 0x58
-		::OBJANKHLNGO* GJALMBBNNOF; // 0x60
-		::System::Collections::Generic::List_1<::RPG::AvatarSystem::IAvatar*>* GPALAPHKDIK; // 0x68
-		::System::String* _AvatarFeverDesc_k__BackingField; // 0x70
+		::COPMGEHDGNP* LBNAGLIGKIO; // 0x20
+		::System::String* _AvatarFeverDesc_k__BackingField; // 0x28
+		::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem* _CurrentBuff_k__BackingField; // 0x30
+		::RPG::AvatarSystem::IAvatar* _LeaderAvatar_k__BackingField; // 0x38
+		::Sofa::Core::SimpleCommand* _ClickClose_k__BackingField; // 0x40
+		::System::Collections::Generic::List_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem*>* NKHCILGCGHE; // 0x48
+		::OBJANKHLNGO* GJALMBBNNOF; // 0x50
+		::Sofa::Core::SimpleCommand_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem*>* _ClickBuff_k__BackingField; // 0x58
+		::System::Collections::Generic::List_1<::RPG::AvatarSystem::IAvatar*>* GPALAPHKDIK; // 0x60
+		::System::Action* OnRefresh; // 0x68
+		::HNJNCGPBEJB* ADJNOFMEIKM; // 0x70
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ELNCIJGALNP_CTOR_OFFSET))(this);
@@ -80,14 +80,14 @@ inline static constexpr unsigned int ELNCIJGALNP_TypeDefinitionIndex = 84963;
 			return ((::System::Void(*)(::PVOID, ::Sofa::Core::SimpleCommand*))((::PBYTE)hIl2Cpp + ELNCIJGALNP_SET_CLICKCLOSE_OFFSET))(this, a1);
 		}
 
-		::PEKFHPMIPDD* get_ClickBuff()
+		::Sofa::Core::SimpleCommand_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem*>* get_ClickBuff()
 		{
-			return ((::PEKFHPMIPDD*(*)(::PVOID))((::PBYTE)hIl2Cpp + ELNCIJGALNP_GET_CLICKBUFF_OFFSET))(this);
+			return ((::Sofa::Core::SimpleCommand_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem*>*(*)(::PVOID))((::PBYTE)hIl2Cpp + ELNCIJGALNP_GET_CLICKBUFF_OFFSET))(this);
 		}
 
-		::System::Void set_ClickBuff(::PEKFHPMIPDD* a1)
+		::System::Void set_ClickBuff(::Sofa::Core::SimpleCommand_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem*>* a1)
 		{
-			return ((::System::Void(*)(::PVOID, ::PEKFHPMIPDD*))((::PBYTE)hIl2Cpp + ELNCIJGALNP_SET_CLICKBUFF_OFFSET))(this, a1);
+			return ((::System::Void(*)(::PVOID, ::Sofa::Core::SimpleCommand_1<::RPG::Client::ActivityFinalityBattle::Level::FinalityBattleMazeBuffItem*>*))((::PBYTE)hIl2Cpp + ELNCIJGALNP_SET_CLICKBUFF_OFFSET))(this, a1);
 		}
 
 		::System::Void add_OnRefresh(::System::Action* a1)

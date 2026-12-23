@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerEffectList; }
 
-#define BBFMBHHONDO_CTOR_OFFSET UNITYSDK_OFFSET(0x16D0B920)
-#define BBFMBHHONDO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16D0B930)
-#define BBFMBHHONDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D0B970)
-#define BBFMBHHONDO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x16D0C090)
-#define BBFMBHHONDO_TICK_OFFSET UNITYSDK_OFFSET(0x16D0C0E0)
+#define BBFMBHHONDO_CTOR_OFFSET UNITYSDK_OFFSET(0x17969200)
+#define BBFMBHHONDO_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17969210)
+#define BBFMBHHONDO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17969250)
+#define BBFMBHHONDO_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x17969970)
+#define BBFMBHHONDO_TICK_OFFSET UNITYSDK_OFFSET(0x179699C0)
 
-inline static constexpr unsigned int BBFMBHHONDO_TypeDefinitionIndex = 56932;
+inline static constexpr unsigned int BBFMBHHONDO_TypeDefinitionIndex = 58061;
 
 	class BBFMBHHONDO : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TriggerEffectList* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::TriggerEffectList* OFKGLJOAMLD; // 0x20
 		::System::Boolean LEIGKHEMCGE; // 0x28
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerEffectList* a2)
 		{

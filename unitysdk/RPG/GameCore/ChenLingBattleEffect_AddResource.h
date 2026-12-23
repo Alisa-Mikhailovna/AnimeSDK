@@ -6,13 +6,13 @@ namespace RPG::GameCore { class BaseChenLingBattleResource; }
 namespace RPG::GameCore { class BaseChenLingBattleValueGetter; }
 namespace RPG::GameCore { class ChenLingBattleEffect_AddResource; }
 
-#define RPG_GAMECORE_CHENLINGBATTLEEFFECT_ADDRESOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E794B00)
-#define RPG_GAMECORE_CHENLINGBATTLEEFFECT_ADDRESOURCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E794B10)
-#define RPG_GAMECORE_CHENLINGBATTLEEFFECT_ADDRESOURCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E794AB0)
+#define RPG_GAMECORE_CHENLINGBATTLEEFFECT_ADDRESOURCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F643750)
+#define RPG_GAMECORE_CHENLINGBATTLEEFFECT_ADDRESOURCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F643760)
+#define RPG_GAMECORE_CHENLINGBATTLEEFFECT_ADDRESOURCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F643700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingBattleEffect_AddResource_TypeDefinitionIndex = 15952;
+	inline static constexpr unsigned int ChenLingBattleEffect_AddResource_TypeDefinitionIndex = 16322;
 
 	class ChenLingBattleEffect_AddResource : public ::RPG::GameCore::BaseChenLingBattleEffect
 	{

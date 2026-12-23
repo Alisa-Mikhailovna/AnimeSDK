@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AnimationNotifyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ANIMATIONNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E614750)
-#define RPG_GAMECORE_ANIMATIONNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E614500)
+#define RPG_GAMECORE_ANIMATIONNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4AF180)
+#define RPG_GAMECORE_ANIMATIONNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F4AEF30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnimationNotifyConfig_TypeDefinitionIndex = 17124;
+	inline static constexpr unsigned int AnimationNotifyConfig_TypeDefinitionIndex = 17739;
 
 	class AnimationNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

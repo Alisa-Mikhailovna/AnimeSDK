@@ -7,7 +7,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ContactConstraint_TypeDefinitionIndex = 37547;
+	inline static constexpr unsigned int B2ContactConstraint_TypeDefinitionIndex = 38207;
 
 	struct alignas(8) B2ContactConstraint
 	{

@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class APGJODNAGHB;
 
-#define HEFPOJBKFFF_CTOR_OFFSET UNITYSDK_OFFSET(0x16B93CC0)
-#define HEFPOJBKFFF_EKMPMMLBNEL_OFFSET UNITYSDK_OFFSET(0x16B93D10)
+#define HEFPOJBKFFF_CTOR_OFFSET UNITYSDK_OFFSET(0x177027B0)
+#define HEFPOJBKFFF_EKMPMMLBNEL_OFFSET UNITYSDK_OFFSET(0x17702800)
 
-inline static constexpr unsigned int HEFPOJBKFFF_TypeDefinitionIndex = 63976;
+inline static constexpr unsigned int HEFPOJBKFFF_TypeDefinitionIndex = 65153;
 
 	class HEFPOJBKFFF : public ::System::Object
 	{

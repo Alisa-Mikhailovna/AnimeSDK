@@ -4,16 +4,16 @@
 class FNLLJDGBMIH;
 class GAHPNAEGACM;
 
-#define FNLLJDGBMIH___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x167F1F70)
-#define FNLLJDGBMIH___C__DISPLAYCLASS6_0__ONDETAILCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x167F22F0)
+#define FNLLJDGBMIH___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0x172EAC20)
+#define FNLLJDGBMIH___C__DISPLAYCLASS6_0__ONDETAILCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0x172EAFA0)
 
-inline static constexpr unsigned int FNLLJDGBMIH___c__DisplayClass6_0_TypeDefinitionIndex = 73237;
+inline static constexpr unsigned int FNLLJDGBMIH___c__DisplayClass6_0_TypeDefinitionIndex = 74448;
 
 	class FNLLJDGBMIH___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::FNLLJDGBMIH* __4__this; // 0x10
-		::GAHPNAEGACM* detail; // 0x18
+		::GAHPNAEGACM* detail; // 0x10
+		::FNLLJDGBMIH* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FNLLJDGBMIH___C__DISPLAYCLASS6_0_CTOR_OFFSET))(this);

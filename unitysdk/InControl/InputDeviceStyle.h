@@ -3,7 +3,7 @@
 
 namespace InControl
 {
-	inline static constexpr unsigned int InputDeviceStyle_TypeDefinitionIndex = 41821;
+	inline static constexpr unsigned int InputDeviceStyle_TypeDefinitionIndex = 42479;
 
 	enum class InputDeviceStyle : ::System::Int32
 	{

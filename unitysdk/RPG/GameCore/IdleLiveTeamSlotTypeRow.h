@@ -7,19 +7,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class IdleLiveTeamSlotTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IDLELIVETEAMSLOTTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9949D0)
-#define RPG_GAMECORE_IDLELIVETEAMSLOTTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9947F0)
+#define RPG_GAMECORE_IDLELIVETEAMSLOTTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86E390)
+#define RPG_GAMECORE_IDLELIVETEAMSLOTTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86E1B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int IdleLiveTeamSlotTypeRow_TypeDefinitionIndex = 11781;
+	inline static constexpr unsigned int IdleLiveTeamSlotTypeRow_TypeDefinitionIndex = 12144;
 
 	class IdleLiveTeamSlotTypeRow : public ::System::Object
 	{
 	public:
 		::System::String* ImagePath; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::RPG::GameCore::ILBattleCharacterLocation Type; // 0x28
+		::RPG::GameCore::ILBattleCharacterLocation Type; // 0x18
+		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID Name; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_IDLELIVETEAMSLOTTYPEROW_CTOR_OFFSET))(this);

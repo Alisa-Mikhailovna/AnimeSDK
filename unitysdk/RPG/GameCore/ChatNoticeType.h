@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChatNoticeType_TypeDefinitionIndex = 13072;
+	inline static constexpr unsigned int ChatNoticeType_TypeDefinitionIndex = 13438;
 
 	enum class ChatNoticeType : ::System::Int32
 	{

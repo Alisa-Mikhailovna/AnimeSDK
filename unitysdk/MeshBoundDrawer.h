@@ -5,11 +5,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Renderer; }
 
-#define MESHBOUNDDRAWER_CTOR_OFFSET UNITYSDK_OFFSET(0xC30AA80)
-#define MESHBOUNDDRAWER_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0xC30A840)
-#define MESHBOUNDDRAWER_START_OFFSET UNITYSDK_OFFSET(0xC30A5A0)
+#define MESHBOUNDDRAWER_CTOR_OFFSET UNITYSDK_OFFSET(0xCAA9220)
+#define MESHBOUNDDRAWER_ONDRAWGIZMOSSELECTED_OFFSET UNITYSDK_OFFSET(0xCAA8FE0)
+#define MESHBOUNDDRAWER_START_OFFSET UNITYSDK_OFFSET(0xCAA8D40)
 
-inline static constexpr unsigned int MeshBoundDrawer_TypeDefinitionIndex = 48316;
+inline static constexpr unsigned int MeshBoundDrawer_TypeDefinitionIndex = 49162;
 
 	class MeshBoundDrawer : public ::UnityEngine::MonoBehaviour
 	{

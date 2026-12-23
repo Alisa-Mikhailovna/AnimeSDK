@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PauseEntityFollowAttach; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ELPLMEGAJKA_CTOR_OFFSET UNITYSDK_OFFSET(0x16473B10)
-#define ELPLMEGAJKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16473B40)
+#define ELPLMEGAJKA_CTOR_OFFSET UNITYSDK_OFFSET(0x16F375D0)
+#define ELPLMEGAJKA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F37600)
 
-inline static constexpr unsigned int ELPLMEGAJKA_TypeDefinitionIndex = 56438;
+inline static constexpr unsigned int ELPLMEGAJKA_TypeDefinitionIndex = 57567;
 
 	class ELPLMEGAJKA
 	{

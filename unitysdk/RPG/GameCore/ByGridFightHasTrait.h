@@ -1,5 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/GridFightTraitSourceMask.h"
 #include "unitysdk/RPG/GameCore/PredicateConfig.h"
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ByGridFightHasTrait; }
@@ -7,15 +8,15 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace SimpleJSON { class JSONNode; }
 
-#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E706810)
-#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1E706AC0)
-#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1E706A80)
-#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E706820)
-#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7067D0)
+#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5B52B0)
+#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1F5B55F0)
+#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1F5B55B0)
+#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F5B52D0)
+#define RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F5B5270)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ByGridFightHasTrait_TypeDefinitionIndex = 22932;
+	inline static constexpr unsigned int ByGridFightHasTrait_TypeDefinitionIndex = 23580;
 
 	class ByGridFightHasTrait : public ::RPG::GameCore::PredicateConfig
 	{
@@ -24,6 +25,8 @@ namespace RPG::GameCore
 		::RPG::GameCore::DynamicString* TeamTrait; // 0x28
 		::System::Boolean IncludeOtherEffect; // 0x30
 		::System::Boolean IncludeInactiveTrait; // 0x31
+		::System::Byte _padding0[0x2];
+		::RPG::GameCore::GridFightTraitSourceMask TraitSourceMask; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BYGRIDFIGHTHASTRAIT_CTOR_OFFSET))(this);

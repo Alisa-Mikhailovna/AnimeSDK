@@ -5,10 +5,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 class BJIACBNKCCJ;
 
-#define ACFJLOONPMA_GFCMFODMAPF_OFFSET UNITYSDK_OFFSET(0xB7836A0)
-#define ACFJLOONPMA_PLJCOHFLCKA_OFFSET UNITYSDK_OFFSET(0xB783A60)
+#define ACFJLOONPMA_GFCMFODMAPF_OFFSET UNITYSDK_OFFSET(0xBACDF10)
+#define ACFJLOONPMA_PLJCOHFLCKA_OFFSET UNITYSDK_OFFSET(0xBACE2D0)
 
-inline static constexpr unsigned int ACFJLOONPMA_TypeDefinitionIndex = 78252;
+inline static constexpr unsigned int ACFJLOONPMA_TypeDefinitionIndex = 79497;
 
 	class ACFJLOONPMA : public ::System::Object
 	{

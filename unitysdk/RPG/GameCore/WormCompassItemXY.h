@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class WormCompassItemXY; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_WORMCOMPASSITEMXY_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEC0840)
-#define RPG_GAMECORE_WORMCOMPASSITEMXY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEC0680)
+#define RPG_GAMECORE_WORMCOMPASSITEMXY_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD6A7F0)
+#define RPG_GAMECORE_WORMCOMPASSITEMXY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD6A630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int WormCompassItemXY_TypeDefinitionIndex = 22571;
+	inline static constexpr unsigned int WormCompassItemXY_TypeDefinitionIndex = 23218;
 
 	class WormCompassItemXY : public ::RPG::GameCore::JsonConfig
 	{

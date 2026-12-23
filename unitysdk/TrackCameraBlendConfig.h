@@ -5,11 +5,11 @@
 namespace Cinemachine { class CinemachineBrain; }
 namespace UnityEngine { class AnimationCurve; }
 
-#define TRACKCAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF4F7B50)
-#define TRACKCAMERABLENDCONFIG_GIIEFOFHKDE_OFFSET UNITYSDK_OFFSET(0xF4F79B0)
-#define TRACKCAMERABLENDCONFIG_IMCECPDAODJ_OFFSET UNITYSDK_OFFSET(0xF4F7A00)
+#define TRACKCAMERABLENDCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFECF520)
+#define TRACKCAMERABLENDCONFIG_GIIEFOFHKDE_OFFSET UNITYSDK_OFFSET(0xFECF380)
+#define TRACKCAMERABLENDCONFIG_IMCECPDAODJ_OFFSET UNITYSDK_OFFSET(0xFECF3D0)
 
-inline static constexpr unsigned int TrackCameraBlendConfig_TypeDefinitionIndex = 48311;
+inline static constexpr unsigned int TrackCameraBlendConfig_TypeDefinitionIndex = 49157;
 
 	class TrackCameraBlendConfig : public ::System::Object
 	{

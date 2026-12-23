@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IActivityPanelReportable_TypeDefinitionIndex = 63118;
+	inline static constexpr unsigned int IActivityPanelReportable_TypeDefinitionIndex = 64296;
 
 	class IActivityPanelReportable
 	{

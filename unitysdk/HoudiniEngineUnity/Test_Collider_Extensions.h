@@ -5,13 +5,13 @@ namespace HoudiniEngineUnity { class Test_Collider; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Collider; }
 
-#define HOUDINIENGINEUNITY_TEST_COLLIDER_EXTENSIONS_TOTESTOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1CB396F0)
-#define HOUDINIENGINEUNITY_TEST_COLLIDER_EXTENSIONS_TOTESTOBJECT_2_OFFSET UNITYSDK_OFFSET(0x1CB39810)
-#define HOUDINIENGINEUNITY_TEST_COLLIDER_EXTENSIONS_TOTESTOBJECT_OFFSET UNITYSDK_OFFSET(0x1CB396B0)
+#define HOUDINIENGINEUNITY_TEST_COLLIDER_EXTENSIONS_TOTESTOBJECT_1_OFFSET UNITYSDK_OFFSET(0x1D954D20)
+#define HOUDINIENGINEUNITY_TEST_COLLIDER_EXTENSIONS_TOTESTOBJECT_2_OFFSET UNITYSDK_OFFSET(0x1D954E40)
+#define HOUDINIENGINEUNITY_TEST_COLLIDER_EXTENSIONS_TOTESTOBJECT_OFFSET UNITYSDK_OFFSET(0x1D954CE0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_Collider_Extensions_TypeDefinitionIndex = 41695;
+	inline static constexpr unsigned int Test_Collider_Extensions_TypeDefinitionIndex = 42353;
 
 	class Test_Collider_Extensions : public ::System::Object
 	{

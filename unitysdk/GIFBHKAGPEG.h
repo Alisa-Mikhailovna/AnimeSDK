@@ -6,18 +6,18 @@ class GIFBHKAGPEG;
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define GIFBHKAGPEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E02A7B0)
-#define GIFBHKAGPEG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E02A7C0)
-#define GIFBHKAGPEG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E02A780)
+#define GIFBHKAGPEG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EEAC400)
+#define GIFBHKAGPEG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EEAC410)
+#define GIFBHKAGPEG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EEAC3D0)
 
-inline static constexpr unsigned int GIFBHKAGPEG_TypeDefinitionIndex = 23264;
+inline static constexpr unsigned int GIFBHKAGPEG_TypeDefinitionIndex = 23912;
 
 	class GIFBHKAGPEG : public ::RPG::GameCore::TaskConfig
 	{
 	public:
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x18
-		::System::String* CIDCEJCGOGB; // 0x20
-		::System::String* JOPHFALPMEH; // 0x28
+		::System::String* JOPHFALPMEH; // 0x20
+		::System::String* CIDCEJCGOGB; // 0x28
 		::System::Boolean NMMJBGFDNAI; // 0x30
 		::System::Void _ctor()
 		{

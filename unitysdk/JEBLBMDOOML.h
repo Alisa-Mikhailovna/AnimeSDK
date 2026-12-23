@@ -8,24 +8,24 @@ class FCOEMCEDLNL;
 class JEBLBMDOOML;
 namespace System { class String; }
 
-#define JEBLBMDOOML_CTOR_OFFSET UNITYSDK_OFFSET(0x1E207BA0)
-#define JEBLBMDOOML_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E207750)
+#define JEBLBMDOOML_CTOR_OFFSET UNITYSDK_OFFSET(0x1F095C80)
+#define JEBLBMDOOML_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F095830)
 
-inline static constexpr unsigned int JEBLBMDOOML_TypeDefinitionIndex = 15219;
+inline static constexpr unsigned int JEBLBMDOOML_TypeDefinitionIndex = 15587;
 
 	class JEBLBMDOOML : public ::System::Object
 	{
 	public:
-		::System::String* OLOIFNNLKJP; // 0x10
-		::Il2CppArray<::System::UInt32>* NIKKAPEIDJO; // 0x18
+		::Il2CppArray<::System::UInt32>* NIKKAPEIDJO; // 0x10
+		::System::String* OLOIFNNLKJP; // 0x18
 		::Il2CppArray<::RPG::GameCore::FixPoint>* PBLPLDJKPEI; // 0x20
-		::System::Boolean HILFNIOLPHN; // 0x28
+		::System::UInt32 FMDMDDCBPAM; // 0x28
+		::RPG::GameCore::RogueTournPersonaStyleGiftRarityType PMIEAEGJNMJ; // 0x2C
+		::System::UInt32 KGOEAGHJFKD; // 0x30
+		::System::Boolean HILFNIOLPHN; // 0x34
 		::System::Byte _padding0[0x3];
-		::System::UInt32 FMDMDDCBPAM; // 0x2C
-		::RPG::Client::TextID NMAHGFAPENI; // 0x30
-		::RPG::GameCore::RogueTournPersonaStyleGiftRarityType PMIEAEGJNMJ; // 0x40
-		::System::UInt32 KGOEAGHJFKD; // 0x44
-		::RPG::Client::TextID DEGHFCJNECP; // 0x48
+		::RPG::Client::TextID DEGHFCJNECP; // 0x38
+		::RPG::Client::TextID NMAHGFAPENI; // 0x48
 		::RPG::Client::TextID MJOOFPBABEA; // 0x58
 		::System::Void _ctor()
 		{

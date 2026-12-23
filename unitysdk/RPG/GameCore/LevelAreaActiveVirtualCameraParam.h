@@ -3,20 +3,21 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class LevelEntityVCameraConfig; }
 
-#define RPG_GAMECORE_LEVELAREAACTIVEVIRTUALCAMERAPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF1DDB70)
-#define RPG_GAMECORE_LEVELAREAACTIVEVIRTUALCAMERAPARAM_RESET_OFFSET UNITYSDK_OFFSET(0xF1DDB20)
+#define RPG_GAMECORE_LEVELAREAACTIVEVIRTUALCAMERAPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFBA4C10)
+#define RPG_GAMECORE_LEVELAREAACTIVEVIRTUALCAMERAPARAM_RESET_OFFSET UNITYSDK_OFFSET(0xFBA4BB0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelAreaActiveVirtualCameraParam_TypeDefinitionIndex = 59076;
+	inline static constexpr unsigned int LevelAreaActiveVirtualCameraParam_TypeDefinitionIndex = 60208;
 
 	class LevelAreaActiveVirtualCameraParam : public ::System::Object
 	{
 	public:
 		::RPG::GameCore::LevelEntityVCameraConfig* LevelEntityVCameraConfig; // 0x10
-		::System::Single OrthographicSize; // 0x18
-		::System::Boolean LookAtLocalPlayer; // 0x1C
-		::System::Boolean KeepVCamNearClipPlane; // 0x1D
+		::System::Boolean KeepVCamNearClipPlane; // 0x18
+		::System::Boolean LookAtLocalPlayer; // 0x19
+		::System::Byte _padding0[0x2];
+		::System::Single OrthographicSize; // 0x1C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELAREAACTIVEVIRTUALCAMERAPARAM_CTOR_OFFSET))(this);

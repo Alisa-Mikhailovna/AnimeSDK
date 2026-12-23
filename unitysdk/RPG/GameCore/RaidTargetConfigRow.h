@@ -9,30 +9,30 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RaidTargetConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RAIDTARGETCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB83660)
-#define RPG_GAMECORE_RAIDTARGETCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB82CA0)
+#define RPG_GAMECORE_RAIDTARGETCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA5B4D0)
+#define RPG_GAMECORE_RAIDTARGETCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA5AAD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RaidTargetConfigRow_TypeDefinitionIndex = 14752;
+	inline static constexpr unsigned int RaidTargetConfigRow_TypeDefinitionIndex = 15120;
 
 	class RaidTargetConfigRow : public ::System::Object
 	{
 	public:
-		::System::String* AbilityName; // 0x10
-		::Il2CppArray<::System::UInt32>* HintStep; // 0x18
-		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x20
-		::RPG::Client::TextID TargetNameSimple; // 0x28
-		::RPG::Client::TextID TargetName; // 0x38
-		::RPG::GameCore::ParamType ParamType; // 0x48
-		::System::Boolean IsInBattle; // 0x4C
+		::Il2CppArray<::System::UInt32>* HintStep; // 0x10
+		::Il2CppArray<::RPG::GameCore::FixPoint>* ParamList; // 0x18
+		::System::String* AbilityName; // 0x20
+		::System::UInt32 IsShowProgress; // 0x28
+		::System::UInt32 RewardID; // 0x2C
+		::RPG::Client::TextID TargetNameSimple; // 0x30
+		::System::UInt32 ID; // 0x40
+		::System::UInt32 TargetParam1; // 0x44
+		::RPG::GameCore::RaidTargetType TargetType; // 0x48
+		::System::UInt32 TargetParam2; // 0x4C
+		::System::Boolean IsInBattle; // 0x50
 		::System::Byte _padding0[0x3];
-		::RPG::GameCore::RaidTargetType TargetType; // 0x50
-		::System::UInt32 TargetParam1; // 0x54
-		::System::UInt32 RewardID; // 0x58
-		::System::UInt32 IsShowProgress; // 0x5C
-		::System::UInt32 TargetParam2; // 0x60
-		::System::UInt32 ID; // 0x64
+		::RPG::GameCore::ParamType ParamType; // 0x54
+		::RPG::Client::TextID TargetName; // 0x58
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_RAIDTARGETCONFIGROW_CTOR_OFFSET))(this);

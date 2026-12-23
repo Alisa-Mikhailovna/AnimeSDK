@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GuideRogueType_TypeDefinitionIndex = 13462;
+	inline static constexpr unsigned int GuideRogueType_TypeDefinitionIndex = 13828;
 
 	enum class GuideRogueType : ::System::Int32
 	{

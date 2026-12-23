@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameTargetMemoryType_TypeDefinitionIndex = 25023;
+	inline static constexpr unsigned int LittleGameTargetMemoryType_TypeDefinitionIndex = 25678;
 
 	enum class LittleGameTargetMemoryType : ::System::Int32
 	{

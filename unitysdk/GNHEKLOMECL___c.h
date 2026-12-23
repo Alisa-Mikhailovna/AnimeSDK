@@ -4,18 +4,18 @@
 class GNHEKLOMECL;
 namespace System { class Object; }
 
-#define GNHEKLOMECL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7F0EB0)
-#define GNHEKLOMECL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7F0EF0)
-#define GNHEKLOMECL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F7F0F00)
+#define GNHEKLOMECL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206C19F0)
+#define GNHEKLOMECL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206C1A30)
+#define GNHEKLOMECL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x206C1A40)
 
-inline static constexpr unsigned int GNHEKLOMECL___c_TypeDefinitionIndex = 35679;
+inline static constexpr unsigned int GNHEKLOMECL___c_TypeDefinitionIndex = 36437;
 
 	class GNHEKLOMECL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1A290);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5950);
 		}
 
 		static ::System::Void _cctor()

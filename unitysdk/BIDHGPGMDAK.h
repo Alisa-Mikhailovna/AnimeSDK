@@ -6,18 +6,18 @@ class CFIHNPKOEMD;
 class LCJIAMCDDFL;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define BIDHGPGMDAK_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xBE355C0)
-#define BIDHGPGMDAK_CTOR_OFFSET UNITYSDK_OFFSET(0xBE35710)
-#define BIDHGPGMDAK_GET_FACTORY_OFFSET UNITYSDK_OFFSET(0xBE355A0)
-#define BIDHGPGMDAK_SET_FACTORY_OFFSET UNITYSDK_OFFSET(0xBE355B0)
+#define BIDHGPGMDAK_ACMKLFOMPFC_OFFSET UNITYSDK_OFFSET(0xC54C640)
+#define BIDHGPGMDAK_CTOR_OFFSET UNITYSDK_OFFSET(0xC54C790)
+#define BIDHGPGMDAK_GET_FACTORY_OFFSET UNITYSDK_OFFSET(0xC54C620)
+#define BIDHGPGMDAK_SET_FACTORY_OFFSET UNITYSDK_OFFSET(0xC54C630)
 
-inline static constexpr unsigned int BIDHGPGMDAK_TypeDefinitionIndex = 64181;
+inline static constexpr unsigned int BIDHGPGMDAK_TypeDefinitionIndex = 65359;
 
 	class BIDHGPGMDAK : public ::System::Object
 	{
 	public:
-		::CFIHNPKOEMD* _Factory_k__BackingField; // 0x10
-		::System::Collections::Generic::Dictionary_2<::AKNEHPCANEM, ::LCJIAMCDDFL*>* BKJPPNCGPOD; // 0x18
+		::System::Collections::Generic::Dictionary_2<::AKNEHPCANEM, ::LCJIAMCDDFL*>* BKJPPNCGPOD; // 0x10
+		::CFIHNPKOEMD* _Factory_k__BackingField; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BIDHGPGMDAK_CTOR_OFFSET))(this);

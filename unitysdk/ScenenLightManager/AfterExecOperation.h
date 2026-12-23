@@ -3,7 +3,7 @@
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int AfterExecOperation_TypeDefinitionIndex = 50195;
+	inline static constexpr unsigned int AfterExecOperation_TypeDefinitionIndex = 51052;
 
 	enum class AfterExecOperation : ::System::Int32
 	{

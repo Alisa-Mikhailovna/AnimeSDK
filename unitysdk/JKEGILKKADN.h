@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-inline static constexpr unsigned int JKEGILKKADN_TypeDefinitionIndex = 50101;
+inline static constexpr unsigned int JKEGILKKADN_TypeDefinitionIndex = 50964;
 
 	struct alignas(4) JKEGILKKADN
 	{

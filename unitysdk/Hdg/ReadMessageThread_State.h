@@ -3,7 +3,7 @@
 
 namespace Hdg
 {
-	inline static constexpr unsigned int ReadMessageThread_State_TypeDefinitionIndex = 47966;
+	inline static constexpr unsigned int ReadMessageThread_State_TypeDefinitionIndex = 48812;
 
 	enum class ReadMessageThread_State : ::System::Int32
 	{

@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class SaveCharacterState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MFICEJJNHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1B1010)
-#define MFICEJJNHIG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC1B1020)
-#define MFICEJJNHIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1B1060)
-#define MFICEJJNHIG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC1B12D0)
-#define MFICEJJNHIG_TICK_OFFSET UNITYSDK_OFFSET(0xC1B1320)
+#define MFICEJJNHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC933B30)
+#define MFICEJJNHIG_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC933B40)
+#define MFICEJJNHIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC933B80)
+#define MFICEJJNHIG_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC933DF0)
+#define MFICEJJNHIG_TICK_OFFSET UNITYSDK_OFFSET(0xC933E40)
 
-inline static constexpr unsigned int MFICEJJNHIG_TypeDefinitionIndex = 56511;
+inline static constexpr unsigned int MFICEJJNHIG_TypeDefinitionIndex = 57640;
 
 	class MFICEJJNHIG : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SaveCharacterState* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SaveCharacterState* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SaveCharacterState* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SaveCharacterState*))((::PBYTE)hIl2Cpp + MFICEJJNHIG_CTOR_OFFSET))(this, a1, a2);

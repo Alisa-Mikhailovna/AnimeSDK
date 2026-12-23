@@ -4,18 +4,18 @@
 class GEIELBEBJCK;
 namespace System { class Object; }
 
-#define GEIELBEBJCK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F748120)
-#define GEIELBEBJCK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F748160)
-#define GEIELBEBJCK___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F748170)
+#define GEIELBEBJCK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20618E90)
+#define GEIELBEBJCK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20618ED0)
+#define GEIELBEBJCK___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20618EE0)
 
-inline static constexpr unsigned int GEIELBEBJCK___c_TypeDefinitionIndex = 32882;
+inline static constexpr unsigned int GEIELBEBJCK___c_TypeDefinitionIndex = 33640;
 
 	class GEIELBEBJCK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58F50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x680D0);
 		}
 
 		static ::System::Void _cctor()

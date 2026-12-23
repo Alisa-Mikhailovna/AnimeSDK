@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapAdjoinEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AEKLHLOHCAD_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B2A60)
-#define AEKLHLOHCAD_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xD5B2A80)
+#define AEKLHLOHCAD_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8CED0)
+#define AEKLHLOHCAD_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xDA8CEF0)
 
-inline static constexpr unsigned int AEKLHLOHCAD_TypeDefinitionIndex = 60385;
+inline static constexpr unsigned int AEKLHLOHCAD_TypeDefinitionIndex = 61521;
 
 	class AEKLHLOHCAD
 	{

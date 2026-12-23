@@ -6,11 +6,11 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define JPKDLLGICEL_CMBBOCIANPD_OFFSET UNITYSDK_OFFSET(0xBAF0BD0)
-#define JPKDLLGICEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBAF0BA0)
-#define JPKDLLGICEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAF1220)
+#define JPKDLLGICEL_CMBBOCIANPD_OFFSET UNITYSDK_OFFSET(0xC1E2CD0)
+#define JPKDLLGICEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC1E2CA0)
+#define JPKDLLGICEL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1E3320)
 
-inline static constexpr unsigned int JPKDLLGICEL_TypeDefinitionIndex = 53575;
+inline static constexpr unsigned int JPKDLLGICEL_TypeDefinitionIndex = 54688;
 
 	class JPKDLLGICEL
 	{

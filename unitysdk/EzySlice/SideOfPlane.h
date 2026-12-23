@@ -3,7 +3,7 @@
 
 namespace EzySlice
 {
-	inline static constexpr unsigned int SideOfPlane_TypeDefinitionIndex = 48025;
+	inline static constexpr unsigned int SideOfPlane_TypeDefinitionIndex = 48871;
 
 	enum class SideOfPlane : ::System::Int32
 	{

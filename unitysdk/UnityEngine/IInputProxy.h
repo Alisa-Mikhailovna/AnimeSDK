@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int IInputProxy_TypeDefinitionIndex = 6698;
+	inline static constexpr unsigned int IInputProxy_TypeDefinitionIndex = 6711;
 
 	class IInputProxy
 	{

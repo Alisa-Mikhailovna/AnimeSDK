@@ -8,13 +8,13 @@ namespace RPG::GameCore { class SkillDataPropertyModifyItem; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYNAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAB40E0)
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYNAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EAB4120)
-#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYNAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAB4080)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYNAME_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95E690)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYNAME_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F95E6D0)
+#define RPG_GAMECORE_MODIFYSKILLPROPERTYBYNAME_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F95E630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifySkillPropertyByName_TypeDefinitionIndex = 24002;
+	inline static constexpr unsigned int ModifySkillPropertyByName_TypeDefinitionIndex = 24652;
 
 	class ModifySkillPropertyByName : public ::RPG::GameCore::TaskConfig
 	{

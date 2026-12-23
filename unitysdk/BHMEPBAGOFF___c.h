@@ -4,18 +4,18 @@
 class BHMEPBAGOFF;
 namespace System { class Object; }
 
-#define BHMEPBAGOFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F009BC0)
-#define BHMEPBAGOFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F009C00)
-#define BHMEPBAGOFF___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F009C10)
+#define BHMEPBAGOFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FEB2E00)
+#define BHMEPBAGOFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FEB2E40)
+#define BHMEPBAGOFF___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1FEB2E50)
 
-inline static constexpr unsigned int BHMEPBAGOFF___c_TypeDefinitionIndex = 29367;
+inline static constexpr unsigned int BHMEPBAGOFF___c_TypeDefinitionIndex = 30127;
 
 	class BHMEPBAGOFF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x48E30);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41250);
 		}
 
 		static ::System::Void _cctor()

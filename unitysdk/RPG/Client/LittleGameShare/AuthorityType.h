@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int AuthorityType_TypeDefinitionIndex = 37812;
+	inline static constexpr unsigned int AuthorityType_TypeDefinitionIndex = 38472;
 
 	enum class AuthorityType : ::System::Byte
 	{

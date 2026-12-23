@@ -5,10 +5,10 @@
 class OAHMMNKIOFD;
 namespace System { class String; }
 
-#define INHFIAFLODC_CLDGGINEOFD_OFFSET UNITYSDK_OFFSET(0x1DE2CCD0)
-#define INHFIAFLODC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE345F0)
+#define INHFIAFLODC_CLDGGINEOFD_OFFSET UNITYSDK_OFFSET(0x1EC946A0)
+#define INHFIAFLODC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9BFC0)
 
-inline static constexpr unsigned int INHFIAFLODC_TypeDefinitionIndex = 44914;
+inline static constexpr unsigned int INHFIAFLODC_TypeDefinitionIndex = 45637;
 
 	class INHFIAFLODC : public ::DCMGMHEFMNH
 	{

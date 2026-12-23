@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/CakeRaceAnimState.h"
 #include "unitysdk/System/Object.h"
 
-#define GEMFBMOKLDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BD0A0)
+#define GEMFBMOKLDM_CTOR_OFFSET UNITYSDK_OFFSET(0x1E600280)
 
-inline static constexpr unsigned int GEMFBMOKLDM_TypeDefinitionIndex = 38177;
+inline static constexpr unsigned int GEMFBMOKLDM_TypeDefinitionIndex = 38837;
 
 	class GEMFBMOKLDM : public ::System::Object
 	{

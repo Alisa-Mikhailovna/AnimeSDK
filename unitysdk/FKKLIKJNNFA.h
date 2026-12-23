@@ -5,7 +5,7 @@ class CEEGMMCFCBG;
 namespace System { class Delegate; }
 namespace System { class Object; }
 
-inline static constexpr unsigned int FKKLIKJNNFA_TypeDefinitionIndex = 45142;
+inline static constexpr unsigned int FKKLIKJNNFA_TypeDefinitionIndex = 45870;
 
 	class FKKLIKJNNFA : public ::System::Object
 	{

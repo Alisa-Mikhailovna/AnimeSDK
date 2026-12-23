@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class LineGlowLightMonoPlugin; }
 
-#define STAGEHARMONYLINEGLOWLIGHTBEHAVIORLINKSLOT_MOGPLMCMJHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xF4A96F0)
+#define STAGEHARMONYLINEGLOWLIGHTBEHAVIORLINKSLOT_MOGPLMCMJHJ_CTOR_OFFSET UNITYSDK_OFFSET(0xFE7F850)
 
-inline static constexpr unsigned int StageHarmonyLineGlowLightBehaviorLinkSlot_MOGPLMCMJHJ_TypeDefinitionIndex = 48405;
+inline static constexpr unsigned int StageHarmonyLineGlowLightBehaviorLinkSlot_MOGPLMCMJHJ_TypeDefinitionIndex = 49251;
 
 	class StageHarmonyLineGlowLightBehaviorLinkSlot_MOGPLMCMJHJ : public ::System::Object
 	{

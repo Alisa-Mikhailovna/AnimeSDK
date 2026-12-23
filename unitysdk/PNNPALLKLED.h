@@ -2,23 +2,23 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PNNPALLKLED_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC83590)
-#define PNNPALLKLED_CDMBJFLNNHD_OFFSET UNITYSDK_OFFSET(0xCC83470)
-#define PNNPALLKLED_EIMINJCDELC_OFFSET UNITYSDK_OFFSET(0xCC83350)
+#define PNNPALLKLED_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4AF460)
+#define PNNPALLKLED_CDMBJFLNNHD_OFFSET UNITYSDK_OFFSET(0xD4AF340)
+#define PNNPALLKLED_EIMINJCDELC_OFFSET UNITYSDK_OFFSET(0xD4AF220)
 
-inline static constexpr unsigned int PNNPALLKLED_TypeDefinitionIndex = 52934;
+inline static constexpr unsigned int PNNPALLKLED_TypeDefinitionIndex = 54046;
 
 	class PNNPALLKLED : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Int64>** StaticGet_LIGAMFDAPKG()
-		{
-			return (::Il2CppArray<::System::Int64>**)UnitySDK::FromName("", "PNNPALLKLED")->GetStaticField(0x73BB0);
-		}
-
 		static ::Il2CppArray<::System::Int64>** StaticGet_JAIMAIPPDOJ()
 		{
-			return (::Il2CppArray<::System::Int64>**)UnitySDK::FromName("", "PNNPALLKLED")->GetStaticField(0x73BB8);
+			return (::Il2CppArray<::System::Int64>**)UnitySDK::FromName("", "PNNPALLKLED")->GetStaticField(0x10A00);
+		}
+
+		static ::Il2CppArray<::System::Int64>** StaticGet_LIGAMFDAPKG()
+		{
+			return (::Il2CppArray<::System::Int64>**)UnitySDK::FromName("", "PNNPALLKLED")->GetStaticField(0x10A08);
 		}
 
 		static ::System::Void _cctor()

@@ -4,21 +4,21 @@
 #include "unitysdk/UnityEngine/Vector3Int.h"
 namespace Cysharp::Threading::Tasks::Internal { class UnityEqualityComparer_Vector3IntEqualityComparer; }
 
-#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x203D1AC0)
-#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x203D1090)
-#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x203D1300)
-#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x203D13C0)
+#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_CCTOR_OFFSET UNITYSDK_OFFSET(0x212CAD70)
+#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_CTOR_OFFSET UNITYSDK_OFFSET(0x212CA340)
+#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_EQUALS_OFFSET UNITYSDK_OFFSET(0x212CA5B0)
+#define CYSHARP_THREADING_TASKS_INTERNAL_UNITYEQUALITYCOMPARER_VECTOR3INTEQUALITYCOMPARER_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x212CA670)
 
 namespace Cysharp::Threading::Tasks::Internal
 {
-	inline static constexpr unsigned int UnityEqualityComparer_Vector3IntEqualityComparer_TypeDefinitionIndex = 39614;
+	inline static constexpr unsigned int UnityEqualityComparer_Vector3IntEqualityComparer_TypeDefinitionIndex = 40273;
 
 	class UnityEqualityComparer_Vector3IntEqualityComparer : public ::System::Object
 	{
 	public:
 		static ::Cysharp::Threading::Tasks::Internal::UnityEqualityComparer_Vector3IntEqualityComparer** StaticGet_Default()
 		{
-			return (::Cysharp::Threading::Tasks::Internal::UnityEqualityComparer_Vector3IntEqualityComparer**)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "Vector3IntEqualityComparer")->GetStaticField(0x37130);
+			return (::Cysharp::Threading::Tasks::Internal::UnityEqualityComparer_Vector3IntEqualityComparer**)UnitySDK::FromName("Cysharp.Threading.Tasks.Internal", "Vector3IntEqualityComparer")->GetStaticField(0xD7C0);
 		}
 
 		::System::Void _ctor()

@@ -4,9 +4,9 @@
 #include "unitysdk/System/Object.h"
 class LPHINGPIEAJ;
 
-#define GEEIJFMMEOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC4CDE0)
+#define GEEIJFMMEOD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EABB200)
 
-inline static constexpr unsigned int GEEIJFMMEOD_TypeDefinitionIndex = 44739;
+inline static constexpr unsigned int GEEIJFMMEOD_TypeDefinitionIndex = 45436;
 
 	class GEEIJFMMEOD : public ::System::Object
 	{

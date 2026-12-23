@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int TacticsBuyResult_TypeDefinitionIndex = 37445;
+	inline static constexpr unsigned int TacticsBuyResult_TypeDefinitionIndex = 38105;
 
 	enum class TacticsBuyResult : ::System::Byte
 	{

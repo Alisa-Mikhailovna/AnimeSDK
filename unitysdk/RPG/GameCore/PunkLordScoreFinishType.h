@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PunkLordScoreFinishType_TypeDefinitionIndex = 12343;
+	inline static constexpr unsigned int PunkLordScoreFinishType_TypeDefinitionIndex = 12708;
 
 	enum class PunkLordScoreFinishType : ::System::Int32
 	{

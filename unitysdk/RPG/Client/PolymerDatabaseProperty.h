@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_POLYMERDATABASEPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xE69F730)
+#define RPG_CLIENT_POLYMERDATABASEPROPERTY_CTOR_OFFSET UNITYSDK_OFFSET(0xF0559E0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PolymerDatabaseProperty_TypeDefinitionIndex = 72267;
+	inline static constexpr unsigned int PolymerDatabaseProperty_TypeDefinitionIndex = 73480;
 
 	class PolymerDatabaseProperty : public ::System::Object
 	{

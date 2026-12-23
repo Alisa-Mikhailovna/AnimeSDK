@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define RPG_CLIENT_ROADRASH_MONOROADRASHGAMEPREVIEWCAR_CTOR_OFFSET UNITYSDK_OFFSET(0xE98F950)
+#define RPG_CLIENT_ROADRASH_MONOROADRASHGAMEPREVIEWCAR_CTOR_OFFSET UNITYSDK_OFFSET(0xF34CAF0)
 
 namespace RPG::Client::RoadRash
 {
-	inline static constexpr unsigned int MonoRoadRashGamePreviewCar_TypeDefinitionIndex = 78186;
+	inline static constexpr unsigned int MonoRoadRashGamePreviewCar_TypeDefinitionIndex = 79431;
 
 	class MonoRoadRashGamePreviewCar : public ::UnityEngine::MonoBehaviour
 	{

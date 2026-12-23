@@ -3,10 +3,10 @@
 class ABELNLAOFEI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOOIKBDENKH_CTOR_OFFSET UNITYSDK_OFFSET(0x16D61EB0)
-#define HOOIKBDENKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16D61EE0)
+#define HOOIKBDENKH_CTOR_OFFSET UNITYSDK_OFFSET(0x178A45A0)
+#define HOOIKBDENKH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x178A45D0)
 
-inline static constexpr unsigned int HOOIKBDENKH_TypeDefinitionIndex = 56209;
+inline static constexpr unsigned int HOOIKBDENKH_TypeDefinitionIndex = 57338;
 
 	class HOOIKBDENKH
 	{

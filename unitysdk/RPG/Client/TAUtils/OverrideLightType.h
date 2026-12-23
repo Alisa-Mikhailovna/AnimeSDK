@@ -3,7 +3,7 @@
 
 namespace RPG::Client::TAUtils
 {
-	inline static constexpr unsigned int OverrideLightType_TypeDefinitionIndex = 75731;
+	inline static constexpr unsigned int OverrideLightType_TypeDefinitionIndex = 76962;
 
 	enum class OverrideLightType : ::System::Int32
 	{

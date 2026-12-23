@@ -6,10 +6,10 @@ namespace RPG::GameCore { class TargetMapDynamicEntityParam; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define BEAFCBALBOI_CTOR_OFFSET UNITYSDK_OFFSET(0xB7BFC80)
-#define BEAFCBALBOI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xB7BFD60)
+#define BEAFCBALBOI_CTOR_OFFSET UNITYSDK_OFFSET(0xBEDB760)
+#define BEAFCBALBOI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xBEDB840)
 
-inline static constexpr unsigned int BEAFCBALBOI_TypeDefinitionIndex = 60431;
+inline static constexpr unsigned int BEAFCBALBOI_TypeDefinitionIndex = 61567;
 
 	class BEAFCBALBOI
 	{

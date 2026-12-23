@@ -5,20 +5,20 @@
 class GJDACOJFAGG;
 namespace System { class Object; }
 
-#define GJDACOJFAGG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F799350)
-#define GJDACOJFAGG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F799380)
-#define GJDACOJFAGG___C___CCTOR_B__88_0_OFFSET UNITYSDK_OFFSET(0x1F799390)
-#define GJDACOJFAGG___C___CCTOR_B__88_1_OFFSET UNITYSDK_OFFSET(0x1F7993C0)
-#define GJDACOJFAGG___C___CCTOR_B__88_2_OFFSET UNITYSDK_OFFSET(0x1F7993D0)
+#define GJDACOJFAGG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20669F60)
+#define GJDACOJFAGG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20669F90)
+#define GJDACOJFAGG___C___CCTOR_B__88_0_OFFSET UNITYSDK_OFFSET(0x20669FA0)
+#define GJDACOJFAGG___C___CCTOR_B__88_1_OFFSET UNITYSDK_OFFSET(0x20669FD0)
+#define GJDACOJFAGG___C___CCTOR_B__88_2_OFFSET UNITYSDK_OFFSET(0x20669FE0)
 
-inline static constexpr unsigned int GJDACOJFAGG___c_TypeDefinitionIndex = 31007;
+inline static constexpr unsigned int GJDACOJFAGG___c_TypeDefinitionIndex = 31765;
 
 	class GJDACOJFAGG___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x130D0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6CAD0);
 		}
 
 		static ::System::Void _cctor()

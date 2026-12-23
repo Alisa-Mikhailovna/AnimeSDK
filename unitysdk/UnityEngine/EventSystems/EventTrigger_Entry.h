@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/EventSystems/EventTriggerType.h"
 namespace UnityEngine::EventSystems { class EventTrigger_TriggerEvent; }
 
-#define UNITYENGINE_EVENTSYSTEMS_EVENTTRIGGER_ENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x20782180)
+#define UNITYENGINE_EVENTSYSTEMS_EVENTTRIGGER_ENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x21678FF0)
 
 namespace UnityEngine::EventSystems
 {
-	inline static constexpr unsigned int EventTrigger_Entry_TypeDefinitionIndex = 6943;
+	inline static constexpr unsigned int EventTrigger_Entry_TypeDefinitionIndex = 6956;
 
 	class EventTrigger_Entry : public ::System::Object
 	{

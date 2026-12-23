@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int MouseButton_TypeDefinitionIndex = 40401;
+	inline static constexpr unsigned int MouseButton_TypeDefinitionIndex = 41060;
 
 	enum class MouseButton : ::System::Int32
 	{

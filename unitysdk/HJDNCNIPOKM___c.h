@@ -8,47 +8,47 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define HJDNCNIPOKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16C64090)
-#define HJDNCNIPOKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16C640D0)
-#define HJDNCNIPOKM___C___COMPUTEITEMPACKWEIGHTS_B__49_0_OFFSET UNITYSDK_OFFSET(0x16C64120)
-#define HJDNCNIPOKM___C___COMPUTEITEMPACKWEIGHTS_B__49_1_OFFSET UNITYSDK_OFFSET(0x16C64140)
-#define HJDNCNIPOKM___C___COMPUTEPIECETYPEWEIGHTS_B__50_0_OFFSET UNITYSDK_OFFSET(0x16C64160)
-#define HJDNCNIPOKM___C___COMPUTESTYLEWEIGHTS_B__48_0_OFFSET UNITYSDK_OFFSET(0x16C640E0)
-#define HJDNCNIPOKM___C___COMPUTESTYLEWEIGHTS_B__48_1_OFFSET UNITYSDK_OFFSET(0x16C64100)
+#define HJDNCNIPOKM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x177DFEC0)
+#define HJDNCNIPOKM___C_CTOR_OFFSET UNITYSDK_OFFSET(0x177DFF00)
+#define HJDNCNIPOKM___C___COMPUTEITEMPACKWEIGHTS_B__49_0_OFFSET UNITYSDK_OFFSET(0x177DFF50)
+#define HJDNCNIPOKM___C___COMPUTEITEMPACKWEIGHTS_B__49_1_OFFSET UNITYSDK_OFFSET(0x177DFF70)
+#define HJDNCNIPOKM___C___COMPUTEPIECETYPEWEIGHTS_B__50_0_OFFSET UNITYSDK_OFFSET(0x177DFF90)
+#define HJDNCNIPOKM___C___COMPUTESTYLEWEIGHTS_B__48_0_OFFSET UNITYSDK_OFFSET(0x177DFF10)
+#define HJDNCNIPOKM___C___COMPUTESTYLEWEIGHTS_B__48_1_OFFSET UNITYSDK_OFFSET(0x177DFF30)
 
-inline static constexpr unsigned int HJDNCNIPOKM___c_TypeDefinitionIndex = 78890;
+inline static constexpr unsigned int HJDNCNIPOKM___c_TypeDefinitionIndex = 80135;
 
 	class HJDNCNIPOKM___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::GameCore::Match3::BirdPieceTypeWeightConfig*>** StaticGet___9__50_0()
+		static ::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>** StaticGet___9__49_1()
 		{
-			return (::System::Comparison_1<::RPG::GameCore::Match3::BirdPieceTypeWeightConfig*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10830);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::Match3::BirdStyleWeightConfig*, ::System::UInt32>** StaticGet___9__48_1()
-		{
-			return (::System::Func_2<::RPG::GameCore::Match3::BirdStyleWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10838);
-		}
-
-		static ::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>** StaticGet___9__49_0()
-		{
-			return (::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10840);
+			return (::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78470);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10848);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78478);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::Match3::BirdStyleWeightConfig*, ::System::UInt32>** StaticGet___9__48_1()
+		{
+			return (::System::Func_2<::RPG::GameCore::Match3::BirdStyleWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78480);
+		}
+
+		static ::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>** StaticGet___9__49_0()
+		{
+			return (::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78488);
 		}
 
 		static ::System::Func_2<::RPG::GameCore::Match3::BirdStyleWeightConfig*, ::System::UInt32>** StaticGet___9__48_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::Match3::BirdStyleWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10850);
+			return (::System::Func_2<::RPG::GameCore::Match3::BirdStyleWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78490);
 		}
 
-		static ::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>** StaticGet___9__49_1()
+		static ::System::Comparison_1<::RPG::GameCore::Match3::BirdPieceTypeWeightConfig*>** StaticGet___9__50_0()
 		{
-			return (::System::Func_2<::RPG::GameCore::Match3::BirdItemPackWeightConfig*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x10858);
+			return (::System::Comparison_1<::RPG::GameCore::Match3::BirdPieceTypeWeightConfig*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78498);
 		}
 
 		static ::System::Void _cctor()

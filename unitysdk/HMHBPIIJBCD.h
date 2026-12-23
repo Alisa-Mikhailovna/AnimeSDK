@@ -6,17 +6,17 @@
 class FCOEMCEDLNL;
 class HMHBPIIJBCD;
 
-#define HMHBPIIJBCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0A6950)
-#define HMHBPIIJBCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0A6750)
+#define HMHBPIIJBCD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF3D450)
+#define HMHBPIIJBCD_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF3D250)
 
-inline static constexpr unsigned int HMHBPIIJBCD_TypeDefinitionIndex = 11634;
+inline static constexpr unsigned int HMHBPIIJBCD_TypeDefinitionIndex = 11997;
 
 	class HMHBPIIJBCD : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID IBGNNBCPHFO; // 0x10
-		::RPG::GameCore::FateRinSwitchDayTalker PFNEMONCJFE; // 0x20
-		::System::UInt32 GNIFLCBGAAA; // 0x24
+		::RPG::GameCore::FateRinSwitchDayTalker PFNEMONCJFE; // 0x10
+		::System::UInt32 GNIFLCBGAAA; // 0x14
+		::RPG::Client::TextID IBGNNBCPHFO; // 0x18
 		::System::UInt32 EOAGGGKKHLN; // 0x28
 		::System::Void _ctor()
 		{

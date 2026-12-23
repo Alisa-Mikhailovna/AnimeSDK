@@ -8,11 +8,11 @@ class KLDGLJNPMHO;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define HOPMMOJPLBK_JGOCJFLBKGI_OFFSET UNITYSDK_OFFSET(0x16D63500)
-#define HOPMMOJPLBK_MDGNJPIMCPH_1_OFFSET UNITYSDK_OFFSET(0x16D63940)
-#define HOPMMOJPLBK_MDGNJPIMCPH_OFFSET UNITYSDK_OFFSET(0x16D636F0)
+#define HOPMMOJPLBK_JGOCJFLBKGI_OFFSET UNITYSDK_OFFSET(0x178A6630)
+#define HOPMMOJPLBK_MDGNJPIMCPH_1_OFFSET UNITYSDK_OFFSET(0x178A6A70)
+#define HOPMMOJPLBK_MDGNJPIMCPH_OFFSET UNITYSDK_OFFSET(0x178A6820)
 
-inline static constexpr unsigned int HOPMMOJPLBK_TypeDefinitionIndex = 54892;
+inline static constexpr unsigned int HOPMMOJPLBK_TypeDefinitionIndex = 56021;
 
 	class HOPMMOJPLBK : public ::System::Object
 	{

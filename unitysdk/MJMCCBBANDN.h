@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/Rendering/BAVariantKey.h"
 namespace RPG::Client { class BAPartVariantRef; }
 
-#define MJMCCBBANDN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x21F70)
+#define MJMCCBBANDN_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x25A70)
 
-inline static constexpr unsigned int MJMCCBBANDN_TypeDefinitionIndex = 71478;
+inline static constexpr unsigned int MJMCCBBANDN_TypeDefinitionIndex = 72684;
 
 	struct alignas(8) MJMCCBBANDN
 	{

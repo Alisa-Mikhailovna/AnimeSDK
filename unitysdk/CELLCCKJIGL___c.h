@@ -4,18 +4,18 @@
 class CELLCCKJIGL;
 namespace System { class Object; }
 
-#define CELLCCKJIGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F362210)
-#define CELLCCKJIGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F362250)
-#define CELLCCKJIGL___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F362260)
+#define CELLCCKJIGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2022F750)
+#define CELLCCKJIGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2022F790)
+#define CELLCCKJIGL___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x2022F7A0)
 
-inline static constexpr unsigned int CELLCCKJIGL___c_TypeDefinitionIndex = 29285;
+inline static constexpr unsigned int CELLCCKJIGL___c_TypeDefinitionIndex = 30045;
 
 	class CELLCCKJIGL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x5EBF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56EF0);
 		}
 
 		static ::System::Void _cctor()

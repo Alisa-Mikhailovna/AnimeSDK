@@ -4,7 +4,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CurveData_TypeDefinitionIndex = 38740;
+	inline static constexpr unsigned int CurveData_TypeDefinitionIndex = 39400;
 
 	struct alignas(4) CurveData
 	{

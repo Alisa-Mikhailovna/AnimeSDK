@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_QA_QAMANAGER_LOGINFOSENDER_CTOR_OFFSET UNITYSDK_OFFSET(0xF34DB90)
-#define RPG_QA_QAMANAGER_LOGINFOSENDER_SENDLOG_OFFSET UNITYSDK_OFFSET(0xF34DAE0)
+#define RPG_QA_QAMANAGER_LOGINFOSENDER_CTOR_OFFSET UNITYSDK_OFFSET(0xFD12F90)
+#define RPG_QA_QAMANAGER_LOGINFOSENDER_SENDLOG_OFFSET UNITYSDK_OFFSET(0xFD13770)
 
 namespace RPG::QA
 {
-	inline static constexpr unsigned int QAManager_LogInfoSender_TypeDefinitionIndex = 52901;
+	inline static constexpr unsigned int QAManager_LogInfoSender_TypeDefinitionIndex = 54013;
 
 	class QAManager_LogInfoSender : public ::System::Object
 	{

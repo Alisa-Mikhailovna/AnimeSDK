@@ -5,10 +5,10 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 
-#define PGMOOOKHNBE_CTOR_OFFSET UNITYSDK_OFFSET(0xCB12F80)
-#define PGMOOOKHNBE_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0xCB12F90)
+#define PGMOOOKHNBE_CTOR_OFFSET UNITYSDK_OFFSET(0xD366F80)
+#define PGMOOOKHNBE_MNGGAOFNGIP_OFFSET UNITYSDK_OFFSET(0xD366F90)
 
-inline static constexpr unsigned int PGMOOOKHNBE_TypeDefinitionIndex = 67067;
+inline static constexpr unsigned int PGMOOOKHNBE_TypeDefinitionIndex = 68259;
 
 	class PGMOOOKHNBE : public ::System::Object
 	{

@@ -7,21 +7,21 @@ namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { template <typename T> class IMessagePackFormatter_1; }
 namespace System::Text { class StringBuilder; }
 
-#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CD08D50)
-#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CD08C00)
-#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD08C50)
-#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CD08C10)
+#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB24890)
+#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB24740)
+#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB24790)
+#define MESSAGEPACK_FORMATTERS_STRINGBUILDERFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB24750)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int StringBuilderFormatter_TypeDefinitionIndex = 7504;
+	inline static constexpr unsigned int StringBuilderFormatter_TypeDefinitionIndex = 7517;
 
 	class StringBuilderFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::IMessagePackFormatter_1<::System::Text::StringBuilder*>** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Text::StringBuilder*>**)UnitySDK::FromName("MessagePack.Formatters", "StringBuilderFormatter")->GetStaticField(0x47BC0);
+			return (::MessagePack::Formatters::IMessagePackFormatter_1<::System::Text::StringBuilder*>**)UnitySDK::FromName("MessagePack.Formatters", "StringBuilderFormatter")->GetStaticField(0x34E10);
 		}
 
 		::System::Void _ctor()

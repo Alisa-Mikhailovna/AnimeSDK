@@ -5,10 +5,10 @@
 class OONGDLIDJJJ;
 namespace RPG::GameCore { class CheckTargetDistanceAxis; }
 
-#define EFNDJABPBKA_CTOR_OFFSET UNITYSDK_OFFSET(0x14821A20)
-#define EFNDJABPBKA_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0x14821A30)
+#define EFNDJABPBKA_CTOR_OFFSET UNITYSDK_OFFSET(0x162FADB0)
+#define EFNDJABPBKA_MNAKIEOGPDK_OFFSET UNITYSDK_OFFSET(0x162FADC0)
 
-inline static constexpr unsigned int EFNDJABPBKA_TypeDefinitionIndex = 55538;
+inline static constexpr unsigned int EFNDJABPBKA_TypeDefinitionIndex = 56667;
 
 	class EFNDJABPBKA : public ::BEMKNPIFMBI
 	{

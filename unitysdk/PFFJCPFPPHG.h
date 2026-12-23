@@ -4,10 +4,10 @@
 class LAJCPEFEOPN;
 namespace RPG::GameCore { class LevelPedestrianV2IntersectionAreaInfo; }
 
-#define PFFJCPFPPHG_CTOR_OFFSET UNITYSDK_OFFSET(0xCAEF8D0)
-#define PFFJCPFPPHG_DINCADBEGGE_OFFSET UNITYSDK_OFFSET(0xCAEFB60)
+#define PFFJCPFPPHG_CTOR_OFFSET UNITYSDK_OFFSET(0xD340A10)
+#define PFFJCPFPPHG_DINCADBEGGE_OFFSET UNITYSDK_OFFSET(0xD340CA0)
 
-inline static constexpr unsigned int PFFJCPFPPHG_TypeDefinitionIndex = 71275;
+inline static constexpr unsigned int PFFJCPFPPHG_TypeDefinitionIndex = 72481;
 
 	class PFFJCPFPPHG : public ::LCCMNACCAMH
 	{

@@ -8,15 +8,15 @@ namespace System::Xml::Schema { class XmlSchemaAnyAttribute; }
 namespace System::Xml::Schema { class XmlSchemaComplexType; }
 namespace System::Xml::Schema { class XmlSchemaParticle; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_CCTOR_OFFSET UNITYSDK_OFFSET(0x20196280)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_CREATEANYTYPE_OFFSET UNITYSDK_OFFSET(0x201965D0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x20196B60)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_GET_ANYTYPECONTENTVALIDATOR_OFFSET UNITYSDK_OFFSET(0x20196C80)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_GET_ANYTYPE_OFFSET UNITYSDK_OFFSET(0x201973C0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_GET_CONTENTTYPEPARTICLE_OFFSET UNITYSDK_OFFSET(0x20197420)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_SETATTRIBUTEWILDCARD_OFFSET UNITYSDK_OFFSET(0x20197440)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_SETCONTENTTYPEPARTICLE_OFFSET UNITYSDK_OFFSET(0x20197430)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_SET_ISMIXED_OFFSET UNITYSDK_OFFSET(0x20196C50)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_CCTOR_OFFSET UNITYSDK_OFFSET(0x21091760)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_CREATEANYTYPE_OFFSET UNITYSDK_OFFSET(0x21091AB0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_CTOR_OFFSET UNITYSDK_OFFSET(0x21092040)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_GET_ANYTYPECONTENTVALIDATOR_OFFSET UNITYSDK_OFFSET(0x21092160)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_GET_ANYTYPE_OFFSET UNITYSDK_OFFSET(0x210928A0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_GET_CONTENTTYPEPARTICLE_OFFSET UNITYSDK_OFFSET(0x21092900)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_SETATTRIBUTEWILDCARD_OFFSET UNITYSDK_OFFSET(0x21092920)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_SETCONTENTTYPEPARTICLE_OFFSET UNITYSDK_OFFSET(0x21092910)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMACOMPLEXTYPE_SET_ISMIXED_OFFSET UNITYSDK_OFFSET(0x21092130)
 
 namespace System::Xml::Schema
 {
@@ -25,24 +25,23 @@ namespace System::Xml::Schema
 	class XmlSchemaComplexType : public ::System::Xml::Schema::XmlSchemaType
 	{
 	public:
-		::System::Xml::Schema::XmlSchemaParticle* contentTypeParticle; // 0x40
-		::System::Xml::Schema::XmlSchemaAnyAttribute* attributeWildcard; // 0x48
-		::System::Byte pvFlags; // 0x50
-		::System::Byte _padding0[0x3];
-		::System::Xml::Schema::XmlSchemaDerivationMethod block; // 0x54
-		static ::System::Xml::Schema::XmlSchemaComplexType** StaticGet_anyTypeLax()
-		{
-			return (::System::Xml::Schema::XmlSchemaComplexType**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaComplexType")->GetStaticField(0x2DF60);
-		}
-
+		::System::Xml::Schema::XmlSchemaAnyAttribute* attributeWildcard; // 0x40
+		::System::Xml::Schema::XmlSchemaParticle* contentTypeParticle; // 0x48
+		::System::Xml::Schema::XmlSchemaDerivationMethod block; // 0x50
+		::System::Byte pvFlags; // 0x54
 		static ::System::Xml::Schema::XmlSchemaComplexType** StaticGet_untypedAnyType()
 		{
-			return (::System::Xml::Schema::XmlSchemaComplexType**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaComplexType")->GetStaticField(0x2DF68);
+			return (::System::Xml::Schema::XmlSchemaComplexType**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaComplexType")->GetStaticField(0x2F800);
 		}
 
 		static ::System::Xml::Schema::XmlSchemaComplexType** StaticGet_anyTypeSkip()
 		{
-			return (::System::Xml::Schema::XmlSchemaComplexType**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaComplexType")->GetStaticField(0x2DF70);
+			return (::System::Xml::Schema::XmlSchemaComplexType**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaComplexType")->GetStaticField(0x2F808);
+		}
+
+		static ::System::Xml::Schema::XmlSchemaComplexType** StaticGet_anyTypeLax()
+		{
+			return (::System::Xml::Schema::XmlSchemaComplexType**)UnitySDK::FromName("System.Xml.Schema", "XmlSchemaComplexType")->GetStaticField(0x2F810);
 		}
 
 		static ::System::Void _cctor()

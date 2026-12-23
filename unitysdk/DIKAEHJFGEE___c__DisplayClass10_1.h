@@ -3,12 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define DIKAEHJFGEE___C__DISPLAYCLASS10_1_CTOR_OFFSET UNITYSDK_OFFSET(0xF974160)
-#define DIKAEHJFGEE___C__DISPLAYCLASS10_1___FILLBOSSHP_B__1_OFFSET UNITYSDK_OFFSET(0xF974230)
+#define DIKAEHJFGEE___C__DISPLAYCLASS10_1_CTOR_OFFSET UNITYSDK_OFFSET(0x109E9AA0)
+#define DIKAEHJFGEE___C__DISPLAYCLASS10_1___FILLBOSSHP_B__1_OFFSET UNITYSDK_OFFSET(0x109E9B70)
 
-inline static constexpr unsigned int DIKAEHJFGEE___c__DisplayClass10_1_TypeDefinitionIndex = 58837;
+inline static constexpr unsigned int DIKAEHJFGEE___c__DisplayClass10_1_TypeDefinitionIndex = 59968;
 
-	template <typename T>
 	class DIKAEHJFGEE___c__DisplayClass10_1 : public ::System::Object
 	{
 	public:

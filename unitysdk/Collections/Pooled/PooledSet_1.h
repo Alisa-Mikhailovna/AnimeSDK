@@ -8,7 +8,7 @@ namespace System::Runtime::Serialization { class SerializationInfo; }
 
 namespace Collections::Pooled
 {
-	inline static constexpr unsigned int PooledSet_1_TypeDefinitionIndex = 5129;
+	inline static constexpr unsigned int PooledSet_1_TypeDefinitionIndex = 5141;
 
 	template <typename T>
 	class PooledSet_1 : public ::System::Object

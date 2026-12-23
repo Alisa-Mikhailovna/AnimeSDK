@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AnniversaryCollectionContentRegionScope_TypeDefinitionIndex = 12731;
+	inline static constexpr unsigned int AnniversaryCollectionContentRegionScope_TypeDefinitionIndex = 13096;
 
 	enum class AnniversaryCollectionContentRegionScope : ::System::Int32
 	{

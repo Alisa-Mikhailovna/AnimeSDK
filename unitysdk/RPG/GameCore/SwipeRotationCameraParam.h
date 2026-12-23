@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SwipeRotationCameraParam; }
 
-#define RPG_GAMECORE_SWIPEROTATIONCAMERAPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDEE2A0)
-#define RPG_GAMECORE_SWIPEROTATIONCAMERAPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EDEDFD0)
+#define RPG_GAMECORE_SWIPEROTATIONCAMERAPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC97EA0)
+#define RPG_GAMECORE_SWIPEROTATIONCAMERAPARAM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC97BD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SwipeRotationCameraParam_TypeDefinitionIndex = 21167;
+	inline static constexpr unsigned int SwipeRotationCameraParam_TypeDefinitionIndex = 21814;
 
 	class SwipeRotationCameraParam : public ::RPG::GameCore::JsonConfig
 	{

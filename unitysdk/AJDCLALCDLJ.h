@@ -5,9 +5,9 @@
 namespace Entitas { class IEntity; }
 namespace UnityEngine { class Transform; }
 
-#define AJDCLALCDLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA0F070)
+#define AJDCLALCDLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E853FA0)
 
-inline static constexpr unsigned int AJDCLALCDLJ_TypeDefinitionIndex = 44690;
+inline static constexpr unsigned int AJDCLALCDLJ_TypeDefinitionIndex = 45387;
 
 	class AJDCLALCDLJ : public ::System::Object
 	{

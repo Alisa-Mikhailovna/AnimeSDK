@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoSimplePointLight_PointIndex_TypeDefinitionIndex = 72777;
+	inline static constexpr unsigned int MonoSimplePointLight_PointIndex_TypeDefinitionIndex = 73992;
 
 	enum class MonoSimplePointLight_PointIndex : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class JNEODFOHENL;
 namespace System { class Object; }
 
-#define JNEODFOHENL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FAC5390)
-#define JNEODFOHENL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAC53D0)
-#define JNEODFOHENL___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x1FAC53E0)
+#define JNEODFOHENL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209A0160)
+#define JNEODFOHENL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209A01A0)
+#define JNEODFOHENL___C___CCTOR_B__48_0_OFFSET UNITYSDK_OFFSET(0x209A01B0)
 
-inline static constexpr unsigned int JNEODFOHENL___c_TypeDefinitionIndex = 27262;
+inline static constexpr unsigned int JNEODFOHENL___c_TypeDefinitionIndex = 27980;
 
 	class JNEODFOHENL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x56BC0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55B60);
 		}
 
 		static ::System::Void _cctor()

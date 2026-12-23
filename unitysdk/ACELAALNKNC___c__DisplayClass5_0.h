@@ -4,10 +4,10 @@
 class ACELAALNKNC;
 namespace RPG::GameCore { class PropComponent; }
 
-#define ACELAALNKNC___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB7807C0)
-#define ACELAALNKNC___C__DISPLAYCLASS5_0___ONGETROLLSHOPINFOSCRSP_B__0_OFFSET UNITYSDK_OFFSET(0xB780960)
+#define ACELAALNKNC___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBACB040)
+#define ACELAALNKNC___C__DISPLAYCLASS5_0___ONGETROLLSHOPINFOSCRSP_B__0_OFFSET UNITYSDK_OFFSET(0xBACB1E0)
 
-inline static constexpr unsigned int ACELAALNKNC___c__DisplayClass5_0_TypeDefinitionIndex = 59591;
+inline static constexpr unsigned int ACELAALNKNC___c__DisplayClass5_0_TypeDefinitionIndex = 60725;
 
 	class ACELAALNKNC___c__DisplayClass5_0 : public ::System::Object
 	{

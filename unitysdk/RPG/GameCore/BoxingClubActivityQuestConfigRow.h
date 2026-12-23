@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BoxingClubActivityQuestConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BOXINGCLUBACTIVITYQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E689810)
-#define RPG_GAMECORE_BOXINGCLUBACTIVITYQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E689670)
+#define RPG_GAMECORE_BOXINGCLUBACTIVITYQUESTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5382A0)
+#define RPG_GAMECORE_BOXINGCLUBACTIVITYQUESTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F538100)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BoxingClubActivityQuestConfigRow_TypeDefinitionIndex = 12994;
+	inline static constexpr unsigned int BoxingClubActivityQuestConfigRow_TypeDefinitionIndex = 13360;
 
 	class BoxingClubActivityQuestConfigRow : public ::System::Object
 	{

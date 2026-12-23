@@ -5,21 +5,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeliobusChallengeRaidRow; }
 
-#define RPG_GAMECORE_HELIOBUSCHALLENGERAIDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E970A50)
-#define RPG_GAMECORE_HELIOBUSCHALLENGERAIDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E970370)
+#define RPG_GAMECORE_HELIOBUSCHALLENGERAIDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F84A580)
+#define RPG_GAMECORE_HELIOBUSCHALLENGERAIDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F849EE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusChallengeRaidRow_TypeDefinitionIndex = 13924;
+	inline static constexpr unsigned int HeliobusChallengeRaidRow_TypeDefinitionIndex = 14290;
 
 	class HeliobusChallengeRaidRow : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::UInt32>* HeliobusSkillRecList; // 0x10
 		::RPG::Client::TextID UnlockTips; // 0x18
-		::System::UInt32 RaidID; // 0x28
-		::System::UInt32 UnlockQuestID; // 0x2C
-		::System::UInt32 ChallengeRaidID; // 0x30
+		::System::UInt32 UnlockQuestID; // 0x28
+		::System::UInt32 ChallengeRaidID; // 0x2C
+		::System::UInt32 RaidID; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_HELIOBUSCHALLENGERAIDROW_CTOR_OFFSET))(this);

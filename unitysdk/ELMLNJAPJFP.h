@@ -3,10 +3,10 @@
 namespace RPG::Client { class ParkourGameAddPlayerSkillPoint; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ELMLNJAPJFP_CTOR_OFFSET UNITYSDK_OFFSET(0x16472470)
-#define ELMLNJAPJFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x164724A0)
+#define ELMLNJAPJFP_CTOR_OFFSET UNITYSDK_OFFSET(0x16F35F20)
+#define ELMLNJAPJFP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F35F50)
 
-inline static constexpr unsigned int ELMLNJAPJFP_TypeDefinitionIndex = 54215;
+inline static constexpr unsigned int ELMLNJAPJFP_TypeDefinitionIndex = 55344;
 
 	class ELMLNJAPJFP
 	{

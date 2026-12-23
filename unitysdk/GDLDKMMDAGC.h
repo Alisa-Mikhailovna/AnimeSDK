@@ -3,18 +3,18 @@
 namespace RPG::GameCore { class SetBaseHitStateSpeed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GDLDKMMDAGC_CCTOR_OFFSET UNITYSDK_OFFSET(0x168DD790)
-#define GDLDKMMDAGC_CTOR_OFFSET UNITYSDK_OFFSET(0x168DD370)
-#define GDLDKMMDAGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168DD3A0)
+#define GDLDKMMDAGC_CCTOR_OFFSET UNITYSDK_OFFSET(0x1742BFA0)
+#define GDLDKMMDAGC_CTOR_OFFSET UNITYSDK_OFFSET(0x1742BB80)
+#define GDLDKMMDAGC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1742BBB0)
 
-inline static constexpr unsigned int GDLDKMMDAGC_TypeDefinitionIndex = 57093;
+inline static constexpr unsigned int GDLDKMMDAGC_TypeDefinitionIndex = 58223;
 
 	class GDLDKMMDAGC
 	{
 	public:
 		static ::System::Int32* StaticGet_BCEDIKIDHMD()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "GDLDKMMDAGC")->GetStaticField(0x145B0);
+			return (::System::Int32*)UnitySDK::FromName("", "GDLDKMMDAGC")->GetStaticField(0x12B70);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetBaseHitStateSpeed* a2)

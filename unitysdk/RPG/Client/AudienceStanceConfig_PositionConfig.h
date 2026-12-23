@@ -5,7 +5,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceStanceConfig_PositionConfig_TypeDefinitionIndex = 71113;
+	inline static constexpr unsigned int AudienceStanceConfig_PositionConfig_TypeDefinitionIndex = 72319;
 
 	struct alignas(4) AudienceStanceConfig_PositionConfig
 	{

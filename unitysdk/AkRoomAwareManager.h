@@ -6,29 +6,29 @@ class AkRoomAwareObject;
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace UnityEngine { class Collider; }
 
-#define AKROOMAWAREMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2086AB60)
-#define AKROOMAWAREMANAGER_OBJECTENTEREDROOM_1_OFFSET UNITYSDK_OFFSET(0x20868E80)
-#define AKROOMAWAREMANAGER_OBJECTENTEREDROOM_OFFSET UNITYSDK_OFFSET(0x20869810)
-#define AKROOMAWAREMANAGER_OBJECTEXITEDROOM_1_OFFSET UNITYSDK_OFFSET(0x2086A750)
-#define AKROOMAWAREMANAGER_OBJECTEXITEDROOM_OFFSET UNITYSDK_OFFSET(0x20869920)
-#define AKROOMAWAREMANAGER_REGISTERROOMAWAREOBJECTFORUPDATE_OFFSET UNITYSDK_OFFSET(0x20869510)
-#define AKROOMAWAREMANAGER_REGISTERROOMAWAREOBJECT_OFFSET UNITYSDK_OFFSET(0x2086A440)
-#define AKROOMAWAREMANAGER_UNREGISTERROOMAWAREOBJECT_OFFSET UNITYSDK_OFFSET(0x2086A500)
-#define AKROOMAWAREMANAGER_UPDATEROOMAWAREOBJECTS_OFFSET UNITYSDK_OFFSET(0x2086A8D0)
+#define AKROOMAWAREMANAGER_CCTOR_OFFSET UNITYSDK_OFFSET(0x217617E0)
+#define AKROOMAWAREMANAGER_OBJECTENTEREDROOM_1_OFFSET UNITYSDK_OFFSET(0x2175FAF0)
+#define AKROOMAWAREMANAGER_OBJECTENTEREDROOM_OFFSET UNITYSDK_OFFSET(0x21760480)
+#define AKROOMAWAREMANAGER_OBJECTEXITEDROOM_1_OFFSET UNITYSDK_OFFSET(0x217613C0)
+#define AKROOMAWAREMANAGER_OBJECTEXITEDROOM_OFFSET UNITYSDK_OFFSET(0x21760590)
+#define AKROOMAWAREMANAGER_REGISTERROOMAWAREOBJECTFORUPDATE_OFFSET UNITYSDK_OFFSET(0x21760180)
+#define AKROOMAWAREMANAGER_REGISTERROOMAWAREOBJECT_OFFSET UNITYSDK_OFFSET(0x217610B0)
+#define AKROOMAWAREMANAGER_UNREGISTERROOMAWAREOBJECT_OFFSET UNITYSDK_OFFSET(0x21761170)
+#define AKROOMAWAREMANAGER_UPDATEROOMAWAREOBJECTS_OFFSET UNITYSDK_OFFSET(0x21761540)
 
-inline static constexpr unsigned int AkRoomAwareManager_TypeDefinitionIndex = 45924;
+inline static constexpr unsigned int AkRoomAwareManager_TypeDefinitionIndex = 46752;
 
 	class AkRoomAwareManager : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::HashSet_1<::AkRoomAwareObject*>** StaticGet_m_RoomAwareObjectToUpdate()
-		{
-			return (::System::Collections::Generic::HashSet_1<::AkRoomAwareObject*>**)UnitySDK::FromName("", "AkRoomAwareManager")->GetStaticField(0x70C70);
-		}
-
 		static ::System::Collections::Generic::HashSet_1<::AkRoomAwareObject*>** StaticGet_m_RoomAwareObjects()
 		{
-			return (::System::Collections::Generic::HashSet_1<::AkRoomAwareObject*>**)UnitySDK::FromName("", "AkRoomAwareManager")->GetStaticField(0x70C78);
+			return (::System::Collections::Generic::HashSet_1<::AkRoomAwareObject*>**)UnitySDK::FromName("", "AkRoomAwareManager")->GetStaticField(0x560E0);
+		}
+
+		static ::System::Collections::Generic::HashSet_1<::AkRoomAwareObject*>** StaticGet_m_RoomAwareObjectToUpdate()
+		{
+			return (::System::Collections::Generic::HashSet_1<::AkRoomAwareObject*>**)UnitySDK::FromName("", "AkRoomAwareManager")->GetStaticField(0x560E8);
 		}
 
 		static ::System::Void _cctor()

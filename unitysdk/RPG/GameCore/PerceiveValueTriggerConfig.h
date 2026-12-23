@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PerceiveValueTriggerConfig; }
 
-#define RPG_GAMECORE_PERCEIVEVALUETRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB0EA20)
-#define RPG_GAMECORE_PERCEIVEVALUETRIGGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB0E8C0)
+#define RPG_GAMECORE_PERCEIVEVALUETRIGGERCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9B8FD0)
+#define RPG_GAMECORE_PERCEIVEVALUETRIGGERCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9B8E70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PerceiveValueTriggerConfig_TypeDefinitionIndex = 22588;
+	inline static constexpr unsigned int PerceiveValueTriggerConfig_TypeDefinitionIndex = 23235;
 
 	class PerceiveValueTriggerConfig : public ::RPG::GameCore::JsonConfig
 	{

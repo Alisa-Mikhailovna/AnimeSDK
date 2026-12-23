@@ -4,10 +4,10 @@
 namespace System { class Exception; }
 namespace System { class String; }
 
-#define GMAHIIGLGPE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x16A4C000)
-#define GMAHIIGLGPE_CTOR_OFFSET UNITYSDK_OFFSET(0x16A4BFA0)
+#define GMAHIIGLGPE_CTOR_1_OFFSET UNITYSDK_OFFSET(0x17568EB0)
+#define GMAHIIGLGPE_CTOR_OFFSET UNITYSDK_OFFSET(0x17568E50)
 
-inline static constexpr unsigned int GMAHIIGLGPE_TypeDefinitionIndex = 69448;
+inline static constexpr unsigned int GMAHIIGLGPE_TypeDefinitionIndex = 70649;
 
 	class GMAHIIGLGPE : public ::System::Exception
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RogueMagicShowScepterActiveEffect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GCHFIHAEIPI_CTOR_OFFSET UNITYSDK_OFFSET(0x168A2090)
-#define GCHFIHAEIPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x168A20C0)
+#define GCHFIHAEIPI_CTOR_OFFSET UNITYSDK_OFFSET(0x173E8430)
+#define GCHFIHAEIPI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173E8460)
 
-inline static constexpr unsigned int GCHFIHAEIPI_TypeDefinitionIndex = 59726;
+inline static constexpr unsigned int GCHFIHAEIPI_TypeDefinitionIndex = 60860;
 
 	class GCHFIHAEIPI
 	{

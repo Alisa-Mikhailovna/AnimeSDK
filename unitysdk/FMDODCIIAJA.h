@@ -6,11 +6,11 @@ class KDBJHIOOOLB;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define FMDODCIIAJA_CTOR_OFFSET UNITYSDK_OFFSET(0x167C0680)
-#define FMDODCIIAJA_ICBPOKHOLOE_OFFSET UNITYSDK_OFFSET(0x167C0470)
-#define FMDODCIIAJA_IDOFFOMIPIC_OFFSET UNITYSDK_OFFSET(0x167C05A0)
+#define FMDODCIIAJA_CTOR_OFFSET UNITYSDK_OFFSET(0x172B35A0)
+#define FMDODCIIAJA_ICBPOKHOLOE_OFFSET UNITYSDK_OFFSET(0x172B3390)
+#define FMDODCIIAJA_IDOFFOMIPIC_OFFSET UNITYSDK_OFFSET(0x172B34C0)
 
-inline static constexpr unsigned int FMDODCIIAJA_TypeDefinitionIndex = 81992;
+inline static constexpr unsigned int FMDODCIIAJA_TypeDefinitionIndex = 83903;
 
 	class FMDODCIIAJA : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ClockParkCheckPointType_TypeDefinitionIndex = 11176;
+	inline static constexpr unsigned int ClockParkCheckPointType_TypeDefinitionIndex = 11508;
 
 	enum class ClockParkCheckPointType : ::System::Int32
 	{

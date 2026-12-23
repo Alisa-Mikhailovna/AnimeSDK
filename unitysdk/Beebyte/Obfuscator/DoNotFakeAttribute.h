@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define BEEBYTE_OBFUSCATOR_DONOTFAKEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB570000)
+#define BEEBYTE_OBFUSCATOR_DONOTFAKEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0xB8A7000)
 
 namespace Beebyte::Obfuscator
 {
-	inline static constexpr unsigned int DoNotFakeAttribute_TypeDefinitionIndex = 48061;
+	inline static constexpr unsigned int DoNotFakeAttribute_TypeDefinitionIndex = 48907;
 
 	class DoNotFakeAttribute : public ::System::Attribute
 	{

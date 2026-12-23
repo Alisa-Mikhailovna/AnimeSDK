@@ -7,12 +7,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HeliobusPostTypeConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HELIOBUSPOSTTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9770B0)
-#define RPG_GAMECORE_HELIOBUSPOSTTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9769E0)
+#define RPG_GAMECORE_HELIOBUSPOSTTYPECONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F850B60)
+#define RPG_GAMECORE_HELIOBUSPOSTTYPECONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F850490)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HeliobusPostTypeConfigRow_TypeDefinitionIndex = 13912;
+	inline static constexpr unsigned int HeliobusPostTypeConfigRow_TypeDefinitionIndex = 14278;
 
 	class HeliobusPostTypeConfigRow : public ::System::Object
 	{

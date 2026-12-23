@@ -7,22 +7,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class B51RacingStatRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_B51RACINGSTATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E655900)
-#define RPG_GAMECORE_B51RACINGSTATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E655600)
+#define RPG_GAMECORE_B51RACINGSTATROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4F01A0)
+#define RPG_GAMECORE_B51RACINGSTATROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4EFEA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int B51RacingStatRow_TypeDefinitionIndex = 10982;
+	inline static constexpr unsigned int B51RacingStatRow_TypeDefinitionIndex = 11274;
 
 	class B51RacingStatRow : public ::System::Object
 	{
 	public:
-		::System::String* IconPath; // 0x10
-		::Il2CppArray<::System::UInt32>* TierRequireValueList; // 0x18
+		::Il2CppArray<::System::UInt32>* TierRequireValueList; // 0x10
+		::System::String* IconPath; // 0x18
 		::RPG::Client::TextID Desc; // 0x20
-		::RPG::Client::TextID Name; // 0x30
-		::System::Single ExtraRatio; // 0x40
-		::RPG::GameCore::B51RacingStatType ID; // 0x44
+		::RPG::GameCore::B51RacingStatType ID; // 0x30
+		::System::Single ExtraRatio; // 0x34
+		::RPG::Client::TextID Name; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_B51RACINGSTATROW_CTOR_OFFSET))(this);

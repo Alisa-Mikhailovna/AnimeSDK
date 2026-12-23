@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define MONOCAMERAANIM_CTOR_OFFSET UNITYSDK_OFFSET(0xC30D150)
+#define MONOCAMERAANIM_CTOR_OFFSET UNITYSDK_OFFSET(0xCAAB7B0)
 
-inline static constexpr unsigned int MonoCameraAnim_TypeDefinitionIndex = 48595;
+inline static constexpr unsigned int MonoCameraAnim_TypeDefinitionIndex = 49441;
 
 	class MonoCameraAnim : public ::UnityEngine::MonoBehaviour
 	{

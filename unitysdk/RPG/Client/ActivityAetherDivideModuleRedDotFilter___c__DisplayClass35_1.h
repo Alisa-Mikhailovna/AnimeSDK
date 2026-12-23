@@ -4,14 +4,13 @@
 namespace RPG::Client { class ActivityAetherDivideData; }
 namespace RPG::Client { class ActivityAetherDivideModuleRedDotFilter; }
 
-#define RPG_CLIENT_ACTIVITYAETHERDIVIDEMODULEREDDOTFILTER___C__DISPLAYCLASS35_1_CTOR_OFFSET UNITYSDK_OFFSET(0xCCF5BE0)
-#define RPG_CLIENT_ACTIVITYAETHERDIVIDEMODULEREDDOTFILTER___C__DISPLAYCLASS35_1___RECONSTRUCTTYPEGROUPIDLIST_B__1_OFFSET UNITYSDK_OFFSET(0xCCF6030)
+#define RPG_CLIENT_ACTIVITYAETHERDIVIDEMODULEREDDOTFILTER___C__DISPLAYCLASS35_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD5652D0)
+#define RPG_CLIENT_ACTIVITYAETHERDIVIDEMODULEREDDOTFILTER___C__DISPLAYCLASS35_1___RECONSTRUCTTYPEGROUPIDLIST_B__1_OFFSET UNITYSDK_OFFSET(0xD565720)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivityAetherDivideModuleRedDotFilter___c__DisplayClass35_1_TypeDefinitionIndex = 68757;
+	inline static constexpr unsigned int ActivityAetherDivideModuleRedDotFilter___c__DisplayClass35_1_TypeDefinitionIndex = 69958;
 
-	template <typename T>
 	class ActivityAetherDivideModuleRedDotFilter___c__DisplayClass35_1 : public ::System::Object
 	{
 	public:

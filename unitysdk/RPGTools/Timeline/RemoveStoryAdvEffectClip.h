@@ -8,13 +8,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_REMOVESTORYADVEFFECTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF40E6F0)
-#define RPGTOOLS_TIMELINE_REMOVESTORYADVEFFECTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF40E880)
-#define RPGTOOLS_TIMELINE_REMOVESTORYADVEFFECTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF40E6E0)
+#define RPGTOOLS_TIMELINE_REMOVESTORYADVEFFECTCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFDE4650)
+#define RPGTOOLS_TIMELINE_REMOVESTORYADVEFFECTCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE47B0)
+#define RPGTOOLS_TIMELINE_REMOVESTORYADVEFFECTCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFDE4640)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int RemoveStoryAdvEffectClip_TypeDefinitionIndex = 49357;
+	inline static constexpr unsigned int RemoveStoryAdvEffectClip_TypeDefinitionIndex = 50217;
 
 	class RemoveStoryAdvEffectClip : public ::UnityEngine::Playables::PlayableAsset
 	{

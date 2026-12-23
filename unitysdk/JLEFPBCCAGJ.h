@@ -3,10 +3,10 @@
 #include "unitysdk/HPDMDPFCDKJ.h"
 #include "unitysdk/Unity/Collections/NativeArray_1.h"
 
-#define JLEFPBCCAGJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0x14FA0)
-#define JLEFPBCCAGJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0x14FB0)
+#define JLEFPBCCAGJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0x17930)
+#define JLEFPBCCAGJ_EXECUTE_OFFSET UNITYSDK_OFFSET(0x17940)
 
-inline static constexpr unsigned int JLEFPBCCAGJ_TypeDefinitionIndex = 59027;
+inline static constexpr unsigned int JLEFPBCCAGJ_TypeDefinitionIndex = 60159;
 
 	struct alignas(8) JLEFPBCCAGJ
 	{

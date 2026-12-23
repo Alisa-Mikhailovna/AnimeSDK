@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BindTimeRewindMultiControlType_TypeDefinitionIndex = 17739;
+	inline static constexpr unsigned int BindTimeRewindMultiControlType_TypeDefinitionIndex = 18359;
 
 	enum class BindTimeRewindMultiControlType : ::System::Int32
 	{

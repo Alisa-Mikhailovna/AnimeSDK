@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActionBarUIStatus_TypeDefinitionIndex = 25148;
+	inline static constexpr unsigned int ActionBarUIStatus_TypeDefinitionIndex = 25805;
 
 	enum class ActionBarUIStatus : ::System::Int32
 	{

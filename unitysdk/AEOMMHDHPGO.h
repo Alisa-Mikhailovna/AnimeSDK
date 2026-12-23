@@ -6,10 +6,10 @@ namespace RPG::Client::ActivityIdleLive { class IIdleLiveAvatarData; }
 namespace RPG::Client::ActivityIdleLive { class IdleLiveBaseTeamInfo; }
 namespace RPG::Client::ActivityIdleLive { class SpEquipSlotInfo; }
 
-#define AEOMMHDHPGO_BUILD_OFFSET UNITYSDK_OFFSET(0xD5B5A70)
-#define AEOMMHDHPGO_CTOR_OFFSET UNITYSDK_OFFSET(0xD5B5A50)
+#define AEOMMHDHPGO_BUILD_OFFSET UNITYSDK_OFFSET(0xDA8FF00)
+#define AEOMMHDHPGO_CTOR_OFFSET UNITYSDK_OFFSET(0xDA8FEE0)
 
-inline static constexpr unsigned int AEOMMHDHPGO_TypeDefinitionIndex = 77461;
+inline static constexpr unsigned int AEOMMHDHPGO_TypeDefinitionIndex = 78705;
 
 	class AEOMMHDHPGO
 	{

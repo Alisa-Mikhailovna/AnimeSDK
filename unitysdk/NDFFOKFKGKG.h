@@ -3,18 +3,18 @@
 #include "unitysdk/FMPCODLIOLG.h"
 namespace UnityEngine { class Animation; }
 
-#define NDFFOKFKGKG_CTOR_OFFSET UNITYSDK_OFFSET(0xC3ABDC0)
-#define NDFFOKFKGKG_JHJODHHJLAK_OFFSET UNITYSDK_OFFSET(0xC3ABD30)
-#define NDFFOKFKGKG_JJBGNJFCHPL_OFFSET UNITYSDK_OFFSET(0xC3ABB20)
-#define NDFFOKFKGKG__ONBIND_OFFSET UNITYSDK_OFFSET(0xC3ABA80)
+#define NDFFOKFKGKG_CTOR_OFFSET UNITYSDK_OFFSET(0xCB9A070)
+#define NDFFOKFKGKG_JHJODHHJLAK_OFFSET UNITYSDK_OFFSET(0xCB99FE0)
+#define NDFFOKFKGKG_JJBGNJFCHPL_OFFSET UNITYSDK_OFFSET(0xCB99DD0)
+#define NDFFOKFKGKG__ONBIND_OFFSET UNITYSDK_OFFSET(0xCB99D30)
 
-inline static constexpr unsigned int NDFFOKFKGKG_TypeDefinitionIndex = 73872;
+inline static constexpr unsigned int NDFFOKFKGKG_TypeDefinitionIndex = 75083;
 
 	class NDFFOKFKGKG : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Animation* JPHOOFFIAAH; // 0x60
-		::System::Boolean AKBPNMEFGAO; // 0x68
+		::UnityEngine::Animation* JPHOOFFIAAH; // 0x68
+		::System::Boolean AKBPNMEFGAO; // 0x70
 		// static const ::System::String* DJCBDJMACFH; // 0x0
 		// static const ::System::String* CJONLJJPLJM; // 0x0
 		// static const ::System::String* JHNBEJJJLCO; // 0x0

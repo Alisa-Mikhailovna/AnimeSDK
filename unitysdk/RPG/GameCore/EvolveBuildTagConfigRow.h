@@ -7,22 +7,22 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EvolveBuildTagConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EVOLVEBUILDTAGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8962C0)
-#define RPG_GAMECORE_EVOLVEBUILDTAGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E895B30)
+#define RPG_GAMECORE_EVOLVEBUILDTAGCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F72B0E0)
+#define RPG_GAMECORE_EVOLVEBUILDTAGCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F72A950)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildTagConfigRow_TypeDefinitionIndex = 11466;
+	inline static constexpr unsigned int EvolveBuildTagConfigRow_TypeDefinitionIndex = 11829;
 
 	class EvolveBuildTagConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* IconPath; // 0x10
-		::RPG::Client::TextID Name; // 0x18
-		::RPG::GameCore::EvolveBuildSeason Season; // 0x28
-		::System::UInt32 ID; // 0x2C
-		::System::UInt32 ExtraEffectID; // 0x30
-		::System::UInt32 ShopSkillID; // 0x34
+		::RPG::GameCore::EvolveBuildSeason Season; // 0x18
+		::System::UInt32 ShopSkillID; // 0x1C
+		::RPG::Client::TextID Name; // 0x20
+		::System::UInt32 ID; // 0x30
+		::System::UInt32 ExtraEffectID; // 0x34
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_EVOLVEBUILDTAGCONFIGROW_CTOR_OFFSET))(this);

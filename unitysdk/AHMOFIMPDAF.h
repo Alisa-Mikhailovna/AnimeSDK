@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByPropIsCreateByActiveSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AHMOFIMPDAF_CTOR_OFFSET UNITYSDK_OFFSET(0xF147FE0)
-#define AHMOFIMPDAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF148010)
+#define AHMOFIMPDAF_CTOR_OFFSET UNITYSDK_OFFSET(0xF5917B0)
+#define AHMOFIMPDAF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF5917E0)
 
-inline static constexpr unsigned int AHMOFIMPDAF_TypeDefinitionIndex = 53713;
+inline static constexpr unsigned int AHMOFIMPDAF_TypeDefinitionIndex = 54841;
 
 	class AHMOFIMPDAF
 	{

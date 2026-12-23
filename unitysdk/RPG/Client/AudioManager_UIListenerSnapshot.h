@@ -6,7 +6,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudioManager_UIListenerSnapshot_TypeDefinitionIndex = 61010;
+	inline static constexpr unsigned int AudioManager_UIListenerSnapshot_TypeDefinitionIndex = 62147;
 
 	struct alignas(8) AudioManager_UIListenerSnapshot
 	{

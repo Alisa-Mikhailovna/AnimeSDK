@@ -4,7 +4,7 @@
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DestroyObj_1_TypeDefinitionIndex = 36429;
+	inline static constexpr unsigned int DestroyObj_1_TypeDefinitionIndex = 37187;
 
 	template <typename T>
 	class DestroyObj_1 : public ::System::MulticastDelegate

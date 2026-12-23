@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/AIVariable.h"
 namespace System { class Object; }
 
-#define GKHNBMDPFNO_CTOR_OFFSET UNITYSDK_OFFSET(0x169D4CC0)
+#define GKHNBMDPFNO_CTOR_OFFSET UNITYSDK_OFFSET(0x17534EA0)
 
-inline static constexpr unsigned int GKHNBMDPFNO_TypeDefinitionIndex = 55498;
+inline static constexpr unsigned int GKHNBMDPFNO_TypeDefinitionIndex = 56627;
 
 	class GKHNBMDPFNO : public ::RPG::GameCore::AIVariable
 	{

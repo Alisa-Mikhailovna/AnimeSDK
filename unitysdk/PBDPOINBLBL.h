@@ -3,9 +3,9 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class Type; }
 
-#define PBDPOINBLBL_CTOR_OFFSET UNITYSDK_OFFSET(0xC8EE010)
+#define PBDPOINBLBL_CTOR_OFFSET UNITYSDK_OFFSET(0xD0FD050)
 
-inline static constexpr unsigned int PBDPOINBLBL_TypeDefinitionIndex = 50405;
+inline static constexpr unsigned int PBDPOINBLBL_TypeDefinitionIndex = 51262;
 
 	class PBDPOINBLBL : public ::System::Attribute
 	{

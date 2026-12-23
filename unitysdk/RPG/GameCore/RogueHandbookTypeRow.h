@@ -6,21 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueHandbookTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ROGUEHANDBOOKTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC18AD0)
-#define RPG_GAMECORE_ROGUEHANDBOOKTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC183B0)
+#define RPG_GAMECORE_ROGUEHANDBOOKTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FABFD50)
+#define RPG_GAMECORE_ROGUEHANDBOOKTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FABF630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueHandbookTypeRow_TypeDefinitionIndex = 14984;
+	inline static constexpr unsigned int RogueHandbookTypeRow_TypeDefinitionIndex = 15352;
 
 	class RogueHandbookTypeRow : public ::System::Object
 	{
 	public:
 		::System::String* HandBookIconPath; // 0x10
-		::System::UInt32 HandBookType; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID RogueHandBookType; // 0x20
-		::RPG::Client::TextID RogueHandBookDesc; // 0x30
+		::RPG::Client::TextID RogueHandBookType; // 0x18
+		::RPG::Client::TextID RogueHandBookDesc; // 0x28
+		::System::UInt32 HandBookType; // 0x38
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ROGUEHANDBOOKTYPEROW_CTOR_OFFSET))(this);

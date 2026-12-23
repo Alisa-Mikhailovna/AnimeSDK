@@ -4,10 +4,10 @@
 class PJJKDGFODDL;
 namespace System { class String; }
 
-#define PJJKDGFODDL___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCBBCF20)
-#define PJJKDGFODDL___C__DISPLAYCLASS28_0___HIDESELFSLOT_B__0_OFFSET UNITYSDK_OFFSET(0xCBBE270)
+#define PJJKDGFODDL___C__DISPLAYCLASS28_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD3DA4A0)
+#define PJJKDGFODDL___C__DISPLAYCLASS28_0___HIDESELFSLOT_B__0_OFFSET UNITYSDK_OFFSET(0xD3DB890)
 
-inline static constexpr unsigned int PJJKDGFODDL___c__DisplayClass28_0_TypeDefinitionIndex = 77967;
+inline static constexpr unsigned int PJJKDGFODDL___c__DisplayClass28_0_TypeDefinitionIndex = 79211;
 
 	class PJJKDGFODDL___c__DisplayClass28_0 : public ::System::Object
 	{

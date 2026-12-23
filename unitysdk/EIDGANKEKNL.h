@@ -5,24 +5,24 @@ namespace System { class String; }
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Image; }
 
-#define EIDGANKEKNL_AGLAMBFJFIA_OFFSET UNITYSDK_OFFSET(0x163FCEE0)
-#define EIDGANKEKNL_CTOR_OFFSET UNITYSDK_OFFSET(0x163FCF70)
-#define EIDGANKEKNL_JJKEICHBLLC_OFFSET UNITYSDK_OFFSET(0x163FCD70)
-#define EIDGANKEKNL__ONBIND_OFFSET UNITYSDK_OFFSET(0x163FCB00)
+#define EIDGANKEKNL_AGLAMBFJFIA_OFFSET UNITYSDK_OFFSET(0x16EB16A0)
+#define EIDGANKEKNL_CTOR_OFFSET UNITYSDK_OFFSET(0x16EB1730)
+#define EIDGANKEKNL_JJKEICHBLLC_OFFSET UNITYSDK_OFFSET(0x16EB1520)
+#define EIDGANKEKNL__ONBIND_OFFSET UNITYSDK_OFFSET(0x16EB12B0)
 
-inline static constexpr unsigned int EIDGANKEKNL_TypeDefinitionIndex = 73907;
+inline static constexpr unsigned int EIDGANKEKNL_TypeDefinitionIndex = 75118;
 
 	class EIDGANKEKNL : public ::FMPCODLIOLG
 	{
 	public:
-		::UnityEngine::Transform* CNPOCMJEMLP; // 0x60
-		::System::String* FHFGFIPPKDH; // 0x68
+		::UnityEngine::Transform* HMCPKNPBAJN; // 0x68
 		::UnityEngine::Transform* EOIBPJEAFFC; // 0x70
 		::UnityEngine::UI::Image* LCPFCFOENPI; // 0x78
-		::System::String* BDACPPLKLGL; // 0x80
-		::System::String* MPEGEIGHBOM; // 0x88
-		::UnityEngine::Transform* HMCPKNPBAJN; // 0x90
-		::UnityEngine::UI::Image* HNKPLEBEAKM; // 0x98
+		::UnityEngine::UI::Image* HNKPLEBEAKM; // 0x80
+		::System::String* FHFGFIPPKDH; // 0x88
+		::System::String* BDACPPLKLGL; // 0x90
+		::System::String* MPEGEIGHBOM; // 0x98
+		::UnityEngine::Transform* CNPOCMJEMLP; // 0xA0
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EIDGANKEKNL_CTOR_OFFSET))(this);

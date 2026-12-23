@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define IDFLBPDMILK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCC050)
+#define IDFLBPDMILK_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3E6A0)
 
-inline static constexpr unsigned int IDFLBPDMILK_TypeDefinitionIndex = 43140;
+inline static constexpr unsigned int IDFLBPDMILK_TypeDefinitionIndex = 43788;
 
 	class IDFLBPDMILK : public ::System::Object
 	{

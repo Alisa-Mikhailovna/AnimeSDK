@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define BFHIMEJGBAK_CTOR_OFFSET UNITYSDK_OFFSET(0xB7EDEF0)
-#define BFHIMEJGBAK_GMKENGMMLKP_OFFSET UNITYSDK_OFFSET(0xB7EDEE0)
+#define BFHIMEJGBAK_CTOR_OFFSET UNITYSDK_OFFSET(0xBF0EBC0)
+#define BFHIMEJGBAK_GMKENGMMLKP_OFFSET UNITYSDK_OFFSET(0xBF0EBB0)
 
-inline static constexpr unsigned int BFHIMEJGBAK_TypeDefinitionIndex = 56575;
+inline static constexpr unsigned int BFHIMEJGBAK_TypeDefinitionIndex = 57704;
 
 	class BFHIMEJGBAK : public ::System::Object
 	{

@@ -4,7 +4,7 @@
 
 namespace RPG::GCFreeClosure
 {
-	inline static constexpr unsigned int FuncClosureR_1_TypeDefinitionIndex = 6506;
+	inline static constexpr unsigned int FuncClosureR_1_TypeDefinitionIndex = 6519;
 
 	template <typename T>
 	struct alignas(4) FuncClosureR_1

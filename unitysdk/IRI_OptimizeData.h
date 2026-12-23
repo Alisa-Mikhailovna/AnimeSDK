@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 
-#define IRI_OPTIMIZEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xB86C3C0)
+#define IRI_OPTIMIZEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xBF408D0)
 
-inline static constexpr unsigned int IRI_OptimizeData_TypeDefinitionIndex = 48209;
+inline static constexpr unsigned int IRI_OptimizeData_TypeDefinitionIndex = 49055;
 
 	class IRI_OptimizeData : public ::UnityEngine::MonoBehaviour
 	{

@@ -5,18 +5,18 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class UIPageBGMRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_UIPAGEBGMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE83B80)
-#define RPG_GAMECORE_UIPAGEBGMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE831A0)
+#define RPG_GAMECORE_UIPAGEBGMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2DAF0)
+#define RPG_GAMECORE_UIPAGEBGMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FD2D110)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UIPageBGMRow_TypeDefinitionIndex = 15556;
+	inline static constexpr unsigned int UIPageBGMRow_TypeDefinitionIndex = 15926;
 
 	class UIPageBGMRow : public ::System::Object
 	{
 	public:
-		::System::String* BGMEvent; // 0x10
-		::System::String* PagePrefab; // 0x18
+		::System::String* PagePrefab; // 0x10
+		::System::String* BGMEvent; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_UIPAGEBGMROW_CTOR_OFFSET))(this);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/GGJFAFONDHN.h"
 
-#define MOBOBPALBPO_CTOR_OFFSET UNITYSDK_OFFSET(0xC2E3540)
+#define MOBOBPALBPO_CTOR_OFFSET UNITYSDK_OFFSET(0xCA7AC20)
 
-inline static constexpr unsigned int MOBOBPALBPO_TypeDefinitionIndex = 50592;
+inline static constexpr unsigned int MOBOBPALBPO_TypeDefinitionIndex = 51449;
 
 	class MOBOBPALBPO : public ::GGJFAFONDHN
 	{

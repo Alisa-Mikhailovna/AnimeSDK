@@ -6,19 +6,19 @@ namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class SetActionDelay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNMIKPBMABO_CCTOR_OFFSET UNITYSDK_OFFSET(0x12DD22A0)
-#define DNMIKPBMABO_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD2390)
-#define DNMIKPBMABO_GEJNOLBPEBO_OFFSET UNITYSDK_OFFSET(0x12DD27B0)
-#define DNMIKPBMABO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DD23C0)
+#define DNMIKPBMABO_CCTOR_OFFSET UNITYSDK_OFFSET(0x13E877E0)
+#define DNMIKPBMABO_CTOR_OFFSET UNITYSDK_OFFSET(0x13E878D0)
+#define DNMIKPBMABO_GEJNOLBPEBO_OFFSET UNITYSDK_OFFSET(0x13E87CF0)
+#define DNMIKPBMABO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E87900)
 
-inline static constexpr unsigned int DNMIKPBMABO_TypeDefinitionIndex = 56518;
+inline static constexpr unsigned int DNMIKPBMABO_TypeDefinitionIndex = 57647;
 
 	class DNMIKPBMABO
 	{
 	public:
 		static ::RPG::FuncBinder_4<::RPG::GameCore::GameEntity*, ::RPG::GameCore::FixPoint, ::RPG::GameCore::FixPoint, ::RPG::GameCore::FixPoint>** StaticGet_ONFNEAPDKDG()
 		{
-			return (::RPG::FuncBinder_4<::RPG::GameCore::GameEntity*, ::RPG::GameCore::FixPoint, ::RPG::GameCore::FixPoint, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "DNMIKPBMABO")->GetStaticField(0x6DA30);
+			return (::RPG::FuncBinder_4<::RPG::GameCore::GameEntity*, ::RPG::GameCore::FixPoint, ::RPG::GameCore::FixPoint, ::RPG::GameCore::FixPoint>**)UnitySDK::FromName("", "DNMIKPBMABO")->GetStaticField(0x5FC80);
 		}
 
 		static ::System::Void _cctor()

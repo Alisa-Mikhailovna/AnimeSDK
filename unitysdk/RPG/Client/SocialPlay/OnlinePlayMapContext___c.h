@@ -6,25 +6,25 @@ namespace RPG::Client::NavMap { class SubTabData; }
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_SOCIALPLAY_ONLINEPLAYMAPCONTEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xEB57A90)
-#define RPG_CLIENT_SOCIALPLAY_ONLINEPLAYMAPCONTEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xEB57AD0)
-#define RPG_CLIENT_SOCIALPLAY_ONLINEPLAYMAPCONTEXT___C__GETMAINTABLIST_B__3_0_OFFSET UNITYSDK_OFFSET(0xEB57AE0)
+#define RPG_CLIENT_SOCIALPLAY_ONLINEPLAYMAPCONTEXT___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF50F8D0)
+#define RPG_CLIENT_SOCIALPLAY_ONLINEPLAYMAPCONTEXT___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF50F910)
+#define RPG_CLIENT_SOCIALPLAY_ONLINEPLAYMAPCONTEXT___C__GETMAINTABLIST_B__3_0_OFFSET UNITYSDK_OFFSET(0xF50F920)
 
 namespace RPG::Client::SocialPlay
 {
-	inline static constexpr unsigned int OnlinePlayMapContext___c_TypeDefinitionIndex = 76647;
+	inline static constexpr unsigned int OnlinePlayMapContext___c_TypeDefinitionIndex = 77891;
 
 	class OnlinePlayMapContext___c : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::NavMap::SubTabData*, ::RPG::Client::NavMap::IMainTab*>** StaticGet___9__3_0()
 		{
-			return (::System::Func_2<::RPG::Client::NavMap::SubTabData*, ::RPG::Client::NavMap::IMainTab*>**)UnitySDK::FromName("RPG.Client.SocialPlay", "<>c")->GetStaticField(0x73A10);
+			return (::System::Func_2<::RPG::Client::NavMap::SubTabData*, ::RPG::Client::NavMap::IMainTab*>**)UnitySDK::FromName("RPG.Client.SocialPlay", "<>c")->GetStaticField(0xEBC0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client.SocialPlay", "<>c")->GetStaticField(0x73A18);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client.SocialPlay", "<>c")->GetStaticField(0xEBC8);
 		}
 
 		static ::System::Void _cctor()

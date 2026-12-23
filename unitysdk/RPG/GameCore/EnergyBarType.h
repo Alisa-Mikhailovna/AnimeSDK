@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EnergyBarType_TypeDefinitionIndex = 16715;
+	inline static constexpr unsigned int EnergyBarType_TypeDefinitionIndex = 17150;
 
 	enum class EnergyBarType : ::System::Int32
 	{

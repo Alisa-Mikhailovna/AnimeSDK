@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightTraitConfig; }
 
-#define RPG_CLIENT_GRIDFIGHTPHANIONUNIQUETRAITEFFECT___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDC27060)
-#define RPG_CLIENT_GRIDFIGHTPHANIONUNIQUETRAITEFFECT___C__DISPLAYCLASS12_0__SHOULDSHOWROLECARDBONUS_B__0_OFFSET UNITYSDK_OFFSET(0xDC275A0)
+#define RPG_CLIENT_GRIDFIGHTPHANIONUNIQUETRAITEFFECT___C__DISPLAYCLASS12_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE5C7340)
+#define RPG_CLIENT_GRIDFIGHTPHANIONUNIQUETRAITEFFECT___C__DISPLAYCLASS12_0__SHOULDSHOWROLECARDBONUS_B__0_OFFSET UNITYSDK_OFFSET(0xE5C79B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightPhanionUniqueTraitEffect___c__DisplayClass12_0_TypeDefinitionIndex = 67224;
+	inline static constexpr unsigned int GridFightPhanionUniqueTraitEffect___c__DisplayClass12_0_TypeDefinitionIndex = 68416;
 
 	class GridFightPhanionUniqueTraitEffect___c__DisplayClass12_0 : public ::System::Object
 	{

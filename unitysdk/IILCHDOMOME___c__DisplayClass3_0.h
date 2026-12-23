@@ -9,20 +9,20 @@ namespace RPG::Client { class LobbyModule; }
 namespace System { class Action; }
 namespace System { template <typename T> class Func_1; }
 
-#define IILCHDOMOME___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0x174030C0)
-#define IILCHDOMOME___C__DISPLAYCLASS3_0__TRYCREATEANDOPEN_B__0_OFFSET UNITYSDK_OFFSET(0x17404410)
-#define IILCHDOMOME___C__DISPLAYCLASS3_0__TRYCREATEANDOPEN_B__2_OFFSET UNITYSDK_OFFSET(0x17404640)
-#define IILCHDOMOME___C__DISPLAYCLASS3_0__TRYCREATEANDOPEN_G___CREATELOBBY_1_OFFSET UNITYSDK_OFFSET(0x174044F0)
+#define IILCHDOMOME___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBDCB310)
+#define IILCHDOMOME___C__DISPLAYCLASS3_0__TRYCREATEANDOPEN_B__0_OFFSET UNITYSDK_OFFSET(0xBDCC660)
+#define IILCHDOMOME___C__DISPLAYCLASS3_0__TRYCREATEANDOPEN_B__2_OFFSET UNITYSDK_OFFSET(0xBDCC8A0)
+#define IILCHDOMOME___C__DISPLAYCLASS3_0__TRYCREATEANDOPEN_G___CREATELOBBY_1_OFFSET UNITYSDK_OFFSET(0xBDCC750)
 
-inline static constexpr unsigned int IILCHDOMOME___c__DisplayClass3_0_TypeDefinitionIndex = 67976;
+inline static constexpr unsigned int IILCHDOMOME___c__DisplayClass3_0_TypeDefinitionIndex = 69168;
 
 	class IILCHDOMOME___c__DisplayClass3_0 : public ::System::Object
 	{
 	public:
-		::IILCHDOMOME* __4__this; // 0x10
-		::System::Func_1<::FMHEHLIFNGJ*>* extInfoGetter; // 0x18
-		::System::Action* __9__2; // 0x20
-		::RPG::Client::LobbyModule* lobbyModule; // 0x28
+		::RPG::Client::LobbyModule* lobbyModule; // 0x10
+		::System::Action* __9__2; // 0x18
+		::IILCHDOMOME* __4__this; // 0x20
+		::System::Func_1<::FMHEHLIFNGJ*>* extInfoGetter; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + IILCHDOMOME___C__DISPLAYCLASS3_0_CTOR_OFFSET))(this);

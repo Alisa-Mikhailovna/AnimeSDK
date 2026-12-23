@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int CommandRobotPuzzleState_TypeDefinitionIndex = 81246;
+	inline static constexpr unsigned int CommandRobotPuzzleState_TypeDefinitionIndex = 83151;
 
 	enum class CommandRobotPuzzleState : ::System::Int32
 	{

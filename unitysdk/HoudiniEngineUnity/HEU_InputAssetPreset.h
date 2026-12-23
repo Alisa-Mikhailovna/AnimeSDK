@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_INPUTASSETPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1CAB4A10)
+#define HOUDINIENGINEUNITY_HEU_INPUTASSETPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1D8D03B0)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_InputAssetPreset_TypeDefinitionIndex = 41343;
+	inline static constexpr unsigned int HEU_InputAssetPreset_TypeDefinitionIndex = 42001;
 
 	class HEU_InputAssetPreset : public ::System::Object
 	{

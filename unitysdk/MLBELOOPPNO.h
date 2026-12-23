@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define MLBELOOPPNO_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E3CD7B0)
-#define MLBELOOPPNO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E3CDD80)
-#define MLBELOOPPNO_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E3CD920)
-#define MLBELOOPPNO_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E3CD220)
-#define MLBELOOPPNO_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E3CD4B0)
-#define MLBELOOPPNO_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E3CD9C0)
-#define MLBELOOPPNO_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E3CDA10)
-#define MLBELOOPPNO_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E3CD7F0)
-#define MLBELOOPPNO_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E3CD450)
-#define MLBELOOPPNO_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E3CD620)
-#define MLBELOOPPNO_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E3CD880)
-#define MLBELOOPPNO_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E3CD1A0)
+#define MLBELOOPPNO_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F273410)
+#define MLBELOOPPNO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2739E0)
+#define MLBELOOPPNO_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F273580)
+#define MLBELOOPPNO_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F272E80)
+#define MLBELOOPPNO_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F273110)
+#define MLBELOOPPNO_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F273620)
+#define MLBELOOPPNO_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F273670)
+#define MLBELOOPPNO_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F273450)
+#define MLBELOOPPNO_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F2730B0)
+#define MLBELOOPPNO_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F273280)
+#define MLBELOOPPNO_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F2734E0)
+#define MLBELOOPPNO_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F272E00)
 
-inline static constexpr unsigned int MLBELOOPPNO_TypeDefinitionIndex = 15047;
+inline static constexpr unsigned int MLBELOOPPNO_TypeDefinitionIndex = 15415;
 
 	class MLBELOOPPNO : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueMagicGambleUnitRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x425B0);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueMagicGambleUnitRow*>**)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x476D0);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x425B8);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x476D8);
 		}
 
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueMagicGambleUnitRow*>** StaticGet_EHNHPCGDOIO()
+		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::RogueMagicGambleUnitRow*>**)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x425C0);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0xE140);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x476E0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0xE141);
+			return (::System::Boolean*)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x105F0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "MLBELOOPPNO")->GetStaticField(0x105F1);
 		}
 
 		static ::System::Void _cctor()

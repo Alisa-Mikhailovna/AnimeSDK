@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NNKDKMBKFHC_FollowStartBatchState_TypeDefinitionIndex = 54674;
+inline static constexpr unsigned int NNKDKMBKFHC_FollowStartBatchState_TypeDefinitionIndex = 55803;
 
 	enum class NNKDKMBKFHC_FollowStartBatchState : ::System::Int32
 	{

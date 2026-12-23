@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class GroupInitMemberEntityTransform; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BHJBAJPFFPH_CTOR_OFFSET UNITYSDK_OFFSET(0xBB45D60)
-#define BHJBAJPFFPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB45D90)
+#define BHJBAJPFFPH_CTOR_OFFSET UNITYSDK_OFFSET(0xC536E30)
+#define BHJBAJPFFPH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC536E60)
 
-inline static constexpr unsigned int BHJBAJPFFPH_TypeDefinitionIndex = 54076;
+inline static constexpr unsigned int BHJBAJPFFPH_TypeDefinitionIndex = 55205;
 
 	class BHJBAJPFFPH
 	{

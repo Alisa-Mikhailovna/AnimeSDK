@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPGCamera { class CameraBlendState; }
 
-#define RPGCAMERA_CAMERASTATEFACTORY_CREATEBLENDSTATE_OFFSET UNITYSDK_OFFSET(0xB6DC110)
+#define RPGCAMERA_CAMERASTATEFACTORY_CREATEBLENDSTATE_OFFSET UNITYSDK_OFFSET(0xBA251F0)
 
 namespace RPGCamera
 {
-	inline static constexpr unsigned int CameraStateFactory_TypeDefinitionIndex = 46974;
+	inline static constexpr unsigned int CameraStateFactory_TypeDefinitionIndex = 47803;
 
 	class CameraStateFactory : public ::System::Object
 	{

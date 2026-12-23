@@ -3,10 +3,10 @@
 class CGHBOOLNOOJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define ABGLNFCIJNN_CTOR_OFFSET UNITYSDK_OFFSET(0xB7563C0)
-#define ABGLNFCIJNN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7563F0)
+#define ABGLNFCIJNN_CTOR_OFFSET UNITYSDK_OFFSET(0xBAA0830)
+#define ABGLNFCIJNN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAA0860)
 
-inline static constexpr unsigned int ABGLNFCIJNN_TypeDefinitionIndex = 56936;
+inline static constexpr unsigned int ABGLNFCIJNN_TypeDefinitionIndex = 58065;
 
 	class ABGLNFCIJNN
 	{

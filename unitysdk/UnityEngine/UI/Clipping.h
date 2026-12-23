@@ -5,11 +5,11 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine::UI { class RectMask2D; }
 
-#define UNITYENGINE_UI_CLIPPING_FINDCULLANDCLIPWORLDRECT_OFFSET UNITYSDK_OFFSET(0x20796260)
+#define UNITYENGINE_UI_CLIPPING_FINDCULLANDCLIPWORLDRECT_OFFSET UNITYSDK_OFFSET(0x2168D160)
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Clipping_TypeDefinitionIndex = 6710;
+	inline static constexpr unsigned int Clipping_TypeDefinitionIndex = 6723;
 
 	class Clipping : public ::System::Object
 	{

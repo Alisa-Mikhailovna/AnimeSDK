@@ -5,21 +5,21 @@ namespace RPG::Client::B51Racing { class B51RacingNewPartHintDialogControl; }
 namespace RPG::Client::B51Racing { class B51RacingNewPartHintDialogViewModel; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD114090)
-#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS14_0__ONCLOSECLICK_B__0_OFFSET UNITYSDK_OFFSET(0xD115160)
-#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS14_0__ONCLOSECLICK_B__1_OFFSET UNITYSDK_OFFSET(0xD115200)
+#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS14_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD9B4140)
+#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS14_0__ONCLOSECLICK_B__0_OFFSET UNITYSDK_OFFSET(0xD9B5210)
+#define RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS14_0__ONCLOSECLICK_B__1_OFFSET UNITYSDK_OFFSET(0xD9B52B0)
 
 namespace RPG::Client::B51Racing
 {
-	inline static constexpr unsigned int B51RacingNewPartHintDialogControl___c__DisplayClass14_0_TypeDefinitionIndex = 84572;
+	inline static constexpr unsigned int B51RacingNewPartHintDialogControl___c__DisplayClass14_0_TypeDefinitionIndex = 87244;
 
 	class B51RacingNewPartHintDialogControl___c__DisplayClass14_0 : public ::System::Object
 	{
 	public:
 		::RPG::Client::B51Racing::B51RacingNewPartHintDialogControl* __4__this; // 0x10
-		::System::Action* onComplete; // 0x18
-		::RPG::Client::B51Racing::B51RacingNewPartHintDialogViewModel* vm; // 0x20
-		::System::Action* __9__1; // 0x28
+		::RPG::Client::B51Racing::B51RacingNewPartHintDialogViewModel* vm; // 0x18
+		::System::Action* __9__1; // 0x20
+		::System::Action* onComplete; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_B51RACING_B51RACINGNEWPARTHINTDIALOGCONTROL___C__DISPLAYCLASS14_0_CTOR_OFFSET))(this);

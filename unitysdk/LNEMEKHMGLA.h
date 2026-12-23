@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define LNEMEKHMGLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5AD6B0)
+#define LNEMEKHMGLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3F0450)
 
-inline static constexpr unsigned int LNEMEKHMGLA_TypeDefinitionIndex = 5635;
+inline static constexpr unsigned int LNEMEKHMGLA_TypeDefinitionIndex = 5648;
 
 	class LNEMEKHMGLA : public ::System::Attribute
 	{

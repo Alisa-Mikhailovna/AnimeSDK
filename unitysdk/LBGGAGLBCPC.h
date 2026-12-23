@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LBGGAGLBCPC_TypeDefinitionIndex = 33723;
+inline static constexpr unsigned int LBGGAGLBCPC_TypeDefinitionIndex = 34481;
 
 	enum class LBGGAGLBCPC : ::System::Int32
 	{

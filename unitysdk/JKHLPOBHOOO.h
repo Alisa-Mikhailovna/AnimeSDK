@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAvatarGlobalBuffState; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JKHLPOBHOOO_CTOR_OFFSET UNITYSDK_OFFSET(0xBA454A0)
-#define JKHLPOBHOOO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA454D0)
+#define JKHLPOBHOOO_CTOR_OFFSET UNITYSDK_OFFSET(0xC132190)
+#define JKHLPOBHOOO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1321C0)
 
-inline static constexpr unsigned int JKHLPOBHOOO_TypeDefinitionIndex = 56532;
+inline static constexpr unsigned int JKHLPOBHOOO_TypeDefinitionIndex = 57661;
 
 	class JKHLPOBHOOO
 	{

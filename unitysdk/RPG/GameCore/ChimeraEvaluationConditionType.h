@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraEvaluationConditionType_TypeDefinitionIndex = 15982;
+	inline static constexpr unsigned int ChimeraEvaluationConditionType_TypeDefinitionIndex = 16352;
 
 	enum class ChimeraEvaluationConditionType : ::System::Int32
 	{

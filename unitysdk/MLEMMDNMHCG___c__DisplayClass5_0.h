@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class PHCMIJEDENP;
 
-#define MLEMMDNMHCG___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6F2090)
-#define MLEMMDNMHCG___C__DISPLAYCLASS5_0__GETTALENTPATH_B__0_OFFSET UNITYSDK_OFFSET(0x1D6F4660)
+#define MLEMMDNMHCG___C__DISPLAYCLASS5_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E535000)
+#define MLEMMDNMHCG___C__DISPLAYCLASS5_0__GETTALENTPATH_B__0_OFFSET UNITYSDK_OFFSET(0x1E5375D0)
 
-inline static constexpr unsigned int MLEMMDNMHCG___c__DisplayClass5_0_TypeDefinitionIndex = 42856;
+inline static constexpr unsigned int MLEMMDNMHCG___c__DisplayClass5_0_TypeDefinitionIndex = 43501;
 
 	class MLEMMDNMHCG___c__DisplayClass5_0 : public ::System::Object
 	{

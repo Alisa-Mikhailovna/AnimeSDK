@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameEntityPreset; }
 namespace RPG::GameCore { class LittleGamePresetConfigs; }
 
-#define RPG_GAMECORE_LITTLEGAMEPRESETCONFIGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA26140)
-#define RPG_GAMECORE_LITTLEGAMEPRESETCONFIGS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA26020)
+#define RPG_GAMECORE_LITTLEGAMEPRESETCONFIGS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D0640)
+#define RPG_GAMECORE_LITTLEGAMEPRESETCONFIGS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D04F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGamePresetConfigs_TypeDefinitionIndex = 19083;
+	inline static constexpr unsigned int LittleGamePresetConfigs_TypeDefinitionIndex = 19703;
 
 	class LittleGamePresetConfigs : public ::RPG::GameCore::JsonConfig
 	{

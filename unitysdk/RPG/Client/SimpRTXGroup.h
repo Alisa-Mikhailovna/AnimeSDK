@@ -10,13 +10,13 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Texture2D; }
 
-#define RPG_CLIENT_SIMPRTXGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0xEB33F30)
-#define RPG_CLIENT_SIMPRTXGROUP_FDDFOMEPNEB_OFFSET UNITYSDK_OFFSET(0xEB33D80)
-#define RPG_CLIENT_SIMPRTXGROUP_GNPJFOIBKCF_OFFSET UNITYSDK_OFFSET(0xEB33C10)
+#define RPG_CLIENT_SIMPRTXGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0xF4EE030)
+#define RPG_CLIENT_SIMPRTXGROUP_FDDFOMEPNEB_OFFSET UNITYSDK_OFFSET(0xF4EDE80)
+#define RPG_CLIENT_SIMPRTXGROUP_GNPJFOIBKCF_OFFSET UNITYSDK_OFFSET(0xF4EDD10)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpRTXGroup_TypeDefinitionIndex = 72152;
+	inline static constexpr unsigned int SimpRTXGroup_TypeDefinitionIndex = 73365;
 
 	class SimpRTXGroup : public ::System::Object
 	{

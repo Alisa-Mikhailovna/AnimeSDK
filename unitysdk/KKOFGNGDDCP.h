@@ -5,20 +5,20 @@ namespace RPG::GameCore { class FinishMazePuzzleChallenge; }
 namespace RPG::GameCore { class PropComponent; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKOFGNGDDCP_CTOR_OFFSET UNITYSDK_OFFSET(0xBD1FA90)
-#define KKOFGNGDDCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBD1FAA0)
-#define KKOFGNGDDCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD1FAE0)
-#define KKOFGNGDDCP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBD1FC50)
-#define KKOFGNGDDCP_TICK_OFFSET UNITYSDK_OFFSET(0xBD1FCA0)
+#define KKOFGNGDDCP_CTOR_OFFSET UNITYSDK_OFFSET(0xC4207D0)
+#define KKOFGNGDDCP_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC4207E0)
+#define KKOFGNGDDCP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC420820)
+#define KKOFGNGDDCP_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC420990)
+#define KKOFGNGDDCP_TICK_OFFSET UNITYSDK_OFFSET(0xC4209E0)
 
-inline static constexpr unsigned int KKOFGNGDDCP_TypeDefinitionIndex = 53960;
+inline static constexpr unsigned int KKOFGNGDDCP_TypeDefinitionIndex = 55089;
 
 	class KKOFGNGDDCP : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::PropComponent* GBLNDEKFNNJ; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
-		::RPG::GameCore::FinishMazePuzzleChallenge* OFKGLJOAMLD; // 0x28
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::FinishMazePuzzleChallenge* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::PropComponent* GBLNDEKFNNJ; // 0x28
 		::System::UInt32 DNCPEJNPCBC; // 0x30
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::FinishMazePuzzleChallenge* a2)
 		{

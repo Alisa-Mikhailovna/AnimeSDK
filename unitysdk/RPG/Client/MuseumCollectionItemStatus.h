@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MuseumCollectionItemStatus_TypeDefinitionIndex = 68277;
+	inline static constexpr unsigned int MuseumCollectionItemStatus_TypeDefinitionIndex = 69469;
 
 	enum class MuseumCollectionItemStatus : ::System::Int32
 	{

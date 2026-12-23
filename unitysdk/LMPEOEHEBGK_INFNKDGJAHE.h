@@ -1,0 +1,39 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/GameCore/ELevelPerformanceType.h"
+namespace System { class String; }
+
+#define LMPEOEHEBGK_INFNKDGJAHE_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
+#define LMPEOEHEBGK_INFNKDGJAHE_EQUALS_OFFSET UNITYSDK_OFFSET(0x3ED30D0)
+#define LMPEOEHEBGK_INFNKDGJAHE_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x3ED30F0)
+#define LMPEOEHEBGK_INFNKDGJAHE_TOSTRING_OFFSET UNITYSDK_OFFSET(0x3ED9E30)
+
+inline static constexpr unsigned int LMPEOEHEBGK_INFNKDGJAHE_TypeDefinitionIndex = 14868;
+
+	struct alignas(4) LMPEOEHEBGK_INFNKDGJAHE
+	{
+		::RPG::GameCore::ELevelPerformanceType DNGFHOEACBI; // 0x10
+		::System::UInt32 HNPDLANHONH; // 0x14
+		::System::Void _ctor(::RPG::GameCore::ELevelPerformanceType a1, ::System::UInt32 a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::ELevelPerformanceType, ::System::UInt32))((::PBYTE)hIl2Cpp + LMPEOEHEBGK_INFNKDGJAHE_CTOR_OFFSET))(this, a1, a2);
+		}
+
+		::System::String* ToString()
+		{
+			return ((::System::String*(*)(::PVOID))((::PBYTE)hIl2Cpp + LMPEOEHEBGK_INFNKDGJAHE_TOSTRING_OFFSET))(this);
+		}
+
+		/*
+		::System::Boolean Equals(::LMPEOEHEBGK_INFNKDGJAHE a1)
+		{
+			return ((::System::Boolean(*)(::PVOID, ::LMPEOEHEBGK_INFNKDGJAHE))((::PBYTE)hIl2Cpp + LMPEOEHEBGK_INFNKDGJAHE_EQUALS_OFFSET))(this, a1);
+		}
+		*/
+
+		::System::Int32 GetHashCode()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + LMPEOEHEBGK_INFNKDGJAHE_GETHASHCODE_OFFSET))(this);
+		}
+
+	};

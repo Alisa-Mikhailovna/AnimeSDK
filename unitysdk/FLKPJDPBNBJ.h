@@ -3,9 +3,9 @@
 #include "unitysdk/CFJDNIMHGOG.h"
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 
-#define FLKPJDPBNBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x167AD280)
+#define FLKPJDPBNBJ_CTOR_OFFSET UNITYSDK_OFFSET(0x172A0160)
 
-inline static constexpr unsigned int FLKPJDPBNBJ_TypeDefinitionIndex = 56792;
+inline static constexpr unsigned int FLKPJDPBNBJ_TypeDefinitionIndex = 57921;
 
 	class FLKPJDPBNBJ : public ::CFJDNIMHGOG
 	{

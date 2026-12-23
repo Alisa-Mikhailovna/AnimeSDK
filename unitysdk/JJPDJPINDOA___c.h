@@ -4,18 +4,18 @@
 class JJPDJPINDOA;
 namespace System { class Object; }
 
-#define JJPDJPINDOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FA94F60)
-#define JJPDJPINDOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA94FA0)
-#define JJPDJPINDOA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FA94FB0)
+#define JJPDJPINDOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2096FC80)
+#define JJPDJPINDOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2096FCC0)
+#define JJPDJPINDOA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2096FCD0)
 
-inline static constexpr unsigned int JJPDJPINDOA___c_TypeDefinitionIndex = 33810;
+inline static constexpr unsigned int JJPDJPINDOA___c_TypeDefinitionIndex = 34568;
 
 	class JJPDJPINDOA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x50290);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4F190);
 		}
 
 		static ::System::Void _cctor()

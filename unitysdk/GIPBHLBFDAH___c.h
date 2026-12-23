@@ -4,18 +4,18 @@
 class GIPBHLBFDAH;
 namespace System { class Object; }
 
-#define GIPBHLBFDAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7967E0)
-#define GIPBHLBFDAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F796820)
-#define GIPBHLBFDAH___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x1F796830)
+#define GIPBHLBFDAH___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206673F0)
+#define GIPBHLBFDAH___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20667430)
+#define GIPBHLBFDAH___C___CCTOR_B__53_0_OFFSET UNITYSDK_OFFSET(0x20667440)
 
-inline static constexpr unsigned int GIPBHLBFDAH___c_TypeDefinitionIndex = 28289;
+inline static constexpr unsigned int GIPBHLBFDAH___c_TypeDefinitionIndex = 29007;
 
 	class GIPBHLBFDAH___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12BB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6C950);
 		}
 
 		static ::System::Void _cctor()

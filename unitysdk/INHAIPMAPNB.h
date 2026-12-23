@@ -6,18 +6,18 @@ class KJAMNOGFAMJ;
 namespace RPG::Client { class RogueBuffInfo; }
 namespace RPG::Client { class RogueFormulaInfo; }
 
-#define INHAIPMAPNB_CJGPJLOJGML_OFFSET UNITYSDK_OFFSET(0xB81FEC0)
-#define INHAIPMAPNB_CTOR_OFFSET UNITYSDK_OFFSET(0xB81DDD0)
-#define INHAIPMAPNB_FMMKHGDNANK_OFFSET UNITYSDK_OFFSET(0xB81FF00)
-#define INHAIPMAPNB_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xB81FB90)
+#define INHAIPMAPNB_CJGPJLOJGML_OFFSET UNITYSDK_OFFSET(0xBEA8BC0)
+#define INHAIPMAPNB_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA6AB0)
+#define INHAIPMAPNB_FMMKHGDNANK_OFFSET UNITYSDK_OFFSET(0xBEA8C00)
+#define INHAIPMAPNB_JAGMPHPNAHM_OFFSET UNITYSDK_OFFSET(0xBEA8890)
 
-inline static constexpr unsigned int INHAIPMAPNB_TypeDefinitionIndex = 69018;
+inline static constexpr unsigned int INHAIPMAPNB_TypeDefinitionIndex = 70219;
 
 	class INHAIPMAPNB : public ::KOJHMGMKDPJ
 	{
 	public:
-		::RPG::Client::RogueFormulaInfo* PCCPCCCFBHJ; // 0x28
-		::KJAMNOGFAMJ* LEEMNOCGBOJ; // 0x30
+		::KJAMNOGFAMJ* LEEMNOCGBOJ; // 0x28
+		::RPG::Client::RogueFormulaInfo* PCCPCCCFBHJ; // 0x30
 		::System::Void _ctor(::NHHMEPILLHL a1, ::RPG::Client::RogueBuffInfo* a2, ::RPG::Client::RogueFormulaInfo* a3, ::KJAMNOGFAMJ* a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::NHHMEPILLHL, ::RPG::Client::RogueBuffInfo*, ::RPG::Client::RogueFormulaInfo*, ::KJAMNOGFAMJ*))((::PBYTE)hIl2Cpp + INHAIPMAPNB_CTOR_OFFSET))(this, a1, a2, a3, a4);

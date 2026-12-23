@@ -18,114 +18,114 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define CINEMACHINE_CINEMACHINECORE_ADDACTIVEBRAIN_OFFSET UNITYSDK_OFFSET(0x174AFF90)
-#define CINEMACHINE_CINEMACHINECORE_ADDACTIVECAMERA_OFFSET UNITYSDK_OFFSET(0x174C24B0)
-#define CINEMACHINE_CINEMACHINECORE_CAMERADESTROYED_OFFSET UNITYSDK_OFFSET(0x174C25A0)
-#define CINEMACHINE_CINEMACHINECORE_CAMERADISABLED_OFFSET UNITYSDK_OFFSET(0x174C29C0)
-#define CINEMACHINE_CINEMACHINECORE_CAMERAENABLED_OFFSET UNITYSDK_OFFSET(0x174C2660)
-#define CINEMACHINE_CINEMACHINECORE_CCTOR_OFFSET UNITYSDK_OFFSET(0x174C3770)
-#define CINEMACHINE_CINEMACHINECORE_CTOR_OFFSET UNITYSDK_OFFSET(0x174C23C0)
-#define CINEMACHINE_CINEMACHINECORE_DELAYMIXINGVCAMUPDATEORDER_OFFSET UNITYSDK_OFFSET(0x174C2A90)
-#define CINEMACHINE_CINEMACHINECORE_FINDPOTENTIALTARGETBRAIN_OFFSET UNITYSDK_OFFSET(0x174C3550)
-#define CINEMACHINE_CINEMACHINECORE_GENERATECAMERAACTIVATIONEVENT_OFFSET UNITYSDK_OFFSET(0x174AE3C0)
-#define CINEMACHINE_CINEMACHINECORE_GENERATECAMERACUTEVENT_OFFSET UNITYSDK_OFFSET(0x174AE490)
-#define CINEMACHINE_CINEMACHINECORE_GETACTIVEBRAIN_OFFSET UNITYSDK_OFFSET(0x174C2460)
-#define CINEMACHINE_CINEMACHINECORE_GETUPDATETARGET_OFFSET UNITYSDK_OFFSET(0x174C32B0)
-#define CINEMACHINE_CINEMACHINECORE_GETVCAMUPDATESTATUS_OFFSET UNITYSDK_OFFSET(0x174C34C0)
-#define CINEMACHINE_CINEMACHINECORE_GETVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0x174B3DA0)
-#define CINEMACHINE_CINEMACHINECORE_GET_BRAINCOUNT_OFFSET UNITYSDK_OFFSET(0x174C2440)
-#define CINEMACHINE_CINEMACHINECORE_GET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x174A3A60)
-#define CINEMACHINE_CINEMACHINECORE_GET_CURRENTUPDATEFILTER_OFFSET UNITYSDK_OFFSET(0x174C34A0)
-#define CINEMACHINE_CINEMACHINECORE_GET_DELTATIME_OFFSET UNITYSDK_OFFSET(0x174AF830)
-#define CINEMACHINE_CINEMACHINECORE_GET_FIXEDFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0x174C2DB0)
-#define CINEMACHINE_CINEMACHINECORE_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x174AE2A0)
-#define CINEMACHINE_CINEMACHINECORE_GET_VIRTUALCAMERACOUNT_OFFSET UNITYSDK_OFFSET(0x174B3D80)
-#define CINEMACHINE_CINEMACHINECORE_INITIALIZEMODULE_OFFSET UNITYSDK_OFFSET(0x174C3400)
-#define CINEMACHINE_CINEMACHINECORE_ISLIVE_OFFSET UNITYSDK_OFFSET(0x174AF780)
-#define CINEMACHINE_CINEMACHINECORE_REMOVEACTIVEBRAIN_OFFSET UNITYSDK_OFFSET(0x174B0320)
-#define CINEMACHINE_CINEMACHINECORE_REMOVEACTIVECAMERA_OFFSET UNITYSDK_OFFSET(0x174C2570)
-#define CINEMACHINE_CINEMACHINECORE_REMOVEUPDATESTATUSCACHE_OFFSET UNITYSDK_OFFSET(0x174B28A0)
-#define CINEMACHINE_CINEMACHINECORE_SET_CURRENTUPDATEFILTER_OFFSET UNITYSDK_OFFSET(0x174C34B0)
-#define CINEMACHINE_CINEMACHINECORE_SET_FIXEDFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0x174C2DE0)
-#define CINEMACHINE_CINEMACHINECORE_UPDATEALLACTIVEVIRTUALCAMERAS_OFFSET UNITYSDK_OFFSET(0x174B2940)
-#define CINEMACHINE_CINEMACHINECORE_UPDATEVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0x174C2E10)
+#define CINEMACHINE_CINEMACHINECORE_ADDACTIVEBRAIN_OFFSET UNITYSDK_OFFSET(0x17DAA060)
+#define CINEMACHINE_CINEMACHINECORE_ADDACTIVECAMERA_OFFSET UNITYSDK_OFFSET(0x17DBC570)
+#define CINEMACHINE_CINEMACHINECORE_CAMERADESTROYED_OFFSET UNITYSDK_OFFSET(0x17DBC660)
+#define CINEMACHINE_CINEMACHINECORE_CAMERADISABLED_OFFSET UNITYSDK_OFFSET(0x17DBCA80)
+#define CINEMACHINE_CINEMACHINECORE_CAMERAENABLED_OFFSET UNITYSDK_OFFSET(0x17DBC720)
+#define CINEMACHINE_CINEMACHINECORE_CCTOR_OFFSET UNITYSDK_OFFSET(0x17DBD840)
+#define CINEMACHINE_CINEMACHINECORE_CTOR_OFFSET UNITYSDK_OFFSET(0x17DBC480)
+#define CINEMACHINE_CINEMACHINECORE_DELAYMIXINGVCAMUPDATEORDER_OFFSET UNITYSDK_OFFSET(0x17DBCB50)
+#define CINEMACHINE_CINEMACHINECORE_FINDPOTENTIALTARGETBRAIN_OFFSET UNITYSDK_OFFSET(0x17DBD620)
+#define CINEMACHINE_CINEMACHINECORE_GENERATECAMERAACTIVATIONEVENT_OFFSET UNITYSDK_OFFSET(0x17DA8490)
+#define CINEMACHINE_CINEMACHINECORE_GENERATECAMERACUTEVENT_OFFSET UNITYSDK_OFFSET(0x17DA8560)
+#define CINEMACHINE_CINEMACHINECORE_GETACTIVEBRAIN_OFFSET UNITYSDK_OFFSET(0x17DBC520)
+#define CINEMACHINE_CINEMACHINECORE_GETUPDATETARGET_OFFSET UNITYSDK_OFFSET(0x17DBD380)
+#define CINEMACHINE_CINEMACHINECORE_GETVCAMUPDATESTATUS_OFFSET UNITYSDK_OFFSET(0x17DBD590)
+#define CINEMACHINE_CINEMACHINECORE_GETVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0x17DADE60)
+#define CINEMACHINE_CINEMACHINECORE_GET_BRAINCOUNT_OFFSET UNITYSDK_OFFSET(0x17DBC500)
+#define CINEMACHINE_CINEMACHINECORE_GET_CURRENTTIME_OFFSET UNITYSDK_OFFSET(0x17D9DB40)
+#define CINEMACHINE_CINEMACHINECORE_GET_CURRENTUPDATEFILTER_OFFSET UNITYSDK_OFFSET(0x17DBD570)
+#define CINEMACHINE_CINEMACHINECORE_GET_DELTATIME_OFFSET UNITYSDK_OFFSET(0x17DA9900)
+#define CINEMACHINE_CINEMACHINECORE_GET_FIXEDFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0x17DBCE70)
+#define CINEMACHINE_CINEMACHINECORE_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0x17DA8370)
+#define CINEMACHINE_CINEMACHINECORE_GET_VIRTUALCAMERACOUNT_OFFSET UNITYSDK_OFFSET(0x17DADE40)
+#define CINEMACHINE_CINEMACHINECORE_INITIALIZEMODULE_OFFSET UNITYSDK_OFFSET(0x17DBD4D0)
+#define CINEMACHINE_CINEMACHINECORE_ISLIVE_OFFSET UNITYSDK_OFFSET(0x17DA9850)
+#define CINEMACHINE_CINEMACHINECORE_REMOVEACTIVEBRAIN_OFFSET UNITYSDK_OFFSET(0x17DAA3F0)
+#define CINEMACHINE_CINEMACHINECORE_REMOVEACTIVECAMERA_OFFSET UNITYSDK_OFFSET(0x17DBC630)
+#define CINEMACHINE_CINEMACHINECORE_REMOVEUPDATESTATUSCACHE_OFFSET UNITYSDK_OFFSET(0x17DAC960)
+#define CINEMACHINE_CINEMACHINECORE_SET_CURRENTUPDATEFILTER_OFFSET UNITYSDK_OFFSET(0x17DBD580)
+#define CINEMACHINE_CINEMACHINECORE_SET_FIXEDFRAMECOUNT_OFFSET UNITYSDK_OFFSET(0x17DBCEA0)
+#define CINEMACHINE_CINEMACHINECORE_UPDATEALLACTIVEVIRTUALCAMERAS_OFFSET UNITYSDK_OFFSET(0x17DACA00)
+#define CINEMACHINE_CINEMACHINECORE_UPDATEVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0x17DBCED0)
 
 namespace Cinemachine
 {
-	inline static constexpr unsigned int CinemachineCore_TypeDefinitionIndex = 40739;
+	inline static constexpr unsigned int CinemachineCore_TypeDefinitionIndex = 41398;
 
 	class CinemachineCore : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::Cinemachine::CinemachineBrain*>* mActiveBrains; // 0x10
-		::System::Collections::Generic::Dictionary_2<::Cinemachine::CinemachineVirtualCameraBase*, ::System::Object*>* mUpdateStatus; // 0x18
-		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::Cinemachine::CinemachineVirtualCameraBase*>*>* mAllCameras; // 0x20
-		::System::Collections::Generic::List_1<::Cinemachine::CinemachineVirtualCameraBase*>* mActiveCameras; // 0x28
-		::Cinemachine::CinemachineVirtualCameraBase* mRoundRobinVcamLastFrame; // 0x30
+		::Cinemachine::CinemachineVirtualCameraBase* mRoundRobinVcamLastFrame; // 0x10
+		::System::Collections::Generic::List_1<::System::Collections::Generic::List_1<::Cinemachine::CinemachineVirtualCameraBase*>*>* mAllCameras; // 0x18
+		::System::Collections::Generic::Dictionary_2<::Cinemachine::CinemachineVirtualCameraBase*, ::System::Object*>* mUpdateStatus; // 0x20
+		::System::Collections::Generic::List_1<::Cinemachine::CinemachineBrain*>* mActiveBrains; // 0x28
+		::System::Collections::Generic::List_1<::Cinemachine::CinemachineVirtualCameraBase*>* mActiveCameras; // 0x30
 		::Cinemachine::CinemachineCore_UpdateFilter _CurrentUpdateFilter_k__BackingField; // 0x38
+		static ::Cinemachine::CinemachineCore** StaticGet_sInstance()
+		{
+			return (::Cinemachine::CinemachineCore**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xB20);
+		}
+
 		static ::Cinemachine::CinemachineCore_AxisInputDelegate** StaticGet_GetInputAxis()
 		{
-			return (::Cinemachine::CinemachineCore_AxisInputDelegate**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xAA0);
+			return (::Cinemachine::CinemachineCore_AxisInputDelegate**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xB28);
 		}
 
 		static ::Cinemachine::CinemachineBrain_BrainEvent** StaticGet_CameraCutEvent()
 		{
-			return (::Cinemachine::CinemachineBrain_BrainEvent**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xAA8);
-		}
-
-		static ::System::String** StaticGet_kVersionString()
-		{
-			return (::System::String**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xAB0);
-		}
-
-		static ::Cinemachine::CinemachineCore** StaticGet_sInstance()
-		{
-			return (::Cinemachine::CinemachineCore**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xAB8);
-		}
-
-		static ::Cinemachine::CinemachineCore_GetBlendOverrideDelegate** StaticGet_GetBlendOverride()
-		{
-			return (::Cinemachine::CinemachineCore_GetBlendOverrideDelegate**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xAC0);
+			return (::Cinemachine::CinemachineBrain_BrainEvent**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xB30);
 		}
 
 		static ::Cinemachine::CinemachineBrain_BrainEvent** StaticGet_CameraUpdatedEvent()
 		{
-			return (::Cinemachine::CinemachineBrain_BrainEvent**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xAC8);
+			return (::Cinemachine::CinemachineBrain_BrainEvent**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xB38);
 		}
 
-		static ::System::Int32* StaticGet__FixedFrameCount_k__BackingField()
+		static ::System::String** StaticGet_kVersionString()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x590);
+			return (::System::String**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xB40);
 		}
 
-		static ::System::Boolean* StaticGet_DontSkipWhenCameraCullingMaskAll()
+		static ::Cinemachine::CinemachineCore_GetBlendOverrideDelegate** StaticGet_GetBlendOverride()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x594);
-		}
-
-		static ::System::Boolean* StaticGet_sShowHiddenObjects()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x595);
-		}
-
-		static ::System::Single* StaticGet_CurrentTimeOverride()
-		{
-			return (::System::Single*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x598);
-		}
-
-		static ::System::Single* StaticGet_mLastUpdateTime()
-		{
-			return (::System::Single*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x59C);
-		}
-
-		static ::System::Single* StaticGet_UniformDeltaTimeOverride()
-		{
-			return (::System::Single*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5A0);
+			return (::Cinemachine::CinemachineCore_GetBlendOverrideDelegate**)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0xB48);
 		}
 
 		static ::System::Int32* StaticGet_kStreamingVersion()
 		{
-			return (::System::Int32*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5A4);
+			return (::System::Int32*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5C0);
+		}
+
+		static ::System::Boolean* StaticGet_DontSkipWhenCameraCullingMaskAll()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5C4);
+		}
+
+		static ::System::Boolean* StaticGet_sShowHiddenObjects()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5C5);
+		}
+
+		static ::System::Single* StaticGet_CurrentTimeOverride()
+		{
+			return (::System::Single*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5C8);
+		}
+
+		static ::System::Int32* StaticGet__FixedFrameCount_k__BackingField()
+		{
+			return (::System::Int32*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5CC);
+		}
+
+		static ::System::Single* StaticGet_mLastUpdateTime()
+		{
+			return (::System::Single*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5D0);
+		}
+
+		static ::System::Single* StaticGet_UniformDeltaTimeOverride()
+		{
+			return (::System::Single*)UnitySDK::FromName("Cinemachine", "CinemachineCore")->GetStaticField(0x5D4);
 		}
 
 		::System::Void _ctor()

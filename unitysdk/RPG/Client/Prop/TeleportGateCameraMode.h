@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int TeleportGateCameraMode_TypeDefinitionIndex = 81671;
+	inline static constexpr unsigned int TeleportGateCameraMode_TypeDefinitionIndex = 83576;
 
 	enum class TeleportGateCameraMode : ::System::Int32
 	{

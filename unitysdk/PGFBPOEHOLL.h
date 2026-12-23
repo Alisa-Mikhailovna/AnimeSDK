@@ -6,23 +6,23 @@ class FCOEMCEDLNL;
 class PGFBPOEHOLL;
 namespace System { class String; }
 
-#define PGFBPOEHOLL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4EDF10)
-#define PGFBPOEHOLL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4E5A30)
+#define PGFBPOEHOLL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3868B0)
+#define PGFBPOEHOLL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F37E290)
 
-inline static constexpr unsigned int PGFBPOEHOLL_TypeDefinitionIndex = 14587;
+inline static constexpr unsigned int PGFBPOEHOLL_TypeDefinitionIndex = 14953;
 
 	class PGFBPOEHOLL : public ::System::Object
 	{
 	public:
-		::System::String* OLOIFNNLKJP; // 0x10
+		::System::String* KILFKBDMJGI; // 0x10
 		::Il2CppArray<::System::UInt32>* ACECCFPKEHJ; // 0x18
-		::System::String* KILFKBDMJGI; // 0x20
+		::System::String* OLOIFNNLKJP; // 0x20
 		::System::UInt32 PHFMCACHFIJ; // 0x28
 		::System::Byte _padding0[0x4];
 		::RPG::Client::TextID NMAHGFAPENI; // 0x30
-		::RPG::Client::TextID OENAMINOLLF; // 0x40
-		::System::UInt32 HDFPMFOJCLD; // 0x50
-		::System::UInt32 CANEJABOMFI; // 0x54
+		::System::UInt32 CANEJABOMFI; // 0x40
+		::System::UInt32 HDFPMFOJCLD; // 0x44
+		::RPG::Client::TextID OENAMINOLLF; // 0x48
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PGFBPOEHOLL_CTOR_OFFSET))(this);

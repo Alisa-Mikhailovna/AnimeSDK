@@ -6,20 +6,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MissionStoryEventRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MISSIONSTORYEVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAA31C0)
-#define RPG_GAMECORE_MISSIONSTORYEVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAA2AB0)
+#define RPG_GAMECORE_MISSIONSTORYEVENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F94D6F0)
+#define RPG_GAMECORE_MISSIONSTORYEVENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F94CFE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MissionStoryEventRow_TypeDefinitionIndex = 14302;
+	inline static constexpr unsigned int MissionStoryEventRow_TypeDefinitionIndex = 14668;
 
 	class MissionStoryEventRow : public ::System::Object
 	{
 	public:
 		::System::String* ConditionExpression; // 0x10
-		::RPG::Client::TextID EventDesc; // 0x18
-		::System::UInt32 ID; // 0x28
+		::System::UInt32 ID; // 0x18
 		::System::Byte _padding0[0x4];
+		::RPG::Client::TextID EventDesc; // 0x20
 		::RPG::Client::TextID EventName; // 0x30
 		::System::Void _ctor()
 		{

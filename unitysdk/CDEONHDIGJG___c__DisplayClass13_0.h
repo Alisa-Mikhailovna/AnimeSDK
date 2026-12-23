@@ -4,10 +4,10 @@
 class CDEONHDIGJG;
 namespace RPG::GameCore { class BaseModifierInstance_ModifierEffectData; }
 
-#define CDEONHDIGJG___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0CF0C0)
-#define CDEONHDIGJG___C__DISPLAYCLASS13_0___TRYDESTORYMODIFIEREFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xD0CF300)
+#define CDEONHDIGJG___C__DISPLAYCLASS13_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAE9D90)
+#define CDEONHDIGJG___C__DISPLAYCLASS13_0___TRYDESTORYMODIFIEREFFECT_B__0_OFFSET UNITYSDK_OFFSET(0xDAE9FD0)
 
-inline static constexpr unsigned int CDEONHDIGJG___c__DisplayClass13_0_TypeDefinitionIndex = 54907;
+inline static constexpr unsigned int CDEONHDIGJG___c__DisplayClass13_0_TypeDefinitionIndex = 56036;
 
 	class CDEONHDIGJG___c__DisplayClass13_0 : public ::System::Object
 	{

@@ -5,10 +5,10 @@ class FCOEMCEDLNL;
 class PAGOFONBHON;
 namespace System { class String; }
 
-#define PAGOFONBHON_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4CB180)
-#define PAGOFONBHON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4CB050)
+#define PAGOFONBHON_CTOR_OFFSET UNITYSDK_OFFSET(0x1F363720)
+#define PAGOFONBHON_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3635F0)
 
-inline static constexpr unsigned int PAGOFONBHON_TypeDefinitionIndex = 12069;
+inline static constexpr unsigned int PAGOFONBHON_TypeDefinitionIndex = 12432;
 
 	class PAGOFONBHON : public ::System::Object
 	{

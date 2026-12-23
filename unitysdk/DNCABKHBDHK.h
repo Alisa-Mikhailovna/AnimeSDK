@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PerformanceDynamicLoadCharacter; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNCABKHBDHK_CTOR_OFFSET UNITYSDK_OFFSET(0x126D1F70)
-#define DNCABKHBDHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x126D1FA0)
+#define DNCABKHBDHK_CTOR_OFFSET UNITYSDK_OFFSET(0x137E3E30)
+#define DNCABKHBDHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x137E3E60)
 
-inline static constexpr unsigned int DNCABKHBDHK_TypeDefinitionIndex = 54231;
+inline static constexpr unsigned int DNCABKHBDHK_TypeDefinitionIndex = 55360;
 
 	class DNCABKHBDHK
 	{

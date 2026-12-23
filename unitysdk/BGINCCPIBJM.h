@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AudioSetRTPCValueByRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BGINCCPIBJM_CTOR_OFFSET UNITYSDK_OFFSET(0xBB115B0)
-#define BGINCCPIBJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBB115E0)
+#define BGINCCPIBJM_CTOR_OFFSET UNITYSDK_OFFSET(0xC224570)
+#define BGINCCPIBJM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2245A0)
 
-inline static constexpr unsigned int BGINCCPIBJM_TypeDefinitionIndex = 57558;
+inline static constexpr unsigned int BGINCCPIBJM_TypeDefinitionIndex = 58689;
 
 	class BGINCCPIBJM
 	{

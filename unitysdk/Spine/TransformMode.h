@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int TransformMode_TypeDefinitionIndex = 40595;
+	inline static constexpr unsigned int TransformMode_TypeDefinitionIndex = 41254;
 
 	enum class TransformMode : ::System::Int32
 	{

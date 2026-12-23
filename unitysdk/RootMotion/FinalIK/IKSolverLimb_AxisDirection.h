@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define ROOTMOTION_FINALIK_IKSOLVERLIMB_AXISDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xCF50)
+#define ROOTMOTION_FINALIK_IKSOLVERLIMB_AXISDIRECTION_CTOR_OFFSET UNITYSDK_OFFSET(0xD550)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int IKSolverLimb_AxisDirection_TypeDefinitionIndex = 47051;
+	inline static constexpr unsigned int IKSolverLimb_AxisDirection_TypeDefinitionIndex = 47880;
 
 	struct alignas(4) IKSolverLimb_AxisDirection
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class OverridePerformanceEndCrack; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FBBJIKDLIFH_CTOR_OFFSET UNITYSDK_OFFSET(0x165A9730)
-#define FBBJIKDLIFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x165A9760)
+#define FBBJIKDLIFH_CTOR_OFFSET UNITYSDK_OFFSET(0x17084270)
+#define FBBJIKDLIFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170842A0)
 
-inline static constexpr unsigned int FBBJIKDLIFH_TypeDefinitionIndex = 54212;
+inline static constexpr unsigned int FBBJIKDLIFH_TypeDefinitionIndex = 55341;
 
 	class FBBJIKDLIFH
 	{

@@ -4,18 +4,18 @@
 class ENDIDPAKMGF;
 namespace System { class Object; }
 
-#define ENDIDPAKMGF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5CF870)
-#define ENDIDPAKMGF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5CF8B0)
-#define ENDIDPAKMGF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F5CF8C0)
+#define ENDIDPAKMGF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2049F6D0)
+#define ENDIDPAKMGF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2049F710)
+#define ENDIDPAKMGF___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x2049F720)
 
-inline static constexpr unsigned int ENDIDPAKMGF___c_TypeDefinitionIndex = 28689;
+inline static constexpr unsigned int ENDIDPAKMGF___c_TypeDefinitionIndex = 29449;
 
 	class ENDIDPAKMGF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4F320);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D960);
 		}
 
 		static ::System::Void _cctor()

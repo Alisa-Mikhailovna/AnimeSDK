@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournFormulaRandomRow; }
 
-#define RPG_GAMECORE_ROGUETOURNFORMULARANDOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4D9B0)
-#define RPG_GAMECORE_ROGUETOURNFORMULARANDOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC4D8F0)
+#define RPG_GAMECORE_ROGUETOURNFORMULARANDOMROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF4B10)
+#define RPG_GAMECORE_ROGUETOURNFORMULARANDOMROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF4A50)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournFormulaRandomRow_TypeDefinitionIndex = 15161;
+	inline static constexpr unsigned int RogueTournFormulaRandomRow_TypeDefinitionIndex = 15529;
 
 	class RogueTournFormulaRandomRow : public ::System::Object
 	{

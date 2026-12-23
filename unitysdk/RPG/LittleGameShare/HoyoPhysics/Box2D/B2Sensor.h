@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/LittleGameShare/HoyoPhysics/Box2D/B2Visitor.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SENSOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9D0E10)
+#define RPG_LITTLEGAMESHARE_HOYOPHYSICS_BOX2D_B2SENSOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1E814980)
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2Sensor_TypeDefinitionIndex = 37675;
+	inline static constexpr unsigned int B2Sensor_TypeDefinitionIndex = 38335;
 
 	class B2Sensor : public ::System::Object
 	{

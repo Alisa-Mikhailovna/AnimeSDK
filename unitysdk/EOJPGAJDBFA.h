@@ -6,19 +6,19 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace RPG::Client { class GridFightItemFrameInfo; }
 namespace RPG::Client { class GridFightTemplateEquipTraitEffect; }
 
-#define EOJPGAJDBFA_CCTOR_OFFSET UNITYSDK_OFFSET(0x164D6510)
-#define EOJPGAJDBFA_CTOR_OFFSET UNITYSDK_OFFSET(0x164D63D0)
-#define EOJPGAJDBFA_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0x164D63E0)
-#define EOJPGAJDBFA_JIPEELKDLPD_OFFSET UNITYSDK_OFFSET(0x164D6470)
+#define EOJPGAJDBFA_CCTOR_OFFSET UNITYSDK_OFFSET(0x16FA56A0)
+#define EOJPGAJDBFA_CTOR_OFFSET UNITYSDK_OFFSET(0x16FA5560)
+#define EOJPGAJDBFA_GNADABFLEFM_OFFSET UNITYSDK_OFFSET(0x16FA5570)
+#define EOJPGAJDBFA_JIPEELKDLPD_OFFSET UNITYSDK_OFFSET(0x16FA5600)
 
-inline static constexpr unsigned int EOJPGAJDBFA_TypeDefinitionIndex = 66514;
+inline static constexpr unsigned int EOJPGAJDBFA_TypeDefinitionIndex = 67706;
 
 	class EOJPGAJDBFA : public ::NFCBKEDMBPA
 	{
 	public:
 		static ::EOJPGAJDBFA** StaticGet_FMJPMFEDIJL()
 		{
-			return (::EOJPGAJDBFA**)UnitySDK::FromName("", "EOJPGAJDBFA")->GetStaticField(0x31BB0);
+			return (::EOJPGAJDBFA**)UnitySDK::FromName("", "EOJPGAJDBFA")->GetStaticField(0xA710);
 		}
 
 		// static const ::System::String* GKOGGAKOBDK; // 0x0

@@ -6,18 +6,18 @@ namespace RPG::GameCore { class BattleRogueMagicData_RoundCount; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF04CFB0)
-#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_DEEPCLONE_OFFSET UNITYSDK_OFFSET(0xF04CD00)
+#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFA461D0)
+#define RPG_GAMECORE_BATTLEROGUEMAGICDATA_DEEPCLONE_OFFSET UNITYSDK_OFFSET(0xFA45F20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BattleRogueMagicData_TypeDefinitionIndex = 57528;
+	inline static constexpr unsigned int BattleRogueMagicData_TypeDefinitionIndex = 58659;
 
 	class BattleRogueMagicData : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::System::Object*>* ScepterList; // 0x10
-		::RPG::GameCore::BattleRogueMagicData_RoundCount* RoundCnt; // 0x18
+		::RPG::GameCore::BattleRogueMagicData_RoundCount* RoundCnt; // 0x10
+		::System::Collections::Generic::List_1<::System::Object*>* ScepterList; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_BATTLEROGUEMAGICDATA_CTOR_OFFSET))(this);

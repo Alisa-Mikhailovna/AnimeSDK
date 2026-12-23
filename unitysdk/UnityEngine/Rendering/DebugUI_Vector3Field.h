@@ -1,17 +1,17 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define UNITYENGINE_RENDERING_DEBUGUI_VECTOR3FIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x20571770)
+#define UNITYENGINE_RENDERING_DEBUGUI_VECTOR3FIELD_CTOR_OFFSET UNITYSDK_OFFSET(0x21468CF0)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DebugUI_Vector3Field_TypeDefinitionIndex = 36469;
+	inline static constexpr unsigned int DebugUI_Vector3Field_TypeDefinitionIndex = 37227;
 
 	class DebugUI_Vector3Field
 	{
 	public:
-		::System::Int32 decimals; // 0x50
-		::System::Single incStepMult; // 0x54
+		::System::Single incStepMult; // 0x50
+		::System::Int32 decimals; // 0x54
 		::System::Single incStep; // 0x58
 		::System::Void _ctor()
 		{

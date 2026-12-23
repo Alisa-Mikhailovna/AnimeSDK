@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_GRIDFIGHTFORGEADDCOINEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF64A0)
+#define RPG_CLIENT_GRIDFIGHTFORGEADDCOINEVENT_CTOR_OFFSET UNITYSDK_OFFSET(0xE47F950)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightForgeAddCoinEvent_TypeDefinitionIndex = 66493;
+	inline static constexpr unsigned int GridFightForgeAddCoinEvent_TypeDefinitionIndex = 67685;
 
 	class GridFightForgeAddCoinEvent : public ::System::Object
 	{

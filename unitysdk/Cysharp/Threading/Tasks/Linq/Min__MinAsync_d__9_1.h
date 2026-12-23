@@ -10,7 +10,7 @@ namespace System { template <typename T1, typename T2> class Func_2; }
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int Min__MinAsync_d__9_1_TypeDefinitionIndex = 46520;
+	inline static constexpr unsigned int Min__MinAsync_d__9_1_TypeDefinitionIndex = 47348;
 
 	template <typename T>
 	struct alignas(8) Min__MinAsync_d__9_1

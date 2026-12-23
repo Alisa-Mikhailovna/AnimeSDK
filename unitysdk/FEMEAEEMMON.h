@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define FEMEAEEMMON_CTOR_OFFSET UNITYSDK_OFFSET(0x1663FA20)
+#define FEMEAEEMMON_CTOR_OFFSET UNITYSDK_OFFSET(0x17167E80)
 
-inline static constexpr unsigned int FEMEAEEMMON_TypeDefinitionIndex = 74955;
+inline static constexpr unsigned int FEMEAEEMMON_TypeDefinitionIndex = 76181;
 
 	class FEMEAEEMMON : public ::System::Object
 	{

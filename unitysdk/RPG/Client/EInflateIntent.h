@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EInflateIntent_TypeDefinitionIndex = 70630;
+	inline static constexpr unsigned int EInflateIntent_TypeDefinitionIndex = 71832;
 
 	enum class EInflateIntent : ::System::Int32
 	{

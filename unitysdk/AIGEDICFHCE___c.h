@@ -4,18 +4,18 @@
 class AIGEDICFHCE;
 namespace System { class Object; }
 
-#define AIGEDICFHCE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F52F7E0)
-#define AIGEDICFHCE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F52F820)
-#define AIGEDICFHCE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F52F830)
+#define AIGEDICFHCE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203FBEF0)
+#define AIGEDICFHCE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203FBF30)
+#define AIGEDICFHCE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x203FBF40)
 
-inline static constexpr unsigned int AIGEDICFHCE___c_TypeDefinitionIndex = 28276;
+inline static constexpr unsigned int AIGEDICFHCE___c_TypeDefinitionIndex = 28994;
 
 	class AIGEDICFHCE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3D6E0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2AA30);
 		}
 
 		static ::System::Void _cctor()

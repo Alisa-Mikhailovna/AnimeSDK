@@ -4,18 +4,18 @@
 class FAMLGHGHIOD;
 namespace System { class Object; }
 
-#define FAMLGHGHIOD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F60FAD0)
-#define FAMLGHGHIOD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F60FB10)
-#define FAMLGHGHIOD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F60FB20)
+#define FAMLGHGHIOD___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204DF290)
+#define FAMLGHGHIOD___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204DF2D0)
+#define FAMLGHGHIOD___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x204DF2E0)
 
-inline static constexpr unsigned int FAMLGHGHIOD___c_TypeDefinitionIndex = 28266;
+inline static constexpr unsigned int FAMLGHGHIOD___c_TypeDefinitionIndex = 28984;
 
 	class FAMLGHGHIOD___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x55A50);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x450D0);
 		}
 
 		static ::System::Void _cctor()

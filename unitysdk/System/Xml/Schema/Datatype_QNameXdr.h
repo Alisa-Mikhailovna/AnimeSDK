@@ -8,12 +8,12 @@ namespace System { class Type; }
 namespace System::Xml { class IXmlNamespaceResolver; }
 namespace System::Xml { class XmlNameTable; }
 
-#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_CCTOR_OFFSET UNITYSDK_OFFSET(0x20164A50)
-#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_CTOR_OFFSET UNITYSDK_OFFSET(0x2015F550)
-#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_GET_LISTVALUETYPE_OFFSET UNITYSDK_OFFSET(0x201649F0)
-#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_GET_TOKENIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x20164790)
-#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_GET_VALUETYPE_OFFSET UNITYSDK_OFFSET(0x20164990)
-#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_PARSEVALUE_OFFSET UNITYSDK_OFFSET(0x201647A0)
+#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_CCTOR_OFFSET UNITYSDK_OFFSET(0x2105FF80)
+#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_CTOR_OFFSET UNITYSDK_OFFSET(0x2105AA80)
+#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_GET_LISTVALUETYPE_OFFSET UNITYSDK_OFFSET(0x2105FF20)
+#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_GET_TOKENIZEDTYPE_OFFSET UNITYSDK_OFFSET(0x2105FCC0)
+#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_GET_VALUETYPE_OFFSET UNITYSDK_OFFSET(0x2105FEC0)
+#define SYSTEM_XML_SCHEMA_DATATYPE_QNAMEXDR_PARSEVALUE_OFFSET UNITYSDK_OFFSET(0x2105FCD0)
 
 namespace System::Xml::Schema
 {
@@ -22,14 +22,14 @@ namespace System::Xml::Schema
 	class Datatype_QNameXdr : public ::System::Xml::Schema::Datatype_anySimpleType
 	{
 	public:
-		static ::System::Type** StaticGet_atomicValueType()
-		{
-			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_QNameXdr")->GetStaticField(0x2C840);
-		}
-
 		static ::System::Type** StaticGet_listValueType()
 		{
-			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_QNameXdr")->GetStaticField(0x2C848);
+			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_QNameXdr")->GetStaticField(0x2E620);
+		}
+
+		static ::System::Type** StaticGet_atomicValueType()
+		{
+			return (::System::Type**)UnitySDK::FromName("System.Xml.Schema", "Datatype_QNameXdr")->GetStaticField(0x2E628);
 		}
 
 		::System::Void _ctor()

@@ -4,18 +4,18 @@
 class PIOKKOMDAEI;
 namespace System { class Object; }
 
-#define PIOKKOMDAEI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F224960)
-#define PIOKKOMDAEI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F224990)
-#define PIOKKOMDAEI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F2249A0)
+#define PIOKKOMDAEI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200ED7C0)
+#define PIOKKOMDAEI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200ED7F0)
+#define PIOKKOMDAEI___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x200ED800)
 
-inline static constexpr unsigned int PIOKKOMDAEI___c_TypeDefinitionIndex = 35521;
+inline static constexpr unsigned int PIOKKOMDAEI___c_TypeDefinitionIndex = 36279;
 
 	class PIOKKOMDAEI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x39900);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1F200);
 		}
 
 		static ::System::Void _cctor()

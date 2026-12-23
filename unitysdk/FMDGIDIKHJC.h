@@ -3,10 +3,10 @@
 class AJMOHBIPLPG;
 namespace RPG::GameCore { class TaskContext; }
 
-#define FMDGIDIKHJC_CTOR_OFFSET UNITYSDK_OFFSET(0x167BF470)
-#define FMDGIDIKHJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x167BF4A0)
+#define FMDGIDIKHJC_CTOR_OFFSET UNITYSDK_OFFSET(0x172B2390)
+#define FMDGIDIKHJC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x172B23C0)
 
-inline static constexpr unsigned int FMDGIDIKHJC_TypeDefinitionIndex = 53975;
+inline static constexpr unsigned int FMDGIDIKHJC_TypeDefinitionIndex = 55104;
 
 	class FMDGIDIKHJC
 	{

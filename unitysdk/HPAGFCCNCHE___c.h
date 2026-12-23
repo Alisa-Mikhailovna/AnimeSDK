@@ -4,18 +4,18 @@
 class HPAGFCCNCHE;
 namespace System { class Object; }
 
-#define HPAGFCCNCHE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8F08E0)
-#define HPAGFCCNCHE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8F0920)
-#define HPAGFCCNCHE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F8F0930)
+#define HPAGFCCNCHE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x207C6650)
+#define HPAGFCCNCHE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x207C6690)
+#define HPAGFCCNCHE___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x207C66A0)
 
-inline static constexpr unsigned int HPAGFCCNCHE___c_TypeDefinitionIndex = 35691;
+inline static constexpr unsigned int HPAGFCCNCHE___c_TypeDefinitionIndex = 36449;
 
 	class HPAGFCCNCHE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41E70);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27890);
 		}
 
 		static ::System::Void _cctor()

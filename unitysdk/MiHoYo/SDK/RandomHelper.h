@@ -3,21 +3,21 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Random; }
 
-#define MIHOYO_SDK_RANDOMHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0xB68F270)
-#define MIHOYO_SDK_RANDOMHELPER_RANDINT64_OFFSET UNITYSDK_OFFSET(0xB68F070)
-#define MIHOYO_SDK_RANDOMHELPER_RANDOMNUMBER_OFFSET UNITYSDK_OFFSET(0xB68F170)
-#define MIHOYO_SDK_RANDOMHELPER_RANDUINT64_OFFSET UNITYSDK_OFFSET(0xB68EF20)
+#define MIHOYO_SDK_RANDOMHELPER_CCTOR_OFFSET UNITYSDK_OFFSET(0xB9CBC00)
+#define MIHOYO_SDK_RANDOMHELPER_RANDINT64_OFFSET UNITYSDK_OFFSET(0xB9CBA00)
+#define MIHOYO_SDK_RANDOMHELPER_RANDOMNUMBER_OFFSET UNITYSDK_OFFSET(0xB9CBB00)
+#define MIHOYO_SDK_RANDOMHELPER_RANDUINT64_OFFSET UNITYSDK_OFFSET(0xB9CB8B0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int RandomHelper_TypeDefinitionIndex = 47167;
+	inline static constexpr unsigned int RandomHelper_TypeDefinitionIndex = 47996;
 
 	class RandomHelper : public ::System::Object
 	{
 	public:
 		static ::System::Random** StaticGet_random()
 		{
-			return (::System::Random**)UnitySDK::FromName("MiHoYo.SDK", "RandomHelper")->GetStaticField(0x2A5B0);
+			return (::System::Random**)UnitySDK::FromName("MiHoYo.SDK", "RandomHelper")->GetStaticField(0x9F40);
 		}
 
 		static ::System::Void _cctor()

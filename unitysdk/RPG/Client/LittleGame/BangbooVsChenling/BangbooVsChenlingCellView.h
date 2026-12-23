@@ -1,0 +1,219 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+#include "unitysdk/RPG/Client/LittleGame/BangbooVsChenling/BangbooVsChenlingCellView_VisualState.h"
+#include "unitysdk/UnityEngine/MonoBehaviour.h"
+#include "unitysdk/UnityEngine/Color.h"
+class APFLEBPPFBN;
+namespace RPG::Client { class AnimatorButton; }
+namespace RPG::Client { class UIDragScope; }
+namespace RPG::Client { class UIDragSource; }
+namespace RPG::Client { class UIDropTarget; }
+namespace RPG::Client { class UIStateCtrl; }
+namespace RPG::Client { class VirtualCursorActionReceiver; }
+namespace RPG::UINavigation { class UINavigationButton; }
+namespace System { class Object; }
+namespace System { class String; }
+namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
+namespace UnityEngine { class MaterialPropertyBlock; }
+namespace UnityEngine { class Mesh; }
+namespace UnityEngine { class MeshFilter; }
+
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_ADBJEHEDGHL_OFFSET UNITYSDK_OFFSET(0xE7E1870)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_ANNJIEJKEAI_OFFSET UNITYSDK_OFFSET(0xE7E2570)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_APPLYCELLMESH_OFFSET UNITYSDK_OFFSET(0xE7E1F10)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_APPLYSTATECOLORS_OFFSET UNITYSDK_OFFSET(0xE7E2000)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_AWAKE_OFFSET UNITYSDK_OFFSET(0xE7E28B0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_BIND_OFFSET UNITYSDK_OFFSET(0xE7E1790)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_CCTOR_OFFSET UNITYSDK_OFFSET(0xE7E3320)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_CFNPDKPCFIG_OFFSET UNITYSDK_OFFSET(0xE7E1C70)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_CTOR_OFFSET UNITYSDK_OFFSET(0xE7E3310)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_DCLFMMINCMK_OFFSET UNITYSDK_OFFSET(0xE7E31B0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_DESPAWNED_OFFSET UNITYSDK_OFFSET(0xE7E26F0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_EAINOPILLPF_OFFSET UNITYSDK_OFFSET(0xE7E30D0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_FKBDDKEOOFE_OFFSET UNITYSDK_OFFSET(0xE7E1740)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_FNBLAFKJMLN_OFFSET UNITYSDK_OFFSET(0xE7E3210)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_HKPPFDKLPHO_OFFSET UNITYSDK_OFFSET(0xE7E3070)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_IMPMDBNGMHH_OFFSET UNITYSDK_OFFSET(0xE7E1680)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_JBHHPLOPHKC_OFFSET UNITYSDK_OFFSET(0xE7E2640)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_JIECFNDOIBH_OFFSET UNITYSDK_OFFSET(0xE7E32B0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_KMDLBBDMDHC_OFFSET UNITYSDK_OFFSET(0xE7E2FB0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_LGIOKCKGPFF_OFFSET UNITYSDK_OFFSET(0xE7E3260)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_MFCCBKLBAEL_OFFSET UNITYSDK_OFFSET(0xE7E3150)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_MLBHBAPAMEH_OFFSET UNITYSDK_OFFSET(0xE7E1BF0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_NCPKCALPNCL_OFFSET UNITYSDK_OFFSET(0xE7E1600)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_OAGAPPOGNAJ_OFFSET UNITYSDK_OFFSET(0xE7E21B0)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_PFHGJKMPKAM_OFFSET UNITYSDK_OFFSET(0xE7E1640)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_PLAYUISTATE_OFFSET UNITYSDK_OFFSET(0xE7E1E00)
+#define RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_SPAWNED_OFFSET UNITYSDK_OFFSET(0xE7E26B0)
+
+namespace RPG::Client::LittleGame::BangbooVsChenling
+{
+	inline static constexpr unsigned int BangbooVsChenlingCellView_TypeDefinitionIndex = 82568;
+
+	class BangbooVsChenlingCellView : public ::UnityEngine::MonoBehaviour
+	{
+	public:
+		::RPG::Client::UIDropTarget* _DropTarget; // 0x18
+		::RPG::Client::UIDragSource* _DragSource; // 0x20
+		::RPG::Client::AnimatorButton* _ClickButton; // 0x28
+		::RPG::UINavigation::UINavigationButton* _NavigationButton; // 0x30
+		::RPG::Client::VirtualCursorActionReceiver* _ShowDetailActionReceiver; // 0x38
+		::RPG::Client::VirtualCursorActionReceiver* _CatchActionReceiver; // 0x40
+		::RPG::Client::UIStateCtrl* _UIStateCtrl; // 0x48
+		::UnityEngine::MeshFilter* _AvailablePlaceCellMeshFilter; // 0x50
+		::Il2CppArray<::System::Object*>* _StateRenderers; // 0x58
+		::APFLEBPPFBN* CFKHNPGEAJA; // 0x60
+		::System::Int32 BNFKMDNCGHI; // 0x68
+		::System::Int32 GNGKLPMKKLJ; // 0x6C
+		::Il2CppArray<::System::Object*>* LAGBHJHKCOE; // 0x70
+		::UnityEngine::Mesh* EJKNPKLIOBH; // 0x78
+		::UnityEngine::MaterialPropertyBlock* GCGIDIIPDBC; // 0x80
+		static ::System::Int32* StaticGet_KMLBIOAMCOH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client.LittleGame.BangbooVsChenling", "BangbooVsChenlingCellView")->GetStaticField(0xD750);
+		}
+
+		// static const ::System::String* StateNormal; // 0x0
+		// static const ::System::String* StateAvailablePlace; // 0x0
+		// static const ::System::String* StateAvailableSkill; // 0x0
+		// static const ::System::String* StatePreviewPlace; // 0x0
+		// static const ::System::String* StateAvailableCombine; // 0x0
+		// static const ::System::String* StatePreviewCombine; // 0x0
+		// static const ::System::String* StateUnavailablePlace; // 0x0
+		::System::Void _ctor()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_CTOR_OFFSET))(this);
+		}
+
+		static ::System::Void _cctor()
+		{
+			return ((::System::Void(*)())((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_CCTOR_OFFSET))();
+		}
+
+		::System::Int32 NCPKCALPNCL()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_NCPKCALPNCL_OFFSET))(this);
+		}
+
+		::System::Int32 PFHGJKMPKAM()
+		{
+			return ((::System::Int32(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_PFHGJKMPKAM_OFFSET))(this);
+		}
+
+		::System::Boolean IMPMDBNGMHH()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_IMPMDBNGMHH_OFFSET))(this);
+		}
+
+		::System::Void FKBDDKEOOFE()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_FKBDDKEOOFE_OFFSET))(this);
+		}
+
+		::System::Void Bind(::APFLEBPPFBN* a1, ::System::Int32 a2, ::System::Int32 a3)
+		{
+			return ((::System::Void(*)(::PVOID, ::APFLEBPPFBN*, ::System::Int32, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_BIND_OFFSET))(this, a1, a2, a3);
+		}
+
+		::System::Void PlayUIState(::System::String* a1, ::System::Boolean a2)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::String*, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_PLAYUISTATE_OFFSET))(this, a1, a2);
+		}
+
+		::System::Void MLBHBAPAMEH(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_MLBHBAPAMEH_OFFSET))(this, a1);
+		}
+
+		::System::Void ApplyCellMesh(::UnityEngine::Mesh* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::UnityEngine::Mesh*))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_APPLYCELLMESH_OFFSET))(this, a1);
+		}
+
+		::System::Void ApplyStateColors(::System::Collections::Generic::IReadOnlyList_1<::System::Object*>* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::IReadOnlyList_1<::System::Object*>*))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_APPLYSTATECOLORS_OFFSET))(this, a1);
+		}
+
+		static ::System::Boolean OAGAPPOGNAJ(::System::Collections::Generic::IReadOnlyList_1<::System::Object*>* a1, ::RPG::Client::LittleGame::BangbooVsChenling::BangbooVsChenlingCellView_VisualState a2, ::UnityEngine::Color a3)
+		{
+			return ((::System::Boolean(*)(::System::Collections::Generic::IReadOnlyList_1<::System::Object*>*, ::RPG::Client::LittleGame::BangbooVsChenling::BangbooVsChenlingCellView_VisualState, ::UnityEngine::Color))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_OAGAPPOGNAJ_OFFSET))(a1, a2, a3);
+		}
+
+		::System::Void ANNJIEJKEAI(::RPG::Client::UIDragScope* a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::RPG::Client::UIDragScope*))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_ANNJIEJKEAI_OFFSET))(this, a1);
+		}
+
+		::System::Void ADBJEHEDGHL(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_ADBJEHEDGHL_OFFSET))(this, a1);
+		}
+
+		::System::Void Spawned()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_SPAWNED_OFFSET))(this);
+		}
+
+		::System::Void Despawned()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_DESPAWNED_OFFSET))(this);
+		}
+
+		::System::Void Awake()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_AWAKE_OFFSET))(this);
+		}
+
+		static ::System::Void JBHHPLOPHKC(::RPG::Client::VirtualCursorActionReceiver* a1, ::System::Boolean a2)
+		{
+			return ((::System::Void(*)(::RPG::Client::VirtualCursorActionReceiver*, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_JBHHPLOPHKC_OFFSET))(a1, a2);
+		}
+
+		::System::Void KMDLBBDMDHC(::System::Boolean a1)
+		{
+			return ((::System::Void(*)(::PVOID, ::System::Boolean))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_KMDLBBDMDHC_OFFSET))(this, a1);
+		}
+
+		::System::Void CFNPDKPCFIG()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_CFNPDKPCFIG_OFFSET))(this);
+		}
+
+		::System::Boolean HKPPFDKLPHO()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_HKPPFDKLPHO_OFFSET))(this);
+		}
+
+		::System::Void EAINOPILLPF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_EAINOPILLPF_OFFSET))(this);
+		}
+
+		::System::Void MFCCBKLBAEL()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_MFCCBKLBAEL_OFFSET))(this);
+		}
+
+		::System::Void DCLFMMINCMK()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_DCLFMMINCMK_OFFSET))(this);
+		}
+
+		::System::Void FNBLAFKJMLN()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_FNBLAFKJMLN_OFFSET))(this);
+		}
+
+		::System::Void LGIOKCKGPFF()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_LGIOKCKGPFF_OFFSET))(this);
+		}
+
+		::System::Boolean JIECFNDOIBH()
+		{
+			return ((::System::Boolean(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_LITTLEGAME_BANGBOOVSCHENLING_BANGBOOVSCHENLINGCELLVIEW_JIECFNDOIBH_OFFSET))(this);
+		}
+
+	};
+}

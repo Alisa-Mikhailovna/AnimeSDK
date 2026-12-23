@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleAbsorbTeammates; }
 
-#define JOHIFMHFMPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD78F30)
-#define JOHIFMHFMPL_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DD78F40)
+#define JOHIFMHFMPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A9880)
+#define JOHIFMHFMPL_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E8A9890)
 
-inline static constexpr unsigned int JOHIFMHFMPL_TypeDefinitionIndex = 44094;
+inline static constexpr unsigned int JOHIFMHFMPL_TypeDefinitionIndex = 44752;
 
 	class JOHIFMHFMPL : public ::BKABEBEPPJK
 	{

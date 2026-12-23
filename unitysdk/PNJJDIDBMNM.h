@@ -5,7 +5,7 @@ namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Mesh; }
 
-inline static constexpr unsigned int PNJJDIDBMNM_TypeDefinitionIndex = 70848;
+inline static constexpr unsigned int PNJJDIDBMNM_TypeDefinitionIndex = 72051;
 
 	struct alignas(8) PNJJDIDBMNM
 	{

@@ -4,18 +4,18 @@
 class LOHBCIPAIPI;
 namespace System { class Object; }
 
-#define LOHBCIPAIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FCE4320)
-#define LOHBCIPAIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCE4350)
-#define LOHBCIPAIPI___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x1FCE4360)
+#define LOHBCIPAIPI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BC3E30)
+#define LOHBCIPAIPI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BC3E60)
+#define LOHBCIPAIPI___C___CCTOR_B__63_0_OFFSET UNITYSDK_OFFSET(0x20BC3E70)
 
-inline static constexpr unsigned int LOHBCIPAIPI___c_TypeDefinitionIndex = 25951;
+inline static constexpr unsigned int LOHBCIPAIPI___c_TypeDefinitionIndex = 26609;
 
 	class LOHBCIPAIPI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x45950);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27E20);
 		}
 
 		static ::System::Void _cctor()

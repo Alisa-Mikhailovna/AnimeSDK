@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int IButtonListContext_1_TypeDefinitionIndex = 43712;
+	inline static constexpr unsigned int IButtonListContext_1_TypeDefinitionIndex = 44366;
 
 	template <typename T>
 	class IButtonListContext_1

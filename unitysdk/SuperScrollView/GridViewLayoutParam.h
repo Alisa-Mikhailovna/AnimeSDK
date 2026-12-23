@@ -3,21 +3,21 @@
 #include "unitysdk/System/Object.h"
 namespace SuperScrollView { class GridViewLayoutParam; }
 
-#define SUPERSCROLLVIEW_GRIDVIEWLAYOUTPARAM_CHECKPARAM_OFFSET UNITYSDK_OFFSET(0xF4B2ED0)
-#define SUPERSCROLLVIEW_GRIDVIEWLAYOUTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF4B3040)
-#define SUPERSCROLLVIEW_GRIDVIEWLAYOUTPARAM_INITFROM_OFFSET UNITYSDK_OFFSET(0xF4B2F80)
+#define SUPERSCROLLVIEW_GRIDVIEWLAYOUTPARAM_CHECKPARAM_OFFSET UNITYSDK_OFFSET(0xFE892F0)
+#define SUPERSCROLLVIEW_GRIDVIEWLAYOUTPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE89460)
+#define SUPERSCROLLVIEW_GRIDVIEWLAYOUTPARAM_INITFROM_OFFSET UNITYSDK_OFFSET(0xFE893A0)
 
 namespace SuperScrollView
 {
-	inline static constexpr unsigned int GridViewLayoutParam_TypeDefinitionIndex = 48706;
+	inline static constexpr unsigned int GridViewLayoutParam_TypeDefinitionIndex = 49553;
 
 	class GridViewLayoutParam : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Single>* mCustomColumnOrRowOffsetArray; // 0x10
-		::System::Single mPadding2; // 0x18
-		::System::Int32 mColumnOrRowCount; // 0x1C
-		::System::Single mItemWidthOrHeight; // 0x20
+		::System::Int32 mColumnOrRowCount; // 0x18
+		::System::Single mItemWidthOrHeight; // 0x1C
+		::System::Single mPadding2; // 0x20
 		::System::Single mPadding1; // 0x24
 		::System::Void _ctor()
 		{

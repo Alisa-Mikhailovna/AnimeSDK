@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client::Promises { template <typename T> class Promise_1; }
 
-#define OOHFBGJHCMB___C__DISPLAYCLASS53_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC8844D0)
-#define OOHFBGJHCMB___C__DISPLAYCLASS53_0___SHOWCONFIRMFORCECHALLENGENORMALDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xC884CF0)
+#define OOHFBGJHCMB___C__DISPLAYCLASS53_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0890F0)
+#define OOHFBGJHCMB___C__DISPLAYCLASS53_0___SHOWCONFIRMFORCECHALLENGENORMALDIALOG_B__0_OFFSET UNITYSDK_OFFSET(0xD089910)
 
-inline static constexpr unsigned int OOHFBGJHCMB___c__DisplayClass53_0_TypeDefinitionIndex = 64603;
+inline static constexpr unsigned int OOHFBGJHCMB___c__DisplayClass53_0_TypeDefinitionIndex = 65787;
 
 	class OOHFBGJHCMB___c__DisplayClass53_0 : public ::System::Object
 	{

@@ -6,25 +6,25 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define RPG_CLIENT_REGIONVOLUME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE8D1220)
-#define RPG_CLIENT_REGIONVOLUME___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE8D1250)
-#define RPG_CLIENT_REGIONVOLUME___C__LOAD_B__2_0_OFFSET UNITYSDK_OFFSET(0xE8D1260)
+#define RPG_CLIENT_REGIONVOLUME___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF2883B0)
+#define RPG_CLIENT_REGIONVOLUME___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF2883E0)
+#define RPG_CLIENT_REGIONVOLUME___C__LOAD_B__2_0_OFFSET UNITYSDK_OFFSET(0xF2883F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RegionVolume___c_TypeDefinitionIndex = 63605;
+	inline static constexpr unsigned int RegionVolume___c_TypeDefinitionIndex = 64782;
 
 	class RegionVolume___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x694D0);
-		}
-
 		static ::System::Func_2<::RPG::MVector2, ::UnityEngine::Vector2>** StaticGet___9__2_0()
 		{
-			return (::System::Func_2<::RPG::MVector2, ::UnityEngine::Vector2>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x694D8);
+			return (::System::Func_2<::RPG::MVector2, ::UnityEngine::Vector2>**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x689D0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x689D8);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetLittleGameLevelVarShort; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IOPAKPFMOEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB850290)
-#define IOPAKPFMOEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB8502C0)
+#define IOPAKPFMOEJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBF22150)
+#define IOPAKPFMOEJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF22180)
 
-inline static constexpr unsigned int IOPAKPFMOEJ_TypeDefinitionIndex = 54127;
+inline static constexpr unsigned int IOPAKPFMOEJ_TypeDefinitionIndex = 55256;
 
 	class IOPAKPFMOEJ
 	{

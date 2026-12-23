@@ -6,7 +6,7 @@ namespace System::Collections::Generic { template <typename T> class HashSet_1; 
 
 namespace Cysharp::Threading::Tasks::Linq
 {
-	inline static constexpr unsigned int DistinctAwait_2__DistinctAwait_TypeDefinitionIndex = 46370;
+	inline static constexpr unsigned int DistinctAwait_2__DistinctAwait_TypeDefinitionIndex = 47198;
 
 	template <typename T1, typename T2>
 	class DistinctAwait_2__DistinctAwait

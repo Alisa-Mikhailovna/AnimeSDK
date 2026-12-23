@@ -7,12 +7,12 @@ namespace RPG::GameCore { class ConfigGetOffTrain; }
 namespace RPG::GameCore { class ConfigGetOnTrain; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CONFIGCITYTRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7E7630)
-#define RPG_GAMECORE_CONFIGCITYTRAIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7E6F00)
+#define RPG_GAMECORE_CONFIGCITYTRAIN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6A7200)
+#define RPG_GAMECORE_CONFIGCITYTRAIN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6A6AD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ConfigCityTrain_TypeDefinitionIndex = 17090;
+	inline static constexpr unsigned int ConfigCityTrain_TypeDefinitionIndex = 17705;
 
 	class ConfigCityTrain : public ::RPG::GameCore::JsonConfig
 	{

@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RestaurantContactsConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_RESTAURANTCONTACTSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD8D60)
-#define RPG_GAMECORE_RESTAURANTCONTACTSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EBD8BC0)
+#define RPG_GAMECORE_RESTAURANTCONTACTSCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA80030)
+#define RPG_GAMECORE_RESTAURANTCONTACTSCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FA7FE90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RestaurantContactsConfigRow_TypeDefinitionIndex = 11441;
+	inline static constexpr unsigned int RestaurantContactsConfigRow_TypeDefinitionIndex = 11804;
 
 	class RestaurantContactsConfigRow : public ::System::Object
 	{

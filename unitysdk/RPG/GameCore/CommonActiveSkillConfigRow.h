@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CommonActiveSkillConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COMMONACTIVESKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DE550)
-#define RPG_GAMECORE_COMMONACTIVESKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7DDF60)
+#define RPG_GAMECORE_COMMONACTIVESKILLCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69E000)
+#define RPG_GAMECORE_COMMONACTIVESKILLCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F69DA10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CommonActiveSkillConfigRow_TypeDefinitionIndex = 13132;
+	inline static constexpr unsigned int CommonActiveSkillConfigRow_TypeDefinitionIndex = 13498;
 
 	class CommonActiveSkillConfigRow : public ::System::Object
 	{

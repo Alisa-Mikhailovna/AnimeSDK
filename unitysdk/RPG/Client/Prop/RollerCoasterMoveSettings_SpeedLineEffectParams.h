@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_PROP_ROLLERCOASTERMOVESETTINGS_SPEEDLINEEFFECTPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xE7EF180)
+#define RPG_CLIENT_PROP_ROLLERCOASTERMOVESETTINGS_SPEEDLINEEFFECTPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0xF1A49C0)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int RollerCoasterMoveSettings_SpeedLineEffectParams_TypeDefinitionIndex = 81540;
+	inline static constexpr unsigned int RollerCoasterMoveSettings_SpeedLineEffectParams_TypeDefinitionIndex = 83445;
 
 	class RollerCoasterMoveSettings_SpeedLineEffectParams : public ::System::Object
 	{

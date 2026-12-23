@@ -7,10 +7,10 @@ class IJFIHJJPHNA;
 namespace RPG::GameCore { class DiceCombatDiceSelectorConfig_Filter; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NOIPELNEFID_CTOR_OFFSET UNITYSDK_OFFSET(0x1D94B320)
-#define NOIPELNEFID_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1D94B330)
+#define NOIPELNEFID_CTOR_OFFSET UNITYSDK_OFFSET(0x1E78ED10)
+#define NOIPELNEFID_MIDKKNAGOFA_OFFSET UNITYSDK_OFFSET(0x1E78ED20)
 
-inline static constexpr unsigned int NOIPELNEFID_TypeDefinitionIndex = 37316;
+inline static constexpr unsigned int NOIPELNEFID_TypeDefinitionIndex = 37976;
 
 	class NOIPELNEFID : public ::IFNMPBPNBIF
 	{

@@ -6,13 +6,13 @@ namespace RPG::GameCore { class CartoonScreenTransfer; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CARTOONSCREENTRANSFER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7696C0)
-#define RPG_GAMECORE_CARTOONSCREENTRANSFER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7696D0)
-#define RPG_GAMECORE_CARTOONSCREENTRANSFER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E769680)
+#define RPG_GAMECORE_CARTOONSCREENTRANSFER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F618320)
+#define RPG_GAMECORE_CARTOONSCREENTRANSFER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F618330)
+#define RPG_GAMECORE_CARTOONSCREENTRANSFER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6182E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CartoonScreenTransfer_TypeDefinitionIndex = 22704;
+	inline static constexpr unsigned int CartoonScreenTransfer_TypeDefinitionIndex = 23351;
 
 	class CartoonScreenTransfer : public ::RPG::GameCore::TaskConfig
 	{

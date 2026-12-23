@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class MaterialPropertyBlock; }
 
-#define RPG_CUSTOMRP_FOGEMISSIVEMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DDD7040)
-#define RPG_CUSTOMRP_FOGEMISSIVEMESH_START_OFFSET UNITYSDK_OFFSET(0x1DDD7000)
-#define RPG_CUSTOMRP_FOGEMISSIVEMESH_UPDATEPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1DDD6DF0)
+#define RPG_CUSTOMRP_FOGEMISSIVEMESH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC3ED50)
+#define RPG_CUSTOMRP_FOGEMISSIVEMESH_START_OFFSET UNITYSDK_OFFSET(0x1EC3ED10)
+#define RPG_CUSTOMRP_FOGEMISSIVEMESH_UPDATEPARAMETERS_OFFSET UNITYSDK_OFFSET(0x1EC3EB00)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int FogEmissiveMesh_TypeDefinitionIndex = 38660;
+	inline static constexpr unsigned int FogEmissiveMesh_TypeDefinitionIndex = 39320;
 
 	class FogEmissiveMesh : public ::UnityEngine::MonoBehaviour
 	{

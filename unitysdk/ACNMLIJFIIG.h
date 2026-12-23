@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartReShaSceneSelection; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ACNMLIJFIIG_CTOR_OFFSET UNITYSDK_OFFSET(0xB78CFF0)
-#define ACNMLIJFIIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB78D020)
+#define ACNMLIJFIIG_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD89F0)
+#define ACNMLIJFIIG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAD8A20)
 
-inline static constexpr unsigned int ACNMLIJFIIG_TypeDefinitionIndex = 54453;
+inline static constexpr unsigned int ACNMLIJFIIG_TypeDefinitionIndex = 55582;
 
 	class ACNMLIJFIIG
 	{

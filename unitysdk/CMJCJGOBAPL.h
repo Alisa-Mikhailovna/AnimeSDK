@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class ByTargetContainerRatioInRect; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define CMJCJGOBAPL_CTOR_OFFSET UNITYSDK_OFFSET(0xE3764D0)
-#define CMJCJGOBAPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xE3765B0)
+#define CMJCJGOBAPL_CTOR_OFFSET UNITYSDK_OFFSET(0xEFD5B20)
+#define CMJCJGOBAPL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xEFD5C00)
 
-inline static constexpr unsigned int CMJCJGOBAPL_TypeDefinitionIndex = 54328;
+inline static constexpr unsigned int CMJCJGOBAPL_TypeDefinitionIndex = 55457;
 
 	class CMJCJGOBAPL
 	{

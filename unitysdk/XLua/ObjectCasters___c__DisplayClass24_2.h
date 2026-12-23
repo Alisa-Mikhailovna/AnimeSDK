@@ -5,22 +5,21 @@ namespace System { class Object; }
 namespace System { class Type; }
 namespace XLua { class ObjectCast; }
 
-#define XLUA_OBJECTCASTERS___C__DISPLAYCLASS24_2_CTOR_OFFSET UNITYSDK_OFFSET(0x15C8CCB0)
-#define XLUA_OBJECTCASTERS___C__DISPLAYCLASS24_2__GENCASTER_B__8_OFFSET UNITYSDK_OFFSET(0x15C8F260)
+#define XLUA_OBJECTCASTERS___C__DISPLAYCLASS24_2_CTOR_OFFSET UNITYSDK_OFFSET(0x16688210)
+#define XLUA_OBJECTCASTERS___C__DISPLAYCLASS24_2__GENCASTER_B__8_OFFSET UNITYSDK_OFFSET(0x1668A7F0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int ObjectCasters___c__DisplayClass24_2_TypeDefinitionIndex = 51291;
+	inline static constexpr unsigned int ObjectCasters___c__DisplayClass24_2_TypeDefinitionIndex = 52370;
 
-	template <typename T1, typename T2>
 	class ObjectCasters___c__DisplayClass24_2 : public ::System::Object
 	{
 	public:
-		::System::Type* keyType; // 0x10
-		::XLua::ObjectCast* keyCaster; // 0x18
-		::System::Object* CS___8__locals2; // 0x20
-		::XLua::ObjectCast* valueCaster; // 0x28
-		::System::Type* valueType; // 0x30
+		::System::Object* CS___8__locals2; // 0x10
+		::System::Type* valueType; // 0x18
+		::System::Type* keyType; // 0x20
+		::XLua::ObjectCast* keyCaster; // 0x28
+		::XLua::ObjectCast* valueCaster; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + XLUA_OBJECTCASTERS___C__DISPLAYCLASS24_2_CTOR_OFFSET))(this);

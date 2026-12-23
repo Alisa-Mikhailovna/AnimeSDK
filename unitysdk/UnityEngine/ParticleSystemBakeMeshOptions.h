@@ -3,7 +3,7 @@
 
 namespace UnityEngine
 {
-	inline static constexpr unsigned int ParticleSystemBakeMeshOptions_TypeDefinitionIndex = 5292;
+	inline static constexpr unsigned int ParticleSystemBakeMeshOptions_TypeDefinitionIndex = 5304;
 
 	enum class ParticleSystemBakeMeshOptions : ::System::Int32
 	{

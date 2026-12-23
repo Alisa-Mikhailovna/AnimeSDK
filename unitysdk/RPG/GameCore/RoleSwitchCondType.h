@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RoleSwitchCondType_TypeDefinitionIndex = 13628;
+	inline static constexpr unsigned int RoleSwitchCondType_TypeDefinitionIndex = 13994;
 
 	enum class RoleSwitchCondType : ::System::Int32
 	{

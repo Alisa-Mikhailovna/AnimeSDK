@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StageBattleEventConfig; }
 
-#define RPG_GAMECORE_STAGEBATTLEEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED1AB00)
-#define RPG_GAMECORE_STAGEBATTLEEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED1A6A0)
+#define RPG_GAMECORE_STAGEBATTLEEVENTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC628E0)
+#define RPG_GAMECORE_STAGEBATTLEEVENTCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC62480)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StageBattleEventConfig_TypeDefinitionIndex = 23902;
+	inline static constexpr unsigned int StageBattleEventConfig_TypeDefinitionIndex = 24552;
 
 	class StageBattleEventConfig : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelDimensionCategory_TypeDefinitionIndex = 17359;
+	inline static constexpr unsigned int LevelDimensionCategory_TypeDefinitionIndex = 17976;
 
 	enum class LevelDimensionCategory : ::System::Int32
 	{

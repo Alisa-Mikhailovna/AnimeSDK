@@ -4,19 +4,19 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChallengePeakRewardORRow; }
 
-#define RPG_GAMECORE_CHALLENGEPEAKREWARDORROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E773B20)
-#define RPG_GAMECORE_CHALLENGEPEAKREWARDORROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E7739B0)
+#define RPG_GAMECORE_CHALLENGEPEAKREWARDORROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F622700)
+#define RPG_GAMECORE_CHALLENGEPEAKREWARDORROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F622590)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengePeakRewardORRow_TypeDefinitionIndex = 13054;
+	inline static constexpr unsigned int ChallengePeakRewardORRow_TypeDefinitionIndex = 13420;
 
 	class ChallengePeakRewardORRow : public ::System::Object
 	{
 	public:
 		::System::UInt32 ID; // 0x10
-		::System::UInt32 RewardID; // 0x14
-		::System::UInt32 PeakGroupID; // 0x18
+		::System::UInt32 PeakGroupID; // 0x14
+		::System::UInt32 RewardID; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_CHALLENGEPEAKREWARDORROW_CTOR_OFFSET))(this);

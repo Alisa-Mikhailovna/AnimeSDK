@@ -6,12 +6,12 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define PHLFCAAANAE_CTOR_OFFSET UNITYSDK_OFFSET(0xCB7A7A0)
-#define PHLFCAAANAE_PAEOPFFDNJM_OFFSET UNITYSDK_OFFSET(0xCB7A950)
-#define PHLFCAAANAE_TOSTRING_OFFSET UNITYSDK_OFFSET(0xCB7A820)
-#define PHLFCAAANAE_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xCB7A8B0)
+#define PHLFCAAANAE_CTOR_OFFSET UNITYSDK_OFFSET(0xD397760)
+#define PHLFCAAANAE_PAEOPFFDNJM_OFFSET UNITYSDK_OFFSET(0xD397910)
+#define PHLFCAAANAE_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD3977E0)
+#define PHLFCAAANAE_TRIGGERACTION_OFFSET UNITYSDK_OFFSET(0xD397870)
 
-inline static constexpr unsigned int PHLFCAAANAE_TypeDefinitionIndex = 68942;
+inline static constexpr unsigned int PHLFCAAANAE_TypeDefinitionIndex = 70143;
 
 	class PHLFCAAANAE : public ::System::Object
 	{

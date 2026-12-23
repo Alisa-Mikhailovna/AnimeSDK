@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class EmojiIconInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_EMOJIICONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87B560)
-#define RPG_GAMECORE_EMOJIICONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E87B490)
+#define RPG_GAMECORE_EMOJIICONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7106F0)
+#define RPG_GAMECORE_EMOJIICONINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F710620)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EmojiIconInfo_TypeDefinitionIndex = 20743;
+	inline static constexpr unsigned int EmojiIconInfo_TypeDefinitionIndex = 21390;
 
 	class EmojiIconInfo : public ::RPG::GameCore::JsonConfig
 	{

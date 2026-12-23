@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ItemStroyLineRow; }
 
-#define RPG_GAMECORE_ITEMSTROYLINEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9E0000)
-#define RPG_GAMECORE_ITEMSTROYLINEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9DFEC0)
+#define RPG_GAMECORE_ITEMSTROYLINEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F889BA0)
+#define RPG_GAMECORE_ITEMSTROYLINEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F889A60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemStroyLineRow_TypeDefinitionIndex = 14051;
+	inline static constexpr unsigned int ItemStroyLineRow_TypeDefinitionIndex = 14417;
 
 	class ItemStroyLineRow : public ::System::Object
 	{

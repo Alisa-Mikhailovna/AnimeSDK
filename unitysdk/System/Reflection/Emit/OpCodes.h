@@ -3,7 +3,7 @@
 #include "unitysdk/System/Reflection/Emit/OpCode.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_REFLECTION_EMIT_OPCODES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D426C90)
+#define SYSTEM_REFLECTION_EMIT_OPCODES_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E266380)
 
 namespace System::Reflection::Emit
 {
@@ -12,1134 +12,1134 @@ namespace System::Reflection::Emit
 	class OpCodes : public ::System::Object
 	{
 	public:
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U4()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldftn()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5E80);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_U2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5E88);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5E90);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_R8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5E98);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EA0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldfld()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EA8);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6750);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_Ref()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EB0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U4_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EB8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Initobj()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EC0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Calli()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EC8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5ED0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix6()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5ED8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Sizeof()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EE0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Add()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EE8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Localloc()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EF0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5EF8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_R4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F00);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F08);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_0()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F10);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F18);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Starg()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F20);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Arglist()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F28);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F30);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Starg_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F38);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Cgt_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F40);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_R4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F48);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Refanyval()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F50);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Brtrue()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F58);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_Ref()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F60);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelema()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F68);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldvirtftn()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F70);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F78);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F80);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F88);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F90);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldftn()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5F98);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_0()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FA0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Blt_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FA8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ckfinite()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FB0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Endfinally()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FB8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldsflda()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FC0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FC8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Cpobj()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FD0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FD8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_R8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FE0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FE8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bgt_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FF0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Rem_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x5FF8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6000);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6008);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bne_Un_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6010);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6018);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_R4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6020);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bgt_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6028);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Jmp()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6030);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_Ref()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6038);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_U4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6040);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Cpblk()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6048);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6050);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6058);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Unbox_Any()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6060);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Brfalse()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6068);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6070);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Beq()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6078);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Rethrow()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6080);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Sub_Ovf_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6088);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6090);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Add_Ovf_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6098);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Shr()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60A0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Clt_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60A8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Constrained()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60B0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Nop()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60B8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60C0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60C8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_3()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60D0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60D8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Refanytype()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60E0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60E8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldobj()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60F0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_R4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x60F8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_3()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6100);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U1_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6108);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6758);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I2()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6110);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix5()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6118);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Volatile()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6120);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ble_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6128);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Not()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6130);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6138);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ble_Un_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6140);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ret()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6148);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bge_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6150);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldflda()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6158);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6160);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Clt()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6168);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bgt()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6170);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Or()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6178);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Blt()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6180);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_R8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6188);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6190);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I2_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6198);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61A0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_R8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61A8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Box()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61B0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefixref()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61B8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Break()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61C0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stfld()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61C8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61D0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldlen()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61D8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_5()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61E0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_0()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61E8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_7()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61F0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Div()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x61F8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_U1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6200);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Sub()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6208);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Mul_Ovf()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6210);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_And()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6218);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stobj()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6220);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6228);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Dup()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6230);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6238);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6240);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_M1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6248);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Leave()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6250);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Throw()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6258);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Mul()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6260);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bge()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6268);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I8_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6270);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6278);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldtoken()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6280);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Call()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6288);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6290);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6298);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Br()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62A0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ceq()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62A8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_R_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62B0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_3()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62B8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Brfalse_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62C0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Xor()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62C8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix7()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62D0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarga()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62D8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I1_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62E0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Shr_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62E8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I4_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62F0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Pop()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x62F8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bge_Un_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6300);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6308);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U8_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6310);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6760);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_3()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6318);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6768);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_R4()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ret()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6320);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Shl()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6328);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ble()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6330);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_R8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6338);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Switch()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6340);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Isinst()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6348);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_U2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6350);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6358);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stsfld()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6360);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6368);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix3()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6370);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6378);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6380);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Blt_Un_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6388);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Readonly()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6390);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_R4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6398);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldnull()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63A0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63A8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Br_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63B0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Cgt()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63B8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Endfilter()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63C0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_U1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63C8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloca()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63D0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63D8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Unaligned()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63E0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63E8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bge_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63F0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_6()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x63F8);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6400);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Rem()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6408);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6410);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6418);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U2_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6420);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_4()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6428);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I2()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6430);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6438);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6440);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Beq_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6448);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Castclass()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6450);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_Ref()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6458);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Blt_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6460);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarga_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6468);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Initblk()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6470);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloca_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6478);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6480);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Bne_Un()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6488);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U1()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6490);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Sub_Ovf()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6498);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Brtrue_S()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64A0);
-		}
-
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I8()
-		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64A8);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6770);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_0()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64B0);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6778);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I2()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix4()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64B8);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6780);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Mul_Ovf_Un()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Break()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64C0);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6788);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix1()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldvirtftn()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64C8);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6790);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_S()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloca_S()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64D0);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6798);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_2()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Blt_S()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64D8);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67A0);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Neg()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_R8()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64E0);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67A8);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Box()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64E8);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67B0);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I1()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I4()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64F0);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67B8);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U8()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldnull()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x64F8);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67C0);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Callvirt()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I4()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6500);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67C8);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Div_Un()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_0()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6508);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67D0);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Tailcall()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Calli()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6510);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67D8);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Newobj()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Call()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6518);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67E0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67E8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix3()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67F0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x67F8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Rem_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6800);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_Ref()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6808);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6810);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldflda()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6818);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Initobj()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6820);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Shr_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6828);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_R8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6830);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Ble_S()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6520);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6838);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I4_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6840);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6848);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Unaligned()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6850);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Clt_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6858);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6860);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_Ref()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6868);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6870);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Neg()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6878);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6880);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6888);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Throw()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6890);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_U1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6898);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stobj()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68A0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Br_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68A8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Add()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68B0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68B8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Rethrow()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68C0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bge_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68C8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Tailcall()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68D0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ble()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68D8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Refanyval()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68E0);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Bgt_Un_S()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6528);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68E8);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Add_Ovf()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_S()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6530);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68F0);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_U4()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U2()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6538);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x68F8);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Mkrefany()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix5()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6540);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6900);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_8()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefixref()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6548);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6908);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldsfld()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_S()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6550);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6910);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldobj()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6918);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_R4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6920);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_2()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6558);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6928);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I2()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Sub_Ovf()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6560);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6930);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldstr()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Sub()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6568);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6938);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_R8()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Mul_Ovf_Un()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6570);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6940);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Unbox()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Readonly()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6578);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6948);
 		}
 
-		static ::System::Reflection::Emit::OpCode* StaticGet_Newarr()
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_1()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6580);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6950);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6958);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix6()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6960);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6968);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6970);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6978);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6980);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Or()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6988);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Cpobj()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6990);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6998);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Brfalse()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69A0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Blt()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69A8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_0()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69B0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69B8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_R4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69C0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69C8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_U2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69D0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloc_3()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69D8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_R_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69E0);
 		}
 
 		static ::System::Reflection::Emit::OpCode* StaticGet_Leave_S()
 		{
-			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6588);
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69E8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_0()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69F0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Beq_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x69F8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ble_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A00);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Cgt()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A08);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A10);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_M1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A18);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A20);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Cpblk()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A28);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Not()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A30);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_R8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A38);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_R8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A40);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A48);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I2_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A50);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Unbox_Any()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A58);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A60);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_Ref()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A68);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Pop()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A70);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_R4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A78);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Prefix7()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A80);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bgt()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A88);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_U2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A90);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6A98);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bne_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AA0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldstr()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AA8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AB0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_5()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AB8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ckfinite()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AC0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Brtrue()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AC8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_R4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AD0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AD8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_And()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AE0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Xor()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AE8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ble_Un_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AF0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Refanytype()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6AF8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_U1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B00);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Starg_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B08);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Clt()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B10);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Add_Ovf_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B18);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelema()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B20);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Brfalse_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B28);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B30);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Sizeof()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B38);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B40);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_7()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B48);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B50);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Blt_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B58);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Brtrue_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B60);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Cgt_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B68);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Endfilter()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B70);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Initblk()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B78);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Localloc()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B80);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B88);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B90);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I1_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6B98);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_R8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BA0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Mkrefany()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BA8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BB0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BB8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Starg()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BC0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BC8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarga_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BD0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bgt_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BD8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Castclass()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BE0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BE8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bgt_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BF0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldfld()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6BF8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Volatile()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C00);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C08);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bge_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C10);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C18);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C20);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Dup()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C28);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldtoken()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C30);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Jmp()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C38);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C40);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_U4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C48);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C50);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U2_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C58);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bne_Un_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C60);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Rem()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C68);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Callvirt()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C70);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C78);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_R8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C80);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldsfld()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C88);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C90);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Constrained()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6C98);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stfld()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CA0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Blt_Un_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CA8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Unbox()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CB0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_I()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CB8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CC0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldlen()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CC8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_U4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CD0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_3()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CD8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Nop()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CE0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CE8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Br()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CF0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6CF8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stloc_1()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D00);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stelem_I2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D08);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Switch()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D10);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Newobj()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D18);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bge_Un_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D20);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Newarr()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D28);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D30);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U1_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D38);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D40);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stsfld()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D48);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldind_R4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D50);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Shl()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D58);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Arglist()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D60);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D68);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_I8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D70);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Isinst()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D78);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarg_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D80);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_S()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D88);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Bge()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D90);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U4_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6D98);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldarga()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DA0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DA8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_U2()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DB0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_I8_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DB8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Div_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DC0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldsflda()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DC8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldelem_R4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DD0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DD8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Mul()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DE0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Shr()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DE8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_6()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DF0);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Mul_Ovf()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6DF8);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_Ovf_U8_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E00);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Beq()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E08);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Stind_I4()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E10);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldc_I4_3()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E18);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Div()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E20);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Conv_I8()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E28);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Endfinally()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E30);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ldloca()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E38);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Sub_Ovf_Un()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E40);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Ceq()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E48);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Leave()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E50);
+		}
+
+		static ::System::Reflection::Emit::OpCode* StaticGet_Add_Ovf()
+		{
+			return (::System::Reflection::Emit::OpCode*)UnitySDK::FromName("System.Reflection.Emit", "OpCodes")->GetStaticField(0x6E58);
 		}
 
 		static ::System::Void _cctor()

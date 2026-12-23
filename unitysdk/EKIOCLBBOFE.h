@@ -3,10 +3,10 @@
 class AMODLAOOHCO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EKIOCLBBOFE_CTOR_OFFSET UNITYSDK_OFFSET(0x1644ED60)
-#define EKIOCLBBOFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1644ED90)
+#define EKIOCLBBOFE_CTOR_OFFSET UNITYSDK_OFFSET(0x16F0EE50)
+#define EKIOCLBBOFE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16F0EE80)
 
-inline static constexpr unsigned int EKIOCLBBOFE_TypeDefinitionIndex = 54463;
+inline static constexpr unsigned int EKIOCLBBOFE_TypeDefinitionIndex = 55592;
 
 	class EKIOCLBBOFE
 	{

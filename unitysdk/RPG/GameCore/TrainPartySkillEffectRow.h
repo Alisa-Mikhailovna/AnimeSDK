@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartySkillEffectRow; }
 
-#define RPG_GAMECORE_TRAINPARTYSKILLEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE48740)
-#define RPG_GAMECORE_TRAINPARTYSKILLEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE485B0)
+#define RPG_GAMECORE_TRAINPARTYSKILLEFFECTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCF2590)
+#define RPG_GAMECORE_TRAINPARTYSKILLEFFECTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCF2400)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartySkillEffectRow_TypeDefinitionIndex = 15491;
+	inline static constexpr unsigned int TrainPartySkillEffectRow_TypeDefinitionIndex = 15861;
 
 	class TrainPartySkillEffectRow : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System::Threading { class ManualResetEvent; }
 
-#define LNLOFDFCIDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC047E40)
-#define LNLOFDFCIDM_EEMDBGCMHLP_OFFSET UNITYSDK_OFFSET(0xC047E80)
-#define LNLOFDFCIDM_OEPGEEFHCDL_OFFSET UNITYSDK_OFFSET(0xC047F90)
+#define LNLOFDFCIDM_CTOR_OFFSET UNITYSDK_OFFSET(0xC7B53C0)
+#define LNLOFDFCIDM_EEMDBGCMHLP_OFFSET UNITYSDK_OFFSET(0xC7B5400)
+#define LNLOFDFCIDM_OEPGEEFHCDL_OFFSET UNITYSDK_OFFSET(0xC7B5510)
 
-inline static constexpr unsigned int LNLOFDFCIDM_TypeDefinitionIndex = 60718;
+inline static constexpr unsigned int LNLOFDFCIDM_TypeDefinitionIndex = 61855;
 
 	class LNLOFDFCIDM : public ::System::Object
 	{

@@ -1,0 +1,24 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int MLNOEMIDHME_FJCAAKHMAJC_TypeDefinitionIndex = 35887;
+
+	enum class MLNOEMIDHME_FJCAAKHMAJC : ::System::Int32
+	{
+		NLCDGIPGFDJ = 0,
+		LMGGGLECNEA = 1201,
+		GNLAECODENP = 643,
+		LMFMBJCNALJ = 1588,
+		HJHPHDACEHE = 1736,
+		OEMEKBOGNJH = 1945,
+		ONMNMLBANHK = 772,
+		PHKCDLPHMPA = 495,
+		DBIKJPDBMOE = 328,
+		IMPBCBPIFAG = 587,
+		BJLCBAAKPDI = 856,
+		DLKOEIANIMK = 222,
+		EKBKIMJOKCM = 483,
+		EJAHKDJDAEM = 616,
+		EDFGENHHPGN = 97,
+		OEGCDMDMGOH = 425,
+	};

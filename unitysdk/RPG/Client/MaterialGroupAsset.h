@@ -4,11 +4,11 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define RPG_CLIENT_MATERIALGROUPASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xE027790)
+#define RPG_CLIENT_MATERIALGROUPASSET_CTOR_OFFSET UNITYSDK_OFFSET(0xE9E87D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MaterialGroupAsset_TypeDefinitionIndex = 71803;
+	inline static constexpr unsigned int MaterialGroupAsset_TypeDefinitionIndex = 73014;
 
 	class MaterialGroupAsset : public ::UnityEngine::ScriptableObject
 	{

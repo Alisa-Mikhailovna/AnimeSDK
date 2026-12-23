@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int VortexBoxItemType_TypeDefinitionIndex = 81630;
+	inline static constexpr unsigned int VortexBoxItemType_TypeDefinitionIndex = 83535;
 
 	enum class VortexBoxItemType : ::System::Int32
 	{

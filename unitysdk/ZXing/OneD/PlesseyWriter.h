@@ -8,51 +8,51 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class IDictionary_2; }
 namespace ZXing::Common { class BitMatrix; }
 
-#define ZXING_ONED_PLESSEYWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x20975D00)
-#define ZXING_ONED_PLESSEYWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x20966DB0)
-#define ZXING_ONED_PLESSEYWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x20974B40)
-#define ZXING_ONED_PLESSEYWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x20974A90)
+#define ZXING_ONED_PLESSEYWRITER_CCTOR_OFFSET UNITYSDK_OFFSET(0x2186D100)
+#define ZXING_ONED_PLESSEYWRITER_CTOR_OFFSET UNITYSDK_OFFSET(0x2185E160)
+#define ZXING_ONED_PLESSEYWRITER_ENCODE_1_OFFSET UNITYSDK_OFFSET(0x2186BF40)
+#define ZXING_ONED_PLESSEYWRITER_ENCODE_OFFSET UNITYSDK_OFFSET(0x2186BE90)
 
 namespace ZXing::OneD
 {
-	inline static constexpr unsigned int PlesseyWriter_TypeDefinitionIndex = 7003;
+	inline static constexpr unsigned int PlesseyWriter_TypeDefinitionIndex = 7016;
 
 	class PlesseyWriter : public ::ZXing::OneD::OneDimensionalCodeWriter
 	{
 	public:
-		static ::Il2CppArray<::System::Byte>** StaticGet_crcGrid()
+		static ::Il2CppArray<::System::Int32>** StaticGet_crc1Widths()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x43680);
-		}
-
-		static ::Il2CppArray<::System::Int32>** StaticGet_crc0Widths()
-		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x43688);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x325B0);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet_endWidths()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x43690);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x325B8);
+		}
+
+		static ::Il2CppArray<::System::Int32>** StaticGet_crc0Widths()
+		{
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x325C0);
 		}
 
 		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_numberWidths()
 		{
-			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x43698);
+			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x325C8);
+		}
+
+		static ::Il2CppArray<::System::Byte>** StaticGet_crcGrid()
+		{
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x325D0);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet_startWidths()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x436A0);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x325D8);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet_terminationWidths()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x436A8);
-		}
-
-		static ::Il2CppArray<::System::Int32>** StaticGet_crc1Widths()
-		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x436B0);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.OneD", "PlesseyWriter")->GetStaticField(0x325E0);
 		}
 
 		::System::Void _ctor()

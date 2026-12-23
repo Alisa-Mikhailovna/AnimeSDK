@@ -4,26 +4,26 @@
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x203FC420)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x203FC460)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C__CREATE_B__10_0_OFFSET UNITYSDK_OFFSET(0x203FC4D0)
-#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x203FC470)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x212F4740)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x212F4780)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C__CREATE_B__10_0_OFFSET UNITYSDK_OFFSET(0x212F47F0)
+#define CYSHARP_THREADING_TASKS_UNITASK_WAITUNTILCANCELEDPROMISE___C___CCTOR_B__4_0_OFFSET UNITYSDK_OFFSET(0x212F4790)
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int UniTask_WaitUntilCanceledPromise___c_TypeDefinitionIndex = 39190;
+	inline static constexpr unsigned int UniTask_WaitUntilCanceledPromise___c_TypeDefinitionIndex = 39849;
 
 	class UniTask_WaitUntilCanceledPromise___c : public ::System::Object
 	{
 	public:
-		static ::System::Action_1<::System::Object*>** StaticGet___9__10_0()
-		{
-			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3A380);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0x3A388);
+			return (::System::Object**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF140);
+		}
+
+		static ::System::Action_1<::System::Object*>** StaticGet___9__10_0()
+		{
+			return (::System::Action_1<::System::Object*>**)UnitySDK::FromName("Cysharp.Threading.Tasks", "<>c")->GetStaticField(0xF148);
 		}
 
 		static ::System::Void _cctor()

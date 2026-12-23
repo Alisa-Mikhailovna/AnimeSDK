@@ -3,7 +3,7 @@
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int SceneManagedLightTAMonoPluginBase_1_TypeDefinitionIndex = 50146;
+	inline static constexpr unsigned int SceneManagedLightTAMonoPluginBase_1_TypeDefinitionIndex = 51003;
 
 	template <typename T>
 	class SceneManagedLightTAMonoPluginBase_1

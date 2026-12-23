@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByMaxBP; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DGNPPLALJOC_CTOR_OFFSET UNITYSDK_OFFSET(0xF42AA70)
-#define DGNPPLALJOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF42AB50)
+#define DGNPPLALJOC_CTOR_OFFSET UNITYSDK_OFFSET(0x103736D0)
+#define DGNPPLALJOC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x103737B0)
 
-inline static constexpr unsigned int DGNPPLALJOC_TypeDefinitionIndex = 56640;
+inline static constexpr unsigned int DGNPPLALJOC_TypeDefinitionIndex = 57769;
 
 	class DGNPPLALJOC
 	{

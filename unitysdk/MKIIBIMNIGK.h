@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MKIIBIMNIGK_TypeDefinitionIndex = 35626;
+inline static constexpr unsigned int MKIIBIMNIGK_TypeDefinitionIndex = 36384;
 
 	enum class MKIIBIMNIGK : ::System::Int32
 	{

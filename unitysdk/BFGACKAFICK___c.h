@@ -4,18 +4,18 @@
 class BFGACKAFICK;
 namespace System { class Object; }
 
-#define BFGACKAFICK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD2D620)
-#define BFGACKAFICK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD2D660)
-#define BFGACKAFICK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FD2D670)
+#define BFGACKAFICK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20BF94E0)
+#define BFGACKAFICK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20BF9520)
+#define BFGACKAFICK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20BF9530)
 
-inline static constexpr unsigned int BFGACKAFICK___c_TypeDefinitionIndex = 34904;
+inline static constexpr unsigned int BFGACKAFICK___c_TypeDefinitionIndex = 35662;
 
 	class BFGACKAFICK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x42320);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3E2C0);
 		}
 
 		static ::System::Void _cctor()

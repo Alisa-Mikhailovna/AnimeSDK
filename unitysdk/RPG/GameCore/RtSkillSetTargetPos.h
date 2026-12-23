@@ -9,13 +9,13 @@ namespace RPG::GameCore { class RtSkillSetTargetPos; }
 namespace RPG::GameCore { class RtTargetFormationPosConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_RTSKILLSETTARGETPOS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC77290)
-#define RPG_GAMECORE_RTSKILLSETTARGETPOS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC772A0)
-#define RPG_GAMECORE_RTSKILLSETTARGETPOS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC77250)
+#define RPG_GAMECORE_RTSKILLSETTARGETPOS_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB1E4E0)
+#define RPG_GAMECORE_RTSKILLSETTARGETPOS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB1E4F0)
+#define RPG_GAMECORE_RTSKILLSETTARGETPOS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB1E4A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtSkillSetTargetPos_TypeDefinitionIndex = 24685;
+	inline static constexpr unsigned int RtSkillSetTargetPos_TypeDefinitionIndex = 25335;
 
 	class RtSkillSetTargetPos : public ::RPG::GameCore::TaskConfig
 	{

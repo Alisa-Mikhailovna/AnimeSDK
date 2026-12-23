@@ -4,18 +4,18 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightClaraLinkRelationConfigRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTCLARALINKRELATIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E933320)
-#define RPG_GAMECORE_GRIDFIGHTCLARALINKRELATIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E933180)
+#define RPG_GAMECORE_GRIDFIGHTCLARALINKRELATIONCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7C3530)
+#define RPG_GAMECORE_GRIDFIGHTCLARALINKRELATIONCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7C3390)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightClaraLinkRelationConfigRow_TypeDefinitionIndex = 13866;
+	inline static constexpr unsigned int GridFightClaraLinkRelationConfigRow_TypeDefinitionIndex = 14232;
 
 	class GridFightClaraLinkRelationConfigRow : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::UInt32>* EnhanceConvert; // 0x10
-		::Il2CppArray<::System::UInt32>* ValidEnhanceList; // 0x18
+		::Il2CppArray<::System::UInt32>* ValidEnhanceList; // 0x10
+		::Il2CppArray<::System::UInt32>* EnhanceConvert; // 0x18
 		::System::UInt32 ID; // 0x20
 		::System::Void _ctor()
 		{

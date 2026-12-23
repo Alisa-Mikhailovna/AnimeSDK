@@ -5,11 +5,11 @@
 namespace RPG::Client { class GridFightJadeShopEffect; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define MEFKCKJGAIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC175190)
-#define MEFKCKJGAIJ_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0xC1751E0)
-#define MEFKCKJGAIJ_UPDATEDONE_OFFSET UNITYSDK_OFFSET(0xC175340)
+#define MEFKCKJGAIJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC8F76D0)
+#define MEFKCKJGAIJ_ISCONCERNEDWITH_OFFSET UNITYSDK_OFFSET(0xC8F7720)
+#define MEFKCKJGAIJ_UPDATEDONE_OFFSET UNITYSDK_OFFSET(0xC8F7880)
 
-inline static constexpr unsigned int MEFKCKJGAIJ_TypeDefinitionIndex = 67252;
+inline static constexpr unsigned int MEFKCKJGAIJ_TypeDefinitionIndex = 68444;
 
 	class MEFKCKJGAIJ : public ::BCILMJOBEAD
 	{

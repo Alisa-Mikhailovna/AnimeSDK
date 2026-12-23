@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShowHintNotifyConfig; }
 
-#define RPG_GAMECORE_SHOWHINTNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECF2C30)
-#define RPG_GAMECORE_SHOWHINTNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECF2B30)
+#define RPG_GAMECORE_SHOWHINTNOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC3A5B0)
+#define RPG_GAMECORE_SHOWHINTNOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC3A4B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowHintNotifyConfig_TypeDefinitionIndex = 17128;
+	inline static constexpr unsigned int ShowHintNotifyConfig_TypeDefinitionIndex = 17743;
 
 	class ShowHintNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

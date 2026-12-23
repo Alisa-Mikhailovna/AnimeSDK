@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdventureBehaviorClampAlertLevel_TypeDefinitionIndex = 17800;
+	inline static constexpr unsigned int AdventureBehaviorClampAlertLevel_TypeDefinitionIndex = 18420;
 
 	enum class AdventureBehaviorClampAlertLevel : ::System::Int32
 	{

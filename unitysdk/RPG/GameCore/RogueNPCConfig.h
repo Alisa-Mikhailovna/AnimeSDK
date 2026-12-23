@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueNPCConfig; }
 namespace RPG::GameCore { class RogueNPCDialogueConfig; }
 
-#define RPG_GAMECORE_ROGUENPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC2ED70)
-#define RPG_GAMECORE_ROGUENPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC2EC50)
+#define RPG_GAMECORE_ROGUENPCCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAD5F50)
+#define RPG_GAMECORE_ROGUENPCCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAD5E30)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueNPCConfig_TypeDefinitionIndex = 18171;
+	inline static constexpr unsigned int RogueNPCConfig_TypeDefinitionIndex = 18791;
 
 	class RogueNPCConfig : public ::RPG::GameCore::JsonConfig
 	{

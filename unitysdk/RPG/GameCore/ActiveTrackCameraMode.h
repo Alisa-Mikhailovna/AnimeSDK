@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ActiveTrackCameraMode_TypeDefinitionIndex = 24998;
+	inline static constexpr unsigned int ActiveTrackCameraMode_TypeDefinitionIndex = 25653;
 
 	enum class ActiveTrackCameraMode : ::System::Int32
 	{

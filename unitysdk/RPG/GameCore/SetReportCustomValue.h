@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class SetReportCustomValue; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SETREPORTCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECD2410)
-#define RPG_GAMECORE_SETREPORTCUSTOMVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECD2420)
-#define RPG_GAMECORE_SETREPORTCUSTOMVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECD23D0)
+#define RPG_GAMECORE_SETREPORTCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB79A20)
+#define RPG_GAMECORE_SETREPORTCUSTOMVALUE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB79A30)
+#define RPG_GAMECORE_SETREPORTCUSTOMVALUE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB799E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetReportCustomValue_TypeDefinitionIndex = 24112;
+	inline static constexpr unsigned int SetReportCustomValue_TypeDefinitionIndex = 24762;
 
 	class SetReportCustomValue : public ::RPG::GameCore::TaskConfig
 	{

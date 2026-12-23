@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ServantBodySize_TypeDefinitionIndex = 10458;
+	inline static constexpr unsigned int ServantBodySize_TypeDefinitionIndex = 10749;
 
 	enum class ServantBodySize : ::System::Int32
 	{

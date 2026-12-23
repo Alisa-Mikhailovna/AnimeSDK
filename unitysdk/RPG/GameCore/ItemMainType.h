@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemMainType_TypeDefinitionIndex = 14005;
+	inline static constexpr unsigned int ItemMainType_TypeDefinitionIndex = 14371;
 
 	enum class ItemMainType : ::System::Int32
 	{

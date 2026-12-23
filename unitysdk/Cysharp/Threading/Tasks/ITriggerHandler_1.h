@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks
 {
-	inline static constexpr unsigned int ITriggerHandler_1_TypeDefinitionIndex = 39153;
+	inline static constexpr unsigned int ITriggerHandler_1_TypeDefinitionIndex = 39812;
 
 	template <typename T>
 	class ITriggerHandler_1

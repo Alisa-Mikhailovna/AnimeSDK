@@ -4,12 +4,12 @@
 namespace RPG::Client { class AttachPointOverride; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ATTACHPOINTMAPPINGOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD005B40)
-#define RPG_CLIENT_ATTACHPOINTMAPPINGOVERRIDE_LOGICUPDATE_OFFSET UNITYSDK_OFFSET(0xD0058C0)
+#define RPG_CLIENT_ATTACHPOINTMAPPINGOVERRIDE_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F6420)
+#define RPG_CLIENT_ATTACHPOINTMAPPINGOVERRIDE_LOGICUPDATE_OFFSET UNITYSDK_OFFSET(0xD8F6170)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AttachPointMappingOverride_TypeDefinitionIndex = 70309;
+	inline static constexpr unsigned int AttachPointMappingOverride_TypeDefinitionIndex = 71511;
 
 	class AttachPointMappingOverride : public ::UnityEngine::MonoBehaviour
 	{

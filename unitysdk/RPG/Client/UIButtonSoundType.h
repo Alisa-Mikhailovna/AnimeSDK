@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIButtonSoundType_TypeDefinitionIndex = 61018;
+	inline static constexpr unsigned int UIButtonSoundType_TypeDefinitionIndex = 62155;
 
 	enum class UIButtonSoundType : ::System::Int32
 	{

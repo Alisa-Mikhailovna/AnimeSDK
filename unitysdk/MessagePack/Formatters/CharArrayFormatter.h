@@ -6,21 +6,21 @@
 namespace MessagePack { class MessagePackSerializerOptions; }
 namespace MessagePack::Formatters { class CharArrayFormatter; }
 
-#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CCF91B0)
-#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1CCF8DF0)
-#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF8FC0)
-#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1CCF8E00)
+#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DB14CF0)
+#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB14930)
+#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_DESERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB14B00)
+#define MESSAGEPACK_FORMATTERS_CHARARRAYFORMATTER_SERIALIZE_OFFSET UNITYSDK_OFFSET(0x1DB14940)
 
 namespace MessagePack::Formatters
 {
-	inline static constexpr unsigned int CharArrayFormatter_TypeDefinitionIndex = 7489;
+	inline static constexpr unsigned int CharArrayFormatter_TypeDefinitionIndex = 7502;
 
 	class CharArrayFormatter : public ::System::Object
 	{
 	public:
 		static ::MessagePack::Formatters::CharArrayFormatter** StaticGet_Instance()
 		{
-			return (::MessagePack::Formatters::CharArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "CharArrayFormatter")->GetStaticField(0x46A60);
+			return (::MessagePack::Formatters::CharArrayFormatter**)UnitySDK::FromName("MessagePack.Formatters", "CharArrayFormatter")->GetStaticField(0x34100);
 		}
 
 		::System::Void _ctor()

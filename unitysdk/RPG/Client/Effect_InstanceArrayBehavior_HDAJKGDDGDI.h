@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_InstanceArrayBehavior_HDAJKGDDGDI_TypeDefinitionIndex = 72586;
+	inline static constexpr unsigned int Effect_InstanceArrayBehavior_HDAJKGDDGDI_TypeDefinitionIndex = 73801;
 
 	class Effect_InstanceArrayBehavior_HDAJKGDDGDI
 	{

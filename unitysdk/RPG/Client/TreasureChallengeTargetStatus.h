@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TreasureChallengeTargetStatus_TypeDefinitionIndex = 68719;
+	inline static constexpr unsigned int TreasureChallengeTargetStatus_TypeDefinitionIndex = 69920;
 
 	enum class TreasureChallengeTargetStatus : ::System::Int32
 	{

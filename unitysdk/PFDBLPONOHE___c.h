@@ -5,20 +5,20 @@
 class PFDBLPONOHE;
 namespace System { class Object; }
 
-#define PFDBLPONOHE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1F0AA0)
-#define PFDBLPONOHE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1F0AE0)
-#define PFDBLPONOHE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F1F0AF0)
-#define PFDBLPONOHE___C___CCTOR_B__33_1_OFFSET UNITYSDK_OFFSET(0x1F1F0B40)
-#define PFDBLPONOHE___C___CCTOR_B__33_2_OFFSET UNITYSDK_OFFSET(0x1F1F0B50)
+#define PFDBLPONOHE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200B8B70)
+#define PFDBLPONOHE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200B8BB0)
+#define PFDBLPONOHE___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x200B8BC0)
+#define PFDBLPONOHE___C___CCTOR_B__33_1_OFFSET UNITYSDK_OFFSET(0x200B8C10)
+#define PFDBLPONOHE___C___CCTOR_B__33_2_OFFSET UNITYSDK_OFFSET(0x200B8C20)
 
-inline static constexpr unsigned int PFDBLPONOHE___c_TypeDefinitionIndex = 25701;
+inline static constexpr unsigned int PFDBLPONOHE___c_TypeDefinitionIndex = 26359;
 
 	class PFDBLPONOHE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x31EA0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x194B0);
 		}
 
 		static ::System::Void _cctor()

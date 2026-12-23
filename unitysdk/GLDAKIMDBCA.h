@@ -3,9 +3,9 @@
 #include "unitysdk/AFLELOJKGHN.h"
 #include "unitysdk/System/Object.h"
 
-#define GLDAKIMDBCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC755E0)
+#define GLDAKIMDBCA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAE6590)
 
-inline static constexpr unsigned int GLDAKIMDBCA_TypeDefinitionIndex = 43756;
+inline static constexpr unsigned int GLDAKIMDBCA_TypeDefinitionIndex = 44410;
 
 	class GLDAKIMDBCA : public ::System::Object
 	{

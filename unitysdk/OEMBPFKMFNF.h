@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OEMBPFKMFNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E467D70)
+#define OEMBPFKMFNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2FEC80)
 
-inline static constexpr unsigned int OEMBPFKMFNF_TypeDefinitionIndex = 15628;
+inline static constexpr unsigned int OEMBPFKMFNF_TypeDefinitionIndex = 15998;
 
 	class OEMBPFKMFNF : public ::System::Object
 	{

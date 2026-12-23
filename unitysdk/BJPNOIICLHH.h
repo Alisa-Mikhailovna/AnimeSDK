@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class JKDLIBFIHAB;
 
-#define BJPNOIICLHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA3CF10)
+#define BJPNOIICLHH_CTOR_OFFSET UNITYSDK_OFFSET(0x1E88AEA0)
 
-inline static constexpr unsigned int BJPNOIICLHH_TypeDefinitionIndex = 42979;
+inline static constexpr unsigned int BJPNOIICLHH_TypeDefinitionIndex = 43625;
 
 	class BJPNOIICLHH : public ::System::Object
 	{

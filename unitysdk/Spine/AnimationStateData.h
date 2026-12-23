@@ -7,23 +7,23 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define SPINE_ANIMATIONSTATEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF4B2E0)
-#define SPINE_ANIMATIONSTATEDATA_GETMIX_OFFSET UNITYSDK_OFFSET(0x1FF4A450)
-#define SPINE_ANIMATIONSTATEDATA_GET_DEFAULTMIX_OFFSET UNITYSDK_OFFSET(0x1FF4B2C0)
-#define SPINE_ANIMATIONSTATEDATA_GET_SKELETONDATA_OFFSET UNITYSDK_OFFSET(0x1FF4B2B0)
-#define SPINE_ANIMATIONSTATEDATA_SETMIX_1_OFFSET UNITYSDK_OFFSET(0x1FF4B590)
-#define SPINE_ANIMATIONSTATEDATA_SETMIX_OFFSET UNITYSDK_OFFSET(0x1FF4B3F0)
-#define SPINE_ANIMATIONSTATEDATA_SET_DEFAULTMIX_OFFSET UNITYSDK_OFFSET(0x1FF4B2D0)
+#define SPINE_ANIMATIONSTATEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x20E45AE0)
+#define SPINE_ANIMATIONSTATEDATA_GETMIX_OFFSET UNITYSDK_OFFSET(0x20E44BA0)
+#define SPINE_ANIMATIONSTATEDATA_GET_DEFAULTMIX_OFFSET UNITYSDK_OFFSET(0x20E45AC0)
+#define SPINE_ANIMATIONSTATEDATA_GET_SKELETONDATA_OFFSET UNITYSDK_OFFSET(0x20E45AB0)
+#define SPINE_ANIMATIONSTATEDATA_SETMIX_1_OFFSET UNITYSDK_OFFSET(0x20E45D90)
+#define SPINE_ANIMATIONSTATEDATA_SETMIX_OFFSET UNITYSDK_OFFSET(0x20E45BF0)
+#define SPINE_ANIMATIONSTATEDATA_SET_DEFAULTMIX_OFFSET UNITYSDK_OFFSET(0x20E45AD0)
 
 namespace Spine
 {
-	inline static constexpr unsigned int AnimationStateData_TypeDefinitionIndex = 40567;
+	inline static constexpr unsigned int AnimationStateData_TypeDefinitionIndex = 41226;
 
 	class AnimationStateData : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Single>* animationToMixTime; // 0x10
-		::Spine::SkeletonData* skeletonData; // 0x18
+		::Spine::SkeletonData* skeletonData; // 0x10
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Single>* animationToMixTime; // 0x18
 		::System::Single defaultMix; // 0x20
 		::System::Void _ctor(::Spine::SkeletonData* a1)
 		{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class LookAtAdditiveCurveConstraint; }
 
-#define RPG_GAMECORE_LOOKATADDITIVECURVECONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA37160)
-#define RPG_GAMECORE_LOOKATADDITIVECURVECONSTRAINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA36DA0)
+#define RPG_GAMECORE_LOOKATADDITIVECURVECONSTRAINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8E1670)
+#define RPG_GAMECORE_LOOKATADDITIVECURVECONSTRAINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8E12B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LookAtAdditiveCurveConstraint_TypeDefinitionIndex = 22304;
+	inline static constexpr unsigned int LookAtAdditiveCurveConstraint_TypeDefinitionIndex = 22951;
 
 	class LookAtAdditiveCurveConstraint : public ::RPG::GameCore::JsonConfig
 	{

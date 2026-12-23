@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK::UI::OS
 {
-	inline static constexpr unsigned int AccountListLogoutOption_TypeDefinitionIndex = 8474;
+	inline static constexpr unsigned int AccountListLogoutOption_TypeDefinitionIndex = 8537;
 
 	enum class AccountListLogoutOption : ::System::Int32
 	{

@@ -11,32 +11,33 @@ namespace System::IO { class Stream; }
 namespace System::Threading { class AutoResetEvent; }
 namespace System::Threading { class Thread; }
 
-#define HDG_WRITEMESSAGETHREAD_CTOR_OFFSET UNITYSDK_OFFSET(0xB590200)
-#define HDG_WRITEMESSAGETHREAD_ENQUEUEMESSAGE_OFFSET UNITYSDK_OFFSET(0xB58DCD0)
-#define HDG_WRITEMESSAGETHREAD_GET_ISCONNECTED_OFFSET UNITYSDK_OFFSET(0xB5909D0)
-#define HDG_WRITEMESSAGETHREAD_ONIDLE_OFFSET UNITYSDK_OFFSET(0xB59B290)
-#define HDG_WRITEMESSAGETHREAD_ONLOSTCONNECTION_OFFSET UNITYSDK_OFFSET(0xB59BD70)
-#define HDG_WRITEMESSAGETHREAD_ONWRITING_OFFSET UNITYSDK_OFFSET(0xB59B430)
-#define HDG_WRITEMESSAGETHREAD_STOP_OFFSET UNITYSDK_OFFSET(0xB58FA10)
-#define HDG_WRITEMESSAGETHREAD_THREADFUNC_OFFSET UNITYSDK_OFFSET(0xB59B1B0)
+#define HDG_WRITEMESSAGETHREAD_CTOR_OFFSET UNITYSDK_OFFSET(0xB8C7230)
+#define HDG_WRITEMESSAGETHREAD_ENQUEUEMESSAGE_OFFSET UNITYSDK_OFFSET(0xB8C4D30)
+#define HDG_WRITEMESSAGETHREAD_GET_ISCONNECTED_OFFSET UNITYSDK_OFFSET(0xB8C7A00)
+#define HDG_WRITEMESSAGETHREAD_ONIDLE_OFFSET UNITYSDK_OFFSET(0xB8D2250)
+#define HDG_WRITEMESSAGETHREAD_ONLOSTCONNECTION_OFFSET UNITYSDK_OFFSET(0xB8D2D30)
+#define HDG_WRITEMESSAGETHREAD_ONWRITING_OFFSET UNITYSDK_OFFSET(0xB8D23F0)
+#define HDG_WRITEMESSAGETHREAD_STOP_OFFSET UNITYSDK_OFFSET(0xB8C6A70)
+#define HDG_WRITEMESSAGETHREAD_THREADFUNC_OFFSET UNITYSDK_OFFSET(0xB8D2170)
 
 namespace Hdg
 {
-	inline static constexpr unsigned int WriteMessageThread_TypeDefinitionIndex = 47975;
+	inline static constexpr unsigned int WriteMessageThread_TypeDefinitionIndex = 48821;
 
 	class WriteMessageThread : public ::System::Object
 	{
 	public:
-		::Hdg::rdtTcpMessage* m_currentMessage; // 0x10
-		::Il2CppArray<::System::Action*>* m_stateDelegates; // 0x18
-		::System::Collections::Generic::Queue_1<::Hdg::rdtTcpMessage*>* m_messageQueue; // 0x20
-		::System::Threading::AutoResetEvent* m_event; // 0x28
+		::System::Threading::AutoResetEvent* m_event; // 0x10
+		::System::String* m_name; // 0x18
+		::System::IO::BinaryWriter* m_writer; // 0x20
+		::Il2CppArray<::System::Action*>* m_stateDelegates; // 0x28
 		::System::IO::Stream* m_stream; // 0x30
 		::System::Threading::Thread* m_thread; // 0x38
-		::System::String* m_name; // 0x40
-		::System::IO::BinaryWriter* m_writer; // 0x48
-		::Hdg::WriteMessageThread_State m_state; // 0x50
-		::System::Boolean m_run; // 0x54
+		::System::Collections::Generic::Queue_1<::Hdg::rdtTcpMessage*>* m_messageQueue; // 0x40
+		::Hdg::rdtTcpMessage* m_currentMessage; // 0x48
+		::System::Boolean m_run; // 0x50
+		::System::Byte _padding0[0x3];
+		::Hdg::WriteMessageThread_State m_state; // 0x54
 		::System::Void _ctor(::System::IO::Stream* a1, ::System::String* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::IO::Stream*, ::System::String*))((::PBYTE)hIl2Cpp + HDG_WRITEMESSAGETHREAD_CTOR_OFFSET))(this, a1, a2);

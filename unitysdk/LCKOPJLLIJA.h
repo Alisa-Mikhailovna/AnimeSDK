@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ClearPropagateBeingAttackInTeam; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LCKOPJLLIJA_CTOR_OFFSET UNITYSDK_OFFSET(0xBEAAC60)
-#define LCKOPJLLIJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEAAC90)
+#define LCKOPJLLIJA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5F4170)
+#define LCKOPJLLIJA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC5F41A0)
 
-inline static constexpr unsigned int LCKOPJLLIJA_TypeDefinitionIndex = 56452;
+inline static constexpr unsigned int LCKOPJLLIJA_TypeDefinitionIndex = 57581;
 
 	class LCKOPJLLIJA
 	{

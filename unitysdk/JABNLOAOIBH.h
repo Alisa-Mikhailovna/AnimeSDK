@@ -14,57 +14,57 @@ namespace UnityEngine::Playables { class PlayableDirector; }
 namespace UnityEngine::Timeline { class TimelineAsset; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define JABNLOAOIBH_AFJIIFDOJMJ_OFFSET UNITYSDK_OFFSET(0xB872970)
-#define JABNLOAOIBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xB876030)
-#define JABNLOAOIBH_HIPGBJJFJCF_OFFSET UNITYSDK_OFFSET(0xB8747B0)
-#define JABNLOAOIBH_INHBHGCOPOO_OFFSET UNITYSDK_OFFSET(0xB875CF0)
-#define JABNLOAOIBH_MJEODHKPKEB_OFFSET UNITYSDK_OFFSET(0xB872AB0)
-#define JABNLOAOIBH_MMKEHEJPCDC_OFFSET UNITYSDK_OFFSET(0xB872CF0)
-#define JABNLOAOIBH_NMGEGNECDLA_OFFSET UNITYSDK_OFFSET(0xB875C60)
+#define JABNLOAOIBH_AFJIIFDOJMJ_OFFSET UNITYSDK_OFFSET(0xBF46E80)
+#define JABNLOAOIBH_CCTOR_OFFSET UNITYSDK_OFFSET(0xBF4A510)
+#define JABNLOAOIBH_HIPGBJJFJCF_OFFSET UNITYSDK_OFFSET(0xBF48C90)
+#define JABNLOAOIBH_INHBHGCOPOO_OFFSET UNITYSDK_OFFSET(0xBF4A1D0)
+#define JABNLOAOIBH_MJEODHKPKEB_OFFSET UNITYSDK_OFFSET(0xBF46FC0)
+#define JABNLOAOIBH_MMKEHEJPCDC_OFFSET UNITYSDK_OFFSET(0xBF471D0)
+#define JABNLOAOIBH_NMGEGNECDLA_OFFSET UNITYSDK_OFFSET(0xBF4A140)
 
-inline static constexpr unsigned int JABNLOAOIBH_TypeDefinitionIndex = 49518;
+inline static constexpr unsigned int JABNLOAOIBH_TypeDefinitionIndex = 50379;
 
 	class JABNLOAOIBH : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::Timeline::TimelineClip*, ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*>** StaticGet_ILPOECBBOMG()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Timeline::TimelineClip*, ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x5B8A0);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::ValueTuple_3<::UnityEngine::Timeline::TimelineClip*, ::System::String*, ::System::String*>>*>** StaticGet_BDLABNOJLAH()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::ValueTuple_3<::UnityEngine::Timeline::TimelineClip*, ::System::String*, ::System::String*>>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x5B8A8);
-		}
-
-		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::String*>*>** StaticGet_MLNEFFDMNMM()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::String*>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x5B8B0);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::Timeline::TimelineClip*, ::System::Collections::Generic::List_1<::UnityEngine::GameObject*>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x77D60);
 		}
 
 		static ::System::String** StaticGet_BDHAOINGJLC()
 		{
-			return (::System::String**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x5B8B8);
+			return (::System::String**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x77D68);
 		}
 
-		static ::UnityEngine::Transform** StaticGet_NBHFAKPKFAB()
+		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::ValueTuple_3<::UnityEngine::Timeline::TimelineClip*, ::System::String*, ::System::String*>>*>** StaticGet_BDLABNOJLAH()
 		{
-			return (::UnityEngine::Transform**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x5B8C0);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::ValueTuple_3<::UnityEngine::Timeline::TimelineClip*, ::System::String*, ::System::String*>>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x77D70);
 		}
 
-		static ::System::String** StaticGet_JGFHAJBFHJC()
+		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::String*>*>** StaticGet_MLNEFFDMNMM()
 		{
-			return (::System::String**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x5B8C8);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::String*>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x77D78);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::String*>*>** StaticGet_IKFPMGIAJHI()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::String*>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x5B8D0);
+			return (::System::Collections::Generic::Dictionary_2<::UnityEngine::GameObject*, ::System::Collections::Generic::List_1<::System::String*>*>**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x77D80);
+		}
+
+		static ::UnityEngine::Transform** StaticGet_NBHFAKPKFAB()
+		{
+			return (::UnityEngine::Transform**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x77D88);
+		}
+
+		static ::System::String** StaticGet_JGFHAJBFHJC()
+		{
+			return (::System::String**)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x77D90);
 		}
 
 		static ::System::Nullable_1<::UnityEngine::SceneManagement::Scene>* StaticGet_EBNCHKLGCLC()
 		{
-			return (::System::Nullable_1<::UnityEngine::SceneManagement::Scene>*)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x138F0);
+			return (::System::Nullable_1<::UnityEngine::SceneManagement::Scene>*)UnitySDK::FromName("", "JABNLOAOIBH")->GetStaticField(0x16400);
 		}
 
 		static ::System::Void _cctor()

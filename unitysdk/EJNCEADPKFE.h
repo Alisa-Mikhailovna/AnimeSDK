@@ -1,16 +1,16 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int EJNCEADPKFE_TypeDefinitionIndex = 29106;
+inline static constexpr unsigned int EJNCEADPKFE_TypeDefinitionIndex = 29866;
 
 	enum class EJNCEADPKFE : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		KOPFLKEHKEF = 3631,
-		IDPBIJOAHAC = 3619,
-		FCLKICJNKBC = 3659,
-		CFFKPLMCNJI = 3671,
-		HFBELGKADLF = 3605,
-		NEBCECBJEGP = 3674,
-		IJBOBOFLEAE = 3687,
+		HFBELGKADLF = 3673,
+		CFFKPLMCNJI = 3633,
+		FCLKICJNKBC = 3607,
+		KOPFLKEHKEF = 3696,
+		IJBOBOFLEAE = 3642,
+		NEBCECBJEGP = 3683,
+		IDPBIJOAHAC = 3654,
 	};

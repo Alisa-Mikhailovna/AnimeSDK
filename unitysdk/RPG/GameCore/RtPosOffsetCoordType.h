@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtPosOffsetCoordType_TypeDefinitionIndex = 25289;
+	inline static constexpr unsigned int RtPosOffsetCoordType_TypeDefinitionIndex = 25946;
 
 	enum class RtPosOffsetCoordType : ::System::Int32
 	{

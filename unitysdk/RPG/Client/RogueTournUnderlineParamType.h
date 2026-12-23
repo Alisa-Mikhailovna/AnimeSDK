@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int RogueTournUnderlineParamType_TypeDefinitionIndex = 69813;
+	inline static constexpr unsigned int RogueTournUnderlineParamType_TypeDefinitionIndex = 71014;
 
 	enum class RogueTournUnderlineParamType : ::System::Int32
 	{

@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtBattleStageBornPointInfo; }
 
-#define RPG_GAMECORE_RTBATTLESTAGEBORNPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC61520)
-#define RPG_GAMECORE_RTBATTLESTAGEBORNPOINTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC613E0)
+#define RPG_GAMECORE_RTBATTLESTAGEBORNPOINTINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB08710)
+#define RPG_GAMECORE_RTBATTLESTAGEBORNPOINTINFO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB085D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBattleStageBornPointInfo_TypeDefinitionIndex = 18218;
+	inline static constexpr unsigned int RtBattleStageBornPointInfo_TypeDefinitionIndex = 18838;
 
 	class RtBattleStageBornPointInfo : public ::RPG::GameCore::JsonConfig
 	{

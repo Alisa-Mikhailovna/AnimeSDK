@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueInRange; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DNOACAFJOHK_CTOR_OFFSET UNITYSDK_OFFSET(0x12DD4F80)
-#define DNOACAFJOHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DD5060)
+#define DNOACAFJOHK_CTOR_OFFSET UNITYSDK_OFFSET(0x13E8B010)
+#define DNOACAFJOHK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x13E8B0F0)
 
-inline static constexpr unsigned int DNOACAFJOHK_TypeDefinitionIndex = 56671;
+inline static constexpr unsigned int DNOACAFJOHK_TypeDefinitionIndex = 57800;
 
 	class DNOACAFJOHK
 	{

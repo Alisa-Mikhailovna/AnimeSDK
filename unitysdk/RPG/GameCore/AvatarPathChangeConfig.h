@@ -6,12 +6,12 @@ namespace RPG::GameCore { class AvatarPathChangeConfig; }
 namespace RPG::GameCore { class AvatarPathChangeToTargetConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_AVATARPATHCHANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E639420)
-#define RPG_GAMECORE_AVATARPATHCHANGECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E639190)
+#define RPG_GAMECORE_AVATARPATHCHANGECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4D3C00)
+#define RPG_GAMECORE_AVATARPATHCHANGECONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4D3970)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AvatarPathChangeConfig_TypeDefinitionIndex = 24863;
+	inline static constexpr unsigned int AvatarPathChangeConfig_TypeDefinitionIndex = 25515;
 
 	class AvatarPathChangeConfig : public ::RPG::GameCore::JsonConfig
 	{

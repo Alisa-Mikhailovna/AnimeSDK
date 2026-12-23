@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LoadingDescConditionType_TypeDefinitionIndex = 14136;
+	inline static constexpr unsigned int LoadingDescConditionType_TypeDefinitionIndex = 14502;
 
 	enum class LoadingDescConditionType : ::System::Int32
 	{

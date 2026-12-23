@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class LittleGameKillEffectParams; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LITTLEGAMEKILLEFFECTPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA23CC0)
-#define RPG_GAMECORE_LITTLEGAMEKILLEFFECTPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA23B00)
+#define RPG_GAMECORE_LITTLEGAMEKILLEFFECTPARAMS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8CE190)
+#define RPG_GAMECORE_LITTLEGAMEKILLEFFECTPARAMS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8CDFD0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameKillEffectParams_TypeDefinitionIndex = 19052;
+	inline static constexpr unsigned int LittleGameKillEffectParams_TypeDefinitionIndex = 19672;
 
 	class LittleGameKillEffectParams : public ::RPG::GameCore::JsonConfig
 	{

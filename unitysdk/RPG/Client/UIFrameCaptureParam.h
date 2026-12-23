@@ -7,21 +7,21 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class UIFrameCaptureParam; }
 
-#define RPG_CLIENT_UIFRAMECAPTUREPARAM_CLONE_OFFSET UNITYSDK_OFFSET(0xEE5D8B0)
-#define RPG_CLIENT_UIFRAMECAPTUREPARAM_CREATEDEFAULTCAPTUREPARAM_OFFSET UNITYSDK_OFFSET(0xEE5DCF0)
-#define RPG_CLIENT_UIFRAMECAPTUREPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xEE5DE70)
+#define RPG_CLIENT_UIFRAMECAPTUREPARAM_CLONE_OFFSET UNITYSDK_OFFSET(0xF80E8B0)
+#define RPG_CLIENT_UIFRAMECAPTUREPARAM_CREATEDEFAULTCAPTUREPARAM_OFFSET UNITYSDK_OFFSET(0xF80ECF0)
+#define RPG_CLIENT_UIFRAMECAPTUREPARAM_CTOR_OFFSET UNITYSDK_OFFSET(0xF80EE70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UIFrameCaptureParam_TypeDefinitionIndex = 75181;
+	inline static constexpr unsigned int UIFrameCaptureParam_TypeDefinitionIndex = 76410;
 
 	class UIFrameCaptureParam : public ::System::Object
 	{
 	public:
-		::RPG::CustomRP::FrameCapture_CaptureType CaptureType; // 0x10
+		::RPG::Client::FrameCaptureManager_CaptureUsage CaptureUsage; // 0x10
 		::RPG::CustomRP::FrameCapture_CaptureFeature CaptureFeature; // 0x14
-		::RPG::Client::FrameCaptureManager_CaptureUsage CaptureUsage; // 0x18
-		::System::Nullable_1<::System::Single> RenderScale; // 0x1C
+		::System::Nullable_1<::System::Single> RenderScale; // 0x18
+		::RPG::CustomRP::FrameCapture_CaptureType CaptureType; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_UIFRAMECAPTUREPARAM_CTOR_OFFSET))(this);

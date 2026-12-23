@@ -6,31 +6,31 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Converter_2; }
 namespace UnityEngine { class BoxCollider; }
 
-#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB388C0)
-#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB38900)
-#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1CB38910)
-#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1CB38950)
+#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D953EF0)
+#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D953F30)
+#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C__TOTESTOBJECT_B__1_0_OFFSET UNITYSDK_OFFSET(0x1D953F40)
+#define HOUDINIENGINEUNITY_TEST_BOXCOLLIDER_EXTENSIONS___C__TOTESTOBJECT_B__2_0_OFFSET UNITYSDK_OFFSET(0x1D953F80)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int Test_BoxCollider_Extensions___c_TypeDefinitionIndex = 41699;
+	inline static constexpr unsigned int Test_BoxCollider_Extensions___c_TypeDefinitionIndex = 42357;
 
 	class Test_BoxCollider_Extensions___c : public ::System::Object
 	{
 	public:
-		static ::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>** StaticGet___9__2_0()
+		static ::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>** StaticGet___9__1_0()
 		{
-			return (::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68B60);
+			return (::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39690);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68B68);
+			return (::System::Object**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x39698);
 		}
 
-		static ::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>** StaticGet___9__1_0()
+		static ::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>** StaticGet___9__2_0()
 		{
-			return (::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x68B70);
+			return (::System::Converter_2<::UnityEngine::BoxCollider*, ::HoudiniEngineUnity::Test_BoxCollider*>**)UnitySDK::FromName("HoudiniEngineUnity", "<>c")->GetStaticField(0x396A0);
 		}
 
 		static ::System::Void _cctor()

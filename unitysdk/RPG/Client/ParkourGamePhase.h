@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ParkourGamePhase_TypeDefinitionIndex = 63253;
+	inline static constexpr unsigned int ParkourGamePhase_TypeDefinitionIndex = 64431;
 
 	enum class ParkourGamePhase : ::System::Int32
 	{

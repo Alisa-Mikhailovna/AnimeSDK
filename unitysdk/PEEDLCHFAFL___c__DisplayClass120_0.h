@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class FiveDimAvatarConfig; }
 
-#define PEEDLCHFAFL___C__DISPLAYCLASS120_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB7D6C0)
-#define PEEDLCHFAFL___C__DISPLAYCLASS120_0__CREATEPHANTOMPLAYERVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1DBAA450)
+#define PEEDLCHFAFL___C__DISPLAYCLASS120_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D85A0)
+#define PEEDLCHFAFL___C__DISPLAYCLASS120_0__CREATEPHANTOMPLAYERVIEW_B__0_OFFSET UNITYSDK_OFFSET(0x1EA044D0)
 
-inline static constexpr unsigned int PEEDLCHFAFL___c__DisplayClass120_0_TypeDefinitionIndex = 44577;
+inline static constexpr unsigned int PEEDLCHFAFL___c__DisplayClass120_0_TypeDefinitionIndex = 45235;
 
 	class PEEDLCHFAFL___c__DisplayClass120_0 : public ::System::Object
 	{

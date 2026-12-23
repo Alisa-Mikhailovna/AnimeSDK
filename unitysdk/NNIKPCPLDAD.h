@@ -3,10 +3,10 @@
 class EJPOBFLDHIA;
 namespace RPG::GameCore { class TaskContext; }
 
-#define NNIKPCPLDAD_CTOR_OFFSET UNITYSDK_OFFSET(0xC597C90)
-#define NNIKPCPLDAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC597CC0)
+#define NNIKPCPLDAD_CTOR_OFFSET UNITYSDK_OFFSET(0xCD529F0)
+#define NNIKPCPLDAD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD52A20)
 
-inline static constexpr unsigned int NNIKPCPLDAD_TypeDefinitionIndex = 56890;
+inline static constexpr unsigned int NNIKPCPLDAD_TypeDefinitionIndex = 58019;
 
 	class NNIKPCPLDAD
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 class BJDBKICFGAM;
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETWINDOW_CTOR_OFFSET UNITYSDK_OFFSET(0xE0C7A70)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTTARGETWINDOW_CTOR_OFFSET UNITYSDK_OFFSET(0xEA4C330)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftTargetWindow_TypeDefinitionIndex = 82728;
+	inline static constexpr unsigned int MechCraftCraftTargetWindow_TypeDefinitionIndex = 84638;
 
 	class MechCraftCraftTargetWindow
 	{

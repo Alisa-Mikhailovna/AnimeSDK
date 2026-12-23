@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByHasInsertActionByTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KMDGPCNCCHD_CTOR_OFFSET UNITYSDK_OFFSET(0xBD8F240)
-#define KMDGPCNCCHD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBD8F270)
+#define KMDGPCNCCHD_CTOR_OFFSET UNITYSDK_OFFSET(0xC492700)
+#define KMDGPCNCCHD_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC492730)
 
-inline static constexpr unsigned int KMDGPCNCCHD_TypeDefinitionIndex = 55781;
+inline static constexpr unsigned int KMDGPCNCCHD_TypeDefinitionIndex = 56910;
 
 	class KMDGPCNCCHD
 	{

@@ -7,18 +7,18 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class FiveDimTrainEnergyGear; }
 
-#define LNCKNPPCBDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3177E0)
-#define LNCKNPPCBDN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E3177F0)
-#define LNCKNPPCBDN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E3177B0)
+#define LNCKNPPCBDN_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1A8D60)
+#define LNCKNPPCBDN_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F1A8D70)
+#define LNCKNPPCBDN_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F1A8D30)
 
-inline static constexpr unsigned int LNCKNPPCBDN_TypeDefinitionIndex = 21813;
+inline static constexpr unsigned int LNCKNPPCBDN_TypeDefinitionIndex = 22460;
 
 	class LNCKNPPCBDN : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicString* OAOGPNFPBCC; // 0x18
-		::RPG::GameCore::DynamicFloat* IAMKAPIJLGP; // 0x20
-		::RPG::GameCore::DynamicFloat* DBNCAMCCAFM; // 0x28
+		::RPG::GameCore::DynamicFloat* DBNCAMCCAFM; // 0x18
+		::RPG::GameCore::DynamicString* OAOGPNFPBCC; // 0x20
+		::RPG::GameCore::DynamicFloat* IAMKAPIJLGP; // 0x28
 		::Il2CppArray<::RPG::GameCore::FiveDimTrainEnergyGear*>* FFDJIJCCDFO; // 0x30
 		::System::Void _ctor()
 		{

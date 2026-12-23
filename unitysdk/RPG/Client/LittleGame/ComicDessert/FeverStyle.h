@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int FeverStyle_TypeDefinitionIndex = 44734;
+	inline static constexpr unsigned int FeverStyle_TypeDefinitionIndex = 45431;
 
 	enum class FeverStyle : ::System::Int32
 	{

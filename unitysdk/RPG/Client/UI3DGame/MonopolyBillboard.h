@@ -5,17 +5,17 @@ namespace RPG::Client { class RPGAnimationEvent; }
 namespace RPG::GameCore { class MonopolyClickContentConfigRow; }
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_CCTOR_OFFSET UNITYSDK_OFFSET(0xEDC9730)
-#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_CLICK_OFFSET UNITYSDK_OFFSET(0xEDC9220)
-#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_CTOR_OFFSET UNITYSDK_OFFSET(0xEDC9720)
-#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_GHIFMGPKFPF_OFFSET UNITYSDK_OFFSET(0xEDC9540)
-#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_PDAENODHFCM_OFFSET UNITYSDK_OFFSET(0xEDC94E0)
-#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_PLAYFINALANIM_OFFSET UNITYSDK_OFFSET(0xEDC9680)
-#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_START_OFFSET UNITYSDK_OFFSET(0xEDC9170)
+#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_CCTOR_OFFSET UNITYSDK_OFFSET(0xF7C39C0)
+#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_CLICK_OFFSET UNITYSDK_OFFSET(0xF7C34B0)
+#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_CTOR_OFFSET UNITYSDK_OFFSET(0xF7C39B0)
+#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_GHIFMGPKFPF_OFFSET UNITYSDK_OFFSET(0xF7C37D0)
+#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_PDAENODHFCM_OFFSET UNITYSDK_OFFSET(0xF7C3770)
+#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_PLAYFINALANIM_OFFSET UNITYSDK_OFFSET(0xF7C3910)
+#define RPG_CLIENT_UI3DGAME_MONOPOLYBILLBOARD_START_OFFSET UNITYSDK_OFFSET(0xF7C3400)
 
 namespace RPG::Client::UI3DGame
 {
-	inline static constexpr unsigned int MonopolyBillboard_TypeDefinitionIndex = 78138;
+	inline static constexpr unsigned int MonopolyBillboard_TypeDefinitionIndex = 79383;
 
 	class MonopolyBillboard : public ::RPG::Client::UI3DGame::MonoUI3DGameView
 	{
@@ -27,14 +27,14 @@ namespace RPG::Client::UI3DGame
 		::System::UInt32 HKAHFHHICEN; // 0x48
 		::System::UInt32 IHHNMMBAAGN; // 0x4C
 		::System::Boolean BPPKFLKGMIN; // 0x50
-		static ::System::Int32* StaticGet_FACBDJMIOCH()
-		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client.UI3DGame", "MonopolyBillboard")->GetStaticField(0xD3D0);
-		}
-
 		static ::System::Int32* StaticGet_MEPFOEEGBEA()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client.UI3DGame", "MonopolyBillboard")->GetStaticField(0xD3D4);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client.UI3DGame", "MonopolyBillboard")->GetStaticField(0xD830);
+		}
+
+		static ::System::Int32* StaticGet_FACBDJMIOCH()
+		{
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client.UI3DGame", "MonopolyBillboard")->GetStaticField(0xD834);
 		}
 
 		::System::Void _ctor()

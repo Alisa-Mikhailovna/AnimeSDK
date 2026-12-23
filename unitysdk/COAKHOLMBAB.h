@@ -3,10 +3,10 @@
 class GOLCDANDHHM;
 namespace RPG::GameCore { class TaskContext; }
 
-#define COAKHOLMBAB_CTOR_OFFSET UNITYSDK_OFFSET(0xE5FDF00)
-#define COAKHOLMBAB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE5FDF30)
+#define COAKHOLMBAB_CTOR_OFFSET UNITYSDK_OFFSET(0xF0085F0)
+#define COAKHOLMBAB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF008620)
 
-inline static constexpr unsigned int COAKHOLMBAB_TypeDefinitionIndex = 54064;
+inline static constexpr unsigned int COAKHOLMBAB_TypeDefinitionIndex = 55193;
 
 	class COAKHOLMBAB
 	{

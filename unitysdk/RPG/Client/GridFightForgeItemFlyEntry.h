@@ -4,11 +4,11 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::Client { class GridFightForgeItemData; }
 
-#define RPG_CLIENT_GRIDFIGHTFORGEITEMFLYENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF9410)
+#define RPG_CLIENT_GRIDFIGHTFORGEITEMFLYENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0xE4828D0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightForgeItemFlyEntry_TypeDefinitionIndex = 65884;
+	inline static constexpr unsigned int GridFightForgeItemFlyEntry_TypeDefinitionIndex = 67072;
 
 	class GridFightForgeItemFlyEntry : public ::System::Object
 	{

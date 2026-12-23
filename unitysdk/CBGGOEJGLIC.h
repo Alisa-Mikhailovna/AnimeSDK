@@ -2,15 +2,15 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CBGGOEJGLIC_CTOR_OFFSET UNITYSDK_OFFSET(0xCE0C0C0)
+#define CBGGOEJGLIC_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C45F0)
 
-inline static constexpr unsigned int CBGGOEJGLIC_TypeDefinitionIndex = 74485;
+inline static constexpr unsigned int CBGGOEJGLIC_TypeDefinitionIndex = 75696;
 
 	class CBGGOEJGLIC : public ::System::Object
 	{
 	public:
-		::System::Boolean ALIDAAEHMEE; // 0x10
-		::System::Boolean CNLLNBEDJCF; // 0x11
+		::System::Boolean CNLLNBEDJCF; // 0x10
+		::System::Boolean ALIDAAEHMEE; // 0x11
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + CBGGOEJGLIC_CTOR_OFFSET))(this);

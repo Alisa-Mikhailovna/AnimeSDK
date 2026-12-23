@@ -5,12 +5,12 @@
 namespace RPG::Client { class AudiencePrefabConfig; }
 namespace System { class String; }
 
-#define RPG_CLIENT_AUDIENCEFEATUREDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD006970)
-#define RPG_CLIENT_AUDIENCEFEATUREDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD006860)
+#define RPG_CLIENT_AUDIENCEFEATUREDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F7170)
+#define RPG_CLIENT_AUDIENCEFEATUREDATA_TOSTRING_OFFSET UNITYSDK_OFFSET(0xD8F7060)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudienceFeatureData_TypeDefinitionIndex = 71076;
+	inline static constexpr unsigned int AudienceFeatureData_TypeDefinitionIndex = 72282;
 
 	class AudienceFeatureData : public ::System::Object
 	{

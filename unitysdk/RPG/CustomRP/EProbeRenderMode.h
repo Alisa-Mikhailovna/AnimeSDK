@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int EProbeRenderMode_TypeDefinitionIndex = 38780;
+	inline static constexpr unsigned int EProbeRenderMode_TypeDefinitionIndex = 39440;
 
 	enum class EProbeRenderMode : ::System::Int32
 	{

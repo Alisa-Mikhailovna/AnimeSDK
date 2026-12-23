@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueTournDifficultyRow; }
 
-#define RPG_GAMECORE_ROGUETOURNDIFFICULTYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC4A650)
-#define RPG_GAMECORE_ROGUETOURNDIFFICULTYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EC4A510)
+#define RPG_GAMECORE_ROGUETOURNDIFFICULTYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAF1770)
+#define RPG_GAMECORE_ROGUETOURNDIFFICULTYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FAF1630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueTournDifficultyRow_TypeDefinitionIndex = 15110;
+	inline static constexpr unsigned int RogueTournDifficultyRow_TypeDefinitionIndex = 15478;
 
 	class RogueTournDifficultyRow : public ::System::Object
 	{

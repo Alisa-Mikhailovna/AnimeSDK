@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class MultipleDropFarmTypeRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_MULTIPLEDROPFARMTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD9960)
-#define RPG_GAMECORE_MULTIPLEDROPFARMTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAD9320)
+#define RPG_GAMECORE_MULTIPLEDROPFARMTYPEROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F983F40)
+#define RPG_GAMECORE_MULTIPLEDROPFARMTYPEROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F983900)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MultipleDropFarmTypeRow_TypeDefinitionIndex = 11529;
+	inline static constexpr unsigned int MultipleDropFarmTypeRow_TypeDefinitionIndex = 11892;
 
 	class MultipleDropFarmTypeRow : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int MarbleFloatToInt_TypeDefinitionIndex = 16992;
+	inline static constexpr unsigned int MarbleFloatToInt_TypeDefinitionIndex = 17607;
 
 	enum class MarbleFloatToInt : ::System::Int32
 	{

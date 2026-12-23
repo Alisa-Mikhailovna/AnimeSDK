@@ -7,13 +7,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayTimeline; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4B500)
-#define RPG_GAMECORE_PLAYTIMELINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB4B510)
-#define RPG_GAMECORE_PLAYTIMELINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB4B4C0)
+#define RPG_GAMECORE_PLAYTIMELINE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F5A60)
+#define RPG_GAMECORE_PLAYTIMELINE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F5A70)
+#define RPG_GAMECORE_PLAYTIMELINE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F5A20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayTimeline_TypeDefinitionIndex = 20960;
+	inline static constexpr unsigned int PlayTimeline_TypeDefinitionIndex = 21607;
 
 	class PlayTimeline : public ::RPG::GameCore::TaskConfig
 	{

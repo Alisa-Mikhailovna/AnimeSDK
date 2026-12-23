@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class VCameraNoiseCloseForBattleDataView; }
 
-#define KOKIBNKJGHC_CTOR_OFFSET UNITYSDK_OFFSET(0xBDF4950)
-#define KOKIBNKJGHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBDF4980)
+#define KOKIBNKJGHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC509600)
+#define KOKIBNKJGHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC509630)
 
-inline static constexpr unsigned int KOKIBNKJGHC_TypeDefinitionIndex = 57003;
+inline static constexpr unsigned int KOKIBNKJGHC_TypeDefinitionIndex = 58132;
 
 	class KOKIBNKJGHC
 	{

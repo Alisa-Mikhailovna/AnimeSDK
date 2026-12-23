@@ -1,25 +1,25 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 class HIKAAGHELPH;
-class JCCLCIJBBJD;
+class OBPMEJHCNHB;
 namespace UnityEngine { class Transform; }
 namespace UnityEngine::UI { class Image; }
 
-#define SOFA_RUNTIME_TABHEADERIMAGEWITHSTATUSCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xF496410)
-#define SOFA_RUNTIME_TABHEADERIMAGEWITHSTATUSCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xF4959C0)
+#define SOFA_RUNTIME_TABHEADERIMAGEWITHSTATUSCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xFE6BBB0)
+#define SOFA_RUNTIME_TABHEADERIMAGEWITHSTATUSCONTROL__BINDING_OFFSET UNITYSDK_OFFSET(0xFE6B0F0)
 
 namespace Sofa::Runtime
 {
-	inline static constexpr unsigned int TabHeaderImageWithStatusControl_TypeDefinitionIndex = 50782;
+	inline static constexpr unsigned int TabHeaderImageWithStatusControl_TypeDefinitionIndex = 51645;
 
 	class TabHeaderImageWithStatusControl
 	{
 	public:
-		::UnityEngine::UI::Image* _IconImage; // 0x70
-		::UnityEngine::Transform* _LockedRoot; // 0x78
-		::UnityEngine::Transform* _FinishedRoot; // 0x80
-		::UnityEngine::Transform* _HintRoot; // 0x88
-		::UnityEngine::Transform* _RedDotRoot; // 0x90
+		::UnityEngine::UI::Image* _IconImage; // 0x60
+		::UnityEngine::Transform* _LockedRoot; // 0x68
+		::UnityEngine::Transform* _FinishedRoot; // 0x70
+		::UnityEngine::Transform* _HintRoot; // 0x78
+		::UnityEngine::Transform* _RedDotRoot; // 0x80
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + SOFA_RUNTIME_TABHEADERIMAGEWITHSTATUSCONTROL_CTOR_OFFSET))(this);

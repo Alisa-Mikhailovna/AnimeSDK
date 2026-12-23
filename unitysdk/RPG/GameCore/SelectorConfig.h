@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SelectorConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define RPG_GAMECORE_SELECTORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9EFB0)
-#define RPG_GAMECORE_SELECTORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EC9EFC0)
-#define RPG_GAMECORE_SELECTORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC9EF80)
+#define RPG_GAMECORE_SELECTORCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB46300)
+#define RPG_GAMECORE_SELECTORCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB46310)
+#define RPG_GAMECORE_SELECTORCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB462D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SelectorConfig_TypeDefinitionIndex = 24240;
+	inline static constexpr unsigned int SelectorConfig_TypeDefinitionIndex = 24890;
 
 	class SelectorConfig : public ::RPG::GameCore::CompositeConfig
 	{

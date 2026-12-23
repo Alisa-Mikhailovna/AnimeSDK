@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace UnityEngine { class Animator; }
 
-#define RPG_CLIENT_BRIDGECHILDANIMATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xD22C4E0)
+#define RPG_CLIENT_BRIDGECHILDANIMATOR_CTOR_OFFSET UNITYSDK_OFFSET(0xDB61DD0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BridgeChildAnimator_TypeDefinitionIndex = 72245;
+	inline static constexpr unsigned int BridgeChildAnimator_TypeDefinitionIndex = 73458;
 
 	class BridgeChildAnimator : public ::System::Object
 	{

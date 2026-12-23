@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int CasterType_TypeDefinitionIndex = 38576;
+	inline static constexpr unsigned int CasterType_TypeDefinitionIndex = 39236;
 
 	enum class CasterType : ::System::Int32
 	{

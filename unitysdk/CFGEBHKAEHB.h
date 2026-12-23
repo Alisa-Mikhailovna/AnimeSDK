@@ -1,18 +1,18 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CFGEBHKAEHB_TypeDefinitionIndex = 31386;
+inline static constexpr unsigned int CFGEBHKAEHB_TypeDefinitionIndex = 32144;
 
 	enum class CFGEBHKAEHB : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		PCCBLDPKNKH = 887,
-		PELMIHDCFIL = 859,
-		EPNKGIBMBOM = 805,
-		GLMALNLNPPI = 806,
-		FCLOLINPLNI = 871,
-		KPMKIALICNC = 831,
-		NKLEGIGBOFE = 818,
-		BKPBLKEGOEL = 874,
-		PGAFBFPOJGF = 819,
+		KPMKIALICNC = 896,
+		GLMALNLNPPI = 826,
+		EPNKGIBMBOM = 873,
+		PGAFBFPOJGF = 854,
+		PELMIHDCFIL = 807,
+		NKLEGIGBOFE = 891,
+		FCLOLINPLNI = 833,
+		BKPBLKEGOEL = 883,
+		PCCBLDPKNKH = 842,
 	};

@@ -4,18 +4,18 @@
 namespace Google::Protobuf { class IMessage; }
 namespace System { class Action; }
 
-#define HPMJLMFKOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x16D78A30)
-#define HPMJLMFKOKP_IDOCGNIBDFE_OFFSET UNITYSDK_OFFSET(0x16D78950)
+#define HPMJLMFKOKP_CTOR_OFFSET UNITYSDK_OFFSET(0x178BACA0)
+#define HPMJLMFKOKP_IDOCGNIBDFE_OFFSET UNITYSDK_OFFSET(0x178BABC0)
 
-inline static constexpr unsigned int HPMJLMFKOKP_TypeDefinitionIndex = 71346;
+inline static constexpr unsigned int HPMJLMFKOKP_TypeDefinitionIndex = 72552;
 
 	class HPMJLMFKOKP : public ::System::Object
 	{
 	public:
 		::System::Action* HOPJMFJMOBD; // 0x10
 		::Google::Protobuf::IMessage* JDONGIOEJGI; // 0x18
-		::System::UInt16 ABJOBBCPKLD; // 0x20
-		::System::UInt16 IIPOJCBBMPM; // 0x22
+		::System::UInt16 IIPOJCBBMPM; // 0x20
+		::System::UInt16 ABJOBBCPKLD; // 0x22
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HPMJLMFKOKP_CTOR_OFFSET))(this);

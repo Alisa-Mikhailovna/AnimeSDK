@@ -7,7 +7,7 @@
 
 namespace RPG::LittleGameShare::HoyoPhysics::Box2D
 {
-	inline static constexpr unsigned int B2ArenaAllocatorTyped_1_TypeDefinitionIndex = 37503;
+	inline static constexpr unsigned int B2ArenaAllocatorTyped_1_TypeDefinitionIndex = 38163;
 
 	template <typename T>
 	class B2ArenaAllocatorTyped_1 : public ::System::Object

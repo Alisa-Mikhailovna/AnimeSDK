@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define SCENELIGHTSTAGEDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF47D6B0)
+#define SCENELIGHTSTAGEDATAITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xFE51EB0)
 
-inline static constexpr unsigned int SceneLightStageDataItem_TypeDefinitionIndex = 48418;
+inline static constexpr unsigned int SceneLightStageDataItem_TypeDefinitionIndex = 49264;
 
 	class SceneLightStageDataItem : public ::System::Object
 	{

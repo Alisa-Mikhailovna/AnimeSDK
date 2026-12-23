@@ -4,18 +4,18 @@
 class FLGHJEANCAC;
 namespace System { class Object; }
 
-#define FLGHJEANCAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F6C0EA0)
-#define FLGHJEANCAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6C0EE0)
-#define FLGHJEANCAC___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F6C0EF0)
+#define FLGHJEANCAC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20592BC0)
+#define FLGHJEANCAC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20592C00)
+#define FLGHJEANCAC___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x20592C10)
 
-inline static constexpr unsigned int FLGHJEANCAC___c_TypeDefinitionIndex = 33682;
+inline static constexpr unsigned int FLGHJEANCAC___c_TypeDefinitionIndex = 34440;
 
 	class FLGHJEANCAC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4A470);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x574D0);
 		}
 
 		static ::System::Void _cctor()

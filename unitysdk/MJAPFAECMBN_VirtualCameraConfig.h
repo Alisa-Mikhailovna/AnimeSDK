@@ -5,10 +5,10 @@
 namespace Cinemachine { class CinemachineVirtualCamera; }
 namespace RPG::Client { class CameraBlendCurve; }
 
-#define MJAPFAECMBN_VIRTUALCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC218E10)
-#define MJAPFAECMBN_VIRTUALCAMERACONFIG_GET_PREFERREDVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0xC2189F0)
+#define MJAPFAECMBN_VIRTUALCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xC9A7300)
+#define MJAPFAECMBN_VIRTUALCAMERACONFIG_GET_PREFERREDVIRTUALCAMERA_OFFSET UNITYSDK_OFFSET(0xC9A6EE0)
 
-inline static constexpr unsigned int MJAPFAECMBN_VirtualCameraConfig_TypeDefinitionIndex = 81211;
+inline static constexpr unsigned int MJAPFAECMBN_VirtualCameraConfig_TypeDefinitionIndex = 83116;
 
 	class MJAPFAECMBN_VirtualCameraConfig : public ::System::Object
 	{

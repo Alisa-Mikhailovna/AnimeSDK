@@ -7,13 +7,13 @@ namespace RPG::GameCore { class BaseChimeraDuelValueGetter; }
 namespace RPG::GameCore { class ChimeraDuelEntityValueComparePredicate; }
 namespace RPG::GameCore { class ChimeraDuelEntityValueGetterBase; }
 
-#define RPG_GAMECORE_CHIMERADUELENTITYVALUECOMPAREPREDICATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7B0F30)
-#define RPG_GAMECORE_CHIMERADUELENTITYVALUECOMPAREPREDICATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7B0F40)
-#define RPG_GAMECORE_CHIMERADUELENTITYVALUECOMPAREPREDICATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7B10D0)
+#define RPG_GAMECORE_CHIMERADUELENTITYVALUECOMPAREPREDICATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F65F750)
+#define RPG_GAMECORE_CHIMERADUELENTITYVALUECOMPAREPREDICATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F65F760)
+#define RPG_GAMECORE_CHIMERADUELENTITYVALUECOMPAREPREDICATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F65F8F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelEntityValueComparePredicate_TypeDefinitionIndex = 16077;
+	inline static constexpr unsigned int ChimeraDuelEntityValueComparePredicate_TypeDefinitionIndex = 16447;
 
 	class ChimeraDuelEntityValueComparePredicate : public ::RPG::GameCore::ChimeraDuelEntityPredicateBase
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class StartTrackPhoto; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BKJFJNAAHPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC1226E0)
-#define BKJFJNAAHPL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC122710)
+#define BKJFJNAAHPL_CTOR_OFFSET UNITYSDK_OFFSET(0xC833A70)
+#define BKJFJNAAHPL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC833AA0)
 
-inline static constexpr unsigned int BKJFJNAAHPL_TypeDefinitionIndex = 54455;
+inline static constexpr unsigned int BKJFJNAAHPL_TypeDefinitionIndex = 55584;
 
 	class BKJFJNAAHPL
 	{

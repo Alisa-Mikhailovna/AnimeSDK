@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ImgDanmuContentRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_IMGDANMUCONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E995550)
-#define RPG_GAMECORE_IMGDANMUCONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E995420)
+#define RPG_GAMECORE_IMGDANMUCONTENTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F86EF10)
+#define RPG_GAMECORE_IMGDANMUCONTENTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F86EDE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ImgDanmuContentRow_TypeDefinitionIndex = 15347;
+	inline static constexpr unsigned int ImgDanmuContentRow_TypeDefinitionIndex = 15717;
 
 	class ImgDanmuContentRow : public ::System::Object
 	{

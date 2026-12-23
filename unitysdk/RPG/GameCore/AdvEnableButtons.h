@@ -6,13 +6,13 @@ namespace RPG::GameCore { class AdvEnableButtons; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_ADVENABLEBUTTONS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5ABBE0)
-#define RPG_GAMECORE_ADVENABLEBUTTONS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5ABBF0)
-#define RPG_GAMECORE_ADVENABLEBUTTONS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5ABBB0)
+#define RPG_GAMECORE_ADVENABLEBUTTONS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F446660)
+#define RPG_GAMECORE_ADVENABLEBUTTONS_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F446670)
+#define RPG_GAMECORE_ADVENABLEBUTTONS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F446630)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvEnableButtons_TypeDefinitionIndex = 20876;
+	inline static constexpr unsigned int AdvEnableButtons_TypeDefinitionIndex = 21523;
 
 	class AdvEnableButtons : public ::RPG::GameCore::TaskConfig
 	{

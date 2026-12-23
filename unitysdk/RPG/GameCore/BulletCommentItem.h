@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_GAMECORE_BULLETCOMMENTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xF0530D0)
+#define RPG_GAMECORE_BULLETCOMMENTITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xFA4C360)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BulletCommentItem_TypeDefinitionIndex = 56802;
+	inline static constexpr unsigned int BulletCommentItem_TypeDefinitionIndex = 57931;
 
 	class BulletCommentItem : public ::System::Object
 	{

@@ -11,12 +11,12 @@ namespace RPG::GameCore { class ProjectileBezierControlPoint; }
 namespace RPG::GameCore { class ProjectileData; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROJECTILEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB5D3E0)
-#define RPG_GAMECORE_PROJECTILEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB5C1A0)
+#define RPG_GAMECORE_PROJECTILEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA350E0)
+#define RPG_GAMECORE_PROJECTILEDATA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA33EA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ProjectileData_TypeDefinitionIndex = 15813;
+	inline static constexpr unsigned int ProjectileData_TypeDefinitionIndex = 16183;
 
 	class ProjectileData : public ::RPG::GameCore::JsonConfig
 	{

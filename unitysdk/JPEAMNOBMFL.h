@@ -8,19 +8,19 @@ namespace RPG::GameCore { class RtBattleCharacterCameraConfig; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JPEAMNOBMFL_CLEAR_OFFSET UNITYSDK_OFFSET(0xBAE6EF0)
-#define JPEAMNOBMFL_CTOR_OFFSET UNITYSDK_OFFSET(0xBAE71A0)
-#define JPEAMNOBMFL_HEGNDMHLBGN_OFFSET UNITYSDK_OFFSET(0xBAE6B10)
-#define JPEAMNOBMFL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xBAE6B20)
-#define JPEAMNOBMFL_MNFDNAKPDAJ_OFFSET UNITYSDK_OFFSET(0xBAE6FF0)
+#define JPEAMNOBMFL_CLEAR_OFFSET UNITYSDK_OFFSET(0xC1D8470)
+#define JPEAMNOBMFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D8720)
+#define JPEAMNOBMFL_HEGNDMHLBGN_OFFSET UNITYSDK_OFFSET(0xC1D8090)
+#define JPEAMNOBMFL_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC1D80A0)
+#define JPEAMNOBMFL_MNFDNAKPDAJ_OFFSET UNITYSDK_OFFSET(0xC1D8570)
 
-inline static constexpr unsigned int JPEAMNOBMFL_TypeDefinitionIndex = 55488;
+inline static constexpr unsigned int JPEAMNOBMFL_TypeDefinitionIndex = 56617;
 
 	class JPEAMNOBMFL : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x10
-		::System::Collections::Generic::List_1<::GELIALJDFBL*>* MJHMKDBKKDL; // 0x18
+		::System::Collections::Generic::List_1<::GELIALJDFBL*>* MJHMKDBKKDL; // 0x10
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
 		::Il2CppArray<::RPG::GameCore::RtBattleCharacterCameraConfig*>* EAOOEFNNKIO; // 0x20
 		::System::Void _ctor()
 		{

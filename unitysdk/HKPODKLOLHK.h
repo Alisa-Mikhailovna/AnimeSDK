@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 #include "unitysdk/System/RuntimeTypeHandle.h"
 
-#define HKPODKLOLHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7E99E0)
-#define HKPODKLOLHK_EQUALS_OFFSET UNITYSDK_OFFSET(0x1D7E9620)
-#define HKPODKLOLHK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1D7E9820)
+#define HKPODKLOLHK_CTOR_OFFSET UNITYSDK_OFFSET(0x1E62C9F0)
+#define HKPODKLOLHK_EQUALS_OFFSET UNITYSDK_OFFSET(0x1E62C630)
+#define HKPODKLOLHK_GETHASHCODE_OFFSET UNITYSDK_OFFSET(0x1E62C830)
 
-inline static constexpr unsigned int HKPODKLOLHK_TypeDefinitionIndex = 37797;
+inline static constexpr unsigned int HKPODKLOLHK_TypeDefinitionIndex = 38457;
 
 	class HKPODKLOLHK : public ::System::Object
 	{

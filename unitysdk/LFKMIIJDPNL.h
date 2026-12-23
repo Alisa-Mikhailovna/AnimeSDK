@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define LFKMIIJDPNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB99D0)
+#define LFKMIIJDPNL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E909BE0)
 
-inline static constexpr unsigned int LFKMIIJDPNL_TypeDefinitionIndex = 44759;
+inline static constexpr unsigned int LFKMIIJDPNL_TypeDefinitionIndex = 45456;
 
 	class LFKMIIJDPNL : public ::System::Object
 	{

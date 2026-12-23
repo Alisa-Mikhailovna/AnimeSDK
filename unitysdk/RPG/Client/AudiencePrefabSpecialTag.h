@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_AUDIENCEPREFABSPECIALTAG_CTOR_OFFSET UNITYSDK_OFFSET(0xD00E550)
+#define RPG_CLIENT_AUDIENCEPREFABSPECIALTAG_CTOR_OFFSET UNITYSDK_OFFSET(0xD8FF260)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AudiencePrefabSpecialTag_TypeDefinitionIndex = 71079;
+	inline static constexpr unsigned int AudiencePrefabSpecialTag_TypeDefinitionIndex = 72285;
 
 	class AudiencePrefabSpecialTag : public ::System::Object
 	{

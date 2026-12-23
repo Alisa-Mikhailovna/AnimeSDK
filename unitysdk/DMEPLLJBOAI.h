@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define DMEPLLJBOAI_CTOR_OFFSET UNITYSDK_OFFSET(0x10636430)
+#define DMEPLLJBOAI_CTOR_OFFSET UNITYSDK_OFFSET(0x1169D760)
 
-inline static constexpr unsigned int DMEPLLJBOAI_TypeDefinitionIndex = 75611;
+inline static constexpr unsigned int DMEPLLJBOAI_TypeDefinitionIndex = 76842;
 
 	class DMEPLLJBOAI : public ::System::Object
 	{

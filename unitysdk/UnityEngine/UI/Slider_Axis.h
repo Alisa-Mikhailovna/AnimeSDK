@@ -3,7 +3,7 @@
 
 namespace UnityEngine::UI
 {
-	inline static constexpr unsigned int Slider_Axis_TypeDefinitionIndex = 6857;
+	inline static constexpr unsigned int Slider_Axis_TypeDefinitionIndex = 6870;
 
 	enum class Slider_Axis : ::System::Int32
 	{

@@ -5,7 +5,7 @@ class PAPOPANPGIJ;
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int ST_Task_1_TypeDefinitionIndex = 37899;
+	inline static constexpr unsigned int ST_Task_1_TypeDefinitionIndex = 38559;
 
 	template <typename T>
 	class ST_Task_1 : public ::DJPBAKPBELL

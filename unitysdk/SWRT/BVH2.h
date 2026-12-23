@@ -6,22 +6,22 @@ namespace SWRT { class BVH2_HNode; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SWRT_BVH2_BUILD_OFFSET UNITYSDK_OFFSET(0x1DE27A10)
-#define SWRT_BVH2_CONVERTTOFNODES_OFFSET UNITYSDK_OFFSET(0x1DE27DB0)
-#define SWRT_BVH2_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE27690)
-#define SWRT_BVH2_SPLITBYSAH_OFFSET UNITYSDK_OFFSET(0x1DE28020)
-#define SWRT_BVH2_SPLITBYVARIANCE_OFFSET UNITYSDK_OFFSET(0x1DE28580)
+#define SWRT_BVH2_BUILD_OFFSET UNITYSDK_OFFSET(0x1EC8F3E0)
+#define SWRT_BVH2_CONVERTTOFNODES_OFFSET UNITYSDK_OFFSET(0x1EC8F780)
+#define SWRT_BVH2_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC8F060)
+#define SWRT_BVH2_SPLITBYSAH_OFFSET UNITYSDK_OFFSET(0x1EC8F9F0)
+#define SWRT_BVH2_SPLITBYVARIANCE_OFFSET UNITYSDK_OFFSET(0x1EC8FF50)
 
 namespace SWRT
 {
-	inline static constexpr unsigned int BVH2_TypeDefinitionIndex = 38421;
+	inline static constexpr unsigned int BVH2_TypeDefinitionIndex = 39081;
 
 	class BVH2 : public ::System::Object
 	{
 	public:
 		::Il2CppArray<::System::Single>* _RightCosts; // 0x10
-		::SWRT::BVH2_HNode* _HRoot; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* _FNodes; // 0x20
+		::System::Collections::Generic::List_1<::System::Object*>* _FNodes; // 0x18
+		::SWRT::BVH2_HNode* _HRoot; // 0x20
 		::System::Void _ctor(::System::Collections::Generic::List_1<::SWRT::AABB>* a1, ::System::Int32 a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Collections::Generic::List_1<::SWRT::AABB>*, ::System::Int32))((::PBYTE)hIl2Cpp + SWRT_BVH2_CTOR_OFFSET))(this, a1, a2);

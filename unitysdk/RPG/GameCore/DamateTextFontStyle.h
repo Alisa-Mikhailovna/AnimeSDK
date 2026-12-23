@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DamateTextFontStyle_TypeDefinitionIndex = 25184;
+	inline static constexpr unsigned int DamateTextFontStyle_TypeDefinitionIndex = 25841;
 
 	enum class DamateTextFontStyle : ::System::Int32
 	{

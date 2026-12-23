@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/HDJIGMBHENE.h"
 
-#define MDDEMDFJPFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC14BBF0)
+#define MDDEMDFJPFG_CTOR_OFFSET UNITYSDK_OFFSET(0xC8CC700)
 
-inline static constexpr unsigned int MDDEMDFJPFG_TypeDefinitionIndex = 62572;
+inline static constexpr unsigned int MDDEMDFJPFG_TypeDefinitionIndex = 63733;
 
 	class MDDEMDFJPFG : public ::HDJIGMBHENE
 	{

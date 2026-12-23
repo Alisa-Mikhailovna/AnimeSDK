@@ -9,10 +9,10 @@ namespace System { template <typename T1, typename T2> class Tuple_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OEAKPLCANOI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A94A0)
-#define OEAKPLCANOI___C__DISPLAYCLASS4_0__UPGRADENEXT2DBRICK_B__0_OFFSET UNITYSDK_OFFSET(0xC6B4580)
+#define OEAKPLCANOI___C__DISPLAYCLASS4_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCEC6FD0)
+#define OEAKPLCANOI___C__DISPLAYCLASS4_0__UPGRADENEXT2DBRICK_B__0_OFFSET UNITYSDK_OFFSET(0xCED21D0)
 
-inline static constexpr unsigned int OEAKPLCANOI___c__DisplayClass4_0_TypeDefinitionIndex = 61693;
+inline static constexpr unsigned int OEAKPLCANOI___c__DisplayClass4_0_TypeDefinitionIndex = 62847;
 
 	class OEAKPLCANOI___c__DisplayClass4_0 : public ::System::Object
 	{

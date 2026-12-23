@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int MJCABDDEGOE_Direction_TypeDefinitionIndex = 63772;
+inline static constexpr unsigned int MJCABDDEGOE_Direction_TypeDefinitionIndex = 64949;
 
 	enum class MJCABDDEGOE_Direction : ::System::Int32
 	{

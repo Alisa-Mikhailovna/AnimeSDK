@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetCharacterShowSummonUI; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OHHMHLLFAFB_CTOR_OFFSET UNITYSDK_OFFSET(0xC7260A0)
-#define OHHMHLLFAFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7260D0)
+#define OHHMHLLFAFB_CTOR_OFFSET UNITYSDK_OFFSET(0xCF4FCF0)
+#define OHHMHLLFAFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF4FD20)
 
-inline static constexpr unsigned int OHHMHLLFAFB_TypeDefinitionIndex = 59797;
+inline static constexpr unsigned int OHHMHLLFAFB_TypeDefinitionIndex = 60931;
 
 	class OHHMHLLFAFB
 	{

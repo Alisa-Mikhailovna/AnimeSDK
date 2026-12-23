@@ -8,11 +8,11 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define PEMEHFIAHKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E2210)
-#define PEMEHFIAHKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E4E2230)
-#define PEMEHFIAHKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4E21C0)
+#define PEMEHFIAHKI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37A890)
+#define PEMEHFIAHKI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F37A8B0)
+#define PEMEHFIAHKI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F37A840)
 
-inline static constexpr unsigned int PEMEHFIAHKI_TypeDefinitionIndex = 24050;
+inline static constexpr unsigned int PEMEHFIAHKI_TypeDefinitionIndex = 24700;
 
 	class PEMEHFIAHKI : public ::RPG::GameCore::TaskConfig
 	{

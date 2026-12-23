@@ -5,12 +5,12 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ENVIRONMENTBLOCKSETTINGS_AMCMAGPGPPA_OFFSET UNITYSDK_OFFSET(0xD7C1D40)
-#define RPG_CLIENT_ENVIRONMENTBLOCKSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xD7C1DB0)
+#define RPG_CLIENT_ENVIRONMENTBLOCKSETTINGS_AMCMAGPGPPA_OFFSET UNITYSDK_OFFSET(0xE158D50)
+#define RPG_CLIENT_ENVIRONMENTBLOCKSETTINGS_CTOR_OFFSET UNITYSDK_OFFSET(0xE158DC0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnvironmentBlockSettings_TypeDefinitionIndex = 71735;
+	inline static constexpr unsigned int EnvironmentBlockSettings_TypeDefinitionIndex = 72946;
 
 	class EnvironmentBlockSettings : public ::UnityEngine::ScriptableObject
 	{

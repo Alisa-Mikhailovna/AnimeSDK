@@ -4,22 +4,22 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class GridFightSeasonExpScoreRow; }
 
-#define RPG_GAMECORE_GRIDFIGHTSEASONEXPSCOREROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E952040)
-#define RPG_GAMECORE_GRIDFIGHTSEASONEXPSCOREROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E951E20)
+#define RPG_GAMECORE_GRIDFIGHTSEASONEXPSCOREROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7E22B0)
+#define RPG_GAMECORE_GRIDFIGHTSEASONEXPSCOREROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F7E2090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightSeasonExpScoreRow_TypeDefinitionIndex = 13686;
+	inline static constexpr unsigned int GridFightSeasonExpScoreRow_TypeDefinitionIndex = 14052;
 
 	class GridFightSeasonExpScoreRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ScoreRuleID; // 0x10
-		::System::UInt32 WeeklyScore; // 0x14
-		::System::UInt32 ChapterID; // 0x18
-		::System::UInt32 SectionID; // 0x1C
+		::System::UInt32 SectionID; // 0x10
+		::System::UInt32 Exp; // 0x14
+		::System::UInt32 ScoreRuleID; // 0x18
+		::System::UInt32 ChapterID; // 0x1C
 		::System::UInt32 DivisionID; // 0x20
-		::System::UInt32 Exp; // 0x24
+		::System::UInt32 WeeklyScore; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_GRIDFIGHTSEASONEXPSCOREROW_CTOR_OFFSET))(this);

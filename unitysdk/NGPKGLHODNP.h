@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByWorldLevel; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NGPKGLHODNP_CTOR_OFFSET UNITYSDK_OFFSET(0xC48F8D0)
-#define NGPKGLHODNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC48F9B0)
+#define NGPKGLHODNP_CTOR_OFFSET UNITYSDK_OFFSET(0xCC38750)
+#define NGPKGLHODNP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCC38830)
 
-inline static constexpr unsigned int NGPKGLHODNP_TypeDefinitionIndex = 56669;
+inline static constexpr unsigned int NGPKGLHODNP_TypeDefinitionIndex = 57798;
 
 	class NGPKGLHODNP
 	{

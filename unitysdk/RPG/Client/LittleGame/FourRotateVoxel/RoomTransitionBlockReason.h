@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FourRotateVoxel
 {
-	inline static constexpr unsigned int RoomTransitionBlockReason_TypeDefinitionIndex = 44181;
+	inline static constexpr unsigned int RoomTransitionBlockReason_TypeDefinitionIndex = 44839;
 
 	enum class RoomTransitionBlockReason : ::System::Int32
 	{

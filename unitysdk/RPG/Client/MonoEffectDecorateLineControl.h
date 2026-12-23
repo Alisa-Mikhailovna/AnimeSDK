@@ -4,12 +4,12 @@
 namespace UnityEngine { class GameObject; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_MONOEFFECTDECORATELINECONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xE1F7310)
-#define RPG_CLIENT_MONOEFFECTDECORATELINECONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xE1F6FB0)
+#define RPG_CLIENT_MONOEFFECTDECORATELINECONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0xEBAA8B0)
+#define RPG_CLIENT_MONOEFFECTDECORATELINECONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0xEBAA550)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoEffectDecorateLineControl_TypeDefinitionIndex = 72710;
+	inline static constexpr unsigned int MonoEffectDecorateLineControl_TypeDefinitionIndex = 73925;
 
 	class MonoEffectDecorateLineControl : public ::UnityEngine::MonoBehaviour
 	{

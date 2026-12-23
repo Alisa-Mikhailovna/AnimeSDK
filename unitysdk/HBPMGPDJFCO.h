@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/System/Object.h"
 
-#define HBPMGPDJFCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC79790)
+#define HBPMGPDJFCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEA7A0)
 
-inline static constexpr unsigned int HBPMGPDJFCO_TypeDefinitionIndex = 44807;
+inline static constexpr unsigned int HBPMGPDJFCO_TypeDefinitionIndex = 45504;
 
 	class HBPMGPDJFCO : public ::System::Object
 	{

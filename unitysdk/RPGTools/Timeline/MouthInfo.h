@@ -5,12 +5,12 @@ namespace RPG::GameCore { class SimpleTalkInfo; }
 namespace System { class String; }
 namespace UnityEngine::Timeline { class TimelineClip; }
 
-#define RPGTOOLS_TIMELINE_MOUTHINFO_ANGMBHGDBBD_OFFSET UNITYSDK_OFFSET(0xF3EB500)
-#define RPGTOOLS_TIMELINE_MOUTHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xF3EB540)
+#define RPGTOOLS_TIMELINE_MOUTHINFO_ANGMBHGDBBD_OFFSET UNITYSDK_OFFSET(0xFDC0FD0)
+#define RPGTOOLS_TIMELINE_MOUTHINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xFDC1010)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int MouthInfo_TypeDefinitionIndex = 49263;
+	inline static constexpr unsigned int MouthInfo_TypeDefinitionIndex = 50123;
 
 	class MouthInfo : public ::System::Object
 	{

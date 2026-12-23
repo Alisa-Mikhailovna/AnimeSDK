@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdvEffectParamSource_TypeDefinitionIndex = 71874;
+	inline static constexpr unsigned int AdvEffectParamSource_TypeDefinitionIndex = 73085;
 
 	enum class AdvEffectParamSource : ::System::Int32
 	{

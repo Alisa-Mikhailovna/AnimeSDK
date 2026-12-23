@@ -4,7 +4,7 @@
 
 namespace RPG::Client::Timeline
 {
-	inline static constexpr unsigned int ManaVideoClip_APLGOCJGBCA_TypeDefinitionIndex = 75465;
+	inline static constexpr unsigned int ManaVideoClip_APLGOCJGBCA_TypeDefinitionIndex = 76699;
 
 	struct alignas(4) ManaVideoClip_APLGOCJGBCA
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGameShare
 {
-	inline static constexpr unsigned int PredicationState_TypeDefinitionIndex = 37848;
+	inline static constexpr unsigned int PredicationState_TypeDefinitionIndex = 38508;
 
 	enum class PredicationState : ::System::Int32
 	{

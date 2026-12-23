@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class PhotoGraphAimTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MJLIPBLAJJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC228640)
-#define MJLIPBLAJJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC228670)
+#define MJLIPBLAJJE_CTOR_OFFSET UNITYSDK_OFFSET(0xC9B7910)
+#define MJLIPBLAJJE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC9B7940)
 
-inline static constexpr unsigned int MJLIPBLAJJE_TypeDefinitionIndex = 54253;
+inline static constexpr unsigned int MJLIPBLAJJE_TypeDefinitionIndex = 55382;
 
 	class MJLIPBLAJJE
 	{

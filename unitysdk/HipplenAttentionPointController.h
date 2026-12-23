@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define HIPPLENATTENTIONPOINTCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0x16D87590)
-#define HIPPLENATTENTIONPOINTCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x16D86E20)
+#define HIPPLENATTENTIONPOINTCONTROLLER_CTOR_OFFSET UNITYSDK_OFFSET(0x178C9960)
+#define HIPPLENATTENTIONPOINTCONTROLLER_UPDATE_OFFSET UNITYSDK_OFFSET(0x178C91F0)
 
-inline static constexpr unsigned int HipplenAttentionPointController_TypeDefinitionIndex = 48227;
+inline static constexpr unsigned int HipplenAttentionPointController_TypeDefinitionIndex = 49073;
 
 	class HipplenAttentionPointController : public ::UnityEngine::MonoBehaviour
 	{

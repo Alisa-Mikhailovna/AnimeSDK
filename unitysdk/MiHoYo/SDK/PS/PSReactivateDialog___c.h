@@ -5,25 +5,25 @@ namespace MiHoYo::SDK::PS { class PSReactivateDialog; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define MIHOYO_SDK_PS_PSREACTIVATEDIALOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D0F2AE0)
-#define MIHOYO_SDK_PS_PSREACTIVATEDIALOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1D0F2B20)
-#define MIHOYO_SDK_PS_PSREACTIVATEDIALOG___C__SHOW_B__8_0_OFFSET UNITYSDK_OFFSET(0x1D0F2B30)
+#define MIHOYO_SDK_PS_PSREACTIVATEDIALOG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DF3D170)
+#define MIHOYO_SDK_PS_PSREACTIVATEDIALOG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1DF3D1B0)
+#define MIHOYO_SDK_PS_PSREACTIVATEDIALOG___C__SHOW_B__8_0_OFFSET UNITYSDK_OFFSET(0x1DF3D1C0)
 
 namespace MiHoYo::SDK::PS
 {
-	inline static constexpr unsigned int PSReactivateDialog___c_TypeDefinitionIndex = 8948;
+	inline static constexpr unsigned int PSReactivateDialog___c_TypeDefinitionIndex = 9055;
 
 	class PSReactivateDialog___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::MiHoYo::SDK::PS::PSReactivateDialog*>** StaticGet___9__8_0()
 		{
-			return (::System::Action_1<::MiHoYo::SDK::PS::PSReactivateDialog*>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x16810);
+			return (::System::Action_1<::MiHoYo::SDK::PS::PSReactivateDialog*>**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0xA1C0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0x16818);
+			return (::System::Object**)UnitySDK::FromName("MiHoYo.SDK.PS", "<>c")->GetStaticField(0xA1C8);
 		}
 
 		static ::System::Void _cctor()

@@ -9,13 +9,13 @@ namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ADVNPCPATROL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5B41C0)
-#define RPG_GAMECORE_ADVNPCPATROL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E5B41D0)
-#define RPG_GAMECORE_ADVNPCPATROL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E5B4180)
+#define RPG_GAMECORE_ADVNPCPATROL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F45FCA0)
+#define RPG_GAMECORE_ADVNPCPATROL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F45FCB0)
+#define RPG_GAMECORE_ADVNPCPATROL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F45FC60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvNPCPatrol_TypeDefinitionIndex = 20313;
+	inline static constexpr unsigned int AdvNPCPatrol_TypeDefinitionIndex = 20960;
 
 	class AdvNPCPatrol : public ::RPG::GameCore::TaskConfig
 	{

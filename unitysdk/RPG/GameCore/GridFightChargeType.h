@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightChargeType_TypeDefinitionIndex = 13589;
+	inline static constexpr unsigned int GridFightChargeType_TypeDefinitionIndex = 13955;
 
 	enum class GridFightChargeType : ::System::Int32
 	{

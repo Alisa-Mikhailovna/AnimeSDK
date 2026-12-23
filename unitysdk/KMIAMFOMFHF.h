@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int KMIAMFOMFHF_TypeDefinitionIndex = 43151;
+inline static constexpr unsigned int KMIAMFOMFHF_TypeDefinitionIndex = 43799;
 
 	struct alignas(4) KMIAMFOMFHF
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FileVisitorPosMode_TypeDefinitionIndex = 36197;
+	inline static constexpr unsigned int FileVisitorPosMode_TypeDefinitionIndex = 36955;
 
 	enum class FileVisitorPosMode : ::System::Int32
 	{

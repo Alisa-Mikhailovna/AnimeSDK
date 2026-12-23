@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AkQueryRTPCValue_TypeDefinitionIndex = 45855;
+inline static constexpr unsigned int AkQueryRTPCValue_TypeDefinitionIndex = 46683;
 
 	enum class AkQueryRTPCValue : ::System::Int32
 	{

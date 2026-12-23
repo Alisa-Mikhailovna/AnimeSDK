@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimLightningAttackType_TypeDefinitionIndex = 18761;
+	inline static constexpr unsigned int FiveDimLightningAttackType_TypeDefinitionIndex = 19381;
 
 	enum class FiveDimLightningAttackType : ::System::Int32
 	{

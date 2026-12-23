@@ -6,27 +6,27 @@ namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Event; }
 
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_CCTOR_OFFSET UNITYSDK_OFFSET(0x209149F0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_CTOR_OFFSET UNITYSDK_OFFSET(0x20914980)
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_FEED_OFFSET UNITYSDK_OFFSET(0x209144F0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_GET_EVENTS_OFFSET UNITYSDK_OFFSET(0x20914060)
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_INPUTUPDATE_OFFSET UNITYSDK_OFFSET(0x20914070)
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_PRESS_OFFSET UNITYSDK_OFFSET(0x20914610)
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_RELEASE_OFFSET UNITYSDK_OFFSET(0x209146F0)
-#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_TYPE_OFFSET UNITYSDK_OFFSET(0x209147D0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_CCTOR_OFFSET UNITYSDK_OFFSET(0x2180B520)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_CTOR_OFFSET UNITYSDK_OFFSET(0x2180B4B0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_FEED_OFFSET UNITYSDK_OFFSET(0x2180B020)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_GET_EVENTS_OFFSET UNITYSDK_OFFSET(0x2180AB90)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_INPUTUPDATE_OFFSET UNITYSDK_OFFSET(0x2180ABA0)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_PRESS_OFFSET UNITYSDK_OFFSET(0x2180B140)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_RELEASE_OFFSET UNITYSDK_OFFSET(0x2180B220)
+#define ZENFULCRUM_EMBEDDEDBROWSER_KEYEVENTS_TYPE_OFFSET UNITYSDK_OFFSET(0x2180B300)
 
 namespace ZenFulcrum::EmbeddedBrowser
 {
-	inline static constexpr unsigned int KeyEvents_TypeDefinitionIndex = 40404;
+	inline static constexpr unsigned int KeyEvents_TypeDefinitionIndex = 41063;
 
 	class KeyEvents : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::UnityEngine::Event*>* keyEventsLast; // 0x10
-		::System::Collections::Generic::List_1<::UnityEngine::Event*>* keyEvents; // 0x18
+		::System::Collections::Generic::List_1<::UnityEngine::Event*>* keyEvents; // 0x10
+		::System::Collections::Generic::List_1<::UnityEngine::Event*>* keyEventsLast; // 0x18
 		static ::Il2CppArray<::UnityEngine::KeyCode>** StaticGet_keysToCheck()
 		{
-			return (::Il2CppArray<::UnityEngine::KeyCode>**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "KeyEvents")->GetStaticField(0x4A770);
+			return (::Il2CppArray<::UnityEngine::KeyCode>**)UnitySDK::FromName("ZenFulcrum.EmbeddedBrowser", "KeyEvents")->GetStaticField(0x1A280);
 		}
 
 		::System::Void _ctor()

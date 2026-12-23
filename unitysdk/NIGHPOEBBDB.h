@@ -5,11 +5,11 @@
 namespace RPG::Client { class RogueTournPersonaRoomCompositionTypeData; }
 namespace System { class Object; }
 
-#define NIGHPOEBBDB_CTOR_OFFSET UNITYSDK_OFFSET(0xC4CD490)
-#define NIGHPOEBBDB_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xC4CD4A0)
-#define NIGHPOEBBDB_PIDDJCJPLDL_OFFSET UNITYSDK_OFFSET(0xC4CD530)
+#define NIGHPOEBBDB_CTOR_OFFSET UNITYSDK_OFFSET(0xCC79790)
+#define NIGHPOEBBDB_IJOONKNIDKI_OFFSET UNITYSDK_OFFSET(0xCC797A0)
+#define NIGHPOEBBDB_PIDDJCJPLDL_OFFSET UNITYSDK_OFFSET(0xCC79830)
 
-inline static constexpr unsigned int NIGHPOEBBDB_TypeDefinitionIndex = 69199;
+inline static constexpr unsigned int NIGHPOEBBDB_TypeDefinitionIndex = 70400;
 
 	class NIGHPOEBBDB : public ::System::Object
 	{

@@ -6,11 +6,11 @@ namespace System { class Type; }
 namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define CGJNFIJNHIG_AEKOJHIIEKM_OFFSET UNITYSDK_OFFSET(0xD637EC0)
-#define CGJNFIJNHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xD638090)
-#define CGJNFIJNHIG_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xD638000)
+#define CGJNFIJNHIG_AEKOJHIIEKM_OFFSET UNITYSDK_OFFSET(0xE02AE50)
+#define CGJNFIJNHIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE02B020)
+#define CGJNFIJNHIG_PJPFIHFAHGO_OFFSET UNITYSDK_OFFSET(0xE02AF90)
 
-inline static constexpr unsigned int CGJNFIJNHIG_TypeDefinitionIndex = 78391;
+inline static constexpr unsigned int CGJNFIJNHIG_TypeDefinitionIndex = 79636;
 
 	class CGJNFIJNHIG : public ::System::Object
 	{

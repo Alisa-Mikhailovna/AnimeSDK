@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtStackSkillTargetRedirectPhase_TypeDefinitionIndex = 25291;
+	inline static constexpr unsigned int RtStackSkillTargetRedirectPhase_TypeDefinitionIndex = 25948;
 
 	enum class RtStackSkillTargetRedirectPhase : ::System::Int32
 	{

@@ -5,10 +5,10 @@
 namespace RPG::GameCore { class AttackData; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DJEDIOOMGCE_CTOR_OFFSET UNITYSDK_OFFSET(0xFFB00F0)
-#define DJEDIOOMGCE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xFFB0160)
+#define DJEDIOOMGCE_CTOR_OFFSET UNITYSDK_OFFSET(0x110193C0)
+#define DJEDIOOMGCE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x11019430)
 
-inline static constexpr unsigned int DJEDIOOMGCE_TypeDefinitionIndex = 57713;
+inline static constexpr unsigned int DJEDIOOMGCE_TypeDefinitionIndex = 58844;
 
 	class DJEDIOOMGCE : public ::System::Object
 	{

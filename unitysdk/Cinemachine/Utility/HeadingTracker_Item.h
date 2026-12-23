@@ -4,7 +4,7 @@
 
 namespace Cinemachine::Utility
 {
-	inline static constexpr unsigned int HeadingTracker_Item_TypeDefinitionIndex = 40824;
+	inline static constexpr unsigned int HeadingTracker_Item_TypeDefinitionIndex = 41483;
 
 	struct alignas(4) HeadingTracker_Item
 	{

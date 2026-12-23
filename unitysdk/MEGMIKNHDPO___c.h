@@ -4,18 +4,18 @@
 class MEGMIKNHDPO;
 namespace System { class Object; }
 
-#define MEGMIKNHDPO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD567B0)
-#define MEGMIKNHDPO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD567F0)
-#define MEGMIKNHDPO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1FD56800)
+#define MEGMIKNHDPO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C37830)
+#define MEGMIKNHDPO___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C37870)
+#define MEGMIKNHDPO___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x20C37880)
 
-inline static constexpr unsigned int MEGMIKNHDPO___c_TypeDefinitionIndex = 32510;
+inline static constexpr unsigned int MEGMIKNHDPO___c_TypeDefinitionIndex = 33268;
 
 	class MEGMIKNHDPO___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51720);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2FD30);
 		}
 
 		static ::System::Void _cctor()

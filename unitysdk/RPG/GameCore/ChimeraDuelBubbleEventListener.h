@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraDuelBubbleEventListener; }
 namespace RPG::GameCore { class ChimeraDuelExcelValueGetter; }
 
-#define RPG_GAMECORE_CHIMERADUELBUBBLEEVENTLISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7AC2D0)
-#define RPG_GAMECORE_CHIMERADUELBUBBLEEVENTLISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AC1B0)
+#define RPG_GAMECORE_CHIMERADUELBUBBLEEVENTLISTENER_CTOR_OFFSET UNITYSDK_OFFSET(0x1F65AAF0)
+#define RPG_GAMECORE_CHIMERADUELBUBBLEEVENTLISTENER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F65A9D0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraDuelBubbleEventListener_TypeDefinitionIndex = 16182;
+	inline static constexpr unsigned int ChimeraDuelBubbleEventListener_TypeDefinitionIndex = 16552;
 
 	class ChimeraDuelBubbleEventListener : public ::RPG::GameCore::JsonConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::Client { class ByCompareMatchThreeV2BirdLocation; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LLNHBHAKDHI_CTOR_OFFSET UNITYSDK_OFFSET(0xC015040)
-#define LLNHBHAKDHI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC015070)
+#define LLNHBHAKDHI_CTOR_OFFSET UNITYSDK_OFFSET(0xC77E9A0)
+#define LLNHBHAKDHI_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC77E9D0)
 
-inline static constexpr unsigned int LLNHBHAKDHI_TypeDefinitionIndex = 54173;
+inline static constexpr unsigned int LLNHBHAKDHI_TypeDefinitionIndex = 55302;
 
 	class LLNHBHAKDHI
 	{

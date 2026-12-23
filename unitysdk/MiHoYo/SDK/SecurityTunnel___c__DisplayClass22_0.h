@@ -3,12 +3,12 @@
 #include "unitysdk/MiHoYo/SDK/SecurityTunnel_ServerAddress.h"
 #include "unitysdk/System/Object.h"
 
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB69B630)
-#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS22_0__SAFECONNECT_B__1_OFFSET UNITYSDK_OFFSET(0xB6A9EB0)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS22_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9D8090)
+#define MIHOYO_SDK_SECURITYTUNNEL___C__DISPLAYCLASS22_0__SAFECONNECT_B__1_OFFSET UNITYSDK_OFFSET(0xB9E6A50)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass22_0_TypeDefinitionIndex = 47445;
+	inline static constexpr unsigned int SecurityTunnel___c__DisplayClass22_0_TypeDefinitionIndex = 48277;
 
 	class SecurityTunnel___c__DisplayClass22_0 : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int BlendingMode_TypeDefinitionIndex = 50058;
+	inline static constexpr unsigned int BlendingMode_TypeDefinitionIndex = 50922;
 
 	enum class BlendingMode : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AlleyTransportVirtualCameraType_TypeDefinitionIndex = 63695;
+	inline static constexpr unsigned int AlleyTransportVirtualCameraType_TypeDefinitionIndex = 64872;
 
 	enum class AlleyTransportVirtualCameraType : ::System::Int32
 	{

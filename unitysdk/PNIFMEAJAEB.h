@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define PNIFMEAJAEB_CTOR_OFFSET UNITYSDK_OFFSET(0xCC6C390)
-#define PNIFMEAJAEB_GET_CURWAVE_OFFSET UNITYSDK_OFFSET(0xCC6C350)
-#define PNIFMEAJAEB_GET_MAXWAVE_OFFSET UNITYSDK_OFFSET(0xCC6C370)
-#define PNIFMEAJAEB_SET_CURWAVE_OFFSET UNITYSDK_OFFSET(0xCC6C360)
-#define PNIFMEAJAEB_SET_MAXWAVE_OFFSET UNITYSDK_OFFSET(0xCC6C380)
+#define PNIFMEAJAEB_CTOR_OFFSET UNITYSDK_OFFSET(0xD4978B0)
+#define PNIFMEAJAEB_GET_CURWAVE_OFFSET UNITYSDK_OFFSET(0xD497870)
+#define PNIFMEAJAEB_GET_MAXWAVE_OFFSET UNITYSDK_OFFSET(0xD497890)
+#define PNIFMEAJAEB_SET_CURWAVE_OFFSET UNITYSDK_OFFSET(0xD497880)
+#define PNIFMEAJAEB_SET_MAXWAVE_OFFSET UNITYSDK_OFFSET(0xD4978A0)
 
-inline static constexpr unsigned int PNIFMEAJAEB_TypeDefinitionIndex = 83599;
+inline static constexpr unsigned int PNIFMEAJAEB_TypeDefinitionIndex = 85526;
 
 	class PNIFMEAJAEB : public ::System::Object
 	{
 	public:
-		::System::Int32 _MaxWave_k__BackingField; // 0x10
-		::System::Int32 _CurWave_k__BackingField; // 0x14
+		::System::Int32 _CurWave_k__BackingField; // 0x10
+		::System::Int32 _MaxWave_k__BackingField; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + PNIFMEAJAEB_CTOR_OFFSET))(this);

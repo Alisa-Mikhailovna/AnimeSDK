@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_COMPILERSERVICES_ISREADONLYATTRIBUTE_1DC8C1FCA206D5D0_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A4F10)
+#define SYSTEM_RUNTIME_COMPILERSERVICES_ISREADONLYATTRIBUTE_1DC8C1FCA206D5D0_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E4260)
 
 namespace System::Runtime::CompilerServices
 {
-	inline static constexpr unsigned int IsReadOnlyAttribute_1DC8C1FCA206D5D0_TypeDefinitionIndex = 36798;
+	inline static constexpr unsigned int IsReadOnlyAttribute_1DC8C1FCA206D5D0_TypeDefinitionIndex = 10306;
 
 	class IsReadOnlyAttribute_1DC8C1FCA206D5D0 : public ::System::Attribute
 	{

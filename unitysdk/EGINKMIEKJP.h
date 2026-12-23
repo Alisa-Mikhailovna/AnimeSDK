@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvStartTickFloatValue; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EGINKMIEKJP_CTOR_OFFSET UNITYSDK_OFFSET(0x152F0C50)
-#define EGINKMIEKJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x152F0C80)
+#define EGINKMIEKJP_CTOR_OFFSET UNITYSDK_OFFSET(0x16BE8530)
+#define EGINKMIEKJP_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16BE8560)
 
-inline static constexpr unsigned int EGINKMIEKJP_TypeDefinitionIndex = 59129;
+inline static constexpr unsigned int EGINKMIEKJP_TypeDefinitionIndex = 60261;
 
 	class EGINKMIEKJP
 	{

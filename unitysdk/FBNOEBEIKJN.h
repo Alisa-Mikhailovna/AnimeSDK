@@ -6,9 +6,9 @@ namespace RPG::Client { class CameraModuleConfigCollection; }
 namespace RPG::Client { class PipelineCameraEngine; }
 namespace RPG::Client { class PipelineCameraGlobalConfig; }
 
-#define FBNOEBEIKJN_CTOR_OFFSET UNITYSDK_OFFSET(0x165C1440)
+#define FBNOEBEIKJN_CTOR_OFFSET UNITYSDK_OFFSET(0x170DEE20)
 
-inline static constexpr unsigned int FBNOEBEIKJN_TypeDefinitionIndex = 71698;
+inline static constexpr unsigned int FBNOEBEIKJN_TypeDefinitionIndex = 72909;
 
 	class FBNOEBEIKJN : public ::ELALAHMNKGK
 	{

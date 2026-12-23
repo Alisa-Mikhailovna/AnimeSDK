@@ -4,10 +4,10 @@
 class EGDGOMKKEJI;
 namespace RPG::GameCore { class DiceCombatPredicateConfig_IsBoss; }
 
-#define DNNNDBADPDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1D761790)
-#define DNNNDBADPDD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1D77AFF0)
+#define DNNNDBADPDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E5A47F0)
+#define DNNNDBADPDD_KFGJEKJHIMB_OFFSET UNITYSDK_OFFSET(0x1E5BE060)
 
-inline static constexpr unsigned int DNNNDBADPDD_TypeDefinitionIndex = 37277;
+inline static constexpr unsigned int DNNNDBADPDD_TypeDefinitionIndex = 37937;
 
 	class DNNNDBADPDD : public ::HHOHBHGLHHF
 	{

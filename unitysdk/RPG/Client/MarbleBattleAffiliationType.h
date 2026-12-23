@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MarbleBattleAffiliationType_TypeDefinitionIndex = 67755;
+	inline static constexpr unsigned int MarbleBattleAffiliationType_TypeDefinitionIndex = 68947;
 
 	enum class MarbleBattleAffiliationType : ::System::Int32
 	{

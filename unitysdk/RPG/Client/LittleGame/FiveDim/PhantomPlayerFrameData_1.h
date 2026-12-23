@@ -4,7 +4,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int PhantomPlayerFrameData_1_TypeDefinitionIndex = 44569;
+	inline static constexpr unsigned int PhantomPlayerFrameData_1_TypeDefinitionIndex = 45227;
 
 	template <typename T>
 	class PhantomPlayerFrameData_1 : public ::System::Object

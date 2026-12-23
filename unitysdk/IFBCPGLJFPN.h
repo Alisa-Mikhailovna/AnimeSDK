@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ReinitProperty; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFBCPGLJFPN_CTOR_OFFSET UNITYSDK_OFFSET(0x16E78010)
-#define IFBCPGLJFPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E78040)
+#define IFBCPGLJFPN_CTOR_OFFSET UNITYSDK_OFFSET(0x17A055E0)
+#define IFBCPGLJFPN_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17A05610)
 
-inline static constexpr unsigned int IFBCPGLJFPN_TypeDefinitionIndex = 56476;
+inline static constexpr unsigned int IFBCPGLJFPN_TypeDefinitionIndex = 57605;
 
 	class IFBCPGLJFPN
 	{

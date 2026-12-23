@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class ToastPile; }
 
-#define DFLLNEPOCAH_CTOR_OFFSET UNITYSDK_OFFSET(0xF1930B0)
-#define DFLLNEPOCAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF1930E0)
+#define DFLLNEPOCAH_CTOR_OFFSET UNITYSDK_OFFSET(0xFE1EA10)
+#define DFLLNEPOCAH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE1EA40)
 
-inline static constexpr unsigned int DFLLNEPOCAH_TypeDefinitionIndex = 54571;
+inline static constexpr unsigned int DFLLNEPOCAH_TypeDefinitionIndex = 55700;
 
 	class DFLLNEPOCAH
 	{

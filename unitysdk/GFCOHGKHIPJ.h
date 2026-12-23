@@ -5,10 +5,10 @@ class AEAGFGMOICG;
 class EDNNEIEIDJP;
 class GFCOHGKHIPJ;
 
-#define GFCOHGKHIPJ_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0x1D7BD340)
-#define GFCOHGKHIPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1D7BD450)
+#define GFCOHGKHIPJ_ALJIOCDBMKO_OFFSET UNITYSDK_OFFSET(0x1E600520)
+#define GFCOHGKHIPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1E600630)
 
-inline static constexpr unsigned int GFCOHGKHIPJ_TypeDefinitionIndex = 37128;
+inline static constexpr unsigned int GFCOHGKHIPJ_TypeDefinitionIndex = 37788;
 
 	class GFCOHGKHIPJ : public ::System::Object
 	{
@@ -16,9 +16,9 @@ inline static constexpr unsigned int GFCOHGKHIPJ_TypeDefinitionIndex = 37128;
 		::AEAGFGMOICG* PNDBGJPGCNL; // 0x10
 		::EDNNEIEIDJP* LBGJHODBAEA; // 0x18
 		::System::Boolean JKHBJAPNMKD; // 0x20
-		::System::Boolean DJBODDHJOLG; // 0x21
+		::System::Boolean EFJBKFLJMOO; // 0x21
 		::System::Boolean NAFLDNEKPEA; // 0x22
-		::System::Boolean EFJBKFLJMOO; // 0x23
+		::System::Boolean DJBODDHJOLG; // 0x23
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GFCOHGKHIPJ_CTOR_OFFSET))(this);

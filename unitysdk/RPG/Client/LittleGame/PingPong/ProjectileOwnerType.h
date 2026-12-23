@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::PingPong
 {
-	inline static constexpr unsigned int ProjectileOwnerType_TypeDefinitionIndex = 43959;
+	inline static constexpr unsigned int ProjectileOwnerType_TypeDefinitionIndex = 44617;
 
 	enum class ProjectileOwnerType : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_WIN_MERCHANTINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CF13F60)
+#define MIHOYO_SDK_WIN_MERCHANTINFOMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD32460)
 
 namespace MiHoYo::SDK::Win
 {
-	inline static constexpr unsigned int MerchantInfoModel_TypeDefinitionIndex = 9269;
+	inline static constexpr unsigned int MerchantInfoModel_TypeDefinitionIndex = 9388;
 
 	class MerchantInfoModel : public ::System::Object
 	{

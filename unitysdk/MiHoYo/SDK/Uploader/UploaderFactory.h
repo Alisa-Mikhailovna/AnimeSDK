@@ -5,12 +5,12 @@
 namespace MiHoYo::SDK::Uploader { class Uploader; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_UPLOADER_UPLOADERFACTORY_CREATEUPLOADER_OFFSET UNITYSDK_OFFSET(0xB6C9360)
-#define MIHOYO_SDK_UPLOADER_UPLOADERFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xB6C9440)
+#define MIHOYO_SDK_UPLOADER_UPLOADERFACTORY_CREATEUPLOADER_OFFSET UNITYSDK_OFFSET(0xBA12120)
+#define MIHOYO_SDK_UPLOADER_UPLOADERFACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xBA12200)
 
 namespace MiHoYo::SDK::Uploader
 {
-	inline static constexpr unsigned int UploaderFactory_TypeDefinitionIndex = 47694;
+	inline static constexpr unsigned int UploaderFactory_TypeDefinitionIndex = 48537;
 
 	class UploaderFactory : public ::System::Object
 	{

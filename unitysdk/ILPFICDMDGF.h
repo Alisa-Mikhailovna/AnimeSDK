@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByLocalPlayerIsFakeAvatar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ILPFICDMDGF_CTOR_OFFSET UNITYSDK_OFFSET(0xB7FA5E0)
-#define ILPFICDMDGF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB7FA610)
+#define ILPFICDMDGF_CTOR_OFFSET UNITYSDK_OFFSET(0xBE7EAD0)
+#define ILPFICDMDGF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBE7EB00)
 
-inline static constexpr unsigned int ILPFICDMDGF_TypeDefinitionIndex = 54314;
+inline static constexpr unsigned int ILPFICDMDGF_TypeDefinitionIndex = 55443;
 
 	class ILPFICDMDGF
 	{

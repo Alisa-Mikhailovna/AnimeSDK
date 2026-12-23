@@ -4,9 +4,9 @@ namespace RPG::GameCore { class GameEntity; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define DBENHLHHAJK_CTOR_OFFSET UNITYSDK_OFFSET(0xFE140)
+#define DBENHLHHAJK_CTOR_OFFSET UNITYSDK_OFFSET(0x104C30)
 
-inline static constexpr unsigned int DBENHLHHAJK_TypeDefinitionIndex = 58190;
+inline static constexpr unsigned int DBENHLHHAJK_TypeDefinitionIndex = 59322;
 
 	struct alignas(8) DBENHLHHAJK
 	{

@@ -6,10 +6,10 @@ namespace RPG::Client { class IFateGameMasterInfoItem; }
 namespace RPG::Client { class IFateGameRoundSettleDmgSourceItem; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GGHMEKMEHHL_CTOR_OFFSET UNITYSDK_OFFSET(0x1693F7E0)
-#define GGHMEKMEHHL_FOIHOEHAOJD_OFFSET UNITYSDK_OFFSET(0x1693F0F0)
+#define GGHMEKMEHHL_CTOR_OFFSET UNITYSDK_OFFSET(0x17491180)
+#define GGHMEKMEHHL_FOIHOEHAOJD_OFFSET UNITYSDK_OFFSET(0x17490AA0)
 
-inline static constexpr unsigned int GGHMEKMEHHL_TypeDefinitionIndex = 65510;
+inline static constexpr unsigned int GGHMEKMEHHL_TypeDefinitionIndex = 66698;
 
 	class GGHMEKMEHHL : public ::System::Object
 	{

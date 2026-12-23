@@ -4,10 +4,10 @@
 #include "unitysdk/RPG/Client/LittleGameShare/MsgRetcode.h"
 class ICKLANINJDB;
 
-#define BHCEEHPIGFL_CTOR_OFFSET UNITYSDK_OFFSET(0xBB2B060)
-#define BHCEEHPIGFL_GET_RETCODE_OFFSET UNITYSDK_OFFSET(0xBB2B050)
+#define BHCEEHPIGFL_CTOR_OFFSET UNITYSDK_OFFSET(0xC23E360)
+#define BHCEEHPIGFL_GET_RETCODE_OFFSET UNITYSDK_OFFSET(0xC23E350)
 
-inline static constexpr unsigned int BHCEEHPIGFL_TypeDefinitionIndex = 80788;
+inline static constexpr unsigned int BHCEEHPIGFL_TypeDefinitionIndex = 82369;
 
 	class BHCEEHPIGFL : public ::FDLCNGPGEFP
 	{

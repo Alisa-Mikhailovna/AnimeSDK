@@ -5,7 +5,7 @@ namespace System { class Object; }
 
 namespace Google::Protobuf
 {
-	inline static constexpr unsigned int FieldCodec_1___c_TypeDefinitionIndex = 5395;
+	inline static constexpr unsigned int FieldCodec_1___c_TypeDefinitionIndex = 5407;
 
 	template <typename T>
 	class FieldCodec_1___c : public ::System::Object

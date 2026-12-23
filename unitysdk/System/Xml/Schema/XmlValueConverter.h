@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define SYSTEM_XML_SCHEMA_XMLVALUECONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x20183E90)
+#define SYSTEM_XML_SCHEMA_XMLVALUECONVERTER_CTOR_OFFSET UNITYSDK_OFFSET(0x2107F440)
 
 namespace System::Xml::Schema
 {

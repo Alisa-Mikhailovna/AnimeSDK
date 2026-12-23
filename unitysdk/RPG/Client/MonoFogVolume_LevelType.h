@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MonoFogVolume_LevelType_TypeDefinitionIndex = 72774;
+	inline static constexpr unsigned int MonoFogVolume_LevelType_TypeDefinitionIndex = 73989;
 
 	enum class MonoFogVolume_LevelType : ::System::Int32
 	{

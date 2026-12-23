@@ -4,10 +4,10 @@
 class MEFBMDDEBNB;
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define ILHDPGNPIOK___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1748A030)
-#define ILHDPGNPIOK___C__DISPLAYCLASS2_0__REMOVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0x1748A450)
+#define ILHDPGNPIOK___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE5E4D0)
+#define ILHDPGNPIOK___C__DISPLAYCLASS2_0__REMOVEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0xBE5E8F0)
 
-inline static constexpr unsigned int ILHDPGNPIOK___c__DisplayClass2_0_TypeDefinitionIndex = 74429;
+inline static constexpr unsigned int ILHDPGNPIOK___c__DisplayClass2_0_TypeDefinitionIndex = 75640;
 
 	class ILHDPGNPIOK___c__DisplayClass2_0 : public ::System::Object
 	{

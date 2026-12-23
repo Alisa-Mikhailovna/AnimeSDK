@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByCheckMoveInput; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IEMCOJGGNEH_CTOR_OFFSET UNITYSDK_OFFSET(0x16E73B80)
-#define IEMCOJGGNEH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16E73BB0)
+#define IEMCOJGGNEH_CTOR_OFFSET UNITYSDK_OFFSET(0x179FDC20)
+#define IEMCOJGGNEH_EVALUATE_OFFSET UNITYSDK_OFFSET(0x179FDC50)
 
-inline static constexpr unsigned int IEMCOJGGNEH_TypeDefinitionIndex = 54285;
+inline static constexpr unsigned int IEMCOJGGNEH_TypeDefinitionIndex = 55414;
 
 	class IEMCOJGGNEH
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByMotionHitColliderWall; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FOMGJFBGFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x16829930)
-#define FOMGJFBGFDM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16829960)
+#define FOMGJFBGFDM_CTOR_OFFSET UNITYSDK_OFFSET(0x17325800)
+#define FOMGJFBGFDM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17325830)
 
-inline static constexpr unsigned int FOMGJFBGFDM_TypeDefinitionIndex = 55636;
+inline static constexpr unsigned int FOMGJFBGFDM_TypeDefinitionIndex = 56765;
 
 	class FOMGJFBGFDM
 	{

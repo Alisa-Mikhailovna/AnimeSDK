@@ -2,32 +2,29 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class BattleGamePhaseInitParams; }
+namespace RPG::Client::Promises { class Promise; }
 
-#define RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD18D450)
-#define RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0__RESTARTBATTLEAFTERLOADFINISH_B__0_OFFSET UNITYSDK_OFFSET(0xD19F250)
-#define RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0__RESTARTBATTLEAFTERLOADFINISH_B__1_OFFSET UNITYSDK_OFFSET(0xD19F2B0)
+#define RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDA2DE70)
+#define RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0___RESTARTLOADBATTLEAREA_B__0_OFFSET UNITYSDK_OFFSET(0xDA403F0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int BattleGamePhase___c__DisplayClass68_0_TypeDefinitionIndex = 62347;
+	inline static constexpr unsigned int BattleGamePhase___c__DisplayClass68_0_TypeDefinitionIndex = 63506;
 
 	class BattleGamePhase___c__DisplayClass68_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::BattleGamePhaseInitParams* pBGPInitParams; // 0x10
+		::RPG::Client::Promises::Promise* loadBattleAreaPromise; // 0x10
+		::RPG::Client::BattleGamePhaseInitParams* initParam; // 0x18
+		::System::Single timeout; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0_CTOR_OFFSET))(this);
 		}
 
-		::System::Void _RestartBattleAfterLoadFinish_b__0()
+		::System::Void __RestartLoadBattleArea_b__0()
 		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0__RESTARTBATTLEAFTERLOADFINISH_B__0_OFFSET))(this);
-		}
-
-		::System::Void _RestartBattleAfterLoadFinish_b__1()
-		{
-			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0__RESTARTBATTLEAFTERLOADFINISH_B__1_OFFSET))(this);
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_BATTLEGAMEPHASE___C__DISPLAYCLASS68_0___RESTARTLOADBATTLEAREA_B__0_OFFSET))(this);
 		}
 
 	};

@@ -5,18 +5,18 @@ class ABOOGEJAPHO;
 namespace RPG::GameCore { class BattleGridFightEquipData; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define ABOOGEJAPHO_CTOR_OFFSET UNITYSDK_OFFSET(0xB773750)
-#define ABOOGEJAPHO_HEPPBBLLBPN_OFFSET UNITYSDK_OFFSET(0xB773560)
+#define ABOOGEJAPHO_CTOR_OFFSET UNITYSDK_OFFSET(0xBABDBE0)
+#define ABOOGEJAPHO_HEPPBBLLBPN_OFFSET UNITYSDK_OFFSET(0xBABD9F0)
 
-inline static constexpr unsigned int ABOOGEJAPHO_TypeDefinitionIndex = 57506;
+inline static constexpr unsigned int ABOOGEJAPHO_TypeDefinitionIndex = 58637;
 
 	class ABOOGEJAPHO : public ::System::Object
 	{
 	public:
 		::System::Collections::Generic::List_1<::RPG::GameCore::BattleGridFightEquipData*>* FOCCIELEMOB; // 0x10
-		::System::UInt32 PHFMCACHFIJ; // 0x18
-		::System::UInt32 BIOAOEDDEFI; // 0x1C
-		::System::UInt32 AHGIENEMKFI; // 0x20
+		::System::UInt32 AHGIENEMKFI; // 0x18
+		::System::UInt32 PHFMCACHFIJ; // 0x1C
+		::System::UInt32 BIOAOEDDEFI; // 0x20
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + ABOOGEJAPHO_CTOR_OFFSET))(this);

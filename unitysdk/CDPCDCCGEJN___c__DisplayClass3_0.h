@@ -4,10 +4,10 @@
 namespace System { class String; }
 namespace System { template <typename T> class Func_1; }
 
-#define CDPCDCCGEJN___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xD0E1860)
-#define CDPCDCCGEJN___C__DISPLAYCLASS3_0___DOACTION_B__0_OFFSET UNITYSDK_OFFSET(0xD0E2C10)
+#define CDPCDCCGEJN___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAFF080)
+#define CDPCDCCGEJN___C__DISPLAYCLASS3_0___DOACTION_B__0_OFFSET UNITYSDK_OFFSET(0xDB00430)
 
-inline static constexpr unsigned int CDPCDCCGEJN___c__DisplayClass3_0_TypeDefinitionIndex = 60852;
+inline static constexpr unsigned int CDPCDCCGEJN___c__DisplayClass3_0_TypeDefinitionIndex = 61989;
 
 	class CDPCDCCGEJN___c__DisplayClass3_0 : public ::System::Object
 	{

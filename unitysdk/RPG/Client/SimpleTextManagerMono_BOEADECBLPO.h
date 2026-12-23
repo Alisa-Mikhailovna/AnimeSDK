@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Object; }
 
-#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_BOEADECBLPO_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xEB3E870)
+#define RPG_CLIENT_SIMPLETEXTMANAGERMONO_BOEADECBLPO_BJMNKLGEMPM_OFFSET UNITYSDK_OFFSET(0xF4F6630)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int SimpleTextManagerMono_BOEADECBLPO_TypeDefinitionIndex = 74728;
+	inline static constexpr unsigned int SimpleTextManagerMono_BOEADECBLPO_TypeDefinitionIndex = 75945;
 
 	class SimpleTextManagerMono_BOEADECBLPO : public ::System::Object
 	{

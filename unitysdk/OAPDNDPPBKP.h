@@ -3,12 +3,12 @@
 #include "unitysdk/RPG/GameCore/VCameraBlendType.h"
 namespace RPG::GameCore { class AnchorInfo; }
 
-#define OAPDNDPPBKP_CTOR_OFFSET UNITYSDK_OFFSET(0x28010)
+#define OAPDNDPPBKP_CTOR_OFFSET UNITYSDK_OFFSET(0x2C3D0)
 #define OAPDNDPPBKP_GET_ANCHOR_OFFSET UNITYSDK_OFFSET(0x1D30)
 #define OAPDNDPPBKP_GET_BLENDTIME_OFFSET UNITYSDK_OFFSET(0x1C80)
-#define OAPDNDPPBKP_GET_BLENDTYPE_OFFSET UNITYSDK_OFFSET(0xACE0)
+#define OAPDNDPPBKP_GET_BLENDTYPE_OFFSET UNITYSDK_OFFSET(0xB2E0)
 
-inline static constexpr unsigned int OAPDNDPPBKP_TypeDefinitionIndex = 81559;
+inline static constexpr unsigned int OAPDNDPPBKP_TypeDefinitionIndex = 83464;
 
 	struct alignas(8) OAPDNDPPBKP
 	{

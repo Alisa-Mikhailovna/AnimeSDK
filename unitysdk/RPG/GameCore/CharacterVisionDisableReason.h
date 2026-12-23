@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CharacterVisionDisableReason_TypeDefinitionIndex = 58203;
+	inline static constexpr unsigned int CharacterVisionDisableReason_TypeDefinitionIndex = 59335;
 
 	enum class CharacterVisionDisableReason : ::System::Int32
 	{

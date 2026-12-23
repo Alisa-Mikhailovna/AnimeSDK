@@ -4,11 +4,11 @@
 namespace MiHoYo::SDK { class MiHoYoSDKGameReportModel_UploadContent; }
 namespace System { class String; }
 
-#define MIHOYO_SDK_MIHOYOSDKGAMEREPORTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB62BF60)
+#define MIHOYO_SDK_MIHOYOSDKGAMEREPORTMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0xB967BF0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int MiHoYoSDKGameReportModel_TypeDefinitionIndex = 47367;
+	inline static constexpr unsigned int MiHoYoSDKGameReportModel_TypeDefinitionIndex = 48199;
 
 	class MiHoYoSDKGameReportModel : public ::System::Object
 	{

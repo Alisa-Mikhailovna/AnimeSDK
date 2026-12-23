@@ -3,16 +3,16 @@
 
 namespace Sofa::Runtime::ReactiveBinding
 {
-	inline static constexpr unsigned int LoadSessionPhase_TypeDefinitionIndex = 51014;
+	inline static constexpr unsigned int LoadSessionPhase_TypeDefinitionIndex = 52086;
 
 	enum class LoadSessionPhase : ::System::Int32
 	{
 		Idle = 0,
-		LoadingResource = 1,
-		ResourceReady = 2,
-		CreatingView = 3,
-		Completed = 4,
-		ResourceFailed = 5,
-		ViewFailed = 6,
+		LoadingAsset = 1,
+		AssetLoaded = 2,
+		Instantiating = 3,
+		Instantiated = 4,
+		AssetFailed = 5,
+		InstantiateFailed = 6,
 	};
 }

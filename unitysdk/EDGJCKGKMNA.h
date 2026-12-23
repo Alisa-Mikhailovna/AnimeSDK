@@ -3,10 +3,10 @@
 class GFKIPGPPFOB;
 namespace RPG::GameCore { class TaskContext; }
 
-#define EDGJCKGKMNA_CTOR_OFFSET UNITYSDK_OFFSET(0x140D0D70)
-#define EDGJCKGKMNA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x140D0DA0)
+#define EDGJCKGKMNA_CTOR_OFFSET UNITYSDK_OFFSET(0x15CFC5E0)
+#define EDGJCKGKMNA_EVALUATE_OFFSET UNITYSDK_OFFSET(0x15CFC610)
 
-inline static constexpr unsigned int EDGJCKGKMNA_TypeDefinitionIndex = 53711;
+inline static constexpr unsigned int EDGJCKGKMNA_TypeDefinitionIndex = 54839;
 
 	class EDGJCKGKMNA
 	{

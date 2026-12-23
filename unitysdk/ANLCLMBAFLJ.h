@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AttachEntityUnselectable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ANLCLMBAFLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x1670E160)
-#define ANLCLMBAFLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1670E190)
+#define ANLCLMBAFLJ_CTOR_OFFSET UNITYSDK_OFFSET(0x170C2A00)
+#define ANLCLMBAFLJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x170C2A30)
 
-inline static constexpr unsigned int ANLCLMBAFLJ_TypeDefinitionIndex = 56028;
+inline static constexpr unsigned int ANLCLMBAFLJ_TypeDefinitionIndex = 57157;
 
 	class ANLCLMBAFLJ
 	{

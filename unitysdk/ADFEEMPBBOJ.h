@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareItemNumber; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ADFEEMPBBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xB79D5A0)
-#define ADFEEMPBBOJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB79D5D0)
+#define ADFEEMPBBOJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBAEB050)
+#define ADFEEMPBBOJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBAEB080)
 
-inline static constexpr unsigned int ADFEEMPBBOJ_TypeDefinitionIndex = 53190;
+inline static constexpr unsigned int ADFEEMPBBOJ_TypeDefinitionIndex = 54303;
 
 	class ADFEEMPBBOJ
 	{

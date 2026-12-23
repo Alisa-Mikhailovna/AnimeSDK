@@ -3,7 +3,7 @@
 
 namespace VLB
 {
-	inline static constexpr unsigned int RenderQueue_TypeDefinitionIndex = 50061;
+	inline static constexpr unsigned int RenderQueue_TypeDefinitionIndex = 50925;
 
 	enum class RenderQueue : ::System::Int32
 	{

@@ -3,10 +3,10 @@
 class PMFOAOOBHAL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define CDMHDHBHJND_CTOR_OFFSET UNITYSDK_OFFSET(0xD0D7AB0)
-#define CDMHDHBHJND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD0D7AE0)
+#define CDMHDHBHJND_CTOR_OFFSET UNITYSDK_OFFSET(0xDAF4FD0)
+#define CDMHDHBHJND_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xDAF5000)
 
-inline static constexpr unsigned int CDMHDHBHJND_TypeDefinitionIndex = 60077;
+inline static constexpr unsigned int CDMHDHBHJND_TypeDefinitionIndex = 61213;
 
 	class CDMHDHBHJND
 	{

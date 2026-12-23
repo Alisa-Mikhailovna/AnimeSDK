@@ -5,21 +5,20 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class Anniversary2NDContentConfigRow; }
 
-#define RPG_GAMECORE_ANNIVERSARY2NDCONTENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6158C0)
-#define RPG_GAMECORE_ANNIVERSARY2NDCONTENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E6156C0)
+#define RPG_GAMECORE_ANNIVERSARY2NDCONTENTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4B02F0)
+#define RPG_GAMECORE_ANNIVERSARY2NDCONTENTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4B00F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int Anniversary2NDContentConfigRow_TypeDefinitionIndex = 12726;
+	inline static constexpr unsigned int Anniversary2NDContentConfigRow_TypeDefinitionIndex = 13091;
 
 	class Anniversary2NDContentConfigRow : public ::System::Object
 	{
 	public:
-		::System::UInt32 ContentID; // 0x10
-		::System::UInt32 RelatedGotoID; // 0x14
-		::System::UInt32 RelatedActivityID; // 0x18
-		::System::Byte _padding0[0x4];
-		::RPG::Client::TextID ContentTitle; // 0x20
+		::System::UInt32 RelatedGotoID; // 0x10
+		::System::UInt32 ContentID; // 0x14
+		::RPG::Client::TextID ContentTitle; // 0x18
+		::System::UInt32 RelatedActivityID; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_ANNIVERSARY2NDCONTENTCONFIGROW_CTOR_OFFSET))(this);

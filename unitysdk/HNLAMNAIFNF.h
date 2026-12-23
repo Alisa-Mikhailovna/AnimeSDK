@@ -7,17 +7,17 @@ namespace RPG::GameCore { class RtLifeBindingConfig; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 
-#define HNLAMNAIFNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0ADD30)
-#define HNLAMNAIFNF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E0ADD40)
-#define HNLAMNAIFNF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0ADD00)
+#define HNLAMNAIFNF_CTOR_OFFSET UNITYSDK_OFFSET(0x1EF450C0)
+#define HNLAMNAIFNF_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EF450D0)
+#define HNLAMNAIFNF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EF45090)
 
-inline static constexpr unsigned int HNLAMNAIFNF_TypeDefinitionIndex = 24618;
+inline static constexpr unsigned int HNLAMNAIFNF_TypeDefinitionIndex = 25268;
 
 	class HNLAMNAIFNF : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CABHEAGLNDD; // 0x18
-		::RPG::GameCore::RtLifeBindingConfig* ECNHHNDAHKB; // 0x20
+		::RPG::GameCore::RtLifeBindingConfig* ECNHHNDAHKB; // 0x18
+		::Il2CppArray<::RPG::GameCore::TaskConfig*>* CABHEAGLNDD; // 0x20
 		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
 		::System::Void _ctor()
 		{

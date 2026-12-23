@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BLOHGFCFEEL_TypeDefinitionIndex = 25756;
+inline static constexpr unsigned int BLOHGFCFEEL_TypeDefinitionIndex = 26414;
 
 	enum class BLOHGFCFEEL : ::System::Int32
 	{

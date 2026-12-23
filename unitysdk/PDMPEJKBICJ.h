@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByIsTargetCustomUnselectable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PDMPEJKBICJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC927920)
-#define PDMPEJKBICJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC927950)
+#define PDMPEJKBICJ_CTOR_OFFSET UNITYSDK_OFFSET(0xD176290)
+#define PDMPEJKBICJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD1762C0)
 
-inline static constexpr unsigned int PDMPEJKBICJ_TypeDefinitionIndex = 55857;
+inline static constexpr unsigned int PDMPEJKBICJ_TypeDefinitionIndex = 56986;
 
 	class PDMPEJKBICJ
 	{

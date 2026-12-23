@@ -4,18 +4,18 @@
 class DDKNIMHHNPA;
 namespace System { class Object; }
 
-#define DDKNIMHHNPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F45A830)
-#define DDKNIMHHNPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F45A870)
-#define DDKNIMHHNPA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F45A880)
+#define DDKNIMHHNPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20328310)
+#define DDKNIMHHNPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20328350)
+#define DDKNIMHHNPA___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x20328360)
 
-inline static constexpr unsigned int DDKNIMHHNPA___c_TypeDefinitionIndex = 28515;
+inline static constexpr unsigned int DDKNIMHHNPA___c_TypeDefinitionIndex = 29235;
 
 	class DDKNIMHHNPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x27D40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x128A0);
 		}
 
 		static ::System::Void _cctor()

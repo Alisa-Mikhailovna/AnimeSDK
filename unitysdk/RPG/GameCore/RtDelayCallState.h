@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtDelayCallState_TypeDefinitionIndex = 55293;
+	inline static constexpr unsigned int RtDelayCallState_TypeDefinitionIndex = 56422;
 
 	enum class RtDelayCallState : ::System::Int32
 	{

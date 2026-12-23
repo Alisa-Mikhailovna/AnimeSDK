@@ -4,7 +4,7 @@
 
 namespace XLua::Cast
 {
-	inline static constexpr unsigned int Any_1_TypeDefinitionIndex = 51342;
+	inline static constexpr unsigned int Any_1_TypeDefinitionIndex = 52421;
 
 	template <typename T>
 	class Any_1 : public ::System::Object

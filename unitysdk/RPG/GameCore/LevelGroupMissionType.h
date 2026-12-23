@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelGroupMissionType_TypeDefinitionIndex = 17345;
+	inline static constexpr unsigned int LevelGroupMissionType_TypeDefinitionIndex = 17962;
 
 	enum class LevelGroupMissionType : ::System::Int32
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace Code::Rendering::EnvironmentSystemV2 { class EnvV2ParamPreset; }
 
-#define CODE_RENDERING_ENVIRONMENTSYSTEMV2_TEST_ENVSYSTEMDEBUGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xE902FC0)
+#define CODE_RENDERING_ENVIRONMENTSYSTEMV2_TEST_ENVSYSTEMDEBUGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF3202F0)
 
 namespace Code::Rendering::EnvironmentSystemV2::Test
 {
-	inline static constexpr unsigned int EnvSystemDebugConfig_TypeDefinitionIndex = 51098;
+	inline static constexpr unsigned int EnvSystemDebugConfig_TypeDefinitionIndex = 52177;
 
 	class EnvSystemDebugConfig : public ::UnityEngine::MonoBehaviour
 	{

@@ -5,20 +5,20 @@ namespace RPG::GameCore { class FinishRogueAeonTalk; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 
-#define EFGOEFCCMNE_CTOR_OFFSET UNITYSDK_OFFSET(0x1480D310)
-#define EFGOEFCCMNE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x1480D320)
-#define EFGOEFCCMNE_IIDFGKLDGDD_OFFSET UNITYSDK_OFFSET(0x1480D4D0)
-#define EFGOEFCCMNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x1480D360)
-#define EFGOEFCCMNE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x1480D420)
-#define EFGOEFCCMNE_TICK_OFFSET UNITYSDK_OFFSET(0x1480D470)
+#define EFGOEFCCMNE_CTOR_OFFSET UNITYSDK_OFFSET(0x162E6530)
+#define EFGOEFCCMNE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x162E6540)
+#define EFGOEFCCMNE_IIDFGKLDGDD_OFFSET UNITYSDK_OFFSET(0x162E66F0)
+#define EFGOEFCCMNE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x162E6580)
+#define EFGOEFCCMNE_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x162E6640)
+#define EFGOEFCCMNE_TICK_OFFSET UNITYSDK_OFFSET(0x162E6690)
 
-inline static constexpr unsigned int EFGOEFCCMNE_TypeDefinitionIndex = 59362;
+inline static constexpr unsigned int EFGOEFCCMNE_TypeDefinitionIndex = 60496;
 
 	class EFGOEFCCMNE : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::FinishRogueAeonTalk* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::FinishRogueAeonTalk* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::FinishRogueAeonTalk* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::FinishRogueAeonTalk*))((::PBYTE)hIl2Cpp + EFGOEFCCMNE_CTOR_OFFSET))(this, a1, a2);

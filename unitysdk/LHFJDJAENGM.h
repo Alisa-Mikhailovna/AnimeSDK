@@ -7,25 +7,25 @@ namespace RPG::Client::FateRin::View::Battle { class FateRinEffectController; }
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define LHFJDJAENGM_AAABFGNHANJ_OFFSET UNITYSDK_OFFSET(0xBF48A00)
-#define LHFJDJAENGM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBF486A0)
-#define LHFJDJAENGM_CTOR_OFFSET UNITYSDK_OFFSET(0xBF48A60)
-#define LHFJDJAENGM_EPJFIHHDMAK_OFFSET UNITYSDK_OFFSET(0xBF48930)
-#define LHFJDJAENGM_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xBF48970)
-#define LHFJDJAENGM_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xBF487F0)
+#define LHFJDJAENGM_AAABFGNHANJ_OFFSET UNITYSDK_OFFSET(0xC6A76A0)
+#define LHFJDJAENGM_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC6A7340)
+#define LHFJDJAENGM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6A7700)
+#define LHFJDJAENGM_EPJFIHHDMAK_OFFSET UNITYSDK_OFFSET(0xC6A75D0)
+#define LHFJDJAENGM_ONCLEAR_OFFSET UNITYSDK_OFFSET(0xC6A7610)
+#define LHFJDJAENGM_ONEXECUTE_OFFSET UNITYSDK_OFFSET(0xC6A7490)
 
-inline static constexpr unsigned int LHFJDJAENGM_TypeDefinitionIndex = 83629;
+inline static constexpr unsigned int LHFJDJAENGM_TypeDefinitionIndex = 85556;
 
 	class LHFJDJAENGM : public ::MLKDDLHNNHH
 	{
 	public:
-		::System::Object* CFKHNPGEAJA; // 0x20
-		::RPG::Client::FateRin::View::Battle::FateRinEffectController* CPIIOIPAAKK; // 0x28
-		::System::Action* BBNDNGACCFL; // 0x30
+		::System::Action* BBNDNGACCFL; // 0x20
+		::System::Object* CFKHNPGEAJA; // 0x28
+		::RPG::Client::FateRin::View::Battle::FateRinEffectController* CPIIOIPAAKK; // 0x30
 		::UnityEngine::Vector3 IPBOCIPNDMG; // 0x38
-		::UnityEngine::Vector3 IEBJLLHDMAG; // 0x44
-		::System::Boolean BEMMCKLJICI; // 0x50
+		::System::Boolean BEMMCKLJICI; // 0x44
 		::System::Byte _padding0[0x3];
+		::UnityEngine::Vector3 IEBJLLHDMAG; // 0x48
 		::UnityEngine::Vector3 IMFHNDBKHLI; // 0x54
 		::System::Void _ctor()
 		{

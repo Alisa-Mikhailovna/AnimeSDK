@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class NDHMIJHMGIL;
 
-#define NDHMIJHMGIL___C__DISPLAYCLASS89_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC3C9BF0)
-#define NDHMIJHMGIL___C__DISPLAYCLASS89_0__ONROUNDTEAMCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0xC3D2880)
+#define NDHMIJHMGIL___C__DISPLAYCLASS89_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCBB6960)
+#define NDHMIJHMGIL___C__DISPLAYCLASS89_0__ONROUNDTEAMCHANGE_B__0_OFFSET UNITYSDK_OFFSET(0xCBC2440)
 
-inline static constexpr unsigned int NDHMIJHMGIL___c__DisplayClass89_0_TypeDefinitionIndex = 61711;
+inline static constexpr unsigned int NDHMIJHMGIL___c__DisplayClass89_0_TypeDefinitionIndex = 62865;
 
 	class NDHMIJHMGIL___c__DisplayClass89_0 : public ::System::Object
 	{

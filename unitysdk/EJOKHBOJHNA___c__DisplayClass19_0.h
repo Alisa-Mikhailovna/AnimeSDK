@@ -5,16 +5,16 @@ class CFEFOGNGCMH;
 class EJOKHBOJHNA;
 namespace System { class Exception; }
 
-#define EJOKHBOJHNA___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0x1643CE50)
-#define EJOKHBOJHNA___C__DISPLAYCLASS19_0___ENDMATCHANDADVANCE_B__0_OFFSET UNITYSDK_OFFSET(0x1643DF90)
+#define EJOKHBOJHNA___C__DISPLAYCLASS19_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16EFC470)
+#define EJOKHBOJHNA___C__DISPLAYCLASS19_0___ENDMATCHANDADVANCE_B__0_OFFSET UNITYSDK_OFFSET(0x16EFD5B0)
 
-inline static constexpr unsigned int EJOKHBOJHNA___c__DisplayClass19_0_TypeDefinitionIndex = 84630;
+inline static constexpr unsigned int EJOKHBOJHNA___c__DisplayClass19_0_TypeDefinitionIndex = 87302;
 
 	class EJOKHBOJHNA___c__DisplayClass19_0 : public ::System::Object
 	{
 	public:
-		::EJOKHBOJHNA* __4__this; // 0x10
-		::CFEFOGNGCMH* flowService; // 0x18
+		::CFEFOGNGCMH* flowService; // 0x10
+		::EJOKHBOJHNA* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EJOKHBOJHNA___C__DISPLAYCLASS19_0_CTOR_OFFSET))(this);

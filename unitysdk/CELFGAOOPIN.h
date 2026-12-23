@@ -5,20 +5,20 @@ class JKLCLLAFHOC;
 namespace RPG::Client { class ChessRogueBoardCellBossSelectData; }
 namespace RPG::Client { class ChessRogueBoardCellDecayData; }
 
-#define CELFGAOOPIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD3490D0)
-#define CELFGAOOPIN_GET_BOSSSELECTDATA_OFFSET UNITYSDK_OFFSET(0xD3491B0)
-#define CELFGAOOPIN_GET_DECAYDATA_OFFSET UNITYSDK_OFFSET(0xD3491D0)
-#define CELFGAOOPIN_JPJECAOFHOP_OFFSET UNITYSDK_OFFSET(0xD3490E0)
-#define CELFGAOOPIN_SET_BOSSSELECTDATA_OFFSET UNITYSDK_OFFSET(0xD3491C0)
-#define CELFGAOOPIN_SET_DECAYDATA_OFFSET UNITYSDK_OFFSET(0xD3491E0)
+#define CELFGAOOPIN_CTOR_OFFSET UNITYSDK_OFFSET(0xDD4F930)
+#define CELFGAOOPIN_GET_BOSSSELECTDATA_OFFSET UNITYSDK_OFFSET(0xDD4FA10)
+#define CELFGAOOPIN_GET_DECAYDATA_OFFSET UNITYSDK_OFFSET(0xDD4FA30)
+#define CELFGAOOPIN_JPJECAOFHOP_OFFSET UNITYSDK_OFFSET(0xDD4F940)
+#define CELFGAOOPIN_SET_BOSSSELECTDATA_OFFSET UNITYSDK_OFFSET(0xDD4FA20)
+#define CELFGAOOPIN_SET_DECAYDATA_OFFSET UNITYSDK_OFFSET(0xDD4FA40)
 
-inline static constexpr unsigned int CELFGAOOPIN_TypeDefinitionIndex = 68866;
+inline static constexpr unsigned int CELFGAOOPIN_TypeDefinitionIndex = 70067;
 
 	class CELFGAOOPIN : public ::GNFLPMACOFA
 	{
 	public:
-		::RPG::Client::ChessRogueBoardCellDecayData* _DecayData_k__BackingField; // 0x10
-		::RPG::Client::ChessRogueBoardCellBossSelectData* _BossSelectData_k__BackingField; // 0x18
+		::RPG::Client::ChessRogueBoardCellBossSelectData* _BossSelectData_k__BackingField; // 0x10
+		::RPG::Client::ChessRogueBoardCellDecayData* _DecayData_k__BackingField; // 0x18
 		::System::Void _ctor(::JKLCLLAFHOC* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::JKLCLLAFHOC*))((::PBYTE)hIl2Cpp + CELFGAOOPIN_CTOR_OFFSET))(this, a1);

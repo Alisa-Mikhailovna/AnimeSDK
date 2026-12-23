@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EGDKKKLJCDG_CTOR_OFFSET UNITYSDK_OFFSET(0x152DD700)
+#define EGDKKKLJCDG_CTOR_OFFSET UNITYSDK_OFFSET(0x163025E0)
 
-inline static constexpr unsigned int EGDKKKLJCDG_TypeDefinitionIndex = 78384;
+inline static constexpr unsigned int EGDKKKLJCDG_TypeDefinitionIndex = 79629;
 
 	class EGDKKKLJCDG : public ::System::Object
 	{

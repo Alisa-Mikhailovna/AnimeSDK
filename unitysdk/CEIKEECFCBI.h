@@ -6,11 +6,11 @@ namespace ObservableCollections { template <typename T> class ObservableList_1; 
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define CEIKEECFCBI_CTOR_OFFSET UNITYSDK_OFFSET(0xD343420)
-#define CEIKEECFCBI_GET_ITEMS_OFFSET UNITYSDK_OFFSET(0xD343400)
-#define CEIKEECFCBI_SET_ITEMS_OFFSET UNITYSDK_OFFSET(0xD343410)
+#define CEIKEECFCBI_CTOR_OFFSET UNITYSDK_OFFSET(0xDD49BA0)
+#define CEIKEECFCBI_GET_ITEMS_OFFSET UNITYSDK_OFFSET(0xDD49B80)
+#define CEIKEECFCBI_SET_ITEMS_OFFSET UNITYSDK_OFFSET(0xDD49B90)
 
-inline static constexpr unsigned int CEIKEECFCBI_TypeDefinitionIndex = 75554;
+inline static constexpr unsigned int CEIKEECFCBI_TypeDefinitionIndex = 76788;
 
 	class CEIKEECFCBI : public ::System::Object
 	{

@@ -5,29 +5,29 @@ namespace RPG::Client { class GridFightEquipItemData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Predicate_1; }
 
-#define DAFMGENBEPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE9258B0)
-#define DAFMGENBEPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE9258F0)
-#define DAFMGENBEPG___C__UPDATEADDITEM_B__4_0_OFFSET UNITYSDK_OFFSET(0xE925900)
-#define DAFMGENBEPG___C__UPDATEADDITEM_B__4_1_OFFSET UNITYSDK_OFFSET(0xE925920)
+#define DAFMGENBEPG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF5ACB80)
+#define DAFMGENBEPG___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF5ACBC0)
+#define DAFMGENBEPG___C__UPDATEADDITEM_B__4_0_OFFSET UNITYSDK_OFFSET(0xF5ACBD0)
+#define DAFMGENBEPG___C__UPDATEADDITEM_B__4_1_OFFSET UNITYSDK_OFFSET(0xF5ACBF0)
 
-inline static constexpr unsigned int DAFMGENBEPG___c_TypeDefinitionIndex = 67182;
+inline static constexpr unsigned int DAFMGENBEPG___c_TypeDefinitionIndex = 68374;
 
 	class DAFMGENBEPG___c : public ::System::Object
 	{
 	public:
-		static ::System::Predicate_1<::RPG::Client::GridFightEquipItemData*>** StaticGet___9__4_0()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Predicate_1<::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x477A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D980);
 		}
 
 		static ::System::Predicate_1<::RPG::Client::GridFightEquipItemData*>** StaticGet___9__4_1()
 		{
-			return (::System::Predicate_1<::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x477A8);
+			return (::System::Predicate_1<::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D988);
 		}
 
-		static ::System::Object** StaticGet___9()
+		static ::System::Predicate_1<::RPG::Client::GridFightEquipItemData*>** StaticGet___9__4_0()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x477B0);
+			return (::System::Predicate_1<::RPG::Client::GridFightEquipItemData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D990);
 		}
 
 		static ::System::Void _cctor()

@@ -3,7 +3,7 @@
 
 namespace SRF::Service
 {
-	inline static constexpr unsigned int IAsyncService_TypeDefinitionIndex = 36338;
+	inline static constexpr unsigned int IAsyncService_TypeDefinitionIndex = 37096;
 
 	class IAsyncService
 	{

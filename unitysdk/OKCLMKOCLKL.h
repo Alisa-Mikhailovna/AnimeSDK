@@ -8,20 +8,20 @@ class PHEHGMEOKMB;
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OKCLMKOCLKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1D952310)
+#define OKCLMKOCLKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E795D60)
 
-inline static constexpr unsigned int OKCLMKOCLKL_TypeDefinitionIndex = 37331;
+inline static constexpr unsigned int OKCLMKOCLKL_TypeDefinitionIndex = 37991;
 
 	class OKCLMKOCLKL : public ::System::Object
 	{
 	public:
-		::IJFIHJJPHNA* GGKGFABFGFE; // 0x10
-		::System::Collections::Generic::Dictionary_2<::AKPPOAIOOHN, ::PHEHGMEOKMB*>* AGBOAMJIAFF; // 0x18
-		::KFPLECNMLNF* NCJDFFKKIMM; // 0x20
+		::KFPLECNMLNF* NCJDFFKKIMM; // 0x10
+		::System::Collections::Generic::Dictionary_2<::AKPPOAIOOHN, ::System::Single>* DAFKIIOJHKG; // 0x18
+		::System::Collections::Generic::List_1<::System::Int32>* LIEBHGLIACD; // 0x20
 		::System::Collections::Generic::List_1<::System::Int32>* NNHNFKAGIMK; // 0x28
-		::System::Collections::Generic::List_1<::System::Int32>* BOJCNPKDMFP; // 0x30
-		::System::Collections::Generic::List_1<::System::Int32>* LIEBHGLIACD; // 0x38
-		::System::Collections::Generic::Dictionary_2<::AKPPOAIOOHN, ::System::Single>* DAFKIIOJHKG; // 0x40
+		::System::Collections::Generic::Dictionary_2<::AKPPOAIOOHN, ::PHEHGMEOKMB*>* AGBOAMJIAFF; // 0x30
+		::System::Collections::Generic::List_1<::System::Int32>* BOJCNPKDMFP; // 0x38
+		::IJFIHJJPHNA* GGKGFABFGFE; // 0x40
 		::System::Boolean BCCAGMKHPOI; // 0x48
 		::System::Void _ctor()
 		{

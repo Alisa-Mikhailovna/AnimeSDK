@@ -7,18 +7,18 @@ namespace RPG::Client { class EquipmentItemData; }
 namespace RPG::GameCore { class ItemConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ADDNEWLIGHTCONEINFO_CREATEADDNEWLIGHTCONEINFO_OFFSET UNITYSDK_OFFSET(0xCF241B0)
-#define RPG_CLIENT_ADDNEWLIGHTCONEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xCF245E0)
+#define RPG_CLIENT_ADDNEWLIGHTCONEINFO_CREATEADDNEWLIGHTCONEINFO_OFFSET UNITYSDK_OFFSET(0xD8140E0)
+#define RPG_CLIENT_ADDNEWLIGHTCONEINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xD814540)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AddNewLightConeInfo_TypeDefinitionIndex = 67596;
+	inline static constexpr unsigned int AddNewLightConeInfo_TypeDefinitionIndex = 68788;
 
 	class AddNewLightConeInfo : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::List_1<::RPG::GameCore::ItemConfig*>* AdditionalItemList; // 0x10
-		::RPG::Client::EquipmentItemData* NewLightConeData; // 0x18
+		::RPG::Client::EquipmentItemData* NewLightConeData; // 0x10
+		::System::Collections::Generic::List_1<::RPG::GameCore::ItemConfig*>* AdditionalItemList; // 0x18
 		::System::Collections::Generic::List_1<::RPG::GameCore::ItemConfig*>* ConvertItemList; // 0x20
 		::System::Boolean IsNew; // 0x28
 		::System::Void _ctor()

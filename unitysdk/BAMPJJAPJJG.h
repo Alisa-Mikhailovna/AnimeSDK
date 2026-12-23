@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define BAMPJJAPJJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DA31670)
+#define BAMPJJAPJJG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E87D440)
 
-inline static constexpr unsigned int BAMPJJAPJJG_TypeDefinitionIndex = 44847;
+inline static constexpr unsigned int BAMPJJAPJJG_TypeDefinitionIndex = 45544;
 
 	class BAMPJJAPJJG : public ::System::Object
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Timeline
 {
-	inline static constexpr unsigned int ManaVideoMixerBehaviour_MovieMixerState_TypeDefinitionIndex = 75467;
+	inline static constexpr unsigned int ManaVideoMixerBehaviour_MovieMixerState_TypeDefinitionIndex = 76701;
 
 	enum class ManaVideoMixerBehaviour_MovieMixerState : ::System::Int32
 	{

@@ -1,11 +1,11 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define XLUA_CAST_SBYTE_CTOR_OFFSET UNITYSDK_OFFSET(0x15B75DD0)
+#define XLUA_CAST_SBYTE_CTOR_OFFSET UNITYSDK_OFFSET(0x16570E90)
 
 namespace XLua::Cast
 {
-	inline static constexpr unsigned int SByte_TypeDefinitionIndex = 51344;
+	inline static constexpr unsigned int SByte_TypeDefinitionIndex = 52423;
 
 	class SByte
 	{

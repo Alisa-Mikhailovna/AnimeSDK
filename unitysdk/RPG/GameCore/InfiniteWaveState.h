@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InfiniteWaveState_TypeDefinitionIndex = 58818;
+	inline static constexpr unsigned int InfiniteWaveState_TypeDefinitionIndex = 59949;
 
 	enum class InfiniteWaveState : ::System::Int32
 	{

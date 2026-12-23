@@ -6,19 +6,19 @@
 class FCOEMCEDLNL;
 class PKHEJCHNMGI;
 
-#define PKHEJCHNMGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E506BF0)
-#define PKHEJCHNMGI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E506870)
+#define PKHEJCHNMGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3A0650)
+#define PKHEJCHNMGI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F3A02D0)
 
-inline static constexpr unsigned int PKHEJCHNMGI_TypeDefinitionIndex = 11627;
+inline static constexpr unsigned int PKHEJCHNMGI_TypeDefinitionIndex = 11990;
 
 	class PKHEJCHNMGI : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID BGNGIBBEGMB; // 0x10
-		::System::UInt32 GMCBNNKJAGJ; // 0x20
-		::RPG::GameCore::FateRinCaseBoardTeamType JCDIEKGKCPP; // 0x24
+		::RPG::Client::TextID IGKPNJCFCPN; // 0x10
+		::RPG::GameCore::FateRinCaseBoardTeamType JCDIEKGKCPP; // 0x20
+		::System::UInt32 GMCBNNKJAGJ; // 0x24
 		::RPG::Client::TextID NMAHGFAPENI; // 0x28
-		::RPG::Client::TextID IGKPNJCFCPN; // 0x38
+		::RPG::Client::TextID BGNGIBBEGMB; // 0x38
 		::RPG::Client::TextID KONCALJBIOB; // 0x48
 		::System::Void _ctor()
 		{

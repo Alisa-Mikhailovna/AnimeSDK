@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ConvincePanelActive; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MPGMHILAEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xC2FCB70)
-#define MPGMHILAEHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2FCBA0)
+#define MPGMHILAEHM_CTOR_OFFSET UNITYSDK_OFFSET(0xCA9B070)
+#define MPGMHILAEHM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA9B0A0)
 
-inline static constexpr unsigned int MPGMHILAEHM_TypeDefinitionIndex = 53854;
+inline static constexpr unsigned int MPGMHILAEHM_TypeDefinitionIndex = 54982;
 
 	class MPGMHILAEHM
 	{

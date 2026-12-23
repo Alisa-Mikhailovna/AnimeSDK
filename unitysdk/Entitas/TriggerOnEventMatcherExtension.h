@@ -4,7 +4,7 @@
 
 namespace Entitas
 {
-	inline static constexpr unsigned int TriggerOnEventMatcherExtension_TypeDefinitionIndex = 9993;
+	inline static constexpr unsigned int TriggerOnEventMatcherExtension_TypeDefinitionIndex = 10122;
 
 	class TriggerOnEventMatcherExtension : public ::System::Object
 	{

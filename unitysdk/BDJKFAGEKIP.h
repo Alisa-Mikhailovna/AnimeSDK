@@ -6,10 +6,10 @@ namespace RPG::Client { class GridFightConsumableInfo_GridFightConsumableItemUse
 namespace RPG::Client { class GridFightConsumableItemData; }
 namespace System { class String; }
 
-#define BDJKFAGEKIP_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0x170C4310)
-#define BDJKFAGEKIP_CTOR_OFFSET UNITYSDK_OFFSET(0x170C4650)
+#define BDJKFAGEKIP_ALEBBJAFIOG_OFFSET UNITYSDK_OFFSET(0xBB2FB00)
+#define BDJKFAGEKIP_CTOR_OFFSET UNITYSDK_OFFSET(0xBB2FE40)
 
-inline static constexpr unsigned int BDJKFAGEKIP_TypeDefinitionIndex = 66486;
+inline static constexpr unsigned int BDJKFAGEKIP_TypeDefinitionIndex = 67678;
 
 	class BDJKFAGEKIP : public ::System::Object
 	{

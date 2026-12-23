@@ -6,17 +6,17 @@ class IFNMPBPNBIF;
 class LADCEAIPJIO;
 namespace RPG::GameCore { class DiceCombatTaskConfig_MarkSkillDice; }
 
-#define IKJCJEMKCLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D85F1E0)
-#define IKJCJEMKCLA_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1D85F290)
+#define IKJCJEMKCLA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6A2540)
+#define IKJCJEMKCLA_MLKLPMJEHPF_OFFSET UNITYSDK_OFFSET(0x1E6A25F0)
 
-inline static constexpr unsigned int IKJCJEMKCLA_TypeDefinitionIndex = 37221;
+inline static constexpr unsigned int IKJCJEMKCLA_TypeDefinitionIndex = 37881;
 
 	class IKJCJEMKCLA : public ::AJBKGPOEBFG
 	{
 	public:
-		::RPG::GameCore::DiceCombatTaskConfig_MarkSkillDice* IGHAHBNLIJA; // 0x18
+		::IFNMPBPNBIF* LMDHPABCOAB; // 0x18
 		::LADCEAIPJIO* EEFMDEHLLFI; // 0x20
-		::IFNMPBPNBIF* LMDHPABCOAB; // 0x28
+		::RPG::GameCore::DiceCombatTaskConfig_MarkSkillDice* IGHAHBNLIJA; // 0x28
 		::System::Void _ctor(::RPG::GameCore::DiceCombatTaskConfig_MarkSkillDice* a1, ::EGDGOMKKEJI* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::DiceCombatTaskConfig_MarkSkillDice*, ::EGDGOMKKEJI*))((::PBYTE)hIl2Cpp + IKJCJEMKCLA_CTOR_OFFSET))(this, a1, a2);

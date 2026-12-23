@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace System { class String; }
 
-#define EMBREEDEBUGTOOL_RAYDEBUGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xB57E180)
-#define EMBREEDEBUGTOOL_RAYDEBUGINFO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB57F000)
+#define EMBREEDEBUGTOOL_RAYDEBUGINFO_CTOR_OFFSET UNITYSDK_OFFSET(0xB8B51E0)
+#define EMBREEDEBUGTOOL_RAYDEBUGINFO_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB8B6060)
 
-inline static constexpr unsigned int EmbreeDebugTool_RayDebugInfo_TypeDefinitionIndex = 46947;
+inline static constexpr unsigned int EmbreeDebugTool_RayDebugInfo_TypeDefinitionIndex = 47775;
 
 	class EmbreeDebugTool_RayDebugInfo : public ::System::Object
 	{

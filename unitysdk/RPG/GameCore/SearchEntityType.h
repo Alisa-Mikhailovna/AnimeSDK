@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SearchEntityType_TypeDefinitionIndex = 25270;
+	inline static constexpr unsigned int SearchEntityType_TypeDefinitionIndex = 25927;
 
 	enum class SearchEntityType : ::System::Int32
 	{

@@ -5,16 +5,16 @@
 #include "unitysdk/System/ValueTuple_2.h"
 class HNGIHOODNMB;
 
-#define HNGIHOODNMB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x16D34880)
-#define HNGIHOODNMB_CTOR_OFFSET UNITYSDK_OFFSET(0x16D34870)
+#define HNGIHOODNMB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x17873590)
+#define HNGIHOODNMB_CTOR_OFFSET UNITYSDK_OFFSET(0x17873580)
 
-inline static constexpr unsigned int HNGIHOODNMB_TypeDefinitionIndex = 71284;
+inline static constexpr unsigned int HNGIHOODNMB_TypeDefinitionIndex = 72490;
 
 	class HNGIHOODNMB : public ::System::Object
 	{
 	public:
-		::JOGBIBJLPJB GCHIGPEHCAL; // 0x10
-		::JOGBIBJLPJB GAKAHECPNDF; // 0x18
+		::JOGBIBJLPJB GAKAHECPNDF; // 0x10
+		::JOGBIBJLPJB GCHIGPEHCAL; // 0x18
 		::System::Void _ctor(::JOGBIBJLPJB a1, ::JOGBIBJLPJB a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::JOGBIBJLPJB, ::JOGBIBJLPJB))((::PBYTE)hIl2Cpp + HNGIHOODNMB_CTOR_OFFSET))(this, a1, a2);

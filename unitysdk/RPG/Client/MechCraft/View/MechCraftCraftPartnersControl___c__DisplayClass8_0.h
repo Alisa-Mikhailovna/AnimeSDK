@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 class DBHGOLFACFL;
 
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPARTNERSCONTROL___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE0794B0)
-#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPARTNERSCONTROL___C__DISPLAYCLASS8_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xE079580)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPARTNERSCONTROL___C__DISPLAYCLASS8_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEA3A610)
+#define RPG_CLIENT_MECHCRAFT_VIEW_MECHCRAFTCRAFTPARTNERSCONTROL___C__DISPLAYCLASS8_0___REFRESH_B__0_OFFSET UNITYSDK_OFFSET(0xEA3A6E0)
 
 namespace RPG::Client::MechCraft::View
 {
-	inline static constexpr unsigned int MechCraftCraftPartnersControl___c__DisplayClass8_0_TypeDefinitionIndex = 82686;
+	inline static constexpr unsigned int MechCraftCraftPartnersControl___c__DisplayClass8_0_TypeDefinitionIndex = 84596;
 
 	class MechCraftCraftPartnersControl___c__DisplayClass8_0 : public ::System::Object
 	{

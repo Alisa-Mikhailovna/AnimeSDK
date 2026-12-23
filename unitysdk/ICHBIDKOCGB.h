@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define ICHBIDKOCGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1DCCBFA0)
+#define ICHBIDKOCGB_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3E5F0)
 
-inline static constexpr unsigned int ICHBIDKOCGB_TypeDefinitionIndex = 44707;
+inline static constexpr unsigned int ICHBIDKOCGB_TypeDefinitionIndex = 45404;
 
 	class ICHBIDKOCGB : public ::System::Object
 	{

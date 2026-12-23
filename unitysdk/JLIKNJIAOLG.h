@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class SetDynamicValueByTargetToTeamCenterDistance; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define JLIKNJIAOLG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA76ED0)
-#define JLIKNJIAOLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA76FB0)
+#define JLIKNJIAOLG_CTOR_OFFSET UNITYSDK_OFFSET(0xC1650D0)
+#define JLIKNJIAOLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC1651B0)
 
-inline static constexpr unsigned int JLIKNJIAOLG_TypeDefinitionIndex = 56661;
+inline static constexpr unsigned int JLIKNJIAOLG_TypeDefinitionIndex = 57790;
 
 	class JLIKNJIAOLG
 	{

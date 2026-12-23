@@ -6,35 +6,35 @@ class IOIIFAENPNH;
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define FAOGNFIIOBL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1659D510)
-#define FAOGNFIIOBL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1659D540)
-#define FAOGNFIIOBL___C___TRYADDSHOWDATA_B__10_0_OFFSET UNITYSDK_OFFSET(0x1659D590)
-#define FAOGNFIIOBL___C___UPDATEENTITYMODIFIERLIST_B__6_0_OFFSET UNITYSDK_OFFSET(0x1659D550)
-#define FAOGNFIIOBL___C___UPDATEENTITYMODIFIERLIST_B__6_1_OFFSET UNITYSDK_OFFSET(0x1659D570)
+#define FAOGNFIIOBL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x17078050)
+#define FAOGNFIIOBL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x17078080)
+#define FAOGNFIIOBL___C___TRYADDSHOWDATA_B__10_0_OFFSET UNITYSDK_OFFSET(0x170780D0)
+#define FAOGNFIIOBL___C___UPDATEENTITYMODIFIERLIST_B__6_0_OFFSET UNITYSDK_OFFSET(0x17078090)
+#define FAOGNFIIOBL___C___UPDATEENTITYMODIFIERLIST_B__6_1_OFFSET UNITYSDK_OFFSET(0x170780B0)
 
-inline static constexpr unsigned int FAOGNFIIOBL___c_TypeDefinitionIndex = 74107;
+inline static constexpr unsigned int FAOGNFIIOBL___c_TypeDefinitionIndex = 75318;
 
 	class FAOGNFIIOBL___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::EANJILGOKBE*>** StaticGet___9__6_0()
+		static ::System::Comparison_1<::IOIIFAENPNH*>** StaticGet___9__10_0()
 		{
-			return (::System::Comparison_1<::EANJILGOKBE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41880);
+			return (::System::Comparison_1<::IOIIFAENPNH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BD30);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41888);
-		}
-
-		static ::System::Comparison_1<::IOIIFAENPNH*>** StaticGet___9__10_0()
-		{
-			return (::System::Comparison_1<::IOIIFAENPNH*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41890);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BD38);
 		}
 
 		static ::System::Comparison_1<::EANJILGOKBE*>** StaticGet___9__6_1()
 		{
-			return (::System::Comparison_1<::EANJILGOKBE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41898);
+			return (::System::Comparison_1<::EANJILGOKBE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BD40);
+		}
+
+		static ::System::Comparison_1<::EANJILGOKBE*>** StaticGet___9__6_0()
+		{
+			return (::System::Comparison_1<::EANJILGOKBE*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BD48);
 		}
 
 		static ::System::Void _cctor()

@@ -11,62 +11,62 @@ namespace RPG::GameCore { class EntityPosAdaptionConfig; }
 namespace UnityEngine { class Collider; }
 namespace UnityEngine::AI { class NavMeshPath; }
 
-#define NIEODPBBFCO_ADBPJCAGPPC_OFFSET UNITYSDK_OFFSET(0xC4C6810)
-#define NIEODPBBFCO_ANFELDIEJKH_OFFSET UNITYSDK_OFFSET(0xC4CACF0)
-#define NIEODPBBFCO_CCTOR_OFFSET UNITYSDK_OFFSET(0xC4CBF20)
-#define NIEODPBBFCO_CNKCEHKIMLN_OFFSET UNITYSDK_OFFSET(0xC4C75E0)
-#define NIEODPBBFCO_DBJMLDDHBBH_OFFSET UNITYSDK_OFFSET(0xC4C98A0)
-#define NIEODPBBFCO_DJHAMGOIFEM_OFFSET UNITYSDK_OFFSET(0xC4C6700)
-#define NIEODPBBFCO_EKJADDMNIFK_OFFSET UNITYSDK_OFFSET(0xC4C58F0)
-#define NIEODPBBFCO_FFFMLOOKNOC_OFFSET UNITYSDK_OFFSET(0xC4CB880)
-#define NIEODPBBFCO_FKBLDMIADMM_OFFSET UNITYSDK_OFFSET(0xC4CABA0)
-#define NIEODPBBFCO_FLHODNMCDMM_OFFSET UNITYSDK_OFFSET(0xC4C8140)
-#define NIEODPBBFCO_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xC4C7590)
-#define NIEODPBBFCO_LBEFFDLKNLC_OFFSET UNITYSDK_OFFSET(0xC4CB6F0)
-#define NIEODPBBFCO_LDILIGLIGMI_OFFSET UNITYSDK_OFFSET(0xC4C7240)
-#define NIEODPBBFCO_LHJODLJJIGK_OFFSET UNITYSDK_OFFSET(0xC4C9BF0)
-#define NIEODPBBFCO_LIJOIBFBDJK_OFFSET UNITYSDK_OFFSET(0xC4CA080)
-#define NIEODPBBFCO_MPONJNGHCIO_OFFSET UNITYSDK_OFFSET(0xC4CBE10)
-#define NIEODPBBFCO_PLJKBJPECBN_OFFSET UNITYSDK_OFFSET(0xC4C9130)
+#define NIEODPBBFCO_ADBPJCAGPPC_OFFSET UNITYSDK_OFFSET(0xCC71AE0)
+#define NIEODPBBFCO_ANFELDIEJKH_OFFSET UNITYSDK_OFFSET(0xCC75FC0)
+#define NIEODPBBFCO_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC771F0)
+#define NIEODPBBFCO_CNKCEHKIMLN_OFFSET UNITYSDK_OFFSET(0xCC728B0)
+#define NIEODPBBFCO_DBJMLDDHBBH_OFFSET UNITYSDK_OFFSET(0xCC74B70)
+#define NIEODPBBFCO_DJHAMGOIFEM_OFFSET UNITYSDK_OFFSET(0xCC719D0)
+#define NIEODPBBFCO_EKJADDMNIFK_OFFSET UNITYSDK_OFFSET(0xCC70BC0)
+#define NIEODPBBFCO_FFFMLOOKNOC_OFFSET UNITYSDK_OFFSET(0xCC76B50)
+#define NIEODPBBFCO_FKBLDMIADMM_OFFSET UNITYSDK_OFFSET(0xCC75E70)
+#define NIEODPBBFCO_FLHODNMCDMM_OFFSET UNITYSDK_OFFSET(0xCC73410)
+#define NIEODPBBFCO_JJNFOPNOPBF_OFFSET UNITYSDK_OFFSET(0xCC72860)
+#define NIEODPBBFCO_LBEFFDLKNLC_OFFSET UNITYSDK_OFFSET(0xCC769C0)
+#define NIEODPBBFCO_LDILIGLIGMI_OFFSET UNITYSDK_OFFSET(0xCC72510)
+#define NIEODPBBFCO_LHJODLJJIGK_OFFSET UNITYSDK_OFFSET(0xCC74EC0)
+#define NIEODPBBFCO_LIJOIBFBDJK_OFFSET UNITYSDK_OFFSET(0xCC75350)
+#define NIEODPBBFCO_MPONJNGHCIO_OFFSET UNITYSDK_OFFSET(0xCC770E0)
+#define NIEODPBBFCO_PLJKBJPECBN_OFFSET UNITYSDK_OFFSET(0xCC74400)
 
-inline static constexpr unsigned int NIEODPBBFCO_TypeDefinitionIndex = 59040;
+inline static constexpr unsigned int NIEODPBBFCO_TypeDefinitionIndex = 60172;
 
 	class NIEODPBBFCO : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::UnityEngine::Quaternion>** StaticGet_IEDBDPKEGHA()
-		{
-			return (::Il2CppArray<::UnityEngine::Quaternion>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x38A80);
-		}
-
 		static ::Il2CppArray<::UnityEngine::Collider*>** StaticGet_HGEJCFJANNM()
 		{
-			return (::Il2CppArray<::UnityEngine::Collider*>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x38A88);
+			return (::Il2CppArray<::UnityEngine::Collider*>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x36060);
+		}
+
+		static ::Il2CppArray<::UnityEngine::Quaternion>** StaticGet_IEDBDPKEGHA()
+		{
+			return (::Il2CppArray<::UnityEngine::Quaternion>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x36068);
 		}
 
 		static ::UnityEngine::AI::NavMeshPath** StaticGet_KLHJCLLFKEI()
 		{
-			return (::UnityEngine::AI::NavMeshPath**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x38A90);
+			return (::UnityEngine::AI::NavMeshPath**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x36070);
 		}
 
 		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_NKODDEFFCBB()
 		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x38A98);
-		}
-
-		static ::RPG::GameCore::EntityPosAdaptionConfig** StaticGet_OKGHMKEOPNB()
-		{
-			return (::RPG::GameCore::EntityPosAdaptionConfig**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x38AA0);
+			return (::Il2CppArray<::UnityEngine::Vector3>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x36078);
 		}
 
 		static ::Il2CppArray<::UnityEngine::Vector3>** StaticGet_NBOJGJECNMK()
 		{
-			return (::Il2CppArray<::UnityEngine::Vector3>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x38AA8);
+			return (::Il2CppArray<::UnityEngine::Vector3>**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x36080);
+		}
+
+		static ::RPG::GameCore::EntityPosAdaptionConfig** StaticGet_OKGHMKEOPNB()
+		{
+			return (::RPG::GameCore::EntityPosAdaptionConfig**)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0x36088);
 		}
 
 		static ::System::Int32* StaticGet_LICKEEGLHKH()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0xC4F0);
+			return (::System::Int32*)UnitySDK::FromName("", "NIEODPBBFCO")->GetStaticField(0xCC70);
 		}
 
 		// static const ::System::Object DAHJLBFAANH; // 0x0

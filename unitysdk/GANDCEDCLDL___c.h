@@ -4,18 +4,18 @@
 class GANDCEDCLDL;
 namespace System { class Object; }
 
-#define GANDCEDCLDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F710A60)
-#define GANDCEDCLDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F710A90)
-#define GANDCEDCLDL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1F710AA0)
+#define GANDCEDCLDL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x205E2540)
+#define GANDCEDCLDL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x205E2570)
+#define GANDCEDCLDL___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x205E2580)
 
-inline static constexpr unsigned int GANDCEDCLDL___c_TypeDefinitionIndex = 25957;
+inline static constexpr unsigned int GANDCEDCLDL___c_TypeDefinitionIndex = 26615;
 
 	class GANDCEDCLDL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x54DB0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x61400);
 		}
 
 		static ::System::Void _cctor()

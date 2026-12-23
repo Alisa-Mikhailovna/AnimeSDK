@@ -15,59 +15,59 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_BINDACTION_OFFSET UNITYSDK_OFFSET(0xE7CE410)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_CCTOR_OFFSET UNITYSDK_OFFSET(0xE7CED30)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xE7CD9B0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE7CDAE0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_GETOPERATECOUNT_OFFSET UNITYSDK_OFFSET(0xE7CE3C0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xE7CD8F0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_HIDEOPTIONS_OFFSET UNITYSDK_OFFSET(0xE7CE0F0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0xE7CDC10)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_PINBALLDEBUG_GETSELECTABLEITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xE7CE750)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_PINBALLDEBUG_SELECTPLATEBYINDEX_OFFSET UNITYSDK_OFFSET(0xE7CE8C0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SETPLAYERCURSORPOS_OFFSET UNITYSDK_OFFSET(0xE7CE5B0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SETPOPUPMENU_OFFSET UNITYSDK_OFFSET(0xE7CDA70)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SETUPPOPUPMENUOPTIONS_OFFSET UNITYSDK_OFFSET(0xE7CE180)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xE7CD950)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SHOWOPTIONS_OFFSET UNITYSDK_OFFSET(0xE7CDE30)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SHOWPAGE_OFFSET UNITYSDK_OFFSET(0xE7CDC90)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY__ONCLICKLAUNCH_OFFSET UNITYSDK_OFFSET(0xE7CECC0)
-#define RPG_CLIENT_PROP_PINBALLPAGEPROXY__ONHIDE_OFFSET UNITYSDK_OFFSET(0xE7CEB00)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_BINDACTION_OFFSET UNITYSDK_OFFSET(0xF183AB0)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_CCTOR_OFFSET UNITYSDK_OFFSET(0xF184350)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_CTOR_OFFSET UNITYSDK_OFFSET(0xF183050)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF183180)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_GETOPERATECOUNT_OFFSET UNITYSDK_OFFSET(0xF183A60)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_GET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xF182F90)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_HIDEOPTIONS_OFFSET UNITYSDK_OFFSET(0xF183790)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_INIT_OFFSET UNITYSDK_OFFSET(0xF1832A0)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_PINBALLDEBUG_GETSELECTABLEITEMCOUNT_OFFSET UNITYSDK_OFFSET(0xF183D70)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_PINBALLDEBUG_SELECTPLATEBYINDEX_OFFSET UNITYSDK_OFFSET(0xF183EE0)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SETPLAYERCURSORPOS_OFFSET UNITYSDK_OFFSET(0xF183C50)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SETPOPUPMENU_OFFSET UNITYSDK_OFFSET(0xF183110)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SETUPPOPUPMENUOPTIONS_OFFSET UNITYSDK_OFFSET(0xF183820)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SET_INSTANCE_OFFSET UNITYSDK_OFFSET(0xF182FF0)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SHOWOPTIONS_OFFSET UNITYSDK_OFFSET(0xF1834C0)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY_SHOWPAGE_OFFSET UNITYSDK_OFFSET(0xF183320)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY__ONCLICKLAUNCH_OFFSET UNITYSDK_OFFSET(0xF1842E0)
+#define RPG_CLIENT_PROP_PINBALLPAGEPROXY__ONHIDE_OFFSET UNITYSDK_OFFSET(0xF184120)
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int PinballPageProxy_TypeDefinitionIndex = 81500;
+	inline static constexpr unsigned int PinballPageProxy_TypeDefinitionIndex = 83405;
 
 	class PinballPageProxy : public ::System::Object
 	{
 	public:
-		::RPG::Client::Prop::PinballPuzzleBoard* _OwnerBoard; // 0x10
-		::UnityEngine::Transform* PlayerCursorAttachTransform; // 0x18
-		::System::Collections::Generic::List_1<::System::Object*>* _Options; // 0x20
-		::System::Action* _ExitCallback; // 0x28
-		::System::Action* _LaunchCallback; // 0x30
-		::RPG::Client::PopupMenuProxy* _PopupMenu; // 0x38
-		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* _BtnToOption; // 0x40
+		::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::Object*>* _BtnToOption; // 0x10
+		::RPG::Client::Prop::PinballPuzzleBoard* _OwnerBoard; // 0x18
+		::System::Action* _ExitCallback; // 0x20
+		::System::Action* _LaunchCallback; // 0x28
+		::UnityEngine::Transform* PlayerCursorAttachTransform; // 0x30
+		::System::Collections::Generic::List_1<::System::Object*>* _Options; // 0x38
+		::RPG::Client::PopupMenuProxy* _PopupMenu; // 0x40
 		::System::Action* _OnLoadCallback; // 0x48
 		::RPG::Client::Prop::PinballPageProxy_PinballPageHintState PageHintState; // 0x50
 		static ::RPG::Client::Prop::PinballPageProxy** StaticGet__Instance_k__BackingField()
 		{
-			return (::RPG::Client::Prop::PinballPageProxy**)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x5BB20);
+			return (::RPG::Client::Prop::PinballPageProxy**)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x577B0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::Client::TextID>** StaticGet__BtnTextIDs()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::Client::TextID>**)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x5BB28);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::RPG::Client::TextID>**)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x577B8);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::String*>** StaticGet__BtnAssetPath()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x5BB30);
+			return (::System::Collections::Generic::Dictionary_2<::System::Object*, ::System::String*>**)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x577C0);
 		}
 
 		static ::System::Int32* StaticGet__UniqueID()
 		{
-			return (::System::Int32*)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x13910);
+			return (::System::Int32*)UnitySDK::FromName("RPG.Client.Prop", "PinballPageProxy")->GetStaticField(0x12DA0);
 		}
 
 		::System::Void _ctor()

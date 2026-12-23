@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int ONLMADIIKIA_SpreadPosition_TypeDefinitionIndex = 74491;
+inline static constexpr unsigned int ONLMADIIKIA_SpreadPosition_TypeDefinitionIndex = 75702;
 
 	enum class ONLMADIIKIA_SpreadPosition : ::System::Int32
 	{

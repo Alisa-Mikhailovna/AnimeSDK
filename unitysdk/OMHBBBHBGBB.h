@@ -7,18 +7,18 @@ class CFPAENNGMMO;
 class MNBNFBAMKKI;
 namespace RPG::GameCore { class TaskContext; }
 
-#define OMHBBBHBGBB_CTOR_OFFSET UNITYSDK_OFFSET(0xC828EC0)
-#define OMHBBBHBGBB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC828FA0)
-#define OMHBBBHBGBB_IOONKCMPADG_OFFSET UNITYSDK_OFFSET(0xC829320)
-#define OMHBBBHBGBB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC828FE0)
+#define OMHBBBHBGBB_CTOR_OFFSET UNITYSDK_OFFSET(0xD02B2A0)
+#define OMHBBBHBGBB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD02B380)
+#define OMHBBBHBGBB_IOONKCMPADG_OFFSET UNITYSDK_OFFSET(0xD02B700)
+#define OMHBBBHBGBB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD02B3C0)
 
-inline static constexpr unsigned int OMHBBBHBGBB_TypeDefinitionIndex = 55067;
+inline static constexpr unsigned int OMHBBBHBGBB_TypeDefinitionIndex = 56196;
 
 	class OMHBBBHBGBB
 	{
 	public:
-		::RPG::GameCore::ArrayPoolWrapper_1<::MNBNFBAMKKI*> NMJKNKGGBOD; // 0x28
-		::RPG::GameCore::StringHash DIJHOMCLPEG; // 0x2C
+		::RPG::GameCore::StringHash DIJHOMCLPEG; // 0x28
+		::RPG::GameCore::ArrayPoolWrapper_1<::MNBNFBAMKKI*> NMJKNKGGBOD; // 0x2C
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::CFPAENNGMMO* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::CFPAENNGMMO*))((::PBYTE)hIl2Cpp + OMHBBBHBGBB_CTOR_OFFSET))(this, a1, a2);

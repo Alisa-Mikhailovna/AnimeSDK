@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HOUDINIENGINEUNITY_HEU_VOLUMELAYERPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB23B40)
+#define HOUDINIENGINEUNITY_HEU_VOLUMELAYERPRESET_CTOR_OFFSET UNITYSDK_OFFSET(0x1D93F480)
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_VolumeLayerPreset_TypeDefinitionIndex = 41344;
+	inline static constexpr unsigned int HEU_VolumeLayerPreset_TypeDefinitionIndex = 42002;
 
 	class HEU_VolumeLayerPreset : public ::System::Object
 	{

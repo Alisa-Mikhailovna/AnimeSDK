@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int UniformType_TypeDefinitionIndex = 38683;
+	inline static constexpr unsigned int UniformType_TypeDefinitionIndex = 39343;
 
 	enum class UniformType : ::System::Byte
 	{

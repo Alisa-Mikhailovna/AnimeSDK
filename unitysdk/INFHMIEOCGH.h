@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetEffectAnimatorSyncWithTimeLine; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define INFHMIEOCGH_CTOR_OFFSET UNITYSDK_OFFSET(0xB81D5F0)
-#define INFHMIEOCGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB81D620)
+#define INFHMIEOCGH_CTOR_OFFSET UNITYSDK_OFFSET(0xBEA62A0)
+#define INFHMIEOCGH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBEA62D0)
 
-inline static constexpr unsigned int INFHMIEOCGH_TypeDefinitionIndex = 56677;
+inline static constexpr unsigned int INFHMIEOCGH_TypeDefinitionIndex = 57806;
 
 	class INFHMIEOCGH
 	{

@@ -11,48 +11,48 @@ namespace System::Collections::Concurrent { template <typename T1, typename T2> 
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 namespace System::Collections::Generic { template <typename T> class IList_1; }
 
-#define DJOCKCIFPGI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1DEFF710)
-#define DJOCKCIFPGI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DEFFC90)
-#define DJOCKCIFPGI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1DEFF880)
-#define DJOCKCIFPGI_ENCPFJNBFCF_OFFSET UNITYSDK_OFFSET(0x1DEFF4B0)
-#define DJOCKCIFPGI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1DEFEF60)
-#define DJOCKCIFPGI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1DEFF1F0)
-#define DJOCKCIFPGI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1DEFF920)
-#define DJOCKCIFPGI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1DEFF970)
-#define DJOCKCIFPGI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1DEFF750)
-#define DJOCKCIFPGI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1DEFF190)
-#define DJOCKCIFPGI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1DEFF360)
-#define DJOCKCIFPGI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1DEFF7E0)
-#define DJOCKCIFPGI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1DEFEEE0)
+#define DJOCKCIFPGI_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1ED78C60)
+#define DJOCKCIFPGI_CCTOR_OFFSET UNITYSDK_OFFSET(0x1ED791E0)
+#define DJOCKCIFPGI_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1ED78DD0)
+#define DJOCKCIFPGI_ENCPFJNBFCF_OFFSET UNITYSDK_OFFSET(0x1ED78A00)
+#define DJOCKCIFPGI_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1ED784B0)
+#define DJOCKCIFPGI_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1ED78740)
+#define DJOCKCIFPGI_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1ED78E70)
+#define DJOCKCIFPGI_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1ED78EC0)
+#define DJOCKCIFPGI_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1ED78CA0)
+#define DJOCKCIFPGI_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1ED786E0)
+#define DJOCKCIFPGI_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1ED788B0)
+#define DJOCKCIFPGI_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1ED78D30)
+#define DJOCKCIFPGI_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1ED78430)
 
-inline static constexpr unsigned int DJOCKCIFPGI_TypeDefinitionIndex = 13693;
+inline static constexpr unsigned int DJOCKCIFPGI_TypeDefinitionIndex = 14059;
 
 	class DJOCKCIFPGI : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x3C7E0);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x522B0);
 		}
 
 		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonTraitRow*>** StaticGet_EHNHPCGDOIO()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonTraitRow*>**)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x3C7E8);
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::GridFightSeasonTraitRow*>**)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x522B8);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x3C7F0);
-		}
-
-		static ::System::Byte* StaticGet_GDMLAIBCKIP()
-		{
-			return (::System::Byte*)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0xD5E0);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x522C0);
 		}
 
 		static ::System::Boolean* StaticGet_AHBLLGCADBB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0xD5E1);
+			return (::System::Boolean*)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x125E0);
+		}
+
+		static ::System::Byte* StaticGet_GDMLAIBCKIP()
+		{
+			return (::System::Byte*)UnitySDK::FromName("", "DJOCKCIFPGI")->GetStaticField(0x125E1);
 		}
 
 		static ::System::Void _cctor()

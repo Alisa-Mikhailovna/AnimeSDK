@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace RPG::GameCore { class GameEntity; }
 
-#define HPHLJOEKAOE_CTOR_OFFSET UNITYSDK_OFFSET(0x16D6CFB0)
-#define HPHLJOEKAOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x16D6CF60)
+#define HPHLJOEKAOE_CTOR_OFFSET UNITYSDK_OFFSET(0x178AF220)
+#define HPHLJOEKAOE_DISPOSE_OFFSET UNITYSDK_OFFSET(0x178AF1D0)
 
-inline static constexpr unsigned int HPHLJOEKAOE_TypeDefinitionIndex = 58566;
+inline static constexpr unsigned int HPHLJOEKAOE_TypeDefinitionIndex = 59697;
 
 	class HPHLJOEKAOE : public ::System::Object
 	{

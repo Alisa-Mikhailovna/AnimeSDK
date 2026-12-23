@@ -10,13 +10,13 @@ namespace RPG::GameCore { class FiveDimPortalTarget; }
 namespace RPG::GameCore { class FiveDimTriggerShape; }
 namespace RPG::GameCore { class LittleGameEvent; }
 
-#define RPG_GAMECORE_FIVEDIMPIPEPORTALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DB770)
-#define RPG_GAMECORE_FIVEDIMPIPEPORTALCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E8DB780)
-#define RPG_GAMECORE_FIVEDIMPIPEPORTALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DB740)
+#define RPG_GAMECORE_FIVEDIMPIPEPORTALCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F770BC0)
+#define RPG_GAMECORE_FIVEDIMPIPEPORTALCONFIG_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F770BD0)
+#define RPG_GAMECORE_FIVEDIMPIPEPORTALCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F770B90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPipePortalConfig_TypeDefinitionIndex = 18734;
+	inline static constexpr unsigned int FiveDimPipePortalConfig_TypeDefinitionIndex = 19354;
 
 	class FiveDimPipePortalConfig : public ::RPG::GameCore::LittleGameComponentConfig
 	{

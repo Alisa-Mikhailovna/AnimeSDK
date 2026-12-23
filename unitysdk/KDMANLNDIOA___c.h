@@ -4,18 +4,18 @@
 class KDMANLNDIOA;
 namespace System { class Object; }
 
-#define KDMANLNDIOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FB19AE0)
-#define KDMANLNDIOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB19B20)
-#define KDMANLNDIOA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FB19B30)
+#define KDMANLNDIOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x209F4890)
+#define KDMANLNDIOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x209F48D0)
+#define KDMANLNDIOA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x209F48E0)
 
-inline static constexpr unsigned int KDMANLNDIOA___c_TypeDefinitionIndex = 36042;
+inline static constexpr unsigned int KDMANLNDIOA___c_TypeDefinitionIndex = 36800;
 
 	class KDMANLNDIOA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x51430);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x602B0);
 		}
 
 		static ::System::Void _cctor()

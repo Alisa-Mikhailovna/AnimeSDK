@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KKNFPOBBEKE_CODIPLCLPGN_OFFSET UNITYSDK_OFFSET(0xBD1F830)
-#define KKNFPOBBEKE_DBOBDPMCMAC_OFFSET UNITYSDK_OFFSET(0xBD1F7F0)
+#define KKNFPOBBEKE_CODIPLCLPGN_OFFSET UNITYSDK_OFFSET(0xC420570)
+#define KKNFPOBBEKE_DBOBDPMCMAC_OFFSET UNITYSDK_OFFSET(0xC420530)
 
-inline static constexpr unsigned int KKNFPOBBEKE_TypeDefinitionIndex = 76983;
+inline static constexpr unsigned int KKNFPOBBEKE_TypeDefinitionIndex = 78227;
 
 	class KKNFPOBBEKE : public ::System::Object
 	{

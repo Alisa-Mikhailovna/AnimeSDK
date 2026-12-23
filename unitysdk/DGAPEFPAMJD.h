@@ -3,10 +3,10 @@
 class KADCLBEPFPL;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DGAPEFPAMJD_CTOR_OFFSET UNITYSDK_OFFSET(0xF413030)
-#define DGAPEFPAMJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF413060)
+#define DGAPEFPAMJD_CTOR_OFFSET UNITYSDK_OFFSET(0xFE3A650)
+#define DGAPEFPAMJD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xFE3A680)
 
-inline static constexpr unsigned int DGAPEFPAMJD_TypeDefinitionIndex = 56552;
+inline static constexpr unsigned int DGAPEFPAMJD_TypeDefinitionIndex = 57681;
 
 	class DGAPEFPAMJD
 	{

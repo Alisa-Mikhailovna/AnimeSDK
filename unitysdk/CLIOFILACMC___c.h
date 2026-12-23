@@ -4,18 +4,18 @@
 class CLIOFILACMC;
 namespace System { class Object; }
 
-#define CLIOFILACMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3F1110)
-#define CLIOFILACMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3F1150)
-#define CLIOFILACMC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F3F1160)
+#define CLIOFILACMC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202BE900)
+#define CLIOFILACMC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202BE940)
+#define CLIOFILACMC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x202BE950)
 
-inline static constexpr unsigned int CLIOFILACMC___c_TypeDefinitionIndex = 31787;
+inline static constexpr unsigned int CLIOFILACMC___c_TypeDefinitionIndex = 32545;
 
 	class CLIOFILACMC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x18390);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3730);
 		}
 
 		static ::System::Void _cctor()

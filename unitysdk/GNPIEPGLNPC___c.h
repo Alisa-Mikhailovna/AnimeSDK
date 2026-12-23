@@ -4,18 +4,18 @@
 class GNPIEPGLNPC;
 namespace System { class Object; }
 
-#define GNPIEPGLNPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F7FB100)
-#define GNPIEPGLNPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7FB140)
-#define GNPIEPGLNPC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x1F7FB150)
+#define GNPIEPGLNPC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x206CBC80)
+#define GNPIEPGLNPC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x206CBCC0)
+#define GNPIEPGLNPC___C___CCTOR_B__23_0_OFFSET UNITYSDK_OFFSET(0x206CBCD0)
 
-inline static constexpr unsigned int GNPIEPGLNPC___c_TypeDefinitionIndex = 31257;
+inline static constexpr unsigned int GNPIEPGLNPC___c_TypeDefinitionIndex = 32015;
 
 	class GNPIEPGLNPC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1B4C0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D60);
 		}
 
 		static ::System::Void _cctor()

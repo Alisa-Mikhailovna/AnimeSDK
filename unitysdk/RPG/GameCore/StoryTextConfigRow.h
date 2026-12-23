@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class StoryTextConfigRow; }
 
-#define RPG_GAMECORE_STORYTEXTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EDD8B00)
-#define RPG_GAMECORE_STORYTEXTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EDD8980)
+#define RPG_GAMECORE_STORYTEXTCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC836B0)
+#define RPG_GAMECORE_STORYTEXTCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FC83530)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int StoryTextConfigRow_TypeDefinitionIndex = 12759;
+	inline static constexpr unsigned int StoryTextConfigRow_TypeDefinitionIndex = 13124;
 
 	class StoryTextConfigRow : public ::System::Object
 	{

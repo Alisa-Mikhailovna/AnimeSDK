@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class NDFFOKFKGKG;
 
-#define NDFFOKFKGKG___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC3ABD20)
-#define NDFFOKFKGKG___C__DISPLAYCLASS3_0__PLAYFADE_B__0_OFFSET UNITYSDK_OFFSET(0xC3ABDF0)
+#define NDFFOKFKGKG___C__DISPLAYCLASS3_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCB99FD0)
+#define NDFFOKFKGKG___C__DISPLAYCLASS3_0__PLAYFADE_B__0_OFFSET UNITYSDK_OFFSET(0xCB9A0A0)
 
-inline static constexpr unsigned int NDFFOKFKGKG___c__DisplayClass3_0_TypeDefinitionIndex = 73873;
+inline static constexpr unsigned int NDFFOKFKGKG___c__DisplayClass3_0_TypeDefinitionIndex = 75084;
 
 	class NDFFOKFKGKG___c__DisplayClass3_0 : public ::System::Object
 	{

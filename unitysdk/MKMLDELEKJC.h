@@ -6,18 +6,18 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 namespace UnityEngine { class RectTransform; }
 
-#define MKMLDELEKJC_CGBKEJEHBBK_OFFSET UNITYSDK_OFFSET(0xC258FD0)
-#define MKMLDELEKJC_CTOR_OFFSET UNITYSDK_OFFSET(0xC2592C0)
-#define MKMLDELEKJC_EPFNMBNMOJJ_OFFSET UNITYSDK_OFFSET(0xC259190)
-#define MKMLDELEKJC_OEFNECLNDEC_OFFSET UNITYSDK_OFFSET(0xC258FE0)
+#define MKMLDELEKJC_CGBKEJEHBBK_OFFSET UNITYSDK_OFFSET(0xC9EA400)
+#define MKMLDELEKJC_CTOR_OFFSET UNITYSDK_OFFSET(0xC9EA6F0)
+#define MKMLDELEKJC_EPFNMBNMOJJ_OFFSET UNITYSDK_OFFSET(0xC9EA5C0)
+#define MKMLDELEKJC_OEFNECLNDEC_OFFSET UNITYSDK_OFFSET(0xC9EA410)
 
-inline static constexpr unsigned int MKMLDELEKJC_TypeDefinitionIndex = 70943;
+inline static constexpr unsigned int MKMLDELEKJC_TypeDefinitionIndex = 72147;
 
 	class MKMLDELEKJC : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::UnityEngine::Vector3>* EMMOPLHDJLL; // 0x10
-		::Il2CppArray<::UnityEngine::Vector3>* LMKBPJHEPIL; // 0x18
+		::Il2CppArray<::UnityEngine::Vector3>* LMKBPJHEPIL; // 0x10
+		::Il2CppArray<::UnityEngine::Vector3>* EMMOPLHDJLL; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + MKMLDELEKJC_CTOR_OFFSET))(this);

@@ -3,8 +3,8 @@
 #include "unitysdk/System/Object.h"
 namespace System::Security::Cryptography { class RandomNumberGenerator; }
 
-#define MONO_SECURITY_CRYPTOGRAPHY_KEYBUILDER_E1A5E202CA41D5D1_GET_RNG_OFFSET UNITYSDK_OFFSET(0x1D1B6140)
-#define MONO_SECURITY_CRYPTOGRAPHY_KEYBUILDER_E1A5E202CA41D5D1_KEY_OFFSET UNITYSDK_OFFSET(0x1D1B4CD0)
+#define MONO_SECURITY_CRYPTOGRAPHY_KEYBUILDER_E1A5E202CA41D5D1_GET_RNG_OFFSET UNITYSDK_OFFSET(0x1DFF3E20)
+#define MONO_SECURITY_CRYPTOGRAPHY_KEYBUILDER_E1A5E202CA41D5D1_KEY_OFFSET UNITYSDK_OFFSET(0x1DFF29B0)
 
 namespace Mono::Security::Cryptography
 {
@@ -15,7 +15,7 @@ namespace Mono::Security::Cryptography
 	public:
 		static ::System::Security::Cryptography::RandomNumberGenerator** StaticGet_rng()
 		{
-			return (::System::Security::Cryptography::RandomNumberGenerator**)UnitySDK::FromName("Mono.Security.Cryptography", "KeyBuilder")->GetStaticField(0x26880);
+			return (::System::Security::Cryptography::RandomNumberGenerator**)UnitySDK::FromName("Mono.Security.Cryptography", "KeyBuilder")->GetStaticField(0x3B400);
 		}
 
 		static ::System::Security::Cryptography::RandomNumberGenerator* get_Rng()

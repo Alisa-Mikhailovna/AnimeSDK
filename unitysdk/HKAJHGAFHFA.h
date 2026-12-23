@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvPlayerRemoveAttachment; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HKAJHGAFHFA_CTOR_OFFSET UNITYSDK_OFFSET(0x16C8D840)
-#define HKAJHGAFHFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C8D870)
+#define HKAJHGAFHFA_CTOR_OFFSET UNITYSDK_OFFSET(0x17809050)
+#define HKAJHGAFHFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17809080)
 
-inline static constexpr unsigned int HKAJHGAFHFA_TypeDefinitionIndex = 53579;
+inline static constexpr unsigned int HKAJHGAFHFA_TypeDefinitionIndex = 54692;
 
 	class HKAJHGAFHFA
 	{

@@ -11,23 +11,22 @@ namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class GameObject; }
 
-#define HANCMHGEOJM_CTOR_OFFSET UNITYSDK_OFFSET(0x16B1DEC0)
-#define HANCMHGEOJM_HCNNNELBIBC_OFFSET UNITYSDK_OFFSET(0x16B1E010)
-#define HANCMHGEOJM_HFHLAHLONIJ_OFFSET UNITYSDK_OFFSET(0x16B1E660)
-#define HANCMHGEOJM_KGOMOMECIHL_OFFSET UNITYSDK_OFFSET(0x16B1E110)
-#define HANCMHGEOJM_LBHFAIAKKBO_OFFSET UNITYSDK_OFFSET(0x16B1DF60)
-#define HANCMHGEOJM_OCELGEGCHLH_OFFSET UNITYSDK_OFFSET(0x16B1DFA0)
-#define HANCMHGEOJM___N__0_OFFSET UNITYSDK_OFFSET(0x16B1EEE0)
+#define HANCMHGEOJM_CTOR_OFFSET UNITYSDK_OFFSET(0x1763E070)
+#define HANCMHGEOJM_HCNNNELBIBC_OFFSET UNITYSDK_OFFSET(0x1763E1B0)
+#define HANCMHGEOJM_HFHLAHLONIJ_OFFSET UNITYSDK_OFFSET(0x1763E800)
+#define HANCMHGEOJM_KGOMOMECIHL_OFFSET UNITYSDK_OFFSET(0x1763E2B0)
+#define HANCMHGEOJM_LBHFAIAKKBO_OFFSET UNITYSDK_OFFSET(0x1763E100)
+#define HANCMHGEOJM_OCELGEGCHLH_OFFSET UNITYSDK_OFFSET(0x1763E140)
+#define HANCMHGEOJM___N__0_OFFSET UNITYSDK_OFFSET(0x1763F080)
 
-inline static constexpr unsigned int HANCMHGEOJM_TypeDefinitionIndex = 76010;
+inline static constexpr unsigned int HANCMHGEOJM_TypeDefinitionIndex = 77242;
 
 	class HANCMHGEOJM : public ::BMIKHDAIIMO
 	{
 	public:
-		::System::Int32 ENNBKAEMKHD; // 0x290
-		::System::Nullable_1<::UnityEngine::Vector3> ONAFKLJMHIH; // 0x294
-		::System::Byte _padding0[0x8];
-		::System::Int32 KHBFNMDLILM; // 0x2A4
+		::System::Int32 KHBFNMDLILM; // 0x290
+		::System::Int32 ENNBKAEMKHD; // 0x294
+		::System::Nullable_1<::UnityEngine::Vector3> ONAFKLJMHIH; // 0x298
 		::System::Void _ctor(::RPG::Client::OpenWorld::StreamingLayerDetail* a1, ::LJFHKAJPFNE* a2, ::KLEFGGIHGMI* a3, ::UnityEngine::GameObject* a4, ::UnityEngine::GameObject* a5, ::System::Nullable_1<::UnityEngine::Vector3> a6)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::Client::OpenWorld::StreamingLayerDetail*, ::LJFHKAJPFNE*, ::KLEFGGIHGMI*, ::UnityEngine::GameObject*, ::UnityEngine::GameObject*, ::System::Nullable_1<::UnityEngine::Vector3>))((::PBYTE)hIl2Cpp + HANCMHGEOJM_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6);

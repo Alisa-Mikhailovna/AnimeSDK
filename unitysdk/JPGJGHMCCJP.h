@@ -4,17 +4,17 @@
 #include "unitysdk/System/Object.h"
 class FKIAHEEJGKH;
 
-#define JPGJGHMCCJP_CTOR_OFFSET UNITYSDK_OFFSET(0x1D88B470)
+#define JPGJGHMCCJP_CTOR_OFFSET UNITYSDK_OFFSET(0x1E6CE870)
 
-inline static constexpr unsigned int JPGJGHMCCJP_TypeDefinitionIndex = 38053;
+inline static constexpr unsigned int JPGJGHMCCJP_TypeDefinitionIndex = 38713;
 
 	class JPGJGHMCCJP : public ::System::Object
 	{
 	public:
 		::FKIAHEEJGKH* JEBKPBHELJP; // 0x10
-		::System::Boolean DNBDKJIKCMO; // 0x18
+		::System::Int32 DAIIECALKJK; // 0x18
+		::System::Boolean DNBDKJIKCMO; // 0x1C
 		::System::Byte _padding0[0x3];
-		::System::Int32 DAIIECALKJK; // 0x1C
 		::DILHPBMCOFK IPDDIKPHGPE; // 0x20
 		::System::Void _ctor()
 		{

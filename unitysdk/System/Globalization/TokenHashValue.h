@@ -4,7 +4,7 @@
 #include "unitysdk/System/TokenType.h"
 namespace System { class String; }
 
-#define SYSTEM_GLOBALIZATION_TOKENHASHVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D3AEA10)
+#define SYSTEM_GLOBALIZATION_TOKENHASHVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E1ED240)
 
 namespace System::Globalization
 {

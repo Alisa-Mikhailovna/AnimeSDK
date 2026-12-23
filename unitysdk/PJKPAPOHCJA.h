@@ -10,19 +10,19 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define PJKPAPOHCJA_CTOR_OFFSET UNITYSDK_OFFSET(0xCBC39D0)
-#define PJKPAPOHCJA_GAHIJOOEMFF_OFFSET UNITYSDK_OFFSET(0xCBC3E10)
-#define PJKPAPOHCJA_JAENAEMJIOC_OFFSET UNITYSDK_OFFSET(0xCBC42D0)
-#define PJKPAPOHCJA_NFANNGGMHAI_OFFSET UNITYSDK_OFFSET(0xCBC3B90)
-#define PJKPAPOHCJA_OBAOGFHPPFC_OFFSET UNITYSDK_OFFSET(0xCBC4350)
+#define PJKPAPOHCJA_CTOR_OFFSET UNITYSDK_OFFSET(0xD3E1100)
+#define PJKPAPOHCJA_GAHIJOOEMFF_OFFSET UNITYSDK_OFFSET(0xD3E1540)
+#define PJKPAPOHCJA_JAENAEMJIOC_OFFSET UNITYSDK_OFFSET(0xD3E19F0)
+#define PJKPAPOHCJA_NFANNGGMHAI_OFFSET UNITYSDK_OFFSET(0xD3E12C0)
+#define PJKPAPOHCJA_OBAOGFHPPFC_OFFSET UNITYSDK_OFFSET(0xD3E1A70)
 
-inline static constexpr unsigned int PJKPAPOHCJA_TypeDefinitionIndex = 54796;
+inline static constexpr unsigned int PJKPAPOHCJA_TypeDefinitionIndex = 55925;
 
 	class PJKPAPOHCJA : public ::PAMIGLDMHFH
 	{
 	public:
-		::NAKCADNKBCK* PKEILLOHGFC; // 0x70
-		::System::Collections::Generic::Dictionary_2<::System::String*, ::BBOFEHOPCEC*>* FFFLIDJBKBI; // 0x78
+		::System::Collections::Generic::Dictionary_2<::System::String*, ::BBOFEHOPCEC*>* FFFLIDJBKBI; // 0x70
+		::NAKCADNKBCK* PKEILLOHGFC; // 0x78
 		::System::Void _ctor(::RPG::GameCore::StateTreeReactionStateConfig* a1, ::RPG::GameCore::TaskContext* a2, ::FHLBIPIKFEJ* a3, ::System::Int32 a4)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::StateTreeReactionStateConfig*, ::RPG::GameCore::TaskContext*, ::FHLBIPIKFEJ*, ::System::Int32))((::PBYTE)hIl2Cpp + PJKPAPOHCJA_CTOR_OFFSET))(this, a1, a2, a3, a4);

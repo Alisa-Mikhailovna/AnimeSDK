@@ -4,18 +4,18 @@
 class KNECKDAOKOA;
 namespace System { class Object; }
 
-#define KNECKDAOKOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FBBDB00)
-#define KNECKDAOKOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FBBDB40)
-#define KNECKDAOKOA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x1FBBDB50)
+#define KNECKDAOKOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20AB9310)
+#define KNECKDAOKOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20AB9350)
+#define KNECKDAOKOA___C___CCTOR_B__33_0_OFFSET UNITYSDK_OFFSET(0x20AB9360)
 
-inline static constexpr unsigned int KNECKDAOKOA___c_TypeDefinitionIndex = 32669;
+inline static constexpr unsigned int KNECKDAOKOA___c_TypeDefinitionIndex = 33427;
 
 	class KNECKDAOKOA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1BE10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4700);
 		}
 
 		static ::System::Void _cctor()

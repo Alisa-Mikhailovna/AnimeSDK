@@ -2,20 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define EJAMGMFMBLL_CTOR_OFFSET UNITYSDK_OFFSET(0x164163E0)
-#define EJAMGMFMBLL_GET_ISDEEPBUFF_OFFSET UNITYSDK_OFFSET(0x164163C0)
-#define EJAMGMFMBLL_GET_MAZEBUFFID_OFFSET UNITYSDK_OFFSET(0x164163A0)
-#define EJAMGMFMBLL_SET_ISDEEPBUFF_OFFSET UNITYSDK_OFFSET(0x164163D0)
-#define EJAMGMFMBLL_SET_MAZEBUFFID_OFFSET UNITYSDK_OFFSET(0x164163B0)
+#define EJAMGMFMBLL_CTOR_OFFSET UNITYSDK_OFFSET(0x16ED4FA0)
+#define EJAMGMFMBLL_GET_ISDEEPBUFF_OFFSET UNITYSDK_OFFSET(0x16ED4F80)
+#define EJAMGMFMBLL_GET_MAZEBUFFID_OFFSET UNITYSDK_OFFSET(0x16ED4F60)
+#define EJAMGMFMBLL_SET_ISDEEPBUFF_OFFSET UNITYSDK_OFFSET(0x16ED4F90)
+#define EJAMGMFMBLL_SET_MAZEBUFFID_OFFSET UNITYSDK_OFFSET(0x16ED4F70)
 
-inline static constexpr unsigned int EJAMGMFMBLL_TypeDefinitionIndex = 83798;
+inline static constexpr unsigned int EJAMGMFMBLL_TypeDefinitionIndex = 85725;
 
 	class EJAMGMFMBLL : public ::System::Object
 	{
 	public:
-		::System::Boolean _IsDeepBuff_k__BackingField; // 0x10
-		::System::Byte _padding0[0x3];
-		::System::UInt32 _MazeBuffID_k__BackingField; // 0x14
+		::System::UInt32 _MazeBuffID_k__BackingField; // 0x10
+		::System::Boolean _IsDeepBuff_k__BackingField; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + EJAMGMFMBLL_CTOR_OFFSET))(this);

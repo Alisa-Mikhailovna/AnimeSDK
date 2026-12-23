@@ -3,7 +3,7 @@
 
 namespace RPG::Client::SequentialPanelContainer
 {
-	inline static constexpr unsigned int AlignmentType_TypeDefinitionIndex = 76909;
+	inline static constexpr unsigned int AlignmentType_TypeDefinitionIndex = 78153;
 
 	enum class AlignmentType : ::System::Int32
 	{

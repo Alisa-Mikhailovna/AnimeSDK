@@ -7,12 +7,12 @@ namespace RPG::GameCore { class SomatoCommonCameraConfig; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SOMATOCOMMONCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED03230)
-#define RPG_GAMECORE_SOMATOCOMMONCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED030C0)
+#define RPG_GAMECORE_SOMATOCOMMONCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC4AC80)
+#define RPG_GAMECORE_SOMATOCOMMONCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC4AB10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SomatoCommonCameraConfig_TypeDefinitionIndex = 16593;
+	inline static constexpr unsigned int SomatoCommonCameraConfig_TypeDefinitionIndex = 17027;
 
 	class SomatoCommonCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

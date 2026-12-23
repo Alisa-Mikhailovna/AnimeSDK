@@ -4,7 +4,7 @@ namespace UnityEngine { class Transform; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AvatarPathChangeScrollRedDot_ItemRedDotData_TypeDefinitionIndex = 73318;
+	inline static constexpr unsigned int AvatarPathChangeScrollRedDot_ItemRedDotData_TypeDefinitionIndex = 74529;
 
 	struct alignas(8) AvatarPathChangeScrollRedDot_ItemRedDotData
 	{

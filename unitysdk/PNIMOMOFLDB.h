@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int PNIMOMOFLDB_TypeDefinitionIndex = 69251;
+inline static constexpr unsigned int PNIMOMOFLDB_TypeDefinitionIndex = 70452;
 
 	class PNIMOMOFLDB
 	{

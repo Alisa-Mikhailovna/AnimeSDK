@@ -6,12 +6,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class SimpleTalkStyle; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_SIMPLETALKSTYLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECFC1C0)
-#define RPG_GAMECORE_SIMPLETALKSTYLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECFC080)
+#define RPG_GAMECORE_SIMPLETALKSTYLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC43B40)
+#define RPG_GAMECORE_SIMPLETALKSTYLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC43A00)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SimpleTalkStyle_TypeDefinitionIndex = 21179;
+	inline static constexpr unsigned int SimpleTalkStyle_TypeDefinitionIndex = 21826;
 
 	class SimpleTalkStyle : public ::RPG::GameCore::JsonConfig
 	{

@@ -4,10 +4,10 @@
 class EKFLDPIEPAE;
 namespace RPG::GameCore { class FiveDimTriggerEventEmitterListConfig; }
 
-#define IMBAEINKENC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DD3EB30)
-#define IMBAEINKENC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD3EBB0)
+#define IMBAEINKENC_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EBB4460)
+#define IMBAEINKENC_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBB44E0)
 
-inline static constexpr unsigned int IMBAEINKENC_TypeDefinitionIndex = 44292;
+inline static constexpr unsigned int IMBAEINKENC_TypeDefinitionIndex = 44950;
 
 	class IMBAEINKENC : public ::System::Object
 	{

@@ -4,9 +4,9 @@
 class KEOAHACPAFG;
 namespace System::Collections::Generic { template <typename T> class Queue_1; }
 
-#define GGONIJIDEED_CTOR_OFFSET UNITYSDK_OFFSET(0x1DC65750)
+#define GGONIJIDEED_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAD64E0)
 
-inline static constexpr unsigned int GGONIJIDEED_TypeDefinitionIndex = 42950;
+inline static constexpr unsigned int GGONIJIDEED_TypeDefinitionIndex = 43596;
 
 	class GGONIJIDEED : public ::System::Object
 	{

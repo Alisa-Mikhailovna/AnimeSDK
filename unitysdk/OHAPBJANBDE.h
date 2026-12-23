@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OHAPBJANBDE_TypeDefinitionIndex = 27148;
+inline static constexpr unsigned int OHAPBJANBDE_TypeDefinitionIndex = 27866;
 
 	enum class OHAPBJANBDE : ::System::Int32
 	{

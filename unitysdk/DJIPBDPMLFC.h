@@ -3,19 +3,19 @@
 #include "unitysdk/System/Attribute.h"
 namespace System { class String; }
 
-#define DJIPBDPMLFC_CTOR_OFFSET UNITYSDK_OFFSET(0xFFB7030)
+#define DJIPBDPMLFC_CTOR_OFFSET UNITYSDK_OFFSET(0x11023CD0)
 
-inline static constexpr unsigned int DJIPBDPMLFC_TypeDefinitionIndex = 53167;
+inline static constexpr unsigned int DJIPBDPMLFC_TypeDefinitionIndex = 54279;
 
 	class DJIPBDPMLFC : public ::System::Attribute
 	{
 	public:
-		::System::String* DHIPFJBEJPI; // 0x10
-		::System::String* MBIAPFKCBDN; // 0x18
-		::System::String* PFKOBAOBELI; // 0x20
-		::System::String* KLAEFBPMEDP; // 0x28
-		::System::String* PMBDDEGGHBA; // 0x30
-		::System::String* AECMLMGHCGK; // 0x38
+		::System::String* KLAEFBPMEDP; // 0x10
+		::System::String* PMBDDEGGHBA; // 0x18
+		::System::String* AECMLMGHCGK; // 0x20
+		::System::String* DHIPFJBEJPI; // 0x28
+		::System::String* MBIAPFKCBDN; // 0x30
+		::System::String* PFKOBAOBELI; // 0x38
 		::System::Boolean IPNEAGOMGGC; // 0x40
 		::System::Void _ctor()
 		{

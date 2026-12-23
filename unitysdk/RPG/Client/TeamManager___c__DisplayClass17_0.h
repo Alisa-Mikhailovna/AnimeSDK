@@ -4,12 +4,12 @@
 namespace RPG::Client { class AdventurePhase; }
 namespace RPG::Client { class TeamManager; }
 
-#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEC80400)
-#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS17_0__CREATETEAMMEMBERENTITYS_B__0_OFFSET UNITYSDK_OFFSET(0xEC8A6A0)
+#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS17_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF6780C0)
+#define RPG_CLIENT_TEAMMANAGER___C__DISPLAYCLASS17_0__CREATETEAMMEMBERENTITYS_B__0_OFFSET UNITYSDK_OFFSET(0xF682390)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int TeamManager___c__DisplayClass17_0_TypeDefinitionIndex = 62163;
+	inline static constexpr unsigned int TeamManager___c__DisplayClass17_0_TypeDefinitionIndex = 63324;
 
 	class TeamManager___c__DisplayClass17_0 : public ::System::Object
 	{

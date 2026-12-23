@@ -5,14 +5,14 @@ namespace RPG::Client { class BaseGameFlow; }
 namespace RPG::Client { class BaseGameFlowContext; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-inline static constexpr unsigned int GLOCAENEKMK___O_TypeDefinitionIndex = 80456;
+inline static constexpr unsigned int GLOCAENEKMK___O_TypeDefinitionIndex = 82037;
 
 	class GLOCAENEKMK___O : public ::System::Object
 	{
 	public:
 		static ::System::Func_2<::RPG::Client::BaseGameFlow*, ::RPG::Client::BaseGameFlowContext*>** StaticGet__0___Create()
 		{
-			return (::System::Func_2<::RPG::Client::BaseGameFlow*, ::RPG::Client::BaseGameFlowContext*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x6CD50);
+			return (::System::Func_2<::RPG::Client::BaseGameFlow*, ::RPG::Client::BaseGameFlowContext*>**)UnitySDK::FromName("", "<>O")->GetStaticField(0x6B630);
 		}
 
 	};

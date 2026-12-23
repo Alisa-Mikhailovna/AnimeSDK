@@ -6,11 +6,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_ANIMATIONTRANSITIONCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0xCFDA410)
+#define RPG_CLIENT_ANIMATIONTRANSITIONCONDITION_CTOR_OFFSET UNITYSDK_OFFSET(0xD8CAAA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AnimationTransitionCondition_TypeDefinitionIndex = 70783;
+	inline static constexpr unsigned int AnimationTransitionCondition_TypeDefinitionIndex = 71986;
 
 	class AnimationTransitionCondition : public ::System::Object
 	{

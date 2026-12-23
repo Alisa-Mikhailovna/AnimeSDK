@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueAdventureWolfGunSpecialTargetWeightMapConfig; }
 
-#define RPG_GAMECORE_ROGUEADVENTUREWOLFGUNSPECIALTARGETWEIGHTMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBED7B0)
-#define RPG_GAMECORE_ROGUEADVENTUREWOLFGUNSPECIALTARGETWEIGHTMAPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBED770)
+#define RPG_GAMECORE_ROGUEADVENTUREWOLFGUNSPECIALTARGETWEIGHTMAPCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA94A50)
+#define RPG_GAMECORE_ROGUEADVENTUREWOLFGUNSPECIALTARGETWEIGHTMAPCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA94A10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueAdventureWolfGunSpecialTargetWeightMapConfig_TypeDefinitionIndex = 18070;
+	inline static constexpr unsigned int RogueAdventureWolfGunSpecialTargetWeightMapConfig_TypeDefinitionIndex = 18690;
 
 	class RogueAdventureWolfGunSpecialTargetWeightMapConfig : public ::RPG::GameCore::JsonConfig
 	{

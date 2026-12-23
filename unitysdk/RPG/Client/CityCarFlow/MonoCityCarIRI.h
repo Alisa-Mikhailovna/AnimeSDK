@@ -4,11 +4,11 @@
 namespace IRIClusterBuilder { class IRIClusterBuildConfig; }
 namespace UnityEngine { class Material; }
 
-#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARIRI_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D7410)
+#define RPG_CLIENT_CITYCARFLOW_MONOCITYCARIRI_CTOR_OFFSET UNITYSDK_OFFSET(0xDE12860)
 
 namespace RPG::Client::CityCarFlow
 {
-	inline static constexpr unsigned int MonoCityCarIRI_TypeDefinitionIndex = 85109;
+	inline static constexpr unsigned int MonoCityCarIRI_TypeDefinitionIndex = 88468;
 
 	class MonoCityCarIRI : public ::UnityEngine::MonoBehaviour
 	{

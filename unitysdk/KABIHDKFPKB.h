@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareNextUnusedInsertAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KABIHDKFPKB_CTOR_OFFSET UNITYSDK_OFFSET(0xBB54C70)
-#define KABIHDKFPKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB54CA0)
+#define KABIHDKFPKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1F1200)
+#define KABIHDKFPKB_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC1F1230)
 
-inline static constexpr unsigned int KABIHDKFPKB_TypeDefinitionIndex = 55717;
+inline static constexpr unsigned int KABIHDKFPKB_TypeDefinitionIndex = 56846;
 
 	class KABIHDKFPKB
 	{

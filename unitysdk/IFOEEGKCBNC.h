@@ -4,10 +4,10 @@ class BACCOPOCMPC;
 namespace RPG::GameCore { class ST_ByInAIStatus; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IFOEEGKCBNC_CTOR_OFFSET UNITYSDK_OFFSET(0x16E9FC60)
-#define IFOEEGKCBNC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16E9FD20)
+#define IFOEEGKCBNC_CTOR_OFFSET UNITYSDK_OFFSET(0x17A302B0)
+#define IFOEEGKCBNC_EVALUATE_OFFSET UNITYSDK_OFFSET(0x17A30370)
 
-inline static constexpr unsigned int IFOEEGKCBNC_TypeDefinitionIndex = 53303;
+inline static constexpr unsigned int IFOEEGKCBNC_TypeDefinitionIndex = 54416;
 
 	class IFOEEGKCBNC
 	{

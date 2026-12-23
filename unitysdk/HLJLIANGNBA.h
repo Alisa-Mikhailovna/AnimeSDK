@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AttachPreshowDamageTypeForSkill; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HLJLIANGNBA_CTOR_OFFSET UNITYSDK_OFFSET(0x16CBC440)
-#define HLJLIANGNBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16CBC470)
+#define HLJLIANGNBA_CTOR_OFFSET UNITYSDK_OFFSET(0x17839940)
+#define HLJLIANGNBA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17839970)
 
-inline static constexpr unsigned int HLJLIANGNBA_TypeDefinitionIndex = 56030;
+inline static constexpr unsigned int HLJLIANGNBA_TypeDefinitionIndex = 57159;
 
 	class HLJLIANGNBA
 	{

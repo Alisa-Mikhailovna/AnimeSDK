@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtTimeScope_TypeDefinitionIndex = 17810;
+	inline static constexpr unsigned int RtTimeScope_TypeDefinitionIndex = 18430;
 
 	enum class RtTimeScope : ::System::Int32
 	{

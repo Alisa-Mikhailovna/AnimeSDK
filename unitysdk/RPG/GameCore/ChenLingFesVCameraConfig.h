@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChenLingFesVCameraConfig; }
 
-#define RPG_GAMECORE_CHENLINGFESVCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7A1170)
-#define RPG_GAMECORE_CHENLINGFESVCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E79DD40)
+#define RPG_GAMECORE_CHENLINGFESVCAMERACONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F64FF10)
+#define RPG_GAMECORE_CHENLINGFESVCAMERACONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F64D1A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesVCameraConfig_TypeDefinitionIndex = 18588;
+	inline static constexpr unsigned int ChenLingFesVCameraConfig_TypeDefinitionIndex = 19208;
 
 	class ChenLingFesVCameraConfig : public ::RPG::GameCore::JsonConfig
 	{

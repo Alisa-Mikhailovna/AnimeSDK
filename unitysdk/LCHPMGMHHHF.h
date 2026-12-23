@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/Client/LittleGame/ComicDessert/IceMachineFinishStep.h"
 #include "unitysdk/System/Object.h"
 
-#define LCHPMGMHHHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1DAB9250)
+#define LCHPMGMHHHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E909450)
 
-inline static constexpr unsigned int LCHPMGMHHHF_TypeDefinitionIndex = 44740;
+inline static constexpr unsigned int LCHPMGMHHHF_TypeDefinitionIndex = 45437;
 
 	class LCHPMGMHHHF : public ::System::Object
 	{

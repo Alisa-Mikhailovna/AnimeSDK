@@ -1,6 +1,6 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
-#include "unitysdk/CLLBJDEJFNF_OOIDNDCPEAF_DAHCIBCIIAD.h"
+#include "unitysdk/CLLBJDEJFNF_KNIOENBHPNO_MMDINLOMAGA.h"
 #include "unitysdk/RPG/GameCore/GenderType.h"
 #include "unitysdk/System/Object.h"
 class JFKNHCMPADM;
@@ -8,12 +8,12 @@ namespace RPG::Client::TrainParty { class TrainPartyBuildDIYBadgeItem; }
 namespace RPG::Client::TrainParty { class TrainPartyBuildDIYNormalItem; }
 namespace RPG::Client::TrainParty { class TrainPartyBuildDIYPhotoItem; }
 
-#define PHPFNBDDNEK_DJNNNJOMLOE_OFFSET UNITYSDK_OFFSET(0xCB7EFA0)
-#define PHPFNBDDNEK_EBHFKHPCHBB_OFFSET UNITYSDK_OFFSET(0xCB7ED80)
-#define PHPFNBDDNEK_LIEAIMNJANM_OFFSET UNITYSDK_OFFSET(0xCB7EEC0)
-#define PHPFNBDDNEK_MJEKKLGPIAC_OFFSET UNITYSDK_OFFSET(0xCB7EDF0)
+#define PHPFNBDDNEK_DJNNNJOMLOE_OFFSET UNITYSDK_OFFSET(0xD39BF30)
+#define PHPFNBDDNEK_EBHFKHPCHBB_OFFSET UNITYSDK_OFFSET(0xD39BD50)
+#define PHPFNBDDNEK_LIEAIMNJANM_OFFSET UNITYSDK_OFFSET(0xD39BE70)
+#define PHPFNBDDNEK_MJEKKLGPIAC_OFFSET UNITYSDK_OFFSET(0xD39BDC0)
 
-inline static constexpr unsigned int PHPFNBDDNEK_TypeDefinitionIndex = 70109;
+inline static constexpr unsigned int PHPFNBDDNEK_TypeDefinitionIndex = 71311;
 
 	class PHPFNBDDNEK : public ::System::Object
 	{
@@ -33,9 +33,9 @@ inline static constexpr unsigned int PHPFNBDDNEK_TypeDefinitionIndex = 70109;
 			return ((::RPG::Client::TrainParty::TrainPartyBuildDIYBadgeItem*(*)(::System::UInt32, ::System::Int64))((::PBYTE)hIl2Cpp + PHPFNBDDNEK_LIEAIMNJANM_OFFSET))(a1, a2);
 		}
 
-		static ::RPG::Client::TrainParty::TrainPartyBuildDIYPhotoItem* DJNNNJOMLOE(::CLLBJDEJFNF_OOIDNDCPEAF_DAHCIBCIIAD a1, ::System::UInt32 a2, ::RPG::GameCore::GenderType a3)
+		static ::RPG::Client::TrainParty::TrainPartyBuildDIYPhotoItem* DJNNNJOMLOE(::CLLBJDEJFNF_KNIOENBHPNO_MMDINLOMAGA a1, ::System::UInt32 a2, ::RPG::GameCore::GenderType a3)
 		{
-			return ((::RPG::Client::TrainParty::TrainPartyBuildDIYPhotoItem*(*)(::CLLBJDEJFNF_OOIDNDCPEAF_DAHCIBCIIAD, ::System::UInt32, ::RPG::GameCore::GenderType))((::PBYTE)hIl2Cpp + PHPFNBDDNEK_DJNNNJOMLOE_OFFSET))(a1, a2, a3);
+			return ((::RPG::Client::TrainParty::TrainPartyBuildDIYPhotoItem*(*)(::CLLBJDEJFNF_KNIOENBHPNO_MMDINLOMAGA, ::System::UInt32, ::RPG::GameCore::GenderType))((::PBYTE)hIl2Cpp + PHPFNBDDNEK_DJNNNJOMLOE_OFFSET))(a1, a2, a3);
 		}
 
 	};

@@ -5,10 +5,10 @@ namespace RPG::Client::LittleGame::ComicDessert { class ComicDessertOrderDishCat
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define AHKCPAEGHOG_CTOR_OFFSET UNITYSDK_OFFSET(0xF145350)
-#define AHKCPAEGHOG_GDHBBOGKHGG_OFFSET UNITYSDK_OFFSET(0xF144D70)
+#define AHKCPAEGHOG_CTOR_OFFSET UNITYSDK_OFFSET(0xF58E970)
+#define AHKCPAEGHOG_GDHBBOGKHGG_OFFSET UNITYSDK_OFFSET(0xF58E390)
 
-inline static constexpr unsigned int AHKCPAEGHOG_TypeDefinitionIndex = 79973;
+inline static constexpr unsigned int AHKCPAEGHOG_TypeDefinitionIndex = 81554;
 
 	class AHKCPAEGHOG : public ::System::Object
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define HIPPLENBUILDERTESTASSET_TESTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x16D8FB80)
+#define HIPPLENBUILDERTESTASSET_TESTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x178D87F0)
 
-inline static constexpr unsigned int HipplenBuilderTestAsset_TestConfig_TypeDefinitionIndex = 48261;
+inline static constexpr unsigned int HipplenBuilderTestAsset_TestConfig_TypeDefinitionIndex = 49107;
 
 	class HipplenBuilderTestAsset_TestConfig : public ::System::Object
 	{

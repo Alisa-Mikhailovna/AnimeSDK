@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RelicMode_TypeDefinitionIndex = 14785;
+	inline static constexpr unsigned int RelicMode_TypeDefinitionIndex = 15153;
 
 	enum class RelicMode : ::System::Int32
 	{

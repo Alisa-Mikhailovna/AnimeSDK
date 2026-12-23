@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF47B560)
+#define RPGTOOLS_TIMELINEDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4FCF0)
 
 namespace RPGTools
 {
-	inline static constexpr unsigned int TimelineData_TypeDefinitionIndex = 48814;
+	inline static constexpr unsigned int TimelineData_TypeDefinitionIndex = 49663;
 
 	class TimelineData : public ::System::Object
 	{

@@ -5,10 +5,10 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define TIMESLOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF4F78F0)
-#define TIMESLOTCONFIG_GPJFDBAGLBK_OFFSET UNITYSDK_OFFSET(0xF4F7820)
+#define TIMESLOTCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFECF240)
+#define TIMESLOTCONFIG_GPJFDBAGLBK_OFFSET UNITYSDK_OFFSET(0xFECF170)
 
-inline static constexpr unsigned int TimeSlotConfig_TypeDefinitionIndex = 48120;
+inline static constexpr unsigned int TimeSlotConfig_TypeDefinitionIndex = 48966;
 
 	class TimeSlotConfig : public ::System::Object
 	{

@@ -4,11 +4,11 @@
 #include "unitysdk/RPG/MVector3.h"
 #include "unitysdk/System/Object.h"
 
-#define RPG_CLIENT_CLIENTONLYCOMMONCONFIG_BODYFOOTSCALEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD4DA760)
+#define RPG_CLIENT_CLIENTONLYCOMMONCONFIG_BODYFOOTSCALEITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xDE15BA0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ClientOnlyCommonConfig_BodyFootScaleItem_TypeDefinitionIndex = 61303;
+	inline static constexpr unsigned int ClientOnlyCommonConfig_BodyFootScaleItem_TypeDefinitionIndex = 62440;
 
 	class ClientOnlyCommonConfig_BodyFootScaleItem : public ::System::Object
 	{

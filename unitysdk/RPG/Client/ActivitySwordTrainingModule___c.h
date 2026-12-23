@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_ACTIVITYSWORDTRAININGMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCF0D1C0)
-#define RPG_CLIENT_ACTIVITYSWORDTRAININGMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCF0D200)
-#define RPG_CLIENT_ACTIVITYSWORDTRAININGMODULE___C___ONSWORDTRAININGSTARTGAMESCRSP_B__3_0_OFFSET UNITYSDK_OFFSET(0xCF0D210)
+#define RPG_CLIENT_ACTIVITYSWORDTRAININGMODULE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD7FCD90)
+#define RPG_CLIENT_ACTIVITYSWORDTRAININGMODULE___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD7FCDD0)
+#define RPG_CLIENT_ACTIVITYSWORDTRAININGMODULE___C___ONSWORDTRAININGSTARTGAMESCRSP_B__3_0_OFFSET UNITYSDK_OFFSET(0xD7FCDE0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ActivitySwordTrainingModule___c_TypeDefinitionIndex = 63342;
+	inline static constexpr unsigned int ActivitySwordTrainingModule___c_TypeDefinitionIndex = 64520;
 
 	class ActivitySwordTrainingModule___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x35150);
-		}
-
 		static ::System::Action** StaticGet___9__3_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x35158);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x41DC0);
+		}
+
+		static ::System::Object** StaticGet___9()
+		{
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x41DC8);
 		}
 
 		static ::System::Void _cctor()

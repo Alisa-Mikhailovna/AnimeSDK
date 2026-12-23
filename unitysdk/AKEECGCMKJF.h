@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int AKEECGCMKJF_TypeDefinitionIndex = 61280;
+inline static constexpr unsigned int AKEECGCMKJF_TypeDefinitionIndex = 62417;
 
 	class AKEECGCMKJF
 	{

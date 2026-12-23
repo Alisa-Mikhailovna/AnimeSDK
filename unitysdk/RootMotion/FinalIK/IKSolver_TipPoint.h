@@ -4,12 +4,12 @@
 #include "unitysdk/UnityEngine/Vector3.h"
 namespace UnityEngine { class Transform; }
 
-#define ROOTMOTION_FINALIK_IKSOLVER_TIPPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xB714220)
-#define ROOTMOTION_FINALIK_IKSOLVER_TIPPOINT_GET_TIPPOSITION_OFFSET UNITYSDK_OFFSET(0xB70AA50)
+#define ROOTMOTION_FINALIK_IKSOLVER_TIPPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0xBA5D050)
+#define ROOTMOTION_FINALIK_IKSOLVER_TIPPOINT_GET_TIPPOSITION_OFFSET UNITYSDK_OFFSET(0xBA53AD0)
 
 namespace RootMotion::FinalIK
 {
-	inline static constexpr unsigned int IKSolver_TipPoint_TypeDefinitionIndex = 47043;
+	inline static constexpr unsigned int IKSolver_TipPoint_TypeDefinitionIndex = 47872;
 
 	class IKSolver_TipPoint : public ::System::Object
 	{

@@ -24,12 +24,12 @@ namespace RPG::GameCore { class VibrationConfig; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_AUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E628FE0)
-#define RPG_GAMECORE_AUDIOCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E625980)
+#define RPG_GAMECORE_AUDIOCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4C39D0)
+#define RPG_GAMECORE_AUDIOCONFIG_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F4C0370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AudioConfig_TypeDefinitionIndex = 16543;
+	inline static constexpr unsigned int AudioConfig_TypeDefinitionIndex = 16974;
 
 	class AudioConfig : public ::RPG::GameCore::JsonConfig
 	{

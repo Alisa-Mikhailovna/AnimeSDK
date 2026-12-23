@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetUpTrainVisitorBubble; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define DPGPLJPLJFA_CTOR_OFFSET UNITYSDK_OFFSET(0x12DF7B20)
-#define DPGPLJPLJFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x12DF7B50)
+#define DPGPLJPLJFA_CTOR_OFFSET UNITYSDK_OFFSET(0x144BFEB0)
+#define DPGPLJPLJFA_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x144BFEE0)
 
-inline static constexpr unsigned int DPGPLJPLJFA_TypeDefinitionIndex = 54421;
+inline static constexpr unsigned int DPGPLJPLJFA_TypeDefinitionIndex = 55550;
 
 	class DPGPLJPLJFA
 	{

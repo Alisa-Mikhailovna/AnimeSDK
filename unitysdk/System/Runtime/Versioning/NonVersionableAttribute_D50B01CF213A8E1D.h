@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define SYSTEM_RUNTIME_VERSIONING_NONVERSIONABLEATTRIBUTE_D50B01CF213A8E1D_CTOR_OFFSET UNITYSDK_OFFSET(0x20036E20)
+#define SYSTEM_RUNTIME_VERSIONING_NONVERSIONABLEATTRIBUTE_D50B01CF213A8E1D_CTOR_OFFSET UNITYSDK_OFFSET(0x20F32430)
 
 namespace System::Runtime::Versioning
 {
-	inline static constexpr unsigned int NonVersionableAttribute_D50B01CF213A8E1D_TypeDefinitionIndex = 6595;
+	inline static constexpr unsigned int NonVersionableAttribute_D50B01CF213A8E1D_TypeDefinitionIndex = 6608;
 
 	class NonVersionableAttribute_D50B01CF213A8E1D : public ::System::Attribute
 	{

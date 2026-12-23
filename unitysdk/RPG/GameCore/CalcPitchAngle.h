@@ -7,13 +7,13 @@ namespace RPG::GameCore { class CalcPitchAngle; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CALCPITCHANGLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7667B0)
-#define RPG_GAMECORE_CALCPITCHANGLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7667C0)
-#define RPG_GAMECORE_CALCPITCHANGLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E766780)
+#define RPG_GAMECORE_CALCPITCHANGLE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F615410)
+#define RPG_GAMECORE_CALCPITCHANGLE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F615420)
+#define RPG_GAMECORE_CALCPITCHANGLE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6153E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CalcPitchAngle_TypeDefinitionIndex = 20579;
+	inline static constexpr unsigned int CalcPitchAngle_TypeDefinitionIndex = 21226;
 
 	class CalcPitchAngle : public ::RPG::GameCore::TaskConfig
 	{

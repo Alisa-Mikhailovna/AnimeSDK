@@ -4,29 +4,29 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define ODCFEGFDIMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xC68EA90)
-#define ODCFEGFDIMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xC68EAC0)
-#define ODCFEGFDIMM___C__FINISHINITGAME_B__15_0_OFFSET UNITYSDK_OFFSET(0xC68EB20)
-#define ODCFEGFDIMM___C___INITAUDIOPCK_B__12_2_OFFSET UNITYSDK_OFFSET(0xC68EAD0)
+#define ODCFEGFDIMM___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCEABEE0)
+#define ODCFEGFDIMM___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCEABF10)
+#define ODCFEGFDIMM___C__FINISHINITGAME_B__15_0_OFFSET UNITYSDK_OFFSET(0xCEABF70)
+#define ODCFEGFDIMM___C___INITAUDIOPCK_B__12_2_OFFSET UNITYSDK_OFFSET(0xCEABF20)
 
-inline static constexpr unsigned int ODCFEGFDIMM___c_TypeDefinitionIndex = 62536;
+inline static constexpr unsigned int ODCFEGFDIMM___c_TypeDefinitionIndex = 63697;
 
 	class ODCFEGFDIMM___c : public ::System::Object
 	{
 	public:
-		static ::System::Action** StaticGet___9__15_0()
-		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x666F0);
-		}
-
 		static ::System::Action** StaticGet___9__12_2()
 		{
-			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x666F8);
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x593B0);
+		}
+
+		static ::System::Action** StaticGet___9__15_0()
+		{
+			return (::System::Action**)UnitySDK::FromName("", "<>c")->GetStaticField(0x593B8);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x66700);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x593C0);
 		}
 
 		static ::System::Void _cctor()

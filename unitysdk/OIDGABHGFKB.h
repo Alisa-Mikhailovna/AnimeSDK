@@ -3,7 +3,7 @@
 #include "unitysdk/UnityEngine/Vector2.h"
 #include "unitysdk/UnityEngine/Vector2Int.h"
 
-inline static constexpr unsigned int OIDGABHGFKB_TypeDefinitionIndex = 75860;
+inline static constexpr unsigned int OIDGABHGFKB_TypeDefinitionIndex = 77091;
 
 	struct alignas(4) OIDGABHGFKB
 	{

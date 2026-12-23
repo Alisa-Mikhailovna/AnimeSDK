@@ -5,16 +5,16 @@ class DNFFEFPKDPC;
 class JCKNEKIMNOB;
 namespace UnityEngine { class GameObject; }
 
-#define JCKNEKIMNOB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB8DEA90)
-#define JCKNEKIMNOB___C__DISPLAYCLASS6_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xB8E9550)
+#define JCKNEKIMNOB___C__DISPLAYCLASS6_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBFBCB00)
+#define JCKNEKIMNOB___C__DISPLAYCLASS6_0__EXECUTE_B__0_OFFSET UNITYSDK_OFFSET(0xBFC75D0)
 
-inline static constexpr unsigned int JCKNEKIMNOB___c__DisplayClass6_0_TypeDefinitionIndex = 79155;
+inline static constexpr unsigned int JCKNEKIMNOB___c__DisplayClass6_0_TypeDefinitionIndex = 80400;
 
 	class JCKNEKIMNOB___c__DisplayClass6_0 : public ::System::Object
 	{
 	public:
-		::DNFFEFPKDPC* item; // 0x10
-		::JCKNEKIMNOB* __4__this; // 0x18
+		::JCKNEKIMNOB* __4__this; // 0x10
+		::DNFFEFPKDPC* item; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + JCKNEKIMNOB___C__DISPLAYCLASS6_0_CTOR_OFFSET))(this);

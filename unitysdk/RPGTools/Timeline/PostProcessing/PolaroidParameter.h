@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Color.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_POLAROIDPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x105F70)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_POLAROIDPARAMETER_CTOR_OFFSET UNITYSDK_OFFSET(0x10BEB0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int PolaroidParameter_TypeDefinitionIndex = 49634;
+	inline static constexpr unsigned int PolaroidParameter_TypeDefinitionIndex = 50496;
 
 	struct alignas(4) PolaroidParameter
 	{

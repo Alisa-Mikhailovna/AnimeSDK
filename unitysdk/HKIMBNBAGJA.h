@@ -8,34 +8,34 @@ namespace RPG::Client::ActivityAlley { class AlleyPackComponent; }
 namespace UnityEngine { class Camera; }
 namespace UnityEngine { class Transform; }
 
-#define HKIMBNBAGJA_APODPKJBIHJ_OFFSET UNITYSDK_OFFSET(0x16C9CDF0)
-#define HKIMBNBAGJA_BFFOABNBGDK_OFFSET UNITYSDK_OFFSET(0x16C9CC20)
-#define HKIMBNBAGJA_CCIKCBFLPCC_1_OFFSET UNITYSDK_OFFSET(0x16C9CF60)
-#define HKIMBNBAGJA_CCIKCBFLPCC_OFFSET UNITYSDK_OFFSET(0x16C9CA50)
-#define HKIMBNBAGJA_CCTOR_OFFSET UNITYSDK_OFFSET(0x16C9D900)
-#define HKIMBNBAGJA_EGJHCGHNOGK_OFFSET UNITYSDK_OFFSET(0x16C9D650)
-#define HKIMBNBAGJA_KGLGIOFOODK_OFFSET UNITYSDK_OFFSET(0x16C9C7E0)
-#define HKIMBNBAGJA_NNOFFBBODFG_OFFSET UNITYSDK_OFFSET(0x16C9D310)
-#define HKIMBNBAGJA_PNBCOIKPMEA_OFFSET UNITYSDK_OFFSET(0x16C9CEE0)
+#define HKIMBNBAGJA_APODPKJBIHJ_OFFSET UNITYSDK_OFFSET(0x1781A030)
+#define HKIMBNBAGJA_BFFOABNBGDK_OFFSET UNITYSDK_OFFSET(0x17819E60)
+#define HKIMBNBAGJA_CCIKCBFLPCC_1_OFFSET UNITYSDK_OFFSET(0x1781A1A0)
+#define HKIMBNBAGJA_CCIKCBFLPCC_OFFSET UNITYSDK_OFFSET(0x17819C90)
+#define HKIMBNBAGJA_CCTOR_OFFSET UNITYSDK_OFFSET(0x1781AB40)
+#define HKIMBNBAGJA_EGJHCGHNOGK_OFFSET UNITYSDK_OFFSET(0x1781A890)
+#define HKIMBNBAGJA_KGLGIOFOODK_OFFSET UNITYSDK_OFFSET(0x17819A20)
+#define HKIMBNBAGJA_NNOFFBBODFG_OFFSET UNITYSDK_OFFSET(0x1781A550)
+#define HKIMBNBAGJA_PNBCOIKPMEA_OFFSET UNITYSDK_OFFSET(0x1781A120)
 
-inline static constexpr unsigned int HKIMBNBAGJA_TypeDefinitionIndex = 76228;
+inline static constexpr unsigned int HKIMBNBAGJA_TypeDefinitionIndex = 77472;
 
 	class HKIMBNBAGJA : public ::System::Object
 	{
 	public:
+		static ::UnityEngine::RaycastHit* StaticGet_EBAMJBAHGIB()
+		{
+			return (::UnityEngine::RaycastHit*)UnitySDK::FromName("", "HKIMBNBAGJA")->GetStaticField(0x16650);
+		}
+
 		static ::UnityEngine::RaycastHit* StaticGet_OOEBFCMJMBJ()
 		{
-			return (::UnityEngine::RaycastHit*)UnitySDK::FromName("", "HKIMBNBAGJA")->GetStaticField(0x45B0);
+			return (::UnityEngine::RaycastHit*)UnitySDK::FromName("", "HKIMBNBAGJA")->GetStaticField(0x16680);
 		}
 
 		static ::UnityEngine::RaycastHit* StaticGet_ADKIAOLDKGM()
 		{
-			return (::UnityEngine::RaycastHit*)UnitySDK::FromName("", "HKIMBNBAGJA")->GetStaticField(0x45E0);
-		}
-
-		static ::UnityEngine::RaycastHit* StaticGet_EBAMJBAHGIB()
-		{
-			return (::UnityEngine::RaycastHit*)UnitySDK::FromName("", "HKIMBNBAGJA")->GetStaticField(0x4610);
+			return (::UnityEngine::RaycastHit*)UnitySDK::FromName("", "HKIMBNBAGJA")->GetStaticField(0x166B0);
 		}
 
 		static ::System::Void _cctor()

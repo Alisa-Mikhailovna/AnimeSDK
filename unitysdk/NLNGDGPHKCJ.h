@@ -5,21 +5,21 @@ namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerDrinkMakerBartendInMainMission; }
 namespace System { class Object; }
 
-#define NLNGDGPHKCJ_BHEIANKOOPN_OFFSET UNITYSDK_OFFSET(0xC55F210)
-#define NLNGDGPHKCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC55EEA0)
-#define NLNGDGPHKCJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC55EEB0)
-#define NLNGDGPHKCJ_IDBIMHPJLOO_OFFSET UNITYSDK_OFFSET(0xC55F380)
-#define NLNGDGPHKCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC55EF70)
-#define NLNGDGPHKCJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC55F330)
-#define NLNGDGPHKCJ_TICK_OFFSET UNITYSDK_OFFSET(0xC55F2D0)
+#define NLNGDGPHKCJ_BHEIANKOOPN_OFFSET UNITYSDK_OFFSET(0xCD134F0)
+#define NLNGDGPHKCJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCD13180)
+#define NLNGDGPHKCJ_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCD13190)
+#define NLNGDGPHKCJ_IDBIMHPJLOO_OFFSET UNITYSDK_OFFSET(0xCD13660)
+#define NLNGDGPHKCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCD13250)
+#define NLNGDGPHKCJ_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCD13610)
+#define NLNGDGPHKCJ_TICK_OFFSET UNITYSDK_OFFSET(0xCD135B0)
 
-inline static constexpr unsigned int NLNGDGPHKCJ_TypeDefinitionIndex = 60046;
+inline static constexpr unsigned int NLNGDGPHKCJ_TypeDefinitionIndex = 61182;
 
 	class NLNGDGPHKCJ : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TriggerDrinkMakerBartendInMainMission* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::TriggerDrinkMakerBartendInMainMission* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerDrinkMakerBartendInMainMission* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerDrinkMakerBartendInMainMission*))((::PBYTE)hIl2Cpp + NLNGDGPHKCJ_CTOR_OFFSET))(this, a1, a2);

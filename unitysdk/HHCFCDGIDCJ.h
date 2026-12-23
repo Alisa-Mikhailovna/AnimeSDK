@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventurePauseTeamDataRefresh; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HHCFCDGIDCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16C00590)
-#define HHCFCDGIDCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C005C0)
+#define HHCFCDGIDCJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17774400)
+#define HHCFCDGIDCJ_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x17774430)
 
-inline static constexpr unsigned int HHCFCDGIDCJ_TypeDefinitionIndex = 59145;
+inline static constexpr unsigned int HHCFCDGIDCJ_TypeDefinitionIndex = 60277;
 
 	class HHCFCDGIDCJ
 	{

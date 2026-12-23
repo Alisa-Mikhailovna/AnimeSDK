@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetImmediateAction; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PGDHMFBMKNK_CTOR_OFFSET UNITYSDK_OFFSET(0xCAFF870)
-#define PGDHMFBMKNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCAFF8A0)
+#define PGDHMFBMKNK_CTOR_OFFSET UNITYSDK_OFFSET(0xD352230)
+#define PGDHMFBMKNK_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xD352260)
 
-inline static constexpr unsigned int PGDHMFBMKNK_TypeDefinitionIndex = 56713;
+inline static constexpr unsigned int PGDHMFBMKNK_TypeDefinitionIndex = 57842;
 
 	class PGDHMFBMKNK
 	{

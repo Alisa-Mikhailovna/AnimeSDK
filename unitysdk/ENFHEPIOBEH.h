@@ -6,18 +6,18 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 
-#define ENFHEPIOBEH_CTOR_OFFSET UNITYSDK_OFFSET(0x164BBB50)
-#define ENFHEPIOBEH_FILLNOTIFYTYPESTO_OFFSET UNITYSDK_OFFSET(0x164BBBF0)
-#define ENFHEPIOBEH_TOSTRING_OFFSET UNITYSDK_OFFSET(0x164BBD20)
-#define ENFHEPIOBEH__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0x164BBC80)
+#define ENFHEPIOBEH_CTOR_OFFSET UNITYSDK_OFFSET(0x16F81820)
+#define ENFHEPIOBEH_FILLNOTIFYTYPESTO_OFFSET UNITYSDK_OFFSET(0x16F818C0)
+#define ENFHEPIOBEH_TOSTRING_OFFSET UNITYSDK_OFFSET(0x16F819F0)
+#define ENFHEPIOBEH__DOCHECKIMPL_OFFSET UNITYSDK_OFFSET(0x16F81950)
 
-inline static constexpr unsigned int ENFHEPIOBEH_TypeDefinitionIndex = 61155;
+inline static constexpr unsigned int ENFHEPIOBEH_TypeDefinitionIndex = 62292;
 
 	class ENFHEPIOBEH : public ::RPG::Client::SyncCheckItemBase
 	{
 	public:
-		::System::UInt32 CEEADNDBJPJ; // 0x10
-		::System::UInt32 OFEEMOCGHCA; // 0x14
+		::System::UInt32 OFEEMOCGHCA; // 0x10
+		::System::UInt32 CEEADNDBJPJ; // 0x14
 		::System::Void _ctor(::System::Object* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Object*))((::PBYTE)hIl2Cpp + ENFHEPIOBEH_CTOR_OFFSET))(this, a1);

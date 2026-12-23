@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/Matrix4x4.h"
 #include "unitysdk/UnityEngine/Vector3.h"
 
-#define CPGHIOFODKC_IENCPPOEFKI_OFFSET UNITYSDK_OFFSET(0xFABD0)
-#define CPGHIOFODKC_OHEKBCCJNFJ_OFFSET UNITYSDK_OFFSET(0xFABB0)
+#define CPGHIOFODKC_IENCPPOEFKI_OFFSET UNITYSDK_OFFSET(0x101C10)
+#define CPGHIOFODKC_OHEKBCCJNFJ_OFFSET UNITYSDK_OFFSET(0x101BF0)
 
-inline static constexpr unsigned int CPGHIOFODKC_TypeDefinitionIndex = 70382;
+inline static constexpr unsigned int CPGHIOFODKC_TypeDefinitionIndex = 71584;
 
 	struct alignas(4) CPGHIOFODKC
 	{

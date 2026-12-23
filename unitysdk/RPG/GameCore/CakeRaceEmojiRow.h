@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class CakeRaceEmojiRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKERACEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E760CF0)
-#define RPG_GAMECORE_CAKERACEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E760B80)
+#define RPG_GAMECORE_CAKERACEEMOJIROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F60F950)
+#define RPG_GAMECORE_CAKERACEEMOJIROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F60F7E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceEmojiRow_TypeDefinitionIndex = 11021;
+	inline static constexpr unsigned int CakeRaceEmojiRow_TypeDefinitionIndex = 11353;
 
 	class CakeRaceEmojiRow : public ::System::Object
 	{

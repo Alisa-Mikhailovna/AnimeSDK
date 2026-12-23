@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 namespace XLua { class LuaTable; }
 
-#define NOGHFLBAFGE_CTOR_OFFSET UNITYSDK_OFFSET(0xC5D8090)
+#define NOGHFLBAFGE_CTOR_OFFSET UNITYSDK_OFFSET(0xCD94780)
 
-inline static constexpr unsigned int NOGHFLBAFGE_TypeDefinitionIndex = 60705;
+inline static constexpr unsigned int NOGHFLBAFGE_TypeDefinitionIndex = 61842;
 
 	class NOGHFLBAFGE : public ::System::Object
 	{

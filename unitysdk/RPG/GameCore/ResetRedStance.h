@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ResetRedStance; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_RESETREDSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBD49E0)
-#define RPG_GAMECORE_RESETREDSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBD49F0)
-#define RPG_GAMECORE_RESETREDSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBD49A0)
+#define RPG_GAMECORE_RESETREDSTANCE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA7BCB0)
+#define RPG_GAMECORE_RESETREDSTANCE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA7BCC0)
+#define RPG_GAMECORE_RESETREDSTANCE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA7BC70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ResetRedStance_TypeDefinitionIndex = 23051;
+	inline static constexpr unsigned int ResetRedStance_TypeDefinitionIndex = 23699;
 
 	class ResetRedStance : public ::RPG::GameCore::TaskConfig
 	{

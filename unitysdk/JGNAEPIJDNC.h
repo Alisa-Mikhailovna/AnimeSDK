@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JGNAEPIJDNC_TypeDefinitionIndex = 34391;
+inline static constexpr unsigned int JGNAEPIJDNC_TypeDefinitionIndex = 35149;
 
 	enum class JGNAEPIJDNC : ::System::Int32
 	{

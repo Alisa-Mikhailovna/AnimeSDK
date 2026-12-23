@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class InclinationTextRow; }
 
-#define RPG_GAMECORE_INCLINATIONTEXTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9993C0)
-#define RPG_GAMECORE_INCLINATIONTEXTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E999210)
+#define RPG_GAMECORE_INCLINATIONTEXTROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F872D40)
+#define RPG_GAMECORE_INCLINATIONTEXTROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F872B90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int InclinationTextRow_TypeDefinitionIndex = 13962;
+	inline static constexpr unsigned int InclinationTextRow_TypeDefinitionIndex = 14328;
 
 	class InclinationTextRow : public ::System::Object
 	{

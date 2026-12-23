@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int IDHAIJDALAH_ValueModifyType_TypeDefinitionIndex = 76341;
+inline static constexpr unsigned int IDHAIJDALAH_ValueModifyType_TypeDefinitionIndex = 77585;
 
 	enum class IDHAIJDALAH_ValueModifyType : ::System::Int32
 	{

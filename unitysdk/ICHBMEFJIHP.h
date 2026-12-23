@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::GameCore { class SpecialAvatarRow; }
 
-#define ICHBMEFJIHP_CTOR_OFFSET UNITYSDK_OFFSET(0x16DF95F0)
-#define ICHBMEFJIHP_JPCDOHJACOI_OFFSET UNITYSDK_OFFSET(0x16DF9550)
+#define ICHBMEFJIHP_CTOR_OFFSET UNITYSDK_OFFSET(0x1793D740)
+#define ICHBMEFJIHP_JPCDOHJACOI_OFFSET UNITYSDK_OFFSET(0x1793D6A0)
 
-inline static constexpr unsigned int ICHBMEFJIHP_TypeDefinitionIndex = 64090;
+inline static constexpr unsigned int ICHBMEFJIHP_TypeDefinitionIndex = 65268;
 
 	class ICHBMEFJIHP : public ::System::Object
 	{

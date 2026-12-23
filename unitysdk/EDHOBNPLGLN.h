@@ -5,10 +5,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TransitEnvProfile; }
 
-#define EDHOBNPLGLN_CTOR_OFFSET UNITYSDK_OFFSET(0x140D2940)
-#define EDHOBNPLGLN_PLNCKLJOJME_OFFSET UNITYSDK_OFFSET(0x140D2950)
+#define EDHOBNPLGLN_CTOR_OFFSET UNITYSDK_OFFSET(0x15CFE180)
+#define EDHOBNPLGLN_PLNCKLJOJME_OFFSET UNITYSDK_OFFSET(0x15CFE190)
 
-inline static constexpr unsigned int EDHOBNPLGLN_TypeDefinitionIndex = 60033;
+inline static constexpr unsigned int EDHOBNPLGLN_TypeDefinitionIndex = 61169;
 
 	class EDHOBNPLGLN : public ::BAHCPACOGOI
 	{

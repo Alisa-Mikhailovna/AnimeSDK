@@ -4,18 +4,18 @@
 class HIMPJFMPEPA;
 namespace System { class Object; }
 
-#define HIMPJFMPEPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F8993D0)
-#define HIMPJFMPEPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F899400)
-#define HIMPJFMPEPA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F899410)
+#define HIMPJFMPEPA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2076CF70)
+#define HIMPJFMPEPA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2076CFA0)
+#define HIMPJFMPEPA___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2076CFB0)
 
-inline static constexpr unsigned int HIMPJFMPEPA___c_TypeDefinitionIndex = 26407;
+inline static constexpr unsigned int HIMPJFMPEPA___c_TypeDefinitionIndex = 27065;
 
 	class HIMPJFMPEPA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x32920);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1E480);
 		}
 
 		static ::System::Void _cctor()

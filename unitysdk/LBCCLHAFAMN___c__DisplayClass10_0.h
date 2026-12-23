@@ -4,16 +4,16 @@
 class ALMFLCJCHKP;
 class LBCCLHAFAMN;
 
-#define LBCCLHAFAMN___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xBE84560)
-#define LBCCLHAFAMN___C__DISPLAYCLASS10_0___UPDATESOLDIERSTATE_B__0_OFFSET UNITYSDK_OFFSET(0xBE85430)
+#define LBCCLHAFAMN___C__DISPLAYCLASS10_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC5BCBB0)
+#define LBCCLHAFAMN___C__DISPLAYCLASS10_0___UPDATESOLDIERSTATE_B__0_OFFSET UNITYSDK_OFFSET(0xC5BDA80)
 
-inline static constexpr unsigned int LBCCLHAFAMN___c__DisplayClass10_0_TypeDefinitionIndex = 80702;
+inline static constexpr unsigned int LBCCLHAFAMN___c__DisplayClass10_0_TypeDefinitionIndex = 82283;
 
 	class LBCCLHAFAMN___c__DisplayClass10_0 : public ::System::Object
 	{
 	public:
-		::LBCCLHAFAMN* __4__this; // 0x10
-		::ALMFLCJCHKP* entity; // 0x18
+		::ALMFLCJCHKP* entity; // 0x10
+		::LBCCLHAFAMN* __4__this; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + LBCCLHAFAMN___C__DISPLAYCLASS10_0_CTOR_OFFSET))(this);

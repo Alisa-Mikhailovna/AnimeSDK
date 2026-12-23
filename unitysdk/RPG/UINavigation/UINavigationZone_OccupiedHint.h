@@ -3,7 +3,7 @@
 
 namespace RPG::UINavigation
 {
-	inline static constexpr unsigned int UINavigationZone_OccupiedHint_TypeDefinitionIndex = 52834;
+	inline static constexpr unsigned int UINavigationZone_OccupiedHint_TypeDefinitionIndex = 53924;
 
 	enum class UINavigationZone_OccupiedHint : ::System::Int32
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropInitFarmElement; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPINITFARMELEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB66C20)
-#define RPG_GAMECORE_PROPINITFARMELEMENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB66C30)
-#define RPG_GAMECORE_PROPINITFARMELEMENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB66BF0)
+#define RPG_GAMECORE_PROPINITFARMELEMENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA3E8F0)
+#define RPG_GAMECORE_PROPINITFARMELEMENT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA3E900)
+#define RPG_GAMECORE_PROPINITFARMELEMENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA3E8C0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropInitFarmElement_TypeDefinitionIndex = 22495;
+	inline static constexpr unsigned int PropInitFarmElement_TypeDefinitionIndex = 23142;
 
 	class PropInitFarmElement : public ::RPG::GameCore::TaskConfig
 	{

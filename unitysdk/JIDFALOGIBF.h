@@ -3,10 +3,10 @@
 #include "unitysdk/BOIKIMJHDHK.h"
 #include "unitysdk/CAHKKMIFGGB.h"
 
-#define JIDFALOGIBF_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xBA109E0)
-#define JIDFALOGIBF_CTOR_OFFSET UNITYSDK_OFFSET(0xBA10A80)
+#define JIDFALOGIBF_CJDNCBHLOGD_OFFSET UNITYSDK_OFFSET(0xC0F80F0)
+#define JIDFALOGIBF_CTOR_OFFSET UNITYSDK_OFFSET(0xC0F8190)
 
-inline static constexpr unsigned int JIDFALOGIBF_TypeDefinitionIndex = 66508;
+inline static constexpr unsigned int JIDFALOGIBF_TypeDefinitionIndex = 67700;
 
 	class JIDFALOGIBF : public ::BOIKIMJHDHK
 	{

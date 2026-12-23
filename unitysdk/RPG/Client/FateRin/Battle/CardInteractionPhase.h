@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int CardInteractionPhase_TypeDefinitionIndex = 83662;
+	inline static constexpr unsigned int CardInteractionPhase_TypeDefinitionIndex = 85589;
 
 	enum class CardInteractionPhase : ::System::Int32
 	{

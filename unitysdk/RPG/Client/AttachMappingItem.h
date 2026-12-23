@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ATTACHMAPPINGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD003140)
+#define RPG_CLIENT_ATTACHMAPPINGITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F3A70)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AttachMappingItem_TypeDefinitionIndex = 70864;
+	inline static constexpr unsigned int AttachMappingItem_TypeDefinitionIndex = 72067;
 
 	class AttachMappingItem : public ::System::Object
 	{

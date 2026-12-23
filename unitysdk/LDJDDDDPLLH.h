@@ -1,0 +1,21 @@
+#pragma once
+#include "unitysdk/unitysdk.h"
+
+inline static constexpr unsigned int LDJDDDDPLLH_TypeDefinitionIndex = 29236;
+
+	enum class LDJDDDDPLLH : ::System::Int32
+	{
+		NLCDGIPGFDJ = 0,
+		MNLFFJBDCLE = 10654,
+		HDIEBDLPPJO = 10658,
+		HLHCIHJMHLO = 10645,
+		MMMGCMCBKEJ = 10648,
+		OPJKKCJNMFN = 10655,
+		CDGDGFBFPLM = 10657,
+		AKOFJGPLEJC = 10646,
+		DNPCJGLDFNP = 10659,
+		MGAOFOLOCEC = 10652,
+		CPHEINAINCA = 10651,
+		FLPCLJKPHEN = 10643,
+		CLBPFNIGEJO = 10656,
+	};

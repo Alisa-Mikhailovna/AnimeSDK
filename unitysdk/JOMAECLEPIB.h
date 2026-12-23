@@ -5,7 +5,7 @@ class AMFNPJFKAOH;
 class EAKMNIMFGGK;
 class EJCLAFODBMD;
 class FOACJPEHDKO;
-class FOACJPEHDKO_JNPNKBMJIPH;
+class FOACJPEHDKO_HNPBEHNHICE;
 class FOHGGGFAGNK;
 class JBBAMLKCDKG;
 class KCJNGDLDKFG;
@@ -20,38 +20,38 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define JOMAECLEPIB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBAD4220)
-#define JOMAECLEPIB_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAD53E0)
-#define JOMAECLEPIB_CTOR_OFFSET UNITYSDK_OFFSET(0xBAD41A0)
-#define JOMAECLEPIB_KAFHHKCGAEN_OFFSET UNITYSDK_OFFSET(0xBAD4620)
-#define JOMAECLEPIB_MCHILAAHBLH_OFFSET UNITYSDK_OFFSET(0xBAD4DA0)
-#define JOMAECLEPIB_MGEFMEFCICP_OFFSET UNITYSDK_OFFSET(0xBAD5250)
+#define JOMAECLEPIB_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xC1C5110)
+#define JOMAECLEPIB_CCTOR_OFFSET UNITYSDK_OFFSET(0xC1C62D0)
+#define JOMAECLEPIB_CTOR_OFFSET UNITYSDK_OFFSET(0xC1C50A0)
+#define JOMAECLEPIB_KAFHHKCGAEN_OFFSET UNITYSDK_OFFSET(0xC1C5510)
+#define JOMAECLEPIB_MCHILAAHBLH_OFFSET UNITYSDK_OFFSET(0xC1C5C90)
+#define JOMAECLEPIB_MGEFMEFCICP_OFFSET UNITYSDK_OFFSET(0xC1C6140)
 
-inline static constexpr unsigned int JOMAECLEPIB_TypeDefinitionIndex = 82539;
+inline static constexpr unsigned int JOMAECLEPIB_TypeDefinitionIndex = 84449;
 
 	class JOMAECLEPIB : public ::System::Object
 	{
 	public:
-		::JBBAMLKCDKG* KCBGOKGEIDD; // 0x10
-		::OBJANKHLNGO* GJALMBBNNOF; // 0x18
-		::AMFNPJFKAOH* BDLGFMBOOGC; // 0x20
-		::OADFMMPLOGL* KEFLCNICLED; // 0x28
-		::EAKMNIMFGGK* NHBLHOGMAHA; // 0x30
-		::RPG::Client::MechCraft::ViewModel::MechCraftTalentActorViewModel_Factory* JCCDFLJFLNJ; // 0x38
-		::RPG::Client::MechCraft::ViewModel::MechCraftCoinViewModel* HPIBHGDEBOH; // 0x40
-		::KPOPHKNMCAJ* JNMEHDHDMMI; // 0x48
+		::OADFMMPLOGL* KEFLCNICLED; // 0x10
+		::JBBAMLKCDKG* KCBGOKGEIDD; // 0x18
+		::EJCLAFODBMD* FALCIBDCBJK; // 0x20
+		::RPG::Client::MechCraft::ViewModel::MechCraftTalentActorViewModel_Factory* JCCDFLJFLNJ; // 0x28
+		::FOACJPEHDKO_HNPBEHNHICE* PGCEEDIPLJJ; // 0x30
+		::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointPhaseViewModel_Factory* FDENINIIPHM; // 0x38
+		::OBJANKHLNGO* GJALMBBNNOF; // 0x40
+		::AMFNPJFKAOH* BDLGFMBOOGC; // 0x48
 		::KCJNGDLDKFG* JGJPOOFDENC; // 0x50
-		::FOACJPEHDKO_JNPNKBMJIPH* PGCEEDIPLJJ; // 0x58
-		::EJCLAFODBMD* FALCIBDCBJK; // 0x60
-		::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointPhaseViewModel_Factory* FDENINIIPHM; // 0x68
+		::KPOPHKNMCAJ* JNMEHDHDMMI; // 0x58
+		::RPG::Client::MechCraft::ViewModel::MechCraftCoinViewModel* HPIBHGDEBOH; // 0x60
+		::EAKMNIMFGGK* NHBLHOGMAHA; // 0x68
 		static ::Il2CppArray<::System::UInt32>** StaticGet_NDBPHCCELGB()
 		{
-			return (::Il2CppArray<::System::UInt32>**)UnitySDK::FromName("", "JOMAECLEPIB")->GetStaticField(0x1C2B0);
+			return (::Il2CppArray<::System::UInt32>**)UnitySDK::FromName("", "JOMAECLEPIB")->GetStaticField(0x13150);
 		}
 
-		::System::Void _ctor(::AMFNPJFKAOH* a1, ::FOACJPEHDKO_JNPNKBMJIPH* a2, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentActorViewModel_Factory* a3, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointPhaseViewModel_Factory* a4, ::EAKMNIMFGGK* a5, ::KCJNGDLDKFG* a6, ::OBJANKHLNGO* a7, ::KPOPHKNMCAJ* a8, ::OADFMMPLOGL* a9, ::JBBAMLKCDKG* a10, ::RPG::Client::MechCraft::ViewModel::MechCraftCoinViewModel* a11, ::EJCLAFODBMD* a12)
+		::System::Void _ctor(::AMFNPJFKAOH* a1, ::FOACJPEHDKO_HNPBEHNHICE* a2, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentActorViewModel_Factory* a3, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointPhaseViewModel_Factory* a4, ::EAKMNIMFGGK* a5, ::KCJNGDLDKFG* a6, ::OBJANKHLNGO* a7, ::KPOPHKNMCAJ* a8, ::OADFMMPLOGL* a9, ::JBBAMLKCDKG* a10, ::RPG::Client::MechCraft::ViewModel::MechCraftCoinViewModel* a11, ::EJCLAFODBMD* a12)
 		{
-			return ((::System::Void(*)(::PVOID, ::AMFNPJFKAOH*, ::FOACJPEHDKO_JNPNKBMJIPH*, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentActorViewModel_Factory*, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointPhaseViewModel_Factory*, ::EAKMNIMFGGK*, ::KCJNGDLDKFG*, ::OBJANKHLNGO*, ::KPOPHKNMCAJ*, ::OADFMMPLOGL*, ::JBBAMLKCDKG*, ::RPG::Client::MechCraft::ViewModel::MechCraftCoinViewModel*, ::EJCLAFODBMD*))((::PBYTE)hIl2Cpp + JOMAECLEPIB_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12);
+			return ((::System::Void(*)(::PVOID, ::AMFNPJFKAOH*, ::FOACJPEHDKO_HNPBEHNHICE*, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentActorViewModel_Factory*, ::RPG::Client::MechCraft::ViewModel::MechCraftTalentPointPhaseViewModel_Factory*, ::EAKMNIMFGGK*, ::KCJNGDLDKFG*, ::OBJANKHLNGO*, ::KPOPHKNMCAJ*, ::OADFMMPLOGL*, ::JBBAMLKCDKG*, ::RPG::Client::MechCraft::ViewModel::MechCraftCoinViewModel*, ::EJCLAFODBMD*))((::PBYTE)hIl2Cpp + JOMAECLEPIB_CTOR_OFFSET))(this, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12);
 		}
 
 		static ::System::Void _cctor()

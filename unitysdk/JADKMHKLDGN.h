@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int JADKMHKLDGN_TypeDefinitionIndex = 75544;
+inline static constexpr unsigned int JADKMHKLDGN_TypeDefinitionIndex = 76778;
 
 	class JADKMHKLDGN
 	{

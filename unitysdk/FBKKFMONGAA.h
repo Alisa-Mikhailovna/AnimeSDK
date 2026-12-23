@@ -5,10 +5,10 @@
 class NKIJFPHFJCO;
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 
-#define FBKKFMONGAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6D3DC0)
-#define FBKKFMONGAA_LICOGDLBFGE_OFFSET UNITYSDK_OFFSET(0x1D6D3C80)
+#define FBKKFMONGAA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E516DD0)
+#define FBKKFMONGAA_LICOGDLBFGE_OFFSET UNITYSDK_OFFSET(0x1E516C90)
 
-inline static constexpr unsigned int FBKKFMONGAA_TypeDefinitionIndex = 42752;
+inline static constexpr unsigned int FBKKFMONGAA_TypeDefinitionIndex = 43397;
 
 	class FBKKFMONGAA : public ::DIGCDGKOBMK
 	{

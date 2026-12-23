@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_COLORMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDD0460)
+#define MIHOYO_SDK_COLORMODEL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBEC970)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int ColorModel_TypeDefinitionIndex = 7895;
+	inline static constexpr unsigned int ColorModel_TypeDefinitionIndex = 7940;
 
 	class ColorModel : public ::System::Object
 	{

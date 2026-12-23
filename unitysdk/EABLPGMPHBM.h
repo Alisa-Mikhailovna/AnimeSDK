@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetFetchBattleEventEntityList; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define EABLPGMPHBM_CTOR_OFFSET UNITYSDK_OFFSET(0x1345FF40)
-#define EABLPGMPHBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1345FF90)
+#define EABLPGMPHBM_CTOR_OFFSET UNITYSDK_OFFSET(0x14502080)
+#define EABLPGMPHBM_EVALUATE_OFFSET UNITYSDK_OFFSET(0x14AF8B20)
 
-inline static constexpr unsigned int EABLPGMPHBM_TypeDefinitionIndex = 60403;
+inline static constexpr unsigned int EABLPGMPHBM_TypeDefinitionIndex = 61539;
 
 	class EABLPGMPHBM
 	{

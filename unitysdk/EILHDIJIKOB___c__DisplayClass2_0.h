@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class IFPAJBFOHLN;
 
-#define EILHDIJIKOB___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x164105F0)
-#define EILHDIJIKOB___C__DISPLAYCLASS2_0__HASEXPERTINNODE_B__0_OFFSET UNITYSDK_OFFSET(0x16410850)
+#define EILHDIJIKOB___C__DISPLAYCLASS2_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16ECE360)
+#define EILHDIJIKOB___C__DISPLAYCLASS2_0__HASEXPERTINNODE_B__0_OFFSET UNITYSDK_OFFSET(0x16ECE5C0)
 
-inline static constexpr unsigned int EILHDIJIKOB___c__DisplayClass2_0_TypeDefinitionIndex = 66631;
+inline static constexpr unsigned int EILHDIJIKOB___c__DisplayClass2_0_TypeDefinitionIndex = 67823;
 
 	class EILHDIJIKOB___c__DisplayClass2_0 : public ::System::Object
 	{

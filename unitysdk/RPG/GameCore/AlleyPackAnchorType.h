@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AlleyPackAnchorType_TypeDefinitionIndex = 12695;
+	inline static constexpr unsigned int AlleyPackAnchorType_TypeDefinitionIndex = 13060;
 
 	enum class AlleyPackAnchorType : ::System::Int32
 	{

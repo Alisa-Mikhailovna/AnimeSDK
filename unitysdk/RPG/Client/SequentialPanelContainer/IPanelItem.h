@@ -3,7 +3,7 @@
 
 namespace RPG::Client::SequentialPanelContainer
 {
-	inline static constexpr unsigned int IPanelItem_TypeDefinitionIndex = 76904;
+	inline static constexpr unsigned int IPanelItem_TypeDefinitionIndex = 78148;
 
 	class IPanelItem
 	{

@@ -5,7 +5,7 @@
 namespace System { class String; }
 namespace System { class Uri_MoreInfo; }
 
-#define SYSTEM_URI_URIINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x20397090)
+#define SYSTEM_URI_URIINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x21290B70)
 
 namespace System
 {
@@ -14,11 +14,11 @@ namespace System
 	class Uri_UriInfo : public ::System::Object
 	{
 	public:
-		::System::String* String; // 0x10
-		::System::String* DnsSafeHost; // 0x18
-		::System::String* ScopeId; // 0x20
-		::System::Uri_MoreInfo* MoreInfo; // 0x28
-		::System::String* Host; // 0x30
+		::System::Uri_MoreInfo* MoreInfo; // 0x10
+		::System::String* Host; // 0x18
+		::System::String* DnsSafeHost; // 0x20
+		::System::String* String; // 0x28
+		::System::String* ScopeId; // 0x30
 		::System::Uri_Offset Offset; // 0x38
 		::System::Void _ctor()
 		{

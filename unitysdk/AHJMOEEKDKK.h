@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCurrentSkillType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AHJMOEEKDKK_CTOR_OFFSET UNITYSDK_OFFSET(0xF143CB0)
-#define AHJMOEEKDKK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF143CE0)
+#define AHJMOEEKDKK_CTOR_OFFSET UNITYSDK_OFFSET(0xF58D2D0)
+#define AHJMOEEKDKK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xF58D300)
 
-inline static constexpr unsigned int AHJMOEEKDKK_TypeDefinitionIndex = 55766;
+inline static constexpr unsigned int AHJMOEEKDKK_TypeDefinitionIndex = 56895;
 
 	class AHJMOEEKDKK
 	{

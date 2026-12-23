@@ -5,9 +5,9 @@ namespace System::Threading { class ThreadAbortException; }
 namespace System::Threading::Tasks { class ITaskCompletionAction; }
 namespace System::Threading::Tasks { class Task; }
 
-#define SYSTEM_THREADING_TASKS_COMPLETIONACTIONINVOKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2D5D20)
-#define SYSTEM_THREADING_TASKS_COMPLETIONACTIONINVOKER_EXECUTEWORKITEM_OFFSET UNITYSDK_OFFSET(0x1D2D5D30)
-#define SYSTEM_THREADING_TASKS_COMPLETIONACTIONINVOKER_MARKABORTED_OFFSET UNITYSDK_OFFSET(0x1D2D5E30)
+#define SYSTEM_THREADING_TASKS_COMPLETIONACTIONINVOKER_CTOR_OFFSET UNITYSDK_OFFSET(0x1E114760)
+#define SYSTEM_THREADING_TASKS_COMPLETIONACTIONINVOKER_EXECUTEWORKITEM_OFFSET UNITYSDK_OFFSET(0x1E114770)
+#define SYSTEM_THREADING_TASKS_COMPLETIONACTIONINVOKER_MARKABORTED_OFFSET UNITYSDK_OFFSET(0x1E114870)
 
 namespace System::Threading::Tasks
 {
@@ -16,8 +16,8 @@ namespace System::Threading::Tasks
 	class CompletionActionInvoker : public ::System::Object
 	{
 	public:
-		::System::Threading::Tasks::ITaskCompletionAction* m_action; // 0x10
-		::System::Threading::Tasks::Task* m_completingTask; // 0x18
+		::System::Threading::Tasks::Task* m_completingTask; // 0x10
+		::System::Threading::Tasks::ITaskCompletionAction* m_action; // 0x18
 		::System::Void _ctor(::System::Threading::Tasks::ITaskCompletionAction* a1, ::System::Threading::Tasks::Task* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Threading::Tasks::ITaskCompletionAction*, ::System::Threading::Tasks::Task*))((::PBYTE)hIl2Cpp + SYSTEM_THREADING_TASKS_COMPLETIONACTIONINVOKER_CTOR_OFFSET))(this, a1, a2);

@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-inline static constexpr unsigned int ODECAOOPEIJ_TypeDefinitionIndex = 45347;
+inline static constexpr unsigned int ODECAOOPEIJ_TypeDefinitionIndex = 46171;
 
 	class ODECAOOPEIJ : public ::System::Object
 	{

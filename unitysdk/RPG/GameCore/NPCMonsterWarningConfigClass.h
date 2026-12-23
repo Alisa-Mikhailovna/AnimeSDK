@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class AdvSceneDangerMonsterWarningConfig; }
 namespace RPG::GameCore { class NPCMonsterWarningConfigClass; }
 
-#define RPG_GAMECORE_NPCMONSTERWARNINGCONFIGCLASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAEC1A0)
-#define RPG_GAMECORE_NPCMONSTERWARNINGCONFIGCLASS_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EAEC110)
+#define RPG_GAMECORE_NPCMONSTERWARNINGCONFIGCLASS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F996780)
+#define RPG_GAMECORE_NPCMONSTERWARNINGCONFIGCLASS_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9966F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NPCMonsterWarningConfigClass_TypeDefinitionIndex = 17792;
+	inline static constexpr unsigned int NPCMonsterWarningConfigClass_TypeDefinitionIndex = 18412;
 
 	class NPCMonsterWarningConfigClass : public ::RPG::GameCore::JsonConfig
 	{

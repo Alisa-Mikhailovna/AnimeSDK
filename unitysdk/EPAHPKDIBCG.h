@@ -3,10 +3,10 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define EPAHPKDIBCG_CTOR_OFFSET UNITYSDK_OFFSET(0x164E05E0)
-#define EPAHPKDIBCG_GET_REASON_OFFSET UNITYSDK_OFFSET(0x164E05D0)
+#define EPAHPKDIBCG_CTOR_OFFSET UNITYSDK_OFFSET(0x16FB6410)
+#define EPAHPKDIBCG_GET_REASON_OFFSET UNITYSDK_OFFSET(0x16FB6400)
 
-inline static constexpr unsigned int EPAHPKDIBCG_TypeDefinitionIndex = 71359;
+inline static constexpr unsigned int EPAHPKDIBCG_TypeDefinitionIndex = 72565;
 
 	class EPAHPKDIBCG : public ::System::Exception
 	{

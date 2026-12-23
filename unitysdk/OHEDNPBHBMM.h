@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureTriggerFastRun; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OHEDNPBHBMM_CTOR_OFFSET UNITYSDK_OFFSET(0xC71C520)
-#define OHEDNPBHBMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC71C550)
+#define OHEDNPBHBMM_CTOR_OFFSET UNITYSDK_OFFSET(0xCF46050)
+#define OHEDNPBHBMM_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF46080)
 
-inline static constexpr unsigned int OHEDNPBHBMM_TypeDefinitionIndex = 59162;
+inline static constexpr unsigned int OHEDNPBHBMM_TypeDefinitionIndex = 60294;
 
 	class OHEDNPBHBMM
 	{

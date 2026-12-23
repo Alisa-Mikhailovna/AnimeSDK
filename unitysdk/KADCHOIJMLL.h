@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define KADCHOIJMLL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD79EF0)
+#define KADCHOIJMLL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8AA860)
 
-inline static constexpr unsigned int KADCHOIJMLL_TypeDefinitionIndex = 43323;
+inline static constexpr unsigned int KADCHOIJMLL_TypeDefinitionIndex = 43971;
 
 	class KADCHOIJMLL : public ::System::Object
 	{

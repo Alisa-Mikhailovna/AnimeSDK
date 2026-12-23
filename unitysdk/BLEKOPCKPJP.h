@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/FloorConnectivityData.h"
 
-#define BLEKOPCKPJP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3FDA20)
-#define BLEKOPCKPJP_SETUPDATA_OFFSET UNITYSDK_OFFSET(0xC3FD270)
+#define BLEKOPCKPJP_CTOR_OFFSET UNITYSDK_OFFSET(0xCAD7F00)
+#define BLEKOPCKPJP_SETUPDATA_OFFSET UNITYSDK_OFFSET(0xCAD7730)
 
-inline static constexpr unsigned int BLEKOPCKPJP_TypeDefinitionIndex = 65677;
+inline static constexpr unsigned int BLEKOPCKPJP_TypeDefinitionIndex = 66865;
 
 	class BLEKOPCKPJP : public ::RPG::Client::FloorConnectivityData
 	{

@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace UnityEngine { class Camera; }
 
-#define SRDEBUGGER_SERVICES_IMPLEMENTATION_DEBUGCAMERASERVICEIMPL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFF15E0)
-#define SRDEBUGGER_SERVICES_IMPLEMENTATION_DEBUGCAMERASERVICEIMPL_GET_CAMERA_OFFSET UNITYSDK_OFFSET(0x1FFF1800)
+#define SRDEBUGGER_SERVICES_IMPLEMENTATION_DEBUGCAMERASERVICEIMPL_CTOR_OFFSET UNITYSDK_OFFSET(0x20EECB00)
+#define SRDEBUGGER_SERVICES_IMPLEMENTATION_DEBUGCAMERASERVICEIMPL_GET_CAMERA_OFFSET UNITYSDK_OFFSET(0x20EECD20)
 
 namespace SRDebugger::Services::Implementation
 {
-	inline static constexpr unsigned int DebugCameraServiceImpl_TypeDefinitionIndex = 39004;
+	inline static constexpr unsigned int DebugCameraServiceImpl_TypeDefinitionIndex = 39663;
 
 	class DebugCameraServiceImpl : public ::System::Object
 	{

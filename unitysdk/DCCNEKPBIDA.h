@@ -3,9 +3,9 @@
 #include "unitysdk/System/Object.h"
 class ECNEEKNHIOE;
 
-#define DCCNEKPBIDA_CTOR_OFFSET UNITYSDK_OFFSET(0xEBA1520)
+#define DCCNEKPBIDA_CTOR_OFFSET UNITYSDK_OFFSET(0xF85D740)
 
-inline static constexpr unsigned int DCCNEKPBIDA_TypeDefinitionIndex = 83345;
+inline static constexpr unsigned int DCCNEKPBIDA_TypeDefinitionIndex = 85272;
 
 	class DCCNEKPBIDA : public ::System::Object
 	{

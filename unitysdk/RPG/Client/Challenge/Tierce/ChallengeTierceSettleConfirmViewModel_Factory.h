@@ -3,24 +3,24 @@
 #include "unitysdk/System/Object.h"
 class ILDNJGBJGPF;
 class JBKNCCIENIP;
-class PIMCPBPFGMB_CJHAABBOLCF;
+class PIMCPBPFGMB_HFENLNGCLOM;
 namespace RPG::Client::Challenge::Tierce { class ChallengeTierceSettleConfirmViewModel; }
 
-#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCESETTLECONFIRMVIEWMODEL_FACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0xD2BA5B0)
-#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCESETTLECONFIRMVIEWMODEL_FACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xD2BA5A0)
+#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCESETTLECONFIRMVIEWMODEL_FACTORY_CREATE_OFFSET UNITYSDK_OFFSET(0xDBF2760)
+#define RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCESETTLECONFIRMVIEWMODEL_FACTORY_CTOR_OFFSET UNITYSDK_OFFSET(0xDBF2750)
 
 namespace RPG::Client::Challenge::Tierce
 {
-	inline static constexpr unsigned int ChallengeTierceSettleConfirmViewModel_Factory_TypeDefinitionIndex = 84400;
+	inline static constexpr unsigned int ChallengeTierceSettleConfirmViewModel_Factory_TypeDefinitionIndex = 87072;
 
 	class ChallengeTierceSettleConfirmViewModel_Factory : public ::System::Object
 	{
 	public:
-		::PIMCPBPFGMB_CJHAABBOLCF* _ResultFactory; // 0x10
-		::JBKNCCIENIP* _WindowService; // 0x18
-		::System::Void _ctor(::JBKNCCIENIP* a1, ::PIMCPBPFGMB_CJHAABBOLCF* a2)
+		::JBKNCCIENIP* _WindowService; // 0x10
+		::PIMCPBPFGMB_HFENLNGCLOM* _ResultFactory; // 0x18
+		::System::Void _ctor(::JBKNCCIENIP* a1, ::PIMCPBPFGMB_HFENLNGCLOM* a2)
 		{
-			return ((::System::Void(*)(::PVOID, ::JBKNCCIENIP*, ::PIMCPBPFGMB_CJHAABBOLCF*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCESETTLECONFIRMVIEWMODEL_FACTORY_CTOR_OFFSET))(this, a1, a2);
+			return ((::System::Void(*)(::PVOID, ::JBKNCCIENIP*, ::PIMCPBPFGMB_HFENLNGCLOM*))((::PBYTE)hIl2Cpp + RPG_CLIENT_CHALLENGE_TIERCE_CHALLENGETIERCESETTLECONFIRMVIEWMODEL_FACTORY_CTOR_OFFSET))(this, a1, a2);
 		}
 
 		::RPG::Client::Challenge::Tierce::ChallengeTierceSettleConfirmViewModel* Create(::ILDNJGBJGPF* a1)

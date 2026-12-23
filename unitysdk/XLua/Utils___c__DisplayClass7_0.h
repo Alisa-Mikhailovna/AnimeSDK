@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Type; }
 
-#define XLUA_UTILS___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x162F97D0)
-#define XLUA_UTILS___C__DISPLAYCLASS7_0__GENENUMCASTFROM_B__0_OFFSET UNITYSDK_OFFSET(0x1630E1F0)
+#define XLUA_UTILS___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16CF87F0)
+#define XLUA_UTILS___C__DISPLAYCLASS7_0__GENENUMCASTFROM_B__0_OFFSET UNITYSDK_OFFSET(0x16D0D580)
 
 namespace XLua
 {
-	inline static constexpr unsigned int Utils___c__DisplayClass7_0_TypeDefinitionIndex = 51329;
+	inline static constexpr unsigned int Utils___c__DisplayClass7_0_TypeDefinitionIndex = 52408;
 
 	class Utils___c__DisplayClass7_0 : public ::System::Object
 	{

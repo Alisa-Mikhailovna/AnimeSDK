@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetFiveDimIgnoreCollisionTarget; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KCGGJBHMNGB_CTOR_OFFSET UNITYSDK_OFFSET(0xBBC08D0)
-#define KCGGJBHMNGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBBC0900)
+#define KCGGJBHMNGB_CTOR_OFFSET UNITYSDK_OFFSET(0xC2A50C0)
+#define KCGGJBHMNGB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC2A50F0)
 
-inline static constexpr unsigned int KCGGJBHMNGB_TypeDefinitionIndex = 54046;
+inline static constexpr unsigned int KCGGJBHMNGB_TypeDefinitionIndex = 55175;
 
 	class KCGGJBHMNGB
 	{

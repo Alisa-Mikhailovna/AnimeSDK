@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class BubbleNotifyConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_BUBBLENOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E68F930)
-#define RPG_GAMECORE_BUBBLENOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E68F770)
+#define RPG_GAMECORE_BUBBLENOTIFYCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F53E3C0)
+#define RPG_GAMECORE_BUBBLENOTIFYCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F53E200)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BubbleNotifyConfig_TypeDefinitionIndex = 17125;
+	inline static constexpr unsigned int BubbleNotifyConfig_TypeDefinitionIndex = 17740;
 
 	class BubbleNotifyConfig : public ::RPG::GameCore::JsonConfig
 	{

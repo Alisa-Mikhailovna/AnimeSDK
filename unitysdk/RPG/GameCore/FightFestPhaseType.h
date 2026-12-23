@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FightFestPhaseType_TypeDefinitionIndex = 13341;
+	inline static constexpr unsigned int FightFestPhaseType_TypeDefinitionIndex = 13707;
 
 	enum class FightFestPhaseType : ::System::Int32
 	{

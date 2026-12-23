@@ -7,18 +7,18 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace System { template <typename T> class Action_1; }
 
-#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xF1D8E30)
+#define RPG_GAMECORE_GRIDFIGHTMANAGER_GRIDFIGHTCUSTOMVALUE_CTOR_OFFSET UNITYSDK_OFFSET(0xFB57130)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightManager_GridFightCustomValue_TypeDefinitionIndex = 57385;
+	inline static constexpr unsigned int GridFightManager_GridFightCustomValue_TypeDefinitionIndex = 58515;
 
 	class GridFightManager_GridFightCustomValue : public ::System::Object
 	{
 	public:
-		::System::String* Key; // 0x10
-		::System::Object* SourceObject; // 0x18
-		::System::Action_1<::System::Object*>* OnChanged; // 0x20
+		::System::Action_1<::System::Object*>* OnChanged; // 0x10
+		::System::String* Key; // 0x18
+		::System::Object* SourceObject; // 0x20
 		::RPG::GameCore::GridFightManager_GridFightCustomValue_ValueClassify Classify; // 0x28
 		::System::Byte _padding0[0x4];
 		::RPG::GameCore::FixPoint Value; // 0x30

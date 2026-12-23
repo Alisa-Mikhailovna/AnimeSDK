@@ -5,7 +5,7 @@ namespace System { class Exception; }
 
 namespace Entitas
 {
-	inline static constexpr unsigned int Job_1_TypeDefinitionIndex = 10060;
+	inline static constexpr unsigned int Job_1_TypeDefinitionIndex = 10189;
 
 	template <typename T>
 	class Job_1 : public ::System::Object

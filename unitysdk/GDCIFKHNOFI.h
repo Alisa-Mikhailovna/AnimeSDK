@@ -5,10 +5,10 @@ namespace RPG::GameCore { class TargetMapAllOffTeamMember; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GDCIFKHNOFI_CTOR_OFFSET UNITYSDK_OFFSET(0x168CBE70)
-#define GDCIFKHNOFI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x168CBE90)
+#define GDCIFKHNOFI_CTOR_OFFSET UNITYSDK_OFFSET(0x17414A90)
+#define GDCIFKHNOFI_TRANSFORM_OFFSET UNITYSDK_OFFSET(0x17414AB0)
 
-inline static constexpr unsigned int GDCIFKHNOFI_TypeDefinitionIndex = 60517;
+inline static constexpr unsigned int GDCIFKHNOFI_TypeDefinitionIndex = 61653;
 
 	class GDCIFKHNOFI
 	{

@@ -4,18 +4,18 @@
 class EPCNGNEEMBI;
 namespace System { class Object; }
 
-#define EPCNGNEEMBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5ECF60)
-#define EPCNGNEEMBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5ECFA0)
-#define EPCNGNEEMBI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5ECFB0)
+#define EPCNGNEEMBI___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204BCBE0)
+#define EPCNGNEEMBI___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204BCC20)
+#define EPCNGNEEMBI___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x204BCC30)
 
-inline static constexpr unsigned int EPCNGNEEMBI___c_TypeDefinitionIndex = 29245;
+inline static constexpr unsigned int EPCNGNEEMBI___c_TypeDefinitionIndex = 30005;
 
 	class EPCNGNEEMBI___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x52F00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x41830);
 		}
 
 		static ::System::Void _cctor()

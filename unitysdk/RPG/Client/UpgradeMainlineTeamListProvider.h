@@ -5,13 +5,13 @@ namespace RPG::Client { class TeamData; }
 namespace RPG::Client { class UpgradeMainlineTeamListProvider; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_CLIENT_UPGRADEMAINLINETEAMLISTPROVIDER_CREATE_OFFSET UNITYSDK_OFFSET(0xEED1630)
-#define RPG_CLIENT_UPGRADEMAINLINETEAMLISTPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xEED1620)
-#define RPG_CLIENT_UPGRADEMAINLINETEAMLISTPROVIDER_GETTEAMS_OFFSET UNITYSDK_OFFSET(0xEED16A0)
+#define RPG_CLIENT_UPGRADEMAINLINETEAMLISTPROVIDER_CREATE_OFFSET UNITYSDK_OFFSET(0xF8C49C0)
+#define RPG_CLIENT_UPGRADEMAINLINETEAMLISTPROVIDER_CTOR_OFFSET UNITYSDK_OFFSET(0xF8C49B0)
+#define RPG_CLIENT_UPGRADEMAINLINETEAMLISTPROVIDER_GETTEAMS_OFFSET UNITYSDK_OFFSET(0xF8C4A30)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int UpgradeMainlineTeamListProvider_TypeDefinitionIndex = 70068;
+	inline static constexpr unsigned int UpgradeMainlineTeamListProvider_TypeDefinitionIndex = 71270;
 
 	class UpgradeMainlineTeamListProvider : public ::System::Object
 	{

@@ -4,10 +4,10 @@ class BACCOPOCMPC;
 namespace RPG::GameCore { class ST_ByExitCombat; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HOAGJLIEOJD_CTOR_OFFSET UNITYSDK_OFFSET(0x16D4A5E0)
-#define HOAGJLIEOJD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16D4A6A0)
+#define HOAGJLIEOJD_CTOR_OFFSET UNITYSDK_OFFSET(0x1788B620)
+#define HOAGJLIEOJD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1788B6E0)
 
-inline static constexpr unsigned int HOAGJLIEOJD_TypeDefinitionIndex = 53295;
+inline static constexpr unsigned int HOAGJLIEOJD_TypeDefinitionIndex = 54408;
 
 	class HOAGJLIEOJD
 	{

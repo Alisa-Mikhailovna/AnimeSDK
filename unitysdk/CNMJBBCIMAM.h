@@ -5,17 +5,22 @@ class BOJOBHMEEIH;
 namespace System { class Object; }
 namespace System::Reflection { class MethodInfo; }
 
-#define CNMJBBCIMAM_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FF17A10)
-#define CNMJBBCIMAM_JMPCNFIGLBK_OFFSET UNITYSDK_OFFSET(0x1FF175A0)
+#define CNMJBBCIMAM_CCTOR_OFFSET UNITYSDK_OFFSET(0x20DF6770)
+#define CNMJBBCIMAM_JMPCNFIGLBK_OFFSET UNITYSDK_OFFSET(0x20DF6450)
 
-inline static constexpr unsigned int CNMJBBCIMAM_TypeDefinitionIndex = 45328;
+inline static constexpr unsigned int CNMJBBCIMAM_TypeDefinitionIndex = 46133;
 
 	class CNMJBBCIMAM : public ::System::Object
 	{
 	public:
 		static ::System::Reflection::MethodInfo** StaticGet_IMFLPKHBNEO()
 		{
-			return (::System::Reflection::MethodInfo**)UnitySDK::FromName("", "CNMJBBCIMAM")->GetStaticField(0x61E80);
+			return (::System::Reflection::MethodInfo**)UnitySDK::FromName("", "CNMJBBCIMAM")->GetStaticField(0x3A4D0);
+		}
+
+		static ::System::Reflection::MethodInfo** StaticGet_DEIMADACACJ()
+		{
+			return (::System::Reflection::MethodInfo**)UnitySDK::FromName("", "CNMJBBCIMAM")->GetStaticField(0x3A4D8);
 		}
 
 		static ::System::Void _cctor()

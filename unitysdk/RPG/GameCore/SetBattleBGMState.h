@@ -4,15 +4,16 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
+namespace RPG::GameCore { class JsonEnum; }
 namespace RPG::GameCore { class SetBattleBGMState; }
 
-#define RPG_GAMECORE_SETBATTLEBGMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECA8B30)
-#define RPG_GAMECORE_SETBATTLEBGMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECA8B40)
-#define RPG_GAMECORE_SETBATTLEBGMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECA8B00)
+#define RPG_GAMECORE_SETBATTLEBGMSTATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB50080)
+#define RPG_GAMECORE_SETBATTLEBGMSTATE_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FB500C0)
+#define RPG_GAMECORE_SETBATTLEBGMSTATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB50020)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int SetBattleBGMState_TypeDefinitionIndex = 23393;
+	inline static constexpr unsigned int SetBattleBGMState_TypeDefinitionIndex = 24041;
 
 	class SetBattleBGMState : public ::RPG::GameCore::TaskConfig
 	{
@@ -21,6 +22,7 @@ namespace RPG::GameCore
 		::System::Boolean InsertSpecial; // 0x20
 		::System::Byte _padding0[0x7];
 		::RPG::GameCore::DynamicFloat* DelayTime; // 0x28
+		::RPG::GameCore::JsonEnum* Source; // 0x30
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_SETBATTLEBGMSTATE_CTOR_OFFSET))(this);

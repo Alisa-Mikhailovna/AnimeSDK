@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::FiveDim
 {
-	inline static constexpr unsigned int FiveDimLevelVariableService_1_TypeDefinitionIndex = 79224;
+	inline static constexpr unsigned int FiveDimLevelVariableService_1_TypeDefinitionIndex = 80469;
 
 	template <typename T>
 	class FiveDimLevelVariableService_1

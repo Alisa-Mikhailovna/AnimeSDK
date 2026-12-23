@@ -3,10 +3,10 @@
 class NPHIKPFNJJO;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IOGBPOGCNPG_CTOR_OFFSET UNITYSDK_OFFSET(0xB835610)
-#define IOGBPOGCNPG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB835640)
+#define IOGBPOGCNPG_CTOR_OFFSET UNITYSDK_OFFSET(0xBEC6130)
+#define IOGBPOGCNPG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBEC6160)
 
-inline static constexpr unsigned int IOGBPOGCNPG_TypeDefinitionIndex = 54176;
+inline static constexpr unsigned int IOGBPOGCNPG_TypeDefinitionIndex = 55305;
 
 	class IOGBPOGCNPG
 	{

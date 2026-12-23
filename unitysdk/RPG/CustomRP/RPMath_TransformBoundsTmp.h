@@ -4,7 +4,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPMath_TransformBoundsTmp_TypeDefinitionIndex = 38820;
+	inline static constexpr unsigned int RPMath_TransformBoundsTmp_TypeDefinitionIndex = 39479;
 
 	struct alignas(4) RPMath_TransformBoundsTmp
 	{

@@ -8,12 +8,12 @@ class ACLMDNMDHLE;
 class FABMDCOFHCG;
 namespace RPG::GameCore { class FateBattleManager; }
 
-#define RPG_GAMECORE_FATEBATTLEMANAGER___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF11EB20)
-#define RPG_GAMECORE_FATEBATTLEMANAGER___C__DISPLAYCLASS32_0___APPLYFATEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0xF120660)
+#define RPG_GAMECORE_FATEBATTLEMANAGER___C__DISPLAYCLASS32_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFB176B0)
+#define RPG_GAMECORE_FATEBATTLEMANAGER___C__DISPLAYCLASS32_0___APPLYFATEBUFF_B__0_OFFSET UNITYSDK_OFFSET(0xFB1A700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateBattleManager___c__DisplayClass32_0_TypeDefinitionIndex = 57299;
+	inline static constexpr unsigned int FateBattleManager___c__DisplayClass32_0_TypeDefinitionIndex = 58429;
 
 	class FateBattleManager___c__DisplayClass32_0 : public ::System::Object
 	{

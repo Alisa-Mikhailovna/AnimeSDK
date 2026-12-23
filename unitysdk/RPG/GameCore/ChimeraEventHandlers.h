@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChimeraBattleWaitEvent; }
 namespace RPG::GameCore { class ChimeraEventHandlers; }
 
-#define RPG_GAMECORE_CHIMERAEVENTHANDLERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7BD740)
-#define RPG_GAMECORE_CHIMERAEVENTHANDLERS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7AA810)
+#define RPG_GAMECORE_CHIMERAEVENTHANDLERS_CTOR_OFFSET UNITYSDK_OFFSET(0x1F66BEE0)
+#define RPG_GAMECORE_CHIMERAEVENTHANDLERS_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F658F60)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChimeraEventHandlers_TypeDefinitionIndex = 16005;
+	inline static constexpr unsigned int ChimeraEventHandlers_TypeDefinitionIndex = 16375;
 
 	class ChimeraEventHandlers : public ::RPG::GameCore::JsonConfig
 	{

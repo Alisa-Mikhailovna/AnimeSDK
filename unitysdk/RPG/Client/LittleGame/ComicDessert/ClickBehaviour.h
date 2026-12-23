@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ComicDessert
 {
-	inline static constexpr unsigned int ClickBehaviour_TypeDefinitionIndex = 44699;
+	inline static constexpr unsigned int ClickBehaviour_TypeDefinitionIndex = 45396;
 
 	enum class ClickBehaviour : ::System::Int32
 	{

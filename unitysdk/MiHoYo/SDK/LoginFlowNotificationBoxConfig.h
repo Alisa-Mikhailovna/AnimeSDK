@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_LOGINFLOWNOTIFICATIONBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1D01DE80)
+#define MIHOYO_SDK_LOGINFLOWNOTIFICATIONBOXCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE58590)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int LoginFlowNotificationBoxConfig_TypeDefinitionIndex = 7932;
+	inline static constexpr unsigned int LoginFlowNotificationBoxConfig_TypeDefinitionIndex = 7975;
 
 	class LoginFlowNotificationBoxConfig : public ::System::Object
 	{

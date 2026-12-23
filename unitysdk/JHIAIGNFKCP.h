@@ -3,7 +3,7 @@
 #include "unitysdk/RPG/GameCore/FixPoint.h"
 #include "unitysdk/RPG/GameCore/SkillPropertyModifyType.h"
 
-inline static constexpr unsigned int JHIAIGNFKCP_TypeDefinitionIndex = 58914;
+inline static constexpr unsigned int JHIAIGNFKCP_TypeDefinitionIndex = 60045;
 
 	struct alignas(4) JHIAIGNFKCP
 	{

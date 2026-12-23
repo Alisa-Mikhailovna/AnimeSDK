@@ -3,10 +3,10 @@
 #include "unitysdk/JHKBNJLNBCL.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-#define NMALAPLCNNC_CTOR_OFFSET UNITYSDK_OFFSET(0xC563B70)
-#define NMALAPLCNNC_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xC563B60)
+#define NMALAPLCNNC_CTOR_OFFSET UNITYSDK_OFFSET(0xCD17FD0)
+#define NMALAPLCNNC_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xCD17FC0)
 
-inline static constexpr unsigned int NMALAPLCNNC_TypeDefinitionIndex = 79320;
+inline static constexpr unsigned int NMALAPLCNNC_TypeDefinitionIndex = 80565;
 
 	class NMALAPLCNNC : public ::JHKBNJLNBCL
 	{

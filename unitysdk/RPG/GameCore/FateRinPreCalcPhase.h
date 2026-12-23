@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FateRinPreCalcPhase_TypeDefinitionIndex = 57171;
+	inline static constexpr unsigned int FateRinPreCalcPhase_TypeDefinitionIndex = 58302;
 
 	enum class FateRinPreCalcPhase : ::System::Byte
 	{

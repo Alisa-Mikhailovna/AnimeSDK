@@ -4,18 +4,18 @@
 class PAALDKHKOLE;
 namespace System { class Object; }
 
-#define PAALDKHKOLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F1B2F10)
-#define PAALDKHKOLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1B2F40)
-#define PAALDKHKOLE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F1B2F50)
+#define PAALDKHKOLE___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2007AEA0)
+#define PAALDKHKOLE___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2007AED0)
+#define PAALDKHKOLE___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x2007AEE0)
 
-inline static constexpr unsigned int PAALDKHKOLE___c_TypeDefinitionIndex = 26460;
+inline static constexpr unsigned int PAALDKHKOLE___c_TypeDefinitionIndex = 27118;
 
 	class PAALDKHKOLE___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x296A0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xDFA0);
 		}
 
 		static ::System::Void _cctor()

@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DNKAAIFEKNP_RogueTournBuffHintType_TypeDefinitionIndex = 61263;
+inline static constexpr unsigned int DNKAAIFEKNP_RogueTournBuffHintType_TypeDefinitionIndex = 62400;
 
 	enum class DNKAAIFEKNP_RogueTournBuffHintType : ::System::Int32
 	{

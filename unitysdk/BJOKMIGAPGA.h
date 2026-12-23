@@ -5,10 +5,10 @@ class AEKEIBNBMDJ;
 namespace System { class Object; }
 namespace UnityEngine::Rendering { class CommandBuffer; }
 
-#define BJOKMIGAPGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC0FADE0)
-#define BJOKMIGAPGA_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC0FAD80)
+#define BJOKMIGAPGA_CTOR_OFFSET UNITYSDK_OFFSET(0xC80BF40)
+#define BJOKMIGAPGA_PKADDEPKJFN_OFFSET UNITYSDK_OFFSET(0xC80BEE0)
 
-inline static constexpr unsigned int BJOKMIGAPGA_TypeDefinitionIndex = 50624;
+inline static constexpr unsigned int BJOKMIGAPGA_TypeDefinitionIndex = 51481;
 
 	class BJOKMIGAPGA : public ::System::Object
 	{

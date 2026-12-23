@@ -3,7 +3,7 @@
 #include "unitysdk/System/Object.h"
 namespace System { class Object; }
 
-inline static constexpr unsigned int KJFIKOKBCCA_ActionClosureWrapper_2___c_TypeDefinitionIndex = 6442;
+inline static constexpr unsigned int KJFIKOKBCCA_ActionClosureWrapper_2___c_TypeDefinitionIndex = 6455;
 
 	template <typename T1, typename T2>
 	class KJFIKOKBCCA_ActionClosureWrapper_2___c : public ::System::Object

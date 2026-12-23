@@ -3,10 +3,10 @@
 class FOIBLOANLCJ;
 namespace RPG::GameCore { class TaskContext; }
 
-#define IMCJDDIFPHD_CTOR_OFFSET UNITYSDK_OFFSET(0xB7FEB00)
-#define IMCJDDIFPHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB7FEB30)
+#define IMCJDDIFPHD_CTOR_OFFSET UNITYSDK_OFFSET(0xBE832B0)
+#define IMCJDDIFPHD_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBE832E0)
 
-inline static constexpr unsigned int IMCJDDIFPHD_TypeDefinitionIndex = 57654;
+inline static constexpr unsigned int IMCJDDIFPHD_TypeDefinitionIndex = 58785;
 
 	class IMCJDDIFPHD
 	{

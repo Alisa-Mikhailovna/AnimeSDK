@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int QuitBattleSubType_TypeDefinitionIndex = 60277;
+	inline static constexpr unsigned int QuitBattleSubType_TypeDefinitionIndex = 61413;
 
 	enum class QuitBattleSubType : ::System::Int32
 	{

@@ -4,12 +4,11 @@
 #include "unitysdk/System/Object.h"
 class ALMFLCJCHKP;
 
-#define CIIKBJFOKHL___C__DISPLAYCLASS13_1_CTOR_OFFSET UNITYSDK_OFFSET(0xD8F52A0)
-#define CIIKBJFOKHL___C__DISPLAYCLASS13_1___FILTERSOLDIERBYINITPOSITION_B__6_OFFSET UNITYSDK_OFFSET(0xD8FA4C0)
+#define CIIKBJFOKHL___C__DISPLAYCLASS13_1_CTOR_OFFSET UNITYSDK_OFFSET(0xE5574E0)
+#define CIIKBJFOKHL___C__DISPLAYCLASS13_1___FILTERSOLDIERBYINITPOSITION_B__6_OFFSET UNITYSDK_OFFSET(0xE55C830)
 
-inline static constexpr unsigned int CIIKBJFOKHL___c__DisplayClass13_1_TypeDefinitionIndex = 80607;
+inline static constexpr unsigned int CIIKBJFOKHL___c__DisplayClass13_1_TypeDefinitionIndex = 82188;
 
-	template <typename T>
 	class CIIKBJFOKHL___c__DisplayClass13_1 : public ::System::Object
 	{
 	public:

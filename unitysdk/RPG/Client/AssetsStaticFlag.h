@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AssetsStaticFlag_TypeDefinitionIndex = 42459;
+	inline static constexpr unsigned int AssetsStaticFlag_TypeDefinitionIndex = 43104;
 
 	enum class AssetsStaticFlag : ::System::UInt16
 	{

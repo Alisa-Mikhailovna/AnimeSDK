@@ -1,20 +1,20 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
-class HMLMMHFCMIK_NKHICOENJKH;
+class HMLMMHFCMIK_MHFHGLMBLIL;
 namespace RPG::GameCore { class LittleGameSandboxGroupIsolationConfig; }
 
-#define HMLMMHFCMIK___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x16D25D70)
-#define HMLMMHFCMIK___C__DISPLAYCLASS7_0__ACQUIRE_B__0_OFFSET UNITYSDK_OFFSET(0x16D27C30)
-#define HMLMMHFCMIK___C__DISPLAYCLASS7_0__ACQUIRE_B__1_OFFSET UNITYSDK_OFFSET(0x16D27E70)
+#define HMLMMHFCMIK___C__DISPLAYCLASS7_0_CTOR_OFFSET UNITYSDK_OFFSET(0x17863A80)
+#define HMLMMHFCMIK___C__DISPLAYCLASS7_0__ACQUIRE_B__0_OFFSET UNITYSDK_OFFSET(0x17865940)
+#define HMLMMHFCMIK___C__DISPLAYCLASS7_0__ACQUIRE_B__1_OFFSET UNITYSDK_OFFSET(0x17865B80)
 
-inline static constexpr unsigned int HMLMMHFCMIK___c__DisplayClass7_0_TypeDefinitionIndex = 61912;
+inline static constexpr unsigned int HMLMMHFCMIK___c__DisplayClass7_0_TypeDefinitionIndex = 63069;
 
 	class HMLMMHFCMIK___c__DisplayClass7_0 : public ::System::Object
 	{
 	public:
-		::HMLMMHFCMIK_NKHICOENJKH* policy; // 0x10
-		::RPG::GameCore::LittleGameSandboxGroupIsolationConfig* config; // 0x18
+		::RPG::GameCore::LittleGameSandboxGroupIsolationConfig* config; // 0x10
+		::HMLMMHFCMIK_MHFHGLMBLIL* policy; // 0x18
 		::System::Boolean added; // 0x20
 		::System::Byte _padding0[0x3];
 		::System::UInt32 ownerGroupID; // 0x24

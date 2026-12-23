@@ -4,9 +4,9 @@
 class NKNLHELEAMN;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NJCJEIIOCKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB2F130)
+#define NJCJEIIOCKL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E981B40)
 
-inline static constexpr unsigned int NJCJEIIOCKL_TypeDefinitionIndex = 43823;
+inline static constexpr unsigned int NJCJEIIOCKL_TypeDefinitionIndex = 44481;
 
 	class NJCJEIIOCKL : public ::System::Object
 	{

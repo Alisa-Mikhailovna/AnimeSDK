@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int StageHarmonySignalDemodulatorBehavior_StateCurve_StateConnection_StateConditionType_TypeDefinitionIndex = 72970;
+	inline static constexpr unsigned int StageHarmonySignalDemodulatorBehavior_StateCurve_StateConnection_StateConditionType_TypeDefinitionIndex = 74181;
 
 	enum class StageHarmonySignalDemodulatorBehavior_StateCurve_StateConnection_StateConditionType : ::System::Int32
 	{

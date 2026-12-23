@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int BadgeLevel_TypeDefinitionIndex = 12899;
+	inline static constexpr unsigned int BadgeLevel_TypeDefinitionIndex = 13265;
 
 	enum class BadgeLevel : ::System::Int32
 	{

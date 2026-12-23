@@ -6,36 +6,36 @@
 #include "unitysdk/UnityEngine/RenderTextureFormat.h"
 #include "unitysdk/UnityEngine/RenderTextureReadWrite.h"
 
-#define UNITYENGINE_RENDERING_RPEXT_CCTOR_OFFSET UNITYSDK_OFFSET(0x20577A30)
-#define UNITYENGINE_RENDERING_RPEXT_GETGRAPHICSFORMAT_OFFSET UNITYSDK_OFFSET(0x2055DAF0)
-#define UNITYENGINE_RENDERING_RPEXT_RESET_OFFSET UNITYSDK_OFFSET(0x20577890)
-#define UNITYENGINE_RENDERING_RPEXT__GETGRAPHICSFORMAT_OFFSET UNITYSDK_OFFSET(0x20577900)
+#define UNITYENGINE_RENDERING_RPEXT_CCTOR_OFFSET UNITYSDK_OFFSET(0x2146EF80)
+#define UNITYENGINE_RENDERING_RPEXT_GETGRAPHICSFORMAT_OFFSET UNITYSDK_OFFSET(0x214550B0)
+#define UNITYENGINE_RENDERING_RPEXT_RESET_OFFSET UNITYSDK_OFFSET(0x2146EDE0)
+#define UNITYENGINE_RENDERING_RPEXT__GETGRAPHICSFORMAT_OFFSET UNITYSDK_OFFSET(0x2146EE50)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int RPExt_TypeDefinitionIndex = 36498;
+	inline static constexpr unsigned int RPExt_TypeDefinitionIndex = 37256;
 
 	class RPExt : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::UnityEngine::Experimental::Rendering::GraphicsFormat>** StaticGet__FormatTable()
 		{
-			return (::Il2CppArray<::UnityEngine::Experimental::Rendering::GraphicsFormat>**)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0x5AD30);
+			return (::Il2CppArray<::UnityEngine::Experimental::Rendering::GraphicsFormat>**)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0x3BD40);
 		}
 
 		static ::System::Boolean* StaticGet__IsDefaultSRGB()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0x13680);
+			return (::System::Boolean*)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0xE000);
 		}
 
 		static ::UnityEngine::Experimental::Rendering::GraphicsFormat* StaticGet__DefaultFormat()
 		{
-			return (::UnityEngine::Experimental::Rendering::GraphicsFormat*)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0x13684);
+			return (::UnityEngine::Experimental::Rendering::GraphicsFormat*)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0xE004);
 		}
 
 		static ::UnityEngine::Experimental::Rendering::GraphicsFormat* StaticGet__DefaultHDRFromat()
 		{
-			return (::UnityEngine::Experimental::Rendering::GraphicsFormat*)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0x13688);
+			return (::UnityEngine::Experimental::Rendering::GraphicsFormat*)UnitySDK::FromName("UnityEngine.Rendering", "RPExt")->GetStaticField(0xE008);
 		}
 
 		static ::System::Void _cctor()

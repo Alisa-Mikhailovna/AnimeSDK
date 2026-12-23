@@ -10,47 +10,47 @@ namespace System { template <typename T> class Action_1; }
 namespace System::Collections::Concurrent { template <typename T1, typename T2> class ConcurrentDictionary_2; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define OMNJDIPHDFK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1E4A54C0)
-#define OMNJDIPHDFK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1E4A5A90)
-#define OMNJDIPHDFK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1E4A5630)
-#define OMNJDIPHDFK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1E4A4F30)
-#define OMNJDIPHDFK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1E4A51C0)
-#define OMNJDIPHDFK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1E4A56D0)
-#define OMNJDIPHDFK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1E4A5720)
-#define OMNJDIPHDFK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1E4A5500)
-#define OMNJDIPHDFK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1E4A5160)
-#define OMNJDIPHDFK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1E4A5330)
-#define OMNJDIPHDFK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1E4A5590)
-#define OMNJDIPHDFK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1E4A4EB0)
+#define OMNJDIPHDFK_ANPPJFBBJFP_OFFSET UNITYSDK_OFFSET(0x1F33D840)
+#define OMNJDIPHDFK_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F33DE10)
+#define OMNJDIPHDFK_DDLFGAJGKAO_OFFSET UNITYSDK_OFFSET(0x1F33D9B0)
+#define OMNJDIPHDFK_FCMDLFKMBMH_OFFSET UNITYSDK_OFFSET(0x1F33D2B0)
+#define OMNJDIPHDFK_FPHGMAMDFHE_OFFSET UNITYSDK_OFFSET(0x1F33D540)
+#define OMNJDIPHDFK_ICLCFODNNAE_OFFSET UNITYSDK_OFFSET(0x1F33DA50)
+#define OMNJDIPHDFK_KAAIFCHAOLA_OFFSET UNITYSDK_OFFSET(0x1F33DAA0)
+#define OMNJDIPHDFK_KACCGMCPAFN_OFFSET UNITYSDK_OFFSET(0x1F33D880)
+#define OMNJDIPHDFK_LGELIIPIDEC_OFFSET UNITYSDK_OFFSET(0x1F33D4E0)
+#define OMNJDIPHDFK_LMBKNCAIDLC_OFFSET UNITYSDK_OFFSET(0x1F33D6B0)
+#define OMNJDIPHDFK_PKPJFCDOFML_OFFSET UNITYSDK_OFFSET(0x1F33D910)
+#define OMNJDIPHDFK_POIJCHCCDMH_OFFSET UNITYSDK_OFFSET(0x1F33D230)
 
-inline static constexpr unsigned int OMNJDIPHDFK_TypeDefinitionIndex = 11244;
+inline static constexpr unsigned int OMNJDIPHDFK_TypeDefinitionIndex = 11576;
 
 	class OMNJDIPHDFK : public ::System::Object
 	{
 	public:
-		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertIllustrationRow*>** StaticGet_EHNHPCGDOIO()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertIllustrationRow*>**)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x53A40);
-		}
-
 		static ::System::Action_1<::FCOEMCEDLNL*>** StaticGet_MPCODIGIBGL()
 		{
-			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x53A48);
+			return (::System::Action_1<::FCOEMCEDLNL*>**)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x52360);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertIllustrationRow*>** StaticGet_EHNHPCGDOIO()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ComicDessertIllustrationRow*>**)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x52368);
 		}
 
 		static ::Il2CppArray<::System::String*>** StaticGet_JHPLPOEEIFE()
 		{
-			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x53A50);
-		}
-
-		static ::System::Boolean* StaticGet_AHBLLGCADBB()
-		{
-			return (::System::Boolean*)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x10310);
+			return (::Il2CppArray<::System::String*>**)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x52370);
 		}
 
 		static ::System::Byte* StaticGet_GDMLAIBCKIP()
 		{
-			return (::System::Byte*)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x10311);
+			return (::System::Byte*)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x12630);
+		}
+
+		static ::System::Boolean* StaticGet_AHBLLGCADBB()
+		{
+			return (::System::Boolean*)UnitySDK::FromName("", "OMNJDIPHDFK")->GetStaticField(0x12631);
 		}
 
 		static ::System::Void _cctor()

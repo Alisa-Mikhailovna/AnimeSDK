@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EvolveBuildGearManager_DebugCsvMode_TypeDefinitionIndex = 57271;
+	inline static constexpr unsigned int EvolveBuildGearManager_DebugCsvMode_TypeDefinitionIndex = 58401;
 
 	enum class EvolveBuildGearManager_DebugCsvMode : ::System::Int32
 	{

@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/NotifyType.h"
 
-#define RPG_CLIENT_MISSIONMODULE_NOTIFYPACK_CTOR_OFFSET UNITYSDK_OFFSET(0x12B00)
+#define RPG_CLIENT_MISSIONMODULE_NOTIFYPACK_CTOR_OFFSET UNITYSDK_OFFSET(0xFF60)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionModule_NotifyPack_TypeDefinitionIndex = 68079;
+	inline static constexpr unsigned int MissionModule_NotifyPack_TypeDefinitionIndex = 69271;
 
 	struct alignas(4) MissionModule_NotifyPack
 	{

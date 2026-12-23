@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class CycleScore; }
 
-#define GAAJIDNDLPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x16867B00)
-#define GAAJIDNDLPJ_KNPLBKEBIHP_OFFSET UNITYSDK_OFFSET(0x16867A60)
+#define GAAJIDNDLPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x17366C20)
+#define GAAJIDNDLPJ_KNPLBKEBIHP_OFFSET UNITYSDK_OFFSET(0x17366B80)
 
-inline static constexpr unsigned int GAAJIDNDLPJ_TypeDefinitionIndex = 64988;
+inline static constexpr unsigned int GAAJIDNDLPJ_TypeDefinitionIndex = 66172;
 
 	class GAAJIDNDLPJ : public ::System::Object
 	{

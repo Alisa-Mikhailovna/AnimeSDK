@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OLBFLFEIIEN_TypeDefinitionIndex = 84728;
+inline static constexpr unsigned int OLBFLFEIIEN_TypeDefinitionIndex = 87400;
 
 	class OLBFLFEIIEN
 	{

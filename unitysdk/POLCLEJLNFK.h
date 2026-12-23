@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByNpcMazeSkillCooldown; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define POLCLEJLNFK_CTOR_OFFSET UNITYSDK_OFFSET(0xCCA5C50)
-#define POLCLEJLNFK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCCA5C80)
+#define POLCLEJLNFK_CTOR_OFFSET UNITYSDK_OFFSET(0xD4D1960)
+#define POLCLEJLNFK_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD4D1990)
 
-inline static constexpr unsigned int POLCLEJLNFK_TypeDefinitionIndex = 54287;
+inline static constexpr unsigned int POLCLEJLNFK_TypeDefinitionIndex = 55416;
 
 	class POLCLEJLNFK
 	{

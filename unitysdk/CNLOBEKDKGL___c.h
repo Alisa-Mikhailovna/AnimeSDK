@@ -4,18 +4,18 @@
 class CNLOBEKDKGL;
 namespace System { class Object; }
 
-#define CNLOBEKDKGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F4042A0)
-#define CNLOBEKDKGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F4042D0)
-#define CNLOBEKDKGL___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F4042E0)
+#define CNLOBEKDKGL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202D1B70)
+#define CNLOBEKDKGL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202D1BA0)
+#define CNLOBEKDKGL___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x202D1BB0)
 
-inline static constexpr unsigned int CNLOBEKDKGL___c_TypeDefinitionIndex = 28781;
+inline static constexpr unsigned int CNLOBEKDKGL___c_TypeDefinitionIndex = 29541;
 
 	class CNLOBEKDKGL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1AB80);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6D50);
 		}
 
 		static ::System::Void _cctor()

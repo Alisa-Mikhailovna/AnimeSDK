@@ -4,18 +4,18 @@
 class OFHACDNMNAL;
 namespace System { class Object; }
 
-#define OFHACDNMNAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F0EC3D0)
-#define OFHACDNMNAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F0EC410)
-#define OFHACDNMNAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1F0EC420)
+#define OFHACDNMNAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFB1FD0)
+#define OFHACDNMNAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFB2010)
+#define OFHACDNMNAL___C___CCTOR_B__18_0_OFFSET UNITYSDK_OFFSET(0x1FFB2020)
 
-inline static constexpr unsigned int OFHACDNMNAL___c_TypeDefinitionIndex = 28700;
+inline static constexpr unsigned int OFHACDNMNAL___c_TypeDefinitionIndex = 29460;
 
 	class OFHACDNMNAL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x12960);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x69BA0);
 		}
 
 		static ::System::Void _cctor()

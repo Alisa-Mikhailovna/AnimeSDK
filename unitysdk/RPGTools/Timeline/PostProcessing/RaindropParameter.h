@@ -2,12 +2,12 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/UnityEngine/Vector2.h"
 
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_RAINDROPPARAMETER_JIHKKHMEKLO_OFFSET UNITYSDK_OFFSET(0xF404520)
-#define RPGTOOLS_TIMELINE_POSTPROCESSING_RAINDROPPARAMETER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x106080)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_RAINDROPPARAMETER_JIHKKHMEKLO_OFFSET UNITYSDK_OFFSET(0xFDDA1E0)
+#define RPGTOOLS_TIMELINE_POSTPROCESSING_RAINDROPPARAMETER_KHGIKBFDLFB_OFFSET UNITYSDK_OFFSET(0x10BFC0)
 
 namespace RPGTools::Timeline::PostProcessing
 {
-	inline static constexpr unsigned int RaindropParameter_TypeDefinitionIndex = 49644;
+	inline static constexpr unsigned int RaindropParameter_TypeDefinitionIndex = 50506;
 
 	struct alignas(4) RaindropParameter
 	{

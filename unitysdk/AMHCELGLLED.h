@@ -4,10 +4,10 @@
 #include "unitysdk/ABMNAENMFJL.h"
 class KCLIKAPODAD;
 
-#define AMHCELGLLED_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x163EE180)
-#define AMHCELGLLED_CTOR_OFFSET UNITYSDK_OFFSET(0x163EE250)
+#define AMHCELGLLED_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x170992A0)
+#define AMHCELGLLED_CTOR_OFFSET UNITYSDK_OFFSET(0x17099380)
 
-inline static constexpr unsigned int AMHCELGLLED_TypeDefinitionIndex = 64276;
+inline static constexpr unsigned int AMHCELGLLED_TypeDefinitionIndex = 65454;
 
 	class AMHCELGLLED : public ::System::Object
 	{

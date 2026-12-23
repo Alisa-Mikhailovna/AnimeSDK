@@ -4,10 +4,10 @@
 #include "unitysdk/UnityEngine/MonoBehaviour.h"
 namespace UnityEngine { class Camera; }
 
-#define SETCAMERADEPTHNORMALRENDERMODE_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE9BFA0)
-#define SETCAMERADEPTHNORMALRENDERMODE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x1FE9BF70)
+#define SETCAMERADEPTHNORMALRENDERMODE_CTOR_OFFSET UNITYSDK_OFFSET(0x20D6B4B0)
+#define SETCAMERADEPTHNORMALRENDERMODE_ONENABLE_OFFSET UNITYSDK_OFFSET(0x20D6B480)
 
-inline static constexpr unsigned int SetCameraDepthNormalRenderMode_TypeDefinitionIndex = 45062;
+inline static constexpr unsigned int SetCameraDepthNormalRenderMode_TypeDefinitionIndex = 45785;
 
 	class SetCameraDepthNormalRenderMode : public ::UnityEngine::MonoBehaviour
 	{

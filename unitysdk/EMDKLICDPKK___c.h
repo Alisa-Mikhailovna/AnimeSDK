@@ -4,18 +4,18 @@
 class EMDKLICDPKK;
 namespace System { class Object; }
 
-#define EMDKLICDPKK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5C34F0)
-#define EMDKLICDPKK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5C3530)
-#define EMDKLICDPKK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F5C3540)
+#define EMDKLICDPKK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x204933B0)
+#define EMDKLICDPKK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x204933F0)
+#define EMDKLICDPKK___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20493400)
 
-inline static constexpr unsigned int EMDKLICDPKK___c_TypeDefinitionIndex = 31574;
+inline static constexpr unsigned int EMDKLICDPKK___c_TypeDefinitionIndex = 32332;
 
 	class EMDKLICDPKK___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4CC00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3C0B0);
 		}
 
 		static ::System::Void _cctor()

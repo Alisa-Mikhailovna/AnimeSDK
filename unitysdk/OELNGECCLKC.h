@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OELNGECCLKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4E670)
+#define OELNGECCLKC_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1700)
 
-inline static constexpr unsigned int OELNGECCLKC_TypeDefinitionIndex = 44259;
+inline static constexpr unsigned int OELNGECCLKC_TypeDefinitionIndex = 44917;
 
 	class OELNGECCLKC : public ::System::Object
 	{

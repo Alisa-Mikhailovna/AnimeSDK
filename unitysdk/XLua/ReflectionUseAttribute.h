@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_REFLECTIONUSEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D6650B0)
+#define XLUA_REFLECTIONUSEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A81C0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int ReflectionUseAttribute_TypeDefinitionIndex = 5614;
+	inline static constexpr unsigned int ReflectionUseAttribute_TypeDefinitionIndex = 5626;
 
 	class ReflectionUseAttribute : public ::System::Attribute
 	{

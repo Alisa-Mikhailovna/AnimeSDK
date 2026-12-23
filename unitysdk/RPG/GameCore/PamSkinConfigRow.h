@@ -5,20 +5,20 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PamSkinConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PAMSKINCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB05390)
-#define RPG_GAMECORE_PAMSKINCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB051B0)
+#define RPG_GAMECORE_PAMSKINCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9AF960)
+#define RPG_GAMECORE_PAMSKINCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9AF780)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PamSkinConfigRow_TypeDefinitionIndex = 14476;
+	inline static constexpr unsigned int PamSkinConfigRow_TypeDefinitionIndex = 14842;
 
 	class PamSkinConfigRow : public ::System::Object
 	{
 	public:
 		::System::String* ConfigEntityPath; // 0x10
 		::System::String* SkinIcon; // 0x18
-		::System::String* JsonPath; // 0x20
-		::System::String* ManikinPrefab; // 0x28
+		::System::String* ManikinPrefab; // 0x20
+		::System::String* JsonPath; // 0x28
 		::System::UInt32 SkinID; // 0x30
 		::System::Void _ctor()
 		{

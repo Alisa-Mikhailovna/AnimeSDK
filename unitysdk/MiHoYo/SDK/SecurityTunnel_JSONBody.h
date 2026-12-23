@@ -3,12 +3,12 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_SECURITYTUNNEL_JSONBODY_CTOR_OFFSET UNITYSDK_OFFSET(0xB6A87A0)
-#define MIHOYO_SDK_SECURITYTUNNEL_JSONBODY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB6AC720)
+#define MIHOYO_SDK_SECURITYTUNNEL_JSONBODY_CTOR_OFFSET UNITYSDK_OFFSET(0xB9E5350)
+#define MIHOYO_SDK_SECURITYTUNNEL_JSONBODY_TOSTRING_OFFSET UNITYSDK_OFFSET(0xB9E92A0)
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int SecurityTunnel_JSONBody_TypeDefinitionIndex = 47409;
+	inline static constexpr unsigned int SecurityTunnel_JSONBody_TypeDefinitionIndex = 48241;
 
 	class SecurityTunnel_JSONBody : public ::System::Object
 	{

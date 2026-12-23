@@ -7,47 +7,47 @@ namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 namespace System::Linq { template <typename T1, typename T2> class IGrouping_2; }
 
-#define GOJJEKGGPMK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x16ABC140)
-#define GOJJEKGGPMK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x16ABC180)
-#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_0_OFFSET UNITYSDK_OFFSET(0x16ABC190)
-#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_1_OFFSET UNITYSDK_OFFSET(0x16ABC1B0)
-#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_2_OFFSET UNITYSDK_OFFSET(0x16ABC450)
-#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_3_OFFSET UNITYSDK_OFFSET(0x16ABC470)
-#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_4_OFFSET UNITYSDK_OFFSET(0x16ABC430)
+#define GOJJEKGGPMK___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x175DD530)
+#define GOJJEKGGPMK___C_CTOR_OFFSET UNITYSDK_OFFSET(0x175DD570)
+#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_0_OFFSET UNITYSDK_OFFSET(0x175DD580)
+#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_1_OFFSET UNITYSDK_OFFSET(0x175DD5A0)
+#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_2_OFFSET UNITYSDK_OFFSET(0x175DD840)
+#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_3_OFFSET UNITYSDK_OFFSET(0x175DD860)
+#define GOJJEKGGPMK___C__GENERATEHONORLIST_B__0_4_OFFSET UNITYSDK_OFFSET(0x175DD820)
 
-inline static constexpr unsigned int GOJJEKGGPMK___c_TypeDefinitionIndex = 68697;
+inline static constexpr unsigned int GOJJEKGGPMK___c_TypeDefinitionIndex = 69898;
 
 	class GOJJEKGGPMK___c : public ::System::Object
 	{
 	public:
-		static ::System::Object** StaticGet___9()
-		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70DD0);
-		}
-
-		static ::System::Func_2<::BGFNFLBFBPC*, ::System::Int64>** StaticGet___9__0_4()
-		{
-			return (::System::Func_2<::BGFNFLBFBPC*, ::System::Int64>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70DD8);
-		}
-
-		static ::System::Func_2<::BGFNFLBFBPC*, ::System::UInt32>** StaticGet___9__0_0()
-		{
-			return (::System::Func_2<::BGFNFLBFBPC*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70DE0);
-		}
-
 		static ::System::Func_2<::BGFNFLBFBPC*, ::System::UInt32>** StaticGet___9__0_2()
 		{
-			return (::System::Func_2<::BGFNFLBFBPC*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70DE8);
+			return (::System::Func_2<::BGFNFLBFBPC*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E060);
 		}
 
-		static ::System::Func_2<::RPG::Client::PunkLordHonor*, ::System::UInt32>** StaticGet___9__0_3()
+		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Func_2<::RPG::Client::PunkLordHonor*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70DF0);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E068);
 		}
 
 		static ::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BGFNFLBFBPC*>*, ::BGFNFLBFBPC*>** StaticGet___9__0_1()
 		{
-			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BGFNFLBFBPC*>*, ::BGFNFLBFBPC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x70DF8);
+			return (::System::Func_2<::System::Linq::IGrouping_2<::System::UInt32, ::BGFNFLBFBPC*>*, ::BGFNFLBFBPC*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E070);
+		}
+
+		static ::System::Func_2<::RPG::Client::PunkLordHonor*, ::System::UInt32>** StaticGet___9__0_3()
+		{
+			return (::System::Func_2<::RPG::Client::PunkLordHonor*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E078);
+		}
+
+		static ::System::Func_2<::BGFNFLBFBPC*, ::System::Int64>** StaticGet___9__0_4()
+		{
+			return (::System::Func_2<::BGFNFLBFBPC*, ::System::Int64>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E080);
+		}
+
+		static ::System::Func_2<::BGFNFLBFBPC*, ::System::UInt32>** StaticGet___9__0_0()
+		{
+			return (::System::Func_2<::BGFNFLBFBPC*, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x6E088);
 		}
 
 		static ::System::Void _cctor()

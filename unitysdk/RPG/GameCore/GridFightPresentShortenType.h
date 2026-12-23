@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GridFightPresentShortenType_TypeDefinitionIndex = 13498;
+	inline static constexpr unsigned int GridFightPresentShortenType_TypeDefinitionIndex = 13864;
 
 	enum class GridFightPresentShortenType : ::System::Int32
 	{

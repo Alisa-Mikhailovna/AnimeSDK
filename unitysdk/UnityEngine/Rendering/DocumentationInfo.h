@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define UNITYENGINE_RENDERING_DOCUMENTATIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x205722F0)
+#define UNITYENGINE_RENDERING_DOCUMENTATIONINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x21469870)
 
 namespace UnityEngine::Rendering
 {
-	inline static constexpr unsigned int DocumentationInfo_TypeDefinitionIndex = 36484;
+	inline static constexpr unsigned int DocumentationInfo_TypeDefinitionIndex = 37242;
 
 	class DocumentationInfo : public ::System::Object
 	{

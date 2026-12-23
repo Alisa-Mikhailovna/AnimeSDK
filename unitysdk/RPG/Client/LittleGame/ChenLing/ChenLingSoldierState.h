@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame::ChenLing
 {
-	inline static constexpr unsigned int ChenLingSoldierState_TypeDefinitionIndex = 44842;
+	inline static constexpr unsigned int ChenLingSoldierState_TypeDefinitionIndex = 45539;
 
 	enum class ChenLingSoldierState : ::System::Int32
 	{

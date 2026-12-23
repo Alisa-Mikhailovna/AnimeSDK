@@ -5,14 +5,14 @@ namespace System { class AsyncCallback; }
 namespace System { class IAsyncResult; }
 namespace System { class Object; }
 
-#define XLUA_OBJECTCAST_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x15C89770)
-#define XLUA_OBJECTCAST_CTOR_OFFSET UNITYSDK_OFFSET(0x15C896E0)
-#define XLUA_OBJECTCAST_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x15C897F0)
-#define XLUA_OBJECTCAST_INVOKE_OFFSET UNITYSDK_OFFSET(0x15C89750)
+#define XLUA_OBJECTCAST_BEGININVOKE_OFFSET UNITYSDK_OFFSET(0x16684CD0)
+#define XLUA_OBJECTCAST_CTOR_OFFSET UNITYSDK_OFFSET(0x16684C40)
+#define XLUA_OBJECTCAST_ENDINVOKE_OFFSET UNITYSDK_OFFSET(0x16684D50)
+#define XLUA_OBJECTCAST_INVOKE_OFFSET UNITYSDK_OFFSET(0x16684CB0)
 
 namespace XLua
 {
-	inline static constexpr unsigned int ObjectCast_TypeDefinitionIndex = 51282;
+	inline static constexpr unsigned int ObjectCast_TypeDefinitionIndex = 52361;
 
 	class ObjectCast : public ::System::MulticastDelegate
 	{

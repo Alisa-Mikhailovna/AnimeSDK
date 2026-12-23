@@ -6,12 +6,12 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class DynamicString; }
 namespace RPG::GameCore { class PropSpecialVisionConfig; }
 
-#define RPG_GAMECORE_PROPSPECIALVISIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB706B0)
-#define RPG_GAMECORE_PROPSPECIALVISIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB70460)
+#define RPG_GAMECORE_PROPSPECIALVISIONCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA48440)
+#define RPG_GAMECORE_PROPSPECIALVISIONCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA481F0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSpecialVisionConfig_TypeDefinitionIndex = 20846;
+	inline static constexpr unsigned int PropSpecialVisionConfig_TypeDefinitionIndex = 21493;
 
 	class PropSpecialVisionConfig : public ::RPG::GameCore::JsonConfig
 	{

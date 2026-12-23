@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AirlockEvent_TypeDefinitionIndex = 58725;
+	inline static constexpr unsigned int AirlockEvent_TypeDefinitionIndex = 59856;
 
 	enum class AirlockEvent : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CostMpPhase_TypeDefinitionIndex = 17676;
+	inline static constexpr unsigned int CostMpPhase_TypeDefinitionIndex = 18296;
 
 	enum class CostMpPhase : ::System::Int32
 	{

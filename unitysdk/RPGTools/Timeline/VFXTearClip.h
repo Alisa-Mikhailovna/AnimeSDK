@@ -9,13 +9,13 @@ namespace RPGTools::Timeline { class VFXTearClip_FaceTearConfig; }
 namespace System { class String; }
 namespace UnityEngine { class GameObject; }
 
-#define RPGTOOLS_TIMELINE_VFXTEARCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xF478A40)
-#define RPGTOOLS_TIMELINE_VFXTEARCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xF478BD0)
-#define RPGTOOLS_TIMELINE_VFXTEARCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xF478A30)
+#define RPGTOOLS_TIMELINE_VFXTEARCLIP_CREATEPLAYABLE_OFFSET UNITYSDK_OFFSET(0xFE4D1E0)
+#define RPGTOOLS_TIMELINE_VFXTEARCLIP_CTOR_OFFSET UNITYSDK_OFFSET(0xFE4D370)
+#define RPGTOOLS_TIMELINE_VFXTEARCLIP_GET_CLIPCAPS_OFFSET UNITYSDK_OFFSET(0xFE4D1D0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int VFXTearClip_TypeDefinitionIndex = 49105;
+	inline static constexpr unsigned int VFXTearClip_TypeDefinitionIndex = 49958;
 
 	class VFXTearClip : public ::UnityEngine::Playables::PlayableAsset
 	{

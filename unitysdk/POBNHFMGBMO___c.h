@@ -5,23 +5,23 @@ namespace RPG::Client { class ChimeraDuelRankData; }
 namespace System { class Object; }
 namespace System { template <typename T> class Comparison_1; }
 
-#define POBNHFMGBMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCC8A740)
-#define POBNHFMGBMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCC8A770)
-#define POBNHFMGBMO___C___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xCC8A780)
+#define POBNHFMGBMO___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD4B6650)
+#define POBNHFMGBMO___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD4B6680)
+#define POBNHFMGBMO___C___CTOR_B__1_0_OFFSET UNITYSDK_OFFSET(0xD4B6690)
 
-inline static constexpr unsigned int POBNHFMGBMO___c_TypeDefinitionIndex = 64817;
+inline static constexpr unsigned int POBNHFMGBMO___c_TypeDefinitionIndex = 66001;
 
 	class POBNHFMGBMO___c : public ::System::Object
 	{
 	public:
-		static ::System::Comparison_1<::RPG::Client::ChimeraDuelRankData*>** StaticGet___9__1_0()
-		{
-			return (::System::Comparison_1<::RPG::Client::ChimeraDuelRankData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73C40);
-		}
-
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x73C48);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11560);
+		}
+
+		static ::System::Comparison_1<::RPG::Client::ChimeraDuelRankData*>** StaticGet___9__1_0()
+		{
+			return (::System::Comparison_1<::RPG::Client::ChimeraDuelRankData*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x11568);
 		}
 
 		static ::System::Void _cctor()

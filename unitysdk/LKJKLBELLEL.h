@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCurrentVCameraConfigCaster; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKJKLBELLEL_CTOR_OFFSET UNITYSDK_OFFSET(0xBFF0810)
-#define LKJKLBELLEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBFF0840)
+#define LKJKLBELLEL_CTOR_OFFSET UNITYSDK_OFFSET(0xC7542B0)
+#define LKJKLBELLEL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC7542E0)
 
-inline static constexpr unsigned int LKJKLBELLEL_TypeDefinitionIndex = 57001;
+inline static constexpr unsigned int LKJKLBELLEL_TypeDefinitionIndex = 58130;
 
 	class LKJKLBELLEL
 	{

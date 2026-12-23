@@ -8,7 +8,7 @@ namespace System { template <typename T1, typename T2, typename T3, typename T4>
 
 namespace R3
 {
-	inline static constexpr unsigned int CombineLatest_4__CombineLatest_TypeDefinitionIndex = 36865;
+	inline static constexpr unsigned int CombineLatest_4__CombineLatest_TypeDefinitionIndex = 10404;
 
 	template <typename T1, typename T2, typename T3, typename T4>
 	class CombineLatest_4__CombineLatest : public ::System::Object

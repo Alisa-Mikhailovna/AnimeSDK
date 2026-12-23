@@ -4,12 +4,12 @@
 namespace Cinemachine { class CinemachineComposer; }
 namespace Cinemachine { class CinemachineVirtualCamera; }
 
-#define RPG_CLIENT_VCAMERALOOKATCENTERFITUI_AWAKE_OFFSET UNITYSDK_OFFSET(0xEEFB9C0)
-#define RPG_CLIENT_VCAMERALOOKATCENTERFITUI_CTOR_OFFSET UNITYSDK_OFFSET(0xEEFBBA0)
+#define RPG_CLIENT_VCAMERALOOKATCENTERFITUI_AWAKE_OFFSET UNITYSDK_OFFSET(0xF8EF7E0)
+#define RPG_CLIENT_VCAMERALOOKATCENTERFITUI_CTOR_OFFSET UNITYSDK_OFFSET(0xF8EF9C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int VCameraLookAtCenterFitUI_TypeDefinitionIndex = 70267;
+	inline static constexpr unsigned int VCameraLookAtCenterFitUI_TypeDefinitionIndex = 71469;
 
 	class VCameraLookAtCenterFitUI : public ::UnityEngine::MonoBehaviour
 	{

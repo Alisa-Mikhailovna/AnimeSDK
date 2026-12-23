@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int CCPLKEJLJIF_THPatchResult_TypeDefinitionIndex = 60888;
+inline static constexpr unsigned int CCPLKEJLJIF_THPatchResult_TypeDefinitionIndex = 62025;
 
 	enum class CCPLKEJLJIF_THPatchResult : ::System::Int32
 	{

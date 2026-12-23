@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define OEDBOINBMPM_CTOR_OFFSET UNITYSDK_OFFSET(0xC6DCC70)
+#define OEDBOINBMPM_CTOR_OFFSET UNITYSDK_OFFSET(0xCEFB7F0)
 
-inline static constexpr unsigned int OEDBOINBMPM_TypeDefinitionIndex = 61250;
+inline static constexpr unsigned int OEDBOINBMPM_TypeDefinitionIndex = 62387;
 
 	class OEDBOINBMPM : public ::System::Object
 	{

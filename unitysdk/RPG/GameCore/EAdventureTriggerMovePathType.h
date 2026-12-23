@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAdventureTriggerMovePathType_TypeDefinitionIndex = 25045;
+	inline static constexpr unsigned int EAdventureTriggerMovePathType_TypeDefinitionIndex = 25700;
 
 	enum class EAdventureTriggerMovePathType : ::System::Int32
 	{

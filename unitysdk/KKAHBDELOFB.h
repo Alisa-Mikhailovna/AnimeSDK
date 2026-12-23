@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class RtSkillAllowBeHit; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KKAHBDELOFB_CTOR_OFFSET UNITYSDK_OFFSET(0xBCF9C40)
-#define KKAHBDELOFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBCF9C70)
+#define KKAHBDELOFB_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F5830)
+#define KKAHBDELOFB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3F5860)
 
-inline static constexpr unsigned int KKAHBDELOFB_TypeDefinitionIndex = 55096;
+inline static constexpr unsigned int KKAHBDELOFB_TypeDefinitionIndex = 56225;
 
 	class KKAHBDELOFB
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::LittleGameShare::DiceCombatCore
 {
-	inline static constexpr unsigned int EAIState_TypeDefinitionIndex = 37117;
+	inline static constexpr unsigned int EAIState_TypeDefinitionIndex = 37777;
 
 	enum class EAIState : ::System::Int32
 	{

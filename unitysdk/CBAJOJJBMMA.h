@@ -4,23 +4,23 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define CBAJOJJBMMA_CTOR_OFFSET UNITYSDK_OFFSET(0xCE06610)
-#define CBAJOJJBMMA_GET_CONNECTEDPATH_OFFSET UNITYSDK_OFFSET(0xCE065D0)
-#define CBAJOJJBMMA_GET_RADIUS_OFFSET UNITYSDK_OFFSET(0xCE065F0)
-#define CBAJOJJBMMA_SET_CONNECTEDPATH_OFFSET UNITYSDK_OFFSET(0xCE065E0)
-#define CBAJOJJBMMA_SET_RADIUS_OFFSET UNITYSDK_OFFSET(0xCE06600)
+#define CBAJOJJBMMA_CTOR_OFFSET UNITYSDK_OFFSET(0xD7A2F20)
+#define CBAJOJJBMMA_GET_CONNECTEDPATH_OFFSET UNITYSDK_OFFSET(0xD7A2EE0)
+#define CBAJOJJBMMA_GET_RADIUS_OFFSET UNITYSDK_OFFSET(0xD7A2F00)
+#define CBAJOJJBMMA_SET_CONNECTEDPATH_OFFSET UNITYSDK_OFFSET(0xD7A2EF0)
+#define CBAJOJJBMMA_SET_RADIUS_OFFSET UNITYSDK_OFFSET(0xD7A2F10)
 
-inline static constexpr unsigned int CBAJOJJBMMA_TypeDefinitionIndex = 49988;
+inline static constexpr unsigned int CBAJOJJBMMA_TypeDefinitionIndex = 50850;
 
 	class CBAJOJJBMMA : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::Single>* Direction; // 0x10
-		::System::String* Description; // 0x18
-		::System::String* Id; // 0x20
-		::System::String* _ConnectedPath_k__BackingField; // 0x28
-		::Il2CppArray<::System::Single>* LocalPos; // 0x30
-		::System::String* Name; // 0x38
+		::System::String* _ConnectedPath_k__BackingField; // 0x10
+		::Il2CppArray<::System::Single>* LocalPos; // 0x18
+		::System::String* Name; // 0x20
+		::System::String* Id; // 0x28
+		::System::String* Description; // 0x30
+		::Il2CppArray<::System::Single>* Direction; // 0x38
 		::System::Nullable_1<::System::Single> Height; // 0x40
 		::System::Nullable_1<::System::Single> _Radius_k__BackingField; // 0x48
 		::System::Nullable_1<::System::Single> Width; // 0x50

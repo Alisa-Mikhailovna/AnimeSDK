@@ -4,17 +4,17 @@
 namespace RPG::Client { class PlanetFesReward; }
 namespace UnityEngine { class Transform; }
 
-#define RPG_CLIENT_PLANETFESAVATARLEVELREWARDTOAST_CTOR_OFFSET UNITYSDK_OFFSET(0xE5D7E30)
+#define RPG_CLIENT_PLANETFESAVATARLEVELREWARDTOAST_CTOR_OFFSET UNITYSDK_OFFSET(0xEF8F1B0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PlanetFesAvatarLevelRewardToast_TypeDefinitionIndex = 68558;
+	inline static constexpr unsigned int PlanetFesAvatarLevelRewardToast_TypeDefinitionIndex = 69750;
 
 	class PlanetFesAvatarLevelRewardToast : public ::System::Object
 	{
 	public:
-		::UnityEngine::Transform* Start; // 0x10
-		::RPG::Client::PlanetFesReward* Reward; // 0x18
+		::RPG::Client::PlanetFesReward* Reward; // 0x10
+		::UnityEngine::Transform* Start; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_PLANETFESAVATARLEVELREWARDTOAST_CTOR_OFFSET))(this);

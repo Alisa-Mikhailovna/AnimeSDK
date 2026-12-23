@@ -4,10 +4,10 @@
 class JMOHKKCNCMA;
 namespace RPG::GameCore { class MarbleAddBuff; }
 
-#define OGDEFNGMMDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DB4EC50)
-#define OGDEFNGMMDD_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1DB4EC60)
+#define OGDEFNGMMDD_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9A1D40)
+#define OGDEFNGMMDD_KDNAAOHECPD_OFFSET UNITYSDK_OFFSET(0x1E9A1D50)
 
-inline static constexpr unsigned int OGDEFNGMMDD_TypeDefinitionIndex = 44076;
+inline static constexpr unsigned int OGDEFNGMMDD_TypeDefinitionIndex = 44734;
 
 	class OGDEFNGMMDD : public ::BKABEBEPPJK
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Compliance::Ftc::DropLink
 {
-	inline static constexpr unsigned int IFtcDropLinkEntry_TypeDefinitionIndex = 76997;
+	inline static constexpr unsigned int IFtcDropLinkEntry_TypeDefinitionIndex = 78241;
 
 	class IFtcDropLinkEntry
 	{

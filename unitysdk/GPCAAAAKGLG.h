@@ -4,10 +4,10 @@
 namespace RPG::GameCore { class EnableStoryWin; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define GPCAAAAKGLG_CTOR_OFFSET UNITYSDK_OFFSET(0x16AC42D0)
-#define GPCAAAAKGLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16AC43E0)
+#define GPCAAAAKGLG_CTOR_OFFSET UNITYSDK_OFFSET(0x175EC440)
+#define GPCAAAAKGLG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x175EC550)
 
-inline static constexpr unsigned int GPCAAAAKGLG_TypeDefinitionIndex = 59351;
+inline static constexpr unsigned int GPCAAAAKGLG_TypeDefinitionIndex = 60485;
 
 	class GPCAAAAKGLG
 	{

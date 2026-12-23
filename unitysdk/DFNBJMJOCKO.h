@@ -10,20 +10,20 @@ class LPHINGPIEAJ;
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DFNBJMJOCKO_CTOR_OFFSET UNITYSDK_OFFSET(0xF19BB30)
-#define DFNBJMJOCKO_FANCNPEPOFE_OFFSET UNITYSDK_OFFSET(0xF196D70)
-#define DFNBJMJOCKO_IIOLGEEOAPN_OFFSET UNITYSDK_OFFSET(0xF19BB40)
-#define DFNBJMJOCKO_MFJLKOBCIGL_OFFSET UNITYSDK_OFFSET(0xF19BEE0)
-#define DFNBJMJOCKO_MJAGCJFLNEK_OFFSET UNITYSDK_OFFSET(0xF19BBF0)
+#define DFNBJMJOCKO_CTOR_OFFSET UNITYSDK_OFFSET(0xFE28620)
+#define DFNBJMJOCKO_FANCNPEPOFE_OFFSET UNITYSDK_OFFSET(0xFE23870)
+#define DFNBJMJOCKO_IIOLGEEOAPN_OFFSET UNITYSDK_OFFSET(0xFE28630)
+#define DFNBJMJOCKO_MFJLKOBCIGL_OFFSET UNITYSDK_OFFSET(0xFE289D0)
+#define DFNBJMJOCKO_MJAGCJFLNEK_OFFSET UNITYSDK_OFFSET(0xFE286E0)
 
-inline static constexpr unsigned int DFNBJMJOCKO_TypeDefinitionIndex = 79753;
+inline static constexpr unsigned int DFNBJMJOCKO_TypeDefinitionIndex = 81334;
 
 	class DFNBJMJOCKO : public ::System::Object
 	{
 	public:
-		::System::Collections::Generic::IReadOnlyList_1<::BKILHIPMLFL*>* LFDKOOEALMN; // 0x10
-		::HLJNBBHKKMI* PDENFEFCAGN; // 0x18
-		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x20
+		::HLJNBBHKKMI* PDENFEFCAGN; // 0x10
+		::JMHHBMNIJJB* EEFMDEHLLFI; // 0x18
+		::System::Collections::Generic::IReadOnlyList_1<::BKILHIPMLFL*>* LFDKOOEALMN; // 0x20
 		::System::Void _ctor(::JMHHBMNIJJB* a1, ::HLJNBBHKKMI* a2, ::System::Collections::Generic::IReadOnlyList_1<::BKILHIPMLFL*>* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::JMHHBMNIJJB*, ::HLJNBBHKKMI*, ::System::Collections::Generic::IReadOnlyList_1<::BKILHIPMLFL*>*))((::PBYTE)hIl2Cpp + DFNBJMJOCKO_CTOR_OFFSET))(this, a1, a2, a3);

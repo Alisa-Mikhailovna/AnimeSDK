@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RtBehaviorFlagListPair; }
 
-#define RPG_GAMECORE_RTBEHAVIORFLAGLISTPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC63470)
-#define RPG_GAMECORE_RTBEHAVIORFLAGLISTPAIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EC63350)
+#define RPG_GAMECORE_RTBEHAVIORFLAGLISTPAIR_CTOR_OFFSET UNITYSDK_OFFSET(0x1FB0A660)
+#define RPG_GAMECORE_RTBEHAVIORFLAGLISTPAIR_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FB0A540)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RtBehaviorFlagListPair_TypeDefinitionIndex = 17815;
+	inline static constexpr unsigned int RtBehaviorFlagListPair_TypeDefinitionIndex = 18435;
 
 	class RtBehaviorFlagListPair : public ::RPG::GameCore::JsonConfig
 	{

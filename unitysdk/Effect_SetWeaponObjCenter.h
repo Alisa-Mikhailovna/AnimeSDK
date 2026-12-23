@@ -8,11 +8,11 @@ namespace System { class String; }
 namespace UnityEngine { class MaterialPropertyBlock; }
 namespace UnityEngine { class Renderer; }
 
-#define EFFECT_SETWEAPONOBJCENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x164F68B0)
-#define EFFECT_SETWEAPONOBJCENTER_START_OFFSET UNITYSDK_OFFSET(0x164F6040)
-#define EFFECT_SETWEAPONOBJCENTER_UPDATE_OFFSET UNITYSDK_OFFSET(0x164F60A0)
+#define EFFECT_SETWEAPONOBJCENTER_CTOR_OFFSET UNITYSDK_OFFSET(0x16FD0780)
+#define EFFECT_SETWEAPONOBJCENTER_START_OFFSET UNITYSDK_OFFSET(0x16FCFF10)
+#define EFFECT_SETWEAPONOBJCENTER_UPDATE_OFFSET UNITYSDK_OFFSET(0x16FCFF70)
 
-inline static constexpr unsigned int Effect_SetWeaponObjCenter_TypeDefinitionIndex = 48486;
+inline static constexpr unsigned int Effect_SetWeaponObjCenter_TypeDefinitionIndex = 49332;
 
 	class Effect_SetWeaponObjCenter : public ::UnityEngine::MonoBehaviour
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FreeStyleAnimEventEntry; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FREESTYLEANIMEVENTENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8FD700)
-#define RPG_GAMECORE_FREESTYLEANIMEVENTENTRY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8FD5F0)
+#define RPG_GAMECORE_FREESTYLEANIMEVENTENTRY_CTOR_OFFSET UNITYSDK_OFFSET(0x1F792FF0)
+#define RPG_GAMECORE_FREESTYLEANIMEVENTENTRY_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F792EE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FreeStyleAnimEventEntry_TypeDefinitionIndex = 16462;
+	inline static constexpr unsigned int FreeStyleAnimEventEntry_TypeDefinitionIndex = 16893;
 
 	class FreeStyleAnimEventEntry : public ::RPG::GameCore::JsonConfig
 	{

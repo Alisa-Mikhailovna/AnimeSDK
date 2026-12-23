@@ -5,11 +5,11 @@
 class SceneLightStageData;
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define SCENENLIGHTMANAGER_SCENELIGHTMANAGERCONFIGDATANEW_CTOR_OFFSET UNITYSDK_OFFSET(0xF484D10)
+#define SCENENLIGHTMANAGER_SCENELIGHTMANAGERCONFIGDATANEW_CTOR_OFFSET UNITYSDK_OFFSET(0xFE59550)
 
 namespace ScenenLightManager
 {
-	inline static constexpr unsigned int SceneLightManagerConfigDataNew_TypeDefinitionIndex = 50206;
+	inline static constexpr unsigned int SceneLightManagerConfigDataNew_TypeDefinitionIndex = 51063;
 
 	class SceneLightManagerConfigDataNew : public ::UnityEngine::ScriptableObject
 	{

@@ -8,11 +8,11 @@ namespace RPG::GameCore { class BaseChimeraDuelEntitiesSelectorConfig; }
 namespace System::Collections::Generic { template <typename T> class IEnumerable_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define DKDOKGBEHBD_AOFLGJGKMAK_OFFSET UNITYSDK_OFFSET(0xFFDC1B0)
-#define DKDOKGBEHBD_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0xFFDC0E0)
-#define DKDOKGBEHBD_CTOR_OFFSET UNITYSDK_OFFSET(0xFFDC7D0)
+#define DKDOKGBEHBD_AOFLGJGKMAK_OFFSET UNITYSDK_OFFSET(0x1104AAB0)
+#define DKDOKGBEHBD_CHAKABNICEL_OFFSET UNITYSDK_OFFSET(0x1104A9E0)
+#define DKDOKGBEHBD_CTOR_OFFSET UNITYSDK_OFFSET(0x1104B0D0)
 
-inline static constexpr unsigned int DKDOKGBEHBD_TypeDefinitionIndex = 80266;
+inline static constexpr unsigned int DKDOKGBEHBD_TypeDefinitionIndex = 81847;
 
 	class DKDOKGBEHBD : public ::System::Object
 	{

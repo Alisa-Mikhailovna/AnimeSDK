@@ -5,15 +5,15 @@ namespace SRDebugger::Services { class IConsoleService; }
 namespace System { class String; }
 namespace UnityEngine::UI { class Text; }
 
-#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_AWAKE_OFFSET UNITYSDK_OFFSET(0x20011A00)
-#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0x20012030)
-#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0x20012020)
-#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_HASCHANGED_OFFSET UNITYSDK_OFFSET(0x20011FF0)
-#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0x20011BC0)
+#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_AWAKE_OFFSET UNITYSDK_OFFSET(0x20F0CFF0)
+#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_CCTOR_OFFSET UNITYSDK_OFFSET(0x20F0D620)
+#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_CTOR_OFFSET UNITYSDK_OFFSET(0x20F0D610)
+#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_HASCHANGED_OFFSET UNITYSDK_OFFSET(0x20F0D5E0)
+#define SRDEBUGGER_UI_OTHER_CONSOLETABQUICKVIEWCONTROL_UPDATE_OFFSET UNITYSDK_OFFSET(0x20F0D1B0)
 
 namespace SRDebugger::UI::Other
 {
-	inline static constexpr unsigned int ConsoleTabQuickViewControl_TypeDefinitionIndex = 38930;
+	inline static constexpr unsigned int ConsoleTabQuickViewControl_TypeDefinitionIndex = 39589;
 
 	class ConsoleTabQuickViewControl : public ::SRF::SRMonoBehaviourEx
 	{
@@ -28,7 +28,7 @@ namespace SRDebugger::UI::Other
 		::UnityEngine::UI::Text* WarningCountText; // 0x70
 		static ::System::String** StaticGet_MaxString()
 		{
-			return (::System::String**)UnitySDK::FromName("SRDebugger.UI.Other", "ConsoleTabQuickViewControl")->GetStaticField(0x34750);
+			return (::System::String**)UnitySDK::FromName("SRDebugger.UI.Other", "ConsoleTabQuickViewControl")->GetStaticField(0xBB10);
 		}
 
 		// static const ::System::Object Max; // 0x0

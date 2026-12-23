@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlaneType_TypeDefinitionIndex = 10586;
+	inline static constexpr unsigned int PlaneType_TypeDefinitionIndex = 10877;
 
 	enum class PlaneType : ::System::Int32
 	{

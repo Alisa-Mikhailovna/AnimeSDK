@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/LevelGraphType.h"
 #include "unitysdk/System/Attribute.h"
 
-#define MDEKBEGLAIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1E343280)
+#define MDEKBEGLAIB_CTOR_OFFSET UNITYSDK_OFFSET(0x1F1D6340)
 
-inline static constexpr unsigned int MDEKBEGLAIB_TypeDefinitionIndex = 25340;
+inline static constexpr unsigned int MDEKBEGLAIB_TypeDefinitionIndex = 25998;
 
 	class MDEKBEGLAIB : public ::System::Attribute
 	{

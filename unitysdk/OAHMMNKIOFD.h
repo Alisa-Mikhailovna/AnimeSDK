@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace System::IO { class Stream; }
 
-#define OAHMMNKIOFD_BIKABOFADBP_1_OFFSET UNITYSDK_OFFSET(0x1DE2F9A0)
-#define OAHMMNKIOFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1DE35840)
-#define OAHMMNKIOFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1DE35460)
-#define OAHMMNKIOFD_DCDDKNNINEB_1_OFFSET UNITYSDK_OFFSET(0x1DE319F0)
+#define OAHMMNKIOFD_BIKABOFADBP_1_OFFSET UNITYSDK_OFFSET(0x1EC97370)
+#define OAHMMNKIOFD_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EC9D210)
+#define OAHMMNKIOFD_CTOR_OFFSET UNITYSDK_OFFSET(0x1EC9CE30)
+#define OAHMMNKIOFD_DCDDKNNINEB_1_OFFSET UNITYSDK_OFFSET(0x1EC993C0)
 
-inline static constexpr unsigned int OAHMMNKIOFD_TypeDefinitionIndex = 44936;
+inline static constexpr unsigned int OAHMMNKIOFD_TypeDefinitionIndex = 45659;
 
 	class OAHMMNKIOFD : public ::System::Object
 	{
 	public:
 		static ::Il2CppArray<::System::Byte>** StaticGet_JNAMGBBBNII()
 		{
-			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("", "OAHMMNKIOFD")->GetStaticField(0x1010);
+			return (::Il2CppArray<::System::Byte>**)UnitySDK::FromName("", "OAHMMNKIOFD")->GetStaticField(0x1090);
 		}
 
 		// static const ::System::Object LIKDOPMKGCO; // 0x0

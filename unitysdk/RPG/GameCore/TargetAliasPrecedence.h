@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TargetAliasPrecedence_TypeDefinitionIndex = 60341;
+	inline static constexpr unsigned int TargetAliasPrecedence_TypeDefinitionIndex = 61477;
 
 	enum class TargetAliasPrecedence : ::System::Int32
 	{

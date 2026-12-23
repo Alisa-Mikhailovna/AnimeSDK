@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define NMNGHKMHDOK_CTOR_OFFSET UNITYSDK_OFFSET(0xC578E60)
+#define NMNGHKMHDOK_CTOR_OFFSET UNITYSDK_OFFSET(0xCD2F5B0)
 
-inline static constexpr unsigned int NMNGHKMHDOK_TypeDefinitionIndex = 57904;
+inline static constexpr unsigned int NMNGHKMHDOK_TypeDefinitionIndex = 59035;
 
 	class NMNGHKMHDOK : public ::System::Object
 	{

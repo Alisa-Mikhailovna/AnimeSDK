@@ -5,23 +5,23 @@ namespace SRDebugger::Services { class ConsoleEntry; }
 namespace System { class Object; }
 namespace System { template <typename T> class Action_1; }
 
-#define SRDEBUG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FFE6120)
-#define SRDEBUG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FFE6150)
-#define SRDEBUG___C__GETDEFAULTCOPYCONSOLEITEMCALLBACK_B__8_0_OFFSET UNITYSDK_OFFSET(0x1FFE6160)
+#define SRDEBUG___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20EE1690)
+#define SRDEBUG___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20EE16C0)
+#define SRDEBUG___C__GETDEFAULTCOPYCONSOLEITEMCALLBACK_B__8_0_OFFSET UNITYSDK_OFFSET(0x20EE16D0)
 
-inline static constexpr unsigned int SRDebug___c_TypeDefinitionIndex = 38876;
+inline static constexpr unsigned int SRDebug___c_TypeDefinitionIndex = 39535;
 
 	class SRDebug___c : public ::System::Object
 	{
 	public:
 		static ::System::Action_1<::SRDebugger::Services::ConsoleEntry*>** StaticGet___9__8_0()
 		{
-			return (::System::Action_1<::SRDebugger::Services::ConsoleEntry*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30ED0);
+			return (::System::Action_1<::SRDebugger::Services::ConsoleEntry*>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8FE0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x30ED8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x8FE8);
 		}
 
 		static ::System::Void _cctor()

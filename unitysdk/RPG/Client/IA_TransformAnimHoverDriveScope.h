@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int IA_TransformAnimHoverDriveScope_TypeDefinitionIndex = 72822;
+	inline static constexpr unsigned int IA_TransformAnimHoverDriveScope_TypeDefinitionIndex = 74037;
 
 	enum class IA_TransformAnimHoverDriveScope : ::System::Int32
 	{

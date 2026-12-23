@@ -5,10 +5,10 @@ namespace RPG::GameCore { class ComplexSkillAIConfig; }
 namespace RPG::GameCore { class SkillConfig; }
 namespace RPG::GameCore { class SkillExtensionComplexSkillAIConfig; }
 
-#define JBLJHNCFOJC_FKMJJNGEBIN_OFFSET UNITYSDK_OFFSET(0xB8AB700)
-#define JBLJHNCFOJC_JHMFMFHFAIG_OFFSET UNITYSDK_OFFSET(0xB8AB620)
+#define JBLJHNCFOJC_FKMJJNGEBIN_OFFSET UNITYSDK_OFFSET(0xBF87E00)
+#define JBLJHNCFOJC_JHMFMFHFAIG_OFFSET UNITYSDK_OFFSET(0xBF87D20)
 
-inline static constexpr unsigned int JBLJHNCFOJC_TypeDefinitionIndex = 58913;
+inline static constexpr unsigned int JBLJHNCFOJC_TypeDefinitionIndex = 60044;
 
 	struct alignas(8) JBLJHNCFOJC
 	{

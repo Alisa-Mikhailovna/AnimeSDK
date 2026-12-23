@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/CLJGGIMAGGA.h"
 
-#define JPNPFNPCONL_CTOR_OFFSET UNITYSDK_OFFSET(0xBB51D50)
+#define JPNPFNPCONL_CTOR_OFFSET UNITYSDK_OFFSET(0xC1EE2B0)
 
-inline static constexpr unsigned int JPNPFNPCONL_TypeDefinitionIndex = 81239;
+inline static constexpr unsigned int JPNPFNPCONL_TypeDefinitionIndex = 83144;
 
 	class JPNPFNPCONL : public ::CLJGGIMAGGA
 	{

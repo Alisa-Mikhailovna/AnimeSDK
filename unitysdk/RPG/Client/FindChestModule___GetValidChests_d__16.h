@@ -14,38 +14,37 @@ namespace System { class Object; }
 namespace System::Collections { class IEnumerator; }
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_CTOR_OFFSET UNITYSDK_OFFSET(0xD987D50)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xD988A80)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_RPG_CLIENT_ICHESTDATA__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xD9893B0)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_RPG_CLIENT_ICHESTDATA__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xD989340)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xD989450)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xD9893A0)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xD989350)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xD988900)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16___M__FINALLY1_OFFSET UNITYSDK_OFFSET(0xD988960)
-#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16___M__FINALLY2_OFFSET UNITYSDK_OFFSET(0xD988A60)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_CTOR_OFFSET UNITYSDK_OFFSET(0xE312470)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_MOVENEXT_OFFSET UNITYSDK_OFFSET(0xE3131A0)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_GENERIC_IENUMERABLE_RPG_CLIENT_ICHESTDATA__GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xE313AD0)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_GENERIC_IENUMERATOR_RPG_CLIENT_ICHESTDATA__GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xE313A60)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_IENUMERABLE_GETENUMERATOR_OFFSET UNITYSDK_OFFSET(0xE313B70)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_IENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0xE313AC0)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_COLLECTIONS_IENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0xE313A70)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_SYSTEM_IDISPOSABLE_DISPOSE_OFFSET UNITYSDK_OFFSET(0xE313020)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16___M__FINALLY1_OFFSET UNITYSDK_OFFSET(0xE313080)
+#define RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16___M__FINALLY2_OFFSET UNITYSDK_OFFSET(0xE313180)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int FindChestModule___GetValidChests_d__16_TypeDefinitionIndex = 65648;
+	inline static constexpr unsigned int FindChestModule___GetValidChests_d__16_TypeDefinitionIndex = 66836;
 
-	template <typename T1, typename T2, typename T3, typename T4, typename T5, typename T6, typename T7, typename T8, typename T9, typename T10, typename T11, typename T12, typename T13, typename T14, typename T15, typename T16>
 	class FindChestModule___GetValidChests_d__16 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::FindChestFuncDataRow* __3__findChestRow; // 0x10
-		::RPG::GameCore::FindChestFuncDataRow* findChestRow; // 0x18
-		::RPG::GameCore::FixEnumerator_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChestGroupPropertyRow*> _itor_5__5; // 0x20
+		::RPG::GameCore::RuntimeGroupInfo* _groupInfo_5__3; // 0x10
+		::FBCGFMLJMLM* __2__current; // 0x18
+		::RPG::Client::MapDef* __3__mapDef; // 0x20
+		::RPG::GameCore::FindChestFuncDataRow* findChestRow; // 0x28
+		::RPG::Client::FindChestModule* __4__this; // 0x30
+		::RPG::Client::MapDef* mapDef; // 0x38
+		::RPG::GameCore::FindChestFuncDataRow* __3__findChestRow; // 0x40
+		::RPG::GameCore::FixEnumerator_2<::RPG::GameCore::CommonIndexKey, ::RPG::GameCore::ChestGroupPropertyRow*> _itor_5__5; // 0x48
 		::System::Byte _padding0[0x38];
-		::System::Collections::Generic::IEnumerator_1<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::RuntimeGroupInfo*>>* _iter_5__2; // 0x60
-		::RPG::Client::MapDef* mapDef; // 0x68
-		::RPG::Client::FindChestModule* __4__this; // 0x70
-		::RPG::GameCore::RuntimeGroupInfo* _groupInfo_5__3; // 0x78
-		::RPG::Client::MapDef* __3__mapDef; // 0x80
-		::FBCGFMLJMLM* __2__current; // 0x88
-		::System::Int32 __1__state; // 0x90
+		::System::Collections::Generic::IEnumerator_1<::System::Collections::Generic::KeyValuePair_2<::System::UInt32, ::RPG::GameCore::RuntimeGroupInfo*>>* _iter_5__2; // 0x88
+		::System::Int32 _i_5__4; // 0x90
 		::System::Int32 __l__initialThreadId; // 0x94
-		::System::Int32 _i_5__4; // 0x98
+		::System::Int32 __1__state; // 0x98
 		::System::Void _ctor(::System::Int32 a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::System::Int32))((::PBYTE)hIl2Cpp + RPG_CLIENT_FINDCHESTMODULE___GETVALIDCHESTS_D__16_CTOR_OFFSET))(this, a1);

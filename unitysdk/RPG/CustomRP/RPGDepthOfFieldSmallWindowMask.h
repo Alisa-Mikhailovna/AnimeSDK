@@ -6,30 +6,30 @@ namespace UnityEngine { class Camera; }
 namespace UnityEngine { class MeshRenderer; }
 namespace UnityEngine::Rendering { class CRPVirtualCamera; }
 
-#define RPG_CUSTOMRP_RPGDEPTHOFFIELDSMALLWINDOWMASK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1DDF38A0)
-#define RPG_CUSTOMRP_RPGDEPTHOFFIELDSMALLWINDOWMASK_SET_OFFSET UNITYSDK_OFFSET(0x1DDF3880)
-#define RPG_CUSTOMRP_RPGDEPTHOFFIELDSMALLWINDOWMASK_TRYGET_OFFSET UNITYSDK_OFFSET(0x1DDF3570)
+#define RPG_CUSTOMRP_RPGDEPTHOFFIELDSMALLWINDOWMASK_CLEAR_OFFSET UNITYSDK_OFFSET(0x1EC5B5D0)
+#define RPG_CUSTOMRP_RPGDEPTHOFFIELDSMALLWINDOWMASK_SET_OFFSET UNITYSDK_OFFSET(0x1EC5B5B0)
+#define RPG_CUSTOMRP_RPGDEPTHOFFIELDSMALLWINDOWMASK_TRYGET_OFFSET UNITYSDK_OFFSET(0x1EC5B2A0)
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int RPGDepthOfFieldSmallWindowMask_TypeDefinitionIndex = 38735;
+	inline static constexpr unsigned int RPGDepthOfFieldSmallWindowMask_TypeDefinitionIndex = 39395;
 
 	class RPGDepthOfFieldSmallWindowMask : public ::System::Object
 	{
 	public:
-		static ::UnityEngine::Rendering::CRPVirtualCamera** StaticGet_s_VirtualCamera()
-		{
-			return (::UnityEngine::Rendering::CRPVirtualCamera**)UnitySDK::FromName("RPG.CustomRP", "RPGDepthOfFieldSmallWindowMask")->GetStaticField(0x2ADF0);
-		}
-
 		static ::UnityEngine::MeshRenderer** StaticGet_s_MaskRenderer()
 		{
-			return (::UnityEngine::MeshRenderer**)UnitySDK::FromName("RPG.CustomRP", "RPGDepthOfFieldSmallWindowMask")->GetStaticField(0x2ADF8);
+			return (::UnityEngine::MeshRenderer**)UnitySDK::FromName("RPG.CustomRP", "RPGDepthOfFieldSmallWindowMask")->GetStaticField(0x3440);
 		}
 
 		static ::UnityEngine::Camera** StaticGet_s_Camera()
 		{
-			return (::UnityEngine::Camera**)UnitySDK::FromName("RPG.CustomRP", "RPGDepthOfFieldSmallWindowMask")->GetStaticField(0x2AE00);
+			return (::UnityEngine::Camera**)UnitySDK::FromName("RPG.CustomRP", "RPGDepthOfFieldSmallWindowMask")->GetStaticField(0x3448);
+		}
+
+		static ::UnityEngine::Rendering::CRPVirtualCamera** StaticGet_s_VirtualCamera()
+		{
+			return (::UnityEngine::Rendering::CRPVirtualCamera**)UnitySDK::FromName("RPG.CustomRP", "RPGDepthOfFieldSmallWindowMask")->GetStaticField(0x3450);
 		}
 
 		static ::System::Void Set(::UnityEngine::MeshRenderer* a1, ::UnityEngine::Rendering::CRPVirtualCamera* a2, ::UnityEngine::Camera* a3)

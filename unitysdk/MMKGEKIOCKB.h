@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ChangeAnimEventConfig; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define MMKGEKIOCKB_CTOR_OFFSET UNITYSDK_OFFSET(0xC290940)
-#define MMKGEKIOCKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC290970)
+#define MMKGEKIOCKB_CTOR_OFFSET UNITYSDK_OFFSET(0xCA22BF0)
+#define MMKGEKIOCKB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCA22C20)
 
-inline static constexpr unsigned int MMKGEKIOCKB_TypeDefinitionIndex = 56085;
+inline static constexpr unsigned int MMKGEKIOCKB_TypeDefinitionIndex = 57214;
 
 	class MMKGEKIOCKB
 	{

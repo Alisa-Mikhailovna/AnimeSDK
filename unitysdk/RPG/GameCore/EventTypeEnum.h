@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EventTypeEnum_TypeDefinitionIndex = 12671;
+	inline static constexpr unsigned int EventTypeEnum_TypeDefinitionIndex = 13036;
 
 	enum class EventTypeEnum : ::System::Int32
 	{

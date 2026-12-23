@@ -7,12 +7,12 @@ namespace RPG::GameCore { class RogueAdvRoomCandyCrashGroup; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBEBEF0)
-#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBEBDF0)
+#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA93190)
+#define RPG_GAMECORE_ROGUEADVROOMCANDYCRASHCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA93090)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueAdvRoomCandyCrashConfig_TypeDefinitionIndex = 18059;
+	inline static constexpr unsigned int RogueAdvRoomCandyCrashConfig_TypeDefinitionIndex = 18679;
 
 	class RogueAdvRoomCandyCrashConfig : public ::RPG::GameCore::JsonConfig
 	{

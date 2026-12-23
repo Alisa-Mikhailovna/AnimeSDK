@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EAilmentStateType_TypeDefinitionIndex = 10521;
+	inline static constexpr unsigned int EAilmentStateType_TypeDefinitionIndex = 10812;
 
 	enum class EAilmentStateType : ::System::Int32
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChenLingFesAIState_TypeDefinitionIndex = 18591;
+	inline static constexpr unsigned int ChenLingFesAIState_TypeDefinitionIndex = 19211;
 
 	enum class ChenLingFesAIState : ::System::Int32
 	{

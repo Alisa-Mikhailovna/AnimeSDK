@@ -2,10 +2,10 @@
 #include "unitysdk/unitysdk.h"
 namespace UnityEngine { class Animator; }
 
-#define OEPIJBDIDIC_HBIFBJENIIK_OFFSET UNITYSDK_OFFSET(0x29370)
-#define OEPIJBDIDIC_NKBAHKJGEFM_OFFSET UNITYSDK_OFFSET(0x29360)
+#define OEPIJBDIDIC_HBIFBJENIIK_OFFSET UNITYSDK_OFFSET(0x2E050)
+#define OEPIJBDIDIC_NKBAHKJGEFM_OFFSET UNITYSDK_OFFSET(0x2E040)
 
-inline static constexpr unsigned int OEPIJBDIDIC_TypeDefinitionIndex = 75445;
+inline static constexpr unsigned int OEPIJBDIDIC_TypeDefinitionIndex = 76679;
 
 	struct alignas(4) OEPIJBDIDIC
 	{

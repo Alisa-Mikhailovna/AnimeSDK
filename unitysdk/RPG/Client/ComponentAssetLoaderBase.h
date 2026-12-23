@@ -4,20 +4,20 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IEnumerator_1; }
 
-#define RPG_CLIENT_COMPONENTASSETLOADERBASE_CCTOR_OFFSET UNITYSDK_OFFSET(0xD526FB0)
-#define RPG_CLIENT_COMPONENTASSETLOADERBASE_COLLECTALLREFASSETPATH_OFFSET UNITYSDK_OFFSET(0xD526F20)
-#define RPG_CLIENT_COMPONENTASSETLOADERBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xD524B70)
+#define RPG_CLIENT_COMPONENTASSETLOADERBASE_CCTOR_OFFSET UNITYSDK_OFFSET(0xDE68020)
+#define RPG_CLIENT_COMPONENTASSETLOADERBASE_COLLECTALLREFASSETPATH_OFFSET UNITYSDK_OFFSET(0xDE67F90)
+#define RPG_CLIENT_COMPONENTASSETLOADERBASE_CTOR_OFFSET UNITYSDK_OFFSET(0xDE65B80)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ComponentAssetLoaderBase_TypeDefinitionIndex = 70351;
+	inline static constexpr unsigned int ComponentAssetLoaderBase_TypeDefinitionIndex = 71553;
 
 	class ComponentAssetLoaderBase : public ::UnityEngine::MonoBehaviour
 	{
 	public:
 		static ::System::Boolean* StaticGet_AutoLoadInEditor()
 		{
-			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "ComponentAssetLoaderBase")->GetStaticField(0x5940);
+			return (::System::Boolean*)UnitySDK::FromName("RPG.Client", "ComponentAssetLoaderBase")->GetStaticField(0x83A0);
 		}
 
 		::System::Void _ctor()

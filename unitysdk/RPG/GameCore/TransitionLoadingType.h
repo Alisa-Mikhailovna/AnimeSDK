@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TransitionLoadingType_TypeDefinitionIndex = 17806;
+	inline static constexpr unsigned int TransitionLoadingType_TypeDefinitionIndex = 18426;
 
 	enum class TransitionLoadingType : ::System::Int32
 	{

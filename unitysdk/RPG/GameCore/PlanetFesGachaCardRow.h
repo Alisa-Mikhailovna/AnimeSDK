@@ -4,12 +4,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlanetFesGachaCardRow; }
 
-#define RPG_GAMECORE_PLANETFESGACHACARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB3F590)
-#define RPG_GAMECORE_PLANETFESGACHACARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EB3F410)
+#define RPG_GAMECORE_PLANETFESGACHACARDROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9E9B60)
+#define RPG_GAMECORE_PLANETFESGACHACARDROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F9E99E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlanetFesGachaCardRow_TypeDefinitionIndex = 12275;
+	inline static constexpr unsigned int PlanetFesGachaCardRow_TypeDefinitionIndex = 12638;
 
 	class PlanetFesGachaCardRow : public ::System::Object
 	{

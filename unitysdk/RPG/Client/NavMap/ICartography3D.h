@@ -3,7 +3,7 @@
 
 namespace RPG::Client::NavMap
 {
-	inline static constexpr unsigned int ICartography3D_TypeDefinitionIndex = 76666;
+	inline static constexpr unsigned int ICartography3D_TypeDefinitionIndex = 77910;
 
 	class ICartography3D
 	{

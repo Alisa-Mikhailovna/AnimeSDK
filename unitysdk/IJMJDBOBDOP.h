@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class JFKNBJMPOOM;
 
-#define IJMJDBOBDOP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0x174418D0)
-#define IJMJDBOBDOP_CTOR_OFFSET UNITYSDK_OFFSET(0x17441950)
+#define IJMJDBOBDOP_BPLPBPMEODA_OFFSET UNITYSDK_OFFSET(0xBE0E290)
+#define IJMJDBOBDOP_CTOR_OFFSET UNITYSDK_OFFSET(0xBE0E310)
 
-inline static constexpr unsigned int IJMJDBOBDOP_TypeDefinitionIndex = 64039;
+inline static constexpr unsigned int IJMJDBOBDOP_TypeDefinitionIndex = 65216;
 
 	class IJMJDBOBDOP : public ::System::Object
 	{

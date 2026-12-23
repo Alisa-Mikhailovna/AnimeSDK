@@ -3,7 +3,7 @@
 
 namespace RPG::Client::BlindBox::Pool
 {
-	inline static constexpr unsigned int IPoolContents460_TypeDefinitionIndex = 77256;
+	inline static constexpr unsigned int IPoolContents460_TypeDefinitionIndex = 78500;
 
 	class IPoolContents460
 	{

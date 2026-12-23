@@ -5,17 +5,17 @@ namespace RPG::GameCore { class CSVRow; }
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define OKMFBOJPIDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E49B430)
-#define OKMFBOJPIDA_MEGNNLKMBAJ_OFFSET UNITYSDK_OFFSET(0x1E49B490)
-#define OKMFBOJPIDA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1E49B570)
+#define OKMFBOJPIDA_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3328E0)
+#define OKMFBOJPIDA_MEGNNLKMBAJ_OFFSET UNITYSDK_OFFSET(0x1F332940)
+#define OKMFBOJPIDA_TOSTRING_OFFSET UNITYSDK_OFFSET(0x1F332A20)
 
-inline static constexpr unsigned int OKMFBOJPIDA_TypeDefinitionIndex = 10838;
+inline static constexpr unsigned int OKMFBOJPIDA_TypeDefinitionIndex = 11128;
 
 	class OKMFBOJPIDA : public ::System::Object
 	{
 	public:
-		::Il2CppArray<::System::String*>* LADKLBIOMNC; // 0x10
-		::System::Collections::Generic::List_1<::RPG::GameCore::CSVRow*>* KKOHGABGELH; // 0x18
+		::System::Collections::Generic::List_1<::RPG::GameCore::CSVRow*>* KKOHGABGELH; // 0x10
+		::Il2CppArray<::System::String*>* LADKLBIOMNC; // 0x18
 		::System::Void _ctor(::Il2CppArray<::System::String*>* a1)
 		{
 			return ((::System::Void(*)(::PVOID, ::Il2CppArray<::System::String*>*))((::PBYTE)hIl2Cpp + OKMFBOJPIDA_CTOR_OFFSET))(this, a1);

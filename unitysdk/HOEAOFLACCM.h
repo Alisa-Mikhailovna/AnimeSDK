@@ -4,9 +4,9 @@
 #include "unitysdk/RPG/GameCore/BattleRightTopShortHintType.h"
 #include "unitysdk/System/Object.h"
 
-#define HOEAOFLACCM_CTOR_OFFSET UNITYSDK_OFFSET(0x16D52AE0)
+#define HOEAOFLACCM_CTOR_OFFSET UNITYSDK_OFFSET(0x17893B50)
 
-inline static constexpr unsigned int HOEAOFLACCM_TypeDefinitionIndex = 56304;
+inline static constexpr unsigned int HOEAOFLACCM_TypeDefinitionIndex = 57433;
 
 	class HOEAOFLACCM : public ::System::Object
 	{

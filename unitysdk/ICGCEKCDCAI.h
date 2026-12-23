@@ -5,9 +5,9 @@ class KFELGAIGHAP;
 class PAADPKGPFMJ;
 namespace RPG::GameCore { class TaskConfig; }
 
-#define ICGCEKCDCAI_GEHGFKCEKII_OFFSET UNITYSDK_OFFSET(0x16DF8DA0)
+#define ICGCEKCDCAI_GEHGFKCEKII_OFFSET UNITYSDK_OFFSET(0x1793CEF0)
 
-inline static constexpr unsigned int ICGCEKCDCAI_TypeDefinitionIndex = 58494;
+inline static constexpr unsigned int ICGCEKCDCAI_TypeDefinitionIndex = 59625;
 
 	class ICGCEKCDCAI : public ::System::Object
 	{

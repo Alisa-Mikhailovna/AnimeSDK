@@ -5,11 +5,11 @@
 namespace System { class Object; }
 namespace System { class String; }
 
-#define NBKHOIEPKKJ_CLEAR_OFFSET UNITYSDK_OFFSET(0xC362C50)
-#define NBKHOIEPKKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xC362F70)
-#define NBKHOIEPKKJ_DDCENCNBHDN_OFFSET UNITYSDK_OFFSET(0xC362C90)
+#define NBKHOIEPKKJ_CLEAR_OFFSET UNITYSDK_OFFSET(0xCB45FD0)
+#define NBKHOIEPKKJ_CTOR_OFFSET UNITYSDK_OFFSET(0xCB462F0)
+#define NBKHOIEPKKJ_DDCENCNBHDN_OFFSET UNITYSDK_OFFSET(0xCB46010)
 
-inline static constexpr unsigned int NBKHOIEPKKJ_TypeDefinitionIndex = 75507;
+inline static constexpr unsigned int NBKHOIEPKKJ_TypeDefinitionIndex = 76741;
 
 	class NBKHOIEPKKJ : public ::System::Object
 	{

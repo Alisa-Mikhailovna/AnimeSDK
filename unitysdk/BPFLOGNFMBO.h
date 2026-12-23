@@ -2,10 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/DAKCNNBAHEP.h"
 
-#define BPFLOGNFMBO_CTOR_OFFSET UNITYSDK_OFFSET(0x1FF15FE0)
-#define BPFLOGNFMBO_DPMJELFJBBE_OFFSET UNITYSDK_OFFSET(0x1FF16000)
+#define BPFLOGNFMBO_BOEEIOMJGKG_OFFSET UNITYSDK_OFFSET(0x20DF3ED0)
+#define BPFLOGNFMBO_CTOR_OFFSET UNITYSDK_OFFSET(0x20DF3D70)
+#define BPFLOGNFMBO_DPMJELFJBBE_OFFSET UNITYSDK_OFFSET(0x20DF3D90)
 
-inline static constexpr unsigned int BPFLOGNFMBO_TypeDefinitionIndex = 45270;
+inline static constexpr unsigned int BPFLOGNFMBO_TypeDefinitionIndex = 46057;
 
 	class BPFLOGNFMBO
 	{
@@ -18,6 +19,11 @@ inline static constexpr unsigned int BPFLOGNFMBO_TypeDefinitionIndex = 45270;
 		::System::Void DPMJELFJBBE()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BPFLOGNFMBO_DPMJELFJBBE_OFFSET))(this);
+		}
+
+		::System::Void BOEEIOMJGKG()
+		{
+			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BPFLOGNFMBO_BOEEIOMJGKG_OFFSET))(this);
 		}
 
 	};

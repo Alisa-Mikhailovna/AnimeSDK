@@ -4,11 +4,11 @@
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define RPG_EDITOR_SHADERPASSVARIENTCOLLECTION_SPVC_CTOR_OFFSET UNITYSDK_OFFSET(0xEF6AF50)
+#define RPG_EDITOR_SHADERPASSVARIENTCOLLECTION_SPVC_CTOR_OFFSET UNITYSDK_OFFSET(0xF9623D0)
 
 namespace RPG::Editor
 {
-	inline static constexpr unsigned int ShaderPassVarientCollection_SPVC_TypeDefinitionIndex = 53114;
+	inline static constexpr unsigned int ShaderPassVarientCollection_SPVC_TypeDefinitionIndex = 54226;
 
 	class ShaderPassVarientCollection_SPVC : public ::System::Object
 	{

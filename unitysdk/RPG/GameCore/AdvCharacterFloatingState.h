@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int AdvCharacterFloatingState_TypeDefinitionIndex = 58278;
+	inline static constexpr unsigned int AdvCharacterFloatingState_TypeDefinitionIndex = 59410;
 
 	enum class AdvCharacterFloatingState : ::System::Int32
 	{

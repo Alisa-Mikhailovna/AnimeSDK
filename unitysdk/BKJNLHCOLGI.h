@@ -5,18 +5,18 @@
 class BKJNLHCOLGI;
 class FCOEMCEDLNL;
 
-#define BKJNLHCOLGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9D1260)
-#define BKJNLHCOLGI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E9D1010)
+#define BKJNLHCOLGI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F829750)
+#define BKJNLHCOLGI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F829500)
 
-inline static constexpr unsigned int BKJNLHCOLGI_TypeDefinitionIndex = 11728;
+inline static constexpr unsigned int BKJNLHCOLGI_TypeDefinitionIndex = 12091;
 
 	class BKJNLHCOLGI : public ::System::Object
 	{
 	public:
-		::RPG::Client::TextID MONJPEJECGL; // 0x10
-		::System::UInt32 AEONKNDCDKN; // 0x20
-		::System::UInt32 PHFMCACHFIJ; // 0x24
-		::RPG::Client::TextID LOGJBKBLNEM; // 0x28
+		::System::UInt32 PHFMCACHFIJ; // 0x10
+		::System::UInt32 AEONKNDCDKN; // 0x14
+		::RPG::Client::TextID LOGJBKBLNEM; // 0x18
+		::RPG::Client::TextID MONJPEJECGL; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BKJNLHCOLGI_CTOR_OFFSET))(this);

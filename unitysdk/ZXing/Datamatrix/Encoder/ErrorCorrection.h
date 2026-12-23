@@ -4,36 +4,36 @@
 namespace System { class String; }
 namespace ZXing::Datamatrix::Encoder { class SymbolInfo; }
 
-#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x20962080)
-#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_CREATEECCBLOCK_1_OFFSET UNITYSDK_OFFSET(0x20962CA0)
-#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_CREATEECCBLOCK_OFFSET UNITYSDK_OFFSET(0x20962C30)
-#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_ENCODEECC200_OFFSET UNITYSDK_OFFSET(0x2095A3B0)
+#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_CCTOR_OFFSET UNITYSDK_OFFSET(0x218593F0)
+#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_CREATEECCBLOCK_1_OFFSET UNITYSDK_OFFSET(0x2185A010)
+#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_CREATEECCBLOCK_OFFSET UNITYSDK_OFFSET(0x21859FA0)
+#define ZXING_DATAMATRIX_ENCODER_ERRORCORRECTION_ENCODEECC200_OFFSET UNITYSDK_OFFSET(0x21851490)
 
 namespace ZXing::Datamatrix::Encoder
 {
-	inline static constexpr unsigned int ErrorCorrection_TypeDefinitionIndex = 7062;
+	inline static constexpr unsigned int ErrorCorrection_TypeDefinitionIndex = 7075;
 
 	class ErrorCorrection : public ::System::Object
 	{
 	public:
-		static ::Il2CppArray<::System::Int32>** StaticGet_LOG()
+		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_FACTORS()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x42440);
+			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x31CF0);
 		}
 
-		static ::Il2CppArray<::System::Int32>** StaticGet_ALOG()
+		static ::Il2CppArray<::System::Int32>** StaticGet_LOG()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x42448);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x31CF8);
 		}
 
 		static ::Il2CppArray<::System::Int32>** StaticGet_FACTOR_SETS()
 		{
-			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x42450);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x31D00);
 		}
 
-		static ::Il2CppArray<::Il2CppArray<::System::Int32>*>** StaticGet_FACTORS()
+		static ::Il2CppArray<::System::Int32>** StaticGet_ALOG()
 		{
-			return (::Il2CppArray<::Il2CppArray<::System::Int32>*>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x42458);
+			return (::Il2CppArray<::System::Int32>**)UnitySDK::FromName("ZXing.Datamatrix.Encoder", "ErrorCorrection")->GetStaticField(0x31D08);
 		}
 
 		static ::System::Void _cctor()

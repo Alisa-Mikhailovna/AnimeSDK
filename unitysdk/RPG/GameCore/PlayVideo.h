@@ -5,13 +5,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class PlayVideo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PLAYVIDEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB4BB60)
-#define RPG_GAMECORE_PLAYVIDEO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB4BB70)
-#define RPG_GAMECORE_PLAYVIDEO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB4BB20)
+#define RPG_GAMECORE_PLAYVIDEO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F9F60C0)
+#define RPG_GAMECORE_PLAYVIDEO_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F9F60D0)
+#define RPG_GAMECORE_PLAYVIDEO_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F9F6080)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PlayVideo_TypeDefinitionIndex = 21215;
+	inline static constexpr unsigned int PlayVideo_TypeDefinitionIndex = 21862;
 
 	class PlayVideo : public ::RPG::GameCore::TaskConfig
 	{

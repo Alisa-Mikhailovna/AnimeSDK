@@ -4,18 +4,18 @@
 class MBDOBECHOJA;
 namespace System { class Object; }
 
-#define MBDOBECHOJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FD0C770)
-#define MBDOBECHOJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD0C7B0)
-#define MBDOBECHOJA___C___CCTOR_B__93_0_OFFSET UNITYSDK_OFFSET(0x1FD0C7C0)
+#define MBDOBECHOJA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20C0DC90)
+#define MBDOBECHOJA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x20C0DCD0)
+#define MBDOBECHOJA___C___CCTOR_B__93_0_OFFSET UNITYSDK_OFFSET(0x20C0DCE0)
 
-inline static constexpr unsigned int MBDOBECHOJA___c_TypeDefinitionIndex = 29303;
+inline static constexpr unsigned int MBDOBECHOJA___c_TypeDefinitionIndex = 30063;
 
 	class MBDOBECHOJA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4CD40);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2B800);
 		}
 
 		static ::System::Void _cctor()

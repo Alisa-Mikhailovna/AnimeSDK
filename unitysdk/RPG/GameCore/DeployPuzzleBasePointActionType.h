@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int DeployPuzzleBasePointActionType_TypeDefinitionIndex = 25061;
+	inline static constexpr unsigned int DeployPuzzleBasePointActionType_TypeDefinitionIndex = 25717;
 
 	enum class DeployPuzzleBasePointActionType : ::System::Int32
 	{

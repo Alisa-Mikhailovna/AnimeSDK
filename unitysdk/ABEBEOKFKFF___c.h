@@ -4,18 +4,18 @@
 class ABEBEOKFKFF;
 namespace System { class Object; }
 
-#define ABEBEOKFKFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1EFCC1B0)
-#define ABEBEOKFKFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1EFCC1F0)
-#define ABEBEOKFKFF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1EFCC200)
+#define ABEBEOKFKFF___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1FE74820)
+#define ABEBEOKFKFF___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1FE74860)
+#define ABEBEOKFKFF___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1FE74870)
 
-inline static constexpr unsigned int ABEBEOKFKFF___c_TypeDefinitionIndex = 32403;
+inline static constexpr unsigned int ABEBEOKFKFF___c_TypeDefinitionIndex = 33161;
 
 	class ABEBEOKFKFF___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x33500);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x20B70);
 		}
 
 		static ::System::Void _cctor()

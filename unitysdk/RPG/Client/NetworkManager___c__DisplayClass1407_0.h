@@ -4,19 +4,19 @@
 namespace RPG::Client { class NetworkManager; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1407_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE463120)
-#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1407_0__SENDENTERAETHERDIVIDESCENECSREQ_B__0_OFFSET UNITYSDK_OFFSET(0xE467030)
-#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1407_0__SENDENTERAETHERDIVIDESCENECSREQ_B__1_OFFSET UNITYSDK_OFFSET(0xE467130)
+#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1407_0_CTOR_OFFSET UNITYSDK_OFFSET(0xEE19670)
+#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1407_0__SENDENTERAETHERDIVIDESCENECSREQ_B__0_OFFSET UNITYSDK_OFFSET(0xEE1D510)
+#define RPG_CLIENT_NETWORKMANAGER___C__DISPLAYCLASS1407_0__SENDENTERAETHERDIVIDESCENECSREQ_B__1_OFFSET UNITYSDK_OFFSET(0xEE1D610)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int NetworkManager___c__DisplayClass1407_0_TypeDefinitionIndex = 71329;
+	inline static constexpr unsigned int NetworkManager___c__DisplayClass1407_0_TypeDefinitionIndex = 72535;
 
 	class NetworkManager___c__DisplayClass1407_0 : public ::System::Object
 	{
 	public:
-		::RPG::Client::NetworkManager* __4__this; // 0x10
-		::System::Action* doTransferAction; // 0x18
+		::System::Action* doTransferAction; // 0x10
+		::RPG::Client::NetworkManager* __4__this; // 0x18
 		::System::UInt32 gymID; // 0x20
 		::System::Void _ctor()
 		{

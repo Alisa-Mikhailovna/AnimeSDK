@@ -3,7 +3,7 @@
 
 namespace Cysharp::Threading::Tasks::Triggers
 {
-	inline static constexpr unsigned int IAsyncOnPreRenderHandler_TypeDefinitionIndex = 39511;
+	inline static constexpr unsigned int IAsyncOnPreRenderHandler_TypeDefinitionIndex = 40170;
 
 	class IAsyncOnPreRenderHandler
 	{

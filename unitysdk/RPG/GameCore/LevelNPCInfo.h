@@ -35,14 +35,14 @@ namespace RPG::GameCore { class LevelTriggerInfo; }
 namespace RPG::GameCore { class SOConfigInfo; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_LEVELNPCINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1E9F7D20)
-#define RPG_GAMECORE_LEVELNPCINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1E9F7DC0)
-#define RPG_GAMECORE_LEVELNPCINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E9F7C60)
-#define RPG_GAMECORE_LEVELNPCINFO_GETSERIESID_OFFSET UNITYSDK_OFFSET(0x1E9F9B50)
+#define RPG_GAMECORE_LEVELNPCINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8A1E10)
+#define RPG_GAMECORE_LEVELNPCINFO_FROMBINARYIMPL_OFFSET UNITYSDK_OFFSET(0x1F8A1EB0)
+#define RPG_GAMECORE_LEVELNPCINFO_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F8A1D50)
+#define RPG_GAMECORE_LEVELNPCINFO_GETSERIESID_OFFSET UNITYSDK_OFFSET(0x1F8A3D10)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LevelNPCInfo_TypeDefinitionIndex = 17445;
+	inline static constexpr unsigned int LevelNPCInfo_TypeDefinitionIndex = 18064;
 
 	class LevelNPCInfo : public ::RPG::GameCore::NamedLevelObjectInfo
 	{
@@ -141,6 +141,9 @@ namespace RPG::GameCore
 		::System::Byte _padding16[0x3];
 		::System::UInt32 SoundProfileOverrideID; // 0x23C
 		::RPG::GameCore::LevelEntityHoyoTagContainerOverrideConfig* TagOverrideConfig; // 0x240
+		::System::Boolean EnableFreeStyleStaticFrame; // 0x248
+		::System::Byte _padding17[0x3];
+		::System::Single FreeStyleStaticFrameNormalize; // 0x24C
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_LEVELNPCINFO_CTOR_OFFSET))(this);

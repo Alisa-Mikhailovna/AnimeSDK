@@ -7,28 +7,28 @@ namespace System::Collections::Generic { template <typename T1, typename T2> cla
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Transform; }
 
-#define TRANSFORMVERSIONTRACKEREXTENSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x208E66C0)
-#define TRANSFORMVERSIONTRACKEREXTENSION_CHECKRECENTLYCHANGED_OFFSET UNITYSDK_OFFSET(0x208E6590)
-#define TRANSFORMVERSIONTRACKEREXTENSION_GETTRACKER_OFFSET UNITYSDK_OFFSET(0x208E5DC0)
+#define TRANSFORMVERSIONTRACKEREXTENSION_CCTOR_OFFSET UNITYSDK_OFFSET(0x217DD230)
+#define TRANSFORMVERSIONTRACKEREXTENSION_CHECKRECENTLYCHANGED_OFFSET UNITYSDK_OFFSET(0x217DD100)
+#define TRANSFORMVERSIONTRACKEREXTENSION_GETTRACKER_OFFSET UNITYSDK_OFFSET(0x217DC930)
 
-inline static constexpr unsigned int TransformVersionTrackerExtension_TypeDefinitionIndex = 46049;
+inline static constexpr unsigned int TransformVersionTrackerExtension_TypeDefinitionIndex = 46877;
 
 	class TransformVersionTrackerExtension : public ::System::Object
 	{
 	public:
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference_1<::System::Object*>*>** StaticGet__TrackerDict()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference_1<::System::Object*>*>**)UnitySDK::FromName("", "TransformVersionTrackerExtension")->GetStaticField(0xC570);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference_1<::System::Object*>*>**)UnitySDK::FromName("", "TransformVersionTrackerExtension")->GetStaticField(0x5B2B0);
 		}
 
 		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet__ToRemoveTrackerList()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "TransformVersionTrackerExtension")->GetStaticField(0xC578);
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("", "TransformVersionTrackerExtension")->GetStaticField(0x5B2B8);
 		}
 
 		static ::System::Int32* StaticGet__AllocTrackerCounter()
 		{
-			return (::System::Int32*)UnitySDK::FromName("", "TransformVersionTrackerExtension")->GetStaticField(0x16D0);
+			return (::System::Int32*)UnitySDK::FromName("", "TransformVersionTrackerExtension")->GetStaticField(0x13A70);
 		}
 
 		// static const ::System::Object RemoveInvalidTrackerInterval; // 0x0

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Exception.h"
 
-#define AHFMPOOIDLI_CTOR_OFFSET UNITYSDK_OFFSET(0xF13FCE0)
+#define AHFMPOOIDLI_CTOR_OFFSET UNITYSDK_OFFSET(0xF587280)
 
-inline static constexpr unsigned int AHFMPOOIDLI_TypeDefinitionIndex = 62655;
+inline static constexpr unsigned int AHFMPOOIDLI_TypeDefinitionIndex = 63816;
 
 	class AHFMPOOIDLI : public ::System::Exception
 	{

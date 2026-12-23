@@ -5,10 +5,10 @@ namespace RPG::GameCore { class RtTargetMapGridNearby; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NBGHHIEDMFF_CTOR_OFFSET UNITYSDK_OFFSET(0xC345CB0)
-#define NBGHHIEDMFF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xC345CD0)
+#define NBGHHIEDMFF_CTOR_OFFSET UNITYSDK_OFFSET(0xCB27E20)
+#define NBGHHIEDMFF_TRANSFORM_OFFSET UNITYSDK_OFFSET(0xCB27E40)
 
-inline static constexpr unsigned int NBGHHIEDMFF_TypeDefinitionIndex = 54974;
+inline static constexpr unsigned int NBGHHIEDMFF_TypeDefinitionIndex = 56103;
 
 	class NBGHHIEDMFF
 	{

@@ -16,33 +16,33 @@ namespace System::Collections::Generic { template <typename T> class LinkedListN
 namespace System::Collections::Generic { template <typename T> class LinkedList_1; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define NCCMCBNNOHC_BKAJENBJGGG_OFFSET UNITYSDK_OFFSET(0xC388C20)
-#define NCCMCBNNOHC_CTOR_OFFSET UNITYSDK_OFFSET(0xC386EE0)
-#define NCCMCBNNOHC_DGOPIGCHPCE_OFFSET UNITYSDK_OFFSET(0xC389740)
-#define NCCMCBNNOHC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC386FC0)
-#define NCCMCBNNOHC_ICMONKPLCMH_OFFSET UNITYSDK_OFFSET(0xC388D50)
-#define NCCMCBNNOHC_JHBFMCLNBAM_OFFSET UNITYSDK_OFFSET(0xC389410)
-#define NCCMCBNNOHC_MICODGJPHAE_OFFSET UNITYSDK_OFFSET(0xC389900)
-#define NCCMCBNNOHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC3871D0)
-#define NCCMCBNNOHC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC38A040)
-#define NCCMCBNNOHC_TICK_OFFSET UNITYSDK_OFFSET(0xC387170)
+#define NCCMCBNNOHC_BKAJENBJGGG_OFFSET UNITYSDK_OFFSET(0xCB6DC00)
+#define NCCMCBNNOHC_CTOR_OFFSET UNITYSDK_OFFSET(0xCB6BEE0)
+#define NCCMCBNNOHC_DGOPIGCHPCE_OFFSET UNITYSDK_OFFSET(0xCB6E740)
+#define NCCMCBNNOHC_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCB6BFC0)
+#define NCCMCBNNOHC_ICMONKPLCMH_OFFSET UNITYSDK_OFFSET(0xCB6DD20)
+#define NCCMCBNNOHC_JHBFMCLNBAM_OFFSET UNITYSDK_OFFSET(0xCB6E3E0)
+#define NCCMCBNNOHC_MICODGJPHAE_OFFSET UNITYSDK_OFFSET(0xCB6E900)
+#define NCCMCBNNOHC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCB6C1D0)
+#define NCCMCBNNOHC_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCB6F040)
+#define NCCMCBNNOHC_TICK_OFFSET UNITYSDK_OFFSET(0xCB6C170)
 
-inline static constexpr unsigned int NCCMCBNNOHC_TypeDefinitionIndex = 57639;
+inline static constexpr unsigned int NCCMCBNNOHC_TypeDefinitionIndex = 58770;
 
 	class NCCMCBNNOHC : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::GameEntity* DPGHBJPAAEN; // 0x18
-		::System::Collections::Generic::LinkedListNode_1<::System::Object*>* JBJLKAEGGDG; // 0x20
-		::AGDFBGCMLEG GEOGOILLHKO; // 0x28
-		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>*>* LGBOLNEKFML; // 0x50
-		::System::Collections::Generic::LinkedListNode_1<::RPG::GameCore::TargetFormationPosConfig*>* BPOPEEOIBEG; // 0x58
-		::System::Collections::Generic::LinkedList_1<::System::Object*>* LMLLIFFMOMC; // 0x60
-		::OLABFALNLJM* JBDCABFMHNC; // 0x68
-		::System::Collections::Generic::LinkedList_1<::RPG::GameCore::TargetFormationPosConfig*>* GBMAIEBEKGM; // 0x70
+		::System::Collections::Generic::LinkedList_1<::RPG::GameCore::TargetFormationPosConfig*>* GBMAIEBEKGM; // 0x18
+		::AGDFBGCMLEG GEOGOILLHKO; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x48
+		::System::Collections::Generic::LinkedListNode_1<::System::Object*>* JBJLKAEGGDG; // 0x50
+		::RPG::PoolList_1<::ALCOGHNNPMF>* FJHJNKHLPNP; // 0x58
+		::System::Collections::Generic::LinkedListNode_1<::RPG::GameCore::TargetFormationPosConfig*>* BPOPEEOIBEG; // 0x60
+		::System::Collections::Generic::LinkedList_1<::System::Object*>* LMLLIFFMOMC; // 0x68
+		::OLABFALNLJM* JBDCABFMHNC; // 0x70
 		::RPG::GameCore::SetSkillTargetFormationByPos* OFKGLJOAMLD; // 0x78
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x80
-		::RPG::PoolList_1<::ALCOGHNNPMF>* FJHJNKHLPNP; // 0x88
+		::RPG::GameCore::GameEntity* DPGHBJPAAEN; // 0x80
+		::System::Collections::Generic::Dictionary_2<::RPG::GameCore::GameEntity*, ::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>*>* LGBOLNEKFML; // 0x88
 		::System::Boolean OEEOPDMIBNC; // 0x90
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetSkillTargetFormationByPos* a2)
 		{

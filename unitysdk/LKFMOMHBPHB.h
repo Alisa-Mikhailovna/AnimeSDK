@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ForceShowActionDelay; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define LKFMOMHBPHB_CTOR_OFFSET UNITYSDK_OFFSET(0xBFD09D0)
-#define LKFMOMHBPHB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBFD09E0)
-#define LKFMOMHBPHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBFD0A20)
-#define LKFMOMHBPHB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBFD0AA0)
-#define LKFMOMHBPHB_TICK_OFFSET UNITYSDK_OFFSET(0xBFD0AF0)
+#define LKFMOMHBPHB_CTOR_OFFSET UNITYSDK_OFFSET(0xC734060)
+#define LKFMOMHBPHB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC734070)
+#define LKFMOMHBPHB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC7340B0)
+#define LKFMOMHBPHB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC734130)
+#define LKFMOMHBPHB_TICK_OFFSET UNITYSDK_OFFSET(0xC734180)
 
-inline static constexpr unsigned int LKFMOMHBPHB_TypeDefinitionIndex = 57572;
+inline static constexpr unsigned int LKFMOMHBPHB_TypeDefinitionIndex = 58703;
 
 	class LKFMOMHBPHB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::ForceShowActionDelay* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::ForceShowActionDelay* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ForceShowActionDelay* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ForceShowActionDelay*))((::PBYTE)hIl2Cpp + LKFMOMHBPHB_CTOR_OFFSET))(this, a1, a2);

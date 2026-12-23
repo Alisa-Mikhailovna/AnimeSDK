@@ -6,14 +6,14 @@ namespace System { template <typename T> class Comparison_1; }
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int MissionUtils___O_TypeDefinitionIndex = 68129;
+	inline static constexpr unsigned int MissionUtils___O_TypeDefinitionIndex = 69321;
 
 	class MissionUtils___O : public ::System::Object
 	{
 	public:
 		static ::System::Comparison_1<::System::Object*>** StaticGet__0____SameParentSubMissionSort()
 		{
-			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x69B40);
+			return (::System::Comparison_1<::System::Object*>**)UnitySDK::FromName("RPG.Client", "<>O")->GetStaticField(0x6A620);
 		}
 
 	};

@@ -7,12 +7,12 @@ namespace RPG::GameCore { class CommonSkill; }
 namespace RPG::GameCore { class CommonSkillPool; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_COMMONSKILLPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7DEB70)
-#define RPG_GAMECORE_COMMONSKILLPOOL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7DEA00)
+#define RPG_GAMECORE_COMMONSKILLPOOL_CTOR_OFFSET UNITYSDK_OFFSET(0x1F69E620)
+#define RPG_GAMECORE_COMMONSKILLPOOL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F69E4B0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CommonSkillPool_TypeDefinitionIndex = 18312;
+	inline static constexpr unsigned int CommonSkillPool_TypeDefinitionIndex = 18932;
 
 	class CommonSkillPool : public ::RPG::GameCore::JsonConfig
 	{

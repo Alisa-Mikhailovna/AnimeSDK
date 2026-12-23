@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdvByRollShopResult; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EHDEEBKGHJD_CTOR_OFFSET UNITYSDK_OFFSET(0x163A2B80)
-#define EHDEEBKGHJD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x163A2BB0)
+#define EHDEEBKGHJD_CTOR_OFFSET UNITYSDK_OFFSET(0x16E932F0)
+#define EHDEEBKGHJD_EVALUATE_OFFSET UNITYSDK_OFFSET(0x16E93320)
 
-inline static constexpr unsigned int EHDEEBKGHJD_TypeDefinitionIndex = 54283;
+inline static constexpr unsigned int EHDEEBKGHJD_TypeDefinitionIndex = 55412;
 
 	class EHDEEBKGHJD
 	{

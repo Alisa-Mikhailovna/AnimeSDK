@@ -2,7 +2,7 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-inline static constexpr unsigned int ECJPPLGIMNO_TypeDefinitionIndex = 50566;
+inline static constexpr unsigned int ECJPPLGIMNO_TypeDefinitionIndex = 51423;
 
 	class ECJPPLGIMNO
 	{

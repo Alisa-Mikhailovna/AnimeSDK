@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class EnableRoleTrialChangeLineupLeader; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define HJKHAHOOKPC_CTOR_OFFSET UNITYSDK_OFFSET(0x16C7BC90)
-#define HJKHAHOOKPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16C7BCC0)
+#define HJKHAHOOKPC_CTOR_OFFSET UNITYSDK_OFFSET(0x177F8D10)
+#define HJKHAHOOKPC_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x177F8D40)
 
-inline static constexpr unsigned int HJKHAHOOKPC_TypeDefinitionIndex = 59349;
+inline static constexpr unsigned int HJKHAHOOKPC_TypeDefinitionIndex = 60483;
 
 	class HJKHAHOOKPC
 	{

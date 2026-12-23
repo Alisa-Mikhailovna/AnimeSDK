@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int HTTPMethod_TypeDefinitionIndex = 47333;
+	inline static constexpr unsigned int HTTPMethod_TypeDefinitionIndex = 48165;
 
 	enum class HTTPMethod : ::System::Int32
 	{

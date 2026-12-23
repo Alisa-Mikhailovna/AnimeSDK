@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int BoxmanDir_TypeDefinitionIndex = 81614;
+	inline static constexpr unsigned int BoxmanDir_TypeDefinitionIndex = 83519;
 
 	enum class BoxmanDir : ::System::Int32
 	{

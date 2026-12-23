@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class FiveDimPortalTarget; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_FIVEDIMPORTALTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8DDBE0)
-#define RPG_GAMECORE_FIVEDIMPORTALTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E8DD9C0)
+#define RPG_GAMECORE_FIVEDIMPORTALTARGET_CTOR_OFFSET UNITYSDK_OFFSET(0x1F7730E0)
+#define RPG_GAMECORE_FIVEDIMPORTALTARGET_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F771370)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int FiveDimPortalTarget_TypeDefinitionIndex = 18732;
+	inline static constexpr unsigned int FiveDimPortalTarget_TypeDefinitionIndex = 19352;
 
 	class FiveDimPortalTarget : public ::RPG::GameCore::JsonConfig
 	{

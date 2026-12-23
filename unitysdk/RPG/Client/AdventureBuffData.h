@@ -1,12 +1,12 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define RPG_CLIENT_ADVENTUREBUFFDATA_CLONE_OFFSET UNITYSDK_OFFSET(0xECD20)
-#define RPG_CLIENT_ADVENTUREBUFFDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x16980)
+#define RPG_CLIENT_ADVENTUREBUFFDATA_CLONE_OFFSET UNITYSDK_OFFSET(0xF1F50)
+#define RPG_CLIENT_ADVENTUREBUFFDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x19340)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int AdventureBuffData_TypeDefinitionIndex = 70050;
+	inline static constexpr unsigned int AdventureBuffData_TypeDefinitionIndex = 71252;
 
 	struct alignas(4) AdventureBuffData
 	{

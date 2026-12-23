@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int RefGPUParticleSystem_ColorMode_TypeDefinitionIndex = 45081;
+inline static constexpr unsigned int RefGPUParticleSystem_ColorMode_TypeDefinitionIndex = 45804;
 
 	enum class RefGPUParticleSystem_ColorMode : ::System::Int32
 	{

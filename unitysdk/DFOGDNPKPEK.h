@@ -7,19 +7,19 @@ namespace RPG::GameCore { class DynamicFloat; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace SimpleJSON { class JSONNode; }
 
-#define DFOGDNPKPEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1DEE6E80)
-#define DFOGDNPKPEK_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1DEE7100)
-#define DFOGDNPKPEK_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1DEE70A0)
-#define DFOGDNPKPEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1DEE6EC0)
-#define DFOGDNPKPEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DEE6E20)
+#define DFOGDNPKPEK_CTOR_OFFSET UNITYSDK_OFFSET(0x1ED5E430)
+#define DFOGDNPKPEK_EOJLPDGNHEK_OFFSET UNITYSDK_OFFSET(0x1ED5E6B0)
+#define DFOGDNPKPEK_LJACLBNEEEB_OFFSET UNITYSDK_OFFSET(0x1ED5E650)
+#define DFOGDNPKPEK_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ED5E470)
+#define DFOGDNPKPEK_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ED5E3D0)
 
-inline static constexpr unsigned int DFOGDNPKPEK_TypeDefinitionIndex = 23635;
+inline static constexpr unsigned int DFOGDNPKPEK_TypeDefinitionIndex = 24283;
 
 	class DFOGDNPKPEK : public ::RPG::GameCore::PredicateConfig
 	{
 	public:
-		::RPG::GameCore::DynamicFloat* GMDBHJKEAEI; // 0x20
-		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x28
+		::RPG::GameCore::TargetEvaluator* HILNFHCPEAD; // 0x20
+		::RPG::GameCore::DynamicFloat* GMDBHJKEAEI; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + DFOGDNPKPEK_CTOR_OFFSET))(this);

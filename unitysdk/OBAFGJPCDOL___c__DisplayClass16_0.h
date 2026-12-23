@@ -4,10 +4,10 @@
 class OBAFGJPCDOL;
 namespace RPG::GameCore { class GameEntity; }
 
-#define OBAFGJPCDOL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC634500)
-#define OBAFGJPCDOL___C__DISPLAYCLASS16_0__SETUPBOSSENTITY_B__0_OFFSET UNITYSDK_OFFSET(0xC635930)
+#define OBAFGJPCDOL___C__DISPLAYCLASS16_0_CTOR_OFFSET UNITYSDK_OFFSET(0xCDFA540)
+#define OBAFGJPCDOL___C__DISPLAYCLASS16_0__SETUPBOSSENTITY_B__0_OFFSET UNITYSDK_OFFSET(0xCDFB9B0)
 
-inline static constexpr unsigned int OBAFGJPCDOL___c__DisplayClass16_0_TypeDefinitionIndex = 73729;
+inline static constexpr unsigned int OBAFGJPCDOL___c__DisplayClass16_0_TypeDefinitionIndex = 74940;
 
 	class OBAFGJPCDOL___c__DisplayClass16_0 : public ::System::Object
 	{

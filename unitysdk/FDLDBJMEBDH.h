@@ -3,9 +3,9 @@
 #include "unitysdk/UnityEngine/RaycastHit.h"
 namespace UnityEngine { class Transform; }
 
-#define FDLDBJMEBDH_DMOIEHPEMBM_OFFSET UNITYSDK_OFFSET(0x3E80840)
+#define FDLDBJMEBDH_DMOIEHPEMBM_OFFSET UNITYSDK_OFFSET(0x3ECE870)
 
-inline static constexpr unsigned int FDLDBJMEBDH_TypeDefinitionIndex = 44413;
+inline static constexpr unsigned int FDLDBJMEBDH_TypeDefinitionIndex = 45071;
 
 	struct alignas(8) FDLDBJMEBDH
 	{

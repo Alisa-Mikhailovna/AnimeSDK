@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class MarkAwardTargetUsed; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define EHOKNKBHALG_CTOR_OFFSET UNITYSDK_OFFSET(0x163B97F0)
-#define EHOKNKBHALG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x163B9820)
+#define EHOKNKBHALG_CTOR_OFFSET UNITYSDK_OFFSET(0x16EACCE0)
+#define EHOKNKBHALG_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16EACD10)
 
-inline static constexpr unsigned int EHOKNKBHALG_TypeDefinitionIndex = 59464;
+inline static constexpr unsigned int EHOKNKBHALG_TypeDefinitionIndex = 60598;
 
 	class EHOKNKBHALG
 	{

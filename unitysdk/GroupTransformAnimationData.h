@@ -7,11 +7,11 @@ class MarbleTransformAnimationHandle;
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define GROUPTRANSFORMANIMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x16AF6B20)
-#define GROUPTRANSFORMANIMATIONDATA_GET_ISLOOPANIM_OFFSET UNITYSDK_OFFSET(0x16AF6900)
-#define GROUPTRANSFORMANIMATIONDATA_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x16AF6970)
+#define GROUPTRANSFORMANIMATIONDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1761FB40)
+#define GROUPTRANSFORMANIMATIONDATA_GET_ISLOOPANIM_OFFSET UNITYSDK_OFFSET(0x1761F920)
+#define GROUPTRANSFORMANIMATIONDATA_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0x1761F990)
 
-inline static constexpr unsigned int GroupTransformAnimationData_TypeDefinitionIndex = 48161;
+inline static constexpr unsigned int GroupTransformAnimationData_TypeDefinitionIndex = 49007;
 
 	class GroupTransformAnimationData : public ::UnityEngine::ScriptableObject
 	{

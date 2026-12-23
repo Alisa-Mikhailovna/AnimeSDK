@@ -5,29 +5,29 @@
 namespace System { class Object; }
 namespace System { template <typename T1, typename T2> class Func_2; }
 
-#define PICFNOPIMNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xCB84D40)
-#define PICFNOPIMNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xCB84D70)
-#define PICFNOPIMNB___C___GETBUFFEDAVATARSDISPLAYDATA_B__8_0_OFFSET UNITYSDK_OFFSET(0xCB84D80)
-#define PICFNOPIMNB___C___GETBUFFEDAVATARSDISPLAYDATA_B__8_1_OFFSET UNITYSDK_OFFSET(0xCB84D90)
+#define PICFNOPIMNB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xD3A1DA0)
+#define PICFNOPIMNB___C_CTOR_OFFSET UNITYSDK_OFFSET(0xD3A1DD0)
+#define PICFNOPIMNB___C___GETBUFFEDAVATARSDISPLAYDATA_B__8_0_OFFSET UNITYSDK_OFFSET(0xD3A1DE0)
+#define PICFNOPIMNB___C___GETBUFFEDAVATARSDISPLAYDATA_B__8_1_OFFSET UNITYSDK_OFFSET(0xD3A1DF0)
 
-inline static constexpr unsigned int PICFNOPIMNB___c_TypeDefinitionIndex = 53029;
+inline static constexpr unsigned int PICFNOPIMNB___c_TypeDefinitionIndex = 54141;
 
 	class PICFNOPIMNB___c : public ::System::Object
 	{
 	public:
-		static ::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>** StaticGet___9__8_0()
+		static ::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>** StaticGet___9__8_1()
 		{
-			return (::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x718A0);
+			return (::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78BC0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x718A8);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78BC8);
 		}
 
-		static ::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>** StaticGet___9__8_1()
+		static ::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>** StaticGet___9__8_0()
 		{
-			return (::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x718B0);
+			return (::System::Func_2<::RPG::AvatarSystem::SeriesSkillsBuffedAvatarDisplayData, ::System::UInt32>**)UnitySDK::FromName("", "<>c")->GetStaticField(0x78BD0);
 		}
 
 		static ::System::Void _cctor()

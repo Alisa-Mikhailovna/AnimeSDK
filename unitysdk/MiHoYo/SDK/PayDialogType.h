@@ -3,7 +3,7 @@
 
 namespace MiHoYo::SDK
 {
-	inline static constexpr unsigned int PayDialogType_TypeDefinitionIndex = 8111;
+	inline static constexpr unsigned int PayDialogType_TypeDefinitionIndex = 8155;
 
 	enum class PayDialogType : ::System::Int32
 	{

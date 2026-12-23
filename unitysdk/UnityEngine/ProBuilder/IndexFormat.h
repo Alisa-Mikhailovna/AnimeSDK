@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int IndexFormat_TypeDefinitionIndex = 45476;
+	inline static constexpr unsigned int IndexFormat_TypeDefinitionIndex = 46304;
 
 	enum class IndexFormat : ::System::Int32
 	{

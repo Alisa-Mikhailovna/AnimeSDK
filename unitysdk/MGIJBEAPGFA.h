@@ -3,9 +3,9 @@
 #include "unitysdk/RPG/GameCore/VCameraState.h"
 #include "unitysdk/System/Object.h"
 
-#define MGIJBEAPGFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC1D4170)
+#define MGIJBEAPGFA_CTOR_OFFSET UNITYSDK_OFFSET(0xC95AAA0)
 
-inline static constexpr unsigned int MGIJBEAPGFA_TypeDefinitionIndex = 71578;
+inline static constexpr unsigned int MGIJBEAPGFA_TypeDefinitionIndex = 72784;
 
 	class MGIJBEAPGFA : public ::System::Object
 	{

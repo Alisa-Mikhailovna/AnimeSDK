@@ -4,9 +4,9 @@
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define SHADERPERFVIPMATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xF487FD0)
+#define SHADERPERFVIPMATCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0xFE5C810)
 
-inline static constexpr unsigned int ShaderPerfVIPMatConfig_TypeDefinitionIndex = 48509;
+inline static constexpr unsigned int ShaderPerfVIPMatConfig_TypeDefinitionIndex = 49355;
 
 	class ShaderPerfVIPMatConfig : public ::UnityEngine::ScriptableObject
 	{

@@ -7,13 +7,13 @@ namespace RPG::GameCore { class CreateAttachPoint; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CREATEATTACHPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1E7F2AE0)
-#define RPG_GAMECORE_CREATEATTACHPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E7F2B20)
-#define RPG_GAMECORE_CREATEATTACHPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E7F2A80)
+#define RPG_GAMECORE_CREATEATTACHPOINT_CTOR_OFFSET UNITYSDK_OFFSET(0x1F6B2740)
+#define RPG_GAMECORE_CREATEATTACHPOINT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F6B2780)
+#define RPG_GAMECORE_CREATEATTACHPOINT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F6B26E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CreateAttachPoint_TypeDefinitionIndex = 23624;
+	inline static constexpr unsigned int CreateAttachPoint_TypeDefinitionIndex = 24272;
 
 	class CreateAttachPoint : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,9 +3,9 @@
 #include "unitysdk/DJJKNHPLHDI.h"
 class FDPALAEIHPB;
 
-#define CMPOKGAGOCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBD6AB0)
+#define CMPOKGAGOCO_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA44230)
 
-inline static constexpr unsigned int CMPOKGAGOCO_TypeDefinitionIndex = 43861;
+inline static constexpr unsigned int CMPOKGAGOCO_TypeDefinitionIndex = 44519;
 
 	class CMPOKGAGOCO : public ::DJJKNHPLHDI
 	{

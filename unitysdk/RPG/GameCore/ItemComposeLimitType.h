@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ItemComposeLimitType_TypeDefinitionIndex = 13993;
+	inline static constexpr unsigned int ItemComposeLimitType_TypeDefinitionIndex = 14359;
 
 	enum class ItemComposeLimitType : ::System::Int32
 	{
@@ -13,5 +13,6 @@ namespace RPG::GameCore
 		Weekly = 3,
 		Monthly = 4,
 		ModuleId = 5,
+		NotLimitModuleId = 6,
 	};
 }

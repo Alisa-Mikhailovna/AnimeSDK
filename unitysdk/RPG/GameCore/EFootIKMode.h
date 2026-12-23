@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int EFootIKMode_TypeDefinitionIndex = 10483;
+	inline static constexpr unsigned int EFootIKMode_TypeDefinitionIndex = 10774;
 
 	enum class EFootIKMode : ::System::Int32
 	{

@@ -4,18 +4,18 @@
 class IEMBKIAENOA;
 namespace System { class Object; }
 
-#define IEMBKIAENOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F95CDF0)
-#define IEMBKIAENOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F95CE30)
-#define IEMBKIAENOA___C___CCTOR_B__108_0_OFFSET UNITYSDK_OFFSET(0x1F95CE40)
+#define IEMBKIAENOA___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x20832860)
+#define IEMBKIAENOA___C_CTOR_OFFSET UNITYSDK_OFFSET(0x208328A0)
+#define IEMBKIAENOA___C___CCTOR_B__108_0_OFFSET UNITYSDK_OFFSET(0x208328B0)
 
-inline static constexpr unsigned int IEMBKIAENOA___c_TypeDefinitionIndex = 25579;
+inline static constexpr unsigned int IEMBKIAENOA___c_TypeDefinitionIndex = 26237;
 
 	class IEMBKIAENOA___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x46E00);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x2F030);
 		}
 
 		static ::System::Void _cctor()

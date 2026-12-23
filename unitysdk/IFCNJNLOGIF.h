@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class LBJLBMOOJGM;
 
-#define IFCNJNLOGIF_CTOR_OFFSET UNITYSDK_OFFSET(0x16E78510)
-#define IFCNJNLOGIF_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0x16E78430)
+#define IFCNJNLOGIF_CTOR_OFFSET UNITYSDK_OFFSET(0x17A05AE0)
+#define IFCNJNLOGIF_KDPCHKAGJMK_OFFSET UNITYSDK_OFFSET(0x17A05A00)
 
-inline static constexpr unsigned int IFCNJNLOGIF_TypeDefinitionIndex = 81780;
+inline static constexpr unsigned int IFCNJNLOGIF_TypeDefinitionIndex = 83685;
 
 	class IFCNJNLOGIF : public ::System::Object
 	{

@@ -5,12 +5,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore::Match3 { class BirdSkillChargingConfig; }
 
-#define RPG_GAMECORE_MATCH3_BIRDSKILLCHARGINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA65BB0)
-#define RPG_GAMECORE_MATCH3_BIRDSKILLCHARGINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA65A70)
+#define RPG_GAMECORE_MATCH3_BIRDSKILLCHARGINGCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F910010)
+#define RPG_GAMECORE_MATCH3_BIRDSKILLCHARGINGCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F90FED0)
 
 namespace RPG::GameCore::Match3
 {
-	inline static constexpr unsigned int BirdSkillChargingConfig_TypeDefinitionIndex = 25409;
+	inline static constexpr unsigned int BirdSkillChargingConfig_TypeDefinitionIndex = 26067;
 
 	class BirdSkillChargingConfig : public ::RPG::GameCore::JsonConfig
 	{

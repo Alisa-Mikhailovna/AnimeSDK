@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int NAOCMAOJECF_TypeDefinitionIndex = 30720;
+inline static constexpr unsigned int NAOCMAOJECF_TypeDefinitionIndex = 31478;
 
 	enum class NAOCMAOJECF : ::System::Int32
 	{

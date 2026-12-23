@@ -6,12 +6,12 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class RogueChestModifierEvent; }
 
-#define RPG_GAMECORE_ROGUECHESTMODIFIEREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBFA140)
-#define RPG_GAMECORE_ROGUECHESTMODIFIEREVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBF9EC0)
+#define RPG_GAMECORE_ROGUECHESTMODIFIEREVENT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FAA1320)
+#define RPG_GAMECORE_ROGUECHESTMODIFIEREVENT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FAA10A0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int RogueChestModifierEvent_TypeDefinitionIndex = 18079;
+	inline static constexpr unsigned int RogueChestModifierEvent_TypeDefinitionIndex = 18699;
 
 	class RogueChestModifierEvent : public ::RPG::GameCore::JsonConfig
 	{

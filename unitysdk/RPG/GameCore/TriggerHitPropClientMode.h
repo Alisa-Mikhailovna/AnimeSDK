@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TriggerHitPropClientMode_TypeDefinitionIndex = 24946;
+	inline static constexpr unsigned int TriggerHitPropClientMode_TypeDefinitionIndex = 25600;
 
 	enum class TriggerHitPropClientMode : ::System::Int32
 	{

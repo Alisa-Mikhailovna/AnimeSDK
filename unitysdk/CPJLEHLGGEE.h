@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerPermanentEmotion; }
 
-#define CPJLEHLGGEE_CTOR_OFFSET UNITYSDK_OFFSET(0xE623FE0)
-#define CPJLEHLGGEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xE624010)
+#define CPJLEHLGGEE_CTOR_OFFSET UNITYSDK_OFFSET(0xF306850)
+#define CPJLEHLGGEE_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF306880)
 
-inline static constexpr unsigned int CPJLEHLGGEE_TypeDefinitionIndex = 57108;
+inline static constexpr unsigned int CPJLEHLGGEE_TypeDefinitionIndex = 58239;
 
 	class CPJLEHLGGEE
 	{

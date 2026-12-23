@@ -1,10 +1,10 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-#define ICBHGLKDANP_CTOR_OFFSET UNITYSDK_OFFSET(0x3E82230)
-#define ICBHGLKDANP_OFGFINMGGGN_OFFSET UNITYSDK_OFFSET(0x3E82240)
+#define ICBHGLKDANP_CTOR_OFFSET UNITYSDK_OFFSET(0x3ED0240)
+#define ICBHGLKDANP_OFGFINMGGGN_OFFSET UNITYSDK_OFFSET(0x3ED0250)
 
-inline static constexpr unsigned int ICBHGLKDANP_TypeDefinitionIndex = 43242;
+inline static constexpr unsigned int ICBHGLKDANP_TypeDefinitionIndex = 43890;
 
 	struct alignas(4) ICBHGLKDANP
 	{

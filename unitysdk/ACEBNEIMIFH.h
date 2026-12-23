@@ -5,20 +5,20 @@ namespace RPG::Client { class RogueTournCollectionInfo; }
 namespace RPG::GameCore { class RogueTournSetCollectionBoothPrefab; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define ACEBNEIMIFH_CCTOR_OFFSET UNITYSDK_OFFSET(0xB77F2A0)
-#define ACEBNEIMIFH_CTOR_OFFSET UNITYSDK_OFFSET(0xB77E9C0)
-#define ACEBNEIMIFH_ENEMGILIKLB_OFFSET UNITYSDK_OFFSET(0xB77F1C0)
-#define ACEBNEIMIFH_OMJDPKMFKOA_OFFSET UNITYSDK_OFFSET(0xB77F100)
-#define ACEBNEIMIFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB77E9F0)
+#define ACEBNEIMIFH_CCTOR_OFFSET UNITYSDK_OFFSET(0xBAC9B20)
+#define ACEBNEIMIFH_CTOR_OFFSET UNITYSDK_OFFSET(0xBAC9240)
+#define ACEBNEIMIFH_ENEMGILIKLB_OFFSET UNITYSDK_OFFSET(0xBAC9A40)
+#define ACEBNEIMIFH_OMJDPKMFKOA_OFFSET UNITYSDK_OFFSET(0xBAC9980)
+#define ACEBNEIMIFH_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBAC9270)
 
-inline static constexpr unsigned int ACEBNEIMIFH_TypeDefinitionIndex = 59752;
+inline static constexpr unsigned int ACEBNEIMIFH_TypeDefinitionIndex = 60886;
 
 	class ACEBNEIMIFH
 	{
 	public:
 		static ::RPG::GameCore::StringHash* StaticGet_KNAEBCKGLHP()
 		{
-			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "ACEBNEIMIFH")->GetStaticField(0xD880);
+			return (::RPG::GameCore::StringHash*)UnitySDK::FromName("", "ACEBNEIMIFH")->GetStaticField(0x7490);
 		}
 
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::RogueTournSetCollectionBoothPrefab* a2)

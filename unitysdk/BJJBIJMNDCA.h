@@ -1,14 +1,14 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int BJJBIJMNDCA_TypeDefinitionIndex = 29065;
+inline static constexpr unsigned int BJJBIJMNDCA_TypeDefinitionIndex = 29825;
 
 	enum class BJJBIJMNDCA : ::System::Int32
 	{
 		NLCDGIPGFDJ = 0,
-		JHOLICGFNOB = 7160,
-		NFDAILAEGAA = 7157,
-		OAMHFHNBNGK = 7156,
-		KGEJMFBEJGB = 7153,
-		FNDOIOMCDBE = 7158,
+		OAMHFHNBNGK = 7154,
+		FNDOIOMCDBE = 7151,
+		NFDAILAEGAA = 7158,
+		KGEJMFBEJGB = 7156,
+		JHOLICGFNOB = 7155,
 	};

@@ -9,40 +9,40 @@ namespace System { class Type; }
 namespace System { class WeakReference; }
 namespace System::Collections::Generic { template <typename T1, typename T2> class Dictionary_2; }
 
-#define IFIX_CORE_NEWFIELDINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1CB476F0)
-#define IFIX_CORE_NEWFIELDINFO_CHECKINIT_OFFSET UNITYSDK_OFFSET(0x1CB455A0)
-#define IFIX_CORE_NEWFIELDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1CB473C0)
-#define IFIX_CORE_NEWFIELDINFO_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1CB44A10)
-#define IFIX_CORE_NEWFIELDINFO_HASINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1CB47490)
-#define IFIX_CORE_NEWFIELDINFO_OBJECTTOINDEX_OFFSET UNITYSDK_OFFSET(0x1CB47610)
-#define IFIX_CORE_NEWFIELDINFO_SETDEFAULTVALUE_OFFSET UNITYSDK_OFFSET(0x1CB473D0)
-#define IFIX_CORE_NEWFIELDINFO_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1CB451B0)
-#define IFIX_CORE_NEWFIELDINFO_SWEEP_OFFSET UNITYSDK_OFFSET(0x1CB43DC0)
+#define IFIX_CORE_NEWFIELDINFO_CCTOR_OFFSET UNITYSDK_OFFSET(0x1D962D20)
+#define IFIX_CORE_NEWFIELDINFO_CHECKINIT_OFFSET UNITYSDK_OFFSET(0x1D960BD0)
+#define IFIX_CORE_NEWFIELDINFO_CTOR_OFFSET UNITYSDK_OFFSET(0x1D9629F0)
+#define IFIX_CORE_NEWFIELDINFO_GETVALUE_OFFSET UNITYSDK_OFFSET(0x1D960040)
+#define IFIX_CORE_NEWFIELDINFO_HASINITIALIZE_OFFSET UNITYSDK_OFFSET(0x1D962AC0)
+#define IFIX_CORE_NEWFIELDINFO_OBJECTTOINDEX_OFFSET UNITYSDK_OFFSET(0x1D962C40)
+#define IFIX_CORE_NEWFIELDINFO_SETDEFAULTVALUE_OFFSET UNITYSDK_OFFSET(0x1D962A00)
+#define IFIX_CORE_NEWFIELDINFO_SETVALUE_OFFSET UNITYSDK_OFFSET(0x1D9607E0)
+#define IFIX_CORE_NEWFIELDINFO_SWEEP_OFFSET UNITYSDK_OFFSET(0x1D95F3F0)
 
 namespace IFix::Core
 {
-	inline static constexpr unsigned int NewFieldInfo_TypeDefinitionIndex = 7152;
+	inline static constexpr unsigned int NewFieldInfo_TypeDefinitionIndex = 7165;
 
 	class NewFieldInfo : public ::System::Object
 	{
 	public:
-		::System::String* Name; // 0x10
-		::System::Type* DeclaringType; // 0x18
-		::System::Type* FieldType; // 0x20
+		::System::Type* DeclaringType; // 0x10
+		::System::Type* FieldType; // 0x18
+		::System::String* Name; // 0x20
 		::System::Int32 MethodId; // 0x28
-		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference*>** StaticGet_objList()
-		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference*>**)UnitySDK::FromName("IFix.Core", "NewFieldInfo")->GetStaticField(0x510);
-		}
-
 		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>*>** StaticGet_newFieldValues()
 		{
-			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>*>**)UnitySDK::FromName("IFix.Core", "NewFieldInfo")->GetStaticField(0x518);
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::Collections::Generic::Dictionary_2<::System::String*, ::System::Object*>*>**)UnitySDK::FromName("IFix.Core", "NewFieldInfo")->GetStaticField(0x510);
 		}
 
 		static ::IFix::Core::ThreadStackInfo** StaticGet_stack()
 		{
-			return (::IFix::Core::ThreadStackInfo**)UnitySDK::FromName("IFix.Core", "NewFieldInfo")->GetStaticField(0x520);
+			return (::IFix::Core::ThreadStackInfo**)UnitySDK::FromName("IFix.Core", "NewFieldInfo")->GetStaticField(0x518);
+		}
+
+		static ::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference*>** StaticGet_objList()
+		{
+			return (::System::Collections::Generic::Dictionary_2<::System::Int32, ::System::WeakReference*>**)UnitySDK::FromName("IFix.Core", "NewFieldInfo")->GetStaticField(0x520);
 		}
 
 		static ::System::Int32* StaticGet_staticObjectKey()

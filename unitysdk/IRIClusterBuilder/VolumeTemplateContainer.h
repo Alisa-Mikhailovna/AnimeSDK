@@ -6,11 +6,11 @@ namespace IRIClusterBuilder { class IRIClusterBuildConfig; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 
-#define IRICLUSTERBUILDER_VOLUMETEMPLATECONTAINER_CTOR_OFFSET UNITYSDK_OFFSET(0xB8674B0)
+#define IRICLUSTERBUILDER_VOLUMETEMPLATECONTAINER_CTOR_OFFSET UNITYSDK_OFFSET(0xBF3BAC0)
 
 namespace IRIClusterBuilder
 {
-	inline static constexpr unsigned int VolumeTemplateContainer_TypeDefinitionIndex = 48783;
+	inline static constexpr unsigned int VolumeTemplateContainer_TypeDefinitionIndex = 49632;
 
 	class VolumeTemplateContainer : public ::UnityEngine::ScriptableObject
 	{

@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class HipplenChimeraWaveConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_HIPPLENCHIMERAWAVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E97E7A0)
-#define RPG_GAMECORE_HIPPLENCHIMERAWAVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E97E6B0)
+#define RPG_GAMECORE_HIPPLENCHIMERAWAVECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8581D0)
+#define RPG_GAMECORE_HIPPLENCHIMERAWAVECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8580E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HipplenChimeraWaveConfig_TypeDefinitionIndex = 16961;
+	inline static constexpr unsigned int HipplenChimeraWaveConfig_TypeDefinitionIndex = 17576;
 
 	class HipplenChimeraWaveConfig : public ::RPG::GameCore::JsonConfig
 	{

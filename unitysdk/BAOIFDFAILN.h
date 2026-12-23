@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define BAOIFDFAILN_CTOR_OFFSET UNITYSDK_OFFSET(0x1D5A5280)
+#define BAOIFDFAILN_CTOR_OFFSET UNITYSDK_OFFSET(0x1E3E45D0)
 
-inline static constexpr unsigned int BAOIFDFAILN_TypeDefinitionIndex = 5082;
+inline static constexpr unsigned int BAOIFDFAILN_TypeDefinitionIndex = 5094;
 
 	class BAOIFDFAILN : public ::System::Attribute
 	{

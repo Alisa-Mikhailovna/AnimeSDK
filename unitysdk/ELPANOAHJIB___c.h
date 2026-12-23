@@ -4,18 +4,18 @@
 class ELPANOAHJIB;
 namespace System { class Object; }
 
-#define ELPANOAHJIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F5BF260)
-#define ELPANOAHJIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F5BF2A0)
-#define ELPANOAHJIB___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x1F5BF2B0)
+#define ELPANOAHJIB___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x2048F150)
+#define ELPANOAHJIB___C_CTOR_OFFSET UNITYSDK_OFFSET(0x2048F190)
+#define ELPANOAHJIB___C___CCTOR_B__43_0_OFFSET UNITYSDK_OFFSET(0x2048F1A0)
 
-inline static constexpr unsigned int ELPANOAHJIB___c_TypeDefinitionIndex = 32902;
+inline static constexpr unsigned int ELPANOAHJIB___c_TypeDefinitionIndex = 33660;
 
 	class ELPANOAHJIB___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x4BD10);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x3BB50);
 		}
 
 		static ::System::Void _cctor()

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByComparePropHPRatio; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define FOBCNOGLAOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1680E630)
-#define FOBCNOGLAOF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1680E660)
+#define FOBCNOGLAOF_CTOR_OFFSET UNITYSDK_OFFSET(0x1730A5C0)
+#define FOBCNOGLAOF_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1730A5F0)
 
-inline static constexpr unsigned int FOBCNOGLAOF_TypeDefinitionIndex = 55722;
+inline static constexpr unsigned int FOBCNOGLAOF_TypeDefinitionIndex = 56851;
 
 	class FOBCNOGLAOF
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int HitboxEnableReason_TypeDefinitionIndex = 58450;
+	inline static constexpr unsigned int HitboxEnableReason_TypeDefinitionIndex = 59581;
 
 	enum class HitboxEnableReason : ::System::Int32
 	{

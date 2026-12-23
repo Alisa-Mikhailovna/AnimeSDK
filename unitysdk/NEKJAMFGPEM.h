@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureByIsBattlePostureType; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define NEKJAMFGPEM_CTOR_OFFSET UNITYSDK_OFFSET(0xC3F9000)
-#define NEKJAMFGPEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC3F9030)
+#define NEKJAMFGPEM_CTOR_OFFSET UNITYSDK_OFFSET(0xCBEC370)
+#define NEKJAMFGPEM_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCBEC3A0)
 
-inline static constexpr unsigned int NEKJAMFGPEM_TypeDefinitionIndex = 55627;
+inline static constexpr unsigned int NEKJAMFGPEM_TypeDefinitionIndex = 56756;
 
 	class NEKJAMFGPEM
 	{

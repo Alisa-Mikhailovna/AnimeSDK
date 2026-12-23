@@ -3,10 +3,10 @@
 #include "unitysdk/EMHOOPFDGGO.h"
 #include "unitysdk/RPG/Client/LittleGame/Move/MoveState.h"
 
-#define PMJGGJINIJI_CTOR_OFFSET UNITYSDK_OFFSET(0xCC52530)
-#define PMJGGJINIJI_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xCC52520)
+#define PMJGGJINIJI_CTOR_OFFSET UNITYSDK_OFFSET(0xD47D480)
+#define PMJGGJINIJI_EPPAFNJFCMH_OFFSET UNITYSDK_OFFSET(0xD47D470)
 
-inline static constexpr unsigned int PMJGGJINIJI_TypeDefinitionIndex = 79301;
+inline static constexpr unsigned int PMJGGJINIJI_TypeDefinitionIndex = 80546;
 
 	class PMJGGJINIJI : public ::EMHOOPFDGGO
 	{

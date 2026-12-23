@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LittleGameSandboxResourceConfig; }
 namespace RPG::GameCore { class LittleGameSandboxStreamingConfig; }
 namespace RPG::GameCore { class TemporarySubStageConfig; }
 
-#define RPG_GAMECORE_LITTLEGAMESANDBOXRESOURCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EA28930)
-#define RPG_GAMECORE_LITTLEGAMESANDBOXRESOURCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EA284E0)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXRESOURCECONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F8D3030)
+#define RPG_GAMECORE_LITTLEGAMESANDBOXRESOURCECONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F8D2BE0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int LittleGameSandboxResourceConfig_TypeDefinitionIndex = 19098;
+	inline static constexpr unsigned int LittleGameSandboxResourceConfig_TypeDefinitionIndex = 19718;
 
 	class LittleGameSandboxResourceConfig : public ::RPG::GameCore::JsonConfig
 	{

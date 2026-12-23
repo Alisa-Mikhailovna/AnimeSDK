@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int MsaaQuality_TypeDefinitionIndex = 38472;
+	inline static constexpr unsigned int MsaaQuality_TypeDefinitionIndex = 39132;
 
 	enum class MsaaQuality : ::System::Int32
 	{

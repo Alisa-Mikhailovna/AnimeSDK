@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int LHNALLOFPCN_TypeDefinitionIndex = 84862;
+inline static constexpr unsigned int LHNALLOFPCN_TypeDefinitionIndex = 87534;
 
 	class LHNALLOFPCN
 	{

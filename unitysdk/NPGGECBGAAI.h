@@ -6,18 +6,18 @@ class NPGGECBGAAI;
 namespace RPG::GameCore { class ChenLingFesTargetConfig; }
 namespace System { class String; }
 
-#define NPGGECBGAAI_CTOR_OFFSET UNITYSDK_OFFSET(0x1E44B9E0)
-#define NPGGECBGAAI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E44B9F0)
-#define NPGGECBGAAI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E44B9B0)
+#define NPGGECBGAAI_CTOR_OFFSET UNITYSDK_OFFSET(0x1F2E2620)
+#define NPGGECBGAAI_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1F2E2630)
+#define NPGGECBGAAI_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F2E25F0)
 
-inline static constexpr unsigned int NPGGECBGAAI_TypeDefinitionIndex = 21865;
+inline static constexpr unsigned int NPGGECBGAAI_TypeDefinitionIndex = 22512;
 
 	class NPGGECBGAAI : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::System::String* PBCOKCDEACK; // 0x18
-		::System::String* KHCGJGHEGOC; // 0x20
-		::System::String* DFPHHJLDMBG; // 0x28
+		::System::String* KHCGJGHEGOC; // 0x18
+		::System::String* DFPHHJLDMBG; // 0x20
+		::System::String* PBCOKCDEACK; // 0x28
 		::RPG::GameCore::ChenLingFesTargetConfig* GMJKHCGCNKA; // 0x30
 		::System::Void _ctor()
 		{

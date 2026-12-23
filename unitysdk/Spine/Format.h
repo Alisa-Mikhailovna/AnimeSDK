@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int Format_TypeDefinitionIndex = 40572;
+	inline static constexpr unsigned int Format_TypeDefinitionIndex = 41231;
 
 	enum class Format : ::System::Int32
 	{

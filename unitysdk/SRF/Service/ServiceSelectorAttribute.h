@@ -3,13 +3,13 @@
 #include "unitysdk/UnityEngine/Scripting/PreserveAttribute.h"
 namespace System { class Type; }
 
-#define SRF_SERVICE_SERVICESELECTORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x200299F0)
-#define SRF_SERVICE_SERVICESELECTORATTRIBUTE_GET_SERVICETYPE_OFFSET UNITYSDK_OFFSET(0x20029A00)
-#define SRF_SERVICE_SERVICESELECTORATTRIBUTE_SET_SERVICETYPE_OFFSET UNITYSDK_OFFSET(0x20029A10)
+#define SRF_SERVICE_SERVICESELECTORATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x20F25030)
+#define SRF_SERVICE_SERVICESELECTORATTRIBUTE_GET_SERVICETYPE_OFFSET UNITYSDK_OFFSET(0x20F25040)
+#define SRF_SERVICE_SERVICESELECTORATTRIBUTE_SET_SERVICETYPE_OFFSET UNITYSDK_OFFSET(0x20F25050)
 
 namespace SRF::Service
 {
-	inline static constexpr unsigned int ServiceSelectorAttribute_TypeDefinitionIndex = 36336;
+	inline static constexpr unsigned int ServiceSelectorAttribute_TypeDefinitionIndex = 37094;
 
 	class ServiceSelectorAttribute : public ::UnityEngine::Scripting::PreserveAttribute
 	{

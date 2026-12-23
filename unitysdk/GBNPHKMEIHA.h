@@ -8,19 +8,19 @@ class GBNPHKMEIHA;
 namespace System { class Object; }
 namespace System { class String; }
 
-#define GBNPHKMEIHA_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0031E0)
-#define GBNPHKMEIHA_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1E0033D0)
-#define GBNPHKMEIHA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1E0031F0)
-#define GBNPHKMEIHA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E0031B0)
+#define GBNPHKMEIHA_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE83880)
+#define GBNPHKMEIHA_GETDYNAMICKEY_OFFSET UNITYSDK_OFFSET(0x1EE83A70)
+#define GBNPHKMEIHA_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE83890)
+#define GBNPHKMEIHA_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE83850)
 
-inline static constexpr unsigned int GBNPHKMEIHA_TypeDefinitionIndex = 23207;
+inline static constexpr unsigned int GBNPHKMEIHA_TypeDefinitionIndex = 23855;
 
 	class GBNPHKMEIHA : public ::RPG::GameCore::SetDynamicValueBase
 	{
 	public:
 		::System::String* FHLJGDGMMHK; // 0x18
-		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x20
-		::RPG::GameCore::ElationEchoPointChangeDataProperty FODBMMCKAEN; // 0x24
+		::RPG::GameCore::ElationEchoPointChangeDataProperty FODBMMCKAEN; // 0x20
+		::RPG::GameCore::DynamicValueContextScope AMEKHLANFKP; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + GBNPHKMEIHA_CTOR_OFFSET))(this);

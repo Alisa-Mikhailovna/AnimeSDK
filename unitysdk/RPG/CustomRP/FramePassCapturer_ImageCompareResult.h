@@ -3,7 +3,7 @@
 
 namespace RPG::CustomRP
 {
-	inline static constexpr unsigned int FramePassCapturer_ImageCompareResult_TypeDefinitionIndex = 38551;
+	inline static constexpr unsigned int FramePassCapturer_ImageCompareResult_TypeDefinitionIndex = 39211;
 
 	struct alignas(8) FramePassCapturer_ImageCompareResult
 	{

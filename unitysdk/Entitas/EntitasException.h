@@ -3,11 +3,11 @@
 #include "unitysdk/System/Exception.h"
 namespace System { class String; }
 
-#define ENTITAS_ENTITASEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x1759CBF0)
+#define ENTITAS_ENTITASEXCEPTION_CTOR_OFFSET UNITYSDK_OFFSET(0x17E96690)
 
 namespace Entitas
 {
-	inline static constexpr unsigned int EntitasException_TypeDefinitionIndex = 10010;
+	inline static constexpr unsigned int EntitasException_TypeDefinitionIndex = 10139;
 
 	class EntitasException : public ::System::Exception
 	{

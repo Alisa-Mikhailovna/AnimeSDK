@@ -3,7 +3,7 @@
 
 namespace UnityEngine::ProBuilder
 {
-	inline static constexpr unsigned int PivotPoint_TypeDefinitionIndex = 45457;
+	inline static constexpr unsigned int PivotPoint_TypeDefinitionIndex = 46285;
 
 	enum class PivotPoint : ::System::Int32
 	{

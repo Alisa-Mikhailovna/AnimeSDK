@@ -6,9 +6,9 @@
 namespace System { class Object; }
 namespace System::Collections { class IEnumerable; }
 
-#define EEMPLPJCLOJ_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1EF3C800)
+#define EEMPLPJCLOJ_EHAFELPCLKB_OFFSET UNITYSDK_OFFSET(0x1FDE3B90)
 
-inline static constexpr unsigned int EEMPLPJCLOJ_TypeDefinitionIndex = 6421;
+inline static constexpr unsigned int EEMPLPJCLOJ_TypeDefinitionIndex = 6434;
 
 	class EEMPLPJCLOJ : public ::System::Object
 	{

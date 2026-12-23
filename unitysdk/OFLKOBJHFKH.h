@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int OFLKOBJHFKH_TypeDefinitionIndex = 35861;
+inline static constexpr unsigned int OFLKOBJHFKH_TypeDefinitionIndex = 36619;
 
 	enum class OFLKOBJHFKH : ::System::Int32
 	{

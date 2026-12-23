@@ -4,11 +4,11 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::AvatarSystem::Property { template <typename T> class IPropertyContext_1; }
 
-#define OBFCJHPPJFE_CTOR_OFFSET UNITYSDK_OFFSET(0xC641390)
-#define OBFCJHPPJFE_GET_PROPERTYCONTEXT_OFFSET UNITYSDK_OFFSET(0xC641370)
-#define OBFCJHPPJFE_SET_PROPERTYCONTEXT_OFFSET UNITYSDK_OFFSET(0xC641380)
+#define OBFCJHPPJFE_CTOR_OFFSET UNITYSDK_OFFSET(0xCE56D30)
+#define OBFCJHPPJFE_GET_PROPERTYCONTEXT_OFFSET UNITYSDK_OFFSET(0xCE56D10)
+#define OBFCJHPPJFE_SET_PROPERTYCONTEXT_OFFSET UNITYSDK_OFFSET(0xCE56D20)
 
-inline static constexpr unsigned int OBFCJHPPJFE_TypeDefinitionIndex = 53012;
+inline static constexpr unsigned int OBFCJHPPJFE_TypeDefinitionIndex = 54124;
 
 	class OBFCJHPPJFE : public ::System::Object
 	{

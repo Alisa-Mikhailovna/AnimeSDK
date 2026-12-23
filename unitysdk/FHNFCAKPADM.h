@@ -5,16 +5,16 @@ class FCOEMCEDLNL;
 class FHNFCAKPADM;
 namespace System { class String; }
 
-#define FHNFCAKPADM_CTOR_OFFSET UNITYSDK_OFFSET(0x1DFCA390)
-#define FHNFCAKPADM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1DFCA260)
+#define FHNFCAKPADM_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE48E50)
+#define FHNFCAKPADM_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE48D20)
 
-inline static constexpr unsigned int FHNFCAKPADM_TypeDefinitionIndex = 23639;
+inline static constexpr unsigned int FHNFCAKPADM_TypeDefinitionIndex = 24287;
 
 	class FHNFCAKPADM : public ::RPG::GameCore::JsonConfig
 	{
 	public:
-		::System::String* CMDBHDODLOE; // 0x10
-		::System::String* OKOKOAFPJBM; // 0x18
+		::System::String* OKOKOAFPJBM; // 0x10
+		::System::String* CMDBHDODLOE; // 0x18
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + FHNFCAKPADM_CTOR_OFFSET))(this);

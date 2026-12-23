@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ModifierHitEffectStacking_TypeDefinitionIndex = 25226;
+	inline static constexpr unsigned int ModifierHitEffectStacking_TypeDefinitionIndex = 25883;
 
 	enum class ModifierHitEffectStacking : ::System::Int32
 	{

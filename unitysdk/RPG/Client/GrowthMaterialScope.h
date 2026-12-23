@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GrowthMaterialScope_TypeDefinitionIndex = 67519;
+	inline static constexpr unsigned int GrowthMaterialScope_TypeDefinitionIndex = 68711;
 
 	enum class GrowthMaterialScope : ::System::UInt32
 	{

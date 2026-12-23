@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int PlayerHitReason_TypeDefinitionIndex = 43332;
+	inline static constexpr unsigned int PlayerHitReason_TypeDefinitionIndex = 43980;
 
 	enum class PlayerHitReason : ::System::Int32
 	{

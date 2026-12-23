@@ -5,12 +5,12 @@ namespace RPG::GameCore { class RemoveEffect; }
 namespace RPG::GameCore { class TargetEvaluator; }
 namespace System { class String; }
 
-#define RPGTOOLS_TIMELINE_REMOVEEFFECTDATA_CFMOACGPHNF_OFFSET UNITYSDK_OFFSET(0xF40DF40)
-#define RPGTOOLS_TIMELINE_REMOVEEFFECTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xF40E010)
+#define RPGTOOLS_TIMELINE_REMOVEEFFECTDATA_CFMOACGPHNF_OFFSET UNITYSDK_OFFSET(0xFDE3EE0)
+#define RPGTOOLS_TIMELINE_REMOVEEFFECTDATA_CTOR_OFFSET UNITYSDK_OFFSET(0xFDE3FB0)
 
 namespace RPGTools::Timeline
 {
-	inline static constexpr unsigned int RemoveEffectData_TypeDefinitionIndex = 49369;
+	inline static constexpr unsigned int RemoveEffectData_TypeDefinitionIndex = 50229;
 
 	class RemoveEffectData : public ::System::Object
 	{

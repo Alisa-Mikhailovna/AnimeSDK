@@ -3,7 +3,7 @@
 
 namespace ZenFulcrum::VR::OpenVRBinding
 {
-	inline static constexpr unsigned int EVRRenderModelError_TypeDefinitionIndex = 40186;
+	inline static constexpr unsigned int EVRRenderModelError_TypeDefinitionIndex = 40845;
 
 	enum class EVRRenderModelError : ::System::Int32
 	{

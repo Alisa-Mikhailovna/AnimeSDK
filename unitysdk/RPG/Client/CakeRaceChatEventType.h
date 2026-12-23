@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CakeRaceChatEventType_TypeDefinitionIndex = 64471;
+	inline static constexpr unsigned int CakeRaceChatEventType_TypeDefinitionIndex = 65653;
 
 	enum class CakeRaceChatEventType : ::System::Int32
 	{

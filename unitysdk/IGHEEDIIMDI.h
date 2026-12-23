@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class ShowTargetHPBar; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IGHEEDIIMDI_CTOR_OFFSET UNITYSDK_OFFSET(0x173BDD20)
-#define IGHEEDIIMDI_DISPOSE_OFFSET UNITYSDK_OFFSET(0x173BDD30)
-#define IGHEEDIIMDI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x173BDD70)
-#define IGHEEDIIMDI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x173BDF00)
-#define IGHEEDIIMDI_TICK_OFFSET UNITYSDK_OFFSET(0x173BDF50)
+#define IGHEEDIIMDI_CTOR_OFFSET UNITYSDK_OFFSET(0xBD6E5A0)
+#define IGHEEDIIMDI_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBD6E5B0)
+#define IGHEEDIIMDI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBD6E5F0)
+#define IGHEEDIIMDI_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBD6E780)
+#define IGHEEDIIMDI_TICK_OFFSET UNITYSDK_OFFSET(0xBD6E7D0)
 
-inline static constexpr unsigned int IGHEEDIIMDI_TypeDefinitionIndex = 57677;
+inline static constexpr unsigned int IGHEEDIIMDI_TypeDefinitionIndex = 58808;
 
 	class IGHEEDIIMDI : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::ShowTargetHPBar* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::ShowTargetHPBar* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::ShowTargetHPBar* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::ShowTargetHPBar*))((::PBYTE)hIl2Cpp + IGHEEDIIMDI_CTOR_OFFSET))(this, a1, a2);

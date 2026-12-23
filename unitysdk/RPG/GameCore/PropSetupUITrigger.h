@@ -12,13 +12,13 @@ namespace RPG::GameCore { class TargetEvaluator; }
 namespace RPG::GameCore { class TaskConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_PROPSETUPUITRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1EB6F480)
-#define RPG_GAMECORE_PROPSETUPUITRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EB6F4E0)
-#define RPG_GAMECORE_PROPSETUPUITRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EB6F400)
+#define RPG_GAMECORE_PROPSETUPUITRIGGER_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA471D0)
+#define RPG_GAMECORE_PROPSETUPUITRIGGER_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA47230)
+#define RPG_GAMECORE_PROPSETUPUITRIGGER_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA47150)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PropSetupUITrigger_TypeDefinitionIndex = 20718;
+	inline static constexpr unsigned int PropSetupUITrigger_TypeDefinitionIndex = 21365;
 
 	class PropSetupUITrigger : public ::RPG::GameCore::TaskConfig
 	{

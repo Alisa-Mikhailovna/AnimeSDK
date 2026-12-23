@@ -3,7 +3,7 @@
 
 namespace RPG::Client::FateRin::Battle
 {
-	inline static constexpr unsigned int FateRinBattleHudInputMode_TypeDefinitionIndex = 83710;
+	inline static constexpr unsigned int FateRinBattleHudInputMode_TypeDefinitionIndex = 85637;
 
 	enum class FateRinBattleHudInputMode : ::System::Int32
 	{

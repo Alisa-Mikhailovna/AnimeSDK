@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByChimeraDuelIsMasterSelected; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BBLNGCFFNDG_CTOR_OFFSET UNITYSDK_OFFSET(0x1708B4A0)
-#define BBLNGCFFNDG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1708B4D0)
+#define BBLNGCFFNDG_CTOR_OFFSET UNITYSDK_OFFSET(0x17978980)
+#define BBLNGCFFNDG_EVALUATE_OFFSET UNITYSDK_OFFSET(0x179789B0)
 
-inline static constexpr unsigned int BBLNGCFFNDG_TypeDefinitionIndex = 54293;
+inline static constexpr unsigned int BBLNGCFFNDG_TypeDefinitionIndex = 55422;
 
 	class BBLNGCFFNDG
 	{

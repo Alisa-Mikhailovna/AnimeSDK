@@ -3,10 +3,10 @@
 class OOCOGGMJLBN;
 namespace RPG::GameCore { class TaskContext; }
 
-#define DBAPNGKHNNO_CTOR_OFFSET UNITYSDK_OFFSET(0xEB77710)
-#define DBAPNGKHNNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xEB77740)
+#define DBAPNGKHNNO_CTOR_OFFSET UNITYSDK_OFFSET(0xF5C31E0)
+#define DBAPNGKHNNO_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF5C3210)
 
-inline static constexpr unsigned int DBAPNGKHNNO_TypeDefinitionIndex = 56313;
+inline static constexpr unsigned int DBAPNGKHNNO_TypeDefinitionIndex = 57442;
 
 	class DBAPNGKHNNO
 	{

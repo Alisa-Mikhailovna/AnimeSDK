@@ -4,9 +4,9 @@
 namespace RPG::GameCore { class GameEntityList; }
 namespace System { class String; }
 
-#define FBPOKMHMGKO_CTOR_OFFSET UNITYSDK_OFFSET(0x165C6610)
+#define FBPOKMHMGKO_CTOR_OFFSET UNITYSDK_OFFSET(0x170E4080)
 
-inline static constexpr unsigned int FBPOKMHMGKO_TypeDefinitionIndex = 73473;
+inline static constexpr unsigned int FBPOKMHMGKO_TypeDefinitionIndex = 74684;
 
 	class FBPOKMHMGKO : public ::System::Object
 	{

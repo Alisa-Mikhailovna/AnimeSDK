@@ -10,19 +10,19 @@ namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class HashSet_1; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define IFMNCLKDLDC_CTOR_OFFSET UNITYSDK_OFFSET(0x16E94910)
-#define IFMNCLKDLDC_KICLIJJKCLK_OFFSET UNITYSDK_OFFSET(0x16E950B0)
-#define IFMNCLKDLDC_LJPKBBCIKOA_OFFSET UNITYSDK_OFFSET(0x16E94DB0)
-#define IFMNCLKDLDC_OPGCAPMNBOC_OFFSET UNITYSDK_OFFSET(0x16E94A00)
+#define IFMNCLKDLDC_CTOR_OFFSET UNITYSDK_OFFSET(0x17A24BD0)
+#define IFMNCLKDLDC_KICLIJJKCLK_OFFSET UNITYSDK_OFFSET(0x17A25370)
+#define IFMNCLKDLDC_LJPKBBCIKOA_OFFSET UNITYSDK_OFFSET(0x17A25070)
+#define IFMNCLKDLDC_OPGCAPMNBOC_OFFSET UNITYSDK_OFFSET(0x17A24CC0)
 
-inline static constexpr unsigned int IFMNCLKDLDC_TypeDefinitionIndex = 83892;
+inline static constexpr unsigned int IFMNCLKDLDC_TypeDefinitionIndex = 85819;
 
 	class IFMNCLKDLDC : public ::System::Object
 	{
 	public:
-		::KKHBPFEMLKM* HNLOJEIEFKC; // 0x10
+		::BHJLIDNGOJM* LBNAGLIGKIO; // 0x10
 		::BEIJCJFHANG* BIGNDIMIHLB; // 0x18
-		::BHJLIDNGOJM* LBNAGLIGKIO; // 0x20
+		::KKHBPFEMLKM* HNLOJEIEFKC; // 0x20
 		::System::Void _ctor(::BHJLIDNGOJM* a1, ::KKHBPFEMLKM* a2, ::BEIJCJFHANG* a3)
 		{
 			return ((::System::Void(*)(::PVOID, ::BHJLIDNGOJM*, ::KKHBPFEMLKM*, ::BEIJCJFHANG*))((::PBYTE)hIl2Cpp + IFMNCLKDLDC_CTOR_OFFSET))(this, a1, a2, a3);

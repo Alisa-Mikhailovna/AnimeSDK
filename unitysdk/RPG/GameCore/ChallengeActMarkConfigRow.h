@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ChallengeActMarkConfigRow; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CHALLENGEACTMARKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1E76AEB0)
-#define RPG_GAMECORE_CHALLENGEACTMARKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1E76AD80)
+#define RPG_GAMECORE_CHALLENGEACTMARKCONFIGROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1F619B10)
+#define RPG_GAMECORE_CHALLENGEACTMARKCONFIGROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1F6199E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ChallengeActMarkConfigRow_TypeDefinitionIndex = 13024;
+	inline static constexpr unsigned int ChallengeActMarkConfigRow_TypeDefinitionIndex = 13390;
 
 	class ChallengeActMarkConfigRow : public ::System::Object
 	{

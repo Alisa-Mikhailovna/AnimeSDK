@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int IHEU_PDGAssetLink_TypeDefinitionIndex = 41544;
+	inline static constexpr unsigned int IHEU_PDGAssetLink_TypeDefinitionIndex = 42202;
 
 	class IHEU_PDGAssetLink
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int CameraActiveTeam_TypeDefinitionIndex = 71679;
+	inline static constexpr unsigned int CameraActiveTeam_TypeDefinitionIndex = 72890;
 
 	enum class CameraActiveTeam : ::System::Int32
 	{

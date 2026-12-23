@@ -4,18 +4,18 @@
 class CGCIGGBIGAL;
 namespace System { class Object; }
 
-#define CGCIGGBIGAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F3762B0)
-#define CGCIGGBIGAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F3762F0)
-#define CGCIGGBIGAL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F376300)
+#define CGCIGGBIGAL___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x202439B0)
+#define CGCIGGBIGAL___C_CTOR_OFFSET UNITYSDK_OFFSET(0x202439F0)
+#define CGCIGGBIGAL___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x20243A00)
 
-inline static constexpr unsigned int CGCIGGBIGAL___c_TypeDefinitionIndex = 26531;
+inline static constexpr unsigned int CGCIGGBIGAL___c_TypeDefinitionIndex = 27189;
 
 	class CGCIGGBIGAL___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0xB950);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x58EE0);
 		}
 
 		static ::System::Void _cctor()

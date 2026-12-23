@@ -6,11 +6,11 @@ class MINAKLCBJMO;
 namespace RPG::Client { class BattleGamePhase; }
 namespace RPG::Client::ActivityRealityShow { class RealityShowBattlePauseViewModel; }
 
-#define LBFNBKOAOHA_CTOR_OFFSET UNITYSDK_OFFSET(0xBE8C150)
-#define LBFNBKOAOHA_IBMABKBNMGB_OFFSET UNITYSDK_OFFSET(0xBE8C4B0)
-#define LBFNBKOAOHA_KCKGIPDMOAI_OFFSET UNITYSDK_OFFSET(0xBE8C200)
+#define LBFNBKOAOHA_CTOR_OFFSET UNITYSDK_OFFSET(0xC5CAF10)
+#define LBFNBKOAOHA_IBMABKBNMGB_OFFSET UNITYSDK_OFFSET(0xC5CB270)
+#define LBFNBKOAOHA_KCKGIPDMOAI_OFFSET UNITYSDK_OFFSET(0xC5CAFC0)
 
-inline static constexpr unsigned int LBFNBKOAOHA_TypeDefinitionIndex = 84893;
+inline static constexpr unsigned int LBFNBKOAOHA_TypeDefinitionIndex = 87565;
 
 	class LBFNBKOAOHA : public ::System::Object
 	{

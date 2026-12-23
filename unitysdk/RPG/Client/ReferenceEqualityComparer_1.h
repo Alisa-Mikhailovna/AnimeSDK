@@ -5,7 +5,7 @@ namespace RPG::Client { template <typename T> class ReferenceEqualityComparer_1;
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ReferenceEqualityComparer_1_TypeDefinitionIndex = 36252;
+	inline static constexpr unsigned int ReferenceEqualityComparer_1_TypeDefinitionIndex = 37010;
 
 	template <typename T>
 	class ReferenceEqualityComparer_1 : public ::System::Object

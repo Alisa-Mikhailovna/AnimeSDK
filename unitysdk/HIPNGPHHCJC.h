@@ -2,19 +2,19 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define HIPNGPHHCJC_CTOR_OFFSET UNITYSDK_OFFSET(0x16C50730)
-#define HIPNGPHHCJC_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0x16C506F0)
-#define HIPNGPHHCJC_GET_QUESTID_OFFSET UNITYSDK_OFFSET(0x16C50710)
-#define HIPNGPHHCJC_SET_LEVEL_OFFSET UNITYSDK_OFFSET(0x16C50700)
-#define HIPNGPHHCJC_SET_QUESTID_OFFSET UNITYSDK_OFFSET(0x16C50720)
+#define HIPNGPHHCJC_CTOR_OFFSET UNITYSDK_OFFSET(0x177CC510)
+#define HIPNGPHHCJC_GET_LEVEL_OFFSET UNITYSDK_OFFSET(0x177CC4D0)
+#define HIPNGPHHCJC_GET_QUESTID_OFFSET UNITYSDK_OFFSET(0x177CC4F0)
+#define HIPNGPHHCJC_SET_LEVEL_OFFSET UNITYSDK_OFFSET(0x177CC4E0)
+#define HIPNGPHHCJC_SET_QUESTID_OFFSET UNITYSDK_OFFSET(0x177CC500)
 
-inline static constexpr unsigned int HIPNGPHHCJC_TypeDefinitionIndex = 81810;
+inline static constexpr unsigned int HIPNGPHHCJC_TypeDefinitionIndex = 83715;
 
 	class HIPNGPHHCJC : public ::System::Object
 	{
 	public:
-		::System::UInt32 _Level_k__BackingField; // 0x10
-		::System::UInt32 _QuestID_k__BackingField; // 0x14
+		::System::UInt32 _QuestID_k__BackingField; // 0x10
+		::System::UInt32 _Level_k__BackingField; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + HIPNGPHHCJC_CTOR_OFFSET))(this);

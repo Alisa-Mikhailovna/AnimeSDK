@@ -4,20 +4,20 @@
 namespace RPG::GameCore { class SetupBattleLineup; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define OIDKNBINGDF_CTOR_OFFSET UNITYSDK_OFFSET(0xC735AC0)
-#define OIDKNBINGDF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC735AD0)
-#define OIDKNBINGDF_GFIGDCOCMMI_OFFSET UNITYSDK_OFFSET(0xC735B60)
-#define OIDKNBINGDF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC735B10)
-#define OIDKNBINGDF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC735CC0)
-#define OIDKNBINGDF_TICK_OFFSET UNITYSDK_OFFSET(0xC735D10)
+#define OIDKNBINGDF_CTOR_OFFSET UNITYSDK_OFFSET(0xCF645D0)
+#define OIDKNBINGDF_DISPOSE_OFFSET UNITYSDK_OFFSET(0xCF645E0)
+#define OIDKNBINGDF_GFIGDCOCMMI_OFFSET UNITYSDK_OFFSET(0xCF64670)
+#define OIDKNBINGDF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xCF64620)
+#define OIDKNBINGDF_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xCF647D0)
+#define OIDKNBINGDF_TICK_OFFSET UNITYSDK_OFFSET(0xCF64820)
 
-inline static constexpr unsigned int OIDKNBINGDF_TypeDefinitionIndex = 59859;
+inline static constexpr unsigned int OIDKNBINGDF_TypeDefinitionIndex = 60993;
 
 	class OIDKNBINGDF : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::SetupBattleLineup* OFKGLJOAMLD; // 0x18
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
+		::RPG::GameCore::SetupBattleLineup* OFKGLJOAMLD; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SetupBattleLineup* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::SetupBattleLineup*))((::PBYTE)hIl2Cpp + OIDKNBINGDF_CTOR_OFFSET))(this, a1, a2);

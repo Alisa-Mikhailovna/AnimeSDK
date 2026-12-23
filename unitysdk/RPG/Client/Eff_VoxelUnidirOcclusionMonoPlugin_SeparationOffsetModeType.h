@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Eff_VoxelUnidirOcclusionMonoPlugin_SeparationOffsetModeType_TypeDefinitionIndex = 72375;
+	inline static constexpr unsigned int Eff_VoxelUnidirOcclusionMonoPlugin_SeparationOffsetModeType_TypeDefinitionIndex = 73590;
 
 	enum class Eff_VoxelUnidirOcclusionMonoPlugin_SeparationOffsetModeType : ::System::Int32
 	{

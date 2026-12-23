@@ -6,10 +6,10 @@ class FCOEMCEDLNL;
 class PEMAHMMMPIF;
 namespace RPG::GameCore { class DynamicFloat; }
 
-#define PEMAHMMMPIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4E21B0)
-#define PEMAHMMMPIF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E4E2030)
+#define PEMAHMMMPIF_CTOR_OFFSET UNITYSDK_OFFSET(0x1F37A830)
+#define PEMAHMMMPIF_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F37A690)
 
-inline static constexpr unsigned int PEMAHMMMPIF_TypeDefinitionIndex = 23773;
+inline static constexpr unsigned int PEMAHMMMPIF_TypeDefinitionIndex = 24421;
 
 	class PEMAHMMMPIF : public ::RPG::GameCore::JsonConfig
 	{

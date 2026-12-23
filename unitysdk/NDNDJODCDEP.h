@@ -3,10 +3,10 @@
 #include "unitysdk/System/Object.h"
 class JEDPJHPMPJB;
 
-#define NDNDJODCDEP_CTOR_OFFSET UNITYSDK_OFFSET(0xC3DC8B0)
-#define NDNDJODCDEP_GET_RULE_OFFSET UNITYSDK_OFFSET(0xC3DC8C0)
+#define NDNDJODCDEP_CTOR_OFFSET UNITYSDK_OFFSET(0xCBCED80)
+#define NDNDJODCDEP_GET_RULE_OFFSET UNITYSDK_OFFSET(0xCBCED90)
 
-inline static constexpr unsigned int NDNDJODCDEP_TypeDefinitionIndex = 83493;
+inline static constexpr unsigned int NDNDJODCDEP_TypeDefinitionIndex = 85420;
 
 	class NDNDJODCDEP : public ::System::Object
 	{

@@ -3,11 +3,11 @@
 #include "unitysdk/System/Object.h"
 namespace System { class String; }
 
-#define MIHOYO_SDK_CLOUD_CLOUDPIPE_PIPESENDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1CDCAF80)
+#define MIHOYO_SDK_CLOUD_CLOUDPIPE_PIPESENDDATA_CTOR_OFFSET UNITYSDK_OFFSET(0x1DBE74B0)
 
 namespace MiHoYo::SDK::Cloud
 {
-	inline static constexpr unsigned int CloudPipe_PipeSendData_TypeDefinitionIndex = 8893;
+	inline static constexpr unsigned int CloudPipe_PipeSendData_TypeDefinitionIndex = 9000;
 
 	class CloudPipe_PipeSendData : public ::System::Object
 	{

@@ -4,25 +4,25 @@
 namespace System { class Action; }
 namespace System { class Object; }
 
-#define RPG_CLIENT_PREDOWNLOADMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xE6A3E80)
-#define RPG_CLIENT_PREDOWNLOADMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xE6A3EB0)
-#define RPG_CLIENT_PREDOWNLOADMANAGER___C___CTOR_B__12_0_OFFSET UNITYSDK_OFFSET(0xE6A3EC0)
+#define RPG_CLIENT_PREDOWNLOADMANAGER___C_CCTOR_OFFSET UNITYSDK_OFFSET(0xF05A130)
+#define RPG_CLIENT_PREDOWNLOADMANAGER___C_CTOR_OFFSET UNITYSDK_OFFSET(0xF05A160)
+#define RPG_CLIENT_PREDOWNLOADMANAGER___C___CTOR_B__12_0_OFFSET UNITYSDK_OFFSET(0xF05A170)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int PreDownloadManager___c_TypeDefinitionIndex = 70251;
+	inline static constexpr unsigned int PreDownloadManager___c_TypeDefinitionIndex = 71453;
 
 	class PreDownloadManager___c : public ::System::Object
 	{
 	public:
 		static ::System::Action** StaticGet___9__12_0()
 		{
-			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A050);
+			return (::System::Action**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x451F0);
 		}
 
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x4A058);
+			return (::System::Object**)UnitySDK::FromName("RPG.Client", "<>c")->GetStaticField(0x451F8);
 		}
 
 		static ::System::Void _cctor()

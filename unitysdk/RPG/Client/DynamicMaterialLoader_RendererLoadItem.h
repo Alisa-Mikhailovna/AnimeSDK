@@ -6,15 +6,15 @@ namespace System::Collections::Generic { template <typename T> class List_1; }
 namespace UnityEngine { class Material; }
 namespace UnityEngine { class Renderer; }
 
-#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_BBHDHKGNDOO_OFFSET UNITYSDK_OFFSET(0xD6BE9B0)
-#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xD6BEC00)
-#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0xD6BDF70)
-#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_NKJNLBIJDLF_OFFSET UNITYSDK_OFFSET(0xD6BEAA0)
-#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_PEECNCABGFD_OFFSET UNITYSDK_OFFSET(0xD6BE290)
+#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_BBHDHKGNDOO_OFFSET UNITYSDK_OFFSET(0xE053320)
+#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_CTOR_OFFSET UNITYSDK_OFFSET(0xE053570)
+#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_HKEPJLDBGIG_OFFSET UNITYSDK_OFFSET(0xE0528E0)
+#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_NKJNLBIJDLF_OFFSET UNITYSDK_OFFSET(0xE053410)
+#define RPG_CLIENT_DYNAMICMATERIALLOADER_RENDERERLOADITEM_PEECNCABGFD_OFFSET UNITYSDK_OFFSET(0xE052C00)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int DynamicMaterialLoader_RendererLoadItem_TypeDefinitionIndex = 70357;
+	inline static constexpr unsigned int DynamicMaterialLoader_RendererLoadItem_TypeDefinitionIndex = 71559;
 
 	class DynamicMaterialLoader_RendererLoadItem : public ::System::Object
 	{
@@ -24,7 +24,7 @@ namespace RPG::Client
 		::Il2CppArray<::UnityEngine::Material*>* _MatInsts; // 0x20
 		static ::System::Collections::Generic::List_1<::System::Int32>** StaticGet__TmpNameIDs()
 		{
-			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("RPG.Client", "RendererLoadItem")->GetStaticField(0x31990);
+			return (::System::Collections::Generic::List_1<::System::Int32>**)UnitySDK::FromName("RPG.Client", "RendererLoadItem")->GetStaticField(0x3FC40);
 		}
 
 		::System::Void _ctor()

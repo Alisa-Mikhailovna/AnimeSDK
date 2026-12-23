@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/RPG/Client/UIController.h"
 
-#define RPG_CLIENT_EMPTYPAGECONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0xD7B3070)
+#define RPG_CLIENT_EMPTYPAGECONTEXT_CTOR_OFFSET UNITYSDK_OFFSET(0xE14A060)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EmptyPageContext_TypeDefinitionIndex = 74844;
+	inline static constexpr unsigned int EmptyPageContext_TypeDefinitionIndex = 76070;
 
 	class EmptyPageContext : public ::RPG::Client::UIController
 	{

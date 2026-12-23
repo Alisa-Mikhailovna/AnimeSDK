@@ -4,10 +4,10 @@
 namespace System { class Object; }
 namespace System::Collections { class IEnumerator; }
 
-#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1D2743A0)
-#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1D2747D0)
-#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1D2743B0)
-#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1D2745B0)
+#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_CTOR_OFFSET UNITYSDK_OFFSET(0x1E0B2E20)
+#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_GET_CURRENT_OFFSET UNITYSDK_OFFSET(0x1E0B3250)
+#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_MOVENEXT_OFFSET UNITYSDK_OFFSET(0x1E0B2E30)
+#define SYSTEM_SECURITY_POLICY_EVIDENCE_EVIDENCEENUMERATOR_RESET_OFFSET UNITYSDK_OFFSET(0x1E0B3030)
 
 namespace System::Security::Policy
 {
@@ -16,8 +16,8 @@ namespace System::Security::Policy
 	class Evidence_EvidenceEnumerator : public ::System::Object
 	{
 	public:
-		::System::Collections::IEnumerator* currentEnum; // 0x10
-		::System::Collections::IEnumerator* hostEnum; // 0x18
+		::System::Collections::IEnumerator* hostEnum; // 0x10
+		::System::Collections::IEnumerator* currentEnum; // 0x18
 		::System::Collections::IEnumerator* assemblyEnum; // 0x20
 		::System::Void _ctor(::System::Collections::IEnumerator* a1, ::System::Collections::IEnumerator* a2)
 		{

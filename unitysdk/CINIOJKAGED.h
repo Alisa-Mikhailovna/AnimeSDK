@@ -6,10 +6,10 @@ namespace RPG::Client::ComicDessert { class ComicDessertComicUnlockBubbleEntryVi
 namespace System { class String; }
 namespace System::Collections::Generic { template <typename T> class IReadOnlyList_1; }
 
-#define CINIOJKAGED_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0xD9003A0)
-#define CINIOJKAGED_EEHEGJHGMLN_OFFSET UNITYSDK_OFFSET(0xD8FFCB0)
+#define CINIOJKAGED_DPFOPKIHKNO_OFFSET UNITYSDK_OFFSET(0xE562720)
+#define CINIOJKAGED_EEHEGJHGMLN_OFFSET UNITYSDK_OFFSET(0xE562030)
 
-inline static constexpr unsigned int CINIOJKAGED_TypeDefinitionIndex = 77100;
+inline static constexpr unsigned int CINIOJKAGED_TypeDefinitionIndex = 78344;
 
 	class CINIOJKAGED : public ::System::Object
 	{

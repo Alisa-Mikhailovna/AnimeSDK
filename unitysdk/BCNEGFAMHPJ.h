@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByTargetIsStanceWeak; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define BCNEGFAMHPJ_CTOR_OFFSET UNITYSDK_OFFSET(0x170AB780)
-#define BCNEGFAMHPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0x170AB7B0)
+#define BCNEGFAMHPJ_CTOR_OFFSET UNITYSDK_OFFSET(0xBB15690)
+#define BCNEGFAMHPJ_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBB156C0)
 
-inline static constexpr unsigned int BCNEGFAMHPJ_TypeDefinitionIndex = 55887;
+inline static constexpr unsigned int BCNEGFAMHPJ_TypeDefinitionIndex = 57016;
 
 	class BCNEGFAMHPJ
 	{

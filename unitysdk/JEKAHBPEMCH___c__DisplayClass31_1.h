@@ -4,12 +4,11 @@
 class DNFFEFPKDPC;
 namespace System { class Object; }
 
-#define JEKAHBPEMCH___C__DISPLAYCLASS31_1_CTOR_OFFSET UNITYSDK_OFFSET(0xB979080)
-#define JEKAHBPEMCH___C__DISPLAYCLASS31_1__TRYFINDOCCLUDEDLANDINGTOWARDCAMERA_B__1_OFFSET UNITYSDK_OFFSET(0xB980820)
+#define JEKAHBPEMCH___C__DISPLAYCLASS31_1_CTOR_OFFSET UNITYSDK_OFFSET(0xC05CE50)
+#define JEKAHBPEMCH___C__DISPLAYCLASS31_1__TRYFINDOCCLUDEDLANDINGTOWARDCAMERA_B__1_OFFSET UNITYSDK_OFFSET(0xC064660)
 
-inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass31_1_TypeDefinitionIndex = 79040;
+inline static constexpr unsigned int JEKAHBPEMCH___c__DisplayClass31_1_TypeDefinitionIndex = 80285;
 
-	template <typename T>
 	class JEKAHBPEMCH___c__DisplayClass31_1 : public ::System::Object
 	{
 	public:

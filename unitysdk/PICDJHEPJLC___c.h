@@ -4,18 +4,18 @@
 class PICDJHEPJLC;
 namespace System { class Object; }
 
-#define PICDJHEPJLC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x1F2133F0)
-#define PICDJHEPJLC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x1F213420)
-#define PICDJHEPJLC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x1F213430)
+#define PICDJHEPJLC___C_CCTOR_OFFSET UNITYSDK_OFFSET(0x200DB650)
+#define PICDJHEPJLC___C_CTOR_OFFSET UNITYSDK_OFFSET(0x200DB680)
+#define PICDJHEPJLC___C___CCTOR_B__28_0_OFFSET UNITYSDK_OFFSET(0x200DB690)
 
-inline static constexpr unsigned int PICDJHEPJLC___c_TypeDefinitionIndex = 26798;
+inline static constexpr unsigned int PICDJHEPJLC___c_TypeDefinitionIndex = 27456;
 
 	class PICDJHEPJLC___c : public ::System::Object
 	{
 	public:
 		static ::System::Object** StaticGet___9()
 		{
-			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x37180);
+			return (::System::Object**)UnitySDK::FromName("", "<>c")->GetStaticField(0x1D510);
 		}
 
 		static ::System::Void _cctor()

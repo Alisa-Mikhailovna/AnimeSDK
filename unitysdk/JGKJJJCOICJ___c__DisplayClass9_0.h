@@ -4,10 +4,10 @@
 class JGKJJJCOICJ;
 namespace UnityEngine { class GameObject; }
 
-#define JGKJJJCOICJ___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xB9B7030)
-#define JGKJJJCOICJ___C__DISPLAYCLASS9_0___UPDATEGEAR_B__0_OFFSET UNITYSDK_OFFSET(0xB9B7040)
+#define JGKJJJCOICJ___C__DISPLAYCLASS9_0_CTOR_OFFSET UNITYSDK_OFFSET(0xC09B6C0)
+#define JGKJJJCOICJ___C__DISPLAYCLASS9_0___UPDATEGEAR_B__0_OFFSET UNITYSDK_OFFSET(0xC09B6D0)
 
-inline static constexpr unsigned int JGKJJJCOICJ___c__DisplayClass9_0_TypeDefinitionIndex = 81457;
+inline static constexpr unsigned int JGKJJJCOICJ___c__DisplayClass9_0_TypeDefinitionIndex = 83362;
 
 	class JGKJJJCOICJ___c__DisplayClass9_0 : public ::System::Object
 	{

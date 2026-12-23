@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Attribute.h"
 
-#define XLUA_HOTFIXDELEGATEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1D665060)
+#define XLUA_HOTFIXDELEGATEATTRIBUTE_CTOR_OFFSET UNITYSDK_OFFSET(0x1E4A8170)
 
 namespace XLua
 {
-	inline static constexpr unsigned int HotfixDelegateAttribute_TypeDefinitionIndex = 5619;
+	inline static constexpr unsigned int HotfixDelegateAttribute_TypeDefinitionIndex = 5631;
 
 	class HotfixDelegateAttribute : public ::System::Attribute
 	{

@@ -3,7 +3,7 @@
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int PixAirNodeType_TypeDefinitionIndex = 12179;
+	inline static constexpr unsigned int PixAirNodeType_TypeDefinitionIndex = 12542;
 
 	enum class PixAirNodeType : ::System::Int32
 	{

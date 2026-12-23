@@ -4,7 +4,7 @@
 
 namespace ZLinq::Linq
 {
-	inline static constexpr unsigned int FromMemory_1_TypeDefinitionIndex = 6114;
+	inline static constexpr unsigned int FromMemory_1_TypeDefinitionIndex = 6127;
 
 	template <typename T>
 	struct alignas(8) FromMemory_1

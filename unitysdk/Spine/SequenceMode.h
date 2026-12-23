@@ -3,7 +3,7 @@
 
 namespace Spine
 {
-	inline static constexpr unsigned int SequenceMode_TypeDefinitionIndex = 40590;
+	inline static constexpr unsigned int SequenceMode_TypeDefinitionIndex = 41249;
 
 	enum class SequenceMode : ::System::Int32
 	{

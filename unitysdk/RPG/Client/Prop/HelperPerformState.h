@@ -3,7 +3,7 @@
 
 namespace RPG::Client::Prop
 {
-	inline static constexpr unsigned int HelperPerformState_TypeDefinitionIndex = 81465;
+	inline static constexpr unsigned int HelperPerformState_TypeDefinitionIndex = 83370;
 
 	enum class HelperPerformState : ::System::Int32
 	{

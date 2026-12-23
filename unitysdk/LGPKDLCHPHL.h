@@ -8,25 +8,25 @@ namespace RPG::GameCore { class SortTargets; }
 namespace RPG::GameCore { class TaskContext; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define LGPKDLCHPHL_CTOR_OFFSET UNITYSDK_OFFSET(0xBF37340)
-#define LGPKDLCHPHL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xBF374A0)
-#define LGPKDLCHPHL_HEGNDMHLBGN_OFFSET UNITYSDK_OFFSET(0xBF386A0)
-#define LGPKDLCHPHL_OHBBIFDAMMG_OFFSET UNITYSDK_OFFSET(0xBF38690)
-#define LGPKDLCHPHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBF37680)
-#define LGPKDLCHPHL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xBF381B0)
-#define LGPKDLCHPHL_TICK_OFFSET UNITYSDK_OFFSET(0xBF38200)
+#define LGPKDLCHPHL_CTOR_OFFSET UNITYSDK_OFFSET(0xC693AB0)
+#define LGPKDLCHPHL_DISPOSE_OFFSET UNITYSDK_OFFSET(0xC693C10)
+#define LGPKDLCHPHL_HEGNDMHLBGN_OFFSET UNITYSDK_OFFSET(0xC694E10)
+#define LGPKDLCHPHL_OHBBIFDAMMG_OFFSET UNITYSDK_OFFSET(0xC694E00)
+#define LGPKDLCHPHL_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xC693DF0)
+#define LGPKDLCHPHL_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xC694920)
+#define LGPKDLCHPHL_TICK_OFFSET UNITYSDK_OFFSET(0xC694970)
 
-inline static constexpr unsigned int LGPKDLCHPHL_TypeDefinitionIndex = 56832;
+inline static constexpr unsigned int LGPKDLCHPHL_TypeDefinitionIndex = 57961;
 
 	class LGPKDLCHPHL : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::System::Collections::Generic::List_1<::KFELGAIGHAP*>* FBAGEMHGIIB; // 0x20
-		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* BLOMOEJJCIK; // 0x28
-		::RPG::GameCore::SortTargets* OFKGLJOAMLD; // 0x30
-		::KFELGAIGHAP* FNLJDEPHGFK; // 0x38
-		::GELIALJDFBL* LLHKOFLJFCH; // 0x40
+		::System::Collections::Generic::List_1<::RPG::GameCore::GameEntity*>* BLOMOEJJCIK; // 0x18
+		::KFELGAIGHAP* FNLJDEPHGFK; // 0x20
+		::GELIALJDFBL* LLHKOFLJFCH; // 0x28
+		::System::Collections::Generic::List_1<::KFELGAIGHAP*>* FBAGEMHGIIB; // 0x30
+		::RPG::GameCore::SortTargets* OFKGLJOAMLD; // 0x38
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x40
 		::System::Boolean BGALIKOEDMJ; // 0x48
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::SortTargets* a2)
 		{

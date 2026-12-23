@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class AdventureIsTriggerBattleByNpcMonster; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define PLCIIFBLACL_CTOR_OFFSET UNITYSDK_OFFSET(0xCC1BA50)
-#define PLCIIFBLACL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xCC1BA80)
+#define PLCIIFBLACL_CTOR_OFFSET UNITYSDK_OFFSET(0xD441510)
+#define PLCIIFBLACL_EVALUATE_OFFSET UNITYSDK_OFFSET(0xD441540)
 
-inline static constexpr unsigned int PLCIIFBLACL_TypeDefinitionIndex = 59133;
+inline static constexpr unsigned int PLCIIFBLACL_TypeDefinitionIndex = 60265;
 
 	class PLCIIFBLACL
 	{

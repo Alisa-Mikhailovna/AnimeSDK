@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class SetAllMissionWaypointsVisiable; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define IDEMPBIHHJI_CTOR_OFFSET UNITYSDK_OFFSET(0x16E31600)
-#define IDEMPBIHHJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x16E31630)
+#define IDEMPBIHHJI_CTOR_OFFSET UNITYSDK_OFFSET(0x179B8AF0)
+#define IDEMPBIHHJI_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x179B8B20)
 
-inline static constexpr unsigned int IDEMPBIHHJI_TypeDefinitionIndex = 59772;
+inline static constexpr unsigned int IDEMPBIHHJI_TypeDefinitionIndex = 60906;
 
 	class IDEMPBIHHJI
 	{

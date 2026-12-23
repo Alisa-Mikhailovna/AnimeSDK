@@ -4,18 +4,18 @@
 class IAOLENHGDKN;
 namespace System { class String; }
 
-#define IAOLENHGDKN_CCTOR_OFFSET UNITYSDK_OFFSET(0x16DCD630)
-#define IAOLENHGDKN_CTOR_OFFSET UNITYSDK_OFFSET(0x16DCD5D0)
-#define IAOLENHGDKN_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x16DCD5E0)
+#define IAOLENHGDKN_CCTOR_OFFSET UNITYSDK_OFFSET(0x17910870)
+#define IAOLENHGDKN_CTOR_OFFSET UNITYSDK_OFFSET(0x17910810)
+#define IAOLENHGDKN_JBIOGKPHKKC_OFFSET UNITYSDK_OFFSET(0x17910820)
 
-inline static constexpr unsigned int IAOLENHGDKN_TypeDefinitionIndex = 69680;
+inline static constexpr unsigned int IAOLENHGDKN_TypeDefinitionIndex = 70881;
 
 	class IAOLENHGDKN : public ::GOGCDNMNIKF
 	{
 	public:
 		static ::IAOLENHGDKN** StaticGet_FMJPMFEDIJL()
 		{
-			return (::IAOLENHGDKN**)UnitySDK::FromName("", "IAOLENHGDKN")->GetStaticField(0x2D910);
+			return (::IAOLENHGDKN**)UnitySDK::FromName("", "IAOLENHGDKN")->GetStaticField(0x13CE0);
 		}
 
 		::System::Void _ctor()

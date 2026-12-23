@@ -5,18 +5,18 @@ class BLPDNBMFBDH;
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class DynamicString; }
 
-#define BLPDNBMFBDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1EBA9440)
-#define BLPDNBMFBDH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EBA9450)
-#define BLPDNBMFBDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EBA9410)
+#define BLPDNBMFBDH_CTOR_OFFSET UNITYSDK_OFFSET(0x1FA09700)
+#define BLPDNBMFBDH_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FA09710)
+#define BLPDNBMFBDH_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FA096D0)
 
-inline static constexpr unsigned int BLPDNBMFBDH_TypeDefinitionIndex = 21812;
+inline static constexpr unsigned int BLPDNBMFBDH_TypeDefinitionIndex = 22459;
 
 	class BLPDNBMFBDH : public ::RPG::GameCore::TaskConfig
 	{
 	public:
-		::RPG::GameCore::DynamicString* ANFKEPMIINB; // 0x18
+		::RPG::GameCore::DynamicString* GFNAPNFFGPJ; // 0x18
 		::RPG::GameCore::DynamicString* MAMNLIOEABC; // 0x20
-		::RPG::GameCore::DynamicString* GFNAPNFFGPJ; // 0x28
+		::RPG::GameCore::DynamicString* ANFKEPMIINB; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + BLPDNBMFBDH_CTOR_OFFSET))(this);

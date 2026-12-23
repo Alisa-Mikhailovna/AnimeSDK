@@ -12,11 +12,11 @@ namespace System::Xml::Schema { class ValidationEventHandler; }
 namespace System::Xml::Schema { class XmlSchema; }
 namespace System::Xml::Schema { class XmlSchemaCompilationSettings; }
 
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_COPYTO_OFFSET UNITYSDK_OFFSET(0x201990E0)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_CTOR_1_OFFSET UNITYSDK_OFFSET(0x20198D00)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_CTOR_OFFSET UNITYSDK_OFFSET(0x20198C40)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_GET_COUNT_OFFSET UNITYSDK_OFFSET(0x20199050)
-#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_INTERNALVALIDATIONCALLBACK_OFFSET UNITYSDK_OFFSET(0x20199310)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_COPYTO_OFFSET UNITYSDK_OFFSET(0x210945B0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_CTOR_1_OFFSET UNITYSDK_OFFSET(0x210941C0)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_CTOR_OFFSET UNITYSDK_OFFSET(0x21094100)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_GET_COUNT_OFFSET UNITYSDK_OFFSET(0x21094520)
+#define SYSTEM_XML_SCHEMA_XMLSCHEMASET_INTERNALVALIDATIONCALLBACK_OFFSET UNITYSDK_OFFSET(0x210947E0)
 
 namespace System::Xml::Schema
 {
@@ -25,16 +25,16 @@ namespace System::Xml::Schema
 	class XmlSchemaSet : public ::System::Object
 	{
 	public:
-		::System::Collections::SortedList* schemas; // 0x10
-		::System::Xml::XmlReaderSettings* readerSettings; // 0x18
-		::System::Collections::Hashtable* targetNamespaces; // 0x20
-		::System::Collections::Hashtable* chameleonSchemas; // 0x28
-		::System::Xml::XmlNameTable* nameTable; // 0x30
-		::System::Collections::Hashtable* schemaLocations; // 0x38
-		::System::Xml::Schema::XmlSchemaCompilationSettings* compilationSettings; // 0x40
-		::System::Xml::Schema::ValidationEventHandler* internalEventHandler; // 0x48
-		::System::Xml::Schema::SchemaInfo* cachedCompiledInfo; // 0x50
-		::System::Xml::Schema::ValidationEventHandler* eventHandler; // 0x58
+		::System::Collections::Hashtable* chameleonSchemas; // 0x10
+		::System::Xml::Schema::XmlSchemaCompilationSettings* compilationSettings; // 0x18
+		::System::Xml::XmlNameTable* nameTable; // 0x20
+		::System::Xml::Schema::ValidationEventHandler* internalEventHandler; // 0x28
+		::System::Collections::Hashtable* schemaLocations; // 0x30
+		::System::Xml::Schema::SchemaInfo* cachedCompiledInfo; // 0x38
+		::System::Xml::Schema::ValidationEventHandler* eventHandler; // 0x40
+		::System::Collections::SortedList* schemas; // 0x48
+		::System::Xml::XmlReaderSettings* readerSettings; // 0x50
+		::System::Collections::Hashtable* targetNamespaces; // 0x58
 		::System::Boolean compileAll; // 0x60
 		::System::Void _ctor()
 		{

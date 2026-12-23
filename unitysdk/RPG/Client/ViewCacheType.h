@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int ViewCacheType_TypeDefinitionIndex = 75306;
+	inline static constexpr unsigned int ViewCacheType_TypeDefinitionIndex = 76538;
 
 	enum class ViewCacheType : ::System::Int32
 	{

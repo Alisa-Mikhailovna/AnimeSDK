@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int DIHIHAPJLPK_MapRotationChargerState_TypeDefinitionIndex = 58539;
+inline static constexpr unsigned int DIHIHAPJLPK_MapRotationChargerState_TypeDefinitionIndex = 59670;
 
 	enum class DIHIHAPJLPK_MapRotationChargerState : ::System::Int32
 	{

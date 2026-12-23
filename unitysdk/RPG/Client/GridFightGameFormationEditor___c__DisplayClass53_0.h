@@ -3,19 +3,19 @@
 #include "unitysdk/System/Object.h"
 namespace RPG::Client { class GridFightSpotLightRecommend; }
 
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS53_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDB10880)
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS53_0___REPLACEROLEIDINMARKS_B__0_OFFSET UNITYSDK_OFFSET(0xDB18400)
-#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS53_0___REPLACEROLEIDINMARKS_B__1_OFFSET UNITYSDK_OFFSET(0xDB18410)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS53_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE49B120)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS53_0___REPLACEROLEIDINMARKS_B__0_OFFSET UNITYSDK_OFFSET(0xE4A2890)
+#define RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS53_0___REPLACEROLEIDINMARKS_B__1_OFFSET UNITYSDK_OFFSET(0xE4A28A0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass53_0_TypeDefinitionIndex = 66187;
+	inline static constexpr unsigned int GridFightGameFormationEditor___c__DisplayClass53_0_TypeDefinitionIndex = 67375;
 
 	class GridFightGameFormationEditor___c__DisplayClass53_0 : public ::System::Object
 	{
 	public:
-		::System::UInt32 newRoleID; // 0x10
-		::System::UInt32 oldRoleID; // 0x14
+		::System::UInt32 oldRoleID; // 0x10
+		::System::UInt32 newRoleID; // 0x14
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_CLIENT_GRIDFIGHTGAMEFORMATIONEDITOR___C__DISPLAYCLASS53_0_CTOR_OFFSET))(this);

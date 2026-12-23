@@ -5,20 +5,21 @@
 class FCOEMCEDLNL;
 namespace RPG::GameCore { class TarotBookEnergyRow; }
 
-#define RPG_GAMECORE_TAROTBOOKENERGYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE257D0)
-#define RPG_GAMECORE_TAROTBOOKENERGYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1EE25590)
+#define RPG_GAMECORE_TAROTBOOKENERGYROW_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCCF720)
+#define RPG_GAMECORE_TAROTBOOKENERGYROW_FROMBINARY_OFFSET UNITYSDK_OFFSET(0x1FCCF4E0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TarotBookEnergyRow_TypeDefinitionIndex = 15392;
+	inline static constexpr unsigned int TarotBookEnergyRow_TypeDefinitionIndex = 15762;
 
 	class TarotBookEnergyRow : public ::System::Object
 	{
 	public:
 		::RPG::Client::TextID Toast; // 0x10
-		::System::UInt32 SubmissionID; // 0x20
-		::System::Boolean IsSilence; // 0x24
-		::System::Boolean IsRepetitive; // 0x25
+		::System::Boolean IsRepetitive; // 0x20
+		::System::Boolean IsSilence; // 0x21
+		::System::Byte _padding0[0x2];
+		::System::UInt32 SubmissionID; // 0x24
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + RPG_GAMECORE_TAROTBOOKENERGYROW_CTOR_OFFSET))(this);

@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define JMNHIINAMON_CTOR_OFFSET UNITYSDK_OFFSET(0x1DD74B40)
+#define JMNHIINAMON_CTOR_OFFSET UNITYSDK_OFFSET(0x1E8A50E0)
 
-inline static constexpr unsigned int JMNHIINAMON_TypeDefinitionIndex = 43353;
+inline static constexpr unsigned int JMNHIINAMON_TypeDefinitionIndex = 44001;
 
 	class JMNHIINAMON : public ::System::Object
 	{

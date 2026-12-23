@@ -4,11 +4,11 @@
 namespace RPG::Client { class GridFightEffectController; }
 namespace System { class Action; }
 
-#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS53_0_CTOR_OFFSET UNITYSDK_OFFSET(0xDAB6F60)
+#define RPG_CLIENT_GRIDFIGHTEFFECTCONTROLLER___C__DISPLAYCLASS53_0_CTOR_OFFSET UNITYSDK_OFFSET(0xE438440)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass53_0_TypeDefinitionIndex = 65983;
+	inline static constexpr unsigned int GridFightEffectController___c__DisplayClass53_0_TypeDefinitionIndex = 67171;
 
 	class GridFightEffectController___c__DisplayClass53_0 : public ::System::Object
 	{

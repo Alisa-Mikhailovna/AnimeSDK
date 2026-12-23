@@ -7,12 +7,12 @@ namespace RPG::GameCore { class LodDetail; }
 namespace RPG::GameCore { class NormDistanceLodTemplate; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_NORMDISTANCELODTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1EAF2440)
-#define RPG_GAMECORE_NORMDISTANCELODTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EAF20F0)
+#define RPG_GAMECORE_NORMDISTANCELODTEMPLATE_CTOR_OFFSET UNITYSDK_OFFSET(0x1F99CA50)
+#define RPG_GAMECORE_NORMDISTANCELODTEMPLATE_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F99C700)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int NormDistanceLodTemplate_TypeDefinitionIndex = 19397;
+	inline static constexpr unsigned int NormDistanceLodTemplate_TypeDefinitionIndex = 20024;
 
 	class NormDistanceLodTemplate : public ::RPG::GameCore::JsonConfig
 	{

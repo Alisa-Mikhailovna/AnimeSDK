@@ -6,19 +6,19 @@ namespace RPG::GameCore { class SkillConfig; }
 namespace RPG::GameCore { class TurnBasedAbilityComponent; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0xF1B4170)
-#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS33_0__SOLVESTANCEWEAKNESSPRESHOW_B__0_OFFSET UNITYSDK_OFFSET(0xF1C2C30)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS33_0_CTOR_OFFSET UNITYSDK_OFFSET(0xFB331C0)
+#define RPG_GAMECORE_GAMEPLAYSTATIC___C__DISPLAYCLASS33_0__SOLVESTANCEWEAKNESSPRESHOW_B__0_OFFSET UNITYSDK_OFFSET(0xFB41C70)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int GamePlayStatic___c__DisplayClass33_0_TypeDefinitionIndex = 60291;
+	inline static constexpr unsigned int GamePlayStatic___c__DisplayClass33_0_TypeDefinitionIndex = 61427;
 
 	class GamePlayStatic___c__DisplayClass33_0 : public ::System::Object
 	{
 	public:
-		::RPG::GameCore::SkillConfig* pSkillConfig; // 0x10
-		::RPG::GameCore::TurnBasedAbilityComponent* pTargetTurnBasedAbility; // 0x18
-		::RPG::GameCore::TurnBasedAbilityComponent* pAttackerAbilityCharacter; // 0x20
+		::RPG::GameCore::TurnBasedAbilityComponent* pAttackerAbilityCharacter; // 0x10
+		::RPG::GameCore::SkillConfig* pSkillConfig; // 0x18
+		::RPG::GameCore::TurnBasedAbilityComponent* pTargetTurnBasedAbility; // 0x20
 		::RPG::GameCore::AttackDamageType addweaknessList; // 0x28
 		::System::Void _ctor()
 		{

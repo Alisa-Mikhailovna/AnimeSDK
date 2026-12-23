@@ -7,19 +7,19 @@ class OHKLNDOAFBC;
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define OHKLNDOAFBC_CTOR_OFFSET UNITYSDK_OFFSET(0xC72C5B0)
-#define OHKLNDOAFBC_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xC72C560)
-#define OHKLNDOAFBC_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xC72C510)
-#define OHKLNDOAFBC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xC72C4A0)
+#define OHKLNDOAFBC_CTOR_OFFSET UNITYSDK_OFFSET(0xCF56FE0)
+#define OHKLNDOAFBC_GETEVENTTYPE_OFFSET UNITYSDK_OFFSET(0xCF56F90)
+#define OHKLNDOAFBC_GETSOURCERUNTIMEID_OFFSET UNITYSDK_OFFSET(0xCF56F40)
+#define OHKLNDOAFBC_KPJGDHLENIP_OFFSET UNITYSDK_OFFSET(0xCF56ED0)
 
-inline static constexpr unsigned int OHKLNDOAFBC_TypeDefinitionIndex = 57822;
+inline static constexpr unsigned int OHKLNDOAFBC_TypeDefinitionIndex = 58953;
 
 	class OHKLNDOAFBC : public ::CMPGEAFHHDC
 	{
 	public:
-		::Il2CppArray<::RPG::GameCore::ModifierBehaviorFlag>* HHKJOLGOOBN; // 0x18
-		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x20
-		::RPG::GameCore::TurnBasedModifierInstance* ILIIOLJMKME; // 0x28
+		::RPG::GameCore::GameEntity* MCLLALGABAB; // 0x18
+		::RPG::GameCore::TurnBasedModifierInstance* ILIIOLJMKME; // 0x20
+		::Il2CppArray<::RPG::GameCore::ModifierBehaviorFlag>* HHKJOLGOOBN; // 0x28
 		::System::Void _ctor()
 		{
 			return ((::System::Void(*)(::PVOID))((::PBYTE)hIl2Cpp + OHKLNDOAFBC_CTOR_OFFSET))(this);

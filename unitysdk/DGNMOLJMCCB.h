@@ -4,19 +4,19 @@
 namespace RPG::GameCore { class TaskContext; }
 namespace RPG::GameCore { class TriggerBranchByActivitySwordTrainingStoryLine; }
 
-#define DGNMOLJMCCB_CTOR_OFFSET UNITYSDK_OFFSET(0xF42A7A0)
-#define DGNMOLJMCCB_DISPOSE_OFFSET UNITYSDK_OFFSET(0xF42A7B0)
-#define DGNMOLJMCCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xF42A7F0)
-#define DGNMOLJMCCB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0xF42A9C0)
-#define DGNMOLJMCCB_TICK_OFFSET UNITYSDK_OFFSET(0xF42AA10)
+#define DGNMOLJMCCB_CTOR_OFFSET UNITYSDK_OFFSET(0x10373400)
+#define DGNMOLJMCCB_DISPOSE_OFFSET UNITYSDK_OFFSET(0x10373410)
+#define DGNMOLJMCCB_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0x10373450)
+#define DGNMOLJMCCB_ONTASKRESET_OFFSET UNITYSDK_OFFSET(0x10373620)
+#define DGNMOLJMCCB_TICK_OFFSET UNITYSDK_OFFSET(0x10373670)
 
-inline static constexpr unsigned int DGNMOLJMCCB_TypeDefinitionIndex = 60040;
+inline static constexpr unsigned int DGNMOLJMCCB_TypeDefinitionIndex = 61176;
 
 	class DGNMOLJMCCB : public ::GELIALJDFBL
 	{
 	public:
-		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x18
-		::RPG::GameCore::TriggerBranchByActivitySwordTrainingStoryLine* OFKGLJOAMLD; // 0x20
+		::RPG::GameCore::TriggerBranchByActivitySwordTrainingStoryLine* OFKGLJOAMLD; // 0x18
+		::RPG::GameCore::TaskContext* DDDNLILNMKA; // 0x20
 		::System::Void _ctor(::RPG::GameCore::TaskContext* a1, ::RPG::GameCore::TriggerBranchByActivitySwordTrainingStoryLine* a2)
 		{
 			return ((::System::Void(*)(::PVOID, ::RPG::GameCore::TaskContext*, ::RPG::GameCore::TriggerBranchByActivitySwordTrainingStoryLine*))((::PBYTE)hIl2Cpp + DGNMOLJMCCB_CTOR_OFFSET))(this, a1, a2);

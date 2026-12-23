@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class CakeRacePauseGame; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AADMNGIFGJF_CTOR_OFFSET UNITYSDK_OFFSET(0xB723B90)
-#define AADMNGIFGJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xB723BC0)
+#define AADMNGIFGJF_CTOR_OFFSET UNITYSDK_OFFSET(0xBA6CBC0)
+#define AADMNGIFGJF_ONTASKBEGIN_OFFSET UNITYSDK_OFFSET(0xBA6CBF0)
 
-inline static constexpr unsigned int AADMNGIFGJF_TypeDefinitionIndex = 53730;
+inline static constexpr unsigned int AADMNGIFGJF_TypeDefinitionIndex = 54858;
 
 	class AADMNGIFGJF
 	{

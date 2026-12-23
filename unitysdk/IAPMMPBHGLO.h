@@ -9,10 +9,10 @@ namespace RPG::GameCore { class TaskContext; }
 namespace System { class Object; }
 namespace System::Collections::Generic { template <typename T> class List_1; }
 
-#define IAPMMPBHGLO_CTOR_OFFSET UNITYSDK_OFFSET(0x16DCFB50)
-#define IAPMMPBHGLO_ECNKMIFCAFC_OFFSET UNITYSDK_OFFSET(0x16DCFBC0)
+#define IAPMMPBHGLO_CTOR_OFFSET UNITYSDK_OFFSET(0x17912DF0)
+#define IAPMMPBHGLO_ECNKMIFCAFC_OFFSET UNITYSDK_OFFSET(0x17912E40)
 
-inline static constexpr unsigned int IAPMMPBHGLO_TypeDefinitionIndex = 62298;
+inline static constexpr unsigned int IAPMMPBHGLO_TypeDefinitionIndex = 63459;
 
 	class IAPMMPBHGLO : public ::PBDLKBEAHDL
 	{

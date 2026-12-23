@@ -1,7 +1,7 @@
 #pragma once
 #include "unitysdk/unitysdk.h"
 
-inline static constexpr unsigned int GMFMPPKAEHE_TypeDefinitionIndex = 33282;
+inline static constexpr unsigned int GMFMPPKAEHE_TypeDefinitionIndex = 34040;
 
 	enum class GMFMPPKAEHE : ::System::Int32
 	{

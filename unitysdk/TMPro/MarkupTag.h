@@ -3,7 +3,7 @@
 
 namespace TMPro
 {
-	inline static constexpr unsigned int MarkupTag_TypeDefinitionIndex = 45698;
+	inline static constexpr unsigned int MarkupTag_TypeDefinitionIndex = 46526;
 
 	enum class MarkupTag : ::System::Int32
 	{

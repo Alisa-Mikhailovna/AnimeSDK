@@ -3,10 +3,10 @@
 class AGAGMFCPBED;
 namespace RPG::GameCore { class TaskContext; }
 
-#define GGOIFGGCMPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1694BD10)
-#define GGOIFGGCMPK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1694BD40)
+#define GGOIFGGCMPK_CTOR_OFFSET UNITYSDK_OFFSET(0x1749E3A0)
+#define GGOIFGGCMPK_EVALUATE_OFFSET UNITYSDK_OFFSET(0x1749E3D0)
 
-inline static constexpr unsigned int GGOIFGGCMPK_TypeDefinitionIndex = 55661;
+inline static constexpr unsigned int GGOIFGGCMPK_TypeDefinitionIndex = 56790;
 
 	class GGOIFGGCMPK
 	{

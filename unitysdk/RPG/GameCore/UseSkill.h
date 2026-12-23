@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class UseSkill; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_USESKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE8BF60)
-#define RPG_GAMECORE_USESKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1EE8BF70)
-#define RPG_GAMECORE_USESKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE8BF20)
+#define RPG_GAMECORE_USESKILL_CTOR_OFFSET UNITYSDK_OFFSET(0x1FD35ED0)
+#define RPG_GAMECORE_USESKILL_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FD35EE0)
+#define RPG_GAMECORE_USESKILL_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FD35E90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int UseSkill_TypeDefinitionIndex = 22844;
+	inline static constexpr unsigned int UseSkill_TypeDefinitionIndex = 23492;
 
 	class UseSkill : public ::RPG::GameCore::TaskConfig
 	{

@@ -3,10 +3,10 @@
 namespace RPG::GameCore { class ByCompareCurrentTeammemberCount; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define KONCBBJOGJF_CTOR_OFFSET UNITYSDK_OFFSET(0xBDF66F0)
-#define KONCBBJOGJF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBDF6720)
+#define KONCBBJOGJF_CTOR_OFFSET UNITYSDK_OFFSET(0xC50BE60)
+#define KONCBBJOGJF_EVALUATE_OFFSET UNITYSDK_OFFSET(0xC50BE90)
 
-inline static constexpr unsigned int KONCBBJOGJF_TypeDefinitionIndex = 54294;
+inline static constexpr unsigned int KONCBBJOGJF_TypeDefinitionIndex = 55423;
 
 	class KONCBBJOGJF
 	{

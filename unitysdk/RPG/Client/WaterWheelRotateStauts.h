@@ -3,7 +3,7 @@
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int WaterWheelRotateStauts_TypeDefinitionIndex = 70761;
+	inline static constexpr unsigned int WaterWheelRotateStauts_TypeDefinitionIndex = 71963;
 
 	enum class WaterWheelRotateStauts : ::System::Int32
 	{

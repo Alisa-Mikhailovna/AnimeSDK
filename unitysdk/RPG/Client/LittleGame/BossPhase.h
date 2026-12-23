@@ -3,7 +3,7 @@
 
 namespace RPG::Client::LittleGame
 {
-	inline static constexpr unsigned int BossPhase_TypeDefinitionIndex = 43287;
+	inline static constexpr unsigned int BossPhase_TypeDefinitionIndex = 43935;
 
 	enum class BossPhase : ::System::Int32
 	{

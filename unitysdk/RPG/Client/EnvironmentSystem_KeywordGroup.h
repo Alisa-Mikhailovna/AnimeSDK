@@ -2,11 +2,11 @@
 #include "unitysdk/unitysdk.h"
 namespace System { class String; }
 
-#define RPG_CLIENT_ENVIRONMENTSYSTEM_KEYWORDGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x13290)
+#define RPG_CLIENT_ENVIRONMENTSYSTEM_KEYWORDGROUP_CTOR_OFFSET UNITYSDK_OFFSET(0x15A90)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int EnvironmentSystem_KeywordGroup_TypeDefinitionIndex = 71742;
+	inline static constexpr unsigned int EnvironmentSystem_KeywordGroup_TypeDefinitionIndex = 72953;
 
 	struct alignas(8) EnvironmentSystem_KeywordGroup
 	{

@@ -4,9 +4,9 @@
 class KFELGAIGHAP;
 namespace RPG::GameCore { class TurnBasedModifierInstance; }
 
-#define PLMOFPPHJBH_CTOR_OFFSET UNITYSDK_OFFSET(0xCC3B8F0)
+#define PLMOFPPHJBH_CTOR_OFFSET UNITYSDK_OFFSET(0xD4644C0)
 
-inline static constexpr unsigned int PLMOFPPHJBH_TypeDefinitionIndex = 58839;
+inline static constexpr unsigned int PLMOFPPHJBH_TypeDefinitionIndex = 59970;
 
 	class PLMOFPPHJBH : public ::System::Object
 	{

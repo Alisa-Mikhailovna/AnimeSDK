@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define CNBNJLFNHKG_CTOR_OFFSET UNITYSDK_OFFSET(0xE5E1C00)
+#define CNBNJLFNHKG_CTOR_OFFSET UNITYSDK_OFFSET(0xEFEC160)
 
-inline static constexpr unsigned int CNBNJLFNHKG_TypeDefinitionIndex = 80037;
+inline static constexpr unsigned int CNBNJLFNHKG_TypeDefinitionIndex = 81618;
 
 	class CNBNJLFNHKG : public ::System::Object
 	{

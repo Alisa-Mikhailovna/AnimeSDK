@@ -3,7 +3,7 @@
 
 namespace HoudiniEngineUnity
 {
-	inline static constexpr unsigned int HEU_InputNode_InputNodeType_TypeDefinitionIndex = 41378;
+	inline static constexpr unsigned int HEU_InputNode_InputNodeType_TypeDefinitionIndex = 42036;
 
 	enum class HEU_InputNode_InputNodeType : ::System::Int32
 	{

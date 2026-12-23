@@ -7,12 +7,12 @@ namespace RPG::GameCore { class CakeRaceActionBase; }
 namespace RPG::GameCore { class CakeRaceCellConfig; }
 namespace System { class String; }
 
-#define RPG_GAMECORE_CAKERACECELLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1E760520)
-#define RPG_GAMECORE_CAKERACECELLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1E760230)
+#define RPG_GAMECORE_CAKERACECELLCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1F60F180)
+#define RPG_GAMECORE_CAKERACECELLCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1F60EE90)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int CakeRaceCellConfig_TypeDefinitionIndex = 18578;
+	inline static constexpr unsigned int CakeRaceCellConfig_TypeDefinitionIndex = 19198;
 
 	class CakeRaceCellConfig : public ::RPG::GameCore::JsonConfig
 	{

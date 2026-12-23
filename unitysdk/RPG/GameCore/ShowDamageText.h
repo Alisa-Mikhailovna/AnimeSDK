@@ -6,13 +6,13 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class ShowDamageText; }
 namespace RPG::GameCore { class TargetEvaluator; }
 
-#define RPG_GAMECORE_SHOWDAMAGETEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1ECEC150)
-#define RPG_GAMECORE_SHOWDAMAGETEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1ECEC160)
-#define RPG_GAMECORE_SHOWDAMAGETEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1ECEC120)
+#define RPG_GAMECORE_SHOWDAMAGETEXT_CTOR_OFFSET UNITYSDK_OFFSET(0x1FC33AD0)
+#define RPG_GAMECORE_SHOWDAMAGETEXT_MGMEGEDLMAK_OFFSET UNITYSDK_OFFSET(0x1FC33AE0)
+#define RPG_GAMECORE_SHOWDAMAGETEXT_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FC33AA0)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int ShowDamageText_TypeDefinitionIndex = 24006;
+	inline static constexpr unsigned int ShowDamageText_TypeDefinitionIndex = 24656;
 
 	class ShowDamageText : public ::RPG::GameCore::TaskConfig
 	{

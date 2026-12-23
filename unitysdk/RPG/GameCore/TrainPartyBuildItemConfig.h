@@ -5,12 +5,12 @@ class FCOEMCEDLNL;
 namespace RPG::GameCore { class TrainPartyBuildBlock; }
 namespace RPG::GameCore { class TrainPartyBuildItemConfig; }
 
-#define RPG_GAMECORE_TRAINPARTYBUILDITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1EE41B90)
-#define RPG_GAMECORE_TRAINPARTYBUILDITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1EE41AA0)
+#define RPG_GAMECORE_TRAINPARTYBUILDITEMCONFIG_CTOR_OFFSET UNITYSDK_OFFSET(0x1FCEBAE0)
+#define RPG_GAMECORE_TRAINPARTYBUILDITEMCONFIG_OJNNBEJLDIJ_OFFSET UNITYSDK_OFFSET(0x1FCEBA20)
 
 namespace RPG::GameCore
 {
-	inline static constexpr unsigned int TrainPartyBuildItemConfig_TypeDefinitionIndex = 16430;
+	inline static constexpr unsigned int TrainPartyBuildItemConfig_TypeDefinitionIndex = 16861;
 
 	class TrainPartyBuildItemConfig : public ::RPG::GameCore::JsonConfig
 	{

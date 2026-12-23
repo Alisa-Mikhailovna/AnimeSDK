@@ -5,11 +5,11 @@ namespace RPG::GameCore { class ByDistance; }
 namespace RPG::GameCore { class GameEntity; }
 namespace RPG::GameCore { class TaskContext; }
 
-#define AAGHNNCDMLG_CTOR_OFFSET UNITYSDK_OFFSET(0xB728040)
-#define AAGHNNCDMLG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xB728070)
-#define AAGHNNCDMLG_JIKECJFMBMM_OFFSET UNITYSDK_OFFSET(0xB728570)
+#define AAGHNNCDMLG_CTOR_OFFSET UNITYSDK_OFFSET(0xBA71070)
+#define AAGHNNCDMLG_EVALUATE_OFFSET UNITYSDK_OFFSET(0xBA710A0)
+#define AAGHNNCDMLG_JIKECJFMBMM_OFFSET UNITYSDK_OFFSET(0xBA715A0)
 
-inline static constexpr unsigned int AAGHNNCDMLG_TypeDefinitionIndex = 55768;
+inline static constexpr unsigned int AAGHNNCDMLG_TypeDefinitionIndex = 56897;
 
 	class AAGHNNCDMLG
 	{

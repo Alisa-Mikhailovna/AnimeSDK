@@ -4,11 +4,11 @@ namespace System { class Object; }
 namespace System { class String; }
 namespace UnityEngine { class ParticleSystem; }
 
-#define RPG_CLIENT_EFFECT_PSEMITCONTROLLERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xD7148A0)
+#define RPG_CLIENT_EFFECT_PSEMITCONTROLLERMONOPLUGIN_CTOR_OFFSET UNITYSDK_OFFSET(0xE0AB6C0)
 
 namespace RPG::Client
 {
-	inline static constexpr unsigned int Effect_PSEmitControllerMonoPlugin_TypeDefinitionIndex = 72493;
+	inline static constexpr unsigned int Effect_PSEmitControllerMonoPlugin_TypeDefinitionIndex = 73708;
 
 	class Effect_PSEmitControllerMonoPlugin
 	{

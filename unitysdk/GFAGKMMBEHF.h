@@ -2,9 +2,9 @@
 #include "unitysdk/unitysdk.h"
 #include "unitysdk/System/Object.h"
 
-#define GFAGKMMBEHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1691E0A0)
+#define GFAGKMMBEHF_CTOR_OFFSET UNITYSDK_OFFSET(0x1746DA70)
 
-inline static constexpr unsigned int GFAGKMMBEHF_TypeDefinitionIndex = 80169;
+inline static constexpr unsigned int GFAGKMMBEHF_TypeDefinitionIndex = 81750;
 
 	class GFAGKMMBEHF : public ::System::Object
 	{
